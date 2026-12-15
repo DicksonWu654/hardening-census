@@ -1,0 +1,42 @@
++zsh:1> docker run --rm '--pull=never' pilot-fedora-shstk:stock sh -exc $'\nmkdir -p /tmp/stock-rpms\nfor nvr in $(rpm -qa "glibc*" | sort); do dnf -y download --destdir=/tmp/stock-rpms "$nvr"; done\nrpm -Kv /tmp/stock-rpms/*.rpm\nsha256sum /tmp/stock-rpms/*.rpm\n'
++ mkdir -p /tmp/stock-rpms
+++ rpm -qa 'glibc*'
+++ sort
++ for nvr in $(rpm -qa "glibc*" | sort)
++ dnf -y download --destdir=/tmp/stock-rpms glibc-2.44-2.fc45.x86_64
+Updating and loading repositories:
+Last metadata expiration check: 0:04:04 ago on 2026-12-12 03:12:24.
+Repositories loaded.
+Downloading Packages:
+ glibc-0:2.44-2.fc45.x86_64             100% |   5.9 MiB/s |   2.5 MiB |  00m00s
++ for nvr in $(rpm -qa "glibc*" | sort)
++ dnf -y download --destdir=/tmp/stock-rpms glibc-common-2.44-2.fc45.x86_64
+Updating and loading repositories:
+Last metadata expiration check: 0:04:05 ago on 2026-12-12 03:12:24.
+Repositories loaded.
+Downloading Packages:
+ glibc-common-0:2.44-2.fc45.x86_64      100% |   2.6 MiB/s | 416.5 KiB |  00m00s
++ for nvr in $(rpm -qa "glibc*" | sort)
++ dnf -y download --destdir=/tmp/stock-rpms glibc-minimal-langpack-2.44-2.fc45.x86_64
+Updating and loading repositories:
+Last metadata expiration check: 0:04:06 ago on 2026-12-12 03:12:24.
+Repositories loaded.
+Downloading Packages:
+ glibc-minimal-langpack-0:2.44-2.fc45.x 100% | 721.7 KiB/s | 124.1 KiB |  00m00s
++ rpm -Kv /tmp/stock-rpms/glibc-2.44-2.fc45.x86_64.rpm /tmp/stock-rpms/glibc-common-2.44-2.fc45.x86_64.rpm /tmp/stock-rpms/glibc-minimal-langpack-2.44-2.fc45.x86_64.rpm
+/tmp/stock-rpms/glibc-2.44-2.fc45.x86_64.rpm:
+    Header OpenPGP V4 RSA/SHA256 signature, key fingerprint: 4f50a6114cd5c6976a7f1179655a4b02f577861e: OK
+    Header SHA256 digest: OK
+    Payload SHA256 digest: OK
+/tmp/stock-rpms/glibc-common-2.44-2.fc45.x86_64.rpm:
+    Header OpenPGP V4 RSA/SHA256 signature, key fingerprint: 4f50a6114cd5c6976a7f1179655a4b02f577861e: OK
+    Header SHA256 digest: OK
+    Payload SHA256 digest: OK
+/tmp/stock-rpms/glibc-minimal-langpack-2.44-2.fc45.x86_64.rpm:
+    Header OpenPGP V4 RSA/SHA256 signature, key fingerprint: 4f50a6114cd5c6976a7f1179655a4b02f577861e: OK
+    Header SHA256 digest: OK
+    Payload SHA256 digest: OK
++ sha256sum /tmp/stock-rpms/glibc-2.44-2.fc45.x86_64.rpm /tmp/stock-rpms/glibc-common-2.44-2.fc45.x86_64.rpm /tmp/stock-rpms/glibc-minimal-langpack-2.44-2.fc45.x86_64.rpm
+8d6ec366a92f423acdc112c722b6ee9f81723fbcc6d60615401a09ec7fd0b007  /tmp/stock-rpms/glibc-2.44-2.fc45.x86_64.rpm
+df314456af481691c0212028dfd000a51a8ee9c51a3ef2fc4e67d136ec457e5c  /tmp/stock-rpms/glibc-common-2.44-2.fc45.x86_64.rpm
+a33df1c38aeaec9a07a16e3a762f77242086c8ecb8c17b493d4a83f8c2c481c2  /tmp/stock-rpms/glibc-minimal-langpack-2.44-2.fc45.x86_64.rpm

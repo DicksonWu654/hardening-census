@@ -1,0 +1,72 @@
++ gcc --version
+gcc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
++ ld --version
+GNU ld version 2.41-4.el8_10.1
+Copyright (C) 2023 Free Software Foundation, Inc.
+This program is free software; you may redistribute it under the terms of
+the GNU General Public License version 3 or (at your option) a later version.
+This program has absolutely no warranty.
++ for name in crti.o crtbeginS.o crtendS.o crtn.o
+++ gcc -print-file-name=crti.o
++ obj=/lib/../lib64/crti.o
++ printf '%s\n' /lib/../lib64/crti.o
++ readelf -W --notes /lib/../lib64/crti.o
+/lib/../lib64/crti.o
+
+Displaying notes found in: .note.gnu.property
+  Owner                Data size 	Description
+  GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+
+Displaying notes found in: .gnu.build.attributes
+  Owner                Data size 	Description
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0 (_GLOBAL_OFFSET_TABLE_)
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0 to 0x16 (_GLOBAL_OFFSET_TABLE_)
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0 to 0x8 (_GLOBAL_OFFSET_TABLE_)
++ for name in crti.o crtbeginS.o crtendS.o crtn.o
+++ gcc -print-file-name=crtbeginS.o
++ obj=/opt/rh/gcc-toolset-14/root/usr/lib/gcc/x86_64-redhat-linux/14/crtbeginS.o
++ printf '%s\n' /opt/rh/gcc-toolset-14/root/usr/lib/gcc/x86_64-redhat-linux/14/crtbeginS.o
++ readelf -W --notes /opt/rh/gcc-toolset-14/root/usr/lib/gcc/x86_64-redhat-linux/14/crtbeginS.o
+/opt/rh/gcc-toolset-14/root/usr/lib/gcc/x86_64-redhat-linux/14/crtbeginS.o
+
+Displaying notes found in: .note.gnu.property
+  Owner                Data size 	Description
+  GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+
+Displaying notes found in: .gnu.build.attributes
+  Owner                Data size 	Description
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0 to 0xb9 (completed.0)
++ for name in crti.o crtbeginS.o crtendS.o crtn.o
+++ gcc -print-file-name=crtendS.o
+/opt/rh/gcc-toolset-14/root/usr/lib/gcc/x86_64-redhat-linux/14/crtendS.o
++ obj=/opt/rh/gcc-toolset-14/root/usr/lib/gcc/x86_64-redhat-linux/14/crtendS.o
++ printf '%s\n' /opt/rh/gcc-toolset-14/root/usr/lib/gcc/x86_64-redhat-linux/14/crtendS.o
++ readelf -W --notes /opt/rh/gcc-toolset-14/root/usr/lib/gcc/x86_64-redhat-linux/14/crtendS.o
+
+Displaying notes found in: .note.gnu.property
+  Owner                Data size 	Description
+  GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+
+Displaying notes found in: .gnu.build.attributes
+  Owner                Data size 	Description
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0 (__TMC_END__)
++ for name in crti.o crtbeginS.o crtendS.o crtn.o
+++ gcc -print-file-name=crtn.o
++ obj=/lib/../lib64/crtn.o
++ printf '%s\n' /lib/../lib64/crtn.o
+/lib/../lib64/crtn.o
++ readelf -W --notes /lib/../lib64/crtn.o
+
+Displaying notes found in: .note.gnu.property
+  Owner                Data size 	Description
+  GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+
+Displaying notes found in: .gnu.build.attributes
+  Owner                Data size 	Description
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0 to 0x5
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0 to 0x5

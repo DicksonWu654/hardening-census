@@ -1,0 +1,137 @@
++zsh:1> df -h /
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  767G  109G  88% /
++zsh:1> df -BG '--output=avail' /
++zsh:1> tail -1
++zsh:1> tr -dc 0-9
++zsh:1> test 109 -gt 90
++zsh:1> docker run '--pull=never' --name pilot-fedora-shstk-stock registry.fedoraproject.org/fedora:45 sh -exc 'dnf -y install python3.14 binutils; rpm -q glibc glibc-common python3.14 python3.14-libs binutils; readelf -n /usr/bin/python3.14 /usr/lib64/libpython3.14.so.1.0; python3.14 -Im ensurepip --version'
++ dnf -y install python3.14 binutils
+Updating and loading repositories:
+ Fedora 45 openh264 (From Cisco) - x86_ 100% |   2.3 KiB/s |   5.3 KiB |  00m02s
+ Fedora 45 - x86_64                     100% |  17.4 MiB/s |  71.8 MiB |  00m04s
+ Fedora 45 - x86_64 - Updates           100% | 864.6 KiB/s |   7.0 MiB |  00m08s
+Repositories loaded.
+Total size of inbound packages is 21 MiB. Need to download 21 MiB.
+After this operation, 84 MiB extra will be used (install 84 MiB, remove 0 B).
+Package                     Arch   Version          Repository      Size
+Installing:
+ binutils                   x86_64 0:2.47-1.fc45    fedora      28.4 MiB
+ python3.14                 x86_64 0:3.14.10-2.fc45 updates     28.6 KiB
+Installing dependencies:
+ elfutils-debuginfod-client x86_64 0:0.197-1.fc45   updates     79.9 KiB
+ expat                      x86_64 0:2.9.0-1.fc45   updates    349.6 KiB
+ jansson                    x86_64 0:2.14-5.fc45    fedora      89.0 KiB
+ mpdecimal                  x86_64 0:4.0.1-4.fc45   fedora     221.2 KiB
+ openssl3-libs              x86_64 1:3.5.9-1.fc45   updates      9.2 MiB
+ python-pip-wheel           noarch 0:26.1.2-5.fc45  fedora       1.2 MiB
+ python3.14-libs            x86_64 0:3.14.10-2.fc45 updates     44.2 MiB
+
+Transaction Summary:
+ Installing:         9 packages
+
+[1/9] mpdecimal-0:4.0.1-4.fc45.x86_64   100% | 305.9 KiB/s |  98.5 KiB |  00m00s
+[2/9] python-pip-wheel-0:26.1.2-5.fc45. 100% |   3.5 MiB/s |   1.2 MiB |  00m00s
+[3/9] python3.14-0:3.14.10-2.fc45.x86_6 100% |  85.7 KiB/s |  29.2 KiB |  00m00s
+[4/9] binutils-0:2.47-1.fc45.x86_64     100% |   7.8 MiB/s |   6.2 MiB |  00m01s
+[5/9] expat-0:2.9.0-1.fc45.x86_64       100% |  95.4 KiB/s | 136.2 KiB |  00m01s
+[6/9] jansson-0:2.14-5.fc45.x86_64      100% |  64.8 KiB/s |  46.9 KiB |  00m01s
+[7/9] elfutils-debuginfod-client-0:0.19 100% |  63.6 KiB/s |  47.4 KiB |  00m01s
+[8/9] openssl3-libs-1:3.5.9-1.fc45.x86_ 100% | 670.6 KiB/s |   2.8 MiB |  00m04s
+[9/9] python3.14-libs-0:3.14.10-2.fc45. 100% | 697.8 KiB/s |  10.2 MiB |  00m15s
+--------------------------------------------------------------------------------
+[9/9] Total                             100% |   1.3 MiB/s |  20.7 MiB |  00m16s
+Running transaction
+[ 1/11] Verify package files            100% | 163.0   B/s |   9.0   B |  00m00s
+[ 2/11] Prepare transaction             100% | 300.0   B/s |   9.0   B |  00m00s
+[ 3/11] Installing elfutils-debuginfod- 100% |  63.8 KiB/s |  82.2 KiB |  00m01s
+[ 4/11] Installing openssl3-libs-1:3.5. 100% |  14.7 MiB/s |   9.2 MiB |  00m01s
+[ 5/11] Installing jansson-0:2.14-5.fc4 100% | 342.2 KiB/s |  90.3 KiB |  00m00s
+[ 6/11] Installing expat-0:2.9.0-1.fc45 100% | 953.2 KiB/s | 351.7 KiB |  00m00s
+[ 7/11] Installing python-pip-wheel-0:2 100% |   1.8 MiB/s |   1.2 MiB |  00m01s
+[ 8/11] Installing mpdecimal-0:4.0.1-4. 100% | 267.4 KiB/s | 222.7 KiB |  00m01s
+[ 9/11] Installing python3.14-libs-0:3. 100% |  48.7 MiB/s |  44.5 MiB |  00m01s
+[10/11] Installing python3.14-0:3.14.10 100% |  72.9 KiB/s |  29.9 KiB |  00m00s
+[11/11] Installing binutils-0:2.47-1.fc 100% |   3.3 MiB/s |  28.4 MiB |  00m09s
+Complete!
++ rpm -q glibc glibc-common python3.14 python3.14-libs binutils
+glibc-2.44-2.fc45.x86_64
+glibc-common-2.44-2.fc45.x86_64
+python3.14-3.14.10-2.fc45.x86_64
+python3.14-libs-3.14.10-2.fc45.x86_64
+binutils-2.47-1.fc45.x86_64
++ readelf -n /usr/bin/python3.14 /usr/lib64/libpython3.14.so.1.0
+
+File: /usr/bin/python3.14
+
+Displaying notes found in: .note.gnu.build-id
+  Owner                Data size 	Description
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)
+    Build ID: 0e4086a271eb92d0866d376c7a0ec62d4187e6f1
+
+Displaying notes found in: .note.gnu.property
+  Owner                Data size 	Description
+  GNU                  0x00000040	NT_GNU_PROPERTY_TYPE_0
+      Properties: x86 feature: IBT, SHSTK
+	x86 ISA needed: x86-64-baseline
+	x86 feature used: x86
+	x86 ISA used: x86-64-baseline
+
+Displaying notes found in: .note.ABI-tag
+  Owner                Data size 	Description
+  GNU                  0x00000010	NT_GNU_ABI_TAG (ABI version tag)
+    OS: Linux, ABI: 3.2.0
+
+Displaying notes found in: .note.package
+  Owner                Data size 	Description
+  FDO                  0x00000080	FDO_PACKAGING_METADATA
+    Packaging Metadata: {"type":"rpm","name":"python3.14","version":"3.14.10-2.fc45","architecture":"x86_64","osCpe":"cpe:/o:fedoraproject:fedora:45"}
+
+File: /usr/lib64/libpython3.14.so.1.0
+
+Displaying notes found in: .note.gnu.build-id
+  Owner                Data size 	Description
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)
+    Build ID: 96bd26ae9c24b0418184a957a83a7f8511f1e25e
+
+Displaying notes found in: .note.gnu.property
+  Owner                Data size 	Description
+  GNU                  0x00000030	NT_GNU_PROPERTY_TYPE_0
+      Properties: x86 feature: IBT, SHSTK
+	x86 feature used: x86, XMM
+	x86 ISA used: x86-64-baseline
+
+Displaying notes found in: .note.package
+  Owner                Data size 	Description
+  FDO                  0x00000080	FDO_PACKAGING_METADATA
+    Packaging Metadata: {"type":"rpm","name":"python3.14","version":"3.14.10-2.fc45","architecture":"x86_64","osCpe":"cpe:/o:fedoraproject:fedora:45"}
+
+Displaying notes found in: .note.stapsdt
+  Owner                Data size 	Description
+  stapsdt              0x00000033	NT_STAPSDT (SystemTap probe descriptors)
+    Provider: python
+    Name: audit
+    Location: 0x00000000001f8b2e, Base: 0x0000000000158ad0, Semaphore: 0x000000000063e8fe
+    Arguments: 8@%rbx 8@%r12
+  stapsdt              0x00000037	NT_STAPSDT (SystemTap probe descriptors)
+    Provider: python
+    Name: gc__start
+    Location: 0x0000000000218498, Base: 0x0000000000158ad0, Semaphore: 0x000000000063e8f6
+    Arguments: -4@-236(%rbp)
+  stapsdt              0x00000030	NT_STAPSDT (SystemTap probe descriptors)
+    Provider: python
+    Name: gc__done
+    Location: 0x00000000002185d8, Base: 0x0000000000158ad0, Semaphore: 0x000000000063e8f8
+    Arguments: -8@%r12
+  stapsdt              0x00000047	NT_STAPSDT (SystemTap probe descriptors)
+    Provider: python
+    Name: import__find__load__done
+    Location: 0x0000000000244d11, Base: 0x0000000000158ad0, Semaphore: 0x000000000063e8fc
+    Arguments: 8@%rax -4@%edx
+  stapsdt              0x00000040	NT_STAPSDT (SystemTap probe descriptors)
+    Provider: python
+    Name: import__find__load__start
+    Location: 0x0000000000244d1f, Base: 0x0000000000158ad0, Semaphore: 0x000000000063e8fa
+    Arguments: 8@%rax
++ python3.14 -Im ensurepip --version
+pip 26.1.2

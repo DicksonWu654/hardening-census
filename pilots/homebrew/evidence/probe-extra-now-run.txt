@@ -1,0 +1,118 @@
+Filesystem                        1024-blocks      Used Available Capacity Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv   957682616 796469184 121187856      87% /
+Filesystem                        1024-blocks      Used Available Capacity Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv   957682616 796478768 121178272      87% /
++ 4: lane=now-probe
++ 5: shift
++ 6: [[ -z /pilot/out ]]
++ 13: repo=/opt/homebrew/Homebrew
++ 14: core=/opt/homebrew/Homebrew/Library/Taps/homebrew/homebrew-core
++ 15: brew_commit=013bf00d550d9645bbbb3bc62071157d5069ec9f
++ 16: core_commit=2885c0b01d5df0145ead63a1745dadf3fdf8e5f1
++ 17: git -C /opt/homebrew/Homebrew cat-file -e '013bf00d550d9645bbbb3bc62071157d5069ec9f^{commit}'
++ 21: git -C /opt/homebrew/Homebrew checkout --detach 013bf00d550d9645bbbb3bc62071157d5069ec9f
+HEAD is now at 013bf00d55 Merge pull request #24968 from Homebrew/doctor-unlinked-conflicts
+++ 22: git -C /opt/homebrew/Homebrew/Library/Taps/homebrew/homebrew-core rev-parse HEAD
++ 22: test 2885c0b01d5df0145ead63a1745dadf3fdf8e5f1 = 2885c0b01d5df0145ead63a1745dadf3fdf8e5f1
++ 23: git -C /opt/homebrew/Homebrew describe --tags --exact-match
+7.0.21
++ 24: git -C /opt/homebrew/Homebrew/Library/Taps/homebrew/homebrew-core log -1 '--format=%H %cI %s'
+2885c0b01d5df0145ead63a1745dadf3fdf8e5f1 2026-12-12T03:10:00Z Merge pull request #331659 from Homebrew/bump-gam-7.56.02
++ 25: [[ now-probe == fetch-gems ]]
++ 31: [[ now-probe == fetch ]]
++ 39: [[ now-probe == fetch-dependent ]]
++ 47: [[ now-probe == now ]]
++ 52: [[ now-probe == stock ]]
++ 52: [[ now-probe == now ]]
++ 52: [[ now-probe == smoke ]]
++ 52: [[ now-probe == runtime ]]
++ 71: brew --version
+Homebrew 7.0.21
+Homebrew/homebrew-core (git revision 2885c0b; last commit 2026-12-12)
++ 72: brew config
++ 73: brew doctor
++ 73: doctor_rc=1
++ 74: printf '%s\n' 1
++ 87: [[ now-probe == probe ]]
++ 87: [[ now-probe == now-probe ]]
++ 88: [[ now-probe == now-probe ]]
++ 89: git -C /opt/homebrew/Homebrew apply /pilot/evidence/shared-now.patch
++ 91: bash /pilot/evidence/probe.sh now-probe
++ 3: lane=now-probe
++ 4: cd /pilot/out
++ 5: tracer=(/lib64/ld-linux-x86-64.so.2 --library-path /pilot/input/trace /pilot/input/trace/strace -f -qq -s 131072 -e trace=execve,execveat)
++ 13: [[ now-probe == probe ]]
++ 23: compile shim brew sh --env=super -c 'printf "%s %s\n" "$CC" "$HOMEBREW_CC"; command -v "$CC"; "$CC" -o shim-pie /pilot/evidence/probe.c && "$CC" -shared -fPIC -o shim-shared.so /pilot/evidence/probe.c && "$CC" -shared -fPIC -Wl,-z,lazy -o shim-shared-formula-lazy.so /pilot/evidence/probe.c && "$CC" -shared -fPIC -Xlinker -z -Xlinker lazy -o shim-shared-xlinker-lazy.so /pilot/evidence/probe.c'
++ 7: local output=shim
++ 8: shift
++ 9: df -Pk / /pilot/out
+Filesystem                        1024-blocks      Used Available Capacity Mounted on
+overlay                               8388608     11856   8376752       1% /
+/dev/mapper/ubuntu--vg-ubuntu--lv   957682616 796663232 120993808      87% /pilot/out
+++ 10: df -Pk /pilot/out
+++ 10: awk 'NR==2{print $4}'
++ 10: test 120993764 -gt 94371840
++ 11: /lib64/ld-linux-x86-64.so.2 --library-path /pilot/input/trace /pilot/input/trace/strace -f -qq -s 131072 -e trace=execve,execveat -o shim.execve.txt brew sh --env=super -c 'printf "%s %s\n" "$CC" "$HOMEBREW_CC"; command -v "$CC"; "$CC" -o shim-pie /pilot/evidence/probe.c && "$CC" -shared -fPIC -o shim-shared.so /pilot/evidence/probe.c && "$CC" -shared -fPIC -Wl,-z,lazy -o shim-shared-formula-lazy.so /pilot/evidence/probe.c && "$CC" -shared -fPIC -Xlinker -z -Xlinker lazy -o shim-shared-xlinker-lazy.so /pilot/evidence/probe.c'
+Warning: sh is a developer command, so Homebrew's
+developer mode has been automatically turned on.
+To turn developer mode off, run:
+  brew developer off
+
+gcc gcc
+/opt/homebrew/Homebrew/Library/Homebrew/shims/linux/super/bin/gcc
++ 24: compile shim-cxx brew sh --env=super -c 'printf "%s %s\n" "$CXX" "$HOMEBREW_CC"; command -v "$CXX"; "$CXX" -shared -fPIC -o shim-cxx-shared.so /pilot/evidence/probe.c'
++ 7: local output=shim-cxx
++ 8: shift
++ 9: df -Pk / /pilot/out
+Filesystem                        1024-blocks      Used Available Capacity Mounted on
+overlay                               8388608     11872   8376736       1% /
+/dev/mapper/ubuntu--vg-ubuntu--lv   957682616 796720320 120936720      87% /pilot/out
+++ 10: df -Pk /pilot/out
+++ 10: awk 'NR==2{print $4}'
++ 10: test 120936720 -gt 94371840
++ 11: /lib64/ld-linux-x86-64.so.2 --library-path /pilot/input/trace /pilot/input/trace/strace -f -qq -s 131072 -e trace=execve,execveat -o shim-cxx.execve.txt brew sh --env=super -c 'printf "%s %s\n" "$CXX" "$HOMEBREW_CC"; command -v "$CXX"; "$CXX" -shared -fPIC -o shim-cxx-shared.so /pilot/evidence/probe.c'
+g++ gcc
+/opt/homebrew/Homebrew/Library/Homebrew/shims/linux/super/bin/g++
++ 25: compile raw-object /usr/bin/gcc -fPIC -c -o raw.o /pilot/evidence/probe.c
++ 7: local output=raw-object
++ 8: shift
++ 9: df -Pk / /pilot/out
+Filesystem                        1024-blocks      Used Available Capacity Mounted on
+overlay                               8388608     11872   8376736       1% /
+/dev/mapper/ubuntu--vg-ubuntu--lv   957682616 796808692 120848348      87% /pilot/out
+++ 10: df -Pk /pilot/out
+++ 10: awk 'NR==2{print $4}'
++ 10: test 120847940 -gt 94371840
++ 11: /lib64/ld-linux-x86-64.so.2 --library-path /pilot/input/trace /pilot/input/trace/strace -f -qq -s 131072 -e trace=execve,execveat -o raw-object.execve.txt /usr/bin/gcc -fPIC -c -o raw.o /pilot/evidence/probe.c
++ 26: compile raw-ld /usr/bin/ld -shared -o raw-ld.so raw.o -L/usr/lib/x86_64-linux-gnu -lc
++ 7: local output=raw-ld
++ 8: shift
++ 9: df -Pk / /pilot/out
+Filesystem                        1024-blocks      Used Available Capacity Mounted on
+overlay                               8388608     11872   8376736       1% /
+/dev/mapper/ubuntu--vg-ubuntu--lv   957682616 796810932 120846108      87% /pilot/out
+++ 10: df -Pk /pilot/out
+++ 10: awk 'NR==2{print $4}'
++ 10: test 120846028 -gt 94371840
++ 11: /lib64/ld-linux-x86-64.so.2 --library-path /pilot/input/trace /pilot/input/trace/strace -f -qq -s 131072 -e trace=execve,execveat -o raw-ld.execve.txt /usr/bin/ld -shared -o raw-ld.so raw.o -L/usr/lib/x86_64-linux-gnu -lc
++ 27: for obj in *-pie *.so
++ 28: readelf -W -h -l -d shim-pie
++ 29: objdump -p shim-pie
++ 27: for obj in *-pie *.so
++ 28: readelf -W -h -l -d raw-ld.so
++ 29: objdump -p raw-ld.so
++ 27: for obj in *-pie *.so
++ 28: readelf -W -h -l -d shim-cxx-shared.so
++ 29: objdump -p shim-cxx-shared.so
++ 27: for obj in *-pie *.so
++ 28: readelf -W -h -l -d shim-shared-formula-lazy.so
++ 29: objdump -p shim-shared-formula-lazy.so
++ 27: for obj in *-pie *.so
++ 28: readelf -W -h -l -d shim-shared-xlinker-lazy.so
++ 29: objdump -p shim-shared-xlinker-lazy.so
++ 27: for obj in *-pie *.so
++ 28: readelf -W -h -l -d shim-shared.so
++ 29: objdump -p shim-shared.so
++ 31: ./shim-pie
+Homebrew GNU linker probe
++ 92: exit

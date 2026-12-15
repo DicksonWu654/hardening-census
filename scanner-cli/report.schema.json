@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:census-scan:report:1",
+  "title": "census-scan archive observation report v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "scanner", "archive", "members", "coverage", "analysis_errors"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "scanner": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "revision", "census_source", "dependencies"],
+      "properties": {
+        "version": {"type": "string"},
+        "revision": {"$ref": "#/$defs/sha256"},
+        "census_source": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+        "dependencies": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["lief", "pefile", "pyelftools"],
+          "properties": {
+            "lief": {"type": "string"},
+            "pefile": {"type": "string"},
+            "pyelftools": {"type": "string"}
+          }
+        }
+      }
+    },
+    "archive": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["filename", "sha256", "size", "format", "origin", "target"],
+      "properties": {
+        "filename": {"type": "string", "minLength": 1},
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "size": {"$ref": "#/$defs/count"},
+        "format": {"enum": ["wheel", "npm-tarball"]},
+        "target": {"type": "object", "additionalProperties": {"anyOf": [{"type": "string"}, {"$ref": "#/$defs/strings"}]}},
+        "origin": {"$ref": "#/$defs/origin"}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"format": {"const": "wheel"}}},
+          "then": {"properties": {"origin": {"properties": {"kind": {"enum": ["local", "pypi"]}}}}},
+          "else": {"properties": {"origin": {"properties": {"kind": {"enum": ["local", "npm-registry", "external-npm"]}}}}}
+        }
+      ]
+    },
+    "members": {"type": "array", "items": {"$ref": "#/$defs/member"}},
+    "analysis_errors": {"type": "array", "items": {"$ref": "#/$defs/error"}},
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["regular_members", "non_native_members", "skipped_members", "unclassified_members",
+                   "native_members", "architecture_slices", "parsed_slices"],
+      "properties": {
+        "regular_members": {"$ref": "#/$defs/count"},
+        "non_native_members": {"$ref": "#/$defs/count"},
+        "skipped_members": {"$ref": "#/$defs/count"},
+        "unclassified_members": {"$ref": "#/$defs/count"},
+        "native_members": {"$ref": "#/$defs/count"},
+        "architecture_slices": {"$ref": "#/$defs/count"},
+        "parsed_slices": {"$ref": "#/$defs/count"}
+      }
+    }
+  },
+  "$defs": {
+    "count": {"type": "integer", "minimum": 0},
+    "sha256": {"type": "string", "minLength": 64, "maxLength": 64, "pattern": "^[0-9a-f]{64}$"},
+    "strings": {"type": "array", "items": {"type": "string"}},
+    "error": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["stage", "message"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "stage": {"enum": ["archive-read", "archive-metadata", "binary-parse"]},
+        "message": {"type": "string", "minLength": 1, "maxLength": 500}
+      }
+    },
+    "origin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "reference"],
+      "properties": {
+        "kind": {"enum": ["local", "pypi", "npm-registry", "external-npm"]},
+        "reference": {"type": ["string", "null"]}
+      },
+      "if": {"properties": {"kind": {"const": "local"}}},
+      "else": {"properties": {"reference": {"type": "string", "minLength": 1}}}
+    },
+    "member": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "size", "format", "slices"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "size": {"$ref": "#/$defs/count"},
+        "format": {"enum": ["elf", "pe", "mach_o"]},
+        "slices": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/slice"}}
+      }
+    },
+    "slice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["architecture", "slice_index", "target", "producer_role", "raw", "observations", "analysis_errors"],
+      "properties": {
+        "architecture": {"type": "string", "minLength": 1},
+        "slice_index": {"$ref": "#/$defs/count"},
+        "target": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "machine": {"type": "string"},
+            "bits": {"enum": [32, 64]},
+            "endianness": {"enum": ["little", "big"]},
+            "cpu_subtype": {"$ref": "#/$defs/count"},
+            "os_abi": {"type": "string"},
+            "libc_hint": {"enum": ["glibc", "musl", null]}
+          }
+        },
+        "producer_role": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["role", "evidence"],
+          "properties": {
+            "role": {"enum": ["python-extension", "node-addon", "bundled-library-candidate", "executable", "shared-library", "unknown"]},
+            "evidence": {"$ref": "#/$defs/strings"}
+          }
+        },
+        "raw": {"type": "object", "description": "Format-specific parser evidence. Fields may be missing on parse errors."},
+        "observations": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {"$ref": "#/$defs/observation"}
+        },
+        "analysis_errors": {"type": "array", "items": {"$ref": "#/$defs/error"}}
+      }
+    },
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state", "evidence"],
+      "properties": {
+        "state": {"enum": ["present", "absent", "inapplicable", "unknown", "parse-error"]},
+        "evidence": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}

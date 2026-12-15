@@ -1,0 +1,130 @@
++ set -euo pipefail
+++ pwd -P
++ pilot=/pilot/msgpack
++ df /
+Filesystem                        1K-blocks      Used Available Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv 957682616 803946852 113710188  88% /
+++ df -k --output=avail /
+++ awk 'NR == 2 {print $1}'
++ test 113710036 -gt 94371840
++ bwrap --unshare-all --share-net --die-with-parent --new-session --clearenv --uid 0 --gid 0 --cap-add CAP_SYS_CHROOT --cap-add CAP_SETPCAP --ro-bind /usr /usr --symlink usr/bin /bin --symlink usr/lib /lib --symlink usr/lib64 /lib64 --proc /proc --tmpfs /tmp --dev /dev --proc /tmp/rootfs/proc --dev /tmp/rootfs/dev --ro-bind /pilot/msgpack/tmp/manylinux_2_28-image.tar /image.tar --ro-bind /pilot/msgpack/tmp/build-wheels /build-wheels --bind /pilot/msgpack/tmp/source /source --ro-bind /pilot/msgpack/logs/msgpack-evidence /checks --setenv PATH /usr/bin:/bin --setenv HOME /tmp --setenv LC_ALL C --seccomp 3 /bin/bash -exc '
+        python3 -I /checks/unpack-oci.py /image.tar /tmp/rootfs e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3
+        cp -R /source /build-wheels /tmp/rootfs/
+        export PATH=/usr/bin:/bin
+        df /source
+        python3 -I /checks/chroot-run.py /tmp/rootfs /bin/bash -exc '\''
+            export PATH=/usr/local/bin:/usr/bin:/bin
+            export PIP_NO_INDEX=1 PIP_FIND_LINKS=/build-wheels PIP_DISABLE_PIP_VERSION_CHECK=1 PIP_ROOT_USER_ACTION=ignore
+            cd /source
+            py=/opt/python/cp314-cp314/bin/python
+            "$py" -VV
+            "$py" -m venv --without-pip /tmp/venv
+            "$py" -m pip --python /tmp/venv/bin/python install -r requirements.txt
+            . /tmp/venv/bin/activate
+            make cython
+        '\''
+        cp /tmp/rootfs/source/msgpack/_cmsgpack.c /source/msgpack/
+        sha256sum /source/msgpack/_cmsgpack.c
+    '
+++ python3 -I /pilot/msgpack/logs/msgpack-evidence/deny-sockets.py
++ python3 -I /checks/unpack-oci.py /image.tar /tmp/rootfs e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3
+verified OCI manifest sha256:e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3
+verified and extracted OCI layer sha256:5fa148f122e056b85c5198e51edfe80e8ed6b3980a8cc6d587fc98a432640119
+verified and extracted OCI layer sha256:608eea55ca8c265ecfb075bc03529579c0a6d60bdd3391578bf89f2e23296cf0
+verified and extracted OCI layer sha256:b96ff9175546905bdcf8162fb8f0e8dae612bd2dd2a31d73b4f47f2b411a268b
+verified and extracted OCI layer sha256:b5c13c9d958044148ee286aa1b034b25dab79ecf73522b33a71e8355133ba1be
+verified and extracted OCI layer sha256:159bbdd343d2cb8c54d62d58940baf0276b2de319cd75a93cc1dd93b87372a6f
+verified and extracted OCI layer sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+verified and extracted OCI layer sha256:bdd1954ddf56c2e65dfaaf75a0a035489eb32a695a68a15991c88709053bf074
+verified and extracted OCI layer sha256:9b2d1ecaa50b3322e14d24e1cb0f2a34f86c726c0a6b416f7d76f4256efd8184
+verified and extracted OCI layer sha256:8b102f5c09c718b75531ef19a40e31c3533329c9de26241d4071707783ae2d05
+verified and extracted OCI layer sha256:9a381e3a69e6ccd405f840347c46b37a2c8b1de6b80abcbdbab48ccab55845e0
+verified and extracted OCI layer sha256:cbeb7fffd14803fe09bee4aa26c10623caabe2272b721c6183ef9159de621ec3
+verified and extracted OCI layer sha256:3c9af845692ee03ba9713cd2be7b2426103350193cbc5bc2da3d91b839f06249
+verified and extracted OCI layer sha256:955dac4482c20fa9518882e6442a7767d70936ef4625137a1eee06056a752248
+verified and extracted OCI layer sha256:16cdb958d40042616b045a8a9d888f764829bfa7146af7762121cae0a76d26cb
+verified and extracted OCI layer sha256:005b635a280eda41e8e0332c8c1de3d2fc1dfa00b39e99aa9a58f7fa98181080
+verified and extracted OCI layer sha256:8f41c7224b8dec38b569507e517a73f204b55e648886c18834ed51a4ef32425c
+verified and extracted OCI layer sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+verified and extracted OCI layer sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+verified and extracted OCI layer sha256:adbe66d49587661e8d64cf7da900bfe35f36e057670065d5b3ae1b9659c7ff88
+verified and extracted OCI layer sha256:90cfa162ddc0a5c82542a270015e4432e68fb467b057612ea021350e6361051f
+verified and extracted OCI layer sha256:f5a0acb3785a430a6385c4b25dc9286008ce1e6a82aa7cd0b93afdb23945d234
+verified and extracted OCI layer sha256:fd70d45508562d0ed7d8b23964503b10fd7e84a46530531a9de3c56a72120828
+verified and extracted OCI layer sha256:63068b71d5b601fd6ce0101a518419ac65bd7c414e32b64ffcbae8f3ae231337
+verified and extracted OCI layer sha256:48c2a88cf60939a3616662798c4f4d6e0171ef270e0f7a379d9de5a422ac3619
+verified and extracted OCI layer sha256:3a05e60f8cfb5187437a6643dabba0acd6e903af446ac20222322621fcd30d9e
++ cp -R /source /build-wheels /tmp/rootfs/
++ export PATH=/usr/bin:/bin
++ PATH=/usr/bin:/bin
++ df /source
+Filesystem                        1K-blocks      Used Available Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv 957682616 805306468 112350572  88% /source
++ python3 -I /checks/chroot-run.py /tmp/rootfs /bin/bash -exc '
+            export PATH=/usr/local/bin:/usr/bin:/bin
+            export PIP_NO_INDEX=1 PIP_FIND_LINKS=/build-wheels PIP_DISABLE_PIP_VERSION_CHECK=1 PIP_ROOT_USER_ACTION=ignore
+            cd /source
+            py=/opt/python/cp314-cp314/bin/python
+            "$py" -VV
+            "$py" -m venv --without-pip /tmp/venv
+            "$py" -m pip --python /tmp/venv/bin/python install -r requirements.txt
+            . /tmp/venv/bin/activate
+            make cython
+        '
++ export PATH=/usr/local/bin:/usr/bin:/bin
++ PATH=/usr/local/bin:/usr/bin:/bin
++ export PIP_NO_INDEX=1 PIP_FIND_LINKS=/build-wheels PIP_DISABLE_PIP_VERSION_CHECK=1 PIP_ROOT_USER_ACTION=ignore
++ PIP_NO_INDEX=1
++ PIP_FIND_LINKS=/build-wheels
++ PIP_DISABLE_PIP_VERSION_CHECK=1
++ PIP_ROOT_USER_ACTION=ignore
++ cd /source
++ py=/opt/python/cp314-cp314/bin/python
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:32:44) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m venv --without-pip /tmp/venv
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/venv/bin/python install -r requirements.txt
+Looking in links: /build-wheels
+Processing /build-wheels/cython-3.3.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (from -r requirements.txt (line 1))
+Processing /build-wheels/setuptools-78.1.1-py3-none-any.whl (from -r requirements.txt (line 2))
+Processing /build-wheels/pytest-9.2.0-py3-none-any.whl (from -r requirements.txt (line 3))
+Processing /build-wheels/build-1.6.1-py3-none-any.whl (from -r requirements.txt (line 4))
+Processing /build-wheels/iniconfig-2.3.1-py3-none-any.whl (from pytest->-r requirements.txt (line 3))
+Processing /build-wheels/packaging-26.4-py3-none-any.whl (from pytest->-r requirements.txt (line 3))
+Processing /build-wheels/pluggy-1.7.0-py3-none-any.whl (from pytest->-r requirements.txt (line 3))
+Processing /build-wheels/pygments-2.21.0-py3-none-any.whl (from pytest->-r requirements.txt (line 3))
+Processing /build-wheels/pyproject_hooks-1.3.3-py3-none-any.whl (from build->-r requirements.txt (line 4))
+Installing collected packages: setuptools, pyproject_hooks, pygments, pluggy, packaging, iniconfig, cython, pytest, build
+
+Successfully installed build-1.6.1 cython-3.3.0 iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pyproject_hooks-1.3.3 pytest-9.2.0 setuptools-78.1.1
++ . /tmp/venv/bin/activate
+++ deactivate nondestructive
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
+++ '[' -n '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ case "$(uname)" in
++++ uname
+++ export VIRTUAL_ENV=/tmp/venv
+++ VIRTUAL_ENV=/tmp/venv
+++ _OLD_VIRTUAL_PATH=/usr/local/bin:/usr/bin:/bin
+++ PATH=/tmp/venv/bin:/usr/local/bin:/usr/bin:/bin
+++ export PATH
+++ VIRTUAL_ENV_PROMPT=venv
+++ export VIRTUAL_ENV_PROMPT
+++ '[' -n '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(venv) '
+++ export PS1
+++ hash -r
++ make cython
+cython msgpack/_cmsgpack.pyx
+warning: msgpack/_unpacker.pyx:364:43: Python attribute access is not usefully protected by critical_section
+warning: msgpack/_unpacker.pyx:543:33: Python attribute access is not usefully protected by critical_section
++ cp /tmp/rootfs/source/msgpack/_cmsgpack.c /source/msgpack/
++ sha256sum /source/msgpack/_cmsgpack.c
+a83a27e86ef21d84a58fe31061b5ceacfffdd4dc68bf972a304856ff6bc02f77  /source/msgpack/_cmsgpack.c

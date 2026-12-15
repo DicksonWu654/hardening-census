@@ -1,0 +1,20 @@
++ bwrap --unshare-all --uid 0 --gid 0 --cap-add CAP_SYS_CHROOT --cap-add CAP_DAC_OVERRIDE --cap-add CAP_FOWNER --die-with-parent --ro-bind /usr /usr --symlink usr/lib /lib --symlink usr/lib64 /lib64 --tmpfs /rootfs --proc /rootfs/proc --dev /rootfs/dev --ro-bind /pilot/fedora-shstk/tmp/fedora45-stock.tar /container.tar --ro-bind /pilot/fedora-shstk/tmp/fedora45-stock-members.txt /members --ro-bind /pilot/fedora-shstk/artifacts /rootfs/artifacts --ro-bind /pilot/fedora-shstk/logs/runtime /rootfs/runtime --ro-bind /pilot/fedora-shstk/tmp/inputs /rootfs/inputs --ro-bind /pilot/fedora-shstk/tmp/copr-rpms /rootfs/rpms --clearenv --setenv PATH /usr/sbin:/usr/bin:/sbin:/bin --setenv HOME /tmp --setenv PILOT_VARIANT copr /usr/bin/bash -c '
+set -e
+mkdir -p /rootfs/usr/bin /rootfs/usr/lib64 /rootfs/etc /rootfs/tmp
+tar --no-same-owner --no-recursion -xf /container.tar -C /rootfs -T /members || test "$?" -eq 2
+if test "$PILOT_VARIANT" = copr; then
+    chroot /rootfs /usr/bin/bash -ec "rpmkeys --import /rpms/pubkey.gpg; rpmkeys --checksig /rpms/*.rpm; for p in /rpms/*.rpm; do rpm2archive < \"\$p\" | tar -xzf - -C /; done; ldconfig" >&2
+fi
+sha256sum /rootfs/usr/bin/python3.14 /rootfs/usr/lib64/libpython3.14.so.1.0 /rootfs/usr/lib64/libc.so.6 /rootfs/usr/lib64/libm.so.6 /rootfs/usr/lib64/ld-linux-x86-64.so.2 >&2
+exec chroot /rootfs /usr/bin/python3.14 -IS "$@"
+' bash /runtime/run.py msgpack-builder-stock msgpack-cet numpy-firstparty numpy-dependency openblas-dependency
+tar: Unexpected EOF in archive
+tar: Error is not recoverable: exiting now
+/rpms/glibc-2.44.9000-99.fc45.x86_64.rpm: digests signatures OK
+/rpms/glibc-common-2.44.9000-99.fc45.x86_64.rpm: digests signatures OK
+/rpms/glibc-minimal-langpack-2.44.9000-99.fc45.x86_64.rpm: digests signatures OK
+5c9c797d03d53f6b794e45149567655d24ae00f4969aa8ee45c478d0a07256a5  /rootfs/usr/bin/python3.14
+6c877941f22a1feab6b2093f059f7fd2d6c72c8f3ecc2d21f668a6d5858aad8e  /rootfs/usr/lib64/libpython3.14.so.1.0
+6baad9943badd057c9910db0fc51e1c24899fc5bc43e0a8db303fb8925744587  /rootfs/usr/lib64/libc.so.6
+7df404ed027d375012cd595a186b908414ff765377889bc4d4e58e27b9f92665  /rootfs/usr/lib64/libm.so.6
+919ef88445caeaef60c549ecd7a9bb3a5faac15af39956a3da64054dc4d757cb  /rootfs/usr/lib64/ld-linux-x86-64.so.2

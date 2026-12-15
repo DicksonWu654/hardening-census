@@ -1,0 +1,15 @@
++zsh:1> df -h /
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  760G  116G  87% /
++zsh:1> df -BG '--output=avail' /
++zsh:1> tail -1
++zsh:1> tr -dc 0-9
++zsh:1> test 116 -gt 90
++zsh:1> docker pull --platform linux/amd64 registry.fedoraproject.org/fedora:45
+45: Pulling from fedora
+424878aca286: Pulling fs layer
+424878aca286: Download complete
+424878aca286: Pull complete
+Digest: sha256:b3b438b89e562a9a3a9b4fb0fc3ad011a9e251dc9d4212d4bc0f0d18ec407fc7
+Status: Downloaded newer image for registry.fedoraproject.org/fedora:45
+registry.fedoraproject.org/fedora:45

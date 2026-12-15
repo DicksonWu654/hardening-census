@@ -1,0 +1,3 @@
+[tool.cibuildwheel]
+inherit.audit-command = "append"
+audit-command = ['bash "$CENSUS_SCAN_DIR/examples/scan-container.sh" "$CENSUS_SCAN_IMAGE" {wheel} || printf "census-scan advisory could not be generated\n" >&2']

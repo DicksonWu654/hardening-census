@@ -1,0 +1,25 @@
++zsh:1> df -h /
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  766G  110G  88% /
++zsh:1> df -BG '--output=avail' /
++zsh:1> tail -1
++zsh:1> tr -dc 0-9
++zsh:1> test 110 -gt 90
++zsh:1> docker commit pilot-fedora-shstk-stock pilot-fedora-shstk:stock
+sha256:711c4d6f50c62fe2c01d0566efb5ee1ac9418794bc1f9202dadce566423c7a59
++zsh:1> docker run --rm '--pull=never' --network none --cap-drop ALL --security-opt no-new-privileges pilot-fedora-shstk:stock sh -ec 'rpm -qa "glibc*" | sort; for t in unset off permissive on; do echo "$t"; if test "$t" = unset; then unset GLIBC_TUNABLES; else export GLIBC_TUNABLES=glibc.cpu.hwcaps=SHSTK:glibc.cpu.x86_shstk=$t; fi; /usr/bin/python3.14 -IS -c "print(*[line.rstrip() for line in open(\"/proc/self/status\") if line.startswith(\"x86_Thread_features\")],sep=\"\\n\")"; done'
+glibc-2.44-2.fc45.x86_64
+glibc-common-2.44-2.fc45.x86_64
+glibc-minimal-langpack-2.44-2.fc45.x86_64
+unset
+x86_Thread_features:
+x86_Thread_features_locked:
+off
+x86_Thread_features:
+x86_Thread_features_locked:
+permissive
+x86_Thread_features:	shstk
+x86_Thread_features_locked:
+on
+x86_Thread_features:	shstk
+x86_Thread_features_locked:	shstk wrss

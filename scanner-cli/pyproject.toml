@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "census-scan"
+version = "0.1.0"
+description = "Offline native hardening observations for release archives"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["lief==0.16.6", "pefile==2024.8.26", "pyelftools==0.32"]
+
+[project.scripts]
+census-scan = "census_scan.__main__:main"

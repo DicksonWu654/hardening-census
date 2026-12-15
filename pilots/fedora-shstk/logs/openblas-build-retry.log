@@ -1,0 +1,36 @@
++ df -h /
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  775G  101G  89% /
+++ df -BG --output=avail /
+++ tail -1
+++ tr -dc 0-9
++ test 101 -gt 90
++ img=quay.io/pypa/manylinux_2_28_x86_64@sha256:e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3
++ docker run --rm --pull=never --name pilot-fedora-shstk-build-openblas --cap-drop ALL --security-opt no-new-privileges --env PILOT_MANYLINUX_IMAGE=quay.io/pypa/manylinux_2_28_x86_64@sha256:e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3 --mount type=bind,src=/pilot/fedora-shstk/tmp/inputs,dst=/inputs,readonly --mount type=bind,src=/pilot/fedora-shstk/tmp/adapter,dst=/adapter,readonly --mount type=bind,src=/pilot/fedora-shstk/artifacts,dst=/out --mount type=bind,src=/pilot/fedora-shstk/logs,dst=/evidence,readonly --workdir /tmp quay.io/pypa/manylinux_2_28_x86_64@sha256:e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3 bash -c 'export HOME=/tmp; build=$1; shift; exec bash "/evidence/$build.sh" "$@"' bash build-openblas
++ gcc --version
++ gfortran --version
+gcc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+GNU Fortran (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
++ ld --version
+GNU ld version 2.41-4.el8_10.1
+Copyright (C) 2023 Free Software Foundation, Inc.
+This program is free software; you may redistribute it under the terms of
+the GNU General Public License version 3 or (at your option) a later version.
+This program has absolutely no warranty.
++ mkdir -p /tmp/openblas /out/numpy-dependency/blas
++ tar -xzf /inputs/OpenBLAS-v0.3.34.tar.gz --strip-components=1 -C /tmp/openblas
++ cd /tmp/openblas
++ export CFLAGS=-fcf-protection=full
++ CFLAGS=-fcf-protection=full
++ export FFLAGS=-fcf-protection=full
++ FFLAGS=-fcf-protection=full
++ /usr/bin/time -p make -j12 V=1 TARGET=HASWELL DYNAMIC_ARCH=0 INTERFACE64=1 SYMBOLPREFIX=scipy_ SYMBOLSUFFIX=64_ NOFORTRAN=1 NO_AFFINITY=1 NUM_THREADS=64 shared
+/evidence/build-openblas.sh: line 10: /usr/bin/time: No such file or directory

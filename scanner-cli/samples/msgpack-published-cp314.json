@@ -1,0 +1,184 @@
+{
+  "analysis_errors": [],
+  "archive": {
+    "filename": "msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "format": "wheel",
+    "origin": {
+      "kind": "pypi",
+      "reference": "https://files.pythonhosted.org/packages/39/8f/bf975b5d2111e4954a0f8567fc6b60bab22c8766dd4fa509af1334c91a4f/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+    },
+    "sha256": "5d65b791ce4283e02b6267742ad540899155e1b32887b9cbdda47f38f5a076b5",
+    "size": 465078,
+    "target": {
+      "abi_tags": [
+        "cp314"
+      ],
+      "platform_tags": [
+        "manylinux2014_x86_64",
+        "manylinux_2_17_x86_64",
+        "manylinux_2_28_x86_64"
+      ],
+      "python_tags": [
+        "cp314"
+      ]
+    }
+  },
+  "coverage": {
+    "architecture_slices": 1,
+    "native_members": 1,
+    "non_native_members": 9,
+    "parsed_slices": 1,
+    "regular_members": 10,
+    "skipped_members": 0,
+    "unclassified_members": 0
+  },
+  "members": [
+    {
+      "format": "elf",
+      "path": "msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so",
+      "sha256": "50a0661047829c742e4625429ec9ecb206889ed64bcdbf37ecbf47338aae75f9",
+      "size": 1545024,
+      "slices": [
+        {
+          "analysis_errors": [],
+          "architecture": "EM_X86_64/64/little",
+          "observations": {
+            "auto_var_init": {
+              "evidence": "No automatic variable initialization analysis",
+              "state": "unknown"
+            },
+            "bind_now": {
+              "evidence": "DT_BIND_NOW, DF_BIND_NOW or DF_1_NOW",
+              "state": "absent"
+            },
+            "cet_ibt": {
+              "evidence": "GNU_PROPERTY_X86_FEATURE_1_AND",
+              "state": "absent"
+            },
+            "cet_shstk": {
+              "evidence": "GNU_PROPERTY_X86_FEATURE_1_AND",
+              "state": "absent"
+            },
+            "fortify_imports": {
+              "evidence": "glibc checked and candidate imports recorded in raw",
+              "state": "absent"
+            },
+            "full_relro": {
+              "evidence": "PT_GNU_RELRO and immediate binding",
+              "state": "absent"
+            },
+            "nx_stack": {
+              "evidence": "PT_GNU_STACK flags",
+              "state": "present"
+            },
+            "pie": {
+              "evidence": "No executable image identified",
+              "state": "inapplicable"
+            },
+            "relro_segment": {
+              "evidence": "PT_GNU_RELRO program header",
+              "state": "present"
+            },
+            "stack_canary": {
+              "evidence": "Stack-check symbol markers in available symbol tables",
+              "state": "absent"
+            },
+            "stack_clash": {
+              "evidence": "No stack-probe instruction analysis",
+              "state": "unknown"
+            }
+          },
+          "producer_role": {
+            "evidence": [
+              "PyInit__cmsgpack"
+            ],
+            "role": "python-extension"
+          },
+          "raw": {
+            "bind_now": false,
+            "bits": 64,
+            "canary": false,
+            "canary_symbols": [],
+            "cet_ibt": false,
+            "cet_shstk": false,
+            "compiler_comments": [
+              "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+            ],
+            "elf_type": "DYN",
+            "endianness": "little",
+            "execstack": false,
+            "fortifiable_imports": [
+              "memcpy",
+              "memmove",
+              "memset"
+            ],
+            "fortify_chk_imports": [],
+            "fortify_other_imports": [],
+            "fortify_status": "unfortified",
+            "function_count": 161,
+            "gcc_switches": [],
+            "glibcxx_assertions_hint": false,
+            "has_dynamic": true,
+            "has_dynamic_symbols": true,
+            "has_gnu_stack": true,
+            "has_load": true,
+            "has_plt_relocations": true,
+            "has_relro_segment": true,
+            "has_symbol_table": true,
+            "interpreter": null,
+            "is_shared_object": true,
+            "language": "c_cpp",
+            "language_evidence": [
+              {
+                "evidence": [
+                  ".comment GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)",
+                  "Python C API symbol PyCapsule_GetPointer"
+                ],
+                "language": "c_cpp"
+              }
+            ],
+            "libc_hint": "glibc",
+            "libcpp_hardening_hint": false,
+            "machine": "EM_X86_64",
+            "needed": [
+              "libpthread.so.0",
+              "libc.so.6"
+            ],
+            "nx": true,
+            "os_abi": "ELFOSABI_SYSV",
+            "pie": null,
+            "python_initializers": [
+              "PyInit__cmsgpack"
+            ],
+            "relro": "partial",
+            "rpath": null,
+            "runpath": null,
+            "size": 1545024,
+            "soname": null,
+            "stripped": false,
+            "text_size": 123164
+          },
+          "slice_index": 0,
+          "target": {
+            "bits": 64,
+            "endianness": "little",
+            "libc_hint": "glibc",
+            "machine": "EM_X86_64",
+            "os_abi": "ELFOSABI_SYSV"
+          }
+        }
+      ]
+    }
+  ],
+  "scanner": {
+    "census_source": "d10c9560840c125b944c057c9727580968e65d73",
+    "dependencies": {
+      "lief": "0.16.6",
+      "pefile": "2024.8.26",
+      "pyelftools": "0.32"
+    },
+    "revision": "39bc40319df994af0564ec680b2e721178d0cd74088aa06c652dfdf00f9be6fc",
+    "version": "0.1.0"
+  },
+  "schema_version": 1
+}

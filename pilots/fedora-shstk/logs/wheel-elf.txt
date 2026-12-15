@@ -1,0 +1,575 @@
+GNU readelf (GNU Binutils for Ubuntu) 2.42
+GNU objdump (GNU Binutils for Ubuntu) 2.42
+
+artifacts/candidate/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 466416 bytes 8e84c383a3452877cdc01df249d2bdc506c6f6d59780834393ccf09bce63297c
+Wheel-Version: 1.0
+Generator: setuptools (84.2.1)
+Root-Is-Purelib: false
+Tag: cp314-cp314-manylinux_2_17_x86_64
+Tag: cp314-cp314-manylinux2014_x86_64
+Tag: cp314-cp314-manylinux_2_28_x86_64
+
+msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so 1552624 bytes 94d9b2962eb15a75fc64da269a08b700945c2d2e4b8a82d584823ac69b0abaca
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x02dc20 0x000000000002ec20 0x000000000002ec20 0x0003e0 0x0003e0 R   0x1
+Highest GLIBC requirement: 2.14
+000000000000afa4 <PyInit__cmsgpack>:
+    afa4:	f3 0f 1e fa          	endbr64
+
+artifacts/msgpack-builder-stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 465765 bytes abf92c524bd465f4b70a1aaf15f490b4246798ecbcda38121db21028ee9355b9
+Wheel-Version: 1.0
+Generator: setuptools (84.2.1)
+Root-Is-Purelib: false
+Tag: cp314-cp314-manylinux_2_17_x86_64
+Tag: cp314-cp314-manylinux2014_x86_64
+Tag: cp314-cp314-manylinux_2_28_x86_64
+
+msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so 1548112 bytes 0d9e51b044fa016ec77f0d92da03f944020e74fe652a52d64a45aabd57e1139a
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x02cc20 0x000000000002dc20 0x000000000002dc20 0x0003e0 0x0003e0 R   0x1
+Highest GLIBC requirement: 2.14
+000000000000a51c <PyInit__cmsgpack>:
+objdump PyInit__cmsgpack: no ENDBR64
+
+artifacts/numpy-dependency-final/numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl 14144998 bytes 2d3dbe66963c0c2eacf54290e86b95bd904bbcf6a722b7c85c4cc86d254bed36
+Wheel-Version: 1.0
+Generator: meson
+Root-Is-Purelib: false
+Tag: cp314-cp314-manylinux_2_27_x86_64
+Tag: cp314-cp314-manylinux_2_28_x86_64
+
+numpy/_core/_multiarray_tests.cpython-314-x86_64-linux-gnu.so 151176 bytes 1804c8a584ae9f39fa1385e90198851f4771d7154024ee787d3e59085e0b588f
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x01dd50 0x000000000001dd50 0x000000000001dd50 0x0002b0 0x0002b0 R   0x1
+Highest GLIBC requirement: 2.27
+
+numpy/_core/_multiarray_umath.cpython-314-x86_64-linux-gnu.so 9713817 bytes 4ee0be118136f76cfbc8f94a0c10f57c96822aef48a40cb5addfaa229a60fc7e
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libscipy_openblas64_-dd505591.so]
+0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+0x000000000000000f (RPATH)              Library rpath: [$ORIGIN/../../numpy.libs]
+GNU_RELRO      0x89a760 0x000000000089a760 0x000000000089a760 0x0028a0 0x0028a0 R   0x1
+Highest GLIBC requirement: 2.27
+00000000001e63f0 <PyInit__multiarray_umath>:
+  1e63f0:	f3 0f 1e fa          	endbr64
+
+numpy/_core/_operand_flag_tests.cpython-314-x86_64-linux-gnu.so 16960 bytes 06e45b659aac02387a29b9931ff29937ef56b4341736db8b2005c3f9bb1694a6
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+
+GNU_RELRO      0x002e08 0x0000000000003e08 0x0000000000003e08 0x0001f8 0x0001f8 R   0x1
+Highest GLIBC requirement: none
+
+numpy/_core/_rational_tests.cpython-314-x86_64-linux-gnu.so 66032 bytes bee66811d389cc6bfb1e78cfa22da4a9cc614bc0ce79553b682d5440a3df2f8e
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x00cd60 0x000000000000dd60 0x000000000000dd60 0x0002a0 0x0002a0 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/_core/_simd.cpython-314-x86_64-linux-gnu.so 1514440 bytes bdfdd2742ae267bdaf4978f00e7af556bfcbd13d452918c2a48f054001f736fc
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x147450 0x0000000000147450 0x0000000000147450 0x001bb0 0x001bb0 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/_core/_struct_ufunc_tests.cpython-314-x86_64-linux-gnu.so 17088 bytes 903f7473ef82a80b2daba348e51c69f235c5002b3329c687fb856b69c2333960
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+
+GNU_RELRO      0x002e00 0x0000000000003e00 0x0000000000003e00 0x000200 0x000200 R   0x1
+Highest GLIBC requirement: none
+
+numpy/_core/_umath_tests.cpython-314-x86_64-linux-gnu.so 50504 bytes 3f461d853903c1b36088fe2455c1fb31eba8d7a0d7029d558df914685dbb81f9
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x0098d0 0x00000000000098d0 0x00000000000098d0 0x000730 0x000730 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/fft/_pocketfft_umath.cpython-314-x86_64-linux-gnu.so 543560 bytes e78fad0581db0f1e65e2a6ed6cba39d183a77e2a2d94d985976bbcd3509568db
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x07cae0 0x000000000007dae0 0x000000000007dae0 0x000520 0x000520 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/linalg/_umath_linalg.cpython-314-x86_64-linux-gnu.so 237393 bytes fc05e0f11872ab357d56106457bbdb1b0193c41aad8c5c48515b296df388b3c2
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libscipy_openblas64_-dd505591.so]
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+0x000000000000000f (RPATH)              Library rpath: [$ORIGIN/../../numpy.libs]
+GNU_RELRO      0x02fd78 0x000000000002fd78 0x000000000002fd78 0x000288 0x000288 R   0x1
+Highest GLIBC requirement: 2.27
+0000000000026050 <PyInit__umath_linalg>:
+   26050:	f3 0f 1e fa          	endbr64
+
+numpy/linalg/lapack_lite.cpython-314-x86_64-linux-gnu.so 28385 bytes 2fbbef308e124e889d6f7849be5efaddc580fbd4cd016e4d34232ead1dc43795
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libscipy_openblas64_-dd505591.so]
+0x000000000000000f (RPATH)              Library rpath: [$ORIGIN/../../numpy.libs]
+GNU_RELRO      0x003dd8 0x0000000000004dd8 0x0000000000004dd8 0x000228 0x000228 R   0x1
+Highest GLIBC requirement: none
+
+numpy/random/_bounded_integers.cpython-314-x86_64-linux-gnu.so 316960 bytes 384feae2c88fbf79e970a858c5c07297430a56f18965c2434a3745b73d7f5dcf
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x048cd0 0x0000000000048cd0 0x0000000000048cd0 0x000330 0x000330 R   0x1
+Highest GLIBC requirement: 2.27
+
+numpy/random/_common.cpython-314-x86_64-linux-gnu.so 267448 bytes bce64fe41aa3e9bcfbc047905f931fa4348bc3e2bd497acc5025fca45595a166
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x03bc88 0x000000000003cc88 0x000000000003cc88 0x000378 0x000378 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/random/_generator.cpython-314-x86_64-linux-gnu.so 854496 bytes 521b51227f6ba266005cbc0043d878e3598e48f79ed34e148d4d1dc6b5ff1ad0
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x0c1950 0x00000000000c2950 0x00000000000c2950 0x0006b0 0x0006b0 R   0x1
+Highest GLIBC requirement: 2.27
+
+numpy/random/_mt19937.cpython-314-x86_64-linux-gnu.so 143728 bytes f630a75dbc7ca75c9c7b5f099f55941cf388ad903d4b1410afc1b8e1f2844e50
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x01dcd8 0x000000000001ecd8 0x000000000001ecd8 0x000328 0x000328 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/random/_pcg64.cpython-314-x86_64-linux-gnu.so 155416 bytes beb377771da1a808559aa9b2287095b55a61962e35ef688a8233ca5f726f63f5
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x01fcc0 0x000000000001fcc0 0x000000000001fcc0 0x000340 0x000340 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/random/_philox.cpython-314-x86_64-linux-gnu.so 135760 bytes 5bfce7128e3b54f49cd57b4568ad50d2d9501785fe9d23fb75e24f95e5ccc054
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x01bcc0 0x000000000001ccc0 0x000000000001ccc0 0x000340 0x000340 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/random/_sfc64.cpython-314-x86_64-linux-gnu.so 96416 bytes 36d7da55367ea57e6d3978aee93ee389700fb3f056c10dce3a83a4b0704c5873
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x012cf0 0x0000000000013cf0 0x0000000000013cf0 0x000310 0x000310 R   0x1
+Highest GLIBC requirement: 2.2.5
+
+numpy/random/bit_generator.cpython-314-x86_64-linux-gnu.so 249544 bytes a86de69da178df07e2a9c23e81c6b7959ff5167e553e81426cb955eb02d00b2c
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x033bf0 0x0000000000033bf0 0x0000000000033bf0 0x000410 0x000410 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/random/mtrand.cpython-314-x86_64-linux-gnu.so 675112 bytes 3f41dc0362b0034b21cf8832e908099c70bcf79cb24f10b827ce5df63669e82d
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x098bb8 0x0000000000098bb8 0x0000000000098bb8 0x000448 0x000448 R   0x1
+Highest GLIBC requirement: 2.27
+
+numpy.libs/libscipy_openblas64_-dd505591.so 17634057 bytes 3105542348c7d21583316ea8e7ce1803f4bd2da660c6a5f2ef7e442455b3698b
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+0x000000000000000e (SONAME)             Library soname: [libscipy_openblas64_-dd505591.so]
+GNU_RELRO      0xf983e0 0x0000000000f983e0 0x0000000000f983e0 0x008c20 0x008c20 R   0x1
+Highest GLIBC requirement: 2.27
+00000000000e8aa0 <scipy_cblas_dgemm64_>:
+   e8aa0:	f3 0f 1e fa          	endbr64
+
+artifacts/numpy-firstparty/numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl 15481677 bytes 5ad8e880f4c60e5abf93c92a9bd48a37d82f10a4248ab42630312581905bf1b1
+Wheel-Version: 1.0
+Generator: meson
+Root-Is-Purelib: false
+Tag: cp314-cp314-manylinux_2_27_x86_64
+Tag: cp314-cp314-manylinux_2_28_x86_64
+
+numpy/_core/_multiarray_tests.cpython-314-x86_64-linux-gnu.so 151176 bytes 1804c8a584ae9f39fa1385e90198851f4771d7154024ee787d3e59085e0b588f
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x01dd50 0x000000000001dd50 0x000000000001dd50 0x0002b0 0x0002b0 R   0x1
+Highest GLIBC requirement: 2.27
+
+numpy/_core/_multiarray_umath.cpython-314-x86_64-linux-gnu.so 9713817 bytes 87778b2240b0a45f28f40770fb95374579ce5cd02311d318b737f900cf77cbc9
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libscipy_openblas64_-4b78795a.so]
+0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+0x000000000000000f (RPATH)              Library rpath: [$ORIGIN/../../numpy.libs]
+GNU_RELRO      0x89a760 0x000000000089a760 0x000000000089a760 0x0028a0 0x0028a0 R   0x1
+Highest GLIBC requirement: 2.27
+00000000001e63f0 <PyInit__multiarray_umath>:
+  1e63f0:	f3 0f 1e fa          	endbr64
+
+numpy/_core/_operand_flag_tests.cpython-314-x86_64-linux-gnu.so 16960 bytes 06e45b659aac02387a29b9931ff29937ef56b4341736db8b2005c3f9bb1694a6
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+
+GNU_RELRO      0x002e08 0x0000000000003e08 0x0000000000003e08 0x0001f8 0x0001f8 R   0x1
+Highest GLIBC requirement: none
+
+numpy/_core/_rational_tests.cpython-314-x86_64-linux-gnu.so 66032 bytes bee66811d389cc6bfb1e78cfa22da4a9cc614bc0ce79553b682d5440a3df2f8e
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x00cd60 0x000000000000dd60 0x000000000000dd60 0x0002a0 0x0002a0 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/_core/_simd.cpython-314-x86_64-linux-gnu.so 1514440 bytes bdfdd2742ae267bdaf4978f00e7af556bfcbd13d452918c2a48f054001f736fc
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x147450 0x0000000000147450 0x0000000000147450 0x001bb0 0x001bb0 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/_core/_struct_ufunc_tests.cpython-314-x86_64-linux-gnu.so 17088 bytes 903f7473ef82a80b2daba348e51c69f235c5002b3329c687fb856b69c2333960
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+
+GNU_RELRO      0x002e00 0x0000000000003e00 0x0000000000003e00 0x000200 0x000200 R   0x1
+Highest GLIBC requirement: none
+
+numpy/_core/_umath_tests.cpython-314-x86_64-linux-gnu.so 50504 bytes 3f461d853903c1b36088fe2455c1fb31eba8d7a0d7029d558df914685dbb81f9
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x0098d0 0x00000000000098d0 0x00000000000098d0 0x000730 0x000730 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/fft/_pocketfft_umath.cpython-314-x86_64-linux-gnu.so 543560 bytes e78fad0581db0f1e65e2a6ed6cba39d183a77e2a2d94d985976bbcd3509568db
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x07cae0 0x000000000007dae0 0x000000000007dae0 0x000520 0x000520 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/linalg/_umath_linalg.cpython-314-x86_64-linux-gnu.so 237393 bytes e2cc67ce6a4f53466781207658bcc1ef6da398990234122a9a5d404dfefad3d9
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libscipy_openblas64_-4b78795a.so]
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+0x000000000000000f (RPATH)              Library rpath: [$ORIGIN/../../numpy.libs]
+GNU_RELRO      0x02fd78 0x000000000002fd78 0x000000000002fd78 0x000288 0x000288 R   0x1
+Highest GLIBC requirement: 2.27
+0000000000026050 <PyInit__umath_linalg>:
+   26050:	f3 0f 1e fa          	endbr64
+
+numpy/linalg/lapack_lite.cpython-314-x86_64-linux-gnu.so 28385 bytes acc557f13e1c884db72c9f23e2b52736bc7b95f91d1993b1fb1f668c358e6f25
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libscipy_openblas64_-4b78795a.so]
+0x000000000000000f (RPATH)              Library rpath: [$ORIGIN/../../numpy.libs]
+GNU_RELRO      0x003dd8 0x0000000000004dd8 0x0000000000004dd8 0x000228 0x000228 R   0x1
+Highest GLIBC requirement: none
+
+numpy/random/_bounded_integers.cpython-314-x86_64-linux-gnu.so 316960 bytes 384feae2c88fbf79e970a858c5c07297430a56f18965c2434a3745b73d7f5dcf
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x048cd0 0x0000000000048cd0 0x0000000000048cd0 0x000330 0x000330 R   0x1
+Highest GLIBC requirement: 2.27
+
+numpy/random/_common.cpython-314-x86_64-linux-gnu.so 267448 bytes bce64fe41aa3e9bcfbc047905f931fa4348bc3e2bd497acc5025fca45595a166
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x03bc88 0x000000000003cc88 0x000000000003cc88 0x000378 0x000378 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/random/_generator.cpython-314-x86_64-linux-gnu.so 854496 bytes 521b51227f6ba266005cbc0043d878e3598e48f79ed34e148d4d1dc6b5ff1ad0
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x0c1950 0x00000000000c2950 0x00000000000c2950 0x0006b0 0x0006b0 R   0x1
+Highest GLIBC requirement: 2.27
+
+numpy/random/_mt19937.cpython-314-x86_64-linux-gnu.so 143728 bytes f630a75dbc7ca75c9c7b5f099f55941cf388ad903d4b1410afc1b8e1f2844e50
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x01dcd8 0x000000000001ecd8 0x000000000001ecd8 0x000328 0x000328 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/random/_pcg64.cpython-314-x86_64-linux-gnu.so 155416 bytes beb377771da1a808559aa9b2287095b55a61962e35ef688a8233ca5f726f63f5
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x01fcc0 0x000000000001fcc0 0x000000000001fcc0 0x000340 0x000340 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/random/_philox.cpython-314-x86_64-linux-gnu.so 135760 bytes 5bfce7128e3b54f49cd57b4568ad50d2d9501785fe9d23fb75e24f95e5ccc054
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x01bcc0 0x000000000001ccc0 0x000000000001ccc0 0x000340 0x000340 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/random/_sfc64.cpython-314-x86_64-linux-gnu.so 96416 bytes 36d7da55367ea57e6d3978aee93ee389700fb3f056c10dce3a83a4b0704c5873
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x012cf0 0x0000000000013cf0 0x0000000000013cf0 0x000310 0x000310 R   0x1
+Highest GLIBC requirement: 2.2.5
+
+numpy/random/bit_generator.cpython-314-x86_64-linux-gnu.so 249544 bytes a86de69da178df07e2a9c23e81c6b7959ff5167e553e81426cb955eb02d00b2c
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x033bf0 0x0000000000033bf0 0x0000000000033bf0 0x000410 0x000410 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/random/mtrand.cpython-314-x86_64-linux-gnu.so 675112 bytes 3f41dc0362b0034b21cf8832e908099c70bcf79cb24f10b827ce5df63669e82d
+GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x098bb8 0x0000000000098bb8 0x0000000000098bb8 0x000448 0x000448 R   0x1
+Highest GLIBC requirement: 2.27
+
+numpy.libs/libscipy_openblas64_-4b78795a.so 23848649 bytes ad494a874a8241624183202c0313c67605d648c3b3d6807d899bd6b350347472
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+0x000000000000000e (SONAME)             Library soname: [libscipy_openblas64_-4b78795a.so]
+GNU_RELRO      0x15a3aa0 0x00000000015a4aa0 0x00000000015a4aa0 0x007560 0x007560 R   0x1
+Highest GLIBC requirement: 2.27
+00000000000abc50 <scipy_cblas_dgemm64_>:
+objdump scipy_cblas_dgemm64_: no ENDBR64
+
+artifacts/published/greenlet-3.5.6-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl 670773 bytes 9a09d59bef1db94f384b5bcc2d523694d338f3df6b757aeeaf7baca5d0c0be88
+Wheel-Version: 1.0
+Generator: setuptools (84.0.0)
+Root-Is-Purelib: false
+Tag: cp314-cp314-manylinux_2_24_x86_64
+Tag: cp314-cp314-manylinux_2_28_x86_64
+
+greenlet/_greenlet.cpython-314-x86_64-linux-gnu.so 1486104 bytes 99ace5937d92d6391fcd563d10d367d3a31ccddb34860fc42bfb2b03731fe0bb
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+GNU_RELRO      0x01f6c8 0x000000000001f6c8 0x000000000001f6c8 0x000938 0x000938 R   0x1
+Highest GLIBC requirement: 2.14
+000000000000fe00 <PyInit__greenlet>:
+objdump PyInit__greenlet: no ENDBR64
+
+greenlet/tests/_test_extension.cpython-314-x86_64-linux-gnu.so 17328 bytes 8def394453c8eabf8168c3021140003ffdee1a2b4559b2692acd1b339f47e608
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x002dc8 0x0000000000003dc8 0x0000000000003dc8 0x000238 0x000238 R   0x1
+Highest GLIBC requirement: 2.2.5
+
+greenlet/tests/_test_extension_cpp.cpython-314-x86_64-linux-gnu.so 63664 bytes bd1f2f7c8d35fa4088d3c5a1de7f66b95b691b4d521a1bc310078d0de2226291
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x002d70 0x0000000000003d70 0x0000000000003d70 0x000290 0x000290 R   0x1
+Highest GLIBC requirement: 2.2.5
+
+artifacts/published/markupsafe-3.0.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 23049 bytes a8e9f292fcda89b324f2f5c91d13f1424a153e40fc2756f38ee23b15835ff300
+Wheel-Version: 1.0
+Generator: setuptools (84.0.0)
+Root-Is-Purelib: false
+Tag: cp314-cp314-manylinux_2_17_x86_64
+Tag: cp314-cp314-manylinux2014_x86_64
+Tag: cp314-cp314-manylinux_2_28_x86_64
+
+markupsafe/_speedups.cpython-314-x86_64-linux-gnu.so 43936 bytes 198503479e11bfc3d5d91f2f7282648986781f845fa3642d3d4953bac6f4ee7f
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x002de0 0x0000000000003de0 0x0000000000003de0 0x000220 0x000220 R   0x1
+Highest GLIBC requirement: 2.14
+00000000000018f0 <PyInit__speedups>:
+objdump PyInit__speedups: no ENDBR64
+
+artifacts/published/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 465078 bytes 5d65b791ce4283e02b6267742ad540899155e1b32887b9cbdda47f38f5a076b5
+Wheel-Version: 1.0
+Generator: setuptools (84.2.1)
+Root-Is-Purelib: false
+Tag: cp314-cp314-manylinux_2_17_x86_64
+Tag: cp314-cp314-manylinux2014_x86_64
+Tag: cp314-cp314-manylinux_2_28_x86_64
+
+msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so 1545024 bytes 50a0661047829c742e4625429ec9ecb206889ed64bcdbf37ecbf47338aae75f9
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x02cc20 0x000000000002dc20 0x000000000002dc20 0x0003e0 0x0003e0 R   0x1
+Highest GLIBC requirement: 2.14
+000000000000a51c <PyInit__cmsgpack>:
+objdump PyInit__cmsgpack: no ENDBR64
+
+artifacts/published/numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl 15718051 bytes c48960d420e90cf305cb1fde0d4e6082cc90512cda87a9acf0b6e04e91cf4abe
+Wheel-Version: 1.0
+Generator: meson
+Root-Is-Purelib: false
+Tag: cp314-cp314-manylinux_2_27_x86_64
+Tag: cp314-cp314-manylinux_2_28_x86_64
+
+numpy/_core/_multiarray_tests.cpython-314-x86_64-linux-gnu.so 146928 bytes 9cbc1a776be88753f0246de3809bae0c2189ef479842ccfa589468d3bbd7ccec
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x01cd50 0x000000000001cd50 0x000000000001cd50 0x0002b0 0x0002b0 R   0x1
+Highest GLIBC requirement: 2.27
+
+numpy/_core/_multiarray_umath.cpython-314-x86_64-linux-gnu.so 10609009 bytes a40ba28cc14cf8a78a8e7059ed448288993f5d00f3f4cbba5e061b0e298ff53c
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libscipy_openblas64_-4b78795a.so]
+0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+0x000000000000000f (RPATH)              Library rpath: [$ORIGIN/../../numpy.libs]
+GNU_RELRO      0x96f760 0x000000000096f760 0x000000000096f760 0x0028a0 0x0028a0 R   0x1
+Highest GLIBC requirement: 2.27
+00000000002016b0 <PyInit__multiarray_umath>:
+objdump PyInit__multiarray_umath: no ENDBR64
+
+numpy/_core/_operand_flag_tests.cpython-314-x86_64-linux-gnu.so 16800 bytes d85a607996dfc3d9122e744fbaa9158c8599250c62a822ef682b7df546932918
+GNU property: absent
+
+GNU_RELRO      0x002e08 0x0000000000003e08 0x0000000000003e08 0x0001f8 0x0001f8 R   0x1
+Highest GLIBC requirement: none
+
+numpy/_core/_rational_tests.cpython-314-x86_64-linux-gnu.so 65880 bytes 1f91e9fc732ea6fed2993dcd2341c171ad2c050197ff94a093bcc156398eb327
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x00cd60 0x000000000000dd60 0x000000000000dd60 0x0002a0 0x0002a0 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/_core/_simd.cpython-314-x86_64-linux-gnu.so 1506088 bytes 960099423675044f8294150315f1c134181c7c6dfc4e6e71c27dbde8e5532fbc
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x145450 0x0000000000145450 0x0000000000145450 0x001bb0 0x001bb0 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/_core/_struct_ufunc_tests.cpython-314-x86_64-linux-gnu.so 16928 bytes d88d9d823659e514409efedd99b84015254368bf0f866618b6f8739ef2e56f9a
+GNU property: absent
+
+GNU_RELRO      0x002e00 0x0000000000003e00 0x0000000000003e00 0x000200 0x000200 R   0x1
+Highest GLIBC requirement: none
+
+numpy/_core/_umath_tests.cpython-314-x86_64-linux-gnu.so 50344 bytes 7a82aba0d604c531d616669d365c90fdaf1190e16b984608a2b37d86cd11ecfb
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x0098d0 0x00000000000098d0 0x00000000000098d0 0x000730 0x000730 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/fft/_pocketfft_umath.cpython-314-x86_64-linux-gnu.so 539312 bytes 8532d109d939ca5e9d500f7b0d051728aa3d18266dd14cf925b42ab561da7e20
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x07bae0 0x000000000007cae0 0x000000000007cae0 0x000520 0x000520 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/linalg/_umath_linalg.cpython-314-x86_64-linux-gnu.so 233137 bytes fe062c0e0b2320beadef5903d1b0d1b23f475581a211cd9f4a8824c81f080151
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libscipy_openblas64_-4b78795a.so]
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+0x000000000000000f (RPATH)              Library rpath: [$ORIGIN/../../numpy.libs]
+GNU_RELRO      0x02ed78 0x000000000002ed78 0x000000000002ed78 0x000288 0x000288 R   0x1
+Highest GLIBC requirement: 2.27
+0000000000025690 <PyInit__umath_linalg>:
+objdump PyInit__umath_linalg: no ENDBR64
+
+numpy/linalg/lapack_lite.cpython-314-x86_64-linux-gnu.so 28225 bytes b00fae1a5ebeea56af9c2b698af016b149b45adfe986e9c070f2a3306dd3c1b1
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libscipy_openblas64_-4b78795a.so]
+0x000000000000000f (RPATH)              Library rpath: [$ORIGIN/../../numpy.libs]
+GNU_RELRO      0x003dd8 0x0000000000004dd8 0x0000000000004dd8 0x000228 0x000228 R   0x1
+Highest GLIBC requirement: none
+
+numpy/random/_bounded_integers.cpython-314-x86_64-linux-gnu.so 312704 bytes 1b737b953b4f00f9557cf5618c8ef91a06a16cede31e5cbedaad64ae424ae412
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x047cd0 0x0000000000047cd0 0x0000000000047cd0 0x000330 0x000330 R   0x1
+Highest GLIBC requirement: 2.27
+
+numpy/random/_common.cpython-314-x86_64-linux-gnu.so 263192 bytes d8bf0e7803924d6b988f09794dd86b0a22c317be7f8bab96bd51e6bb3e62b198
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x03ac88 0x000000000003bc88 0x000000000003bc88 0x000378 0x000378 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/random/_generator.cpython-314-x86_64-linux-gnu.so 850240 bytes 57d701ab96290cd4b444e8be331950ef5e48d9e60590cc28a0e1ff8c274bc22c
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x0c0950 0x00000000000c1950 0x00000000000c1950 0x0006b0 0x0006b0 R   0x1
+Highest GLIBC requirement: 2.27
+
+numpy/random/_mt19937.cpython-314-x86_64-linux-gnu.so 139480 bytes 6c787605a76304d2873cd209422ed1d85be41fc3b9425418fa4536821bf83c44
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x01ccd8 0x000000000001dcd8 0x000000000001dcd8 0x000328 0x000328 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/random/_pcg64.cpython-314-x86_64-linux-gnu.so 155264 bytes 2d9c7a967ec7bbc59c6be87cf14bfdd2f72ffccbfb5194a5705a388dfb45cbeb
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x01fcc0 0x000000000001fcc0 0x000000000001fcc0 0x000340 0x000340 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/random/_philox.cpython-314-x86_64-linux-gnu.so 131504 bytes e506e0c8b48a681c71b70896440106a82590dda70910ba16ccbc0660d01bf506
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x01acc0 0x000000000001bcc0 0x000000000001bcc0 0x000340 0x000340 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/random/_sfc64.cpython-314-x86_64-linux-gnu.so 96264 bytes d5a6dab329c20913a221c62f06da3c7ef7058984080f4c075e9560b7e127de54
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x012cf0 0x0000000000013cf0 0x0000000000013cf0 0x000310 0x000310 R   0x1
+Highest GLIBC requirement: 2.2.5
+
+numpy/random/bit_generator.cpython-314-x86_64-linux-gnu.so 245288 bytes 97c09a0762d3cc65bba26c07b63bf4d710d5916c897ed9b9daf5fd7ff0034bf0
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x032bf0 0x0000000000032bf0 0x0000000000032bf0 0x000410 0x000410 R   0x1
+Highest GLIBC requirement: 2.14
+
+numpy/random/mtrand.cpython-314-x86_64-linux-gnu.so 670864 bytes aa11e67a340edd107aece4356dd84d18208858c6838d6c42672df44e481a15b0
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GNU_RELRO      0x097bb8 0x0000000000097bb8 0x0000000000097bb8 0x000448 0x000448 R   0x1
+Highest GLIBC requirement: 2.27
+
+numpy.libs/libscipy_openblas64_-4b78795a.so 23848649 bytes ad494a874a8241624183202c0313c67605d648c3b3d6807d899bd6b350347472
+GNU property: absent
+0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+0x000000000000000e (SONAME)             Library soname: [libscipy_openblas64_-4b78795a.so]
+GNU_RELRO      0x15a3aa0 0x00000000015a4aa0 0x00000000015a4aa0 0x007560 0x007560 R   0x1
+Highest GLIBC requirement: 2.27
+00000000000abc50 <scipy_cblas_dgemm64_>:
+objdump scipy_cblas_dgemm64_: no ENDBR64

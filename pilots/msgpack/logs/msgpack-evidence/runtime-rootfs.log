@@ -1,0 +1,808 @@
++ set -euo pipefail
+++ pwd -P
++ pilot=/pilot/msgpack
++ bwrap --unshare-all --share-net --die-with-parent --new-session --clearenv --uid 0 --gid 0 --cap-add CAP_SYS_CHROOT --cap-add CAP_SETPCAP --ro-bind /usr /usr --symlink usr/bin /bin --symlink usr/lib /lib --symlink usr/lib64 /lib64 --proc /proc --tmpfs /tmp --dev /dev --proc /tmp/rootfs/proc --dev /tmp/rootfs/dev --ro-bind /pilot/msgpack/tmp/manylinux2014-image.tar /image.tar --ro-bind /pilot/msgpack/artifacts /artifacts --ro-bind /pilot/msgpack/../shared/msgpack-cet /artifacts/cet --ro-bind /pilot/msgpack/logs/msgpack-evidence /checks --ro-bind /pilot/msgpack/tmp/pytest-wheels /pytest-wheels --ro-bind /pilot/msgpack/tmp/source/test /upstream-test --setenv PATH /usr/bin:/bin --setenv HOME /tmp --setenv LC_ALL C --seccomp 3 /bin/bash -exc '
+        python3 -I /checks/unpack-oci.py /image.tar /tmp/rootfs 296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851
+        mkdir -p /tmp/rootfs/tmp
+        cp -R /artifacts /pytest-wheels /upstream-test /tmp/rootfs/
+        mkdir /tmp/rootfs/checks
+        cp /checks/runtime.sh /checks/benchmark.py /checks/verify-native.py /tmp/rootfs/checks/
+        taskset -pc 3 $$
+        failed=0
+        for mode in bench cp314-suite smoke; do
+            printf "runtime START %s\n" "$mode"
+            if python3 -I /checks/chroot-run.py /tmp/rootfs /bin/bash -x /checks/runtime.sh "$mode"; then
+                printf "runtime PASS %s\n" "$mode"
+            else
+                printf "runtime FAIL %s\n" "$mode"
+                failed=1
+            fi
+        done
+        exit "$failed"
+    '
+++ python3 -I /pilot/msgpack/logs/msgpack-evidence/deny-sockets.py
++ python3 -I /checks/unpack-oci.py /image.tar /tmp/rootfs 296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851
+verified OCI manifest sha256:296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851
+verified and extracted OCI layer sha256:c9c7639830408981e15d2bde076b158ef18ddb0eeb4ab4f9b4c8bc758ea15aab
+verified and extracted OCI layer sha256:ec7e347fb2144b9340cbc23a714df25c7808ecfdef7e92a712e1d804d138160e
+verified and extracted OCI layer sha256:a6371af18e0f329c418c58a96811e67470b1f38739d7bd3cceccb3054fa42eab
+verified and extracted OCI layer sha256:b898f4e97930abe0e76dc9d0839a6f0b18c04038545ef2009044d5faa171e980
+verified and extracted OCI layer sha256:5e510ca8d04c013ab529eaf910c44b730cdcd55fffd1072b12b72b720e03b374
+verified and extracted OCI layer sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+verified and extracted OCI layer sha256:6a87ff0cd64319f260646114590eae89758bb12a549c61e51fe3df14dea559ef
+verified and extracted OCI layer sha256:aa87e14ed43ca795a1c731ff4231254d3d4e6277730efef7cee60922f5d4a0c3
+verified and extracted OCI layer sha256:e45f1f58f811c0dd3bf53ccc16cd030197703e0a44189aed6bb67d8a8673b56c
+verified and extracted OCI layer sha256:23cd09ac27d8c72b49984798329726173732cd16f5467e743a06c39998431c7c
+verified and extracted OCI layer sha256:4e6d73731aa99cddc9decc7a84ab19eaa0d28a2a3810fb3043c8daf80e70d9d6
+verified and extracted OCI layer sha256:1d33cd311cbc297493f210db905846a55d1a0c5cb3d8d49ef9114067e87d92aa
+verified and extracted OCI layer sha256:14ff8a1bae17d5e8093157fd55de49e6668d8e1062005dbeff83031b07583b9c
+verified and extracted OCI layer sha256:71fea434c94425835e88787ec00e4a417cb93a42f93057082da36f812f6755de
+verified and extracted OCI layer sha256:976bf6932cfa529c30de4d97495c3cef900d3e9728e30c55880f2c50be41ce3b
+verified and extracted OCI layer sha256:042041c92f06a4d0d9d1053ee1f1e0e1f9928c898bc358d9d8563bd6a2ee2868
+verified and extracted OCI layer sha256:201529546e37dfb96c5a78e140ed56dfb756bb3a6f837b980da9fbae26f748c8
+verified and extracted OCI layer sha256:4d5f99e63dd31a650db89d630e8298f1637c63aef0018d93afdf2aeb86bd8536
+verified and extracted OCI layer sha256:14f24066096d0b93c236e9dca282084e7aea78154c4f8051b8656990fb21bac2
+verified and extracted OCI layer sha256:8945bc53e6f37848c715c8a1c1f0ec456bdeb95f0a795f031fd3478d61090945
+verified and extracted OCI layer sha256:05c89ae7019dcd14ec3bddc0bda1b637d6eaf2aad83d1500cfb2f91848397fe6
+verified and extracted OCI layer sha256:5a4bce96b931f4c29e3b57db1c7bcc04bced201415092a0004dcdf0c6ce91e5a
+verified and extracted OCI layer sha256:661f50a79ec7bfd6d169a9c950cfc476d16ff66f7ba8082e68c8edf71f14b3ed
+verified and extracted OCI layer sha256:fa8d94973476ecd0e140d3690ee7199f8fa4a91d0578f8f1cff672ccd299529a
+verified and extracted OCI layer sha256:0b496dd955dbc86522679989bd33d4e68710dc613c0047dbb87041ba669a9e43
++ mkdir -p /tmp/rootfs/tmp
++ cp -R /artifacts /pytest-wheels /upstream-test /tmp/rootfs/
++ mkdir /tmp/rootfs/checks
++ cp /checks/runtime.sh /checks/benchmark.py /checks/verify-native.py /tmp/rootfs/checks/
++ taskset -pc 3 2
+pid 2's current affinity list: 0-31
+pid 2's new affinity list: 3
++ failed=0
++ for mode in bench cp314-suite smoke
++ printf 'runtime START %s\n' bench
+runtime START bench
++ python3 -I /checks/chroot-run.py /tmp/rootfs /bin/bash -x /checks/runtime.sh bench
++ set -euo pipefail
++ mode=bench
++ getconf GNU_LIBC_VERSION
+glibc 2.17
+++ getconf GNU_LIBC_VERSION
++ test 'glibc 2.17' = 'glibc 2.17'
++ rpm -q glibc
+glibc-2.17-326.el7_9.3.x86_64
++ cat /etc/os-release
+NAME="CentOS Linux"
+VERSION="7 (Core)"
+ID="centos"
+ID_LIKE="rhel fedora"
+VERSION_ID="7"
+PRETTY_NAME="CentOS Linux 7 (Core)"
+ANSI_COLOR="0;31"
+CPE_NAME="cpe:/o:centos:centos:7"
+HOME_URL="https://www.centos.org/"
+BUG_REPORT_URL="https://bugs.centos.org/"
+
+CENTOS_MANTISBT_PROJECT="CentOS-7"
+CENTOS_MANTISBT_PROJECT_VERSION="7"
+REDHAT_SUPPORT_PRODUCT="centos"
+REDHAT_SUPPORT_PRODUCT_VERSION="7"
+
++ cd /tmp
++ '[' bench = smoke ']'
++ '[' bench = published ']'
++ '[' bench = cp314-suite ']'
++ python=/opt/python/cp314-cp314/bin/python
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:30:35) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m pip --version
+pip 26.2.2 from /opt/python/cp314-cp314/lib/python3.14/site-packages/pip (python 3.14)
++ /opt/python/cp314-cp314/bin/python -m pip install --no-index --no-deps --target /tmp/a /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
++ /opt/python/cp314-cp314/bin/python -m pip install --no-index --no-deps --target /tmp/b /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
++ env -u MSGPACK_PUREPYTHON /opt/python/cp314-cp314/bin/python -IB /checks/benchmark.py
+affinity [3] load 1284.88 1091.60 709.39 6/14796 22
+clock namespace(implementation='clock_gettime(CLOCK_MONOTONIC)', monotonic=True, adjustable=False, resolution=1e-09) rounds_per_pack_run 3000
+metric,pair,order,variant,value,roundtrip_bytes
+import_ms,1,1,stock,4.488398,
+import_cpu_ms,1,1,stock,4.461260,
+subprocess_ms,1,1,stock,16.147309,
+import_ms,1,2,combined,2.340116,
+import_cpu_ms,1,2,combined,2.337896,
+subprocess_ms,1,2,combined,11.149123,
+import_ms,2,1,combined,2.169542,
+import_cpu_ms,2,1,combined,2.160574,
+subprocess_ms,2,1,combined,11.314888,
+import_ms,2,2,stock,2.141469,
+import_cpu_ms,2,2,stock,2.139183,
+subprocess_ms,2,2,stock,10.568700,
+import_ms,3,1,combined,2.526620,
+import_cpu_ms,3,1,combined,2.524518,
+subprocess_ms,3,1,combined,11.540056,
+import_ms,3,2,stock,2.150776,
+import_cpu_ms,3,2,stock,2.138473,
+subprocess_ms,3,2,stock,10.532261,
+import_ms,4,1,combined,2.329896,
+import_cpu_ms,4,1,combined,2.314432,
+subprocess_ms,4,1,combined,11.064291,
+import_ms,4,2,stock,2.781505,
+import_cpu_ms,4,2,stock,2.769850,
+subprocess_ms,4,2,stock,12.390542,
+import_ms,5,1,stock,3.075734,
+import_cpu_ms,5,1,stock,3.068290,
+subprocess_ms,5,1,stock,15.117072,
+import_ms,5,2,combined,3.406953,
+import_cpu_ms,5,2,combined,3.403691,
+subprocess_ms,5,2,combined,16.459753,
+import_ms,6,1,combined,2.740376,
+import_cpu_ms,6,1,combined,2.737799,
+subprocess_ms,6,1,combined,12.822642,
+import_ms,6,2,stock,2.652129,
+import_cpu_ms,6,2,stock,2.649693,
+subprocess_ms,6,2,stock,11.818895,
+import_ms,7,1,stock,2.179711,
+import_cpu_ms,7,1,stock,2.177475,
+subprocess_ms,7,1,stock,10.477476,
+import_ms,7,2,combined,2.806653,
+import_cpu_ms,7,2,combined,2.787213,
+subprocess_ms,7,2,combined,11.390472,
+import_ms,8,1,stock,2.361306,
+import_cpu_ms,8,1,stock,2.358886,
+subprocess_ms,8,1,stock,11.549293,
+import_ms,8,2,combined,2.276045,
+import_cpu_ms,8,2,combined,2.273636,
+subprocess_ms,8,2,combined,12.025588,
+import_ms,9,1,combined,3.988098,
+import_cpu_ms,9,1,combined,3.984234,
+subprocess_ms,9,1,combined,16.398937,
+import_ms,9,2,stock,2.162950,
+import_cpu_ms,9,2,stock,2.160654,
+subprocess_ms,9,2,stock,13.167278,
+import_ms,10,1,combined,2.365044,
+import_cpu_ms,10,1,combined,2.362724,
+subprocess_ms,10,1,combined,11.858180,
+import_ms,10,2,stock,2.664312,
+import_cpu_ms,10,2,stock,2.661967,
+subprocess_ms,10,2,stock,11.687967,
+import_ms,11,1,combined,2.537771,
+import_cpu_ms,11,1,combined,2.535538,
+subprocess_ms,11,1,combined,12.007003,
+import_ms,11,2,stock,2.180083,
+import_cpu_ms,11,2,stock,2.177786,
+subprocess_ms,11,2,stock,11.228203,
+import_ms,12,1,stock,2.156598,
+import_cpu_ms,12,1,stock,2.154342,
+subprocess_ms,12,1,stock,10.711281,
+import_ms,12,2,combined,2.141098,
+import_cpu_ms,12,2,combined,2.138762,
+subprocess_ms,12,2,combined,10.601643,
+import_ms,13,1,stock,2.141348,
+import_cpu_ms,13,1,stock,2.139113,
+subprocess_ms,13,1,stock,10.681484,
+import_ms,13,2,combined,2.272498,
+import_cpu_ms,13,2,combined,2.253669,
+subprocess_ms,13,2,combined,15.414317,
+import_ms,14,1,stock,2.312514,
+import_cpu_ms,14,1,stock,2.303602,
+subprocess_ms,14,1,stock,11.366947,
+import_ms,14,2,combined,2.388498,
+import_cpu_ms,14,2,combined,2.386118,
+subprocess_ms,14,2,combined,11.283098,
+import_ms,15,1,stock,2.576626,
+import_cpu_ms,15,1,stock,2.574422,
+subprocess_ms,15,1,stock,12.256217,
+import_ms,15,2,combined,2.175343,
+import_cpu_ms,15,2,combined,2.173247,
+subprocess_ms,15,2,combined,11.994439,
+import_ms,16,1,combined,2.105249,
+import_cpu_ms,16,1,combined,2.102965,
+subprocess_ms,16,1,combined,10.364062,
+import_ms,16,2,stock,2.412474,
+import_cpu_ms,16,2,stock,2.399813,
+subprocess_ms,16,2,stock,10.783448,
+import_ms,17,1,stock,2.372808,
+import_cpu_ms,17,1,stock,2.370538,
+subprocess_ms,17,1,stock,11.671876,
+import_ms,17,2,combined,4.409347,
+import_cpu_ms,17,2,combined,4.331808,
+subprocess_ms,17,2,combined,17.216470,
+import_ms,18,1,combined,2.710099,
+import_cpu_ms,18,1,combined,2.707763,
+subprocess_ms,18,1,combined,11.405219,
+import_ms,18,2,stock,2.735217,
+import_cpu_ms,18,2,stock,2.732870,
+subprocess_ms,18,2,stock,12.685001,
+import_ms,19,1,combined,2.301282,
+import_cpu_ms,19,1,combined,2.299054,
+subprocess_ms,19,1,combined,12.284250,
+import_ms,19,2,stock,2.453141,
+import_cpu_ms,19,2,stock,2.450839,
+subprocess_ms,19,2,stock,12.217512,
+import_ms,20,1,combined,3.021721,
+import_cpu_ms,20,1,combined,3.012245,
+subprocess_ms,20,1,combined,13.328754,
+import_ms,20,2,stock,2.335497,
+import_cpu_ms,20,2,stock,2.333229,
+subprocess_ms,20,2,stock,11.774732,
+import_ms,21,1,stock,2.643332,
+import_cpu_ms,21,1,stock,2.640776,
+subprocess_ms,21,1,stock,11.838232,
+import_ms,21,2,combined,3.356257,
+import_cpu_ms,21,2,combined,3.352855,
+subprocess_ms,21,2,combined,16.576405,
+import_ms,22,1,combined,2.332111,
+import_cpu_ms,22,1,combined,2.321486,
+subprocess_ms,22,1,combined,11.737410,
+import_ms,22,2,stock,2.259243,
+import_cpu_ms,22,2,stock,2.256905,
+subprocess_ms,22,2,stock,10.770363,
+import_ms,23,1,combined,2.140648,
+import_cpu_ms,23,1,combined,2.138362,
+subprocess_ms,23,1,combined,10.624366,
+import_ms,23,2,stock,2.133483,
+import_cpu_ms,23,2,stock,2.131288,
+subprocess_ms,23,2,stock,10.631971,
+import_ms,24,1,stock,2.158060,
+import_cpu_ms,24,1,stock,2.143320,
+subprocess_ms,24,1,stock,10.423384,
+import_ms,24,2,combined,2.928544,
+import_cpu_ms,24,2,combined,2.926283,
+subprocess_ms,24,2,combined,13.196823,
+import_ms,25,1,stock,2.514418,
+import_cpu_ms,25,1,stock,2.504199,
+subprocess_ms,25,1,stock,11.370393,
+import_ms,25,2,combined,4.003788,
+import_cpu_ms,25,2,combined,4.000374,
+subprocess_ms,25,2,combined,16.405760,
+import_ms,26,1,stock,2.299208,
+import_cpu_ms,26,1,stock,2.284806,
+subprocess_ms,26,1,stock,13.243342,
+import_ms,26,2,combined,2.163311,
+import_cpu_ms,26,2,combined,2.161034,
+subprocess_ms,26,2,combined,10.687336,
+import_ms,27,1,combined,2.171976,
+import_cpu_ms,27,1,combined,2.169730,
+subprocess_ms,27,1,combined,10.517182,
+import_ms,27,2,stock,2.651207,
+import_cpu_ms,27,2,stock,2.629295,
+subprocess_ms,27,2,stock,11.028764,
+import_ms,28,1,combined,2.204048,
+import_cpu_ms,28,1,combined,2.201781,
+subprocess_ms,28,1,combined,10.554132,
+import_ms,28,2,stock,2.122102,
+import_cpu_ms,28,2,stock,2.107444,
+subprocess_ms,28,2,stock,10.358540,
+import_ms,29,1,stock,2.324406,
+import_cpu_ms,29,1,stock,2.308231,
+subprocess_ms,29,1,stock,10.976665,
+import_ms,29,2,combined,2.141799,
+import_cpu_ms,29,2,combined,2.127812,
+subprocess_ms,29,2,combined,10.374160,
+import_ms,30,1,stock,3.673319,
+import_cpu_ms,30,1,stock,3.639915,
+subprocess_ms,30,1,stock,16.524937,
+import_ms,30,2,combined,2.129596,
+import_cpu_ms,30,2,combined,2.127391,
+subprocess_ms,30,2,combined,11.005861,
+pack_us,1,1,combined,36.234645,3119
+pack_cpu_us,1,1,combined,36.219325,3119
+pack_us,1,2,stock,27.412660,3119
+pack_cpu_us,1,2,stock,27.406120,3119
+pack_us,2,1,combined,28.891429,3119
+pack_cpu_us,2,1,combined,28.872354,3119
+pack_us,2,2,stock,30.301445,3119
+pack_cpu_us,2,2,stock,30.262996,3119
+pack_us,3,1,stock,27.565136,3119
+pack_cpu_us,3,1,stock,27.555070,3119
+pack_us,3,2,combined,30.447509,3119
+pack_cpu_us,3,2,combined,30.445022,3119
+pack_us,4,1,stock,36.050601,3119
+pack_cpu_us,4,1,stock,35.883306,3119
+pack_us,4,2,combined,31.088263,3119
+pack_cpu_us,4,2,combined,31.086358,3119
+pack_us,5,1,combined,28.996696,3119
+pack_cpu_us,5,1,combined,28.991391,3119
+pack_us,5,2,stock,28.298322,3119
+pack_cpu_us,5,2,stock,28.290961,3119
+pack_us,6,1,stock,32.048862,3119
+pack_cpu_us,6,1,stock,32.033001,3119
+pack_us,6,2,combined,31.840740,3119
+pack_cpu_us,6,2,combined,31.831843,3119
+pack_us,7,1,stock,28.791386,3119
+pack_cpu_us,7,1,stock,28.779269,3119
+pack_us,7,2,combined,29.960497,3119
+pack_cpu_us,7,2,combined,29.951604,3119
+pack_us,8,1,combined,29.576404,3119
+pack_cpu_us,8,1,combined,29.562439,3119
+pack_us,8,2,stock,29.625410,3119
+pack_cpu_us,8,2,stock,29.613548,3119
+pack_us,9,1,combined,28.419840,3119
+pack_cpu_us,9,1,combined,28.408525,3119
+pack_us,9,2,stock,27.613040,3119
+pack_cpu_us,9,2,stock,27.600726,3119
+pack_us,10,1,stock,28.816824,3119
+pack_cpu_us,10,1,stock,28.806887,3119
+pack_us,10,2,combined,28.141157,3119
+pack_cpu_us,10,2,combined,28.134243,3119
+pack_us,11,1,combined,30.471612,3119
+pack_cpu_us,11,1,combined,30.463673,3119
+pack_us,11,2,stock,27.936228,3119
+pack_cpu_us,11,2,stock,27.930122,3119
+pack_us,12,1,combined,30.768519,3119
+pack_cpu_us,12,1,combined,30.763948,3119
+pack_us,12,2,stock,27.622505,3119
+pack_cpu_us,12,2,stock,27.605438,3119
+pack_us,13,1,combined,28.524913,3119
+pack_cpu_us,13,1,combined,28.506816,3119
+pack_us,13,2,stock,31.010222,3119
+pack_cpu_us,13,2,stock,31.006087,3119
+pack_us,14,1,combined,28.261947,3119
+pack_cpu_us,14,1,combined,28.256857,3119
+pack_us,14,2,stock,28.523634,3119
+pack_cpu_us,14,2,stock,28.515369,3119
+pack_us,15,1,stock,27.858584,3119
+pack_cpu_us,15,1,stock,27.856881,3119
+pack_us,15,2,combined,28.599448,3119
+pack_cpu_us,15,2,combined,28.595042,3119
+pack_us,16,1,combined,29.244313,3119
+pack_cpu_us,16,1,combined,29.240894,3119
+pack_us,16,2,stock,30.393670,3119
+pack_cpu_us,16,2,stock,30.374299,3119
+pack_us,17,1,stock,30.050124,3119
+pack_cpu_us,17,1,stock,30.027981,3119
+pack_us,17,2,combined,28.658260,3119
+pack_cpu_us,17,2,combined,28.638023,3119
+pack_us,18,1,stock,32.088981,3119
+pack_cpu_us,18,1,stock,32.080618,3119
+pack_us,18,2,combined,30.858420,3119
+pack_cpu_us,18,2,combined,30.854222,3119
+pack_us,19,1,combined,30.810846,3119
+pack_cpu_us,19,1,combined,30.798133,3119
+pack_us,19,2,stock,28.208749,3119
+pack_cpu_us,19,2,stock,28.198801,3119
+pack_us,20,1,stock,28.837711,3119
+pack_cpu_us,20,1,stock,28.830321,3119
+pack_us,20,2,combined,28.859866,3119
+pack_cpu_us,20,2,combined,28.848649,3119
+pack_us,21,1,stock,28.623654,3119
+pack_cpu_us,21,1,stock,28.619448,3119
+pack_us,21,2,combined,28.657502,3119
+pack_cpu_us,21,2,combined,28.640445,3119
+pack_us,22,1,combined,28.608602,3119
+pack_cpu_us,22,1,combined,28.592615,3119
+pack_us,22,2,stock,29.658604,3119
+pack_cpu_us,22,2,stock,29.655190,3119
+pack_us,23,1,combined,29.654770,3119
+pack_cpu_us,23,1,combined,29.646770,3119
+pack_us,23,2,stock,30.302818,3119
+pack_cpu_us,23,2,stock,30.279453,3119
+pack_us,24,1,stock,27.839147,3119
+pack_cpu_us,24,1,stock,27.826627,3119
+pack_us,24,2,combined,32.754359,3119
+pack_cpu_us,24,2,combined,32.747315,3119
+pack_us,25,1,combined,31.012089,3119
+pack_cpu_us,25,1,combined,31.010328,3119
+pack_us,25,2,stock,30.017415,3119
+pack_cpu_us,25,2,stock,30.010371,3119
+pack_us,26,1,stock,30.023247,3119
+pack_cpu_us,26,1,stock,30.015614,3119
+pack_us,26,2,combined,31.611304,3119
+pack_cpu_us,26,2,combined,31.540341,3119
+pack_us,27,1,stock,28.764862,3119
+pack_cpu_us,27,1,stock,28.752983,3119
+pack_us,27,2,combined,31.854072,3119
+pack_cpu_us,27,2,combined,31.846751,3119
+pack_us,28,1,combined,28.919803,3119
+pack_cpu_us,28,1,combined,28.915475,3119
+pack_us,28,2,stock,28.669404,3119
+pack_cpu_us,28,2,stock,28.652651,3119
+pack_us,29,1,stock,27.946775,3119
+pack_cpu_us,29,1,stock,27.940592,3119
+pack_us,29,2,combined,34.078595,3119
+pack_cpu_us,29,2,combined,34.073165,3119
+pack_us,30,1,stock,28.034568,3119
+pack_cpu_us,30,1,stock,28.032972,3119
+pack_us,30,2,combined,31.766983,3119
+pack_cpu_us,30,2,combined,31.745467,3119
+import_ms stock {'median': 2.348, 'q1': 2.167, 'q3': 2.649, 'min': 2.122, 'max': 4.488}
+import_ms combined {'median': 2.336, 'q1': 2.173, 'q3': 2.79, 'min': 2.105, 'max': 4.409}
+import_ms median ratio change % -0.523 paired % {'median': 2.268, 'q1': -7.44, 'q3': 17.208, 'min': -47.863, 'max': 85.828}
+import_cpu_ms stock {'median': 2.346, 'q1': 2.165, 'q3': 2.638, 'min': 2.107, 'max': 4.461}
+import_cpu_ms combined {'median': 2.33, 'q1': 2.171, 'q3': 2.775, 'min': 2.103, 'max': 4.332}
+import_cpu_ms median ratio change % -0.698 paired % {'median': 1.931, 'q1': -7.411, 'q3': 17.646, 'min': -47.596, 'max': 84.399}
+subprocess_ms stock {'median': 11.46, 'q1': 10.726, 'q3': 12.247, 'min': 10.359, 'max': 16.525}
+subprocess_ms combined {'median': 11.639, 'q1': 11.02, 'q3': 13.103, 'min': 10.364, 'max': 17.216}
+subprocess_ms median ratio change % 1.561 paired % {'median': 3.006, 'q1': -3.451, 'q3': 9.421, 'min': -33.398, 'max': 47.504}
+pack_us combined {'median': 29.808, 'q1': 28.709, 'q3': 31.069, 'min': 28.141, 'max': 36.235}
+pack_us stock {'median': 28.778, 'q1': 27.969, 'q3': 30.043, 'min': 27.413, 'max': 36.051}
+pack_us median ratio change % 3.577 paired % {'median': 1.671, 'q1': -2.293, 'q3': 9.187, 'min': -13.765, 'max': 32.182}
+pack_cpu_us combined {'median': 29.799, 'q1': 28.692, 'q3': 31.067, 'min': 28.134, 'max': 36.219}
+pack_cpu_us stock {'median': 28.766, 'q1': 27.964, 'q3': 30.025, 'min': 27.406, 'max': 35.883}
+pack_cpu_us median ratio change % 3.591 paired % {'median': 1.697, 'q1': -2.274, 'q3': 9.181, 'min': -13.368, 'max': 32.158}
+load_after 1290.83 1099.24 715.97 5/14546 146
++ printf 'runtime PASS %s\n' bench
+runtime PASS bench
++ for mode in bench cp314-suite smoke
++ printf 'runtime START %s\n' cp314-suite
+runtime START cp314-suite
++ python3 -I /checks/chroot-run.py /tmp/rootfs /bin/bash -x /checks/runtime.sh cp314-suite
++ set -euo pipefail
++ mode=cp314-suite
++ getconf GNU_LIBC_VERSION
+glibc 2.17
+++ getconf GNU_LIBC_VERSION
++ test 'glibc 2.17' = 'glibc 2.17'
++ rpm -q glibc
+glibc-2.17-326.el7_9.3.x86_64
++ cat /etc/os-release
+NAME="CentOS Linux"
+VERSION="7 (Core)"
+ID="centos"
+ID_LIKE="rhel fedora"
+VERSION_ID="7"
+PRETTY_NAME="CentOS Linux 7 (Core)"
+ANSI_COLOR="0;31"
+CPE_NAME="cpe:/o:centos:centos:7"
+HOME_URL="https://www.centos.org/"
+BUG_REPORT_URL="https://bugs.centos.org/"
+
+CENTOS_MANTISBT_PROJECT="CentOS-7"
+CENTOS_MANTISBT_PROJECT_VERSION="7"
+REDHAT_SUPPORT_PRODUCT="centos"
+REDHAT_SUPPORT_PRODUCT_VERSION="7"
+
++ cd /tmp
++ '[' cp314-suite = smoke ']'
++ '[' cp314-suite = published ']'
++ '[' cp314-suite = cp314-suite ']'
++ for wheel in '/artifacts/*/*.whl'
++ '[' cp314-suite = published ']'
++ '[' cp314-suite = smoke ']'
++ '[' cp314-suite = cp314-suite ']'
++ [[ /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl != /artifacts/stock/*-cp314-cp314-*.whl ]]
++ [[ /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl != /artifacts/combined/*-cp314-cp314-*.whl ]]
++ continue
++ for wheel in '/artifacts/*/*.whl'
++ '[' cp314-suite = published ']'
++ '[' cp314-suite = smoke ']'
++ '[' cp314-suite = cp314-suite ']'
++ [[ /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl != /artifacts/stock/*-cp314-cp314-*.whl ]]
++ [[ /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl != /artifacts/combined/*-cp314-cp314-*.whl ]]
+++ basename /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314
++ python=/opt/python/cp314-cp314/bin/python
++ printf 'WHEEL %s\n' /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:30:35) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+cdb870294271a89aefbdf7aa2a10ccb57a85830d5e259a1eae980c97b055fc36  /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14/site-packages/msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so sha256=93ab54cd153e2dcfb7612ebf039c6a7c8a32ecfe0bb65de3c78ff473146eb029 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' cp314-suite = published ']'
++ '[' cp314-suite = cp314-suite ']'
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --find-links=/pytest-wheels pytest
+Looking in links: /pytest-wheels
+Processing /pytest-wheels/pytest-9.2.0-py3-none-any.whl
+Processing /pytest-wheels/iniconfig-2.3.1-py3-none-any.whl (from pytest)
+Processing /pytest-wheels/packaging-26.4-py3-none-any.whl (from pytest)
+Processing /pytest-wheels/pluggy-1.7.0-py3-none-any.whl (from pytest)
+Processing /pytest-wheels/pygments-2.21.0-py3-none-any.whl (from pytest)
+Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+
+Successfully installed iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0
++ /tmp/wheel-env/bin/python -IB -m pytest -rs -p no:cacheprovider /upstream-test
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: /upstream-test
+collected 180 items
+
+../upstream-test/test_buffer.py ....                                     [  2%]
+../upstream-test/test_case.py .............                              [  9%]
+../upstream-test/test_except.py .........                                [ 14%]
+../upstream-test/test_extension.py .................                     [ 23%]
+../upstream-test/test_format.py ..........                               [ 29%]
+../upstream-test/test_limits.py .................................        [ 47%]
+../upstream-test/test_memoryview.py ...............                      [ 56%]
+../upstream-test/test_newspec.py .....                                   [ 58%]
+../upstream-test/test_obj.py .........                                   [ 63%]
+../upstream-test/test_pack.py .............s...                          [ 73%]
+../upstream-test/test_read_size.py .......                               [ 77%]
+../upstream-test/test_seq.py .                                           [ 77%]
+../upstream-test/test_sequnpack.py ..........                            [ 83%]
+../upstream-test/test_stricttype.py ...                                  [ 85%]
+../upstream-test/test_subtype.py .                                       [ 85%]
+../upstream-test/test_timestamp.py .............                         [ 92%]
+../upstream-test/test_unpack.py .............                            [100%]
+
+=============================== warnings summary ===============================
+../upstream-test/test_except.py:106
+  /upstream-test/test_except.py:106: PytestUnknownMarkWarning: Unknown pytest.mark.thread_unsafe - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @mark.thread_unsafe(reason="tracemalloc changes process-wide state and measures all threads")
+
+../upstream-test/test_limits.py:156
+  /upstream-test/test_limits.py:156: PytestUnknownMarkWarning: Unknown pytest.mark.thread_unsafe - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.thread_unsafe(reason="tracemalloc changes process-wide state and measures all threads")
+
+../upstream-test/test_limits.py:252
+  /upstream-test/test_limits.py:252: PytestUnknownMarkWarning: Unknown pytest.mark.thread_unsafe - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.thread_unsafe
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [1] ../upstream-test/test_pack.py:166: frozendict requires Python 3.15+
+================== 179 passed, 1 skipped, 3 warnings in 0.75s ==================
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' cp314-suite = published ']'
++ '[' cp314-suite = smoke ']'
++ '[' cp314-suite = cp314-suite ']'
++ [[ /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl != /artifacts/stock/*-cp314-cp314-*.whl ]]
++ [[ /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl != /artifacts/combined/*-cp314-cp314-*.whl ]]
++ continue
++ for wheel in '/artifacts/*/*.whl'
++ '[' cp314-suite = published ']'
++ '[' cp314-suite = smoke ']'
++ '[' cp314-suite = cp314-suite ']'
++ [[ /artifacts/published/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl != /artifacts/stock/*-cp314-cp314-*.whl ]]
++ [[ /artifacts/published/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl != /artifacts/combined/*-cp314-cp314-*.whl ]]
++ continue
++ for wheel in '/artifacts/*/*.whl'
++ '[' cp314-suite = published ']'
++ '[' cp314-suite = smoke ']'
++ '[' cp314-suite = cp314-suite ']'
++ [[ /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl != /artifacts/stock/*-cp314-cp314-*.whl ]]
++ [[ /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl != /artifacts/combined/*-cp314-cp314-*.whl ]]
++ continue
++ for wheel in '/artifacts/*/*.whl'
++ '[' cp314-suite = published ']'
++ '[' cp314-suite = smoke ']'
++ '[' cp314-suite = cp314-suite ']'
++ [[ /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl != /artifacts/stock/*-cp314-cp314-*.whl ]]
+++ basename /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314
++ python=/opt/python/cp314-cp314/bin/python
++ printf 'WHEEL %s\n' /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:30:35) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+aa73f084797b4518fa5f610600bbfe1ca5f88024fd6f8c88302e114230ea52c6  /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14/site-packages/msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so sha256=0d9e51b044fa016ec77f0d92da03f944020e74fe652a52d64a45aabd57e1139a roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' cp314-suite = published ']'
++ '[' cp314-suite = cp314-suite ']'
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --find-links=/pytest-wheels pytest
+Looking in links: /pytest-wheels
+Processing /pytest-wheels/pytest-9.2.0-py3-none-any.whl
+Processing /pytest-wheels/iniconfig-2.3.1-py3-none-any.whl (from pytest)
+Processing /pytest-wheels/packaging-26.4-py3-none-any.whl (from pytest)
+Processing /pytest-wheels/pluggy-1.7.0-py3-none-any.whl (from pytest)
+Processing /pytest-wheels/pygments-2.21.0-py3-none-any.whl (from pytest)
+Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+
+Successfully installed iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0
++ /tmp/wheel-env/bin/python -IB -m pytest -rs -p no:cacheprovider /upstream-test
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: /upstream-test
+collected 180 items
+
+../upstream-test/test_buffer.py ....                                     [  2%]
+../upstream-test/test_case.py .............                              [  9%]
+../upstream-test/test_except.py .........                                [ 14%]
+../upstream-test/test_extension.py .................                     [ 23%]
+../upstream-test/test_format.py ..........                               [ 29%]
+../upstream-test/test_limits.py .................................        [ 47%]
+../upstream-test/test_memoryview.py ...............                      [ 56%]
+../upstream-test/test_newspec.py .....                                   [ 58%]
+../upstream-test/test_obj.py .........                                   [ 63%]
+../upstream-test/test_pack.py .............s...                          [ 73%]
+../upstream-test/test_read_size.py .......                               [ 77%]
+../upstream-test/test_seq.py .                                           [ 77%]
+../upstream-test/test_sequnpack.py ..........                            [ 83%]
+../upstream-test/test_stricttype.py ...                                  [ 85%]
+../upstream-test/test_subtype.py .                                       [ 85%]
+../upstream-test/test_timestamp.py .............                         [ 92%]
+../upstream-test/test_unpack.py .............                            [100%]
+
+=============================== warnings summary ===============================
+../upstream-test/test_except.py:106
+  /upstream-test/test_except.py:106: PytestUnknownMarkWarning: Unknown pytest.mark.thread_unsafe - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @mark.thread_unsafe(reason="tracemalloc changes process-wide state and measures all threads")
+
+../upstream-test/test_limits.py:156
+  /upstream-test/test_limits.py:156: PytestUnknownMarkWarning: Unknown pytest.mark.thread_unsafe - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.thread_unsafe(reason="tracemalloc changes process-wide state and measures all threads")
+
+../upstream-test/test_limits.py:252
+  /upstream-test/test_limits.py:252: PytestUnknownMarkWarning: Unknown pytest.mark.thread_unsafe - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.thread_unsafe
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [1] ../upstream-test/test_pack.py:166: frozendict requires Python 3.15+
+================== 179 passed, 1 skipped, 3 warnings in 0.62s ==================
++ rm -rf /tmp/wheel-env
++ printf 'runtime PASS %s\n' cp314-suite
+runtime PASS cp314-suite
++ for mode in bench cp314-suite smoke
++ printf 'runtime START %s\n' smoke
+runtime START smoke
++ python3 -I /checks/chroot-run.py /tmp/rootfs /bin/bash -x /checks/runtime.sh smoke
++ set -euo pipefail
++ mode=smoke
++ getconf GNU_LIBC_VERSION
+glibc 2.17
+++ getconf GNU_LIBC_VERSION
++ test 'glibc 2.17' = 'glibc 2.17'
++ rpm -q glibc
+glibc-2.17-326.el7_9.3.x86_64
++ cat /etc/os-release
+NAME="CentOS Linux"
+VERSION="7 (Core)"
+ID="centos"
+ID_LIKE="rhel fedora"
+VERSION_ID="7"
+PRETTY_NAME="CentOS Linux 7 (Core)"
+ANSI_COLOR="0;31"
+CPE_NAME="cpe:/o:centos:centos:7"
+HOME_URL="https://www.centos.org/"
+BUG_REPORT_URL="https://bugs.centos.org/"
+
+CENTOS_MANTISBT_PROJECT="CentOS-7"
+CENTOS_MANTISBT_PROJECT_VERSION="7"
+REDHAT_SUPPORT_PRODUCT="centos"
+REDHAT_SUPPORT_PRODUCT_VERSION="7"
+
++ cd /tmp
++ '[' smoke = smoke ']'
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314
++ python=/opt/python/cp314-cp314/bin/python
++ printf 'WHEEL %s\n' /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:30:35) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+54aa56d1d1d8114b0d61b85466013861c53c847fcd401500cfe542fd030dccda  /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14/site-packages/msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so sha256=674c0ddab6b98ae46dcfd5f92b69d50842b7c6929271b2d2b6b5f3b79c7cd68e roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314
++ python=/opt/python/cp314-cp314/bin/python
++ printf 'WHEEL %s\n' /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:30:35) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+cdb870294271a89aefbdf7aa2a10ccb57a85830d5e259a1eae980c97b055fc36  /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14/site-packages/msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so sha256=93ab54cd153e2dcfb7612ebf039c6a7c8a32ecfe0bb65de3c78ff473146eb029 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314
++ python=/opt/python/cp314-cp314/bin/python
++ printf 'WHEEL %s\n' /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:30:35) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+954205aeace9a9a00d6eef7c6b18fa15c5428b5f3302ca23f593eb760c5cb34c  /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14/site-packages/msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so sha256=33e467538b0365a671566f937b602fce9af320de365794cf6c65e7946783381b roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/published/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ continue
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314
++ python=/opt/python/cp314-cp314/bin/python
++ printf 'WHEEL %s\n' /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:30:35) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+939320066fafdf9e8ab9a49db7eecfc3c83c3972d0ef4726039c65b947f1c468  /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14/site-packages/msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so sha256=10150021090143c799f76b66e642c7deb65896439de890b74c5a9a7cc4d9c501 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314
++ python=/opt/python/cp314-cp314/bin/python
++ printf 'WHEEL %s\n' /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:30:35) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+aa73f084797b4518fa5f610600bbfe1ca5f88024fd6f8c88302e114230ea52c6  /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14/site-packages/msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so sha256=0d9e51b044fa016ec77f0d92da03f944020e74fe652a52d64a45aabd57e1139a roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ printf 'runtime PASS %s\n' smoke
+runtime PASS smoke
++ exit 0

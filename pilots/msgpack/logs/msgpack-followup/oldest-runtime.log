@@ -1,0 +1,119 @@
++ set -euo pipefail
+++ pwd -P
++ pilot=/pilot/msgpack
++ bwrap --unshare-all --share-net --die-with-parent --new-session --clearenv --uid 0 --gid 0 --cap-add CAP_SYS_CHROOT --cap-add CAP_SETPCAP --ro-bind /usr /usr --symlink usr/bin /bin --symlink usr/lib /lib --symlink usr/lib64 /lib64 --proc /proc --tmpfs /tmp --dev /dev --proc /tmp/rootfs/proc --dev /tmp/rootfs/dev --ro-bind /pilot/msgpack/tmp/manylinux2014-image.tar /image.tar --ro-bind /pilot/msgpack/artifacts/cet-only /cet-only --ro-bind /pilot/msgpack/artifacts/now-cet /now-cet --ro-bind /pilot/msgpack/logs/msgpack-evidence /checks --setenv PATH /usr/bin:/bin --setenv HOME /tmp --setenv LC_ALL C --seccomp 3 /bin/bash -exc '
+        python3 -I /checks/unpack-oci.py /image.tar /tmp/rootfs 296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851
+        mkdir -p /tmp/rootfs/{tmp,artifacts,checks}
+        cp -R /cet-only /now-cet /tmp/rootfs/artifacts/
+        cp /checks/runtime.sh /checks/verify-native.py /tmp/rootfs/checks/
+        exec python3 -I /checks/chroot-run.py /tmp/rootfs /bin/bash -x /checks/runtime.sh smoke
+    '
+++ python3 -I /pilot/msgpack/logs/msgpack-evidence/deny-sockets.py
++ python3 -I /checks/unpack-oci.py /image.tar /tmp/rootfs 296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851
+verified OCI manifest sha256:296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851
+verified and extracted OCI layer sha256:c9c7639830408981e15d2bde076b158ef18ddb0eeb4ab4f9b4c8bc758ea15aab
+verified and extracted OCI layer sha256:ec7e347fb2144b9340cbc23a714df25c7808ecfdef7e92a712e1d804d138160e
+verified and extracted OCI layer sha256:a6371af18e0f329c418c58a96811e67470b1f38739d7bd3cceccb3054fa42eab
+verified and extracted OCI layer sha256:b898f4e97930abe0e76dc9d0839a6f0b18c04038545ef2009044d5faa171e980
+verified and extracted OCI layer sha256:5e510ca8d04c013ab529eaf910c44b730cdcd55fffd1072b12b72b720e03b374
+verified and extracted OCI layer sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+verified and extracted OCI layer sha256:6a87ff0cd64319f260646114590eae89758bb12a549c61e51fe3df14dea559ef
+verified and extracted OCI layer sha256:aa87e14ed43ca795a1c731ff4231254d3d4e6277730efef7cee60922f5d4a0c3
+verified and extracted OCI layer sha256:e45f1f58f811c0dd3bf53ccc16cd030197703e0a44189aed6bb67d8a8673b56c
+verified and extracted OCI layer sha256:23cd09ac27d8c72b49984798329726173732cd16f5467e743a06c39998431c7c
+verified and extracted OCI layer sha256:4e6d73731aa99cddc9decc7a84ab19eaa0d28a2a3810fb3043c8daf80e70d9d6
+verified and extracted OCI layer sha256:1d33cd311cbc297493f210db905846a55d1a0c5cb3d8d49ef9114067e87d92aa
+verified and extracted OCI layer sha256:14ff8a1bae17d5e8093157fd55de49e6668d8e1062005dbeff83031b07583b9c
+verified and extracted OCI layer sha256:71fea434c94425835e88787ec00e4a417cb93a42f93057082da36f812f6755de
+verified and extracted OCI layer sha256:976bf6932cfa529c30de4d97495c3cef900d3e9728e30c55880f2c50be41ce3b
+verified and extracted OCI layer sha256:042041c92f06a4d0d9d1053ee1f1e0e1f9928c898bc358d9d8563bd6a2ee2868
+verified and extracted OCI layer sha256:201529546e37dfb96c5a78e140ed56dfb756bb3a6f837b980da9fbae26f748c8
+verified and extracted OCI layer sha256:4d5f99e63dd31a650db89d630e8298f1637c63aef0018d93afdf2aeb86bd8536
+verified and extracted OCI layer sha256:14f24066096d0b93c236e9dca282084e7aea78154c4f8051b8656990fb21bac2
+verified and extracted OCI layer sha256:8945bc53e6f37848c715c8a1c1f0ec456bdeb95f0a795f031fd3478d61090945
+verified and extracted OCI layer sha256:05c89ae7019dcd14ec3bddc0bda1b637d6eaf2aad83d1500cfb2f91848397fe6
+verified and extracted OCI layer sha256:5a4bce96b931f4c29e3b57db1c7bcc04bced201415092a0004dcdf0c6ce91e5a
+verified and extracted OCI layer sha256:661f50a79ec7bfd6d169a9c950cfc476d16ff66f7ba8082e68c8edf71f14b3ed
+verified and extracted OCI layer sha256:fa8d94973476ecd0e140d3690ee7199f8fa4a91d0578f8f1cff672ccd299529a
+verified and extracted OCI layer sha256:0b496dd955dbc86522679989bd33d4e68710dc613c0047dbb87041ba669a9e43
++ mkdir -p /tmp/rootfs/tmp /tmp/rootfs/artifacts /tmp/rootfs/checks
++ cp -R /cet-only /now-cet /tmp/rootfs/artifacts/
++ cp /checks/runtime.sh /checks/verify-native.py /tmp/rootfs/checks/
++ exec python3 -I /checks/chroot-run.py /tmp/rootfs /bin/bash -x /checks/runtime.sh smoke
++ set -euo pipefail
++ mode=smoke
++ getconf GNU_LIBC_VERSION
+glibc 2.17
+++ getconf GNU_LIBC_VERSION
++ test 'glibc 2.17' = 'glibc 2.17'
++ rpm -q glibc
+glibc-2.17-326.el7_9.3.x86_64
++ cat /etc/os-release
+NAME="CentOS Linux"
+VERSION="7 (Core)"
+ID="centos"
+ID_LIKE="rhel fedora"
+VERSION_ID="7"
+PRETTY_NAME="CentOS Linux 7 (Core)"
+ANSI_COLOR="0;31"
+CPE_NAME="cpe:/o:centos:centos:7"
+HOME_URL="https://www.centos.org/"
+BUG_REPORT_URL="https://bugs.centos.org/"
+
+CENTOS_MANTISBT_PROJECT="CentOS-7"
+CENTOS_MANTISBT_PROJECT_VERSION="7"
+REDHAT_SUPPORT_PRODUCT="centos"
+REDHAT_SUPPORT_PRODUCT_VERSION="7"
+
++ cd /tmp
++ '[' smoke = smoke ']'
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/cet-only/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/cet-only/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314
++ python=/opt/python/cp314-cp314/bin/python
++ printf 'WHEEL %s\n' /artifacts/cet-only/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/cet-only/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:30:35) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/cet-only/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/cet-only/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/cet-only/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+f469b8887b27ae43abbc5915ad98f8d92a5be804911eafc726721eabdaf3b751  /artifacts/cet-only/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/cet-only/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14/site-packages/msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so sha256=94d9b2962eb15a75fc64da269a08b700945c2d2e4b8a82d584823ac69b0abaca roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/now-cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/now-cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314
++ python=/opt/python/cp314-cp314/bin/python
++ printf 'WHEEL %s\n' /artifacts/now-cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/now-cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:30:35) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/now-cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/now-cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/now-cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+00ebd746a4994b287b8fed4d4b5b9000c0b04a70828b2d2addfd94b0f052920e  /artifacts/now-cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/now-cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14/site-packages/msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so sha256=3249a0a23ac687c74bbe4341fd28ca9a21c189080d454e4426867f4c355e4084 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env

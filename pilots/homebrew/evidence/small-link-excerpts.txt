@@ -1,0 +1,22 @@
+Selected GNU ld outputs and flags from the paired SQLite and Zstandard link traces.
+
+stock sqlite
+jimsh0	-z now,-z relro
+libsqlite3.so	-z relro
+sqlite3	-z now,-z relro
+stock zstd
+gen_html	-z now,-z relro,-z noexecstack
+libzstd.so.1.6.0	-z relro,-z noexecstack
+zstd-frugal	-z now,-z relro,-z noexecstack
+zstd	-z now,-z relro,-z noexecstack
+pzstd	-z now,-z relro,-z noexecstack
+now sqlite
+jimsh0	-z now,-z relro
+libsqlite3.so	-z relro,-z now
+sqlite3	-z now,-z relro
+now zstd
+gen_html	-z now,-z relro,-z noexecstack
+libzstd.so.1.6.0	-z relro,-z now,-z noexecstack
+zstd-frugal	-z now,-z relro,-z noexecstack
+zstd	-z now,-z relro,-z noexecstack
+pzstd	-z now,-z relro,-z noexecstack

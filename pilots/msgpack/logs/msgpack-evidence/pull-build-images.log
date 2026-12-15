@@ -1,0 +1,108 @@
++zsh:6> df /
+Filesystem                        1K-blocks      Used Available Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv 957682616 799605688 118051352  88% /
++zsh:7> df -k '--output=avail' /
++zsh:7> awk 'NR == 2 {print $1}'
++zsh:7> test 118051352 -gt 94371840
++zsh:8> docker pull --platform linux/amd64 python:3.14-bookworm
+3.14-bookworm: Pulling from library/python
+a56a2d2efbe3: Download complete
+c232931b2529: Download complete
+fdb227ad9a8a: Pulling fs layer
+d294d3db7e8b: Pulling fs layer
+49382f56f5f2: Pulling fs layer
+fdb227ad9a8a: Download complete
+d294d3db7e8b: Download complete
+fdb227ad9a8a: Pull complete
+49382f56f5f2: Download complete
+49382f56f5f2: Pull complete
+d294d3db7e8b: Pull complete
+Digest: sha256:79db614891363dab29381bf6fd091cad93450a35e6dc2305465e327d7796bb0d
+Status: Downloaded newer image for python:3.14-bookworm
+docker.io/library/python:3.14-bookworm
++zsh:9> docker image inspect --format '{{.Id}} {{json .RepoDigests}} {{.Architecture}}' python:3.14-bookworm
+sha256:79db614891363dab29381bf6fd091cad93450a35e6dc2305465e327d7796bb0d ["python@sha256:79db614891363dab29381bf6fd091cad93450a35e6dc2305465e327d7796bb0d"] amd64
++zsh:10> df /
+Filesystem                        1K-blocks      Used Available Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv 957682616 801261472 116395568  88% /
++zsh:11> df -k '--output=avail' /
++zsh:11> awk 'NR == 2 {print $1}'
++zsh:11> test 116395568 -gt 94371840
++zsh:12> docker pull --platform linux/amd64 quay.io/pypa/manylinux_2_28_x86_64@sha256:e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3
+quay.io/pypa/manylinux_2_28_x86_64@sha256:e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3: Pulling from pypa/manylinux_2_28_x86_64
+8f41c7224b8d: Pulling fs layer
+16cdb958d400: Pulling fs layer
+adbe66d49587: Pulling fs layer
+cbeb7fffd148: Pulling fs layer
+8b102f5c09c7: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+f5a0acb3785a: Pulling fs layer
+5fa148f122e0: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+3c9af845692e: Pulling fs layer
+955dac4482c2: Pulling fs layer
+bdd1954ddf56: Pulling fs layer
+b96ff9175546: Pulling fs layer
+b5c13c9d9580: Pulling fs layer
+608eea55ca8c: Pulling fs layer
+3a05e60f8cfb: Pulling fs layer
+005b635a280e: Pulling fs layer
+9b2d1ecaa50b: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+90cfa162ddc0: Pulling fs layer
+9a381e3a69e6: Pulling fs layer
+fd70d4550856: Pulling fs layer
+63068b71d5b6: Pulling fs layer
+48c2a88cf609: Pulling fs layer
+159bbdd343d2: Pulling fs layer
+4f4fb700ef54: Already exists
+adbe66d49587: Download complete
+f5a0acb3785a: Download complete
+8f41c7224b8d: Download complete
+16cdb958d400: Download complete
+cbeb7fffd148: Download complete
+955dac4482c2: Download complete
+b96ff9175546: Download complete
+bdd1954ddf56: Download complete
+3c9af845692e: Download complete
+b5c13c9d9580: Download complete
+5fa148f122e0: Download complete
+608eea55ca8c: Download complete
+3a05e60f8cfb: Download complete
+9b2d1ecaa50b: Download complete
+005b635a280e: Download complete
+9a381e3a69e6: Download complete
+fd70d4550856: Download complete
+63068b71d5b6: Download complete
+90cfa162ddc0: Download complete
+159bbdd343d2: Download complete
+8b102f5c09c7: Download complete
+48c2a88cf609: Download complete
+b96ff9175546: Pull complete
+5fa148f122e0: Pull complete
+608eea55ca8c: Pull complete
+b5c13c9d9580: Pull complete
+159bbdd343d2: Pull complete
+bdd1954ddf56: Pull complete
+9b2d1ecaa50b: Pull complete
+8b102f5c09c7: Pull complete
+9a381e3a69e6: Pull complete
+cbeb7fffd148: Pull complete
+3c9af845692e: Pull complete
+955dac4482c2: Pull complete
+16cdb958d400: Pull complete
+005b635a280e: Pull complete
+8f41c7224b8d: Pull complete
+4f4fb700ef54: Pull complete
+adbe66d49587: Pull complete
+90cfa162ddc0: Pull complete
+f5a0acb3785a: Pull complete
+fd70d4550856: Pull complete
+63068b71d5b6: Pull complete
+48c2a88cf609: Pull complete
+3a05e60f8cfb: Pull complete
+Digest: sha256:e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3
+Status: Downloaded newer image for quay.io/pypa/manylinux_2_28_x86_64@sha256:e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3
+quay.io/pypa/manylinux_2_28_x86_64@sha256:e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3
++zsh:13> docker image inspect --format '{{.Id}} {{json .RepoDigests}} {{.Architecture}}' quay.io/pypa/manylinux_2_28_x86_64@sha256:e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3
+sha256:e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3 ["quay.io/pypa/manylinux_2_28_x86_64@sha256:e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3"] amd64

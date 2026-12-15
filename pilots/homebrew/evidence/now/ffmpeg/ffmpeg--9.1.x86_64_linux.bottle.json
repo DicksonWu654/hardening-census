@@ -1,0 +1,2640 @@
+{
+  "ffmpeg": {
+    "formula": {
+      "name": "ffmpeg",
+      "pkg_version": "9.1",
+      "path": "Library/Taps/homebrew/homebrew-core/Formula/f/ffmpeg.rb",
+      "tap_git_path": "Formula/f/ffmpeg.rb",
+      "tap_git_revision": "2885c0b01d5df0145ead63a1745dadf3fdf8e5f1",
+      "tap_git_remote": "https://github.com/Homebrew/homebrew-core.git",
+      "desc": "Play, record, convert, and stream select audio and video codecs",
+      "license": "GPL-3.0-or-later",
+      "homepage": "https://ffmpeg.org/"
+    },
+    "bottle": {
+      "root_url": "https://ghcr.io/v2/homebrew/core",
+      "cellar": "/opt/homebrew/Cellar",
+      "rebuild": 0,
+      "date": "2026-12-12T04:13:12Z",
+      "tags": {
+        "x86_64_linux": {
+          "filename": "ffmpeg-9.1.x86_64_linux.bottle.tar.gz",
+          "local_filename": "ffmpeg--9.1.x86_64_linux.bottle.tar.gz",
+          "sha256": "649e98fc902a74d6bc585c0b47faf26cb99ddd54893c709f1e452209d627c11f",
+          "tab": {
+            "homebrew_version": "7.0.21-dirty",
+            "changed_files": [
+              "INSTALL_RECEIPT.json",
+              "lib/pkgconfig/libavcodec.pc",
+              "lib/pkgconfig/libavdevice.pc",
+              "lib/pkgconfig/libavfilter.pc",
+              "lib/pkgconfig/libavformat.pc",
+              "lib/pkgconfig/libavutil.pc",
+              "lib/pkgconfig/libswresample.pc",
+              "lib/pkgconfig/libswscale.pc"
+            ],
+            "linkage_files": [
+              "bin/aviocat",
+              "bin/crypto_bench",
+              "bin/cws2fws",
+              "bin/enc_recon_frame_test",
+              "bin/enum_options",
+              "bin/ffescape",
+              "bin/ffeval",
+              "bin/ffhash",
+              "bin/ffmpeg",
+              "bin/ffplay",
+              "bin/ffprobe",
+              "bin/fourcc2pixfmt",
+              "bin/graph2dot",
+              "bin/ismindex",
+              "bin/pktdumper",
+              "bin/probetest",
+              "bin/qt-faststart",
+              "bin/scale_slice_test",
+              "bin/seek_print",
+              "bin/sidxindex",
+              "bin/trasher",
+              "bin/uncoded_frame",
+              "bin/venc_data_dump",
+              "lib/libavcodec.so.63.24.100",
+              "lib/libavdevice.so.63.5.100",
+              "lib/libavfilter.so.12.8.100",
+              "lib/libavformat.so.63.16.100",
+              "lib/libavutil.so.61.19.100",
+              "lib/libswresample.so.7.6.100",
+              "lib/libswscale.so.10.5.100"
+            ],
+            "binary_relocation_files": [
+              "bin/ffmpeg",
+              "bin/ffplay",
+              "bin/ffprobe"
+            ],
+            "source_modified_time": 1795133763,
+            "compiler": "gcc-13",
+            "runtime_dependencies": [
+              {
+                "full_name": "dav1d",
+                "version": "1.5.5",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.5.5",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "mpg123",
+                "version": "1.34.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.34.1",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "ncurses",
+                "version": "6.6",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "6.6",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "lame",
+                "version": "4.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "4.1",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libvmaf",
+                "version": "3.2.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "3.2.1",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libvpx",
+                "version": "1.17.0",
+                "revision": 0,
+                "bottle_rebuild": 1,
+                "pkg_version": "1.17.0",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "ca-certificates",
+                "version": "2026-12-03",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "2026-12-03",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "openssl@4",
+                "version": "4.1.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "4.1.1",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "opus",
+                "version": "1.6.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.6.1",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "xorgproto",
+                "version": "2026.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "2026.1",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libxau",
+                "version": "1.0.12",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.0.12",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libxdmcp",
+                "version": "1.1.5",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.1.5",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libxcb",
+                "version": "1.17.0",
+                "revision": 0,
+                "bottle_rebuild": 1,
+                "pkg_version": "1.17.0",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libx11",
+                "version": "1.8.14",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.8.14",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libxfixes",
+                "version": "6.0.2",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "6.0.2",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libxrender",
+                "version": "0.9.13",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "0.9.13",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libxcursor",
+                "version": "1.2.3",
+                "revision": 0,
+                "bottle_rebuild": 1,
+                "pkg_version": "1.2.3",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libxext",
+                "version": "1.3.7",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.3.7",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libxi",
+                "version": "1.8.4",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.8.4",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libxrandr",
+                "version": "1.5.5",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.5.5",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libxscrnsaver",
+                "version": "1.2.5",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.2.5",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "bzip2",
+                "version": "1.0.8",
+                "revision": 0,
+                "bottle_rebuild": 2,
+                "pkg_version": "1.0.8",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "zlib-ng-compat",
+                "version": "2.3.3",
+                "revision": 1,
+                "bottle_rebuild": 1,
+                "pkg_version": "2.3.3_1",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "pcre2",
+                "version": "10.49",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "10.49",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libffi",
+                "version": "3.8.3",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "3.8.3",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "mpdecimal",
+                "version": "4.0.1",
+                "revision": 0,
+                "bottle_rebuild": 1,
+                "pkg_version": "4.0.1",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "readline",
+                "version": "8.3.6",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "8.3.6",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "sqlite",
+                "version": "3.55.0",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "3.55.0",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "xz",
+                "version": "5.8.5",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "5.8.5",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "lz4",
+                "version": "1.11.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.11.1",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "zstd",
+                "version": "1.6.0",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.6.0",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "expat",
+                "version": "2.11.0",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "2.11.0",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libedit",
+                "version": "20260512-3.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "20260512-3.1",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "python@3.15",
+                "version": "3.15.3",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "3.15.3",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "dbus",
+                "version": "1.16.6",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.16.6",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libxcrypt",
+                "version": "4.5.2",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "4.5.2",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "util-linux",
+                "version": "2.42.4",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "2.42.4",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "glib",
+                "version": "2.90.2",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "2.90.2",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libogg",
+                "version": "1.3.6",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.3.6",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "flac",
+                "version": "1.5.0",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.5.0",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libvorbis",
+                "version": "1.3.7",
+                "revision": 0,
+                "bottle_rebuild": 1,
+                "pkg_version": "1.3.7",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libsndfile",
+                "version": "1.2.2",
+                "revision": 1,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.2.2_1",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libsoxr",
+                "version": "0.1.3",
+                "revision": 0,
+                "bottle_rebuild": 1,
+                "pkg_version": "0.1.3",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "m4",
+                "version": "1.4.21",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.4.21",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libtool",
+                "version": "2.6.2",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "2.6.2",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "orc",
+                "version": "0.4.44",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "0.4.44",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "speexdsp",
+                "version": "1.2.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.2.1",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "alsa-lib",
+                "version": "1.2.16.1",
+                "revision": 1,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.2.16.1_1",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libcap",
+                "version": "2.78",
+                "revision": 0,
+                "bottle_rebuild": 1,
+                "pkg_version": "2.78",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "pulseaudio",
+                "version": "17.0",
+                "revision": 1,
+                "bottle_rebuild": 0,
+                "pkg_version": "17.0_1",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "sdl3",
+                "version": "3.4.22",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "3.4.22",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "sdl2-compat",
+                "version": "2.32.74",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "2.32.74",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "svt-av1",
+                "version": "4.3.0",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "4.3.0",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "x264",
+                "version": "r3222",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "r3222",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "x265",
+                "version": "4.3",
+                "revision": 0,
+                "bottle_rebuild": 1,
+                "pkg_version": "4.3",
+                "declared_directly": true,
+                "compatibility_version": 2
+              },
+              {
+                "full_name": "libxml2",
+                "version": "2.15.4",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "2.15.4",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libxv",
+                "version": "1.0.13",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.0.13",
+                "declared_directly": true,
+                "compatibility_version": 1
+              }
+            ],
+            "arch": "x86_64",
+            "built_on": {
+              "os": "Linux",
+              "os_version": "Ubuntu 24.04.5 LTS",
+              "cpu_family": "zen4",
+              "glibc_version": "2.39",
+              "oldest_cpu_family": "core2"
+            }
+          },
+          "binary_relocation_diagnostics": [
+            {
+              "path": "bin/ffprobe",
+              "string": "/opt/homebrew/Cellar/ffmpeg/9.1/share/ffmpeg",
+              "offset": 167984
+            },
+            {
+              "path": "bin/ffplay",
+              "string": "/opt/homebrew/Cellar/ffmpeg/9.1/share/ffmpeg",
+              "offset": 141648
+            },
+            {
+              "path": "bin/ffmpeg",
+              "string": "/opt/homebrew/Cellar/ffmpeg/9.1/share/ffmpeg",
+              "offset": 366304
+            }
+          ],
+          "sbom": {
+            "documentDescribes": [
+              "SPDXRef-Package-SPDXRef-dav1d-1.2e.5.2e.5",
+              "SPDXRef-Package-SPDXRef-mpg123-1.2e.34.2e.1",
+              "SPDXRef-Package-SPDXRef-ncurses-6.2e.6",
+              "SPDXRef-Package-SPDXRef-lame-4.2e.1",
+              "SPDXRef-Package-SPDXRef-libvmaf-3.2e.2.2e.1",
+              "SPDXRef-Package-SPDXRef-libvpx-1.2e.17.2e.0",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
+              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
+              "SPDXRef-Package-SPDXRef-opus-1.2e.6.2e.1",
+              "SPDXRef-Package-SPDXRef-xorgproto-2026.2e.1",
+              "SPDXRef-Package-SPDXRef-libxau-1.2e.0.2e.12",
+              "SPDXRef-Package-SPDXRef-libxdmcp-1.2e.1.2e.5",
+              "SPDXRef-Package-SPDXRef-libxcb-1.2e.17.2e.0",
+              "SPDXRef-Package-SPDXRef-libx11-1.2e.8.2e.14",
+              "SPDXRef-Package-SPDXRef-libxfixes-6.2e.0.2e.2",
+              "SPDXRef-Package-SPDXRef-libxrender-0.2e.9.2e.13",
+              "SPDXRef-Package-SPDXRef-libxcursor-1.2e.2.2e.3",
+              "SPDXRef-Package-SPDXRef-libxext-1.2e.3.2e.7",
+              "SPDXRef-Package-SPDXRef-libxi-1.2e.8.2e.4",
+              "SPDXRef-Package-SPDXRef-libxrandr-1.2e.5.2e.5",
+              "SPDXRef-Package-SPDXRef-libxscrnsaver-1.2e.2.2e.5",
+              "SPDXRef-Package-SPDXRef-bzip2-1.2e.0.2e.8",
+              "SPDXRef-Package-SPDXRef-zlib-ng-compat-2.2e.3.2e.3.5f.1",
+              "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
+              "SPDXRef-Package-SPDXRef-libffi-3.2e.8.2e.3",
+              "SPDXRef-Package-SPDXRef-mpdecimal-4.2e.0.2e.1",
+              "SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6",
+              "SPDXRef-Package-SPDXRef-sqlite-3.2e.55.2e.0",
+              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
+              "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
+              "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
+              "SPDXRef-Package-SPDXRef-expat-2.2e.11.2e.0",
+              "SPDXRef-Package-SPDXRef-libedit-20260512-3.2e.1",
+              "SPDXRef-Package-SPDXRef-python.40.3.2e.15-3.2e.15.2e.3",
+              "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.6",
+              "SPDXRef-Package-SPDXRef-libxcrypt-4.2e.5.2e.2",
+              "SPDXRef-Package-SPDXRef-util-linux-2.2e.42.2e.4",
+              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+              "SPDXRef-Package-SPDXRef-libogg-1.2e.3.2e.6",
+              "SPDXRef-Package-SPDXRef-flac-1.2e.5.2e.0",
+              "SPDXRef-Package-SPDXRef-libvorbis-1.2e.3.2e.7",
+              "SPDXRef-Package-SPDXRef-libsndfile-1.2e.2.2e.2.5f.1",
+              "SPDXRef-Package-SPDXRef-libsoxr-0.2e.1.2e.3",
+              "SPDXRef-Package-SPDXRef-m4-1.2e.4.2e.21",
+              "SPDXRef-Package-SPDXRef-libtool-2.2e.6.2e.2",
+              "SPDXRef-Package-SPDXRef-orc-0.2e.4.2e.44",
+              "SPDXRef-Package-SPDXRef-speexdsp-1.2e.2.2e.1",
+              "SPDXRef-Package-SPDXRef-alsa-lib-1.2e.2.2e.16.2e.1.5f.1",
+              "SPDXRef-Package-SPDXRef-libcap-2.2e.78",
+              "SPDXRef-Package-SPDXRef-pulseaudio-17.2e.0.5f.1",
+              "SPDXRef-Package-SPDXRef-sdl3-3.2e.4.2e.22",
+              "SPDXRef-Package-SPDXRef-sdl2-compat-2.2e.32.2e.74",
+              "SPDXRef-Package-SPDXRef-svt-av1-4.2e.3.2e.0",
+              "SPDXRef-Package-SPDXRef-x264-r3222",
+              "SPDXRef-Package-SPDXRef-x265-4.2e.3",
+              "SPDXRef-Package-SPDXRef-libxml2-2.2e.15.2e.4",
+              "SPDXRef-Package-SPDXRef-libxv-1.2e.0.2e.13",
+              "SPDXRef-Compiler"
+            ],
+            "packages": [
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-dav1d-1.2e.5.2e.5",
+                "name": "dav1d",
+                "versionInfo": "1.5.5",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-2-Clause",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/dav1d/blobs/sha256:04635411a388d6c4570fd0d0276520b18f407fc023100829d8b4f82a7cd72b24",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "04635411a388d6c4570fd0d0276520b18f407fc023100829d8b4f82a7cd72b24"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/dav1d@1.5.5",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-mpg123-1.2e.34.2e.1",
+                "name": "mpg123",
+                "versionInfo": "1.34.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-2.1-only",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/mpg123/blobs/sha256:92eccd6444578f8feb90ffa5c62e601045a601a7cb2287712bb6101f6399e2a6",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "92eccd6444578f8feb90ffa5c62e601045a601a7cb2287712bb6101f6399e2a6"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/mpg123@1.34.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-ncurses-6.2e.6",
+                "name": "ncurses",
+                "versionInfo": "6.6",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "X11-distribute-modifications-variant",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ncurses/blobs/sha256:12c037b176c3300398cc53f0f278ba14195ae525cb6188dc085fd07236e5db48",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "12c037b176c3300398cc53f0f278ba14195ae525cb6188dc085fd07236e5db48"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/ncurses@6.6",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-lame-4.2e.1",
+                "name": "lame",
+                "versionInfo": "4.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-2.0-or-later",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/lame/blobs/sha256:4c96fb3831293b32be54c5e3fcd8a2c6b0ad36d797aea174880ff571c387c26e",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "4c96fb3831293b32be54c5e3fcd8a2c6b0ad36d797aea174880ff571c387c26e"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/lame@4.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libvmaf-3.2e.2.2e.1",
+                "name": "libvmaf",
+                "versionInfo": "3.2.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-2-Clause-Patent",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libvmaf/blobs/sha256:f7c74f138725548feae2bc8478202bf23d6cf063da33f03e09f28043270b423b",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "f7c74f138725548feae2bc8478202bf23d6cf063da33f03e09f28043270b423b"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libvmaf@3.2.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libvpx-1.2e.17.2e.0",
+                "name": "libvpx",
+                "versionInfo": "1.17.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-3-Clause",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libvpx/blobs/sha256:85e403fcad2c6060c590a53b5cd17d8685ce155fd57385a4d17e70809e62e282",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "85e403fcad2c6060c590a53b5cd17d8685ce155fd57385a4d17e70809e62e282"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libvpx@1.17.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
+                "name": "ca-certificates",
+                "versionInfo": "2026-12-03",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MPL-2.0",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-12-03",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
+                "name": "openssl@4",
+                "versionInfo": "4.1.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Apache-2.0",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/openssl/4/blobs/sha256:e4271cca849843056792ca62d185f255dd26b855ba7980b6be2c5bc183964b63",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "e4271cca849843056792ca62d185f255dd26b855ba7980b6be2c5bc183964b63"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/openssl%404@4.1.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-opus-1.2e.6.2e.1",
+                "name": "opus",
+                "versionInfo": "1.6.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-3-Clause",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/opus/blobs/sha256:739c259ce69a8af064bb73412700615a4e76405344c186f056710201f6ffda7b",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "739c259ce69a8af064bb73412700615a4e76405344c186f056710201f6ffda7b"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/opus@1.6.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-xorgproto-2026.2e.1",
+                "name": "xorgproto",
+                "versionInfo": "2026.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/xorgproto/blobs/sha256:14bbb72aa9d9a989ea94f21ca6b31f3f40b1fe337438bf1e9b5b318eb3131899",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "14bbb72aa9d9a989ea94f21ca6b31f3f40b1fe337438bf1e9b5b318eb3131899"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/xorgproto@2026.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libxau-1.2e.0.2e.12",
+                "name": "libxau",
+                "versionInfo": "1.0.12",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libxau/blobs/sha256:eaab2aad3bf7abb8cf6f1b164cd6648731814a71b1b3cb1141055d48fa07914d",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "eaab2aad3bf7abb8cf6f1b164cd6648731814a71b1b3cb1141055d48fa07914d"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libxau@1.0.12",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libxdmcp-1.2e.1.2e.5",
+                "name": "libxdmcp",
+                "versionInfo": "1.1.5",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libxdmcp/blobs/sha256:d8b9dc2969e85e26c6d426d8865244e1416d73f7f408c9f5404a2a614a62e7d4",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "d8b9dc2969e85e26c6d426d8865244e1416d73f7f408c9f5404a2a614a62e7d4"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libxdmcp@1.1.5",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libxcb-1.2e.17.2e.0",
+                "name": "libxcb",
+                "versionInfo": "1.17.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libxcb/blobs/sha256:1ccb2f6e9f4feb73b3dbc56248554bc8ce30cb34771ed987eec1bd956f8563e2",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "1ccb2f6e9f4feb73b3dbc56248554bc8ce30cb34771ed987eec1bd956f8563e2"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libxcb@1.17.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libx11-1.2e.8.2e.14",
+                "name": "libx11",
+                "versionInfo": "1.8.14",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libx11/blobs/sha256:f45a8c9534486b9537d4be52ac32b0742f72d7faf485b99e0f089f07803be224",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "f45a8c9534486b9537d4be52ac32b0742f72d7faf485b99e0f089f07803be224"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libx11@1.8.14",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libxfixes-6.2e.0.2e.2",
+                "name": "libxfixes",
+                "versionInfo": "6.0.2",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libxfixes/blobs/sha256:6f33e8a88f01a7afb5a784155e4c81051fea75570635b89ddb4b3b48d2825acf",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "6f33e8a88f01a7afb5a784155e4c81051fea75570635b89ddb4b3b48d2825acf"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libxfixes@6.0.2",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libxrender-0.2e.9.2e.13",
+                "name": "libxrender",
+                "versionInfo": "0.9.13",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libxrender/blobs/sha256:248ebd6e734a951b0a3cf645b4a009abfa63c923c04fe3267a10f1c4765ef6e5",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "248ebd6e734a951b0a3cf645b4a009abfa63c923c04fe3267a10f1c4765ef6e5"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libxrender@0.9.13",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libxcursor-1.2e.2.2e.3",
+                "name": "libxcursor",
+                "versionInfo": "1.2.3",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libxcursor/blobs/sha256:b0e43878cc57b710c0ae5d839b09614534f52d7bce60e5a5de9ea721f4c26fc6",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "b0e43878cc57b710c0ae5d839b09614534f52d7bce60e5a5de9ea721f4c26fc6"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libxcursor@1.2.3",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libxext-1.2e.3.2e.7",
+                "name": "libxext",
+                "versionInfo": "1.3.7",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libxext/blobs/sha256:7bc771ee68f57189ea941e83f2f5ff18ac94878ae35c30aed8868a906834d148",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "7bc771ee68f57189ea941e83f2f5ff18ac94878ae35c30aed8868a906834d148"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libxext@1.3.7",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libxi-1.2e.8.2e.4",
+                "name": "libxi",
+                "versionInfo": "1.8.4",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libxi/blobs/sha256:74fd528e3d852db335c4d8de289cdec8dd907432ba052eeab4a6ab348f1cf55a",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "74fd528e3d852db335c4d8de289cdec8dd907432ba052eeab4a6ab348f1cf55a"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libxi@1.8.4",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libxrandr-1.2e.5.2e.5",
+                "name": "libxrandr",
+                "versionInfo": "1.5.5",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libxrandr/blobs/sha256:bed6ab672a51a09e7b6da5d5d824dba33704ce745889d4eebf4917aa009a3b02",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "bed6ab672a51a09e7b6da5d5d824dba33704ce745889d4eebf4917aa009a3b02"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libxrandr@1.5.5",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libxscrnsaver-1.2e.2.2e.5",
+                "name": "libxscrnsaver",
+                "versionInfo": "1.2.5",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libxscrnsaver/blobs/sha256:592204a7c4aa929e51c550213e52af404a62e1e83075d48daa93e8efb9a88e36",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "592204a7c4aa929e51c550213e52af404a62e1e83075d48daa93e8efb9a88e36"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libxscrnsaver@1.2.5",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-bzip2-1.2e.0.2e.8",
+                "name": "bzip2",
+                "versionInfo": "1.0.8",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "bzip2-1.0.6",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/bzip2/blobs/sha256:a731afa70daaafec28359b4f10f1c68455c1955ae66cdbb6b6d52eee277bbd3e",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "a731afa70daaafec28359b4f10f1c68455c1955ae66cdbb6b6d52eee277bbd3e"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/bzip2@1.0.8",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-zlib-ng-compat-2.2e.3.2e.3.5f.1",
+                "name": "zlib-ng-compat",
+                "versionInfo": "2.3.3_1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Zlib",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/zlib-ng-compat/blobs/sha256:b8d7e8802092be9ecc516a0a43f35da61f3a83c73ba2e65b55419195a7ce7718",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "b8d7e8802092be9ecc516a0a43f35da61f3a83c73ba2e65b55419195a7ce7718"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/zlib-ng-compat@2.3.3_1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
+                "name": "pcre2",
+                "versionInfo": "10.49",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-3-Clause",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/pcre2/blobs/sha256:372ff34217dfe1185894c7ee06dc5c865eea331192c13ed5e62df0babe1b0520",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "372ff34217dfe1185894c7ee06dc5c865eea331192c13ed5e62df0babe1b0520"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/pcre2@10.49",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libffi-3.2e.8.2e.3",
+                "name": "libffi",
+                "versionInfo": "3.8.3",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libffi/blobs/sha256:9d07d36474c86dff6294f97117eca1af4d8bc97cdf4e9480a7f8f0e8cca6a39c",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "9d07d36474c86dff6294f97117eca1af4d8bc97cdf4e9480a7f8f0e8cca6a39c"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libffi@3.8.3",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-mpdecimal-4.2e.0.2e.1",
+                "name": "mpdecimal",
+                "versionInfo": "4.0.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-2-Clause",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/mpdecimal/blobs/sha256:d92d8706831c7dfa2fdd0f1a0d8548137a7ef325ae5c5a7f98fb5090182d6974",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "d92d8706831c7dfa2fdd0f1a0d8548137a7ef325ae5c5a7f98fb5090182d6974"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/mpdecimal@4.0.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6",
+                "name": "readline",
+                "versionInfo": "8.3.6",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "GPL-3.0-or-later",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/readline/blobs/sha256:4edcc5d53fb104818fd0e642f18edaace69e60c24b5e892df2bd437670c32857",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "4edcc5d53fb104818fd0e642f18edaace69e60c24b5e892df2bd437670c32857"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/readline@8.3.6",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-sqlite-3.2e.55.2e.0",
+                "name": "sqlite",
+                "versionInfo": "3.55.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "blessing",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/sqlite/blobs/sha256:bad72cdd0ca70ca3a15cfab908c4f0475e87831b0e6bcc6f5ea4306dcc2bf100",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "bad72cdd0ca70ca3a15cfab908c4f0475e87831b0e6bcc6f5ea4306dcc2bf100"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/sqlite@3.55.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
+                "name": "xz",
+                "versionInfo": "5.8.5",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "0BSD AND GPL-2.0-or-later",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/xz/blobs/sha256:60fa9e09e59eef224c09287035db7e09c36820b8bf876cf4d6ac8657541de4e3",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "60fa9e09e59eef224c09287035db7e09c36820b8bf876cf4d6ac8657541de4e3"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/xz@5.8.5",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
+                "name": "lz4",
+                "versionInfo": "1.11.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-2-Clause",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/lz4/blobs/sha256:f89740f8da822dda3870cefc3993db46d721944f4c8eb10755aee79ec5b0706e",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "f89740f8da822dda3870cefc3993db46d721944f4c8eb10755aee79ec5b0706e"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/lz4@1.11.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
+                "name": "zstd",
+                "versionInfo": "1.6.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/zstd/blobs/sha256:f9fb6295ab9b8cbaef315f84ed29b42b86e4d54848d67153b2373b9d9a5dab47",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "f9fb6295ab9b8cbaef315f84ed29b42b86e4d54848d67153b2373b9d9a5dab47"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/zstd@1.6.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-expat-2.2e.11.2e.0",
+                "name": "expat",
+                "versionInfo": "2.11.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/expat/blobs/sha256:3eb5a1ea53d34e6e3a631096c5552665ca4f826dcaf04bb55d4126cd742df009",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "3eb5a1ea53d34e6e3a631096c5552665ca4f826dcaf04bb55d4126cd742df009"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/expat@2.11.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libedit-20260512-3.2e.1",
+                "name": "libedit",
+                "versionInfo": "20260512-3.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-3-Clause",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libedit/blobs/sha256:4d9a605075987c2f832b9caa24b1a5b56dee88ae662cb6a4efee375fce1d8dcf",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "4d9a605075987c2f832b9caa24b1a5b56dee88ae662cb6a4efee375fce1d8dcf"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libedit@20260512-3.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-python.40.3.2e.15-3.2e.15.2e.3",
+                "name": "python@3.15",
+                "versionInfo": "3.15.3",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Python-2.0",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/python/3.15/blobs/sha256:77bd787c1b22d4e48bb6127bbaa923f4fd734b760f182d7d83b1ea99276c5796",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "77bd787c1b22d4e48bb6127bbaa923f4fd734b760f182d7d83b1ea99276c5796"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/python%403.15@3.15.3",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.6",
+                "name": "dbus",
+                "versionInfo": "1.16.6",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "AFL-2.1 OR GPL-2.0-or-later",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/dbus/blobs/sha256:e1135c56e9f93f8e8e266d13a78f2ca456a7f04abb7c34d88422ff665752cab4",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "e1135c56e9f93f8e8e266d13a78f2ca456a7f04abb7c34d88422ff665752cab4"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/dbus@1.16.6",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libxcrypt-4.2e.5.2e.2",
+                "name": "libxcrypt",
+                "versionInfo": "4.5.2",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-2.1-or-later",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libxcrypt/blobs/sha256:9319e1e70e1e3e476e421956baaeebc0d7be9c3030897844a3c348fe4dd116a5",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "9319e1e70e1e3e476e421956baaeebc0d7be9c3030897844a3c348fe4dd116a5"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libxcrypt@4.5.2",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-util-linux-2.2e.42.2e.4",
+                "name": "util-linux",
+                "versionInfo": "2.42.4",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-3-Clause AND BSD-4-Clause-UC AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LicenseRef-Homebrew-public-domain",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/util-linux/blobs/sha256:a2f2f02b1a397f4bbda2832fc1403c55daff00e3c52c6a8c970d0c98fff95139",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "a2f2f02b1a397f4bbda2832fc1403c55daff00e3c52c6a8c970d0c98fff95139"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/util-linux@2.42.4",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+                "name": "glib",
+                "versionInfo": "2.90.2",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-2.1-or-later",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/glib/blobs/sha256:057ac238967e891d2825d17cbcb71fadc41224b242eea5798814de54c6d98c26",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "057ac238967e891d2825d17cbcb71fadc41224b242eea5798814de54c6d98c26"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/glib@2.90.2",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libogg-1.2e.3.2e.6",
+                "name": "libogg",
+                "versionInfo": "1.3.6",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-3-Clause",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libogg/blobs/sha256:e4fb064699caad0097ce135c7212022d1dc230424fb3b63c379731ab44ea8e42",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "e4fb064699caad0097ce135c7212022d1dc230424fb3b63c379731ab44ea8e42"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libogg@1.3.6",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-flac-1.2e.5.2e.0",
+                "name": "flac",
+                "versionInfo": "1.5.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-3-Clause AND GPL-2.0-or-later AND ISC AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LicenseRef-Homebrew-public-domain AND (GPL-2.0-or-later OR LGPL-2.1-or-later)",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/flac/blobs/sha256:85f5cec1705ffb8d93fb9abbb0b7b0f197d61633d8e0de2a29de825526790006",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "85f5cec1705ffb8d93fb9abbb0b7b0f197d61633d8e0de2a29de825526790006"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/flac@1.5.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libvorbis-1.2e.3.2e.7",
+                "name": "libvorbis",
+                "versionInfo": "1.3.7",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-3-Clause",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libvorbis/blobs/sha256:41daf79ce53910061acbe1f63ca95f53b4149d3ebb2b97c2bb4d31845820f219",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "41daf79ce53910061acbe1f63ca95f53b4149d3ebb2b97c2bb4d31845820f219"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libvorbis@1.3.7",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libsndfile-1.2e.2.2e.2.5f.1",
+                "name": "libsndfile",
+                "versionInfo": "1.2.2_1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-2.1-or-later",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libsndfile/blobs/sha256:b40061adc0ea00923ea38c2c472eccc172e702398c2ddd3c705bf0dd6b16cbed",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "b40061adc0ea00923ea38c2c472eccc172e702398c2ddd3c705bf0dd6b16cbed"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libsndfile@1.2.2_1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libsoxr-0.2e.1.2e.3",
+                "name": "libsoxr",
+                "versionInfo": "0.1.3",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-2.1-or-later",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libsoxr/blobs/sha256:1753c0562a6494e1437dc79db88d4672bb4b2e2a2b9134ac85952b555baf8559",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "1753c0562a6494e1437dc79db88d4672bb4b2e2a2b9134ac85952b555baf8559"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libsoxr@0.1.3",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-m4-1.2e.4.2e.21",
+                "name": "m4",
+                "versionInfo": "1.4.21",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "GPL-3.0-or-later",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/m4/blobs/sha256:ba0b5d546365710422739b622d9a2301f9096f78bc7d6dd5b3cb4cc4a55e184f",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "ba0b5d546365710422739b622d9a2301f9096f78bc7d6dd5b3cb4cc4a55e184f"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/m4@1.4.21",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libtool-2.2e.6.2e.2",
+                "name": "libtool",
+                "versionInfo": "2.6.2",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "GPL-2.0-or-later",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libtool/blobs/sha256:6987dea502aa790323eeed36812983d07620595eff67992f1d6992f4de98e136",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "6987dea502aa790323eeed36812983d07620595eff67992f1d6992f4de98e136"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libtool@2.6.2",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-orc-0.2e.4.2e.44",
+                "name": "orc",
+                "versionInfo": "0.4.44",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-2-Clause AND BSD-3-Clause",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/orc/blobs/sha256:6b14ed765346e7753fb5d6c5249addc0dcf27e128b279f4431ddd7f6f66eefbc",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "6b14ed765346e7753fb5d6c5249addc0dcf27e128b279f4431ddd7f6f66eefbc"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/orc@0.4.44",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-speexdsp-1.2e.2.2e.1",
+                "name": "speexdsp",
+                "versionInfo": "1.2.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-3-Clause",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/speexdsp/blobs/sha256:c417e96a3739f41fb59aca0ceba32fd45b07f79175d8eda837dd125159098453",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "c417e96a3739f41fb59aca0ceba32fd45b07f79175d8eda837dd125159098453"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/speexdsp@1.2.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-alsa-lib-1.2e.2.2e.16.2e.1.5f.1",
+                "name": "alsa-lib",
+                "versionInfo": "1.2.16.1_1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-2.1-or-later AND GPL-2.0-or-later",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/alsa-lib/blobs/sha256:2585ca003b5d398419bffad120e55d7b0429c0986e70bf03e7435329136013ac",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "2585ca003b5d398419bffad120e55d7b0429c0986e70bf03e7435329136013ac"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/alsa-lib@1.2.16.1_1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libcap-2.2e.78",
+                "name": "libcap",
+                "versionInfo": "2.78",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-3-Clause AND GPL-2.0-or-later",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libcap/blobs/sha256:18ad05f305a2ce9c296a0651d06a475788c435e10aec75924838d40fc67c516b",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "18ad05f305a2ce9c296a0651d06a475788c435e10aec75924838d40fc67c516b"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libcap@2.78",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-pulseaudio-17.2e.0.5f.1",
+                "name": "pulseaudio",
+                "versionInfo": "17.0_1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "GPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-3-Clause",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/pulseaudio/blobs/sha256:b6b965cbc6a3940f66034eb7322c8e1d0aab980f72a7625f879fed8c2a2a3edb",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "b6b965cbc6a3940f66034eb7322c8e1d0aab980f72a7625f879fed8c2a2a3edb"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/pulseaudio@17.0_1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-sdl3-3.2e.4.2e.22",
+                "name": "sdl3",
+                "versionInfo": "3.4.22",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Zlib",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/sdl3/blobs/sha256:36d81dda74a003bfcc18d4f50ac6bf9ab33ced57c9c1d36d51e368eddcfe1383",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "36d81dda74a003bfcc18d4f50ac6bf9ab33ced57c9c1d36d51e368eddcfe1383"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/sdl3@3.4.22",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-sdl2-compat-2.2e.32.2e.74",
+                "name": "sdl2-compat",
+                "versionInfo": "2.32.74",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Zlib",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/sdl2-compat/blobs/sha256:ae3bfb210d01ab00c03a584cd5dff60271ad7ea152dbadac1e7ca35c850ce0d2",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "ae3bfb210d01ab00c03a584cd5dff60271ad7ea152dbadac1e7ca35c850ce0d2"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/sdl2-compat@2.32.74",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-svt-av1-4.2e.3.2e.0",
+                "name": "svt-av1",
+                "versionInfo": "4.3.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-3-Clause",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/svt-av1/blobs/sha256:d9279e447a7181d5b8bc0950669477912f2bfb9e13871648eea688f00265fda2",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "d9279e447a7181d5b8bc0950669477912f2bfb9e13871648eea688f00265fda2"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/svt-av1@4.3.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-x264-r3222",
+                "name": "x264",
+                "versionInfo": "r3222",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "GPL-2.0-or-later",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/x264/blobs/sha256:4ec18379e16e4e5fd740518dd8964472392725b10dcde1e726f02a34bcba813e",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "4ec18379e16e4e5fd740518dd8964472392725b10dcde1e726f02a34bcba813e"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/x264@r3222",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-x265-4.2e.3",
+                "name": "x265",
+                "versionInfo": "4.3",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "GPL-2.0-or-later",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/x265/blobs/sha256:d9ce6c22591a7e62792420fafc0d717daa6e15ecf90d5ee58d8c8440f3408c31",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "d9ce6c22591a7e62792420fafc0d717daa6e15ecf90d5ee58d8c8440f3408c31"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/x265@4.3",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libxml2-2.2e.15.2e.4",
+                "name": "libxml2",
+                "versionInfo": "2.15.4",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT AND ISC-Veillard",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libxml2/blobs/sha256:57b219c3bbf96111a57e2afaa052757b8697f268bc61944689eb9ae35829f1d0",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "57b219c3bbf96111a57e2afaa052757b8697f268bc61944689eb9ae35829f1d0"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libxml2@2.15.4",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libxv-1.2e.0.2e.13",
+                "name": "libxv",
+                "versionInfo": "1.0.13",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/libxv/blobs/sha256:f1371d2c06b2dbb27c1e2c3e7e15227a9741dcf2a6709513e0577d185628291f",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "f1371d2c06b2dbb27c1e2c3e7e15227a9741dcf2a6709513e0577d185628291f"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libxv@1.0.13",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Compiler",
+                "name": "gcc-13",
+                "versionInfo": "NOASSERTION",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "NOASSERTION",
+                "copyrightText": "NOASSERTION",
+                "downloadLocation": "NOASSERTION",
+                "checksums": [],
+                "externalRefs": []
+              }
+            ],
+            "relationships": [
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-dav1d-1.2e.5.2e.5",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-mpg123-1.2e.34.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ncurses-6.2e.6",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-lame-4.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libvmaf-3.2e.2.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libvpx-1.2e.17.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-opus-1.2e.6.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-xorgproto-2026.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libxau-1.2e.0.2e.12",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libxdmcp-1.2e.1.2e.5",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libxcb-1.2e.17.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libx11-1.2e.8.2e.14",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libxfixes-6.2e.0.2e.2",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libxrender-0.2e.9.2e.13",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libxcursor-1.2e.2.2e.3",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libxext-1.2e.3.2e.7",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libxi-1.2e.8.2e.4",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libxrandr-1.2e.5.2e.5",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libxscrnsaver-1.2e.2.2e.5",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-bzip2-1.2e.0.2e.8",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-zlib-ng-compat-2.2e.3.2e.3.5f.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libffi-3.2e.8.2e.3",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-mpdecimal-4.2e.0.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-sqlite-3.2e.55.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-expat-2.2e.11.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libedit-20260512-3.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-python.40.3.2e.15-3.2e.15.2e.3",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.6",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libxcrypt-4.2e.5.2e.2",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-util-linux-2.2e.42.2e.4",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libogg-1.2e.3.2e.6",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-flac-1.2e.5.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libvorbis-1.2e.3.2e.7",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libsndfile-1.2e.2.2e.2.5f.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libsoxr-0.2e.1.2e.3",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-m4-1.2e.4.2e.21",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libtool-2.2e.6.2e.2",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-orc-0.2e.4.2e.44",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-speexdsp-1.2e.2.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-alsa-lib-1.2e.2.2e.16.2e.1.5f.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libcap-2.2e.78",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-pulseaudio-17.2e.0.5f.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-sdl3-3.2e.4.2e.22",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-sdl2-compat-2.2e.32.2e.74",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-svt-av1-4.2e.3.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-x264-r3222",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-x265-4.2e.3",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libxml2-2.2e.15.2e.4",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libxv-1.2e.0.2e.13",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-ffmpeg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Compiler",
+                "relationshipType": "BUILD_TOOL_OF",
+                "relatedSpdxElement": "SPDXRef-Archive-ffmpeg-src"
+              }
+            ]
+          },
+          "path_exec_files": [
+            "bin/murge",
+            "bin/source2c",
+            "bin/bisect-create",
+            "bin/plotframes",
+            "bin/update-checkasm.sh",
+            "bin/compare-cvelists.sh",
+            "bin/normalize.py",
+            "bin/patcheck",
+            "bin/merge-all-source-plugins",
+            "bin/zmqshell.py",
+            "bin/clean-diff",
+            "bin/check_arm_indent.sh",
+            "bin/indent_arm_assembly.pl",
+            "bin/missing_codec_desc",
+            "bin/loudnorm.rb",
+            "bin/dvd2concat",
+            "bin/make_chlayout_test",
+            "bin/general_assembly.pl",
+            "bin/gen-rc",
+            "bin/unwrap-diff",
+            "bin/target_dec_fate.sh",
+            "bin/check_commit_msg.sh",
+            "bin/enc_recon_frame_test",
+            "bin/qt-faststart",
+            "bin/enum_options",
+            "bin/trasher",
+            "bin/cws2fws",
+            "bin/scale_slice_test",
+            "bin/uncoded_frame",
+            "bin/graph2dot",
+            "bin/aviocat",
+            "bin/pktdumper",
+            "bin/ismindex",
+            "bin/probetest",
+            "bin/seek_print",
+            "bin/sidxindex",
+            "bin/venc_data_dump",
+            "bin/fourcc2pixfmt",
+            "bin/crypto_bench",
+            "bin/ffescape",
+            "bin/ffeval",
+            "bin/ffhash",
+            "bin/ffprobe",
+            "bin/ffplay",
+            "bin/ffmpeg"
+          ],
+          "all_files": [
+            ".brew/ffmpeg.rb",
+            "COPYING.GPLv2",
+            "COPYING.GPLv3",
+            "COPYING.LGPLv2.1",
+            "COPYING.LGPLv3",
+            "Changelog",
+            "INSTALL_RECEIPT.json",
+            "LICENSE.md",
+            "README.md",
+            "bin/aviocat",
+            "bin/bisect-create",
+            "bin/check_arm_indent.sh",
+            "bin/check_commit_msg.sh",
+            "bin/clean-diff",
+            "bin/compare-cvelists.sh",
+            "bin/crypto_bench",
+            "bin/cws2fws",
+            "bin/dvd2concat",
+            "bin/enc_recon_frame_test",
+            "bin/enum_options",
+            "bin/ffescape",
+            "bin/ffeval",
+            "bin/ffhash",
+            "bin/ffmpeg",
+            "bin/ffplay",
+            "bin/ffprobe",
+            "bin/fourcc2pixfmt",
+            "bin/gen-rc",
+            "bin/general_assembly.pl",
+            "bin/graph2dot",
+            "bin/indent_arm_assembly.pl",
+            "bin/ismindex",
+            "bin/loudnorm.rb",
+            "bin/make_chlayout_test",
+            "bin/merge-all-source-plugins",
+            "bin/missing_codec_desc",
+            "bin/murge",
+            "bin/normalize.py",
+            "bin/patcheck",
+            "bin/pktdumper",
+            "bin/plotframes",
+            "bin/probetest",
+            "bin/qt-faststart",
+            "bin/scale_slice_test",
+            "bin/seek_print",
+            "bin/sidxindex",
+            "bin/source2c",
+            "bin/target_dec_fate.sh",
+            "bin/trasher",
+            "bin/uncoded_frame",
+            "bin/unwrap-diff",
+            "bin/update-checkasm.sh",
+            "bin/venc_data_dump",
+            "bin/zmqshell.py",
+            "include/libavcodec/ac3_parser.h",
+            "include/libavcodec/adts_parser.h",
+            "include/libavcodec/avcodec.h",
+            "include/libavcodec/avdct.h",
+            "include/libavcodec/bsf.h",
+            "include/libavcodec/codec.h",
+            "include/libavcodec/codec_desc.h",
+            "include/libavcodec/codec_id.h",
+            "include/libavcodec/codec_par.h",
+            "include/libavcodec/d3d11va.h",
+            "include/libavcodec/defs.h",
+            "include/libavcodec/dirac.h",
+            "include/libavcodec/dv_profile.h",
+            "include/libavcodec/dxva2.h",
+            "include/libavcodec/exif.h",
+            "include/libavcodec/jni.h",
+            "include/libavcodec/mediacodec.h",
+            "include/libavcodec/packet.h",
+            "include/libavcodec/qsv.h",
+            "include/libavcodec/smpte_436m.h",
+            "include/libavcodec/vdpau.h",
+            "include/libavcodec/version.h",
+            "include/libavcodec/version_major.h",
+            "include/libavcodec/videotoolbox.h",
+            "include/libavcodec/vorbis_parser.h",
+            "include/libavdevice/avdevice.h",
+            "include/libavdevice/version.h",
+            "include/libavdevice/version_major.h",
+            "include/libavfilter/avfilter.h",
+            "include/libavfilter/buffersink.h",
+            "include/libavfilter/buffersrc.h",
+            "include/libavfilter/version.h",
+            "include/libavfilter/version_major.h",
+            "include/libavformat/avformat.h",
+            "include/libavformat/avio.h",
+            "include/libavformat/version.h",
+            "include/libavformat/version_major.h",
+            "include/libavutil/adler32.h",
+            "include/libavutil/aes.h",
+            "include/libavutil/aes_ctr.h",
+            "include/libavutil/ambient_viewing_environment.h",
+            "include/libavutil/attributes.h",
+            "include/libavutil/audio_fifo.h",
+            "include/libavutil/avassert.h",
+            "include/libavutil/avconfig.h",
+            "include/libavutil/avstring.h",
+            "include/libavutil/avutil.h",
+            "include/libavutil/base64.h",
+            "include/libavutil/blowfish.h",
+            "include/libavutil/bprint.h",
+            "include/libavutil/bswap.h",
+            "include/libavutil/buffer.h",
+            "include/libavutil/camellia.h",
+            "include/libavutil/cast5.h",
+            "include/libavutil/channel_layout.h",
+            "include/libavutil/common.h",
+            "include/libavutil/container_fifo.h",
+            "include/libavutil/cpu.h",
+            "include/libavutil/crc.h",
+            "include/libavutil/csp.h",
+            "include/libavutil/des.h",
+            "include/libavutil/detection_bbox.h",
+            "include/libavutil/dict.h",
+            "include/libavutil/display.h",
+            "include/libavutil/dovi_meta.h",
+            "include/libavutil/downmix_info.h",
+            "include/libavutil/encryption_info.h",
+            "include/libavutil/error.h",
+            "include/libavutil/eval.h",
+            "include/libavutil/executor.h",
+            "include/libavutil/ffversion.h",
+            "include/libavutil/fifo.h",
+            "include/libavutil/file.h",
+            "include/libavutil/film_grain_params.h",
+            "include/libavutil/frame.h",
+            "include/libavutil/gain_map.h",
+            "include/libavutil/hash.h",
+            "include/libavutil/hdr_dynamic_metadata.h",
+            "include/libavutil/hdr_dynamic_vivid_metadata.h",
+            "include/libavutil/hmac.h",
+            "include/libavutil/hwcontext.h",
+            "include/libavutil/hwcontext_amf.h",
+            "include/libavutil/hwcontext_cuda.h",
+            "include/libavutil/hwcontext_d3d11va.h",
+            "include/libavutil/hwcontext_d3d12va.h",
+            "include/libavutil/hwcontext_drm.h",
+            "include/libavutil/hwcontext_dxva2.h",
+            "include/libavutil/hwcontext_mediacodec.h",
+            "include/libavutil/hwcontext_oh.h",
+            "include/libavutil/hwcontext_opencl.h",
+            "include/libavutil/hwcontext_qsv.h",
+            "include/libavutil/hwcontext_vaapi.h",
+            "include/libavutil/hwcontext_vdpau.h",
+            "include/libavutil/hwcontext_videotoolbox.h",
+            "include/libavutil/hwcontext_vulkan.h",
+            "include/libavutil/iamf.h",
+            "include/libavutil/imgutils.h",
+            "include/libavutil/intfloat.h",
+            "include/libavutil/intreadwrite.h",
+            "include/libavutil/lfg.h",
+            "include/libavutil/log.h",
+            "include/libavutil/lzo.h",
+            "include/libavutil/macros.h",
+            "include/libavutil/mastering_display_metadata.h",
+            "include/libavutil/mathematics.h",
+            "include/libavutil/md5.h",
+            "include/libavutil/mem.h",
+            "include/libavutil/motion_vector.h",
+            "include/libavutil/murmur3.h",
+            "include/libavutil/opt.h",
+            "include/libavutil/parseutils.h",
+            "include/libavutil/pixdesc.h",
+            "include/libavutil/pixelutils.h",
+            "include/libavutil/pixfmt.h",
+            "include/libavutil/random_seed.h",
+            "include/libavutil/rational.h",
+            "include/libavutil/raw_color_params.h",
+            "include/libavutil/rc4.h",
+            "include/libavutil/refstruct.h",
+            "include/libavutil/replaygain.h",
+            "include/libavutil/ripemd.h",
+            "include/libavutil/samplefmt.h",
+            "include/libavutil/sha.h",
+            "include/libavutil/sha512.h",
+            "include/libavutil/spherical.h",
+            "include/libavutil/stereo3d.h",
+            "include/libavutil/tdrdi.h",
+            "include/libavutil/tea.h",
+            "include/libavutil/threadmessage.h",
+            "include/libavutil/time.h",
+            "include/libavutil/timecode.h",
+            "include/libavutil/timestamp.h",
+            "include/libavutil/tree.h",
+            "include/libavutil/twofish.h",
+            "include/libavutil/tx.h",
+            "include/libavutil/uuid.h",
+            "include/libavutil/version.h",
+            "include/libavutil/video_enc_params.h",
+            "include/libavutil/video_hint.h",
+            "include/libavutil/xtea.h",
+            "include/libswresample/swresample.h",
+            "include/libswresample/version.h",
+            "include/libswresample/version_major.h",
+            "include/libswscale/swscale.h",
+            "include/libswscale/version.h",
+            "include/libswscale/version_major.h",
+            "lib/libavcodec.a",
+            "lib/libavcodec.so",
+            "lib/libavcodec.so.63",
+            "lib/libavcodec.so.63.24.100",
+            "lib/libavdevice.a",
+            "lib/libavdevice.so",
+            "lib/libavdevice.so.63",
+            "lib/libavdevice.so.63.5.100",
+            "lib/libavfilter.a",
+            "lib/libavfilter.so",
+            "lib/libavfilter.so.12",
+            "lib/libavfilter.so.12.8.100",
+            "lib/libavformat.a",
+            "lib/libavformat.so",
+            "lib/libavformat.so.63",
+            "lib/libavformat.so.63.16.100",
+            "lib/libavutil.a",
+            "lib/libavutil.so",
+            "lib/libavutil.so.61",
+            "lib/libavutil.so.61.19.100",
+            "lib/libswresample.a",
+            "lib/libswresample.so",
+            "lib/libswresample.so.7",
+            "lib/libswresample.so.7.6.100",
+            "lib/libswscale.a",
+            "lib/libswscale.so",
+            "lib/libswscale.so.10",
+            "lib/libswscale.so.10.5.100",
+            "lib/pkgconfig/libavcodec.pc",
+            "lib/pkgconfig/libavdevice.pc",
+            "lib/pkgconfig/libavfilter.pc",
+            "lib/pkgconfig/libavformat.pc",
+            "lib/pkgconfig/libavutil.pc",
+            "lib/pkgconfig/libswresample.pc",
+            "lib/pkgconfig/libswscale.pc",
+            "sbom.spdx.json",
+            "share/ffmpeg/examples/Makefile",
+            "share/ffmpeg/examples/README",
+            "share/ffmpeg/examples/avio_http_serve_files.c",
+            "share/ffmpeg/examples/avio_list_dir.c",
+            "share/ffmpeg/examples/avio_read_callback.c",
+            "share/ffmpeg/examples/decode_audio.c",
+            "share/ffmpeg/examples/decode_filter_audio.c",
+            "share/ffmpeg/examples/decode_filter_video.c",
+            "share/ffmpeg/examples/decode_video.c",
+            "share/ffmpeg/examples/demux_decode.c",
+            "share/ffmpeg/examples/encode_audio.c",
+            "share/ffmpeg/examples/encode_video.c",
+            "share/ffmpeg/examples/extract_mvs.c",
+            "share/ffmpeg/examples/filter_audio.c",
+            "share/ffmpeg/examples/hw_decode.c",
+            "share/ffmpeg/examples/mux.c",
+            "share/ffmpeg/examples/qsv_decode.c",
+            "share/ffmpeg/examples/qsv_transcode.c",
+            "share/ffmpeg/examples/remux.c",
+            "share/ffmpeg/examples/resample_audio.c",
+            "share/ffmpeg/examples/scale_video.c",
+            "share/ffmpeg/examples/show_metadata.c",
+            "share/ffmpeg/examples/transcode.c",
+            "share/ffmpeg/examples/transcode_aac.c",
+            "share/ffmpeg/examples/vaapi_encode.c",
+            "share/ffmpeg/examples/vaapi_transcode.c",
+            "share/ffmpeg/ffprobe.xsd",
+            "share/ffmpeg/libvpx-1080p.ffpreset",
+            "share/ffmpeg/libvpx-1080p50_60.ffpreset",
+            "share/ffmpeg/libvpx-360p.ffpreset",
+            "share/ffmpeg/libvpx-720p.ffpreset",
+            "share/ffmpeg/libvpx-720p50_60.ffpreset",
+            "share/ffmpeg/python/tf_sess_config.py",
+            "share/man/man1/ffmpeg-all.1",
+            "share/man/man1/ffmpeg-bitstream-filters.1",
+            "share/man/man1/ffmpeg-codecs.1",
+            "share/man/man1/ffmpeg-devices.1",
+            "share/man/man1/ffmpeg-filters.1",
+            "share/man/man1/ffmpeg-formats.1",
+            "share/man/man1/ffmpeg-protocols.1",
+            "share/man/man1/ffmpeg-resampler.1",
+            "share/man/man1/ffmpeg-scaler.1",
+            "share/man/man1/ffmpeg-utils.1",
+            "share/man/man1/ffmpeg.1",
+            "share/man/man1/ffplay-all.1",
+            "share/man/man1/ffplay.1",
+            "share/man/man1/ffprobe-all.1",
+            "share/man/man1/ffprobe.1",
+            "share/man/man3/libavcodec.3",
+            "share/man/man3/libavdevice.3",
+            "share/man/man3/libavfilter.3",
+            "share/man/man3/libavformat.3",
+            "share/man/man3/libavutil.3",
+            "share/man/man3/libswresample.3",
+            "share/man/man3/libswscale.3"
+          ],
+          "installed_size": 70465296
+        }
+      }
+    }
+  }
+}

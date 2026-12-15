@@ -1,0 +1,104 @@
++ microdnf install git tar -y
+Downloading metadata...
+Downloading metadata...
+Downloading metadata...
+Downloading metadata...
+Downloading metadata...
+Package                                     Repository     Size
+Installing:                                                    
+ emacs-filesystem-1:26.1-15.el8_10.5.noarch baseos      72.1 kB
+ git-2.43.7-2.el8_10.x86_64                 appstream   94.1 kB
+ git-core-2.43.7-2.el8_10.x86_64            appstream   11.6 MB
+ git-core-doc-2.43.7-2.el8_10.noarch        appstream    3.2 MB
+ perl-Error-1:0.17025-2.el8.noarch          appstream   47.0 kB
+ perl-Git-2.43.7-2.el8_10.noarch            appstream   80.4 kB
+ perl-TermReadKey-2.37-7.el8.x86_64         appstream   41.0 kB
+ tar-2:1.30-13.el8_10.x86_64                baseos     865.6 kB
+Transaction Summary:
+ Installing:        8 packages
+ Reinstalling:      0 packages
+ Upgrading:         0 packages
+ Obsoleting:        0 packages
+ Removing:          0 packages
+ Downgrading:       0 packages
+Downloading packages...
+Running transaction test...
+Installing: git-core;2.43.7-2.el8_10;x86_64;appstream
+Installing: git-core-doc;2.43.7-2.el8_10;noarch;appstream
+Installing: perl-TermReadKey;2.37-7.el8;x86_64;appstream
+Installing: perl-Error;1:0.17025-2.el8;noarch;appstream
+Installing: emacs-filesystem;1:26.1-15.el8_10.5;noarch;baseos
+Installing: perl-Git;2.43.7-2.el8_10;noarch;appstream
+Installing: git;2.43.7-2.el8_10;x86_64;appstream
+Installing: tar;2:1.30-13.el8_10;x86_64;baseos
+Complete.
++ node --version
+v18.20.4
++ npm --version
+10.7.0
++ corepack --version
+0.28.0
++ corepack enable
++ export PATH=/runtime/node-v18.20.8-linux-x64/bin:/opt/rh/gcc-toolset-11/root/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++ PATH=/runtime/node-v18.20.8-linux-x64/bin:/opt/rh/gcc-toolset-11/root/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++ export COREPACK_HOME=/p/corepack
++ COREPACK_HOME=/p/corepack
++ export npm_config_cache=/p/npm-cache
++ npm_config_cache=/p/npm-cache
++ export YARN_CACHE_FOLDER=/p/yarn-cache
++ YARN_CACHE_FOLDER=/p/yarn-cache
++ export COREPACK_NPM_REGISTRY=https://registry.npmjs.org
++ COREPACK_NPM_REGISTRY=https://registry.npmjs.org
++ export npm_config_registry=https://registry.npmjs.org
++ npm_config_registry=https://registry.npmjs.org
++ export npm_config_user_agent=hardening-census/0.1
++ npm_config_user_agent=hardening-census/0.1
++ export npm_config_fetch_retries=2
++ npm_config_fetch_retries=2
++ test -d /p/source
++ mkdir /p/source
++ tar -xzf /inputs/watcher-master.tar.gz --strip-components=1 --no-same-owner -C /p/source
++ cd /p/source
++ node --version
+v18.20.8
++ npm --version
+10.8.2
++ corepack --version
+0.32.0
++ yarn --version
+! Corepack is about to download https://registry.npmjs.org/yarn/-/yarn-1.22.22.tgz
+! The local project doesn't define a 'packageManager' field. Corepack will now add one referencing yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e.
+! For more details about this field, consult the documentation at https://nodejs.org/api/packages.html#packagemanager
+
+1.22.22
++ yarn --frozen-lockfile --ignore-scripts --network-concurrency 8
+yarn install v1.22.22
+[1/5] Validating package.json...
+[2/5] Resolving packages...
+[3/5] Fetching packages...
+[4/5] Linking dependencies...
+[5/5] Building fresh packages...
+warning Ignored scripts due to flag.
+Done in 23.36s.
++ node -p 'require("prebuildify/package.json").version'
+6.0.1
++ node -p 'require("mocha/package.json").version'
+9.1.1
+++ node -p 'Object.keys(require("./package.json").dependencies).map(n => n+"@"+require(n+"/package.json").version).join(" ")'
++ npm cache add /inputs/watcher-top.tgz detect-libc@2.0.3 is-glob@4.0.3 node-addon-api@7.0.0 picomatch@4.0.4
++ mkdir -p /p/parcel
++ cd /p/parcel
++ printf '%s\n' '{"name":"parcel-watcher-pilot","version":"1.0.0","private":true,"dependencies":{"parcel":"2.16.4","@parcel/watcher":"2.6.0"}}'
++ npm install --ignore-scripts --no-audit --no-fund --fetch-retries=2 --maxsockets=8
+
+added 118 packages in 14s
++ npm ls parcel @parcel/watcher @parcel/watcher-linux-x64-glibc --all
+parcel-watcher-pilot@1.0.0 /p/parcel
++-- @parcel/watcher@2.6.0
+| `-- @parcel/watcher-linux-x64-glibc@2.6.0
+`-- parcel@2.16.4
+  `-- @parcel/fs@2.16.4
+    `-- @parcel/watcher@2.6.0 deduped
+
++ sha256sum package-lock.json
+872992f0966638f52e12375fb6e026216ccef40447559fc5b64332622f66305e  package-lock.json

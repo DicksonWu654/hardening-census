@@ -1,0 +1,16 @@
++ bwrap --unshare-all --uid 0 --gid 0 --cap-add CAP_SYS_CHROOT --cap-add CAP_DAC_OVERRIDE --cap-add CAP_FOWNER --die-with-parent --ro-bind /usr /usr --symlink usr/lib /lib --symlink usr/lib64 /lib64 --tmpfs /rootfs --proc /rootfs/proc --dev /rootfs/dev --ro-bind /pilot/fedora-shstk/tmp/fedora45-stock.tar /container.tar --ro-bind /pilot/fedora-shstk/tmp/fedora45-stock-members.txt /members --ro-bind /pilot/fedora-shstk/artifacts /rootfs/artifacts --ro-bind /pilot/fedora-shstk/logs/runtime /rootfs/runtime --ro-bind /pilot/fedora-shstk/tmp/inputs /rootfs/inputs --clearenv --setenv PATH /usr/sbin:/usr/bin:/sbin:/bin --setenv HOME /tmp /usr/bin/bash -c '
+set -e
+mkdir -p /rootfs/usr/bin /rootfs/usr/lib64 /rootfs/etc /rootfs/tmp
+tar --no-same-owner --no-recursion -xf /container.tar -C /rootfs -T /members || test "$?" -eq 2
+sha256sum /rootfs/usr/bin/python3.14 /rootfs/usr/lib64/libpython3.14.so.1.0 /rootfs/usr/lib64/libc.so.6 /rootfs/usr/lib64/libm.so.6 /rootfs/usr/lib64/ld-linux-x86-64.so.2 >&2
+exec chroot /rootfs /usr/bin/python3.14 -IS "$@"
+' bash /runtime/run.py msgpack-builder-stock msgpack-cet numpy-firstparty
+tar: proc: Cannot utime: Operation not permitted
+tar: proc: Cannot change mode to rwxr-xr-x: Operation not permitted
+tar: Unexpected EOF in archive
+tar: Error is not recoverable: exiting now
+5c9c797d03d53f6b794e45149567655d24ae00f4969aa8ee45c478d0a07256a5  /rootfs/usr/bin/python3.14
+6c877941f22a1feab6b2093f059f7fd2d6c72c8f3ecc2d21f668a6d5858aad8e  /rootfs/usr/lib64/libpython3.14.so.1.0
+1a5ca50598f2e49888a4ec486a7675888a02072753487ad310734021b6b4f512  /rootfs/usr/lib64/libc.so.6
+3244b7de99364c5cb8f743519edc41b1f7d125cf440f5aca27e2dcc32e888c3e  /rootfs/usr/lib64/libm.so.6
+b7e1a25492d68a62ced6ce8de70af79b02090e5e05431f706a18547514f845a7  /rootfs/usr/lib64/ld-linux-x86-64.so.2

@@ -1,0 +1,172 @@
+
+Node 10.16.3 baseline
+{"http_parser":"2.8.0","node":"10.16.3","v8":"6.8.275.32-node.54","uv":"1.28.0","zlib":"1.2.11","brotli":"1.0.7","ares":"1.15.0","modules":"64","nghttp2":"1.39.2","napi":"4","openssl":"1.1.1c","icu":"64.2","unicode":"12.1","cldr":"35.1","tz":"2019a"}
+glibc 2.28
+Top-level API
+/p/installed/baseline/node_modules/@parcel/watcher/index.js:35
+  if (err?.code !== 'MODULE_NOT_FOUND') {
+          ^
+
+SyntaxError: Unexpected token .
+    at Module._compile (internal/modules/cjs/loader.js:723:23)
+    at Object.Module._extensions..js (internal/modules/cjs/loader.js:789:10)
+    at Module.load (internal/modules/cjs/loader.js:653:32)
+    at tryModuleLoad (internal/modules/cjs/loader.js:593:12)
+    at Function.Module._load (internal/modules/cjs/loader.js:585:3)
+    at Module.require (internal/modules/cjs/loader.js:692:17)
+    at require (internal/modules/cjs/helpers.js:25:18)
+    at Object.<anonymous> (/inputs/api-run.js:4:17)
+    at Module._compile (internal/modules/cjs/loader.js:778:30)
+    at Object.Module._extensions..js (internal/modules/cjs/loader.js:789:10)
+Top-level API status=1
+Direct platform import
+WATCHER_DLOPEN /p/installed/baseline/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea
+getEventsSince,subscribe,unsubscribe,writeSnapshot
+Direct platform import status=0
+Direct platform snapshot
+WATCHER_DLOPEN /p/installed/baseline/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea
+snapshot written
+Direct platform snapshot status=0
+Direct platform subscribe
+WATCHER_DLOPEN /p/installed/baseline/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea
+subscribed and unsubscribed
+Direct platform subscribe status=0
+Direct platform import with LD_BIND_NOW=1
+WATCHER_DLOPEN /p/installed/baseline/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea
+getEventsSince,subscribe,unsubscribe,writeSnapshot
+Direct platform import with LD_BIND_NOW=1 status=0
+
+Node 10.16.3 candidate
+{"http_parser":"2.8.0","node":"10.16.3","v8":"6.8.275.32-node.54","uv":"1.28.0","zlib":"1.2.11","brotli":"1.0.7","ares":"1.15.0","modules":"64","nghttp2":"1.39.2","napi":"4","openssl":"1.1.1c","icu":"64.2","unicode":"12.1","cldr":"35.1","tz":"2019a"}
+glibc 2.28
+Top-level API
+/p/installed/candidate/node_modules/@parcel/watcher/index.js:35
+  if (err?.code !== 'MODULE_NOT_FOUND') {
+          ^
+
+SyntaxError: Unexpected token .
+    at Module._compile (internal/modules/cjs/loader.js:723:23)
+    at Object.Module._extensions..js (internal/modules/cjs/loader.js:789:10)
+    at Module.load (internal/modules/cjs/loader.js:653:32)
+    at tryModuleLoad (internal/modules/cjs/loader.js:593:12)
+    at Function.Module._load (internal/modules/cjs/loader.js:585:3)
+    at Module.require (internal/modules/cjs/loader.js:692:17)
+    at require (internal/modules/cjs/helpers.js:25:18)
+    at Object.<anonymous> (/inputs/api-run.js:4:17)
+    at Module._compile (internal/modules/cjs/loader.js:778:30)
+    at Object.Module._extensions..js (internal/modules/cjs/loader.js:789:10)
+Top-level API status=1
+Direct platform import
+WATCHER_DLOPEN /p/installed/candidate/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node 6de961a1202c06ebccdcdf1e02fc3599e51791ce2ab0bd6d41a60c1dda1d7c05
+getEventsSince,subscribe,unsubscribe,writeSnapshot
+Direct platform import status=0
+Direct platform snapshot
+WATCHER_DLOPEN /p/installed/candidate/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node 6de961a1202c06ebccdcdf1e02fc3599e51791ce2ab0bd6d41a60c1dda1d7c05
+snapshot written
+Direct platform snapshot status=0
+Direct platform subscribe
+WATCHER_DLOPEN /p/installed/candidate/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node 6de961a1202c06ebccdcdf1e02fc3599e51791ce2ab0bd6d41a60c1dda1d7c05
+subscribed and unsubscribed
+Direct platform subscribe status=0
+Direct platform import with LD_BIND_NOW=1
+WATCHER_DLOPEN /p/installed/candidate/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node 6de961a1202c06ebccdcdf1e02fc3599e51791ce2ab0bd6d41a60c1dda1d7c05
+getEventsSince,subscribe,unsubscribe,writeSnapshot
+Direct platform import with LD_BIND_NOW=1 status=0
+
+Node 10.17.0 baseline
+{"http_parser":"2.8.0","node":"10.17.0","v8":"6.8.275.32-node.54","uv":"1.28.0","zlib":"1.2.11","brotli":"1.0.7","ares":"1.15.0","modules":"64","nghttp2":"1.39.2","napi":"5","openssl":"1.1.1d","icu":"64.2","unicode":"12.1","cldr":"35.1","tz":"2019a"}
+glibc 2.28
+Top-level API
+/p/installed/baseline/node_modules/@parcel/watcher/index.js:35
+  if (err?.code !== 'MODULE_NOT_FOUND') {
+          ^
+
+SyntaxError: Unexpected token .
+    at Module._compile (internal/modules/cjs/loader.js:723:23)
+    at Object.Module._extensions..js (internal/modules/cjs/loader.js:789:10)
+    at Module.load (internal/modules/cjs/loader.js:653:32)
+    at tryModuleLoad (internal/modules/cjs/loader.js:593:12)
+    at Function.Module._load (internal/modules/cjs/loader.js:585:3)
+    at Module.require (internal/modules/cjs/loader.js:692:17)
+    at require (internal/modules/cjs/helpers.js:25:18)
+    at Object.<anonymous> (/inputs/api-run.js:4:17)
+    at Module._compile (internal/modules/cjs/loader.js:778:30)
+    at Object.Module._extensions..js (internal/modules/cjs/loader.js:789:10)
+Top-level API status=1
+Direct platform import
+WATCHER_DLOPEN /p/installed/baseline/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea
+getEventsSince,subscribe,unsubscribe,writeSnapshot
+Direct platform import status=0
+Direct platform snapshot
+WATCHER_DLOPEN /p/installed/baseline/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea
+snapshot written
+Direct platform snapshot status=0
+Direct platform subscribe
+WATCHER_DLOPEN /p/installed/baseline/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea
+subscribed and unsubscribed
+Direct platform subscribe status=0
+Direct platform import with LD_BIND_NOW=1
+WATCHER_DLOPEN /p/installed/baseline/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea
+getEventsSince,subscribe,unsubscribe,writeSnapshot
+Direct platform import with LD_BIND_NOW=1 status=0
+
+Node 10.17.0 candidate
+{"http_parser":"2.8.0","node":"10.17.0","v8":"6.8.275.32-node.54","uv":"1.28.0","zlib":"1.2.11","brotli":"1.0.7","ares":"1.15.0","modules":"64","nghttp2":"1.39.2","napi":"5","openssl":"1.1.1d","icu":"64.2","unicode":"12.1","cldr":"35.1","tz":"2019a"}
+glibc 2.28
+Top-level API
+/p/installed/candidate/node_modules/@parcel/watcher/index.js:35
+  if (err?.code !== 'MODULE_NOT_FOUND') {
+          ^
+
+SyntaxError: Unexpected token .
+    at Module._compile (internal/modules/cjs/loader.js:723:23)
+    at Object.Module._extensions..js (internal/modules/cjs/loader.js:789:10)
+    at Module.load (internal/modules/cjs/loader.js:653:32)
+    at tryModuleLoad (internal/modules/cjs/loader.js:593:12)
+    at Function.Module._load (internal/modules/cjs/loader.js:585:3)
+    at Module.require (internal/modules/cjs/loader.js:692:17)
+    at require (internal/modules/cjs/helpers.js:25:18)
+    at Object.<anonymous> (/inputs/api-run.js:4:17)
+    at Module._compile (internal/modules/cjs/loader.js:778:30)
+    at Object.Module._extensions..js (internal/modules/cjs/loader.js:789:10)
+Top-level API status=1
+Direct platform import
+WATCHER_DLOPEN /p/installed/candidate/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node 6de961a1202c06ebccdcdf1e02fc3599e51791ce2ab0bd6d41a60c1dda1d7c05
+getEventsSince,subscribe,unsubscribe,writeSnapshot
+Direct platform import status=0
+Direct platform snapshot
+WATCHER_DLOPEN /p/installed/candidate/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node 6de961a1202c06ebccdcdf1e02fc3599e51791ce2ab0bd6d41a60c1dda1d7c05
+snapshot written
+Direct platform snapshot status=0
+Direct platform subscribe
+WATCHER_DLOPEN /p/installed/candidate/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node 6de961a1202c06ebccdcdf1e02fc3599e51791ce2ab0bd6d41a60c1dda1d7c05
+subscribed and unsubscribed
+Direct platform subscribe status=0
+Direct platform import with LD_BIND_NOW=1
+WATCHER_DLOPEN /p/installed/candidate/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node 6de961a1202c06ebccdcdf1e02fc3599e51791ce2ab0bd6d41a60c1dda1d7c05
+getEventsSince,subscribe,unsubscribe,writeSnapshot
+Direct platform import with LD_BIND_NOW=1 status=0
+
+Node 14.0.0 baseline
+{"node":"14.0.0","v8":"8.1.307.30-node.30","uv":"1.37.0","zlib":"1.2.11","brotli":"1.0.7","ares":"1.16.0","modules":"83","nghttp2":"1.40.0","napi":"6","llhttp":"2.0.4","openssl":"1.1.1f","cldr":"36.1","icu":"66.1","tz":"2019c","unicode":"13.0"}
+glibc 2.28
+Top-level API
+WATCHER_DLOPEN /p/installed/baseline/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea
+{"exports":["getEventsSince","subscribe","unsubscribe","writeSnapshot"],"live":[{"path":"/tmp/watcher-pilot-N7273c/watched/change.txt","type":"create"}],"since":[{"path":"/tmp/watcher-pilot-N7273c/watched/change.txt","type":"create"}],"unsubscribed":true}
+Top-level API status=0
+Direct platform import
+WATCHER_DLOPEN /p/installed/baseline/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea
+getEventsSince,subscribe,unsubscribe,writeSnapshot
+Direct platform import status=0
+
+Node 14.0.0 candidate
+{"node":"14.0.0","v8":"8.1.307.30-node.30","uv":"1.37.0","zlib":"1.2.11","brotli":"1.0.7","ares":"1.16.0","modules":"83","nghttp2":"1.40.0","napi":"6","llhttp":"2.0.4","openssl":"1.1.1f","cldr":"36.1","icu":"66.1","tz":"2019c","unicode":"13.0"}
+glibc 2.28
+Top-level API
+WATCHER_DLOPEN /p/installed/candidate/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node 6de961a1202c06ebccdcdf1e02fc3599e51791ce2ab0bd6d41a60c1dda1d7c05
+{"exports":["getEventsSince","subscribe","unsubscribe","writeSnapshot"],"live":[{"path":"/tmp/watcher-pilot-KMbE7J/watched/change.txt","type":"create"}],"since":[{"path":"/tmp/watcher-pilot-KMbE7J/watched/change.txt","type":"create"}],"unsubscribed":true}
+Top-level API status=0
+Direct platform import
+WATCHER_DLOPEN /p/installed/candidate/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node 6de961a1202c06ebccdcdf1e02fc3599e51791ce2ab0bd6d41a60c1dda1d7c05
+getEventsSince,subscribe,unsubscribe,writeSnapshot
+Direct platform import status=0

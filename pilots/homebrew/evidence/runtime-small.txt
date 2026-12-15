@@ -1,0 +1,1828 @@
+Filesystem                        1024-blocks      Used Available Capacity Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv   957682616 811953548 105703492      89% /
+Filesystem                        1024-blocks      Used Available Capacity Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv   957682616 811954244 105702796      89% /
++ 4: lane=runtime
++ 5: shift
++ 6: [[ -z /pilot/out ]]
++ 13: repo=/opt/homebrew/Homebrew
++ 14: core=/opt/homebrew/Homebrew/Library/Taps/homebrew/homebrew-core
++ 15: brew_commit=013bf00d550d9645bbbb3bc62071157d5069ec9f
++ 16: core_commit=2885c0b01d5df0145ead63a1745dadf3fdf8e5f1
++ 17: git -C /opt/homebrew/Homebrew cat-file -e '013bf00d550d9645bbbb3bc62071157d5069ec9f^{commit}'
++ 21: git -C /opt/homebrew/Homebrew checkout --detach 013bf00d550d9645bbbb3bc62071157d5069ec9f
+HEAD is now at 013bf00d55 Merge pull request #24968 from Homebrew/doctor-unlinked-conflicts
+++ 22: git -C /opt/homebrew/Homebrew/Library/Taps/homebrew/homebrew-core rev-parse HEAD
++ 22: test 2885c0b01d5df0145ead63a1745dadf3fdf8e5f1 = 2885c0b01d5df0145ead63a1745dadf3fdf8e5f1
++ 23: git -C /opt/homebrew/Homebrew describe --tags --exact-match
+7.0.21
++ 24: git -C /opt/homebrew/Homebrew/Library/Taps/homebrew/homebrew-core log -1 '--format=%H %cI %s'
+2885c0b01d5df0145ead63a1745dadf3fdf8e5f1 2026-12-12T03:10:00Z Merge pull request #331659 from Homebrew/bump-gam-7.56.02
++ 25: [[ runtime == fetch-gems ]]
++ 31: [[ runtime == fetch ]]
++ 39: [[ runtime == fetch-dependent ]]
++ 47: [[ runtime == now ]]
++ 52: [[ runtime == stock ]]
++ 52: [[ runtime == now ]]
++ 52: [[ runtime == smoke ]]
++ 52: [[ runtime == runtime ]]
++ 53: mkdir -p /workspace/linuxbrew/.cache/Homebrew/downloads
++ 54: cp -as /pilot/cache/downloads/. /workspace/linuxbrew/.cache/Homebrew/downloads/
++ 55: vendor=/opt/homebrew/Homebrew/Library/Homebrew/vendor
++ 56: [[ -f /pilot/gems/bundle.tar.gz ]]
++ 59: ruby=/opt/homebrew/Homebrew/Library/Homebrew/vendor/portable-ruby/4.0.10/bin/ruby
+++ 60: /opt/homebrew/Homebrew/Library/Homebrew/vendor/portable-ruby/4.0.10/bin/ruby -rrbconfig -e 'print RbConfig::CONFIG["ruby_version"]'
++ 60: gemdir=/opt/homebrew/Homebrew/Library/Homebrew/vendor/bundle/ruby/4.0.0
++ 61: for pkg in /pilot/input/gems/*.gem
+++ 62: basename /pilot/input/gems/hana-1.3.7.gem .gem
++ 62: pkgname=hana-1.3.7
++ 63: [[ ! -f /opt/homebrew/Homebrew/Library/Homebrew/vendor/bundle/ruby/4.0.0/specifications/hana-1.3.7.gemspec ]]
++ 61: for pkg in /pilot/input/gems/*.gem
+++ 62: basename /pilot/input/gems/json_schemer-2.5.0.gem .gem
++ 62: pkgname=json_schemer-2.5.0
++ 63: [[ ! -f /opt/homebrew/Homebrew/Library/Homebrew/vendor/bundle/ruby/4.0.0/specifications/json_schemer-2.5.0.gemspec ]]
++ 61: for pkg in /pilot/input/gems/*.gem
+++ 62: basename /pilot/input/gems/minitest-6.1.0.gem .gem
++ 62: pkgname=minitest-6.1.0
++ 63: [[ ! -f /opt/homebrew/Homebrew/Library/Homebrew/vendor/bundle/ruby/4.0.0/specifications/minitest-6.1.0.gemspec ]]
++ 61: for pkg in /pilot/input/gems/*.gem
+++ 62: basename /pilot/input/gems/regexp_parser-2.13.4.gem .gem
++ 62: pkgname=regexp_parser-2.13.4
++ 63: [[ ! -f /opt/homebrew/Homebrew/Library/Homebrew/vendor/bundle/ruby/4.0.0/specifications/regexp_parser-2.13.4.gemspec ]]
++ 61: for pkg in /pilot/input/gems/*.gem
+++ 62: basename /pilot/input/gems/simpleidn-0.3.0.gem .gem
++ 62: pkgname=simpleidn-0.3.0
++ 63: [[ ! -f /opt/homebrew/Homebrew/Library/Homebrew/vendor/bundle/ruby/4.0.0/specifications/simpleidn-0.3.0.gemspec ]]
++ 61: for pkg in /pilot/input/gems/*.gem
+++ 62: basename /pilot/input/gems/sorbet-runtime-0.6.13729.gem .gem
++ 62: pkgname=sorbet-runtime-0.6.13729
++ 63: [[ ! -f /opt/homebrew/Homebrew/Library/Homebrew/vendor/bundle/ruby/4.0.0/specifications/sorbet-runtime-0.6.13729.gemspec ]]
++ 64: disk
++ 10: df -Pk / /pilot/out
+Filesystem                        1024-blocks      Used Available Capacity Mounted on
+overlay                               8388608      5792   8382816       1% /
+/dev/mapper/ubuntu--vg-ubuntu--lv   957682616 811956968 105700072      89% /pilot/out
+++ 11: df -Pk /pilot/out
+++ 11: awk 'NR==2{print $4}'
++ 11: test 105700064 -gt 94371840
++ 65: /opt/homebrew/Homebrew/Library/Homebrew/vendor/portable-ruby/4.0.10/bin/ruby /opt/homebrew/Homebrew/Library/Homebrew/vendor/portable-ruby/4.0.10/bin/gem install --local --ignore-dependencies --no-document --install-dir /opt/homebrew/Homebrew/Library/Homebrew/vendor/bundle/ruby/4.0.0 /pilot/input/gems/sorbet-runtime-0.6.13729.gem
+Successfully installed sorbet-runtime-0.6.13729
+1 gem installed
++ 68: printf '%s\n' bottle formula_test
++ 71: brew --version
+Homebrew 7.0.21
+Homebrew/homebrew-core (git revision 2885c0b; last commit 2026-12-12)
++ 72: brew config
++ 73: brew doctor
++ 73: doctor_rc=1
++ 74: printf '%s\n' 1
++ 87: [[ runtime == probe ]]
++ 87: [[ runtime == now-probe ]]
++ 94: [[ runtime == runtime ]]
++ 95: bash /pilot/evidence/runtime.sh small 19
++ 4: group=small
++ 5: cpu=19
++ 6: cd /pilot/out
++ 11: unset LD_BIND_NOW LD_PRELOAD LD_LIBRARY_PATH LD_DEBUG
++ 12: prefix=/opt/homebrew
++ 13: versions=(['sqlite']='3.55.0' ['zstd']='1.6.0' ['ffmpeg']='9.1')
++ 13: declare -A versions
++ 14: [[ small == small ]]
++ 15: names=(sqlite zstd)
++ 16: dependent=python@3.14
++ 21: mkdir -p /tmp/pilot-pour
++ 22: for variant in published stock now
++ 23: for name in "${names[@]}"
++ 24: [[ published == published ]]
++ 25: bottle=/tmp/pilot-pour/sqlite--3.55.0.x86_64_linux.bottle.tar.gz
++ 26: cp /pilot/artifacts/sqlite-published.tar.gz /tmp/pilot-pour/sqlite--3.55.0.x86_64_linux.bottle.tar.gz
++ 33: disk
++ 8: df -Pk / /pilot/out
+Filesystem                        1024-blocks      Used Available Capacity Mounted on
+overlay                               8388608     14932   8373676       1% /
+/dev/mapper/ubuntu--vg-ubuntu--lv   957682616 811981904 105675136      89% /pilot/out
+++ 9: df -Pk /pilot/out
+++ 9: awk 'NR==2{print $4}'
++ 9: test 105674980 -gt 94371840
++ 34: brew install --verbose /tmp/pilot-pour/sqlite--3.55.0.x86_64_linux.bottle.tar.gz
+==> Fetching downloads for: sqlite
+==> Would install 1 formula:
+sqlite 3.55.0
+==> Would install 3 dependencies for sqlite:
+ncurses         6.6
+readline        8.3.6
+zlib-ng-compat  2.3.3_1
+==> Verifying checksum for '1d5b1de3407effdd8e2c873b0ebec1b24f303c01d9365645ee6c48f873ae02b3--ncurses-6.6.bottle_manifest.json'
+==> Verifying checksum for 'a34a5108ff35d2b05751d79a536cce137930de771c2404cb9f87c048fd6e5560--ncurses--6.6.x86_64_linux.bottle.tar.gz'
+==> Verifying checksum for '6305bcba233d7f3be256f60eea080bfed6284cbe59ef013f45f611fbd342e55e--readline-8.3.6.bottle_manifest.json'
+==> Verifying checksum for 'aecfb22fc7b04a8427c3412414b85b028893946eb80bc60e386ab6174e016607--zlib-ng-compat-2.3.3_1-1.bottle_manifest.json'
+==> Verifying checksum for '23dde977a08c60e26db01a1177c1a3136b4ed05f3ddfd4fd1a62c45b7c3f8919--zlib-ng-compat--2.3.3_1.x86_64_linux.bottle.1.tar.gz'
+==> Verifying checksum for '07d3a52989cacf7e067a97f72b4e1dce944740a068311356c1f2254c9a22d506--readline--8.3.6.x86_64_linux.bottle.tar.gz'
+==> Verifying checksum for '23dde977a08c60e26db01a1177c1a3136b4ed05f3ddfd4fd1a62c45b7c3f8919--zlib-ng-compat--2.3.3_1.x86_64_linux.bottle.1.tar.gz'
+==> Verifying checksum for '07d3a52989cacf7e067a97f72b4e1dce944740a068311356c1f2254c9a22d506--readline--8.3.6.x86_64_linux.bottle.tar.gz'
+Warning: Landlock ABI 10 or later is required to deny all network access; found ABI 4. Applying the network restrictions supported by this kernel.
+==> Verifying checksum for 'a34a5108ff35d2b05751d79a536cce137930de771c2404cb9f87c048fd6e5560--ncurses--6.6.x86_64_linux.bottle.tar.gz'
+✔︎ Bottle zlib-ng-compat (2.3.3_1)
+✔︎ Bottle readline (8.3.6)
+✔︎ Bottle ncurses (6.6)
+==> Installing dependencies for sqlite: ncurses, readline and zlib-ng-compat
+==> Installing sqlite dependency: ncurses (6.6)
+==> Verifying checksum for '1d5b1de3407effdd8e2c873b0ebec1b24f303c01d9365645ee6c48f873ae02b3--ncurses-6.6.bottle_manifest.json'
+==> Verifying checksum for 'a34a5108ff35d2b05751d79a536cce137930de771c2404cb9f87c048fd6e5560--ncurses--6.6.x86_64_linux.bottle.tar.gz'
+==> Pouring ncurses--6.6.x86_64_linux.bottle.tar.gz
+==> Finishing up
+ln -s ../Cellar/ncurses/6.6/bin/captoinfo captoinfo
+ln -s ../Cellar/ncurses/6.6/bin/clear clear
+ln -s ../Cellar/ncurses/6.6/bin/infocmp infocmp
+ln -s ../Cellar/ncurses/6.6/bin/infotocap infotocap
+ln -s ../Cellar/ncurses/6.6/bin/ncurses6-config ncurses6-config
+ln -s ../Cellar/ncurses/6.6/bin/ncursesw6-config ncursesw6-config
+ln -s ../Cellar/ncurses/6.6/bin/reset reset
+ln -s ../Cellar/ncurses/6.6/bin/tabs tabs
+ln -s ../Cellar/ncurses/6.6/bin/tic tic
+ln -s ../Cellar/ncurses/6.6/bin/toe toe
+ln -s ../Cellar/ncurses/6.6/bin/tput tput
+ln -s ../Cellar/ncurses/6.6/bin/tset tset
+ln -s ../Cellar/ncurses/6.6/include/curses.h curses.h
+ln -s ../Cellar/ncurses/6.6/include/form.h form.h
+ln -s ../Cellar/ncurses/6.6/include/ncurses ncurses
+ln -s ../Cellar/ncurses/6.6/include/ncurses.h ncurses.h
+ln -s ../Cellar/ncurses/6.6/include/ncursesw ncursesw
+ln -s ../Cellar/ncurses/6.6/include/panel.h panel.h
+ln -s ../Cellar/ncurses/6.6/include/term.h term.h
+ln -s ../Cellar/ncurses/6.6/include/termcap.h termcap.h
+mkdir -p /opt/homebrew/share/man
+mkdir -p /opt/homebrew/share/man/man1
+ln -s ../../../Cellar/ncurses/6.6/share/man/man1/captoinfo.1 captoinfo.1
+ln -s ../../../Cellar/ncurses/6.6/share/man/man1/clear.1 clear.1
+ln -s ../../../Cellar/ncurses/6.6/share/man/man1/infocmp.1 infocmp.1
+ln -s ../../../Cellar/ncurses/6.6/share/man/man1/infotocap.1 infotocap.1
+ln -s ../../../Cellar/ncurses/6.6/share/man/man1/ncursesw6-config.1 ncursesw6-config.1
+ln -s ../../../Cellar/ncurses/6.6/share/man/man1/reset.1 reset.1
+ln -s ../../../Cellar/ncurses/6.6/share/man/man1/tabs.1 tabs.1
+ln -s ../../../Cellar/ncurses/6.6/share/man/man1/tic.1 tic.1
+ln -s ../../../Cellar/ncurses/6.6/share/man/man1/toe.1 toe.1
+ln -s ../../../Cellar/ncurses/6.6/share/man/man1/tput.1 tput.1
+ln -s ../../../Cellar/ncurses/6.6/share/man/man1/tset.1 tset.1
+mkdir -p /opt/homebrew/share/man/man3
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/A_COLOR.3ncurses A_COLOR.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/BC.3ncurses BC.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/CCHARW_MAX.3ncurses CCHARW_MAX.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/COLORS.3ncurses COLORS.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/COLOR_BLACK.3ncurses COLOR_BLACK.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/COLOR_BLUE.3ncurses COLOR_BLUE.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/COLOR_CYAN.3ncurses COLOR_CYAN.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/COLOR_GREEN.3ncurses COLOR_GREEN.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/COLOR_MAGENTA.3ncurses COLOR_MAGENTA.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/COLOR_PAIR.3ncurses COLOR_PAIR.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/COLOR_PAIRS.3ncurses COLOR_PAIRS.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/COLOR_RED.3ncurses COLOR_RED.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/COLOR_WHITE.3ncurses COLOR_WHITE.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/COLOR_YELLOW.3ncurses COLOR_YELLOW.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/COLS.3ncurses COLS.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/ERR.3ncurses ERR.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/ESCDELAY.3ncurses ESCDELAY.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/FALSE.3ncurses FALSE.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/LINES.3ncurses LINES.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/MEVENT.3ncurses MEVENT.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/NCURSES_SCREEN_CB.3ncurses NCURSES_SCREEN_CB.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/NCURSES_WINDOW_CB.3ncurses NCURSES_WINDOW_CB.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/OK.3ncurses OK.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/PAIR_NUMBER.3ncurses PAIR_NUMBER.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/PC.3ncurses PC.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/SCREEN.3ncurses SCREEN.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/SP.3ncurses SP.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/TABSIZE.3ncurses TABSIZE.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/TRUE.3ncurses TRUE.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/TYPE_ALNUM.3form TYPE_ALNUM.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/TYPE_ALPHA.3form TYPE_ALPHA.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/TYPE_ENUM.3form TYPE_ENUM.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/TYPE_INTEGER.3form TYPE_INTEGER.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/TYPE_IPV4.3form TYPE_IPV4.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/TYPE_NUMERIC.3form TYPE_NUMERIC.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/TYPE_REGEXP.3form TYPE_REGEXP.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/UP.3ncurses UP.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/WINDOW.3ncurses WINDOW.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/_nc_free_and_exit.3ncurses _nc_free_and_exit.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/_nc_free_tinfo.3ncurses _nc_free_tinfo.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/_nc_freeall.3ncurses _nc_freeall.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/_nc_tracebits.3ncurses _nc_tracebits.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/_traceattr.3ncurses _traceattr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/_traceattr2.3ncurses _traceattr2.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/_tracecchar_t.3ncurses _tracecchar_t.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/_tracecchar_t2.3ncurses _tracecchar_t2.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/_tracechar.3ncurses _tracechar.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/_tracechtype.3ncurses _tracechtype.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/_tracechtype2.3ncurses _tracechtype2.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/_tracedump.3ncurses _tracedump.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/_tracef.3ncurses _tracef.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/_tracemouse.3ncurses _tracemouse.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/acs_map.3ncurses acs_map.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/add_wch.3ncurses add_wch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/add_wchnstr.3ncurses add_wchnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/add_wchstr.3ncurses add_wchstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/addch.3ncurses addch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/addchnstr.3ncurses addchnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/addchstr.3ncurses addchstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/addnstr.3ncurses addnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/addnwstr.3ncurses addnwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/addstr.3ncurses addstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/addwstr.3ncurses addwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/alloc_pair.3ncurses alloc_pair.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/alloc_pair_sp.3ncurses alloc_pair_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/assume_default_colors.3ncurses assume_default_colors.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/assume_default_colors_sp.3ncurses assume_default_colors_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/attr.3ncurses attr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/attr_get.3ncurses attr_get.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/attr_off.3ncurses attr_off.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/attr_on.3ncurses attr_on.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/attr_set.3ncurses attr_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/attr_t.3ncurses attr_t.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/attributes.3menu attributes.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/attroff.3ncurses attroff.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/attron.3ncurses attron.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/attrset.3ncurses attrset.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/baudrate.3ncurses baudrate.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/baudrate_sp.3ncurses baudrate_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/beep.3ncurses beep.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/beep_sp.3ncurses beep_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/bkgd.3ncurses bkgd.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/bkgdset.3ncurses bkgdset.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/bkgrnd.3ncurses bkgrnd.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/bkgrndset.3ncurses bkgrndset.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/bool.3ncurses bool.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/boolcodes.3ncurses boolcodes.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/boolfnames.3ncurses boolfnames.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/boolnames.3ncurses boolnames.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/border.3ncurses border.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/border_set.3ncurses border_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/bottom_panel.3ncurses bottom_panel.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/box.3ncurses box.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/box_set.3ncurses box_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/can_change_color.3ncurses can_change_color.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/can_change_color_sp.3ncurses can_change_color_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/cbreak.3ncurses cbreak.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/cbreak_sp.3ncurses cbreak_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/cchar_t.3ncurses cchar_t.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/ceiling_panel.3ncurses ceiling_panel.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/chgat.3ncurses chgat.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/chtype.3ncurses chtype.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/clear.3ncurses clear.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/clearok.3ncurses clearok.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/clrtobot.3ncurses clrtobot.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/clrtoeol.3ncurses clrtoeol.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/color.3ncurses color.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/color_content.3ncurses color_content.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/color_content_sp.3ncurses color_content_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/color_set.3ncurses color_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/copywin.3ncurses copywin.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/cur_term.3ncurses cur_term.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/current_field.3form current_field.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/current_item.3menu current_item.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/curs_set.3ncurses curs_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/curs_set_sp.3ncurses curs_set_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/curs_sp_funcs.3ncurses curs_sp_funcs.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/curscr.3ncurses curscr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/curses.3ncurses curses.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/curses_trace.3ncurses curses_trace.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/curses_variables.3ncurses curses_variables.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/curses_version.3ncurses curses_version.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/cursor.3form cursor.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/cursor.3menu cursor.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/data.3form data.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/data_ahead.3form data_ahead.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/data_behind.3form data_behind.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/def_prog_mode.3ncurses def_prog_mode.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/def_prog_mode_sp.3ncurses def_prog_mode_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/def_shell_mode.3ncurses def_shell_mode.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/def_shell_mode_sp.3ncurses def_shell_mode_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/default_colors.3ncurses default_colors.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/define_key.3ncurses define_key.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/define_key_sp.3ncurses define_key_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/del_curterm.3ncurses del_curterm.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/del_curterm_sp.3ncurses del_curterm_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/del_panel.3ncurses del_panel.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/delay_output.3ncurses delay_output.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/delay_output_sp.3ncurses delay_output_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/delch.3ncurses delch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/deleteln.3ncurses deleteln.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/delscreen.3ncurses delscreen.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/delwin.3ncurses delwin.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/derwin.3ncurses derwin.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/doupdate.3ncurses doupdate.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/doupdate_sp.3ncurses doupdate_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/driver.3form driver.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/driver.3menu driver.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/dup_field.3form dup_field.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/dupwin.3ncurses dupwin.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/dynamic_field_info.3form dynamic_field_info.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/echo.3ncurses echo.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/echo_sp.3ncurses echo_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/echo_wchar.3ncurses echo_wchar.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/echochar.3ncurses echochar.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/endwin.3ncurses endwin.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/endwin_sp.3ncurses endwin_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/erase.3ncurses erase.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/erasechar.3ncurses erasechar.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/erasechar_sp.3ncurses erasechar_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/erasewchar.3ncurses erasewchar.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/erasewchar_sp.3ncurses erasewchar_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/exit_curses.3ncurses exit_curses.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/exit_terminfo.3ncurses exit_terminfo.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/extended_color_content.3ncurses extended_color_content.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/extended_color_content_sp.3ncurses extended_color_content_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/extended_pair_content.3ncurses extended_pair_content.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/extended_pair_content_sp.3ncurses extended_pair_content_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/extended_slk_color.3ncurses extended_slk_color.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/extended_slk_color_sp.3ncurses extended_slk_color_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/extensions.3ncurses extensions.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field.3form field.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_arg.3form field_arg.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_attributes.3form field_attributes.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_back.3form field_back.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_buffer.3form field_buffer.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_count.3form field_count.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_fore.3form field_fore.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_index.3form field_index.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_info.3form field_info.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_init.3form field_init.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_just.3form field_just.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_new.3form field_new.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_opts.3form field_opts.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_opts_off.3form field_opts_off.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_opts_on.3form field_opts_on.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_pad.3form field_pad.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_status.3form field_status.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_term.3form field_term.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_type.3form field_type.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_userptr.3form field_userptr.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/field_validation.3form field_validation.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/fieldtype.3form fieldtype.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/filter.3ncurses filter.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/filter_sp.3ncurses filter_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/find_pair.3ncurses find_pair.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/find_pair_sp.3ncurses find_pair_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/flash.3ncurses flash.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/flash_sp.3ncurses flash_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/flushinp.3ncurses flushinp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/flushinp_sp.3ncurses flushinp_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form.3form form.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_driver.3form form_driver.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_driver_w.3form form_driver_w.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_field.3form form_field.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_field_attributes.3form form_field_attributes.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_field_buffer.3form form_field_buffer.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_field_validation.3form form_field_validation.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_fields.3form form_fields.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_fieldtype.3form form_fieldtype.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_hook.3form form_hook.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_init.3form form_init.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_opts.3form form_opts.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_opts_off.3form form_opts_off.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_opts_on.3form form_opts_on.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_page.3form form_page.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_request_by_name.3form form_request_by_name.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_request_name.3form form_request_name.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_sub.3form form_sub.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_term.3form form_term.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_userptr.3form form_userptr.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_variables.3form form_variables.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/form_win.3form form_win.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/format.3menu format.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/free_field.3form free_field.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/free_fieldtype.3form free_fieldtype.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/free_form.3form free_form.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/free_item.3menu free_item.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/free_menu.3menu free_menu.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/free_pair.3ncurses free_pair.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/free_pair_sp.3ncurses free_pair_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/get_escdelay.3ncurses get_escdelay.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/get_escdelay_sp.3ncurses get_escdelay_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/get_wch.3ncurses get_wch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/get_wstr.3ncurses get_wstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getattrs.3ncurses getattrs.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getbegx.3ncurses getbegx.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getbegy.3ncurses getbegy.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getbegyx.3ncurses getbegyx.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getbkgd.3ncurses getbkgd.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getbkgrnd.3ncurses getbkgrnd.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getcchar.3ncurses getcchar.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getch.3ncurses getch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getcurx.3ncurses getcurx.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getcury.3ncurses getcury.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getmaxx.3ncurses getmaxx.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getmaxy.3ncurses getmaxy.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getmaxyx.3ncurses getmaxyx.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getmouse.3ncurses getmouse.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getmouse_sp.3ncurses getmouse_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getn_wstr.3ncurses getn_wstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getnstr.3ncurses getnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getparx.3ncurses getparx.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getpary.3ncurses getpary.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getparyx.3ncurses getparyx.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getstr.3ncurses getstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getsyx.3ncurses getsyx.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getwin.3ncurses getwin.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getwin_sp.3ncurses getwin_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/getyx.3ncurses getyx.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/ground_panel.3ncurses ground_panel.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/halfdelay.3ncurses halfdelay.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/halfdelay_sp.3ncurses halfdelay_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/has_colors.3ncurses has_colors.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/has_colors_sp.3ncurses has_colors_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/has_ic.3ncurses has_ic.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/has_ic_sp.3ncurses has_ic_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/has_il.3ncurses has_il.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/has_il_sp.3ncurses has_il_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/has_key.3ncurses has_key.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/has_key_sp.3ncurses has_key_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/has_mouse.3ncurses has_mouse.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/has_mouse_sp.3ncurses has_mouse_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/hide_panel.3ncurses hide_panel.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/hline.3ncurses hline.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/hline_set.3ncurses hline_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/hook.3form hook.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/hook.3menu hook.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/idcok.3ncurses idcok.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/idlok.3ncurses idlok.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/immedok.3ncurses immedok.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/in_wch.3ncurses in_wch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/in_wchnstr.3ncurses in_wchnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/in_wchstr.3ncurses in_wchstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/inch.3ncurses inch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/inchnstr.3ncurses inchnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/inchstr.3ncurses inchstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/init_color.3ncurses init_color.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/init_color_sp.3ncurses init_color_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/init_extended_color.3ncurses init_extended_color.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/init_extended_color_sp.3ncurses init_extended_color_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/init_extended_pair.3ncurses init_extended_pair.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/init_extended_pair_sp.3ncurses init_extended_pair_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/init_pair.3ncurses init_pair.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/init_pair_sp.3ncurses init_pair_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/initscr.3ncurses initscr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/innstr.3ncurses innstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/innwstr.3ncurses innwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/inopts.3ncurses inopts.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/ins_nwstr.3ncurses ins_nwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/ins_wch.3ncurses ins_wch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/ins_wstr.3ncurses ins_wstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/insch.3ncurses insch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/insdelln.3ncurses insdelln.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/insertln.3ncurses insertln.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/insnstr.3ncurses insnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/insstr.3ncurses insstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/instr.3ncurses instr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/intrflush.3ncurses intrflush.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/intrflush_sp.3ncurses intrflush_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/inwstr.3ncurses inwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_cbreak.3ncurses is_cbreak.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_cbreak_sp.3ncurses is_cbreak_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_cleared.3ncurses is_cleared.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_echo.3ncurses is_echo.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_echo_sp.3ncurses is_echo_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_idcok.3ncurses is_idcok.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_idlok.3ncurses is_idlok.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_immedok.3ncurses is_immedok.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_keypad.3ncurses is_keypad.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_leaveok.3ncurses is_leaveok.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_linetouched.3ncurses is_linetouched.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_nl.3ncurses is_nl.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_nl_sp.3ncurses is_nl_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_nodelay.3ncurses is_nodelay.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_notimeout.3ncurses is_notimeout.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_pad.3ncurses is_pad.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_raw.3ncurses is_raw.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_raw_sp.3ncurses is_raw_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_scrollok.3ncurses is_scrollok.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_subwin.3ncurses is_subwin.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_syncok.3ncurses is_syncok.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_term_resized.3ncurses is_term_resized.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_term_resized_sp.3ncurses is_term_resized_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/is_wintouched.3ncurses is_wintouched.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/isendwin.3ncurses isendwin.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/isendwin_sp.3ncurses isendwin_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/item_count.3menu item_count.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/item_description.3menu item_description.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/item_index.3menu item_index.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/item_init.3menu item_init.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/item_name.3menu item_name.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/item_opts.3menu item_opts.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/item_opts_off.3menu item_opts_off.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/item_opts_on.3menu item_opts_on.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/item_term.3menu item_term.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/item_userptr.3menu item_userptr.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/item_value.3menu item_value.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/item_visible.3menu item_visible.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/items.3menu items.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/kernel.3ncurses kernel.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/key_defined.3ncurses key_defined.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/key_defined_sp.3ncurses key_defined_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/key_name.3ncurses key_name.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/keybound.3ncurses keybound.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/keybound_sp.3ncurses keybound_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/keyname.3ncurses keyname.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/keyname_sp.3ncurses keyname_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/keyok.3ncurses keyok.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/keyok_sp.3ncurses keyok_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/keypad.3ncurses keypad.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/killchar.3ncurses killchar.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/killchar_sp.3ncurses killchar_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/killwchar.3ncurses killwchar.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/killwchar_sp.3ncurses killwchar_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/leaveok.3ncurses leaveok.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/legacy.3ncurses legacy.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/legacy_coding.3ncurses legacy_coding.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/link_field.3form link_field.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/link_fieldtype.3form link_fieldtype.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/longname.3ncurses longname.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/longname_sp.3ncurses longname_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mark.3menu mark.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mcprint.3ncurses mcprint.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mcprint_sp.3ncurses mcprint_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/memleaks.3ncurses memleaks.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu.3menu menu.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_back.3menu menu_back.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_current.3menu menu_current.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_driver.3menu menu_driver.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_fore.3menu menu_fore.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_format.3menu menu_format.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_grey.3menu menu_grey.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_hook.3menu menu_hook.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_init.3menu menu_init.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_items.3menu menu_items.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_mark.3menu menu_mark.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_name.3menu menu_name.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_new.3menu menu_new.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_opts.3menu menu_opts.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_opts_off.3menu menu_opts_off.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_opts_on.3menu menu_opts_on.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_pad.3menu menu_pad.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_pattern.3menu menu_pattern.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_request_by_name.3menu menu_request_by_name.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_request_name.3menu menu_request_name.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_spacing.3menu menu_spacing.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_sub.3menu menu_sub.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_term.3menu menu_term.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_userptr.3menu menu_userptr.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_value.3menu menu_value.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_visible.3menu menu_visible.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/menu_win.3menu menu_win.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/meta.3ncurses meta.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mitem_current.3menu mitem_current.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mmask_t.3ncurses mmask_t.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mouse.3ncurses mouse.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mouse_trafo.3ncurses mouse_trafo.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mouseinterval.3ncurses mouseinterval.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mouseinterval_sp.3ncurses mouseinterval_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mousemask.3ncurses mousemask.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mousemask_sp.3ncurses mousemask_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/move.3ncurses move.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/move_field.3form move_field.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/move_panel.3ncurses move_panel.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvadd_wch.3ncurses mvadd_wch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvadd_wchnstr.3ncurses mvadd_wchnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvadd_wchstr.3ncurses mvadd_wchstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvaddch.3ncurses mvaddch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvaddchnstr.3ncurses mvaddchnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvaddchstr.3ncurses mvaddchstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvaddnstr.3ncurses mvaddnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvaddnwstr.3ncurses mvaddnwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvaddstr.3ncurses mvaddstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvaddwstr.3ncurses mvaddwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvchgat.3ncurses mvchgat.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvcur.3ncurses mvcur.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvcur_sp.3ncurses mvcur_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvdelch.3ncurses mvdelch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvderwin.3ncurses mvderwin.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvget_wch.3ncurses mvget_wch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvget_wstr.3ncurses mvget_wstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvgetch.3ncurses mvgetch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvgetn_wstr.3ncurses mvgetn_wstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvgetnstr.3ncurses mvgetnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvgetstr.3ncurses mvgetstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvhline.3ncurses mvhline.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvhline_set.3ncurses mvhline_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvin_wch.3ncurses mvin_wch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvin_wchnstr.3ncurses mvin_wchnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvin_wchstr.3ncurses mvin_wchstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvinch.3ncurses mvinch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvinchnstr.3ncurses mvinchnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvinchstr.3ncurses mvinchstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvinnstr.3ncurses mvinnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvinnwstr.3ncurses mvinnwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvins_nwstr.3ncurses mvins_nwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvins_wch.3ncurses mvins_wch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvins_wstr.3ncurses mvins_wstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvinsch.3ncurses mvinsch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvinsnstr.3ncurses mvinsnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvinsstr.3ncurses mvinsstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvinstr.3ncurses mvinstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvinwstr.3ncurses mvinwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvprintw.3ncurses mvprintw.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvscanw.3ncurses mvscanw.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvvline.3ncurses mvvline.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvvline_set.3ncurses mvvline_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwadd_wch.3ncurses mvwadd_wch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwadd_wchnstr.3ncurses mvwadd_wchnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwadd_wchstr.3ncurses mvwadd_wchstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwaddch.3ncurses mvwaddch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwaddchnstr.3ncurses mvwaddchnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwaddchstr.3ncurses mvwaddchstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwaddnstr.3ncurses mvwaddnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwaddnwstr.3ncurses mvwaddnwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwaddstr.3ncurses mvwaddstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwaddwstr.3ncurses mvwaddwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwchgat.3ncurses mvwchgat.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwdelch.3ncurses mvwdelch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwget_wch.3ncurses mvwget_wch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwget_wstr.3ncurses mvwget_wstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwgetch.3ncurses mvwgetch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwgetn_wstr.3ncurses mvwgetn_wstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwgetnstr.3ncurses mvwgetnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwgetstr.3ncurses mvwgetstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwhline.3ncurses mvwhline.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwhline_set.3ncurses mvwhline_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwin.3ncurses mvwin.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwin_wch.3ncurses mvwin_wch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwin_wchnstr.3ncurses mvwin_wchnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwin_wchstr.3ncurses mvwin_wchstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwinch.3ncurses mvwinch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwinchnstr.3ncurses mvwinchnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwinchstr.3ncurses mvwinchstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwinnstr.3ncurses mvwinnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwinnwstr.3ncurses mvwinnwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwins_nwstr.3ncurses mvwins_nwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwins_wch.3ncurses mvwins_wch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwins_wstr.3ncurses mvwins_wstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwinsch.3ncurses mvwinsch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwinsnstr.3ncurses mvwinsnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwinsstr.3ncurses mvwinsstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwinstr.3ncurses mvwinstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwinwstr.3ncurses mvwinwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwprintw.3ncurses mvwprintw.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwscanw.3ncurses mvwscanw.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwvline.3ncurses mvwvline.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/mvwvline_set.3ncurses mvwvline_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/napms.3ncurses napms.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/napms_sp.3ncurses napms_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/ncurses.3ncurses ncurses.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/new.3form new.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/new.3menu new.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/new_field.3form new_field.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/new_fieldtype.3form new_fieldtype.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/new_form.3form new_form.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/new_form_sp.3ncurses new_form_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/new_item.3menu new_item.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/new_menu.3menu new_menu.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/new_menu_sp.3ncurses new_menu_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/new_page.3form new_page.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/new_pair.3ncurses new_pair.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/new_panel.3ncurses new_panel.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/new_prescr.3ncurses new_prescr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/newpad.3ncurses newpad.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/newpad_sp.3ncurses newpad_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/newscr.3ncurses newscr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/newterm.3ncurses newterm.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/newterm_sp.3ncurses newterm_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/newwin.3ncurses newwin.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/newwin_sp.3ncurses newwin_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/nl.3ncurses nl.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/nl_sp.3ncurses nl_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/nocbreak.3ncurses nocbreak.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/nocbreak_sp.3ncurses nocbreak_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/nodelay.3ncurses nodelay.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/noecho.3ncurses noecho.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/noecho_sp.3ncurses noecho_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/nofilter.3ncurses nofilter.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/nofilter_sp.3ncurses nofilter_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/nonl.3ncurses nonl.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/nonl_sp.3ncurses nonl_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/noqiflush.3ncurses noqiflush.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/noqiflush_sp.3ncurses noqiflush_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/noraw.3ncurses noraw.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/noraw_sp.3ncurses noraw_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/notimeout.3ncurses notimeout.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/numcodes.3ncurses numcodes.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/numfnames.3ncurses numfnames.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/numnames.3ncurses numnames.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/opaque.3ncurses opaque.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/opts.3form opts.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/opts.3menu opts.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/ospeed.3ncurses ospeed.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/outopts.3ncurses outopts.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/overlay.3ncurses overlay.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/overwrite.3ncurses overwrite.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/pad.3ncurses pad.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/page.3form page.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/pair_content.3ncurses pair_content.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/pair_content_sp.3ncurses pair_content_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/panel.3ncurses panel.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/panel_above.3ncurses panel_above.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/panel_below.3ncurses panel_below.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/panel_hidden.3ncurses panel_hidden.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/panel_userptr.3ncurses panel_userptr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/panel_window.3ncurses panel_window.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/pattern.3menu pattern.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/pecho_wchar.3ncurses pecho_wchar.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/pechochar.3ncurses pechochar.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/pnoutrefresh.3ncurses pnoutrefresh.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/pos_form_cursor.3form pos_form_cursor.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/pos_menu_cursor.3menu pos_menu_cursor.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/post.3form post.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/post.3menu post.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/post_form.3form post_form.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/post_menu.3menu post_menu.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/prefresh.3ncurses prefresh.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/print.3ncurses print.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/printw.3ncurses printw.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/putp.3ncurses putp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/putp_sp.3ncurses putp_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/putwin.3ncurses putwin.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/qiflush.3ncurses qiflush.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/qiflush_sp.3ncurses qiflush_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/raw.3ncurses raw.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/raw_sp.3ncurses raw_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/redrawwin.3ncurses redrawwin.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/refresh.3ncurses refresh.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/replace_panel.3ncurses replace_panel.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/requestname.3form requestname.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/requestname.3menu requestname.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/reset_color_pairs.3ncurses reset_color_pairs.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/reset_color_pairs_sp.3ncurses reset_color_pairs_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/reset_prog_mode.3ncurses reset_prog_mode.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/reset_prog_mode_sp.3ncurses reset_prog_mode_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/reset_shell_mode.3ncurses reset_shell_mode.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/reset_shell_mode_sp.3ncurses reset_shell_mode_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/resetty.3ncurses resetty.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/resetty_sp.3ncurses resetty_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/resize_term.3ncurses resize_term.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/resize_term_sp.3ncurses resize_term_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/resizeterm.3ncurses resizeterm.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/resizeterm_sp.3ncurses resizeterm_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/restartterm.3ncurses restartterm.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/restartterm_sp.3ncurses restartterm_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/ripoffline.3ncurses ripoffline.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/ripoffline_sp.3ncurses ripoffline_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/savetty.3ncurses savetty.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/savetty_sp.3ncurses savetty_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/scale_form.3form scale_form.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/scale_menu.3menu scale_menu.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/scanw.3ncurses scanw.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/scr_dump.3ncurses scr_dump.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/scr_init.3ncurses scr_init.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/scr_init_sp.3ncurses scr_init_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/scr_restore.3ncurses scr_restore.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/scr_restore_sp.3ncurses scr_restore_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/scr_set.3ncurses scr_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/scr_set_sp.3ncurses scr_set_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/scrl.3ncurses scrl.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/scroll.3ncurses scroll.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/scrollok.3ncurses scrollok.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_current_field.3form set_current_field.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_current_item.3menu set_current_item.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_curterm.3ncurses set_curterm.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_curterm_sp.3ncurses set_curterm_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_escdelay.3ncurses set_escdelay.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_escdelay_sp.3ncurses set_escdelay_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_field_back.3form set_field_back.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_field_buffer.3form set_field_buffer.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_field_fore.3form set_field_fore.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_field_init.3form set_field_init.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_field_just.3form set_field_just.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_field_opts.3form set_field_opts.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_field_pad.3form set_field_pad.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_field_status.3form set_field_status.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_field_term.3form set_field_term.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_field_type.3form set_field_type.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_field_userptr.3form set_field_userptr.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_fieldtype_arg.3form set_fieldtype_arg.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_fieldtype_choice.3form set_fieldtype_choice.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_form_fields.3form set_form_fields.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_form_init.3form set_form_init.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_form_opts.3form set_form_opts.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_form_page.3form set_form_page.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_form_sub.3form set_form_sub.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_form_term.3form set_form_term.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_form_userptr.3form set_form_userptr.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_form_win.3form set_form_win.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_item_init.3menu set_item_init.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_item_opts.3menu set_item_opts.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_item_term.3menu set_item_term.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_item_userptr.3menu set_item_userptr.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_item_value.3menu set_item_value.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_max_field.3form set_max_field.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_menu_back.3menu set_menu_back.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_menu_fore.3menu set_menu_fore.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_menu_format.3menu set_menu_format.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_menu_grey.3menu set_menu_grey.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_menu_init.3menu set_menu_init.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_menu_items.3menu set_menu_items.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_menu_mark.3menu set_menu_mark.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_menu_opts.3menu set_menu_opts.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_menu_pad.3menu set_menu_pad.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_menu_pattern.3menu set_menu_pattern.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_menu_spacing.3menu set_menu_spacing.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_menu_sub.3menu set_menu_sub.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_menu_term.3menu set_menu_term.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_menu_userptr.3menu set_menu_userptr.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_menu_win.3menu set_menu_win.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_new_page.3form set_new_page.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_panel_userptr.3ncurses set_panel_userptr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_tabsize.3ncurses set_tabsize.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_tabsize_sp.3ncurses set_tabsize_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_term.3ncurses set_term.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/set_top_row.3menu set_top_row.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/setcchar.3ncurses setcchar.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/setscrreg.3ncurses setscrreg.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/setsyx.3ncurses setsyx.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/setterm.3ncurses setterm.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/setupterm.3ncurses setupterm.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/show_panel.3ncurses show_panel.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk.3ncurses slk.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_attr.3ncurses slk_attr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_attr_off.3ncurses slk_attr_off.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_attr_on.3ncurses slk_attr_on.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_attr_set.3ncurses slk_attr_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_attr_set_sp.3ncurses slk_attr_set_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_attr_sp.3ncurses slk_attr_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_attroff.3ncurses slk_attroff.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_attroff_sp.3ncurses slk_attroff_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_attron.3ncurses slk_attron.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_attron_sp.3ncurses slk_attron_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_attrset.3ncurses slk_attrset.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_attrset_sp.3ncurses slk_attrset_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_clear.3ncurses slk_clear.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_clear_sp.3ncurses slk_clear_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_color.3ncurses slk_color.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_color_sp.3ncurses slk_color_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_init.3ncurses slk_init.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_init_sp.3ncurses slk_init_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_label.3ncurses slk_label.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_label_sp.3ncurses slk_label_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_noutrefresh.3ncurses slk_noutrefresh.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_noutrefresh_sp.3ncurses slk_noutrefresh_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_refresh.3ncurses slk_refresh.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_refresh_sp.3ncurses slk_refresh_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_restore.3ncurses slk_restore.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_restore_sp.3ncurses slk_restore_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_set.3ncurses slk_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_set_sp.3ncurses slk_set_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_touch.3ncurses slk_touch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_touch_sp.3ncurses slk_touch_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/slk_wset.3ncurses slk_wset.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/sp_funcs.3ncurses sp_funcs.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/spacing.3menu spacing.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/standend.3ncurses standend.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/standout.3ncurses standout.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/start_color.3ncurses start_color.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/start_color_sp.3ncurses start_color_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/stdscr.3ncurses stdscr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/strcodes.3ncurses strcodes.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/strfnames.3ncurses strfnames.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/strnames.3ncurses strnames.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/subpad.3ncurses subpad.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/subwin.3ncurses subwin.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/syncok.3ncurses syncok.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/term_attrs.3ncurses term_attrs.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/term_attrs_sp.3ncurses term_attrs_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/termattrs.3ncurses termattrs.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/termattrs_sp.3ncurses termattrs_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/termcap.3ncurses termcap.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/terminfo.3ncurses terminfo.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/terminfo_variables.3ncurses terminfo_variables.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/termname.3ncurses termname.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/termname_sp.3ncurses termname_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tgetent.3ncurses tgetent.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tgetent_sp.3ncurses tgetent_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tgetflag.3ncurses tgetflag.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tgetflag_sp.3ncurses tgetflag_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tgetnum.3ncurses tgetnum.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tgetnum_sp.3ncurses tgetnum_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tgetstr.3ncurses tgetstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tgetstr_sp.3ncurses tgetstr_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tgoto.3ncurses tgoto.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tgoto_sp.3ncurses tgoto_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/threads.3ncurses threads.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tigetflag.3ncurses tigetflag.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tigetflag_sp.3ncurses tigetflag_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tigetnum.3ncurses tigetnum.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tigetnum_sp.3ncurses tigetnum_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tigetstr.3ncurses tigetstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tigetstr_sp.3ncurses tigetstr_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/timeout.3ncurses timeout.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tiparm.3ncurses tiparm.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tiparm_s.3ncurses tiparm_s.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tiscan_s.3ncurses tiscan_s.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/top_panel.3ncurses top_panel.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/top_row.3menu top_row.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/touch.3ncurses touch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/touchline.3ncurses touchline.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/touchwin.3ncurses touchwin.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tparm.3ncurses tparm.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tparm_sp.3ncurses tparm_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tputs.3ncurses tputs.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/tputs_sp.3ncurses tputs_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/trace.3ncurses trace.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/ttytype.3ncurses ttytype.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/typeahead.3ncurses typeahead.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/typeahead_sp.3ncurses typeahead_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/unctrl.3ncurses unctrl.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/unctrl_sp.3ncurses unctrl_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/unfocus_current_field.3form unfocus_current_field.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/unget_wch.3ncurses unget_wch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/unget_wch_sp.3ncurses unget_wch_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/ungetch.3ncurses ungetch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/ungetch_sp.3ncurses ungetch_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/ungetmouse.3ncurses ungetmouse.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/ungetmouse_sp.3ncurses ungetmouse_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/unpost_form.3form unpost_form.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/unpost_menu.3menu unpost_menu.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/untouchwin.3ncurses untouchwin.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/update_panels.3ncurses update_panels.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/update_panels_sp.3ncurses update_panels_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/use_default_colors.3ncurses use_default_colors.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/use_default_colors_sp.3ncurses use_default_colors_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/use_env.3ncurses use_env.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/use_env_sp.3ncurses use_env_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/use_extended_names.3ncurses use_extended_names.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/use_legacy_coding.3ncurses use_legacy_coding.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/use_legacy_coding_sp.3ncurses use_legacy_coding_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/use_screen.3ncurses use_screen.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/use_tioctl.3ncurses use_tioctl.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/use_tioctl_sp.3ncurses use_tioctl_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/use_window.3ncurses use_window.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/userptr.3form userptr.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/userptr.3menu userptr.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/util.3ncurses util.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/vid_attr.3ncurses vid_attr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/vid_attr_sp.3ncurses vid_attr_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/vid_puts.3ncurses vid_puts.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/vid_puts_sp.3ncurses vid_puts_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/vidattr.3ncurses vidattr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/vidattr_sp.3ncurses vidattr_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/vidputs.3ncurses vidputs.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/vidputs_sp.3ncurses vidputs_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/vline.3ncurses vline.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/vline_set.3ncurses vline_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/vw_printw.3ncurses vw_printw.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/vw_scanw.3ncurses vw_scanw.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/vwprintw.3ncurses vwprintw.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/vwscanw.3ncurses vwscanw.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wadd_wch.3ncurses wadd_wch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wadd_wchnstr.3ncurses wadd_wchnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wadd_wchstr.3ncurses wadd_wchstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/waddch.3ncurses waddch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/waddchnstr.3ncurses waddchnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/waddchstr.3ncurses waddchstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/waddnstr.3ncurses waddnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/waddnwstr.3ncurses waddnwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/waddstr.3ncurses waddstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/waddwstr.3ncurses waddwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wattr_get.3ncurses wattr_get.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wattr_off.3ncurses wattr_off.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wattr_on.3ncurses wattr_on.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wattr_set.3ncurses wattr_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wattroff.3ncurses wattroff.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wattron.3ncurses wattron.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wattrset.3ncurses wattrset.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wbkgd.3ncurses wbkgd.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wbkgdset.3ncurses wbkgdset.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wbkgrnd.3ncurses wbkgrnd.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wbkgrndset.3ncurses wbkgrndset.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wborder.3ncurses wborder.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wborder_set.3ncurses wborder_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wchgat.3ncurses wchgat.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wclear.3ncurses wclear.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wclrtobot.3ncurses wclrtobot.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wclrtoeol.3ncurses wclrtoeol.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wcolor_set.3ncurses wcolor_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wcursyncup.3ncurses wcursyncup.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wdelch.3ncurses wdelch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wdeleteln.3ncurses wdeleteln.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wecho_wchar.3ncurses wecho_wchar.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wechochar.3ncurses wechochar.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wenclose.3ncurses wenclose.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/werase.3ncurses werase.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wget_wch.3ncurses wget_wch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wget_wstr.3ncurses wget_wstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wgetbkgrnd.3ncurses wgetbkgrnd.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wgetch.3ncurses wgetch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wgetdelay.3ncurses wgetdelay.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wgetn_wstr.3ncurses wgetn_wstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wgetnstr.3ncurses wgetnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wgetparent.3ncurses wgetparent.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wgetscrreg.3ncurses wgetscrreg.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wgetstr.3ncurses wgetstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/whline.3ncurses whline.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/whline_set.3ncurses whline_set.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/win.3form win.3form
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/win.3menu win.3menu
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/win_wch.3ncurses win_wch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/win_wchnstr.3ncurses win_wchnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/win_wchstr.3ncurses win_wchstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/winch.3ncurses winch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/winchnstr.3ncurses winchnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/winchstr.3ncurses winchstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/window.3ncurses window.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/winnstr.3ncurses winnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/winnwstr.3ncurses winnwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wins_nwstr.3ncurses wins_nwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wins_wch.3ncurses wins_wch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wins_wstr.3ncurses wins_wstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/winsch.3ncurses winsch.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/winsdelln.3ncurses winsdelln.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/winsertln.3ncurses winsertln.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/winsnstr.3ncurses winsnstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/winsstr.3ncurses winsstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/winstr.3ncurses winstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/winwstr.3ncurses winwstr.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wmouse_trafo.3ncurses wmouse_trafo.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wmove.3ncurses wmove.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wnoutrefresh.3ncurses wnoutrefresh.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wprintw.3ncurses wprintw.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wredrawln.3ncurses wredrawln.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wrefresh.3ncurses wrefresh.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wresize.3ncurses wresize.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wscanw.3ncurses wscanw.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wscrl.3ncurses wscrl.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wsetscrreg.3ncurses wsetscrreg.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wstandend.3ncurses wstandend.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wstandout.3ncurses wstandout.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wsyncdown.3ncurses wsyncdown.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wsyncup.3ncurses wsyncup.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wtimeout.3ncurses wtimeout.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wtouchln.3ncurses wtouchln.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wunctrl.3ncurses wunctrl.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wunctrl_sp.3ncurses wunctrl_sp.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wvline.3ncurses wvline.3ncurses
+ln -s ../../../Cellar/ncurses/6.6/share/man/man3/wvline_set.3ncurses wvline_set.3ncurses
+mkdir -p /opt/homebrew/share/man/man5
+ln -s ../../../Cellar/ncurses/6.6/share/man/man5/scr_dump.5 scr_dump.5
+ln -s ../../../Cellar/ncurses/6.6/share/man/man5/term.5 term.5
+ln -s ../../../Cellar/ncurses/6.6/share/man/man5/terminfo.5 terminfo.5
+ln -s ../../../Cellar/ncurses/6.6/share/man/man5/user_caps.5 user_caps.5
+mkdir -p /opt/homebrew/share/man/man7
+ln -s ../../../Cellar/ncurses/6.6/share/man/man7/term.7 term.7
+ln -s ../Cellar/ncurses/6.6/share/ncurses ncurses
+ln -s ../Cellar/ncurses/6.6/share/tabset tabset
+ln -s ../Cellar/ncurses/6.6/share/terminfo terminfo
+ln -s ../Cellar/ncurses/6.6/lib/libcurses.a libcurses.a
+ln -s ../Cellar/ncurses/6.6/lib/libcurses.so libcurses.so
+ln -s ../Cellar/ncurses/6.6/lib/libform.a libform.a
+ln -s ../Cellar/ncurses/6.6/lib/libform.so libform.so
+ln -s ../Cellar/ncurses/6.6/lib/libform.so.6 libform.so.6
+ln -s ../Cellar/ncurses/6.6/lib/libform_g.a libform_g.a
+ln -s ../Cellar/ncurses/6.6/lib/libformw.a libformw.a
+ln -s ../Cellar/ncurses/6.6/lib/libformw.so libformw.so
+ln -s ../Cellar/ncurses/6.6/lib/libformw.so.6 libformw.so.6
+ln -s ../Cellar/ncurses/6.6/lib/libformw.so.6.6 libformw.so.6.6
+ln -s ../Cellar/ncurses/6.6/lib/libformw_g.a libformw_g.a
+ln -s ../Cellar/ncurses/6.6/lib/libmenu.a libmenu.a
+ln -s ../Cellar/ncurses/6.6/lib/libmenu.so libmenu.so
+ln -s ../Cellar/ncurses/6.6/lib/libmenu.so.6 libmenu.so.6
+ln -s ../Cellar/ncurses/6.6/lib/libmenu_g.a libmenu_g.a
+ln -s ../Cellar/ncurses/6.6/lib/libmenuw.a libmenuw.a
+ln -s ../Cellar/ncurses/6.6/lib/libmenuw.so libmenuw.so
+ln -s ../Cellar/ncurses/6.6/lib/libmenuw.so.6 libmenuw.so.6
+ln -s ../Cellar/ncurses/6.6/lib/libmenuw.so.6.6 libmenuw.so.6.6
+ln -s ../Cellar/ncurses/6.6/lib/libmenuw_g.a libmenuw_g.a
+ln -s ../Cellar/ncurses/6.6/lib/libncurses++.a libncurses++.a
+ln -s ../Cellar/ncurses/6.6/lib/libncurses++.so libncurses++.so
+ln -s ../Cellar/ncurses/6.6/lib/libncurses++.so.6 libncurses++.so.6
+ln -s ../Cellar/ncurses/6.6/lib/libncurses++_g.a libncurses++_g.a
+ln -s ../Cellar/ncurses/6.6/lib/libncurses++w.a libncurses++w.a
+ln -s ../Cellar/ncurses/6.6/lib/libncurses++w.so libncurses++w.so
+ln -s ../Cellar/ncurses/6.6/lib/libncurses++w.so.6 libncurses++w.so.6
+ln -s ../Cellar/ncurses/6.6/lib/libncurses++w.so.6.6 libncurses++w.so.6.6
+ln -s ../Cellar/ncurses/6.6/lib/libncurses++w_g.a libncurses++w_g.a
+ln -s ../Cellar/ncurses/6.6/lib/libncurses.a libncurses.a
+ln -s ../Cellar/ncurses/6.6/lib/libncurses.so libncurses.so
+ln -s ../Cellar/ncurses/6.6/lib/libncurses.so.6 libncurses.so.6
+ln -s ../Cellar/ncurses/6.6/lib/libncurses_g.a libncurses_g.a
+ln -s ../Cellar/ncurses/6.6/lib/libncursesw.a libncursesw.a
+ln -s ../Cellar/ncurses/6.6/lib/libncursesw.so libncursesw.so
+ln -s ../Cellar/ncurses/6.6/lib/libncursesw.so.6 libncursesw.so.6
+ln -s ../Cellar/ncurses/6.6/lib/libncursesw.so.6.6 libncursesw.so.6.6
+ln -s ../Cellar/ncurses/6.6/lib/libncursesw_g.a libncursesw_g.a
+ln -s ../Cellar/ncurses/6.6/lib/libpanel.a libpanel.a
+ln -s ../Cellar/ncurses/6.6/lib/libpanel.so libpanel.so
+ln -s ../Cellar/ncurses/6.6/lib/libpanel.so.6 libpanel.so.6
+ln -s ../Cellar/ncurses/6.6/lib/libpanel_g.a libpanel_g.a
+ln -s ../Cellar/ncurses/6.6/lib/libpanelw.a libpanelw.a
+ln -s ../Cellar/ncurses/6.6/lib/libpanelw.so libpanelw.so
+ln -s ../Cellar/ncurses/6.6/lib/libpanelw.so.6 libpanelw.so.6
+ln -s ../Cellar/ncurses/6.6/lib/libpanelw.so.6.6 libpanelw.so.6.6
+ln -s ../Cellar/ncurses/6.6/lib/libpanelw_g.a libpanelw_g.a
+ln -s ../Cellar/ncurses/6.6/lib/libtermcap.so libtermcap.so
+ln -s ../Cellar/ncurses/6.6/lib/libtinfo.so libtinfo.so
+mkdir -p /opt/homebrew/lib/pkgconfig
+ln -s ../../Cellar/ncurses/6.6/lib/pkgconfig/form.pc form.pc
+ln -s ../../Cellar/ncurses/6.6/lib/pkgconfig/formw.pc formw.pc
+ln -s ../../Cellar/ncurses/6.6/lib/pkgconfig/menu.pc menu.pc
+ln -s ../../Cellar/ncurses/6.6/lib/pkgconfig/menuw.pc menuw.pc
+ln -s ../../Cellar/ncurses/6.6/lib/pkgconfig/ncurses++w.pc ncurses++w.pc
+ln -s ../../Cellar/ncurses/6.6/lib/pkgconfig/ncurses.pc ncurses.pc
+ln -s ../../Cellar/ncurses/6.6/lib/pkgconfig/ncursesw.pc ncursesw.pc
+ln -s ../../Cellar/ncurses/6.6/lib/pkgconfig/panel.pc panel.pc
+ln -s ../../Cellar/ncurses/6.6/lib/pkgconfig/panelw.pc panelw.pc
+ln -s ../Cellar/ncurses/6.6/lib/terminfo terminfo
+==> Verifying checksum for '1d5b1de3407effdd8e2c873b0ebec1b24f303c01d9365645ee6c48f873ae02b3--ncurses-6.6.bottle_manifest.json'
+==> Summary
+🍺  /opt/homebrew/Cellar/ncurses/6.6: 4,071 files, 11.5MB
+==> Installing sqlite dependency: readline (8.3.6)
+==> Verifying checksum for '6305bcba233d7f3be256f60eea080bfed6284cbe59ef013f45f611fbd342e55e--readline-8.3.6.bottle_manifest.json'
+==> Verifying checksum for '07d3a52989cacf7e067a97f72b4e1dce944740a068311356c1f2254c9a22d506--readline--8.3.6.x86_64_linux.bottle.tar.gz'
+==> Pouring readline--8.3.6.x86_64_linux.bottle.tar.gz
+==> Finishing up
+ln -s ../Cellar/readline/8.3.6/include/readline readline
+mkdir -p /opt/homebrew/share/doc
+ln -s ../../Cellar/readline/8.3.6/share/doc/readline readline
+mkdir -p /opt/homebrew/share/info
+ln -s ../../Cellar/readline/8.3.6/share/info/history.info history.info
+info /opt/homebrew/share/info/history.info
+ln -s ../../Cellar/readline/8.3.6/share/info/readline.info readline.info
+info /opt/homebrew/share/info/readline.info
+ln -s ../../Cellar/readline/8.3.6/share/info/rluserman.info rluserman.info
+info /opt/homebrew/share/info/rluserman.info
+ln -s ../../../Cellar/readline/8.3.6/share/man/man3/history.3 history.3
+ln -s ../../../Cellar/readline/8.3.6/share/man/man3/readline.3 readline.3
+ln -s ../Cellar/readline/8.3.6/share/readline readline
+ln -s ../Cellar/readline/8.3.6/lib/libhistory.a libhistory.a
+ln -s ../Cellar/readline/8.3.6/lib/libhistory.so libhistory.so
+ln -s ../Cellar/readline/8.3.6/lib/libhistory.so.8 libhistory.so.8
+ln -s ../Cellar/readline/8.3.6/lib/libhistory.so.8.3 libhistory.so.8.3
+ln -s ../Cellar/readline/8.3.6/lib/libreadline.a libreadline.a
+ln -s ../Cellar/readline/8.3.6/lib/libreadline.so libreadline.so
+ln -s ../Cellar/readline/8.3.6/lib/libreadline.so.8 libreadline.so.8
+ln -s ../Cellar/readline/8.3.6/lib/libreadline.so.8.3 libreadline.so.8.3
+ln -s ../../Cellar/readline/8.3.6/lib/pkgconfig/history.pc history.pc
+ln -s ../../Cellar/readline/8.3.6/lib/pkgconfig/readline.pc readline.pc
+==> Verifying checksum for '6305bcba233d7f3be256f60eea080bfed6284cbe59ef013f45f611fbd342e55e--readline-8.3.6.bottle_manifest.json'
+==> Summary
+🍺  /opt/homebrew/Cellar/readline/8.3.6: 56 files, 3MB
+==> Installing sqlite dependency: zlib-ng-compat (2.3.3_1)
+==> Verifying checksum for 'aecfb22fc7b04a8427c3412414b85b028893946eb80bc60e386ab6174e016607--zlib-ng-compat-2.3.3_1-1.bottle_manifest.json'
+==> Verifying checksum for '23dde977a08c60e26db01a1177c1a3136b4ed05f3ddfd4fd1a62c45b7c3f8919--zlib-ng-compat--2.3.3_1.x86_64_linux.bottle.1.tar.gz'
+==> Pouring zlib-ng-compat--2.3.3_1.x86_64_linux.bottle.1.tar.gz
+==> Finishing up
+ln -s ../Cellar/zlib-ng-compat/2.3.3_1/include/zconf.h zconf.h
+ln -s ../Cellar/zlib-ng-compat/2.3.3_1/include/zlib.h zlib.h
+ln -s ../Cellar/zlib-ng-compat/2.3.3_1/include/zlib_name_mangling.h zlib_name_mangling.h
+mkdir -p /opt/homebrew/lib/cmake
+ln -s ../../Cellar/zlib-ng-compat/2.3.3_1/lib/cmake/ZLIB ZLIB
+ln -s ../Cellar/zlib-ng-compat/2.3.3_1/lib/libz.a libz.a
+ln -s ../Cellar/zlib-ng-compat/2.3.3_1/lib/libz.so libz.so
+ln -s ../Cellar/zlib-ng-compat/2.3.3_1/lib/libz.so.1 libz.so.1
+ln -s ../Cellar/zlib-ng-compat/2.3.3_1/lib/libz.so.1.3.1.zlib-ng libz.so.1.3.1.zlib-ng
+ln -s ../../Cellar/zlib-ng-compat/2.3.3_1/lib/pkgconfig/zlib.pc zlib.pc
+==> Verifying checksum for 'aecfb22fc7b04a8427c3412414b85b028893946eb80bc60e386ab6174e016607--zlib-ng-compat-2.3.3_1-1.bottle_manifest.json'
+==> Summary
+🍺  /opt/homebrew/Cellar/zlib-ng-compat/2.3.3_1: 17 files, 600.8KB
+==> Installing sqlite
+==> Pouring sqlite--3.55.0.x86_64_linux.bottle.tar.gz
+mv /var/tmp/homebrew-unpack-20261212-604-s077/sqlite/3.55.0 /opt/homebrew/Cellar/sqlite/3.55.0
+==> Finishing up
+ln -s ../Cellar/sqlite/3.55.0/bin/sqlite3 sqlite3
+ln -s ../Cellar/sqlite/3.55.0/include/sqlite3.h sqlite3.h
+ln -s ../Cellar/sqlite/3.55.0/include/sqlite3ext.h sqlite3ext.h
+ln -s ../../../Cellar/sqlite/3.55.0/share/man/man1/sqlite3.1 sqlite3.1
+ln -s ../Cellar/sqlite/3.55.0/lib/libsqlite3.a libsqlite3.a
+ln -s ../Cellar/sqlite/3.55.0/lib/libsqlite3.so libsqlite3.so
+ln -s ../Cellar/sqlite/3.55.0/lib/libsqlite3.so.0 libsqlite3.so.0
+ln -s ../Cellar/sqlite/3.55.0/lib/libsqlite3.so.3.55.0 libsqlite3.so.3.55.0
+ln -s ../../Cellar/sqlite/3.55.0/lib/pkgconfig/sqlite3.pc sqlite3.pc
+==> Summary
+🍺  /opt/homebrew/Cellar/sqlite/3.55.0: 13 files, 5.3MB
++ 35: brew test --verbose sqlite
+Warning: test is a developer command, so Homebrew's
+developer mode has been automatically turned on.
+To turn developer mode off, run:
+  brew developer off
+
+Removing ast (2.4.3)
+Removing base64 (0.3.0)
+Removing benchmark (0.5.0)
+Removing csv (3.3.7)
+Removing diff-lcs (1.6.2)
+Removing erubi (1.13.1)
+Removing json (3.2.0)
+Removing kramdown (2.6.1)
+Removing kramdown-parser-gfm (1.1.0)
+Removing language_server-protocol (3.17.0.6)
+Removing lint_roller (1.1.0)
+Removing netrc (0.11.0)
+Removing ostruct (0.6.3)
+Removing parallel (2.3.0)
+Removing parallel_tests (5.9.0)
+Removing parser (3.3.14.0)
+Removing racc (1.8.1)
+Removing rainbow (3.1.1)
+Removing rbi (0.5.0)
+Removing rbs (4.2.0)
+Removing require-hooks (0.5.1)
+Removing rexml (3.4.4)
+Removing rspec (3.13.2)
+Removing rspec-core (3.13.7)
+Removing rspec-expectations (3.13.6)
+Removing rspec-github (3.0.0)
+Removing rspec-mocks (3.13.9)
+Removing rspec-sorbet (1.9.2)
+Removing rspec-support (3.13.8)
+Removing rspec_junit_formatter (0.8.0)
+Removing rubocop (1.93.0)
+Removing rubocop-ast (1.54.0)
+Removing rubocop-md (3.0.0)
+Removing rubocop-performance (1.27.0)
+Removing rubocop-rspec (3.11.0)
+Removing rubocop-sorbet (0.17.2)
+Removing ruby-lsp (0.26.11)
+Removing ruby-prof (2.0.5)
+Removing ruby-progressbar (1.13.0)
+Removing rubydex-0.4.4-x86_64 (linux)
+Removing simplecov (1.3.2)
+Removing simplecov-cobertura (4.0.0)
+Removing sorbet (0.6.13741)
+Removing sorbet-static-0.6.13741-x86_64 (linux)
+Removing sorbet-static-and-runtime (0.6.13741)
+Removing spoom (1.8.14)
+Removing stackprof (0.2.28)
+Removing tapioca (0.20.0)
+Removing test-prof (1.6.4)
+Removing thor (1.5.0)
+Removing tsort (0.2.0)
+Removing unicode-display_width (3.3.0)
+Removing unicode-emoji (4.3.0)
+Removing vernier (1.12.0)
+Removing yard (0.9.46)
+Removing yard-sorbet (0.9.0)
+==> Testing sqlite
+Warning: Landlock ABI 10 or later is required to deny all network access; found ABI 4. Applying the network restrictions supported by this kernel.
+[34m==>[0m [1m/opt/homebrew/Cellar/sqlite/3.55.0/bin/sqlite3[0m
++ 36: brew linkage --test sqlite
++ 23: for name in "${names[@]}"
++ 24: [[ published == published ]]
++ 25: bottle=/tmp/pilot-pour/zstd--1.6.0.x86_64_linux.bottle.tar.gz
++ 26: cp /pilot/artifacts/zstd-published.tar.gz /tmp/pilot-pour/zstd--1.6.0.x86_64_linux.bottle.tar.gz
++ 33: disk
++ 8: df -Pk / /pilot/out
+Filesystem                        1024-blocks      Used Available Capacity Mounted on
+overlay                               8388608     52424   8336184       1% /
+/dev/mapper/ubuntu--vg-ubuntu--lv   957682616 810495300 107161740      89% /pilot/out
+++ 9: df -Pk /pilot/out
+++ 9: awk 'NR==2{print $4}'
++ 9: test 107163600 -gt 94371840
++ 34: brew install --verbose /tmp/pilot-pour/zstd--1.6.0.x86_64_linux.bottle.tar.gz
+==> Fetching downloads for: zstd
+==> Would install 1 formula:
+zstd 1.6.0
+==> Would install 2 dependencies for zstd:
+lz4  1.11.1
+xz   5.8.5
+==> Verifying checksum for '055c39274e622627cafd0b11c8f6e041692b117ef1439905c508a8dc9703b00c--lz4-1.11.1.bottle_manifest.json'
+==> Verifying checksum for '5a1e85b66aaa5c0b75d4e12d83758541fef5b3ab07cf5f59c83f0baca4e99428--lz4--1.11.1.x86_64_linux.bottle.tar.gz'
+==> Verifying checksum for '5a1e85b66aaa5c0b75d4e12d83758541fef5b3ab07cf5f59c83f0baca4e99428--lz4--1.11.1.x86_64_linux.bottle.tar.gz'
+==> Verifying checksum for 'a3c5d5e3c4f9564f74aebce210afe7869d0a5ca436d02cbe0344349f71090da3--xz-5.8.5.bottle_manifest.json'
+==> Verifying checksum for 'd38bfc48c3690ae2b7a4043520ce6d8065118895407811afe56d4554d00051e1--xz--5.8.5.x86_64_linux.bottle.tar.gz'
+==> Verifying checksum for 'd38bfc48c3690ae2b7a4043520ce6d8065118895407811afe56d4554d00051e1--xz--5.8.5.x86_64_linux.bottle.tar.gz'
+Warning: Landlock ABI 10 or later is required to deny all network access; found ABI 4. Applying the network restrictions supported by this kernel.
+✔︎ Bottle xz (5.8.5)
+✔︎ Bottle lz4 (1.11.1)
+✔︎ Bottle lz4 (1.11.1)
+==> Installing dependencies for zstd: lz4 and xz
+==> Installing zstd dependency: lz4 (1.11.1)
+==> Verifying checksum for '055c39274e622627cafd0b11c8f6e041692b117ef1439905c508a8dc9703b00c--lz4-1.11.1.bottle_manifest.json'
+==> Verifying checksum for '5a1e85b66aaa5c0b75d4e12d83758541fef5b3ab07cf5f59c83f0baca4e99428--lz4--1.11.1.x86_64_linux.bottle.tar.gz'
+==> Pouring lz4--1.11.1.x86_64_linux.bottle.tar.gz
+==> Finishing up
+ln -s ../Cellar/lz4/1.11.1/bin/lz4 lz4
+ln -s ../Cellar/lz4/1.11.1/bin/lz4c lz4c
+ln -s ../Cellar/lz4/1.11.1/bin/lz4cat lz4cat
+ln -s ../Cellar/lz4/1.11.1/bin/unlz4 unlz4
+ln -s ../Cellar/lz4/1.11.1/include/lz4.h lz4.h
+ln -s ../Cellar/lz4/1.11.1/include/lz4file.h lz4file.h
+ln -s ../Cellar/lz4/1.11.1/include/lz4frame.h lz4frame.h
+ln -s ../Cellar/lz4/1.11.1/include/lz4frame_static.h lz4frame_static.h
+ln -s ../Cellar/lz4/1.11.1/include/lz4hc.h lz4hc.h
+ln -s ../../../Cellar/lz4/1.11.1/share/man/man1/lz4.1 lz4.1
+ln -s ../../../Cellar/lz4/1.11.1/share/man/man1/lz4c.1 lz4c.1
+ln -s ../../../Cellar/lz4/1.11.1/share/man/man1/lz4cat.1 lz4cat.1
+ln -s ../../../Cellar/lz4/1.11.1/share/man/man1/unlz4.1 unlz4.1
+ln -s ../../Cellar/lz4/1.11.1/lib/cmake/lz4 lz4
+ln -s ../Cellar/lz4/1.11.1/lib/liblz4.a liblz4.a
+ln -s ../Cellar/lz4/1.11.1/lib/liblz4.so liblz4.so
+ln -s ../Cellar/lz4/1.11.1/lib/liblz4.so.1 liblz4.so.1
+ln -s ../Cellar/lz4/1.11.1/lib/liblz4.so.1.11.1 liblz4.so.1.11.1
+ln -s ../../Cellar/lz4/1.11.1/lib/pkgconfig/liblz4.pc liblz4.pc
+==> Verifying checksum for '055c39274e622627cafd0b11c8f6e041692b117ef1439905c508a8dc9703b00c--lz4-1.11.1.bottle_manifest.json'
+==> Summary
+🍺  /opt/homebrew/Cellar/lz4/1.11.1: 28 files, 918.4KB
+==> Installing zstd dependency: xz (5.8.5)
+==> Verifying checksum for 'a3c5d5e3c4f9564f74aebce210afe7869d0a5ca436d02cbe0344349f71090da3--xz-5.8.5.bottle_manifest.json'
+==> Verifying checksum for 'd38bfc48c3690ae2b7a4043520ce6d8065118895407811afe56d4554d00051e1--xz--5.8.5.x86_64_linux.bottle.tar.gz'
+==> Pouring xz--5.8.5.x86_64_linux.bottle.tar.gz
+==> Finishing up
+ln -s ../Cellar/xz/5.8.5/bin/lzcat lzcat
+ln -s ../Cellar/xz/5.8.5/bin/lzcmp lzcmp
+ln -s ../Cellar/xz/5.8.5/bin/lzdiff lzdiff
+ln -s ../Cellar/xz/5.8.5/bin/lzegrep lzegrep
+ln -s ../Cellar/xz/5.8.5/bin/lzfgrep lzfgrep
+ln -s ../Cellar/xz/5.8.5/bin/lzgrep lzgrep
+ln -s ../Cellar/xz/5.8.5/bin/lzless lzless
+ln -s ../Cellar/xz/5.8.5/bin/lzma lzma
+ln -s ../Cellar/xz/5.8.5/bin/lzmadec lzmadec
+ln -s ../Cellar/xz/5.8.5/bin/lzmainfo lzmainfo
+ln -s ../Cellar/xz/5.8.5/bin/lzmore lzmore
+ln -s ../Cellar/xz/5.8.5/bin/unlzma unlzma
+ln -s ../Cellar/xz/5.8.5/bin/unxz unxz
+ln -s ../Cellar/xz/5.8.5/bin/xz xz
+ln -s ../Cellar/xz/5.8.5/bin/xzcat xzcat
+ln -s ../Cellar/xz/5.8.5/bin/xzcmp xzcmp
+ln -s ../Cellar/xz/5.8.5/bin/xzdec xzdec
+ln -s ../Cellar/xz/5.8.5/bin/xzdiff xzdiff
+ln -s ../Cellar/xz/5.8.5/bin/xzegrep xzegrep
+ln -s ../Cellar/xz/5.8.5/bin/xzfgrep xzfgrep
+ln -s ../Cellar/xz/5.8.5/bin/xzgrep xzgrep
+ln -s ../Cellar/xz/5.8.5/bin/xzless xzless
+ln -s ../Cellar/xz/5.8.5/bin/xzmore xzmore
+ln -s ../Cellar/xz/5.8.5/include/lzma lzma
+ln -s ../Cellar/xz/5.8.5/include/lzma.h lzma.h
+ln -s ../../Cellar/xz/5.8.5/share/doc/xz xz
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/lzcat.1 lzcat.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/lzcmp.1 lzcmp.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/lzdiff.1 lzdiff.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/lzegrep.1 lzegrep.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/lzfgrep.1 lzfgrep.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/lzgrep.1 lzgrep.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/lzless.1 lzless.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/lzma.1 lzma.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/lzmadec.1 lzmadec.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/lzmainfo.1 lzmainfo.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/lzmore.1 lzmore.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/unlzma.1 unlzma.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/unxz.1 unxz.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/xz.1 xz.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/xzcat.1 xzcat.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/xzcmp.1 xzcmp.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/xzdec.1 xzdec.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/xzdiff.1 xzdiff.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/xzegrep.1 xzegrep.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/xzfgrep.1 xzfgrep.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/xzgrep.1 xzgrep.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/xzless.1 xzless.1
+ln -s ../../../Cellar/xz/5.8.5/share/man/man1/xzmore.1 xzmore.1
+ln -s ../Cellar/xz/5.8.5/lib/liblzma.a liblzma.a
+ln -s ../Cellar/xz/5.8.5/lib/liblzma.so liblzma.so
+ln -s ../Cellar/xz/5.8.5/lib/liblzma.so.5 liblzma.so.5
+ln -s ../Cellar/xz/5.8.5/lib/liblzma.so.5.8.5 liblzma.so.5.8.5
+ln -s ../../Cellar/xz/5.8.5/lib/pkgconfig/liblzma.pc liblzma.pc
+==> Verifying checksum for 'a3c5d5e3c4f9564f74aebce210afe7869d0a5ca436d02cbe0344349f71090da3--xz-5.8.5.bottle_manifest.json'
+==> Summary
+🍺  /opt/homebrew/Cellar/xz/5.8.5: 97 files, 2.9MB
+==> Installing zstd
+==> Pouring zstd--1.6.0.x86_64_linux.bottle.tar.gz
+mv /var/tmp/homebrew-unpack-20261212-1004-85tr7f/zstd/1.6.0 /opt/homebrew/Cellar/zstd/1.6.0
+==> Finishing up
+ln -s ../Cellar/zstd/1.6.0/bin/pzstd pzstd
+ln -s ../Cellar/zstd/1.6.0/bin/unzstd unzstd
+ln -s ../Cellar/zstd/1.6.0/bin/zstd zstd
+ln -s ../Cellar/zstd/1.6.0/bin/zstdcat zstdcat
+ln -s ../Cellar/zstd/1.6.0/bin/zstdgrep zstdgrep
+ln -s ../Cellar/zstd/1.6.0/bin/zstdless zstdless
+ln -s ../Cellar/zstd/1.6.0/bin/zstdmt zstdmt
+ln -s ../Cellar/zstd/1.6.0/include/zdict.h zdict.h
+ln -s ../Cellar/zstd/1.6.0/include/zstd.h zstd.h
+ln -s ../Cellar/zstd/1.6.0/include/zstd_errors.h zstd_errors.h
+ln -s ../../Cellar/zstd/1.6.0/share/doc/zstd zstd
+ln -s ../../../Cellar/zstd/1.6.0/share/man/man1/unzstd.1 unzstd.1
+ln -s ../../../Cellar/zstd/1.6.0/share/man/man1/zstd.1 zstd.1
+ln -s ../../../Cellar/zstd/1.6.0/share/man/man1/zstdcat.1 zstdcat.1
+ln -s ../../../Cellar/zstd/1.6.0/share/man/man1/zstdgrep.1 zstdgrep.1
+ln -s ../../../Cellar/zstd/1.6.0/share/man/man1/zstdless.1 zstdless.1
+ln -s ../../Cellar/zstd/1.6.0/lib/cmake/zstd zstd
+ln -s ../Cellar/zstd/1.6.0/lib/libzstd.a libzstd.a
+ln -s ../Cellar/zstd/1.6.0/lib/libzstd.so libzstd.so
+ln -s ../Cellar/zstd/1.6.0/lib/libzstd.so.1 libzstd.so.1
+ln -s ../Cellar/zstd/1.6.0/lib/libzstd.so.1.6.0 libzstd.so.1.6.0
+ln -s ../../Cellar/zstd/1.6.0/lib/pkgconfig/libzstd.pc libzstd.pc
+==> Summary
+🍺  /opt/homebrew/Cellar/zstd/1.6.0: 35 files, 3.6MB
++ 35: brew test --verbose zstd
+==> Testing zstd
+Warning: Landlock ABI 10 or later is required to deny all network access; found ABI 4. Applying the network restrictions supported by this kernel.
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/pzstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/pzstd[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/pzstd[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/pzstd -d[0m
+[34m==>[0m [1mxz[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd --format=xz[0m
+[34m==>[0m [1mxz -d[0m
+[34m==>[0m [1mlz4[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd --format=lz4[0m
+[34m==>[0m [1mlz4 -d[0m
+[34m==>[0m [1mgzip[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd --format=gzip[0m
+[34m==>[0m [1mgzip -d[0m
++ 36: brew linkage --test zstd
++ 38: [[ published == published ]]
++ 39: disk
++ 8: df -Pk / /pilot/out
+Filesystem                        1024-blocks      Used Available Capacity Mounted on
+overlay                               8388608     62376   8326232       1% /
+/dev/mapper/ubuntu--vg-ubuntu--lv   957682616 810669176 106987864      89% /pilot/out
+++ 9: df -Pk /pilot/out
+++ 9: awk 'NR==2{print $4}'
++ 9: test 106987844 -gt 94371840
++ 40: brew install python@3.14
+==> Would install 1 formula:
+python@3.14 3.14.11 (21.6MB)
+==> Would install 7 dependencies for python@3.14:
+ca-certificates  2026-12-03
+mpdecimal        4.0.1
+openssl@4        4.1.1
+bzip2            1.0.8
+expat            2.11.0
+libedit          20260512-3.1
+libffi           3.8.3
+Warning: Landlock ABI 10 or later is required to deny all network access; found ABI 4. Applying the network restrictions supported by this kernel.
+==> Fetching downloads for: python@3.14
+✔︎ Bottle mpdecimal (4.0.1)
+✔︎ Bottle ca-certificates (2026-12-03)
+✔︎ Bottle expat (2.11.0)
+✔︎ Bottle bzip2 (1.0.8)
+✔︎ Bottle libffi (3.8.3)
+✔︎ Bottle libedit (20260512-3.1)
+✔︎ Bottle libedit (20260512-3.1)
+✔︎ Bottle openssl@4 (4.1.1)
+✔︎ Bottle python@3.14 (3.14.11)
+==> Installing dependencies for python@3.14: ca-certificates, mpdecimal, openssl@4, bzip2, expat, libedit and libffi
+==> Installing python@3.14 dependency: ca-certificates (2026-12-03)
+==> Pouring ca-certificates--2026-12-03.all.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/ca-certificates/2026-12-03: 5 files, 186KB
+==> Installing python@3.14 dependency: mpdecimal (4.0.1)
+==> Pouring mpdecimal--4.0.1.x86_64_linux.bottle.1.tar.gz
+🍺  /opt/homebrew/Cellar/mpdecimal/4.0.1: 22 files, 788.2KB
+==> Installing python@3.14 dependency: openssl@4 (4.1.1)
+==> Pouring openssl@4--4.1.1.x86_64_linux.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/openssl@4/4.1.1: 6,882 files, 31.2MB
+==> Installing python@3.14 dependency: bzip2 (1.0.8)
+==> Pouring bzip2--1.0.8.x86_64_linux.bottle.2.tar.gz
+🍺  /opt/homebrew/Cellar/bzip2/1.0.8: 31 files, 583.9KB
+==> Installing python@3.14 dependency: expat (2.11.0)
+==> Pouring expat--2.11.0.x86_64_linux.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/expat/2.11.0: 23 files, 968.5KB
+==> Installing python@3.14 dependency: libedit (20260512-3.1)
+==> Pouring libedit--20260512-3.1.x86_64_linux.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libedit/20260512-3.1: 61 files, 1.8MB
+==> Installing python@3.14 dependency: libffi (3.8.3)
+==> Pouring libffi--3.8.3.x86_64_linux.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libffi/3.8.3: 19 files, 1.3MB
+==> Installing python@3.14
+==> Pouring python@3.14--3.14.11.x86_64_linux.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/python@3.14/3.14.11: 3,370 files, 82MB
+==> Caveats
+==> python@3.14
+Python is installed as
+  /opt/homebrew/bin/python3.14
+
+Unversioned and major-versioned symlinks `python`, `python3`, `python-config`, `python3-config`, `pip`, `pip3`, etc. pointing to
+`python3.14`, `python3.14-config`, `pip3.14` etc., respectively, are installed into
+  /opt/homebrew/opt/python@3.14/libexec/bin
+
+If you do not need a specific version of Python, and always want Homebrew's `python3` in your PATH:
+  brew install python3
+
+`idle3.14` requires tkinter, which is available separately:
+  brew install python-tk@3.14
+
+`dbm.gnu` and `dbm.ndbm` are available separately:
+  brew install python-gdbm@3.14
+
+For more information about Homebrew and Python, see: https://docs.brew.sh/Homebrew-and-Python
++ 41: [[ small != small ]]
++ 46: [[ small == small ]]
++ 46: [[ published == published ]]
++ 47: disk
++ 8: df -Pk / /pilot/out
+Filesystem                        1024-blocks      Used Available Capacity Mounted on
+overlay                               8388608    188912   8199696       3% /
+/dev/mapper/ubuntu--vg-ubuntu--lv   957682616 810080036 107577004      89% /pilot/out
+++ 9: df -Pk /pilot/out
+++ 9: awk 'NR==2{print $4}'
++ 9: test 107577004 -gt 94371840
++ 48: /usr/bin/gcc -shared -fPIC -I/opt/homebrew/opt/sqlite/include /pilot/input/sqlite-series.c -o /tmp/series.so
++ 50: [[ small == small ]]
++ 51: tee published.plugin.txt
++ 51: /opt/homebrew/opt/sqlite/bin/sqlite3 -batch :memory: '.load /tmp/series.so' 'SELECT sum(value) FROM generate_series(1, 100);'
+5050
+++ 52: cat published.plugin.txt
++ 52: test 5050 = 5050
++ 53: /opt/homebrew/opt/python@3.14/bin/python3.14 /pilot/evidence/dependent.py
++ 53: tee published.dependent.txt
+3.55.0 HOMEBREW 1024
++ 63: for name in "${names[@]}"
++ 64: keg=/opt/homebrew/Cellar/sqlite/3.55.0
++ 65: test -d /opt/homebrew/Cellar/sqlite/3.55.0
++ 66: brew unlink sqlite
+Unlinking /opt/homebrew/Cellar/sqlite/3.55.0... 9 symlinks removed.
++ 67: mkdir -p /opt/homebrew/Cellar/sqlite/.pilot
++ 68: mv /opt/homebrew/Cellar/sqlite/3.55.0 /opt/homebrew/Cellar/sqlite/.pilot/published
++ 63: for name in "${names[@]}"
++ 64: keg=/opt/homebrew/Cellar/zstd/1.6.0
++ 65: test -d /opt/homebrew/Cellar/zstd/1.6.0
++ 66: brew unlink zstd
+Unlinking /opt/homebrew/Cellar/zstd/1.6.0... 22 symlinks removed.
++ 67: mkdir -p /opt/homebrew/Cellar/zstd/.pilot
++ 68: mv /opt/homebrew/Cellar/zstd/1.6.0 /opt/homebrew/Cellar/zstd/.pilot/published
++ 22: for variant in published stock now
++ 23: for name in "${names[@]}"
++ 24: [[ stock == published ]]
++ 28: compgen -G '/pilot/artifacts/stock/sqlite--*.tar.gz'
++ 29: bottles=(/pilot/artifacts/"$variant"/"$name"--*.tar.gz)
++ 30: test 1 -eq 1
++ 31: bottle=/pilot/artifacts/stock/sqlite--3.55.0.x86_64_linux.bottle.tar.gz
++ 33: disk
++ 8: df -Pk / /pilot/out
+Filesystem                        1024-blocks      Used Available Capacity Mounted on
+overlay                               8388608    189620   8198988       3% /
+/dev/mapper/ubuntu--vg-ubuntu--lv   957682616 810085488 107571552      89% /pilot/out
+++ 9: df -Pk /pilot/out
+++ 9: awk 'NR==2{print $4}'
++ 9: test 107571472 -gt 94371840
++ 34: brew install --verbose /pilot/artifacts/stock/sqlite--3.55.0.x86_64_linux.bottle.tar.gz
+==> Pouring sqlite--3.55.0.x86_64_linux.bottle.tar.gz
+Warning: Landlock ABI 10 or later is required to deny all network access; found ABI 4. Applying the network restrictions supported by this kernel.
+mv /var/tmp/homebrew-unpack-20261212-3329-94pvxg/sqlite/3.55.0 /opt/homebrew/Cellar/sqlite/3.55.0
+==> Finishing up
+ln -s ../Cellar/sqlite/3.55.0/bin/sqlite3 sqlite3
+ln -s ../Cellar/sqlite/3.55.0/include/sqlite3.h sqlite3.h
+ln -s ../Cellar/sqlite/3.55.0/include/sqlite3ext.h sqlite3ext.h
+ln -s ../../../Cellar/sqlite/3.55.0/share/man/man1/sqlite3.1 sqlite3.1
+ln -s ../Cellar/sqlite/3.55.0/lib/libsqlite3.a libsqlite3.a
+ln -s ../Cellar/sqlite/3.55.0/lib/libsqlite3.so libsqlite3.so
+ln -s ../Cellar/sqlite/3.55.0/lib/libsqlite3.so.0 libsqlite3.so.0
+ln -s ../Cellar/sqlite/3.55.0/lib/libsqlite3.so.3.55.0 libsqlite3.so.3.55.0
+ln -s ../../Cellar/sqlite/3.55.0/lib/pkgconfig/sqlite3.pc sqlite3.pc
+==> Summary
+🍺  /opt/homebrew/Cellar/sqlite/3.55.0: 13 files, 5.3MB
++ 35: brew test --verbose sqlite
+==> Testing sqlite
+Warning: Landlock ABI 10 or later is required to deny all network access; found ABI 4. Applying the network restrictions supported by this kernel.
+[34m==>[0m [1m/opt/homebrew/Cellar/sqlite/3.55.0/bin/sqlite3[0m
++ 36: brew linkage --test sqlite
++ 23: for name in "${names[@]}"
++ 24: [[ stock == published ]]
++ 28: compgen -G '/pilot/artifacts/stock/zstd--*.tar.gz'
++ 28: sleep 5
++ 28: compgen -G '/pilot/artifacts/stock/zstd--*.tar.gz'
++ 28: sleep 5
++ 28: compgen -G '/pilot/artifacts/stock/zstd--*.tar.gz'
++ 28: sleep 5
++ 28: compgen -G '/pilot/artifacts/stock/zstd--*.tar.gz'
++ 29: bottles=(/pilot/artifacts/"$variant"/"$name"--*.tar.gz)
++ 30: test 1 -eq 1
++ 31: bottle=/pilot/artifacts/stock/zstd--1.6.0.x86_64_linux.bottle.tar.gz
++ 33: disk
++ 8: df -Pk / /pilot/out
+Filesystem                        1024-blocks      Used Available Capacity Mounted on
+overlay                               8388608    194796   8193812       3% /
+/dev/mapper/ubuntu--vg-ubuntu--lv   957682616 810373288 107283752      89% /pilot/out
+++ 9: df -Pk /pilot/out
+++ 9: awk 'NR==2{print $4}'
++ 9: test 107283752 -gt 94371840
++ 34: brew install --verbose /pilot/artifacts/stock/zstd--1.6.0.x86_64_linux.bottle.tar.gz
+==> Pouring zstd--1.6.0.x86_64_linux.bottle.tar.gz
+Warning: Landlock ABI 10 or later is required to deny all network access; found ABI 4. Applying the network restrictions supported by this kernel.
+mv /var/tmp/homebrew-unpack-20261212-3623-5x44cw/zstd/1.6.0 /opt/homebrew/Cellar/zstd/1.6.0
+==> Finishing up
+ln -s ../Cellar/zstd/1.6.0/bin/pzstd pzstd
+ln -s ../Cellar/zstd/1.6.0/bin/unzstd unzstd
+ln -s ../Cellar/zstd/1.6.0/bin/zstd zstd
+ln -s ../Cellar/zstd/1.6.0/bin/zstdcat zstdcat
+ln -s ../Cellar/zstd/1.6.0/bin/zstdgrep zstdgrep
+ln -s ../Cellar/zstd/1.6.0/bin/zstdless zstdless
+ln -s ../Cellar/zstd/1.6.0/bin/zstdmt zstdmt
+ln -s ../Cellar/zstd/1.6.0/include/zdict.h zdict.h
+ln -s ../Cellar/zstd/1.6.0/include/zstd.h zstd.h
+ln -s ../Cellar/zstd/1.6.0/include/zstd_errors.h zstd_errors.h
+ln -s ../../Cellar/zstd/1.6.0/share/doc/zstd zstd
+ln -s ../../../Cellar/zstd/1.6.0/share/man/man1/unzstd.1 unzstd.1
+ln -s ../../../Cellar/zstd/1.6.0/share/man/man1/zstd.1 zstd.1
+ln -s ../../../Cellar/zstd/1.6.0/share/man/man1/zstdcat.1 zstdcat.1
+ln -s ../../../Cellar/zstd/1.6.0/share/man/man1/zstdgrep.1 zstdgrep.1
+ln -s ../../../Cellar/zstd/1.6.0/share/man/man1/zstdless.1 zstdless.1
+ln -s ../../Cellar/zstd/1.6.0/lib/cmake/zstd zstd
+ln -s ../Cellar/zstd/1.6.0/lib/libzstd.a libzstd.a
+ln -s ../Cellar/zstd/1.6.0/lib/libzstd.so libzstd.so
+ln -s ../Cellar/zstd/1.6.0/lib/libzstd.so.1 libzstd.so.1
+ln -s ../Cellar/zstd/1.6.0/lib/libzstd.so.1.6.0 libzstd.so.1.6.0
+ln -s ../../Cellar/zstd/1.6.0/lib/pkgconfig/libzstd.pc libzstd.pc
+==> Summary
+🍺  /opt/homebrew/Cellar/zstd/1.6.0: 35 files, 3.6MB
++ 35: brew test --verbose zstd
+==> Testing zstd
+Warning: Landlock ABI 10 or later is required to deny all network access; found ABI 4. Applying the network restrictions supported by this kernel.
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/pzstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/pzstd[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/pzstd[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/pzstd -d[0m
+[34m==>[0m [1mxz[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd --format=xz[0m
+[34m==>[0m [1mxz -d[0m
+[34m==>[0m [1mlz4[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd --format=lz4[0m
+[34m==>[0m [1mlz4 -d[0m
+[34m==>[0m [1mgzip[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd --format=gzip[0m
+[34m==>[0m [1mgzip -d[0m
++ 36: brew linkage --test zstd
++ 38: [[ stock == published ]]
++ 46: [[ small == small ]]
++ 46: [[ stock == published ]]
++ 50: [[ small == small ]]
++ 51: /opt/homebrew/opt/sqlite/bin/sqlite3 -batch :memory: '.load /tmp/series.so' 'SELECT sum(value) FROM generate_series(1, 100);'
++ 51: tee stock.plugin.txt
+5050
+++ 52: cat stock.plugin.txt
++ 52: test 5050 = 5050
++ 53: /opt/homebrew/opt/python@3.14/bin/python3.14 /pilot/evidence/dependent.py
++ 53: tee stock.dependent.txt
+3.55.0 HOMEBREW 1024
++ 63: for name in "${names[@]}"
++ 64: keg=/opt/homebrew/Cellar/sqlite/3.55.0
++ 65: test -d /opt/homebrew/Cellar/sqlite/3.55.0
++ 66: brew unlink sqlite
+Unlinking /opt/homebrew/Cellar/sqlite/3.55.0... 9 symlinks removed.
++ 67: mkdir -p /opt/homebrew/Cellar/sqlite/.pilot
++ 68: mv /opt/homebrew/Cellar/sqlite/3.55.0 /opt/homebrew/Cellar/sqlite/.pilot/stock
++ 63: for name in "${names[@]}"
++ 64: keg=/opt/homebrew/Cellar/zstd/1.6.0
++ 65: test -d /opt/homebrew/Cellar/zstd/1.6.0
++ 66: brew unlink zstd
+Unlinking /opt/homebrew/Cellar/zstd/1.6.0... 22 symlinks removed.
++ 67: mkdir -p /opt/homebrew/Cellar/zstd/.pilot
++ 68: mv /opt/homebrew/Cellar/zstd/1.6.0 /opt/homebrew/Cellar/zstd/.pilot/stock
++ 22: for variant in published stock now
++ 23: for name in "${names[@]}"
++ 24: [[ now == published ]]
++ 28: compgen -G '/pilot/artifacts/now/sqlite--*.tar.gz'
++ 29: bottles=(/pilot/artifacts/"$variant"/"$name"--*.tar.gz)
++ 30: test 1 -eq 1
++ 31: bottle=/pilot/artifacts/now/sqlite--3.55.0.x86_64_linux.bottle.tar.gz
++ 33: disk
++ 8: df -Pk / /pilot/out
+Filesystem                        1024-blocks      Used Available Capacity Mounted on
+overlay                               8388608    198360   8190248       3% /
+/dev/mapper/ubuntu--vg-ubuntu--lv   957682616 809304840 108352200      89% /pilot/out
+++ 9: df -Pk /pilot/out
+++ 9: awk 'NR==2{print $4}'
++ 9: test 108352176 -gt 94371840
++ 34: brew install --verbose /pilot/artifacts/now/sqlite--3.55.0.x86_64_linux.bottle.tar.gz
+==> Pouring sqlite--3.55.0.x86_64_linux.bottle.tar.gz
+Warning: Landlock ABI 10 or later is required to deny all network access; found ABI 4. Applying the network restrictions supported by this kernel.
+mv /var/tmp/homebrew-unpack-20261212-4181-sh7rbf/sqlite/3.55.0 /opt/homebrew/Cellar/sqlite/3.55.0
+==> Finishing up
+ln -s ../Cellar/sqlite/3.55.0/bin/sqlite3 sqlite3
+ln -s ../Cellar/sqlite/3.55.0/include/sqlite3.h sqlite3.h
+ln -s ../Cellar/sqlite/3.55.0/include/sqlite3ext.h sqlite3ext.h
+ln -s ../../../Cellar/sqlite/3.55.0/share/man/man1/sqlite3.1 sqlite3.1
+ln -s ../Cellar/sqlite/3.55.0/lib/libsqlite3.a libsqlite3.a
+ln -s ../Cellar/sqlite/3.55.0/lib/libsqlite3.so libsqlite3.so
+ln -s ../Cellar/sqlite/3.55.0/lib/libsqlite3.so.0 libsqlite3.so.0
+ln -s ../Cellar/sqlite/3.55.0/lib/libsqlite3.so.3.55.0 libsqlite3.so.3.55.0
+ln -s ../../Cellar/sqlite/3.55.0/lib/pkgconfig/sqlite3.pc sqlite3.pc
+==> Summary
+🍺  /opt/homebrew/Cellar/sqlite/3.55.0: 13 files, 5.3MB
++ 35: brew test --verbose sqlite
+==> Testing sqlite
+Warning: Landlock ABI 10 or later is required to deny all network access; found ABI 4. Applying the network restrictions supported by this kernel.
+[34m==>[0m [1m/opt/homebrew/Cellar/sqlite/3.55.0/bin/sqlite3[0m
++ 36: brew linkage --test sqlite
++ 23: for name in "${names[@]}"
++ 24: [[ now == published ]]
++ 28: compgen -G '/pilot/artifacts/now/zstd--*.tar.gz'
++ 29: bottles=(/pilot/artifacts/"$variant"/"$name"--*.tar.gz)
++ 30: test 1 -eq 1
++ 31: bottle=/pilot/artifacts/now/zstd--1.6.0.x86_64_linux.bottle.tar.gz
++ 33: disk
++ 8: df -Pk / /pilot/out
+Filesystem                        1024-blocks      Used Available Capacity Mounted on
+overlay                               8388608    203532   8185076       3% /
+/dev/mapper/ubuntu--vg-ubuntu--lv   957682616 809471000 108186040      89% /pilot/out
+++ 9: df -Pk /pilot/out
+++ 9: awk 'NR==2{print $4}'
++ 9: test 108186012 -gt 94371840
++ 34: brew install --verbose /pilot/artifacts/now/zstd--1.6.0.x86_64_linux.bottle.tar.gz
+==> Pouring zstd--1.6.0.x86_64_linux.bottle.tar.gz
+Warning: Landlock ABI 10 or later is required to deny all network access; found ABI 4. Applying the network restrictions supported by this kernel.
+mv /var/tmp/homebrew-unpack-20261212-4472-34wml5/zstd/1.6.0 /opt/homebrew/Cellar/zstd/1.6.0
+==> Finishing up
+ln -s ../Cellar/zstd/1.6.0/bin/pzstd pzstd
+ln -s ../Cellar/zstd/1.6.0/bin/unzstd unzstd
+ln -s ../Cellar/zstd/1.6.0/bin/zstd zstd
+ln -s ../Cellar/zstd/1.6.0/bin/zstdcat zstdcat
+ln -s ../Cellar/zstd/1.6.0/bin/zstdgrep zstdgrep
+ln -s ../Cellar/zstd/1.6.0/bin/zstdless zstdless
+ln -s ../Cellar/zstd/1.6.0/bin/zstdmt zstdmt
+ln -s ../Cellar/zstd/1.6.0/include/zdict.h zdict.h
+ln -s ../Cellar/zstd/1.6.0/include/zstd.h zstd.h
+ln -s ../Cellar/zstd/1.6.0/include/zstd_errors.h zstd_errors.h
+ln -s ../../Cellar/zstd/1.6.0/share/doc/zstd zstd
+ln -s ../../../Cellar/zstd/1.6.0/share/man/man1/unzstd.1 unzstd.1
+ln -s ../../../Cellar/zstd/1.6.0/share/man/man1/zstd.1 zstd.1
+ln -s ../../../Cellar/zstd/1.6.0/share/man/man1/zstdcat.1 zstdcat.1
+ln -s ../../../Cellar/zstd/1.6.0/share/man/man1/zstdgrep.1 zstdgrep.1
+ln -s ../../../Cellar/zstd/1.6.0/share/man/man1/zstdless.1 zstdless.1
+ln -s ../../Cellar/zstd/1.6.0/lib/cmake/zstd zstd
+ln -s ../Cellar/zstd/1.6.0/lib/libzstd.a libzstd.a
+ln -s ../Cellar/zstd/1.6.0/lib/libzstd.so libzstd.so
+ln -s ../Cellar/zstd/1.6.0/lib/libzstd.so.1 libzstd.so.1
+ln -s ../Cellar/zstd/1.6.0/lib/libzstd.so.1.6.0 libzstd.so.1.6.0
+ln -s ../../Cellar/zstd/1.6.0/lib/pkgconfig/libzstd.pc libzstd.pc
+==> Summary
+🍺  /opt/homebrew/Cellar/zstd/1.6.0: 35 files, 3.6MB
++ 35: brew test --verbose zstd
+==> Testing zstd
+Warning: Landlock ABI 10 or later is required to deny all network access; found ABI 4. Applying the network restrictions supported by this kernel.
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/pzstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/pzstd[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/pzstd[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/pzstd -d[0m
+[34m==>[0m [1mxz[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd --format=xz[0m
+[34m==>[0m [1mxz -d[0m
+[34m==>[0m [1mlz4[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd --format=lz4[0m
+[34m==>[0m [1mlz4 -d[0m
+[34m==>[0m [1mgzip[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd -d[0m
+[34m==>[0m [1m/opt/homebrew/Cellar/zstd/1.6.0/bin/zstd --format=gzip[0m
+[34m==>[0m [1mgzip -d[0m
++ 36: brew linkage --test zstd
++ 38: [[ now == published ]]
++ 46: [[ small == small ]]
++ 46: [[ now == published ]]
++ 50: [[ small == small ]]
++ 51: /opt/homebrew/opt/sqlite/bin/sqlite3 -batch :memory: '.load /tmp/series.so' 'SELECT sum(value) FROM generate_series(1, 100);'
++ 51: tee now.plugin.txt
+5050
+++ 52: cat now.plugin.txt
++ 52: test 5050 = 5050
++ 53: /opt/homebrew/opt/python@3.14/bin/python3.14 /pilot/evidence/dependent.py
++ 53: tee now.dependent.txt
+3.55.0 HOMEBREW 1024
++ 63: for name in "${names[@]}"
++ 64: keg=/opt/homebrew/Cellar/sqlite/3.55.0
++ 65: test -d /opt/homebrew/Cellar/sqlite/3.55.0
++ 66: brew unlink sqlite
+Unlinking /opt/homebrew/Cellar/sqlite/3.55.0... 9 symlinks removed.
++ 67: mkdir -p /opt/homebrew/Cellar/sqlite/.pilot
++ 68: mv /opt/homebrew/Cellar/sqlite/3.55.0 /opt/homebrew/Cellar/sqlite/.pilot/now
++ 63: for name in "${names[@]}"
++ 64: keg=/opt/homebrew/Cellar/zstd/1.6.0
++ 65: test -d /opt/homebrew/Cellar/zstd/1.6.0
++ 66: brew unlink zstd
+Unlinking /opt/homebrew/Cellar/zstd/1.6.0... 22 symlinks removed.
++ 67: mkdir -p /opt/homebrew/Cellar/zstd/.pilot
++ 68: mv /opt/homebrew/Cellar/zstd/1.6.0 /opt/homebrew/Cellar/zstd/.pilot/now
++ 71: brew list --versions
+bzip2 1.0.8
+ca-certificates 2026-12-03
+expat 2.11.0
+libedit 20260512-3.1
+libffi 3.8.3
+lz4 1.11.1
+mpdecimal 4.0.1
+ncurses 6.6
+openssl@4 4.1.1
+python@3.14 3.14.11
+readline 8.3.6
+sqlite .pilot
+xz 5.8.5
+zlib-ng-compat 2.3.3_1
+zstd .pilot
++ 72: runner=/usr/bin/python3
++ 73: [[ ! -x /usr/bin/python3 ]]
++ 74: runner=/opt/homebrew/opt/python@3.14/bin/python3.14
++ 76: /usr/bin/taskset -c 19 /opt/homebrew/opt/python@3.14/bin/python3.14 -I /pilot/evidence/startup.py small
++ 96: exit

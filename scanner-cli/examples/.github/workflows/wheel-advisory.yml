@@ -1,0 +1,32 @@
+name: Wheel hardening advisory
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  wheel:
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        build: [cp313-manylinux_x86_64, cp314-manylinux_x86_64]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Build and repair wheel
+        env:
+          CIBW_BUILD: ${{ matrix.build }}
+        run: |
+          python3 -m venv "$RUNNER_TEMP/cibuildwheel"
+          "$RUNNER_TEMP/cibuildwheel/bin/python3" -I -m pip install cibuildwheel==4.4.0
+          "$RUNNER_TEMP/cibuildwheel/bin/python3" -I -m cibuildwheel --platform linux --output-dir wheelhouse
+      - name: Locate final wheel
+        id: wheel
+        run: |
+          shopt -s nullglob
+          wheels=(wheelhouse/*.whl)
+          test "${#wheels[@]}" -eq 1
+          printf 'path=%s\n' "${wheels[0]}" >> "$GITHUB_OUTPUT"
+      - name: Report wheel hardening
+        uses: ./scanner-cli
+        continue-on-error: true
+        with:
+          artifact: ${{ steps.wheel.outputs.path }}

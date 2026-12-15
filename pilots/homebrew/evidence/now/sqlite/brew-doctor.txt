@@ -1,0 +1,20 @@
+Please note that these warnings are just used to help the Homebrew maintainers
+with debugging if you file an issue. If everything you use Homebrew for is
+working fine: please don't worry or file an issue; just ignore this. Thanks!
+
+Warning: You have uncommitted modifications to Homebrew/brew.
+Uncommitted files:
+
+  M Library/Homebrew/shims/super/cc
+
+If this is a surprise to you, then you should stash these modifications.
+Stashing returns Homebrew to a pristine state but can be undone
+should you later need to do so for some reason.
+
+  git -C "/opt/homebrew/Homebrew" stash -u && git -C "/opt/homebrew/Homebrew" clean -d -f
+
+Warning: Some taps are not on the default git origin branch and may not receive updates.
+
+If this is a surprise to you, check out the default branch with:
+  git -C $(brew --repo homebrew/core) checkout
+

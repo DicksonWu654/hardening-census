@@ -1,0 +1,12 @@
+# Pilot evidence
+
+Each pilot includes a maintainer summary, a detailed report, a patch and the available build, ELF, runtime and timing records. The checksum manifests identify the original binary artifacts. The binaries are external to this repository. Paths and host labels in the logs have been anonymized. In the Homebrew logs, `/opt/homebrew` stands for the Linuxbrew prefix used in the builds.
+
+| Pilot | Summary | Evidence | Patch | Artifact SHA-256 |
+| --- | --- | --- | --- | --- |
+| msgpack x86-64 manylinux wheels | [Result](msgpack/RESULT.md) | [Builds, release matrix and timings](msgpack/EVIDENCE.md) | [NOW-only](msgpack/logs/msgpack-evidence/setup-now.diff) | [Wheel hashes](msgpack/artifacts/SHA256SUMS) |
+| Parcel watcher x64 glibc prebuild | [Result](parcel/RESULT.md) | [ELF, Node floor and dependent tests](parcel/EVIDENCE.md) | [Release workflow](parcel/logs/parcel-release.patch) | [Tarball and addon hashes](parcel/artifacts/SHA256SUMS) |
+| Fedora shadow stack | [Result](fedora-shstk/RESULT.md) | [Runtime matrix and ELF checks](fedora-shstk/EVIDENCE.md) | [msgpack CET](fedora-shstk/logs/msgpack-cet.patch) | [Wheel hashes](fedora-shstk/artifacts/SHA256SUMS) |
+| Homebrew Linux bottles | [Result](homebrew/RESULT.md) | [Paired builds, bottle scans and timings](homebrew/EVIDENCE.md) | [Superenv shared links](homebrew/evidence/shared-now.patch) | [Bottle hashes](homebrew/artifacts/SHA256SUMS) |
+
+The published [msgpack wheel](../scanner-cli/samples/msgpack-published-cp314.json) and [Parcel addon](../scanner-cli/samples/parcel-watcher-published-2.6.0.json) also have standalone scanner reports. The [Fedora census](../reports/eco/fedora.md), [Homebrew census](../reports/eco/homebrew.md) and [toolchain probes](../reports/toolchain-matrix.md#measured-matrix) provide the wider context.

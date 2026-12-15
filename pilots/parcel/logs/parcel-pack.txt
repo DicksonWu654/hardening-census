@@ -1,0 +1,159 @@
++ export PATH=/runtime/node-v18.20.8-linux-x64/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++ PATH=/runtime/node-v18.20.8-linux-x64/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++ export npm_config_cache=/p/npm-cache
++ npm_config_cache=/p/npm-cache
++ export npm_config_registry=https://registry.npmjs.org
++ npm_config_registry=https://registry.npmjs.org
++ for lane in "$@"
++ mkdir -p /p/packed/baseline /p/installed/baseline
++ test baseline = published
++ node /inputs/stage.js baseline
++ cd /p/baseline/npm/linux-x64-glibc
++ npm pack --ignore-scripts --offline --pack-destination /p/packed/baseline
+npm notice
+npm notice package: @parcel/watcher-linux-x64-glibc@2.6.0
+npm notice Tarball Contents
+npm notice 1.1kB LICENSE
+npm notice 112B README.md
+npm notice 640B package.json
+npm notice 523.2kB watcher.node
+npm notice Tarball Details
+npm notice name: @parcel/watcher-linux-x64-glibc
+npm notice version: 2.6.0
+npm notice filename: parcel-watcher-linux-x64-glibc-2.6.0.tgz
+npm notice package size: 202.2 kB
+npm notice unpacked size: 525.0 kB
+npm notice shasum: 45e93158a3b85fc726b997ae763eda2466ff06eb
+npm notice integrity: sha512-JJlfyNnXkJZVu[...]L4mva57kMUd9Q==
+npm notice total files: 4
+npm notice
+parcel-watcher-linux-x64-glibc-2.6.0.tgz
++ mv /p/packed/baseline/parcel-watcher-linux-x64-glibc-2.6.0.tgz /p/packed/baseline/platform.tgz
++ cd /p/installed/baseline
++ printf '%s\n' '{"name":"parcel-watcher-pilot-runtime","version":"1.0.0","private":true}'
++ npm install --offline --ignore-scripts --omit=optional --no-package-lock --no-audit --no-fund /p/packed/baseline/platform.tgz /inputs/watcher-top.tgz detect-libc@2.0.3 is-glob@4.0.3 node-addon-api@7.0.0 picomatch@4.0.4
+
+added 7 packages in 1s
++ npm ls --depth=0
+parcel-watcher-pilot-runtime@1.0.0 /p/installed/baseline
++-- @parcel/watcher-linux-x64-glibc@2.6.0
++-- @parcel/watcher@2.6.0
++-- detect-libc@2.0.3
++-- is-glob@4.0.3
++-- node-addon-api@7.0.0
+`-- picomatch@4.0.4
+
++ top=/p/installed/baseline/node_modules/@parcel/watcher
++ native=/p/installed/baseline/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node
++ test '!' -e /p/installed/baseline/node_modules/@parcel/watcher/build
++ test '!' -e /p/installed/baseline/node_modules/@parcel/watcher/prebuilds
++ cp -a /p/source/test /p/installed/baseline/node_modules/@parcel/watcher/
++ ln -s /p/source/node_modules/fs-extra node_modules/fs-extra
++ tar -tzf /p/packed/baseline/platform.tgz
+package/LICENSE
+package/package.json
+package/README.md
+package/watcher.node
++ tar -xOzf /p/packed/baseline/platform.tgz package/watcher.node
++ sha256sum
+f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea  -
++ sha256sum /p/installed/baseline/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node /p/packed/baseline/platform.tgz
+f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea  /p/installed/baseline/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node
+7f0bd9d764b1618f5c7217f05f58751719e2d411ca10f478b1c1b8177bdc9574  /p/packed/baseline/platform.tgz
++ test baseline '!=' published
++ cmp /p/baseline/watcher.node /p/installed/baseline/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node
++ for lane in "$@"
++ mkdir -p /p/packed/candidate /p/installed/candidate
++ test candidate = published
++ node /inputs/stage.js candidate
++ cd /p/candidate/npm/linux-x64-glibc
++ npm pack --ignore-scripts --offline --pack-destination /p/packed/candidate
+npm notice
+npm notice package: @parcel/watcher-linux-x64-glibc@2.6.0
+npm notice Tarball Contents
+npm notice 1.1kB LICENSE
+npm notice 112B README.md
+npm notice 640B package.json
+npm notice 523.4kB watcher.node
+npm notice Tarball Details
+npm notice name: @parcel/watcher-linux-x64-glibc
+npm notice version: 2.6.0
+npm notice filename: parcel-watcher-linux-x64-glibc-2.6.0.tgz
+npm notice package size: 202.2 kB
+npm notice unpacked size: 525.2 kB
+npm notice shasum: ef0aa341e87ba490d27b2bb4f52f9dcf491250f3
+npm notice integrity: sha512-2zE1VG1BO09aq[...]wMvGOGT0oT1Yw==
+npm notice total files: 4
+npm notice
+parcel-watcher-linux-x64-glibc-2.6.0.tgz
++ mv /p/packed/candidate/parcel-watcher-linux-x64-glibc-2.6.0.tgz /p/packed/candidate/platform.tgz
++ cd /p/installed/candidate
++ printf '%s\n' '{"name":"parcel-watcher-pilot-runtime","version":"1.0.0","private":true}'
++ npm install --offline --ignore-scripts --omit=optional --no-package-lock --no-audit --no-fund /p/packed/candidate/platform.tgz /inputs/watcher-top.tgz detect-libc@2.0.3 is-glob@4.0.3 node-addon-api@7.0.0 picomatch@4.0.4
+
+added 7 packages in 403ms
++ npm ls --depth=0
+parcel-watcher-pilot-runtime@1.0.0 /p/installed/candidate
++-- @parcel/watcher-linux-x64-glibc@2.6.0
++-- @parcel/watcher@2.6.0
++-- detect-libc@2.0.3
++-- is-glob@4.0.3
++-- node-addon-api@7.0.0
+`-- picomatch@4.0.4
+
++ top=/p/installed/candidate/node_modules/@parcel/watcher
++ native=/p/installed/candidate/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node
++ test '!' -e /p/installed/candidate/node_modules/@parcel/watcher/build
++ test '!' -e /p/installed/candidate/node_modules/@parcel/watcher/prebuilds
++ cp -a /p/source/test /p/installed/candidate/node_modules/@parcel/watcher/
++ ln -s /p/source/node_modules/fs-extra node_modules/fs-extra
++ tar -tzf /p/packed/candidate/platform.tgz
+package/LICENSE
+package/package.json
+package/README.md
+package/watcher.node
++ tar -xOzf /p/packed/candidate/platform.tgz package/watcher.node
++ sha256sum
+6de961a1202c06ebccdcdf1e02fc3599e51791ce2ab0bd6d41a60c1dda1d7c05  -
++ sha256sum /p/installed/candidate/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node /p/packed/candidate/platform.tgz
+6de961a1202c06ebccdcdf1e02fc3599e51791ce2ab0bd6d41a60c1dda1d7c05  /p/installed/candidate/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node
+b5d98dc2ea66afb2463f954429fc291424394f83ae9a5e06232b9b642e9c34cd  /p/packed/candidate/platform.tgz
++ test candidate '!=' published
++ cmp /p/candidate/watcher.node /p/installed/candidate/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node
++ for lane in "$@"
++ mkdir -p /p/packed/published /p/installed/published
++ test published = published
++ cp /inputs/watcher-published.tgz /p/packed/published/platform.tgz
++ cd /p/installed/published
++ printf '%s\n' '{"name":"parcel-watcher-pilot-runtime","version":"1.0.0","private":true}'
++ npm install --offline --ignore-scripts --omit=optional --no-package-lock --no-audit --no-fund /p/packed/published/platform.tgz /inputs/watcher-top.tgz detect-libc@2.0.3 is-glob@4.0.3 node-addon-api@7.0.0 picomatch@4.0.4
+
+added 7 packages in 483ms
++ npm ls --depth=0
+parcel-watcher-pilot-runtime@1.0.0 /p/installed/published
++-- @parcel/watcher-linux-x64-glibc@2.6.0
++-- @parcel/watcher@2.6.0
++-- detect-libc@2.0.3
++-- is-glob@4.0.3
++-- node-addon-api@7.0.0
+`-- picomatch@4.0.4
+
++ top=/p/installed/published/node_modules/@parcel/watcher
++ native=/p/installed/published/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node
++ test '!' -e /p/installed/published/node_modules/@parcel/watcher/build
++ test '!' -e /p/installed/published/node_modules/@parcel/watcher/prebuilds
++ cp -a /p/source/test /p/installed/published/node_modules/@parcel/watcher/
++ ln -s /p/source/node_modules/fs-extra node_modules/fs-extra
++ tar -tzf /p/packed/published/platform.tgz
+package/LICENSE
+package/package.json
+package/README.md
+package/watcher.node
++ tar -xOzf /p/packed/published/platform.tgz package/watcher.node
++ sha256sum
+f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea  -
++ sha256sum /p/installed/published/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node /p/packed/published/platform.tgz
+f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea  /p/installed/published/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node
+71577edb66f1f63e7b8b9c47cb69347bb9724b2a2ce9c9a1bd47ea985a9777c9  /p/packed/published/platform.tgz
++ test published '!=' published
++ cmp /artifacts/published/watcher.node /p/installed/published/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node

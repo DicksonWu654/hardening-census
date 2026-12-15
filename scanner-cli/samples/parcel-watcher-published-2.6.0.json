@@ -1,0 +1,194 @@
+{
+  "analysis_errors": [],
+  "archive": {
+    "filename": "watcher-linux-x64-glibc-2.6.0.tgz",
+    "format": "npm-tarball",
+    "origin": {
+      "kind": "npm-registry",
+      "reference": "https://registry.npmjs.org/@parcel/watcher-linux-x64-glibc/-/watcher-linux-x64-glibc-2.6.0.tgz"
+    },
+    "sha256": "71577edb66f1f63e7b8b9c47cb69347bb9724b2a2ce9c9a1bd47ea985a9777c9",
+    "size": 202239,
+    "target": {
+      "cpu": [
+        "x64"
+      ],
+      "libc": [
+        "glibc"
+      ],
+      "name": "@parcel/watcher-linux-x64-glibc",
+      "os": [
+        "linux"
+      ],
+      "version": "2.6.0"
+    }
+  },
+  "coverage": {
+    "architecture_slices": 1,
+    "native_members": 1,
+    "non_native_members": 3,
+    "parsed_slices": 1,
+    "regular_members": 4,
+    "skipped_members": 0,
+    "unclassified_members": 0
+  },
+  "members": [
+    {
+      "format": "elf",
+      "path": "package/watcher.node",
+      "sha256": "f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea",
+      "size": 523152,
+      "slices": [
+        {
+          "analysis_errors": [],
+          "architecture": "EM_X86_64/64/little",
+          "observations": {
+            "auto_var_init": {
+              "evidence": "No automatic variable initialization analysis",
+              "state": "unknown"
+            },
+            "bind_now": {
+              "evidence": "DT_BIND_NOW, DF_BIND_NOW or DF_1_NOW",
+              "state": "absent"
+            },
+            "cet_ibt": {
+              "evidence": "GNU_PROPERTY_X86_FEATURE_1_AND",
+              "state": "absent"
+            },
+            "cet_shstk": {
+              "evidence": "GNU_PROPERTY_X86_FEATURE_1_AND",
+              "state": "absent"
+            },
+            "fortify_imports": {
+              "evidence": "glibc checked and candidate imports recorded in raw",
+              "state": "absent"
+            },
+            "full_relro": {
+              "evidence": "PT_GNU_RELRO and immediate binding",
+              "state": "absent"
+            },
+            "nx_stack": {
+              "evidence": "PT_GNU_STACK flags",
+              "state": "present"
+            },
+            "pie": {
+              "evidence": "No executable image identified",
+              "state": "inapplicable"
+            },
+            "relro_segment": {
+              "evidence": "PT_GNU_RELRO program header",
+              "state": "present"
+            },
+            "stack_canary": {
+              "evidence": "Stack-check symbol markers in available symbol tables",
+              "state": "present"
+            },
+            "stack_clash": {
+              "evidence": "No stack-probe instruction analysis",
+              "state": "unknown"
+            }
+          },
+          "producer_role": {
+            "evidence": [
+              "Member path ends in .node"
+            ],
+            "role": "node-addon"
+          },
+          "raw": {
+            "bind_now": false,
+            "bits": 64,
+            "canary": true,
+            "canary_symbols": [
+              "__stack_chk_fail"
+            ],
+            "cet_ibt": false,
+            "cet_shstk": false,
+            "compiler_comments": [
+              "GCC: (GNU) 11.2.1 20220127 (Red Hat 11.2.1-9)"
+            ],
+            "elf_type": "DYN",
+            "endianness": "little",
+            "execstack": false,
+            "fortifiable_imports": [
+              "fprintf",
+              "fread",
+              "memcpy",
+              "memmove",
+              "memset",
+              "open64",
+              "openat64",
+              "poll",
+              "read",
+              "strncpy"
+            ],
+            "fortify_chk_imports": [],
+            "fortify_other_imports": [],
+            "fortify_status": "unfortified",
+            "function_count": 748,
+            "gcc_switches": [],
+            "glibcxx_assertions_hint": false,
+            "has_dynamic": true,
+            "has_dynamic_symbols": true,
+            "has_gnu_stack": true,
+            "has_load": true,
+            "has_plt_relocations": true,
+            "has_relro_segment": true,
+            "has_symbol_table": true,
+            "interpreter": null,
+            "is_shared_object": true,
+            "language": "c_cpp",
+            "language_evidence": [
+              {
+                "evidence": [
+                  "symbol __cxa_throw",
+                  "NEEDED libstdc++.so.6"
+                ],
+                "language": "c_cpp"
+              }
+            ],
+            "libc_hint": "glibc",
+            "libcpp_hardening_hint": false,
+            "machine": "EM_X86_64",
+            "needed": [
+              "libstdc++.so.6",
+              "libm.so.6",
+              "libgcc_s.so.1",
+              "libpthread.so.0",
+              "libc.so.6"
+            ],
+            "nx": true,
+            "os_abi": "ELFOSABI_LINUX",
+            "pie": null,
+            "python_initializers": [],
+            "relro": "partial",
+            "rpath": null,
+            "runpath": null,
+            "size": 523152,
+            "soname": "watcher.node",
+            "stripped": true,
+            "text_size": 332201
+          },
+          "slice_index": 0,
+          "target": {
+            "bits": 64,
+            "endianness": "little",
+            "libc_hint": "glibc",
+            "machine": "EM_X86_64",
+            "os_abi": "ELFOSABI_LINUX"
+          }
+        }
+      ]
+    }
+  ],
+  "scanner": {
+    "census_source": "d10c9560840c125b944c057c9727580968e65d73",
+    "dependencies": {
+      "lief": "0.16.6",
+      "pefile": "2024.8.26",
+      "pyelftools": "0.32"
+    },
+    "revision": "39bc40319df994af0564ec680b2e721178d0cd74088aa06c652dfdf00f9be6fc",
+    "version": "0.1.0"
+  },
+  "schema_version": 1
+}

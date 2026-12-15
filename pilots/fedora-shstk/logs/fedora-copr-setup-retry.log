@@ -1,0 +1,76 @@
++zsh:1> df -h /
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  769G  108G  88% /
++zsh:1> df -BG '--output=avail' /
++zsh:1> tail -1
++zsh:1> tr -dc 0-9
++zsh:1> test 108 -gt 90
++zsh:1> docker run '--pull=never' --name pilot-fedora-shstk-copr --mount 'type=bind,src=/pilot/fedora-shstk/logs/copr-fedora-45.repo,dst=/etc/yum.repos.d/pilot-shstk.repo,readonly' pilot-fedora-shstk:stock sh -exc $'\nrepo=copr:copr.fedorainfracloud.org:submachine:glibc-x86_64-SHSTK-Testing\ndnf -y --repo="$repo" --setopt=keepcache=True upgrade glibc-2.44.9000-99.fc45.x86_64 glibc-common-2.44.9000-99.fc45.x86_64 glibc-minimal-langpack-2.44.9000-99.fc45.x86_64\nrpm -qa "glibc*" | sort\nfind /var/cache -name "*2.44.9000-99.fc45*.rpm" -exec rpm -Kv {} +\nfind /var/cache -name "*2.44.9000-99.fc45*.rpm" -exec sha256sum {} +\n'
++ repo=copr:copr.fedorainfracloud.org:submachine:glibc-x86_64-SHSTK-Testing
++ dnf -y --repo=copr:copr.fedorainfracloud.org:submachine:glibc-x86_64-SHSTK-Testing --setopt=keepcache=True upgrade glibc-2.44.9000-99.fc45.x86_64 glibc-common-2.44.9000-99.fc45.x86_64 glibc-minimal-langpack-2.44.9000-99.fc45.x86_64
+Updating and loading repositories:
+ Copr repo for glibc-x86_64-SHSTK-Testi 100% |  65.4 KiB/s | 108.3 KiB |  00m02s
+Repositories loaded.
+Total size of inbound packages is 3 MiB. Need to download 3 MiB.
+After this operation, 32 KiB extra will be used (install 8 MiB, remove 8 MiB).
+Package                             Arch   Version             Repository                                                                Size
+Upgrading:
+ glibc                              x86_64 0:2.44.9000-99.fc45 copr:copr.fedorainfracloud.org:submachine:glibc-x86_64-SHSTK-Testing   7.2 MiB
+   replacing glibc                  x86_64 0:2.44-2.fc45       e22b4f5864154c22ac9a23b945903931                                       7.1 MiB
+ glibc-common                       x86_64 0:2.44.9000-99.fc45 copr:copr.fedorainfracloud.org:submachine:glibc-x86_64-SHSTK-Testing   1.0 MiB
+   replacing glibc-common           x86_64 0:2.44-2.fc45       e22b4f5864154c22ac9a23b945903931                                       1.0 MiB
+ glibc-minimal-langpack             x86_64 0:2.44.9000-99.fc45 copr:copr.fedorainfracloud.org:submachine:glibc-x86_64-SHSTK-Testing   0.0   B
+   replacing glibc-minimal-langpack x86_64 0:2.44-2.fc45       e22b4f5864154c22ac9a23b945903931                                       0.0   B
+
+Transaction Summary:
+ Upgrading:          3 packages
+ Replacing:          3 packages
+
+[1/3] glibc-minimal-langpack-0:2.44.900 100% | 171.2 KiB/s | 139.0 KiB |  00m01s
+[2/3] glibc-common-0:2.44.9000-99.fc45. 100% | 465.2 KiB/s | 427.0 KiB |  00m01s
+[3/3] glibc-0:2.44.9000-99.fc45.x86_64  100% |   2.2 MiB/s |   2.5 MiB |  00m01s
+--------------------------------------------------------------------------------
+[3/3] Total                             100% |   2.6 MiB/s |   3.0 MiB |  00m01s
+Running transaction
+[4/4] https://download.copr.fedorainfra 100% |  34.7 KiB/s |   1.0 KiB |  00m00s
+--------------------------------------------------------------------------------
+[4/4] Total                             100% |   2.6 MiB/s |   3.0 MiB |  00m01s
+Importing OpenPGP key 0xE666BC56:
+ UserID     : "submachine_glibc-x86_64-SHSTK-Testing (None) <submachine#glibc-x86_64-SHSTK-Testing@copr.fedorahosted.org>"
+ Fingerprint: 6B69651B143651A196002DAA97C59312E666BC56
+ From       : https://download.copr.fedorainfracloud.org/results/submachine/glibc-x86_64-SHSTK-Testing/pubkey.gpg
+The key was successfully imported.
+[1/8] Verify package files              100% | 300.0   B/s |   3.0   B |  00m00s
+[2/8] Prepare transaction               100% | 193.0   B/s |   6.0   B |  00m00s
+[3/8] Upgrading glibc-0:2.44.9000-99.fc 100% |   3.2 MiB/s |   7.2 MiB |  00m02s
+[4/8] Upgrading glibc-common-0:2.44.900 100% |   6.8 MiB/s |   1.0 MiB |  00m00s
+[5/8] Upgrading glibc-minimal-langpack- 100% |   3.0 KiB/s | 124.0   B |  00m00s
+[6/8] Removing glibc-0:2.44-2.fc45.x86_ 100% | 338.0   B/s | 103.0   B |  00m00s
+[7/8] Removing glibc-minimal-langpack-0 100% |   1.0 KiB/s | 100.0   B |  00m00s
+[8/8] Removing glibc-common-0:2.44-2.fc 100% |  60.0   B/s |  52.0   B |  00m01s
+Complete!
++ rpm -qa 'glibc*'
++ sort
+glibc-2.44.9000-99.fc45.x86_64
+glibc-common-2.44.9000-99.fc45.x86_64
+glibc-minimal-langpack-2.44.9000-99.fc45.x86_64
++ find /var/cache -name '*2.44.9000-99.fc45*.rpm' -exec rpm -Kv '{}' +
+/var/cache/libdnf5/copr:copr.fedorainfracloud.org:submachine:glibc-x86_64-SHSTK-Testing-4d45a08ab8274502/packages/glibc-2.44.9000-99.fc45.x86_64.rpm:
+    Header OpenPGP V4 RSA/SHA256 signature, key fingerprint: 6b69651b143651a196002daa97c59312e666bc56: OK
+    Header SHA256 digest: OK
+    Payload SHA256 digest: OK
+    Legacy OpenPGP V4 RSA/SHA256 signature, key fingerprint: 6b69651b143651a196002daa97c59312e666bc56: OK
+/var/cache/libdnf5/copr:copr.fedorainfracloud.org:submachine:glibc-x86_64-SHSTK-Testing-4d45a08ab8274502/packages/glibc-minimal-langpack-2.44.9000-99.fc45.x86_64.rpm:
+    Header OpenPGP V4 RSA/SHA256 signature, key fingerprint: 6b69651b143651a196002daa97c59312e666bc56: OK
+    Header SHA256 digest: OK
+    Payload SHA256 digest: OK
+    Legacy OpenPGP V4 RSA/SHA256 signature, key fingerprint: 6b69651b143651a196002daa97c59312e666bc56: OK
+/var/cache/libdnf5/copr:copr.fedorainfracloud.org:submachine:glibc-x86_64-SHSTK-Testing-4d45a08ab8274502/packages/glibc-common-2.44.9000-99.fc45.x86_64.rpm:
+    Header OpenPGP V4 RSA/SHA256 signature, key fingerprint: 6b69651b143651a196002daa97c59312e666bc56: OK
+    Header SHA256 digest: OK
+    Payload SHA256 digest: OK
+    Legacy OpenPGP V4 RSA/SHA256 signature, key fingerprint: 6b69651b143651a196002daa97c59312e666bc56: OK
++ find /var/cache -name '*2.44.9000-99.fc45*.rpm' -exec sha256sum '{}' +
+f55d285b85ea06bd3f444e396310f8b8e0fa20503b1f85050451e4c9ff90ca27  /var/cache/libdnf5/copr:copr.fedorainfracloud.org:submachine:glibc-x86_64-SHSTK-Testing-4d45a08ab8274502/packages/glibc-2.44.9000-99.fc45.x86_64.rpm
+3703ce85ae84238677d72fd60fee6a1682432287d946d5a64299096e232882fb  /var/cache/libdnf5/copr:copr.fedorainfracloud.org:submachine:glibc-x86_64-SHSTK-Testing-4d45a08ab8274502/packages/glibc-minimal-langpack-2.44.9000-99.fc45.x86_64.rpm
+2c0b4e5d8dfda28397069874ce726e731d0296677459057e976b5422bf6a778d  /var/cache/libdnf5/copr:copr.fedorainfracloud.org:submachine:glibc-x86_64-SHSTK-Testing-4d45a08ab8274502/packages/glibc-common-2.44.9000-99.fc45.x86_64.rpm

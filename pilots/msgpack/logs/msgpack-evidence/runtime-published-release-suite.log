@@ -1,0 +1,119 @@
++ set -euo pipefail
+++ pwd -P
++ pilot=/pilot/msgpack
++ image=quay.io/pypa/manylinux2014_x86_64@sha256:296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851
++ mode=published
++ shift
++ docker run --rm --pull=never --network=none --platform linux/amd64 --cap-drop ALL --security-opt no-new-privileges --label hardening-census.pilot=msgpack --mount type=bind,src=/pilot/msgpack/artifacts,dst=/artifacts,ro --mount type=bind,src=/pilot/msgpack/logs/msgpack-evidence,dst=/checks,ro --mount type=bind,src=/pilot/msgpack/tmp/pytest-wheels,dst=/pytest-wheels,ro --mount type=bind,src=/pilot/msgpack/tmp/release/test,dst=/upstream-test,ro quay.io/pypa/manylinux2014_x86_64@sha256:296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851 bash -x /checks/runtime.sh published
++ set -euo pipefail
++ mode=published
++ getconf GNU_LIBC_VERSION
+glibc 2.17
+++ getconf GNU_LIBC_VERSION
++ test 'glibc 2.17' = 'glibc 2.17'
++ rpm -q glibc
+glibc-2.17-326.el7_9.3.x86_64
++ cat /etc/os-release
+NAME="CentOS Linux"
+VERSION="7 (Core)"
+ID="centos"
+ID_LIKE="rhel fedora"
+VERSION_ID="7"
+PRETTY_NAME="CentOS Linux 7 (Core)"
+ANSI_COLOR="0;31"
+CPE_NAME="cpe:/o:centos:centos:7"
+HOME_URL="https://www.centos.org/"
+BUG_REPORT_URL="https://bugs.centos.org/"
+
+CENTOS_MANTISBT_PROJECT="CentOS-7"
+CENTOS_MANTISBT_PROJECT_VERSION="7"
+REDHAT_SUPPORT_PRODUCT="centos"
+REDHAT_SUPPORT_PRODUCT_VERSION="7"
+
++ cd /tmp
++ '[' published = smoke ']'
++ '[' published = published ']'
++ for wheel in '/artifacts/*/*.whl'
++ '[' published = published ']'
++ [[ /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl != /artifacts/published/* ]]
++ continue
++ for wheel in '/artifacts/*/*.whl'
++ '[' published = published ']'
++ [[ /artifacts/published/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl != /artifacts/published/* ]]
++ '[' published = smoke ']'
+++ basename /artifacts/published/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314
++ python=/opt/python/cp314-cp314/bin/python
++ printf 'WHEEL %s\n' /artifacts/published/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/published/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:30:35) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/published/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/published/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/published/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/published/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+5d65b791ce4283e02b6267742ad540899155e1b32887b9cbdda47f38f5a076b5  /artifacts/published/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14/site-packages/msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so sha256=50a0661047829c742e4625429ec9ecb206889ed64bcdbf37ecbf47338aae75f9 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' published = published ']'
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --find-links=/pytest-wheels pytest
+Looking in links: /pytest-wheels
+Processing /pytest-wheels/pytest-9.2.0-py3-none-any.whl
+Processing /pytest-wheels/iniconfig-2.3.1-py3-none-any.whl (from pytest)
+Processing /pytest-wheels/packaging-26.4-py3-none-any.whl (from pytest)
+Processing /pytest-wheels/pluggy-1.7.0-py3-none-any.whl (from pytest)
+Processing /pytest-wheels/pygments-2.21.0-py3-none-any.whl (from pytest)
+Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+
+Successfully installed iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0
++ /tmp/wheel-env/bin/python -IB -m pytest -p no:cacheprovider /upstream-test
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: /upstream-test
+collected 161 items
+
+../upstream-test/test_buffer.py ....                                     [  2%]
+../upstream-test/test_case.py .............                              [ 10%]
+../upstream-test/test_except.py .........                                [ 16%]
+../upstream-test/test_extension.py .....                                 [ 19%]
+../upstream-test/test_format.py ..........                               [ 25%]
+../upstream-test/test_limits.py ...............................          [ 44%]
+../upstream-test/test_memoryview.py ...............                      [ 54%]
+../upstream-test/test_newspec.py .....                                   [ 57%]
+../upstream-test/test_obj.py .........                                   [ 62%]
+../upstream-test/test_pack.py .............s...                          [ 73%]
+../upstream-test/test_read_size.py .......                               [ 77%]
+../upstream-test/test_seq.py .                                           [ 78%]
+../upstream-test/test_sequnpack.py .........                             [ 83%]
+../upstream-test/test_stricttype.py ...                                  [ 85%]
+../upstream-test/test_subtype.py .                                       [ 86%]
+../upstream-test/test_timestamp.py .............                         [ 94%]
+../upstream-test/test_unpack.py .........                                [100%]
+
+=============================== warnings summary ===============================
+../upstream-test/test_except.py:106
+  /upstream-test/test_except.py:106: PytestUnknownMarkWarning: Unknown pytest.mark.thread_unsafe - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @mark.thread_unsafe(reason="tracemalloc changes process-wide state and measures all threads")
+
+../upstream-test/test_limits.py:156
+  /upstream-test/test_limits.py:156: PytestUnknownMarkWarning: Unknown pytest.mark.thread_unsafe - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.thread_unsafe(reason="tracemalloc changes process-wide state and measures all threads")
+
+../upstream-test/test_limits.py:243
+  /upstream-test/test_limits.py:243: PytestUnknownMarkWarning: Unknown pytest.mark.thread_unsafe - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.thread_unsafe
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================== 160 passed, 1 skipped, 3 warnings in 0.57s ==================
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' published = published ']'
++ [[ /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl != /artifacts/published/* ]]
++ continue
++ for wheel in '/artifacts/*/*.whl'
++ '[' published = published ']'
++ [[ /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl != /artifacts/published/* ]]
++ continue

@@ -1,0 +1,11 @@
+--- a/Library/Homebrew/shims/super/cc
++++ b/Library/Homebrew/shims/super/cc
+@@ -148,6 +148,8 @@
+         args << "-isysroot#{sysroot}" << "--sysroot=#{sysroot}"
+       end
+     end
++
++    args.unshift("-Wl,-z,now") if linux? && [:ccld, :cxxld].include?(mode) && @args.include?("-shared")
+ 
+     optional_args = case mode
+     when :ccld

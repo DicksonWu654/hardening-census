@@ -1,0 +1,75 @@
++zsh:3> df -B1 /
+Filesystem                           1B-blocks         Used   Available Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv 980666998784 840559284224 99121524736  90% /
++zsh:4> df -B1 '--output=avail' /
++zsh:4> tail -1
++zsh:4> tr -dc 0-9
++zsh:4> test 99121524736 -gt 96636764160
++zsh:5> mkdir -p tmp/repair-in tmp/repair-out
++zsh:6> cp artifacts/numpy-dependency/numpy-2.5.5-cp314-cp314-linux_x86_64.whl tmp/repair-in/
++zsh:7> cp artifacts/numpy-dependency/blas/libscipy_openblas64_.so tmp/repair-in/
++zsh:8> cat
++zsh:25> bash logs/repair-export-bwrap.sh
++ mkdir -p /rootfs/usr/bin /rootfs/usr/lib64 /rootfs/etc /rootfs/tmp
++ tar --no-same-owner --no-recursion -xf /container.tar -C /rootfs -T /members
+tar: proc: Cannot utime: Operation not permitted
+tar: proc: Cannot change mode to rwxr-xr-x: Operation not permitted
+tar: Unexpected EOF in archive
+tar: Error is not recoverable: exiting now
++ test 2 -eq 2
++ exec chroot /rootfs /usr/bin/bash -exs
++ python3.14 -IS -c 'import runpy,sys; sys.path.insert(0,sys.argv.pop(1)); runpy.run_module('\''pip'\'',run_name='\''__main__'\'')' /inputs/pip-26.3-py3-none-any.whl install --isolated --no-index --no-deps --no-compile --disable-pip-version-check --target /tmp/tools /inputs/auditwheel-6.8.2-py3-none-any.whl /inputs/packaging-26.3-py3-none-any.whl /inputs/pyelftools-0.33-py3-none-any.whl /inputs/patchelf-0.19.3.0-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.musllinux_1_1_x86_64.whl
+Processing ./inputs/auditwheel-6.8.2-py3-none-any.whl
+Processing ./inputs/packaging-26.3-py3-none-any.whl
+Processing ./inputs/pyelftools-0.33-py3-none-any.whl
+Processing ./inputs/patchelf-0.19.3.0-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.musllinux_1_1_x86_64.whl
+Installing collected packages: pyelftools, patchelf, packaging, auditwheel
+
+Successfully installed auditwheel-6.8.2 packaging-26.3 patchelf-0.19.3.0 pyelftools-0.33
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
++ export PATH=/tmp/tools/bin:/usr/sbin:/usr/bin:/sbin:/bin
++ PATH=/tmp/tools/bin:/usr/sbin:/usr/bin:/sbin:/bin
++ patchelf --version
+patchelf 0.19.3
++ export PYTHONPATH=/tmp/tools LD_LIBRARY_PATH=/repair
++ PYTHONPATH=/tmp/tools
++ LD_LIBRARY_PATH=/repair
++ python3.14 -m auditwheel --version
+auditwheel 6.8.2 installed at /tmp/tools/auditwheel (python 3.14)
++ sha256sum /repair/libscipy_openblas64_.so /repair/numpy-2.5.5-cp314-cp314-linux_x86_64.whl
+dd505591b22c483bf271994a85440aef3a86e963dd3d9f568d1695f6d0b45a76  /repair/libscipy_openblas64_.so
+1c2c4aeecfd78bfdb4b45a6b5595e90f37c2cacd9003f5a7027430efce690a01  /repair/numpy-2.5.5-cp314-cp314-linux_x86_64.whl
++ readelf -Wn /repair/libscipy_openblas64_.so
+
+Displaying notes found in: .gnu.build.attributes
+  Owner                Data size 	Description
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0xc946d to 0xc946d
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0xa4000 to 0xa4016
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0xe0e570 to 0xe0e578
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0xc9470 to 0xc9529
+  GA$<version>3a1              0x00000010	OPEN	readelf: Warning: Gap in build notes detected from 0xc952a to 0xe0d72f
+    Applies to region from 0xe0d730 to 0xe0da2d
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0xe0da30 to 0xe0dd40
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0xe0dd40 to 0xe0dfdb
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0xe0dfe0 to 0xe0e55a
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0xe0e570 to 0xe0e570
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0xe0e570 to 0xe0e570
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0xa4016 to 0xa401b
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0xe0e578 to 0xe0e57d
+
+Displaying notes found in: .note.gnu.property
+  Owner                Data size 	Description
+  GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+
+Displaying notes found in: .note.gnu.build-id
+  Owner                Data size 	Description
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 265894d71e9f614d2d7218787e18bf1b21e9adbc
++ python3.14 -m auditwheel repair --plat manylinux_2_28_x86_64 -w /out /repair/numpy-2.5.5-cp314-cp314-linux_x86_64.whl
+INFO:auditwheel.main_repair:Repairing numpy-2.5.5-cp314-cp314-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_27_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_27_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp314-cp314-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp314-cp314-manylinux_2_27_x86_64, cp314-cp314-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /out/numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl

@@ -1,0 +1,923 @@
++ set -euo pipefail
+++ pwd -P
++ pilot=/pilot/msgpack
++ '[' 1 -eq 0 ']'
++ bwrap --unshare-all --share-net --die-with-parent --new-session --clearenv --uid 0 --gid 0 --cap-add CAP_SYS_CHROOT --cap-add CAP_SETPCAP --ro-bind /usr /usr --symlink usr/bin /bin --symlink usr/lib /lib --symlink usr/lib64 /lib64 --proc /proc --tmpfs /tmp --dev /dev --proc /tmp/rootfs/proc --dev /tmp/rootfs/dev --ro-bind /pilot/msgpack/tmp/manylinux2014-image.tar /image.tar --ro-bind /pilot/msgpack/artifacts /artifacts --ro-bind /pilot/msgpack/../shared/msgpack-cet /artifacts/cet --ro-bind /pilot/msgpack/logs/msgpack-evidence /checks --ro-bind /pilot/msgpack/tmp/pytest-wheels /pytest-wheels --ro-bind /pilot/msgpack/tmp/source/test /upstream-test --setenv PATH /usr/bin:/bin --setenv HOME /tmp --setenv LC_ALL C --seccomp 3 /bin/bash -exc '
+        python3 -I /checks/unpack-oci.py /image.tar /tmp/rootfs 296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851
+        mkdir -p /tmp/rootfs/tmp
+        cp -R /artifacts /pytest-wheels /upstream-test /tmp/rootfs/
+        mkdir /tmp/rootfs/checks
+        cp /checks/runtime.sh /checks/benchmark.py /checks/verify-native.py /tmp/rootfs/checks/
+        taskset -pc 3 $$
+        failed=0
+        for mode in "$@"; do
+            printf "runtime START %s\n" "$mode"
+            if python3 -I /checks/chroot-run.py /tmp/rootfs /bin/bash -x /checks/runtime.sh "$mode"; then
+                printf "runtime PASS %s\n" "$mode"
+            else
+                printf "runtime FAIL %s\n" "$mode"
+                failed=1
+            fi
+        done
+        exit "$failed"
+    ' bash smoke
+++ python3 -I /pilot/msgpack/logs/msgpack-evidence/deny-sockets.py
++ python3 -I /checks/unpack-oci.py /image.tar /tmp/rootfs 296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851
+verified OCI manifest sha256:296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851
+verified and extracted OCI layer sha256:c9c7639830408981e15d2bde076b158ef18ddb0eeb4ab4f9b4c8bc758ea15aab
+verified and extracted OCI layer sha256:ec7e347fb2144b9340cbc23a714df25c7808ecfdef7e92a712e1d804d138160e
+verified and extracted OCI layer sha256:a6371af18e0f329c418c58a96811e67470b1f38739d7bd3cceccb3054fa42eab
+verified and extracted OCI layer sha256:b898f4e97930abe0e76dc9d0839a6f0b18c04038545ef2009044d5faa171e980
+verified and extracted OCI layer sha256:5e510ca8d04c013ab529eaf910c44b730cdcd55fffd1072b12b72b720e03b374
+verified and extracted OCI layer sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+verified and extracted OCI layer sha256:6a87ff0cd64319f260646114590eae89758bb12a549c61e51fe3df14dea559ef
+verified and extracted OCI layer sha256:aa87e14ed43ca795a1c731ff4231254d3d4e6277730efef7cee60922f5d4a0c3
+verified and extracted OCI layer sha256:e45f1f58f811c0dd3bf53ccc16cd030197703e0a44189aed6bb67d8a8673b56c
+verified and extracted OCI layer sha256:23cd09ac27d8c72b49984798329726173732cd16f5467e743a06c39998431c7c
+verified and extracted OCI layer sha256:4e6d73731aa99cddc9decc7a84ab19eaa0d28a2a3810fb3043c8daf80e70d9d6
+verified and extracted OCI layer sha256:1d33cd311cbc297493f210db905846a55d1a0c5cb3d8d49ef9114067e87d92aa
+verified and extracted OCI layer sha256:14ff8a1bae17d5e8093157fd55de49e6668d8e1062005dbeff83031b07583b9c
+verified and extracted OCI layer sha256:71fea434c94425835e88787ec00e4a417cb93a42f93057082da36f812f6755de
+verified and extracted OCI layer sha256:976bf6932cfa529c30de4d97495c3cef900d3e9728e30c55880f2c50be41ce3b
+verified and extracted OCI layer sha256:042041c92f06a4d0d9d1053ee1f1e0e1f9928c898bc358d9d8563bd6a2ee2868
+verified and extracted OCI layer sha256:201529546e37dfb96c5a78e140ed56dfb756bb3a6f837b980da9fbae26f748c8
+verified and extracted OCI layer sha256:4d5f99e63dd31a650db89d630e8298f1637c63aef0018d93afdf2aeb86bd8536
+verified and extracted OCI layer sha256:14f24066096d0b93c236e9dca282084e7aea78154c4f8051b8656990fb21bac2
+verified and extracted OCI layer sha256:8945bc53e6f37848c715c8a1c1f0ec456bdeb95f0a795f031fd3478d61090945
+verified and extracted OCI layer sha256:05c89ae7019dcd14ec3bddc0bda1b637d6eaf2aad83d1500cfb2f91848397fe6
+verified and extracted OCI layer sha256:5a4bce96b931f4c29e3b57db1c7bcc04bced201415092a0004dcdf0c6ce91e5a
+verified and extracted OCI layer sha256:661f50a79ec7bfd6d169a9c950cfc476d16ff66f7ba8082e68c8edf71f14b3ed
+verified and extracted OCI layer sha256:fa8d94973476ecd0e140d3690ee7199f8fa4a91d0578f8f1cff672ccd299529a
+verified and extracted OCI layer sha256:0b496dd955dbc86522679989bd33d4e68710dc613c0047dbb87041ba669a9e43
++ mkdir -p /tmp/rootfs/tmp
++ cp -R /artifacts /pytest-wheels /upstream-test /tmp/rootfs/
++ mkdir /tmp/rootfs/checks
++ cp /checks/runtime.sh /checks/benchmark.py /checks/verify-native.py /tmp/rootfs/checks/
++ taskset -pc 3 2
+pid 2's current affinity list: 0-31
+pid 2's new affinity list: 3
++ failed=0
++ for mode in "$@"
++ printf 'runtime START %s\n' smoke
+runtime START smoke
++ python3 -I /checks/chroot-run.py /tmp/rootfs /bin/bash -x /checks/runtime.sh smoke
++ set -euo pipefail
++ mode=smoke
++ getconf GNU_LIBC_VERSION
+glibc 2.17
+++ getconf GNU_LIBC_VERSION
++ test 'glibc 2.17' = 'glibc 2.17'
++ rpm -q glibc
+glibc-2.17-326.el7_9.3.x86_64
++ cat /etc/os-release
+NAME="CentOS Linux"
+VERSION="7 (Core)"
+ID="centos"
+ID_LIKE="rhel fedora"
+VERSION_ID="7"
+PRETTY_NAME="CentOS Linux 7 (Core)"
+ANSI_COLOR="0;31"
+CPE_NAME="cpe:/o:centos:centos:7"
+HOME_URL="https://www.centos.org/"
+BUG_REPORT_URL="https://bugs.centos.org/"
+
+CENTOS_MANTISBT_PROJECT="CentOS-7"
+CENTOS_MANTISBT_PROJECT_VERSION="7"
+REDHAT_SUPPORT_PRODUCT="centos"
+REDHAT_SUPPORT_PRODUCT_VERSION="7"
+
++ cd /tmp
++ '[' smoke = smoke ']'
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314
++ python=/opt/python/cp314-cp314/bin/python
++ printf 'WHEEL %s\n' /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:30:35) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+54aa56d1d1d8114b0d61b85466013861c53c847fcd401500cfe542fd030dccda  /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/cet/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14/site-packages/msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so sha256=674c0ddab6b98ae46dcfd5f92b69d50842b7c6929271b2d2b6b5f3b79c7cd68e roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/combined/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/combined/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp310-cp310
++ python=/opt/python/cp310-cp310/bin/python
++ printf 'WHEEL %s\n' /artifacts/combined/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/combined/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp310-cp310/bin/python -VV
+Python 3.10.22 (main, Oct 26 2026, 11:28:23) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp310-cp310/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp310-cp310/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/combined/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/combined/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/combined/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+9c2fbf93b53730bfe20622ef6d6bbd2df6efec4322b9ae8a6045ef78f439129b  /artifacts/combined/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/combined/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.10/site-packages/msgpack/_cmsgpack.cpython-310-x86_64-linux-gnu.so sha256=7e00478b3e2e6710b2372d05906bb4e37316b71b4dbd12d9376d25f5ae6cdd21 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/combined/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/combined/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp311-cp311
++ python=/opt/python/cp311-cp311/bin/python
++ printf 'WHEEL %s\n' /artifacts/combined/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/combined/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp311-cp311/bin/python -VV
+Python 3.11.18 (main, Oct 26 2026, 11:28:59) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp311-cp311/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp311-cp311/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/combined/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/combined/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/combined/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+e3ff17d09f0107c1fc3341c64eb7d926e880fe527c5a3dd053416a46fb97351d  /artifacts/combined/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/combined/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.11/site-packages/msgpack/_cmsgpack.cpython-311-x86_64-linux-gnu.so sha256=6cd218b36548a4f987486bc8bfbdac2882eefdf2d17c2f08423991d52a5a6d66 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/combined/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/combined/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp312-cp312
++ python=/opt/python/cp312-cp312/bin/python
++ printf 'WHEEL %s\n' /artifacts/combined/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/combined/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp312-cp312/bin/python -VV
+Python 3.12.16 (main, Oct 26 2026, 11:29:24) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp312-cp312/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp312-cp312/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/combined/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/combined/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/combined/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+a9064ceed9465fe50e61e640e09bb965b842a9eea464e507f81eda09722deeef  /artifacts/combined/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/combined/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.12/site-packages/msgpack/_cmsgpack.cpython-312-x86_64-linux-gnu.so sha256=7458ec5121e84009ba95f45f3a23196546244a6f1d1189e0c916e0496d75b7b7 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/combined/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/combined/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp313-cp313
++ python=/opt/python/cp313-cp313/bin/python
++ printf 'WHEEL %s\n' /artifacts/combined/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/combined/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp313-cp313/bin/python -VV
+Python 3.13.18 (main, Oct 26 2026, 11:30:07) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp313-cp313/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp313-cp313/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/combined/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/combined/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/combined/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+1a89df9064ea81f66d3c70191268896740e59a542944d60d5092a3720822dcd4  /artifacts/combined/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/combined/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.13/site-packages/msgpack/_cmsgpack.cpython-313-x86_64-linux-gnu.so sha256=ad1e46af035e95878c8520997b5359e3f098c25a1908fb71f30cc56cdadea71e roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314
++ python=/opt/python/cp314-cp314/bin/python
++ printf 'WHEEL %s\n' /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:30:35) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+cdb870294271a89aefbdf7aa2a10ccb57a85830d5e259a1eae980c97b055fc36  /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14/site-packages/msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so sha256=93ab54cd153e2dcfb7612ebf039c6a7c8a32ecfe0bb65de3c78ff473146eb029 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/combined/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/combined/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314t
++ python=/opt/python/cp314-cp314t/bin/python
++ printf 'WHEEL %s\n' /artifacts/combined/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/combined/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314t/bin/python -VV
+Python 3.14.10 free-threading build (main, Oct 26 2026, 11:31:07) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314t/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314t/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/combined/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/combined/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/combined/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+ea282d801b65081ecb8b97bb855d7a6e04e90f294c0e852de6ec7040167a1873  /artifacts/combined/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/combined/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14t/site-packages/msgpack/_cmsgpack.cpython-314t-x86_64-linux-gnu.so sha256=f7492d05b8e5fab5b3546e8a0f46e7265d065fd291bafa9031b050e72766fdd2 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/combined/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/combined/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp315-cp315
++ python=/opt/python/cp315-cp315/bin/python
++ printf 'WHEEL %s\n' /artifacts/combined/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/combined/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp315-cp315/bin/python -VV
+Python 3.15.2 (main, Oct 26 2026, 11:30:52) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp315-cp315/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp315-cp315/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/combined/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/combined/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/combined/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+69d15e2b9eef49d7ea7c764cd4b65f13d1ed6ab04fdc87fce564b38b0660fc2e  /artifacts/combined/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/combined/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.15/site-packages/msgpack/_cmsgpack.cpython-315-x86_64-linux-gnu.so sha256=9faa3227273e1efe91078c753f095f0e690362a07baa113a09adfca3237f895f roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/combined/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/combined/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp315-cp315t
++ python=/opt/python/cp315-cp315t/bin/python
++ printf 'WHEEL %s\n' /artifacts/combined/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/combined/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp315-cp315t/bin/python -VV
+Python 3.15.2 free-threading build (main, Oct 26 2026, 11:31:17) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp315-cp315t/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp315-cp315t/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/combined/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/combined/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/combined/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+1fcb708280e92934db2fa867e6d922235c088d1af223e2c5cdb38e858f11cefd  /artifacts/combined/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/combined/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.15t/site-packages/msgpack/_cmsgpack.cpython-315t-x86_64-linux-gnu.so sha256=90427616a72e3ffe4dfc7bd3c3fd0fb0b5d266aa2575dd1766bee56dd4b7e55e roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/now/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/now/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp310-cp310
++ python=/opt/python/cp310-cp310/bin/python
++ printf 'WHEEL %s\n' /artifacts/now/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/now/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp310-cp310/bin/python -VV
+Python 3.10.22 (main, Oct 26 2026, 11:28:23) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp310-cp310/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp310-cp310/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/now/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/now/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/now/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+a81d57205b310c2713bcec4d5fc361558f4ca6b4598bb6a8b7b8369e030a666a  /artifacts/now/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/now/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.10/site-packages/msgpack/_cmsgpack.cpython-310-x86_64-linux-gnu.so sha256=c78decad60694b4fc79373a5904bf5d85ca15e25cfc6126b327e6f1accb90fd4 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/now/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/now/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp311-cp311
++ python=/opt/python/cp311-cp311/bin/python
++ printf 'WHEEL %s\n' /artifacts/now/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/now/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp311-cp311/bin/python -VV
+Python 3.11.18 (main, Oct 26 2026, 11:28:59) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp311-cp311/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp311-cp311/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/now/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/now/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/now/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+2ebda2706bb564a187f8609d51d68885eb9544ff186a585162ba8359e934afa3  /artifacts/now/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/now/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.11/site-packages/msgpack/_cmsgpack.cpython-311-x86_64-linux-gnu.so sha256=a89f9cb94ec525a6983cbda87edab726112d4e1d82f422bc8b93912437bf81f7 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/now/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/now/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp312-cp312
++ python=/opt/python/cp312-cp312/bin/python
++ printf 'WHEEL %s\n' /artifacts/now/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/now/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp312-cp312/bin/python -VV
+Python 3.12.16 (main, Oct 26 2026, 11:29:24) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp312-cp312/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp312-cp312/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/now/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/now/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/now/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+dafbc4d8b283cd73ce2d59aa93bd6162637b487d0dc7f7a276348898e544fa09  /artifacts/now/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/now/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.12/site-packages/msgpack/_cmsgpack.cpython-312-x86_64-linux-gnu.so sha256=c9b217ef4370a2b3e0aca5f84428a0d850b9aa4cfb216234805808f783bcb171 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/now/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/now/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp313-cp313
++ python=/opt/python/cp313-cp313/bin/python
++ printf 'WHEEL %s\n' /artifacts/now/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/now/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp313-cp313/bin/python -VV
+Python 3.13.18 (main, Oct 26 2026, 11:30:07) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp313-cp313/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp313-cp313/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/now/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/now/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/now/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+01777a97f6e9b041a5c8775107376de5ba1624b90563b6bbec287c5aea8b4de2  /artifacts/now/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/now/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.13/site-packages/msgpack/_cmsgpack.cpython-313-x86_64-linux-gnu.so sha256=8ff66e7f60b089a77eb9b260472e3c9e814050f66386541bd4438807c5e3be37 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314
++ python=/opt/python/cp314-cp314/bin/python
++ printf 'WHEEL %s\n' /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:30:35) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+954205aeace9a9a00d6eef7c6b18fa15c5428b5f3302ca23f593eb760c5cb34c  /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/now/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14/site-packages/msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so sha256=33e467538b0365a671566f937b602fce9af320de365794cf6c65e7946783381b roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/now/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/now/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314t
++ python=/opt/python/cp314-cp314t/bin/python
++ printf 'WHEEL %s\n' /artifacts/now/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/now/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314t/bin/python -VV
+Python 3.14.10 free-threading build (main, Oct 26 2026, 11:31:07) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314t/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314t/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/now/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/now/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/now/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+c129eccccb60ac95a4752493ac4ad0a593c2bd7835eb19e9b6a76b7f34b94bb3  /artifacts/now/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/now/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14t/site-packages/msgpack/_cmsgpack.cpython-314t-x86_64-linux-gnu.so sha256=96295430bb1a4caa68d6ea8ab2a17e06a5866da93cf3e514687bb8f412f18461 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/now/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/now/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp315-cp315
++ python=/opt/python/cp315-cp315/bin/python
++ printf 'WHEEL %s\n' /artifacts/now/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/now/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp315-cp315/bin/python -VV
+Python 3.15.2 (main, Oct 26 2026, 11:30:52) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp315-cp315/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp315-cp315/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/now/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/now/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/now/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+0bd82dc8dd0c3c47e4765896af234e137d7bc8eae55e789e70d784ae8a7f890f  /artifacts/now/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/now/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.15/site-packages/msgpack/_cmsgpack.cpython-315-x86_64-linux-gnu.so sha256=264914b7ea37b9eae71a9f120c3d01961f379ecfd9a0a01c8dbb48a648ed2492 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/now/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/now/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp315-cp315t
++ python=/opt/python/cp315-cp315t/bin/python
++ printf 'WHEEL %s\n' /artifacts/now/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/now/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp315-cp315t/bin/python -VV
+Python 3.15.2 free-threading build (main, Oct 26 2026, 11:31:17) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp315-cp315t/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp315-cp315t/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/now/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/now/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/now/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+36d63f40195a2ba12a1d9f96dd0c463a7b59f1466746d6aa727f56edda1f420f  /artifacts/now/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/now/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.15t/site-packages/msgpack/_cmsgpack.cpython-315t-x86_64-linux-gnu.so sha256=1d8f49c141096c1925021475b8af9b8c4b6c5c0b12d8296992dd97b0d436bd0f roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/published/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ continue
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stack/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stack/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp310-cp310
++ python=/opt/python/cp310-cp310/bin/python
++ printf 'WHEEL %s\n' /artifacts/stack/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stack/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp310-cp310/bin/python -VV
+Python 3.10.22 (main, Oct 26 2026, 11:28:23) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp310-cp310/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp310-cp310/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stack/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stack/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stack/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+69097d38800fa4141af01ca2e2357b20c8a05320ae68cbf97e752fb170cae3d8  /artifacts/stack/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stack/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.10/site-packages/msgpack/_cmsgpack.cpython-310-x86_64-linux-gnu.so sha256=25c6fd97ed27fe2b538a940e751ed2fd4d20fd42fd5e861c1eb288b5cfb04b39 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stack/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stack/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp311-cp311
++ python=/opt/python/cp311-cp311/bin/python
++ printf 'WHEEL %s\n' /artifacts/stack/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stack/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp311-cp311/bin/python -VV
+Python 3.11.18 (main, Oct 26 2026, 11:28:59) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp311-cp311/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp311-cp311/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stack/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stack/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stack/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+d86a29ae55a447765423c9fad09d73ae8458fd760706e622823338d2c829d858  /artifacts/stack/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stack/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.11/site-packages/msgpack/_cmsgpack.cpython-311-x86_64-linux-gnu.so sha256=7c6326b2d8718bfc691d9327ae0ea208e3414ff3c4061f769c7808823f3198d0 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stack/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stack/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp312-cp312
++ python=/opt/python/cp312-cp312/bin/python
++ printf 'WHEEL %s\n' /artifacts/stack/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stack/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp312-cp312/bin/python -VV
+Python 3.12.16 (main, Oct 26 2026, 11:29:24) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp312-cp312/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp312-cp312/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stack/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stack/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stack/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+baea435f714b211bf45e0608c32bec407113329e51cc2d23d5ff70f5e897cec0  /artifacts/stack/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stack/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.12/site-packages/msgpack/_cmsgpack.cpython-312-x86_64-linux-gnu.so sha256=2d3396c03e13b91b27b4453bcc9271f0ca1871844756048b66437a33c4cabad0 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stack/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stack/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp313-cp313
++ python=/opt/python/cp313-cp313/bin/python
++ printf 'WHEEL %s\n' /artifacts/stack/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stack/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp313-cp313/bin/python -VV
+Python 3.13.18 (main, Oct 26 2026, 11:30:07) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp313-cp313/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp313-cp313/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stack/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stack/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stack/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+3dd317af16ba816879db4d55aed18586e75b940487ce5b0e7fb37d825fe83184  /artifacts/stack/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stack/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.13/site-packages/msgpack/_cmsgpack.cpython-313-x86_64-linux-gnu.so sha256=ed2361cef162216adfeeb456c0f4d4ac75359316be6adb41654b6fa2d33fb327 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314
++ python=/opt/python/cp314-cp314/bin/python
++ printf 'WHEEL %s\n' /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:30:35) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+939320066fafdf9e8ab9a49db7eecfc3c83c3972d0ef4726039c65b947f1c468  /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stack/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14/site-packages/msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so sha256=10150021090143c799f76b66e642c7deb65896439de890b74c5a9a7cc4d9c501 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stack/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stack/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314t
++ python=/opt/python/cp314-cp314t/bin/python
++ printf 'WHEEL %s\n' /artifacts/stack/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stack/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314t/bin/python -VV
+Python 3.14.10 free-threading build (main, Oct 26 2026, 11:31:07) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314t/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314t/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stack/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stack/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stack/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+cc6f3f4ec1a0c0c1b8cfda2064ecb9e57cbb8bd1d731db1c4d6ec5b78682fcb6  /artifacts/stack/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stack/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14t/site-packages/msgpack/_cmsgpack.cpython-314t-x86_64-linux-gnu.so sha256=13e6be30e70ab1ad48d99411d24e80b0c5d061d4cf77eb838413da96609ffbd6 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stack/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stack/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp315-cp315
++ python=/opt/python/cp315-cp315/bin/python
++ printf 'WHEEL %s\n' /artifacts/stack/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stack/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp315-cp315/bin/python -VV
+Python 3.15.2 (main, Oct 26 2026, 11:30:52) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp315-cp315/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp315-cp315/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stack/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stack/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stack/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+7c7b9161425334311db6b1dfdf71585958857a87a938888777c91b91b6c7355f  /artifacts/stack/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stack/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.15/site-packages/msgpack/_cmsgpack.cpython-315-x86_64-linux-gnu.so sha256=e3dd9cb60d98af4a6652fe8edd3d1a52b1c4a228bfa9f4ef41e66fc56c748321 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stack/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stack/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp315-cp315t
++ python=/opt/python/cp315-cp315t/bin/python
++ printf 'WHEEL %s\n' /artifacts/stack/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stack/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp315-cp315t/bin/python -VV
+Python 3.15.2 free-threading build (main, Oct 26 2026, 11:31:17) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp315-cp315t/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp315-cp315t/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stack/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stack/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stack/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+26f668f3e54e98a8cae4be0fcbf497b8fcd53afb8b056bb2cefa528bc86cf12d  /artifacts/stack/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stack/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.15t/site-packages/msgpack/_cmsgpack.cpython-315t-x86_64-linux-gnu.so sha256=3408ef35092f1bf47b7611ba6899dced66672e09ea4e19ee7a2c8c9987543db4 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stock/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stock/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp310-cp310
++ python=/opt/python/cp310-cp310/bin/python
++ printf 'WHEEL %s\n' /artifacts/stock/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stock/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp310-cp310/bin/python -VV
+Python 3.10.22 (main, Oct 26 2026, 11:28:23) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp310-cp310/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp310-cp310/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stock/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stock/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stock/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+46863d08ae48baf1c06aa3f3d90e3bc0fcd3795faedbb5e510eac0ff519f3c27  /artifacts/stock/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stock/msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.10/site-packages/msgpack/_cmsgpack.cpython-310-x86_64-linux-gnu.so sha256=7ce43026486e1f0cf4e385d89983487b72cee9e3b194fb0caf0f1f57139d7763 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stock/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stock/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp311-cp311
++ python=/opt/python/cp311-cp311/bin/python
++ printf 'WHEEL %s\n' /artifacts/stock/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stock/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp311-cp311/bin/python -VV
+Python 3.11.18 (main, Oct 26 2026, 11:28:59) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp311-cp311/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp311-cp311/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stock/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stock/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stock/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+89fb7c8d8420a6479097cbb774a4ba2a124d1d0e99c838cd1ce081b28a558d53  /artifacts/stock/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stock/msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.11/site-packages/msgpack/_cmsgpack.cpython-311-x86_64-linux-gnu.so sha256=976164294be59da3fc70f0a0928bf14459824387359c08188effba27e1845067 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stock/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stock/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp312-cp312
++ python=/opt/python/cp312-cp312/bin/python
++ printf 'WHEEL %s\n' /artifacts/stock/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stock/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp312-cp312/bin/python -VV
+Python 3.12.16 (main, Oct 26 2026, 11:29:24) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp312-cp312/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp312-cp312/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stock/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stock/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stock/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+a9302e212fa5a4940d462eefff7a379bd5eff536d58d100bbdc3c038f0a1bc10  /artifacts/stock/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stock/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.12/site-packages/msgpack/_cmsgpack.cpython-312-x86_64-linux-gnu.so sha256=ca6424830881bda3387fa7b70e25ff0f494392bb9c4c1df7595787e5813db327 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stock/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stock/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp313-cp313
++ python=/opt/python/cp313-cp313/bin/python
++ printf 'WHEEL %s\n' /artifacts/stock/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stock/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp313-cp313/bin/python -VV
+Python 3.13.18 (main, Oct 26 2026, 11:30:07) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp313-cp313/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp313-cp313/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stock/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stock/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stock/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+7c9173e80987a5897557715fe7bb2f702190b8e88a451c446e0b79bacffadfb4  /artifacts/stock/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stock/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.13/site-packages/msgpack/_cmsgpack.cpython-313-x86_64-linux-gnu.so sha256=fd0259af6bb257596ce9569c74aca74f777c892587474ba95695555b93ddc154 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314
++ python=/opt/python/cp314-cp314/bin/python
++ printf 'WHEEL %s\n' /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:30:35) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+aa73f084797b4518fa5f610600bbfe1ca5f88024fd6f8c88302e114230ea52c6  /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14/site-packages/msgpack/_cmsgpack.cpython-314-x86_64-linux-gnu.so sha256=0d9e51b044fa016ec77f0d92da03f944020e74fe652a52d64a45aabd57e1139a roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stock/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stock/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp314-cp314t
++ python=/opt/python/cp314-cp314t/bin/python
++ printf 'WHEEL %s\n' /artifacts/stock/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stock/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp314-cp314t/bin/python -VV
+Python 3.14.10 free-threading build (main, Oct 26 2026, 11:31:07) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314t/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp314-cp314t/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stock/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stock/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stock/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+3f588939f5213018a4b7bf634223613e3b37307ee33ae9029a12fba629e2435a  /artifacts/stock/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stock/msgpack-1.2.4-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.14t/site-packages/msgpack/_cmsgpack.cpython-314t-x86_64-linux-gnu.so sha256=719ddba8c364baa518c80204de7e48f3c229e737ea4e13768d484819b27af3cf roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stock/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stock/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp315-cp315
++ python=/opt/python/cp315-cp315/bin/python
++ printf 'WHEEL %s\n' /artifacts/stock/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stock/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp315-cp315/bin/python -VV
+Python 3.15.2 (main, Oct 26 2026, 11:30:52) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp315-cp315/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp315-cp315/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stock/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stock/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stock/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+4bfe42ddbf46c14287bb31032e001163894907150dff367cc21af0001f3348d5  /artifacts/stock/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stock/msgpack-1.2.4-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.15/site-packages/msgpack/_cmsgpack.cpython-315-x86_64-linux-gnu.so sha256=2cb32dbd96e68cd36e4aea0c62768740b0be1a87a14c8bee9db425f83480ba7a roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ for wheel in '/artifacts/*/*.whl'
++ '[' smoke = published ']'
++ '[' smoke = smoke ']'
++ [[ /artifacts/stock/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl == /artifacts/published/* ]]
++ '[' smoke = cp314-suite ']'
+++ basename /artifacts/stock/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+++ cut -d- -f3,4
++ abi=cp315-cp315t
++ python=/opt/python/cp315-cp315t/bin/python
++ printf 'WHEEL %s\n' /artifacts/stock/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+WHEEL /artifacts/stock/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ /opt/python/cp315-cp315t/bin/python -VV
+Python 3.15.2 free-threading build (main, Oct 26 2026, 11:31:17) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp315-cp315t/bin/python -m venv --without-pip /tmp/wheel-env
++ /opt/python/cp315-cp315t/bin/python -m pip --python /tmp/wheel-env/bin/python install --no-index --no-deps /artifacts/stock/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stock/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
++ sha256sum /artifacts/stock/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+9faa0f356ad2416802b6ea74154864e8c121215fc972206d97916890b24f2a46  /artifacts/stock/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
++ env -u MSGPACK_PUREPYTHON /tmp/wheel-env/bin/python -IB /checks/verify-native.py /artifacts/stock/msgpack-1.2.4-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+native=/tmp/wheel-env/lib/python3.15t/site-packages/msgpack/_cmsgpack.cpython-315t-x86_64-linux-gnu.so sha256=3beebacdb01816546439b12e7299fa1b8cad1cf3045dfaa57a1ad598eb9823b0 roundtrip_bytes=51 libc=['/usr/lib64/libc-2.17.so', '/usr/lib64/libpthread-2.17.so']
++ '[' smoke = published ']'
++ '[' smoke = cp314-suite ']'
++ rm -rf /tmp/wheel-env
++ printf 'runtime PASS %s\n' smoke
+runtime PASS smoke
++ exit 0

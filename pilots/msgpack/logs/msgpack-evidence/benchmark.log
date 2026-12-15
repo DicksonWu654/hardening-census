@@ -1,0 +1,371 @@
++ set -euo pipefail
+++ pwd -P
++ pilot=/pilot/msgpack
++ image=quay.io/pypa/manylinux2014_x86_64@sha256:296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851
++ mode=bench
++ shift
++ docker run --rm --pull=never --network=none --platform linux/amd64 --cap-drop ALL --security-opt no-new-privileges --label hardening-census.pilot=msgpack --mount type=bind,src=/pilot/msgpack/artifacts,dst=/artifacts,ro --mount type=bind,src=/pilot/msgpack/logs/msgpack-evidence,dst=/checks,ro --cpuset-cpus=3 quay.io/pypa/manylinux2014_x86_64@sha256:296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851 bash -x /checks/runtime.sh bench
++ set -euo pipefail
++ mode=bench
++ getconf GNU_LIBC_VERSION
+glibc 2.17
+++ getconf GNU_LIBC_VERSION
++ test 'glibc 2.17' = 'glibc 2.17'
++ rpm -q glibc
+glibc-2.17-326.el7_9.3.x86_64
++ cat /etc/os-release
+NAME="CentOS Linux"
+VERSION="7 (Core)"
+ID="centos"
+ID_LIKE="rhel fedora"
+VERSION_ID="7"
+PRETTY_NAME="CentOS Linux 7 (Core)"
+ANSI_COLOR="0;31"
+CPE_NAME="cpe:/o:centos:centos:7"
+HOME_URL="https://www.centos.org/"
+BUG_REPORT_URL="https://bugs.centos.org/"
+
+CENTOS_MANTISBT_PROJECT="CentOS-7"
+CENTOS_MANTISBT_PROJECT_VERSION="7"
+REDHAT_SUPPORT_PRODUCT="centos"
+REDHAT_SUPPORT_PRODUCT_VERSION="7"
+
++ cd /tmp
++ '[' bench = smoke ']'
++ '[' bench = published ']'
++ '[' bench = cp314-suite ']'
++ python=/opt/python/cp314-cp314/bin/python
++ /opt/python/cp314-cp314/bin/python -VV
+Python 3.14.10 (main, Oct 26 2026, 11:30:35) [GCC 10.2.1 20210130 (Red Hat 10.2.1-11)]
++ /opt/python/cp314-cp314/bin/python -m pip --version
+pip 26.2.2 from /opt/python/cp314-cp314/lib/python3.14/site-packages/pip (python 3.14)
++ /opt/python/cp314-cp314/bin/python -m pip install --no-index --no-deps --target /tmp/a /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/stock/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
++ /opt/python/cp314-cp314/bin/python -m pip install --no-index --no-deps --target /tmp/b /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /artifacts/combined/msgpack-1.2.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
++ env -u MSGPACK_PUREPYTHON /opt/python/cp314-cp314/bin/python -IB /checks/benchmark.py
+affinity [3] load 403.00 927.97 753.15 77/10804 19
+clock namespace(implementation='clock_gettime(CLOCK_MONOTONIC)', monotonic=True, adjustable=False, resolution=1e-09) rounds_per_pack_run 3000
+metric,pair,order,variant,value,roundtrip_bytes
+import_ms,1,1,stock,3.731467,
+import_cpu_ms,1,1,stock,3.728713,
+subprocess_ms,1,1,stock,17.289713,
+import_ms,1,2,combined,3.928443,
+import_cpu_ms,1,2,combined,3.916406,
+subprocess_ms,1,2,combined,18.273577,
+import_ms,2,1,combined,3.690961,
+import_cpu_ms,2,1,combined,3.688056,
+subprocess_ms,2,1,combined,17.941033,
+import_ms,2,2,stock,3.813915,
+import_cpu_ms,2,2,stock,3.810757,
+subprocess_ms,2,2,stock,17.313899,
+import_ms,3,1,combined,3.718703,
+import_cpu_ms,3,1,combined,3.715718,
+subprocess_ms,3,1,combined,17.386327,
+import_ms,3,2,stock,3.780841,
+import_cpu_ms,3,2,stock,3.777835,
+subprocess_ms,3,2,stock,17.618188,
+import_ms,4,1,combined,3.431897,
+import_cpu_ms,4,1,combined,3.429089,
+subprocess_ms,4,1,combined,16.913536,
+import_ms,4,2,stock,3.746316,
+import_cpu_ms,4,2,stock,3.737549,
+subprocess_ms,4,2,stock,17.356560,
+import_ms,5,1,stock,3.770061,
+import_cpu_ms,5,1,stock,3.767055,
+subprocess_ms,5,1,stock,17.838679,
+import_ms,5,2,combined,3.701871,
+import_cpu_ms,5,2,combined,3.665303,
+subprocess_ms,5,2,combined,16.910199,
+import_ms,6,1,combined,3.519774,
+import_cpu_ms,6,1,combined,3.517015,
+subprocess_ms,6,1,combined,17.050988,
+import_ms,6,2,stock,3.707061,
+import_cpu_ms,6,2,stock,3.668970,
+subprocess_ms,6,2,stock,17.213878,
+import_ms,7,1,stock,3.482513,
+import_cpu_ms,7,1,stock,3.479845,
+subprocess_ms,7,1,stock,16.100518,
+import_ms,7,2,combined,3.678557,
+import_cpu_ms,7,2,combined,3.675783,
+subprocess_ms,7,2,combined,16.608816,
+import_ms,8,1,stock,3.603223,
+import_cpu_ms,8,1,stock,3.600362,
+subprocess_ms,8,1,stock,16.956148,
+import_ms,8,2,combined,3.660683,
+import_cpu_ms,8,2,combined,3.620609,
+subprocess_ms,8,2,combined,17.933059,
+import_ms,9,1,combined,3.783176,
+import_cpu_ms,9,1,combined,3.771403,
+subprocess_ms,9,1,combined,17.676279,
+import_ms,9,2,stock,3.780762,
+import_cpu_ms,9,2,stock,3.777885,
+subprocess_ms,9,2,stock,17.401726,
+import_ms,10,1,combined,3.864541,
+import_cpu_ms,10,1,combined,3.861573,
+subprocess_ms,10,1,combined,18.085188,
+import_ms,10,2,stock,3.864802,
+import_cpu_ms,10,2,stock,3.861663,
+subprocess_ms,10,2,stock,18.186882,
+import_ms,11,1,combined,3.954302,
+import_cpu_ms,11,1,combined,3.951161,
+subprocess_ms,11,1,combined,18.685601,
+import_ms,11,2,stock,3.610798,
+import_cpu_ms,11,2,stock,3.607735,
+subprocess_ms,11,2,stock,17.846193,
+import_ms,12,1,stock,4.017442,
+import_cpu_ms,12,1,stock,3.981669,
+subprocess_ms,12,1,stock,20.376573,
+import_ms,12,2,combined,3.511538,
+import_cpu_ms,12,2,combined,3.497568,
+subprocess_ms,12,2,combined,16.898798,
+import_ms,13,1,stock,3.286990,
+import_cpu_ms,13,1,stock,3.284036,
+subprocess_ms,13,1,stock,16.633222,
+import_ms,13,2,combined,3.382884,
+import_cpu_ms,13,2,combined,3.366041,
+subprocess_ms,13,2,combined,16.376163,
+import_ms,14,1,stock,3.328580,
+import_cpu_ms,14,1,stock,3.325685,
+subprocess_ms,14,1,stock,16.890241,
+import_ms,14,2,combined,3.508033,
+import_cpu_ms,14,2,combined,3.505332,
+subprocess_ms,14,2,combined,17.021512,
+import_ms,15,1,stock,3.888837,
+import_cpu_ms,15,1,stock,3.885948,
+subprocess_ms,15,1,stock,17.505113,
+import_ms,15,2,combined,3.526667,
+import_cpu_ms,15,2,combined,3.523597,
+subprocess_ms,15,2,combined,17.231652,
+import_ms,16,1,combined,3.490609,
+import_cpu_ms,16,1,combined,3.487719,
+subprocess_ms,16,1,combined,16.517222,
+import_ms,16,2,stock,3.715717,
+import_cpu_ms,16,2,stock,3.712532,
+subprocess_ms,16,2,stock,17.478171,
+import_ms,17,1,stock,3.572706,
+import_cpu_ms,17,1,stock,3.569784,
+subprocess_ms,17,1,stock,17.307076,
+import_ms,17,2,combined,3.619124,
+import_cpu_ms,17,2,combined,3.616091,
+subprocess_ms,17,2,combined,17.138975,
+import_ms,18,1,combined,3.657987,
+import_cpu_ms,18,1,combined,3.643833,
+subprocess_ms,18,1,combined,17.195313,
+import_ms,18,2,stock,3.652346,
+import_cpu_ms,18,2,stock,3.649634,
+subprocess_ms,18,2,stock,20.165129,
+import_ms,19,1,combined,3.631688,
+import_cpu_ms,19,1,combined,3.622873,
+subprocess_ms,19,1,combined,17.294763,
+import_ms,19,2,stock,3.402090,
+import_cpu_ms,19,2,stock,3.399403,
+subprocess_ms,19,2,stock,16.683548,
+import_ms,20,1,combined,3.708324,
+import_cpu_ms,20,1,combined,3.699148,
+subprocess_ms,20,1,combined,17.053062,
+import_ms,20,2,stock,3.897554,
+import_cpu_ms,20,2,stock,3.894384,
+subprocess_ms,20,2,stock,18.075610,
+import_ms,21,1,stock,3.530856,
+import_cpu_ms,21,1,stock,3.527885,
+subprocess_ms,21,1,stock,17.440420,
+import_ms,21,2,combined,3.327888,
+import_cpu_ms,21,2,combined,3.325264,
+subprocess_ms,21,2,combined,16.510068,
+import_ms,22,1,combined,3.642749,
+import_cpu_ms,22,1,combined,3.639705,
+subprocess_ms,22,1,combined,17.005972,
+import_ms,22,2,stock,3.754372,
+import_cpu_ms,22,2,stock,3.739562,
+subprocess_ms,22,2,stock,17.720153,
+import_ms,23,1,combined,3.786182,
+import_cpu_ms,23,1,combined,3.783325,
+subprocess_ms,23,1,combined,17.356149,
+import_ms,23,2,stock,3.536387,
+import_cpu_ms,23,2,stock,3.533445,
+subprocess_ms,23,2,stock,17.239157,
+import_ms,24,1,stock,3.389877,
+import_cpu_ms,24,1,stock,3.387090,
+subprocess_ms,24,1,stock,16.969473,
+import_ms,24,2,combined,3.590119,
+import_cpu_ms,24,2,combined,3.580504,
+subprocess_ms,24,2,combined,17.327385,
+import_ms,25,1,stock,3.493295,
+import_cpu_ms,25,1,stock,3.490584,
+subprocess_ms,25,1,stock,17.134708,
+import_ms,25,2,combined,3.761536,
+import_cpu_ms,25,2,combined,3.758849,
+subprocess_ms,25,2,combined,17.606917,
+import_ms,26,1,stock,3.781523,
+import_cpu_ms,26,1,stock,3.778696,
+subprocess_ms,26,1,stock,17.666230,
+import_ms,26,2,combined,3.642618,
+import_cpu_ms,26,2,combined,3.640026,
+subprocess_ms,26,2,combined,17.211845,
+import_ms,27,1,combined,3.690660,
+import_cpu_ms,27,1,combined,3.688026,
+subprocess_ms,27,1,combined,17.338756,
+import_ms,27,2,stock,3.652537,
+import_cpu_ms,27,2,stock,3.649944,
+subprocess_ms,27,2,stock,17.018596,
+import_ms,28,1,combined,3.560322,
+import_cpu_ms,28,1,combined,3.557561,
+subprocess_ms,28,1,combined,16.779371,
+import_ms,28,2,stock,3.674229,
+import_cpu_ms,28,2,stock,3.671535,
+subprocess_ms,28,2,stock,17.005582,
+import_ms,29,1,stock,3.649131,
+import_cpu_ms,29,1,stock,3.646358,
+subprocess_ms,29,1,stock,16.997596,
+import_ms,29,2,combined,3.598445,
+import_cpu_ms,29,2,combined,3.595693,
+subprocess_ms,29,2,combined,16.851548,
+import_ms,30,1,stock,3.417470,
+import_cpu_ms,30,1,stock,3.414652,
+subprocess_ms,30,1,stock,16.767608,
+import_ms,30,2,combined,3.622801,
+import_cpu_ms,30,2,combined,3.619948,
+subprocess_ms,30,2,combined,16.751748,
+pack_us,1,1,combined,49.245848,3119
+pack_cpu_us,1,1,combined,49.238490,3119
+pack_us,1,2,stock,50.512106,3119
+pack_cpu_us,1,2,stock,50.464563,3119
+pack_us,2,1,combined,51.116121,3119
+pack_cpu_us,2,1,combined,51.109593,3119
+pack_us,2,2,stock,49.439944,3119
+pack_cpu_us,2,2,stock,49.436793,3119
+pack_us,3,1,stock,46.509863,3119
+pack_cpu_us,3,1,stock,46.500761,3119
+pack_us,3,2,combined,51.435692,3119
+pack_cpu_us,3,2,combined,50.868924,3119
+pack_us,4,1,stock,49.266116,3119
+pack_cpu_us,4,1,stock,49.246382,3119
+pack_us,4,2,combined,53.241068,3119
+pack_cpu_us,4,2,combined,52.230924,3119
+pack_us,5,1,combined,50.555065,3119
+pack_cpu_us,5,1,combined,50.551783,3119
+pack_us,5,2,stock,50.100338,3119
+pack_cpu_us,5,2,stock,50.097760,3119
+pack_us,6,1,stock,48.919843,3119
+pack_cpu_us,6,1,stock,48.905544,3119
+pack_us,6,2,combined,52.497761,3119
+pack_cpu_us,6,2,combined,52.490523,3119
+pack_us,7,1,stock,49.591426,3119
+pack_cpu_us,7,1,stock,49.543894,3119
+pack_us,7,2,combined,51.771698,3119
+pack_cpu_us,7,2,combined,51.763820,3119
+pack_us,8,1,combined,51.171108,3119
+pack_cpu_us,8,1,combined,51.143159,3119
+pack_us,8,2,stock,49.842981,3119
+pack_cpu_us,8,2,stock,49.840195,3119
+pack_us,9,1,combined,50.060565,3119
+pack_cpu_us,9,1,combined,50.053984,3119
+pack_us,9,2,stock,48.203114,3119
+pack_cpu_us,9,2,stock,48.186816,3119
+pack_us,10,1,stock,47.846041,3119
+pack_cpu_us,10,1,stock,47.840905,3119
+pack_us,10,2,combined,51.071538,3119
+pack_cpu_us,10,2,combined,51.068686,3119
+pack_us,11,1,combined,49.787595,3119
+pack_cpu_us,11,1,combined,49.785045,3119
+pack_us,11,2,stock,48.589900,3119
+pack_cpu_us,11,2,stock,48.587229,3119
+pack_us,12,1,combined,50.075744,3119
+pack_cpu_us,12,1,combined,50.068765,3119
+pack_us,12,2,stock,48.485906,3119
+pack_cpu_us,12,2,stock,48.463816,3119
+pack_us,13,1,combined,51.213642,3119
+pack_cpu_us,13,1,combined,51.190108,3119
+pack_us,13,2,stock,47.476513,3119
+pack_cpu_us,13,2,stock,47.456983,3119
+pack_us,14,1,combined,52.230735,3119
+pack_cpu_us,14,1,combined,52.227762,3119
+pack_us,14,2,stock,48.165996,3119
+pack_cpu_us,14,2,stock,48.163057,3119
+pack_us,15,1,stock,47.585090,3119
+pack_cpu_us,15,1,stock,47.582082,3119
+pack_us,15,2,combined,48.564365,3119
+pack_cpu_us,15,2,combined,48.535425,3119
+pack_us,16,1,combined,51.170809,3119
+pack_cpu_us,16,1,combined,51.163467,3119
+pack_us,16,2,stock,49.238054,3119
+pack_cpu_us,16,2,stock,49.185864,3119
+pack_us,17,1,stock,48.537256,3119
+pack_cpu_us,17,1,stock,48.531898,3119
+pack_us,17,2,combined,48.246930,3119
+pack_cpu_us,17,2,combined,48.241468,3119
+pack_us,18,1,stock,47.366814,3119
+pack_cpu_us,18,1,stock,47.360050,3119
+pack_us,18,2,combined,51.038280,3119
+pack_cpu_us,18,2,combined,51.013401,3119
+pack_us,19,1,combined,50.439854,3119
+pack_cpu_us,19,1,combined,50.436834,3119
+pack_us,19,2,stock,50.360222,3119
+pack_cpu_us,19,2,stock,50.349459,3119
+pack_us,20,1,stock,49.088325,3119
+pack_cpu_us,20,1,stock,49.085573,3119
+pack_us,20,2,combined,47.656451,3119
+pack_cpu_us,20,2,combined,47.650206,3119
+pack_us,21,1,stock,49.685910,3119
+pack_cpu_us,21,1,stock,49.659288,3119
+pack_us,21,2,combined,48.471450,3119
+pack_cpu_us,21,2,combined,48.460918,3119
+pack_us,22,1,combined,49.773237,3119
+pack_cpu_us,22,1,combined,49.770728,3119
+pack_us,22,2,stock,47.452580,3119
+pack_cpu_us,22,2,stock,47.449920,3119
+pack_us,23,1,combined,50.690487,3119
+pack_cpu_us,23,1,combined,50.685615,3119
+pack_us,23,2,stock,47.630742,3119
+pack_cpu_us,23,2,stock,47.623970,3119
+pack_us,24,1,stock,46.826654,3119
+pack_cpu_us,24,1,stock,46.793886,3119
+pack_us,24,2,combined,47.176908,3119
+pack_cpu_us,24,2,combined,47.164212,3119
+pack_us,25,1,combined,51.325486,3119
+pack_cpu_us,25,1,combined,51.322510,3119
+pack_us,25,2,stock,46.262245,3119
+pack_cpu_us,25,2,stock,46.259347,3119
+pack_us,26,1,stock,45.840342,3119
+pack_cpu_us,26,1,stock,45.837684,3119
+pack_us,26,2,combined,48.787862,3119
+pack_cpu_us,26,2,combined,48.785174,3119
+pack_us,27,1,stock,47.739366,3119
+pack_cpu_us,27,1,stock,47.731232,3119
+pack_us,27,2,combined,49.931003,3119
+pack_cpu_us,27,2,combined,49.921732,3119
+pack_us,28,1,combined,48.687768,3119
+pack_cpu_us,28,1,combined,48.682461,3119
+pack_us,28,2,stock,46.623493,3119
+pack_cpu_us,28,2,stock,46.621037,3119
+pack_us,29,1,stock,50.475921,3119
+pack_cpu_us,29,1,stock,50.473039,3119
+pack_us,29,2,combined,52.663728,3119
+pack_cpu_us,29,2,combined,52.660853,3119
+pack_us,30,1,stock,51.252620,3119
+pack_cpu_us,30,1,stock,51.241117,3119
+pack_us,30,2,combined,53.493067,3119
+pack_cpu_us,30,2,combined,53.485561,3119
+import_ms stock {'median': 3.663, 'q1': 3.532, 'q3': 3.778, 'min': 3.287, 'max': 4.017}
+import_ms combined {'median': 3.643, 'q1': 3.535, 'q3': 3.707, 'min': 3.328, 'max': 3.954}
+import_ms median ratio change % -0.565 paired % {'median': 0.029, 'q1': -3.561, 'q3': 5.363, 'min': -12.593, 'max': 9.513}
+import_cpu_ms stock {'median': 3.659, 'q1': 3.529, 'q3': 3.775, 'min': 3.284, 'max': 3.982}
+import_cpu_ms combined {'median': 3.631, 'q1': 3.532, 'q3': 3.696, 'min': 3.325, 'max': 3.951}
+import_cpu_ms median ratio change % -0.77 paired % {'median': -0.165, 'q1': -3.557, 'q3': 5.31, 'min': -12.158, 'max': 9.519}
+subprocess_ms stock {'median': 17.31, 'q1': 17.0, 'q3': 17.654, 'min': 16.101, 'max': 20.377}
+subprocess_ms combined {'median': 17.167, 'q1': 16.902, 'q3': 17.379, 'min': 16.376, 'max': 18.686}
+subprocess_ms median ratio change % -0.828 paired % {'median': -0.903, 'q1': -2.567, 'q3': 2.052, 'min': -17.068, 'max': 5.761}
+pack_us combined {'median': 50.623, 'q1': 49.378, 'q3': 51.298, 'min': 47.177, 'max': 53.493}
+pack_us stock {'median': 48.512, 'q1': 47.504, 'q3': 49.554, 'min': 45.84, 'max': 51.253}
+pack_us median ratio change % 4.352 paired % {'median': 4.353, 'q1': 2.16, 'q3': 6.664, 'min': -2.917, 'max': 10.945}
+pack_cpu_us combined {'median': 50.619, 'q1': 49.372, 'q3': 51.183, 'min': 47.164, 'max': 53.486}
+pack_cpu_us stock {'median': 48.498, 'q1': 47.488, 'q3': 49.517, 'min': 45.838, 'max': 51.241}
+pack_cpu_us median ratio change % 4.373 paired % {'median': 4.357, 'q1': 2.119, 'q3': 6.43, 'min': -2.924, 'max': 10.945}
+load_after 360.44 901.61 746.45 11/10821 143

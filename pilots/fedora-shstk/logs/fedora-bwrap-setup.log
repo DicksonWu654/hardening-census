@@ -1,0 +1,22 @@
++zsh:4> df -h /
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  779G   97G  89% /
++zsh:5> df -BG '--output=avail' /
++zsh:5> tail -1
++zsh:5> tr -dc 0-9
++zsh:5> test 97 -gt 90
++zsh:6> curl -fsSL --retry 2 https://registry.fedoraproject.org/v2/fedora/blobs/sha256:424878aca2868d07085d4ad5f069bcafe6352652c12d335d3ac5cc5a345867c8 -o tmp/fedora45-layer.tar.gz
++zsh:7> printf '%s  %s\n' 424878aca2868d07085d4ad5f069bcafe6352652c12d335d3ac5cc5a345867c8 tmp/fedora45-layer.tar.gz
++zsh:7> sha256sum -c -
+tmp/fedora45-layer.tar.gz: OK
++zsh:8> bwrap --unshare-all --ro-bind /usr /usr --symlink usr/lib /lib --symlink usr/lib64 /lib64 --ro-bind /pilot/fedora-shstk/tmp/fedora45-layer.tar.gz /layer.tar.gz --bind /pilot/fedora-shstk/tmp/root-stock /rootfs /usr/bin/tar --no-same-owner -xzf /layer.tar.gz -C /rootfs
++zsh:9> mkdir -p tmp/root-stock/pilot
++zsh:10> df -h /
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  782G   94G  90% /
++zsh:11> df -BG '--output=avail' /
++zsh:11> tail -1
++zsh:11> tr -dc 0-9
++zsh:11> test 94 -gt 90
++zsh:12> bwrap --unshare-user --uid 0 --gid 0 --unshare-pid --unshare-uts --unshare-ipc --die-with-parent --bind /pilot/fedora-shstk/tmp/root-stock / --proc /proc --dev /dev --ro-bind /etc/resolv.conf /etc/resolv.conf --clearenv --setenv PATH /usr/sbin:/usr/bin:/sbin:/bin /bin/sh -exc 'dnf -y install python3.14-3.14.10-2.fc45.x86_64 binutils-2.47-1.fc45.x86_64; rpm -qa "glibc*"; /usr/bin/python3.14 -VV; dnf clean all'
+bwrap: execvp /bin/sh: No such file or directory

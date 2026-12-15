@@ -1,0 +1,626 @@
+artifacts/combined/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Wheel-Version: 1.0
+Generator: setuptools (84.2.1)
+Root-Is-Purelib: false
+Tag: cp313-cp313-manylinux_2_17_x86_64
+Tag: cp313-cp313-manylinux2014_x86_64
+Tag: cp313-cp313-manylinux_2_28_x86_64
+
+
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           Advanced Micro Devices X86-64
+  Version:                           0x1
+  Entry point address:               0x0
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          1563224 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         9
+  Size of section headers:           64 (bytes)
+  Number of section headers:         35
+  Section header string table index: 34
+
+Section Headers:
+  [Nr] Name              Type            Address          Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            0000000000000000 000000 000000 00      0   0  0
+  [ 1] .note.gnu.build-id NOTE            0000000000000238 000238 000024 00   A  0   0  4
+  [ 2] .gnu.hash         GNU_HASH        0000000000000260 000260 000028 00   A  3   0  8
+  [ 3] .dynsym           DYNSYM          0000000000000288 000288 0013c8 18   A  4   1  8
+  [ 4] .dynstr           STRTAB          0000000000001650 001650 000f79 00   A  0   0  1
+  [ 5] .gnu.version      VERSYM          00000000000025ca 0025ca 0001a6 02   A  3   0  2
+  [ 6] .gnu.version_r    VERNEED         0000000000002770 002770 000040 00   A  4   1  8
+  [ 7] .rela.dyn         RELA            00000000000027b0 0027b0 001b48 18   A  3   0  8
+  [ 8] .rela.plt         RELA            00000000000042f8 0042f8 000fc0 18  AI  3  20  8
+  [ 9] .init             PROGBITS        0000000000006000 006000 00001b 00  AX  0   0  4
+  [10] .plt              PROGBITS        0000000000006020 006020 000a90 10  AX  0   0 16
+  [11] .text             PROGBITS        0000000000006ac0 006ac0 01e984 00  AX  0   0 64
+  [12] .fini             PROGBITS        0000000000025444 025444 00000d 00  AX  0   0  4
+  [13] .rodata           PROGBITS        0000000000026000 026000 004a30 00   A  0   0 32
+  [14] .eh_frame_hdr     PROGBITS        000000000002aa30 02aa30 00047c 00   A  0   0  4
+  [15] .eh_frame         PROGBITS        000000000002aeb0 02aeb0 002368 00   A  0   0  8
+  [16] .init_array       INIT_ARRAY      000000000002e6c0 02d6c0 000008 08  WA  0   0  8
+  [17] .fini_array       FINI_ARRAY      000000000002e6c8 02d6c8 000008 08  WA  0   0  8
+  [18] .data.rel.ro      PROGBITS        000000000002e6d0 02d6d0 0000a0 00  WA  0   0  8
+  [19] .dynamic          DYNAMIC         000000000002e770 02d770 0001f0 10  WA  4   0  8
+  [20] .got              PROGBITS        000000000002e960 02d960 0006a0 08  WA  0   0  8
+  [21] .data             PROGBITS        000000000002f000 02e000 001098 00  WA  0   0 32
+  [22] .bss              NOBITS          00000000000300a0 02f098 000900 00  WA  0   0 32
+  [23] .comment          PROGBITS        0000000000000000 02f098 00002f 01  MS  0   0  1
+  [24] .gnu.build.attributes NOTE            00000000000329a0 02f0c8 000120 00      0   0  4
+  [25] .debug_aranges    PROGBITS        0000000000000000 02f1e8 000140 00      0   0  1
+  [26] .debug_info       PROGBITS        0000000000000000 02f328 053262 00      0   0  1
+  [27] .debug_abbrev     PROGBITS        0000000000000000 08258a 000970 00      0   0  1
+  [28] .debug_line       PROGBITS        0000000000000000 082efa 02dc4b 00      0   0  1
+  [29] .debug_str        PROGBITS        0000000000000000 0b0b45 0085c0 01  MS  0   0  1
+  [30] .debug_loc        PROGBITS        0000000000000000 0b9105 0a10a6 00      0   0  1
+  [31] .debug_ranges     PROGBITS        0000000000000000 15a1ab 01db70 00      0   0  1
+  [32] .symtab           SYMTAB          0000000000000000 177d20 002aa8 18     33 245  8
+  [33] .strtab           STRTAB          0000000000000000 17a7c8 00312e 00      0   0  1
+  [34] .shstrtab         STRTAB          0000000000000000 17d8f6 000160 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), l (large), p (processor specific)
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x0052b8 0x0052b8 R   0x1000
+  LOAD           0x006000 0x0000000000006000 0x0000000000006000 0x01f451 0x01f451 R E 0x1000
+  LOAD           0x026000 0x0000000000026000 0x0000000000026000 0x007218 0x007218 R   0x1000
+  LOAD           0x02d6c0 0x000000000002e6c0 0x000000000002e6c0 0x0019d8 0x0022e0 RW  0x1000
+  DYNAMIC        0x02d770 0x000000000002e770 0x000000000002e770 0x0001f0 0x0001f0 RW  0x8
+  NOTE           0x000238 0x0000000000000238 0x0000000000000238 0x000024 0x000024 R   0x4
+  GNU_EH_FRAME   0x02aa30 0x000000000002aa30 0x000000000002aa30 0x00047c 0x00047c R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x10
+  GNU_RELRO      0x02d6c0 0x000000000002e6c0 0x000000000002e6c0 0x000940 0x000940 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .note.gnu.build-id .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rela.dyn .rela.plt 
+   01     .init .plt .text .fini 
+   02     .rodata .eh_frame_hdr .eh_frame 
+   03     .init_array .fini_array .data.rel.ro .dynamic .got .data .bss 
+   04     .dynamic 
+   05     .note.gnu.build-id 
+   06     .eh_frame_hdr 
+   07     
+   08     .init_array .fini_array .data.rel.ro .dynamic .got 
+
+Dynamic section at offset 0x2d770 contains 27 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000c (INIT)               0x6000
+ 0x000000000000000d (FINI)               0x25444
+ 0x0000000000000019 (INIT_ARRAY)         0x2e6c0
+ 0x000000000000001b (INIT_ARRAYSZ)       8 (bytes)
+ 0x000000000000001a (FINI_ARRAY)         0x2e6c8
+ 0x000000000000001c (FINI_ARRAYSZ)       8 (bytes)
+ 0x000000006ffffef5 (GNU_HASH)           0x260
+ 0x0000000000000005 (STRTAB)             0x1650
+ 0x0000000000000006 (SYMTAB)             0x288
+ 0x000000000000000a (STRSZ)              3961 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x2e960
+ 0x0000000000000002 (PLTRELSZ)           4032 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0x42f8
+ 0x0000000000000007 (RELA)               0x27b0
+ 0x0000000000000008 (RELASZ)             6984 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000000000001e (FLAGS)              BIND_NOW
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW
+ 0x000000006ffffffe (VERNEED)            0x2770
+ 0x000000006fffffff (VERNEEDNUM)         1
+ 0x000000006ffffff0 (VERSYM)             0x25ca
+ 0x000000006ffffff9 (RELACOUNT)          246
+ 0x0000000000000000 (NULL)               0x0
+
+Version symbols section '.gnu.version' contains 211 entries:
+ Addr: 0x00000000000025ca  Offset: 0x000025ca  Link: 3 (.dynsym)
+  000:   0 (*local*)       1 (*global*)      1 (*global*)      1 (*global*)   
+  004:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  008:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  00c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  010:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  014:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  018:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  01c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  020:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  024:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  028:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  02c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  030:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  034:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  038:   1 (*global*)      2 (GLIBC_2.4)     1 (*global*)      1 (*global*)   
+  03c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  040:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  044:   1 (*global*)      1 (*global*)      3 (GLIBC_2.2.5)   1 (*global*)   
+  048:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  04c:   1 (*global*)      3 (GLIBC_2.2.5)   1 (*global*)      1 (*global*)   
+  050:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  054:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  058:   1 (*global*)      1 (*global*)      1 (*global*)      3 (GLIBC_2.2.5)
+  05c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  060:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  064:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  068:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  06c:   1 (*global*)      1 (*global*)      1 (*global*)      4 (GLIBC_2.14) 
+  070:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  074:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  078:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  07c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  080:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  084:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  088:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  08c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  090:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  094:   1 (*global*)      1 (*global*)      1 (*global*)      3 (GLIBC_2.2.5)
+  098:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  09c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0a0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0a4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0a8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0ac:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0b0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0b4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0b8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0bc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0c0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0c4:   1 (*global*)      1 (*global*)      1 (*global*)      3 (GLIBC_2.2.5)
+  0c8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0cc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0d0:   1 (*global*)      1 (*global*)      1 (*global*)   
+
+Version needs section '.gnu.version_r' contains 1 entry:
+ Addr: 0x0000000000002770  Offset: 0x00002770  Link: 4 (.dynstr)
+  000000: Version: 1  File: libc.so.6  Cnt: 3
+  0x0010:   Name: GLIBC_2.14  Flags: none  Version: 4
+  0x0020:   Name: GLIBC_2.2.5  Flags: none  Version: 3
+  0x0030:   Name: GLIBC_2.4  Flags: none  Version: 2
+
+String dump of section '.comment':
+  [     0]  GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)
+
+
+Displaying notes found in: .note.gnu.build-id
+  Owner                Data size 	Description
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 011b36d1524aab6172230621fc7dc1482f2b8f13
+
+Displaying notes found in: .gnu.build.attributes
+  Owner                Data size 	Description
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0xa593 to 0xa593
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0x6000 to 0x6016
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0x25444 to 0x2544c
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0xa5a0 to 0xa659
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0x25444 to 0x25444
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0x25444 to 0x25444
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0x6016 to 0x601b
+  GA$<version>3a1              0x00000010	OPEN	    Applies to region from 0x2544c to 0x25451
+
+
+/pilot/msgpack/tmp/tmpvxbe5aha/_cmsgpack.cpython-313-x86_64-linux-gnu.so:     file format elf64-x86-64
+
+DYNAMIC SYMBOL TABLE:
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnicode_FromFormat
+0000000000000000      D  *UND*	0000000000000000  Base        PyList_New
+0000000000000000      D  *UND*	0000000000000000  Base        PyExc_SystemError
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_VisitManagedDict
+0000000000000000      D  *UND*	0000000000000000  Base        PyType_FromMetaclass
+0000000000000000      D  *UND*	0000000000000000  Base        PyDict_SetItemString
+0000000000000000      D  *UND*	0000000000000000  Base        PyDict_Size
+0000000000000000      D  *UND*	0000000000000000  Base        PyException_SetTraceback
+0000000000000000      D  *UND*	0000000000000000  Base        PyExc_NotImplementedError
+0000000000000000      D  *UND*	0000000000000000  Base        PyMethod_Type
+0000000000000000  w   D  *UND*	0000000000000000  Base        _ITM_deregisterTMCloneTable
+0000000000000000      D  *UND*	0000000000000000  Base        PyFloat_Type
+0000000000000000      D  *UND*	0000000000000000  Base        PyTuple_Type
+0000000000000000      D  *UND*	0000000000000000  Base        PyList_AsTuple
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_ClearWeakRefs
+0000000000000000      D  *UND*	0000000000000000  Base        PyModuleDef_Init
+0000000000000000      D  *UND*	0000000000000000  Base        Py_EnterRecursiveCall
+0000000000000000      D  *UND*	0000000000000000  Base        PyMemoryView_FromObject
+0000000000000000      D  *UND*	0000000000000000  Base        PyFrame_New
+0000000000000000      D  *UND*	0000000000000000  Base        PyMem_Free
+0000000000000000      D  *UND*	0000000000000000  Base        PyLong_FromUnsignedLongLong
+0000000000000000      D  *UND*	0000000000000000  Base        PyNumber_InPlaceAdd
+0000000000000000      D  *UND*	0000000000000000  Base        PyBuffer_Release
+0000000000000000      D  *UND*	0000000000000000  Base        PyDict_GetItemRef
+0000000000000000      D  *UND*	0000000000000000  Base        PyNumber_Add
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_GetAttrString
+0000000000000000      D  *UND*	0000000000000000  Base        PyFloat_Unpack4
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_CallMethodObjArgs
+0000000000000000      D  *UND*	0000000000000000  Base        PyByteArray_Type
+0000000000000000      D  *UND*	0000000000000000  Base        PyExc_BufferError
+0000000000000000      D  *UND*	0000000000000000  Base        PyBuffer_IsContiguous
+0000000000000000      D  *UND*	0000000000000000  Base        PyDict_Contains
+0000000000000000      D  *UND*	0000000000000000  Base        PyBytes_FromStringAndSize
+0000000000000000      D  *UND*	0000000000000000  Base        PyBytes_Type
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_SetAttrString
+0000000000000000      D  *UND*	0000000000000000  Base        PyErr_WarnEx
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_HasAttrWithError
+0000000000000000      D  *UND*	0000000000000000  Base        _Py_Dealloc
+0000000000000000      D  *UND*	0000000000000000  Base        _PyByteArray_empty_string
+0000000000000000      D  *UND*	0000000000000000  Base        PyModule_NewObject
+0000000000000000      D  *UND*	0000000000000000  Base        PyErr_NoMemory
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_GenericGetDict
+0000000000000000      D  *UND*	0000000000000000  Base        PyErr_SetObject
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_GC_Del
+0000000000000000      D  *UND*	0000000000000000  Base        PyFloat_Unpack8
+0000000000000000      D  *UND*	0000000000000000  Base        PyIter_Next
+0000000000000000      D  *UND*	0000000000000000  Base        PyDict_SetDefaultRef
+0000000000000000      D  *UND*	0000000000000000  Base        PyNumber_Multiply
+0000000000000000      D  *UND*	0000000000000000  Base        PyLong_FromSize_t
+0000000000000000      D  *UND*	0000000000000000  Base        _Py_NotImplementedStruct
+0000000000000000      D  *UND*	0000000000000000  Base        PyArg_ValidateKeywordArguments
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_RichCompare
+0000000000000000      D  *UND*	0000000000000000  Base        PyGC_Disable
+0000000000000000      D  *UND*	0000000000000000  Base        PyImport_GetModuleDict
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_GC_Track
+0000000000000000      D  *UND*	0000000000000000  Base        PyErr_GetRaisedException
+0000000000000000      DF *UND*	0000000000000000 (GLIBC_2.4)  __stack_chk_fail
+0000000000000000      D  *UND*	0000000000000000  Base        PyExc_RuntimeError
+0000000000000000      D  *UND*	0000000000000000  Base        PyCMethod_New
+0000000000000000      D  *UND*	0000000000000000  Base        PyExc_MemoryError
+0000000000000000      D  *UND*	0000000000000000  Base        PyErr_GivenExceptionMatches
+0000000000000000      D  *UND*	0000000000000000  Base        PyErr_SetString
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_IsInstance
+0000000000000000      D  *UND*	0000000000000000  Base        PyMethod_New
+0000000000000000      D  *UND*	0000000000000000  Base        _PyObject_GC_New
+0000000000000000      D  *UND*	0000000000000000  Base        PyException_GetTraceback
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_GetItem
+0000000000000000      D  *UND*	0000000000000000  Base        PyExc_Exception
+0000000000000000      D  *UND*	0000000000000000  Base        PyExc_ValueError
+0000000000000000      DF *UND*	0000000000000000 (GLIBC_2.2.5) strrchr
+0000000000000000      D  *UND*	0000000000000000  Base        PyExc_DeprecationWarning
+0000000000000000      D  *UND*	0000000000000000  Base        PyExc_TypeError
+0000000000000000      D  *UND*	0000000000000000  Base        PyInterpreterState_GetID
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnicode_AsEncodedString
+0000000000000000      D  *UND*	0000000000000000  Base        PyTuple_GetItem
+0000000000000000      D  *UND*	0000000000000000  Base        PyErr_PrintEx
+0000000000000000      DF *UND*	0000000000000000 (GLIBC_2.2.5) memset
+0000000000000000      D  *UND*	0000000000000000  Base        PyMem_Realloc
+0000000000000000      D  *UND*	0000000000000000  Base        PyErr_SetNone
+0000000000000000      D  *UND*	0000000000000000  Base        PyMemoryView_Type
+0000000000000000      D  *UND*	0000000000000000  Base        PyErr_ExceptionMatches
+0000000000000000      D  *UND*	0000000000000000  Base        PyOS_snprintf
+0000000000000000      D  *UND*	0000000000000000  Base        PyTraceBack_Here
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_CallFinalizerFromDealloc
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnicode_InternInPlace
+0000000000000000      D  *UND*	0000000000000000  Base        PyLong_FromSsize_t
+0000000000000000      D  *UND*	0000000000000000  Base        PyFloat_FromDouble
+0000000000000000      D  *UND*	0000000000000000  Base        PyCapsule_Import
+0000000000000000      D  *UND*	0000000000000000  Base        PyType_Ready
+0000000000000000      D  *UND*	0000000000000000  Base        PyLong_FromLong
+0000000000000000      DF *UND*	0000000000000000 (GLIBC_2.2.5) memcmp
+0000000000000000      D  *UND*	0000000000000000  Base        PyLong_AsSsize_t
+0000000000000000      D  *UND*	0000000000000000  Base        PyBytes_Size
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_RichCompareBool
+0000000000000000      D  *UND*	0000000000000000  Base        PyBuffer_FillInfo
+0000000000000000      D  *UND*	0000000000000000  Base        PyModule_GetName
+0000000000000000      D  *UND*	0000000000000000  Base        PyErr_Clear
+0000000000000000      D  *UND*	0000000000000000  Base        PyEval_GetBuiltins
+0000000000000000      D  *UND*	0000000000000000  Base        PyList_Append
+0000000000000000      D  *UND*	0000000000000000  Base        PyDict_Pop
+0000000000000000      D  *UND*	0000000000000000  Base        PyExc_KeyError
+0000000000000000      D  *UND*	0000000000000000  Base        PyImport_GetModule
+0000000000000000      D  *UND*	0000000000000000  Base        _Py_FalseStruct
+0000000000000000  w   D  *UND*	0000000000000000  Base        __gmon_start__
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_CallFunction
+0000000000000000      D  *UND*	0000000000000000  Base        PyTuple_New
+0000000000000000      D  *UND*	0000000000000000  Base        PyThreadState_Get
+0000000000000000      D  *UND*	0000000000000000  Base        PyErr_SetRaisedException
+0000000000000000      D  *UND*	0000000000000000  Base        PyExc_OverflowError
+0000000000000000      D  *UND*	0000000000000000  Base        PyDict_DelItem
+0000000000000000      DF *UND*	0000000000000000 (GLIBC_2.14) memcpy
+0000000000000000      D  *UND*	0000000000000000  Base        PyNumber_Remainder
+0000000000000000      D  *UND*	0000000000000000  Base        PyType_Type
+0000000000000000      D  *UND*	0000000000000000  Base        PyType_Modified
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_SetAttr
+0000000000000000      D  *UND*	0000000000000000  Base        PyErr_Occurred
+0000000000000000      D  *UND*	0000000000000000  Base        PyLong_AsLong
+0000000000000000      D  *UND*	0000000000000000  Base        PyImport_ImportModule
+0000000000000000      D  *UND*	0000000000000000  Base        PyFloat_Pack4
+0000000000000000      D  *UND*	0000000000000000  Base        PyFloat_Pack8
+0000000000000000      D  *UND*	0000000000000000  Base        _PyDict_GetItem_KnownHash
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_CallObject
+0000000000000000      D  *UND*	0000000000000000  Base        Py_LeaveRecursiveCall
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_VectorcallDict
+0000000000000000      D  *UND*	0000000000000000  Base        PyTuple_GetSlice
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_CallFunctionObjArgs
+0000000000000000      D  *UND*	0000000000000000  Base        PyDict_GetItemString
+0000000000000000      D  *UND*	0000000000000000  Base        Py_Version
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_Size
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnicode_DecodeUTF8
+0000000000000000      D  *UND*	0000000000000000  Base        _Py_NoneStruct
+0000000000000000      D  *UND*	0000000000000000  Base        PyFloat_AsDouble
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_IsTrue
+0000000000000000      D  *UND*	0000000000000000  Base        _PyType_Lookup
+0000000000000000      D  *UND*	0000000000000000  Base        PyImport_ImportModuleLevelObject
+0000000000000000      D  *UND*	0000000000000000  Base        PyExc_AssertionError
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_Hash
+0000000000000000      D  *UND*	0000000000000000  Base        PyThreadState_GetUnchecked
+0000000000000000      D  *UND*	0000000000000000  Base        _Py_TrueStruct
+0000000000000000      D  *UND*	0000000000000000  Base        PyLong_AsDouble
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnicode_AsASCIIString
+0000000000000000      D  *UND*	0000000000000000  Base        PyDict_SetDefault
+0000000000000000      D  *UND*	0000000000000000  Base        PyDict_New
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_GC_IsFinalized
+0000000000000000      D  *UND*	0000000000000000  Base        PyCallable_Check
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_GetBuffer
+0000000000000000      D  *UND*	0000000000000000  Base        PyLong_AsUnsignedLong
+0000000000000000      D  *UND*	0000000000000000  Base        PyDict_Type
+0000000000000000      D  *UND*	0000000000000000  Base        PyDict_Next
+0000000000000000      D  *UND*	0000000000000000  Base        PyBaseObject_Type
+0000000000000000      DF *UND*	0000000000000000 (GLIBC_2.2.5) memmove
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_GenericSetDict
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_VectorcallMethod
+0000000000000000      D  *UND*	0000000000000000  Base        PyLong_FromUnsignedLong
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnicode_AsUTF8
+0000000000000000      D  *UND*	0000000000000000  Base        PyLong_Type
+0000000000000000      D  *UND*	0000000000000000  Base        PyGC_Enable
+0000000000000000      D  *UND*	0000000000000000  Base        _PyObject_GetDictPtr
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnicode_FromString
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_GetIter
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnicode_InternFromString
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnstable_Code_NewWithPosOnlyArgs
+0000000000000000      D  *UND*	0000000000000000  Base        PyExc_ImportError
+0000000000000000      D  *UND*	0000000000000000  Base        PyDict_SetItem
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_HasAttr
+0000000000000000      D  *UND*	0000000000000000  Base        PyExc_AttributeError
+0000000000000000      D  *UND*	0000000000000000  Base        PyBytes_AsString
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_IsSubclass
+0000000000000000      D  *UND*	0000000000000000  Base        PyExc_StopIteration
+0000000000000000      D  *UND*	0000000000000000  Base        PyExc_RuntimeWarning
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_Call
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnicode_Type
+0000000000000000      D  *UND*	0000000000000000  Base        PyLong_AsInt
+0000000000000000      D  *UND*	0000000000000000  Base        PyCapsule_New
+0000000000000000      D  *UND*	0000000000000000  Base        PyType_IsSubtype
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnicode_AsUTF8AndSize
+0000000000000000      D  *UND*	0000000000000000  Base        PyErr_Format
+0000000000000000      D  *UND*	0000000000000000  Base        PyCapsule_GetPointer
+0000000000000000      D  *UND*	0000000000000000  Base        PyExc_NameError
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnicode_FromStringAndSize
+0000000000000000      D  *UND*	0000000000000000  Base        PyModule_GetDict
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_ClearManagedDict
+0000000000000000  w   D  *UND*	0000000000000000  Base        _ITM_registerTMCloneTable
+0000000000000000      D  *UND*	0000000000000000  Base        PyLong_FromLongLong
+0000000000000000      D  *UND*	0000000000000000  Base        PyMemoryView_GetContiguous
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnicode_FromOrdinal
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnicode_Concat
+0000000000000000      D  *UND*	0000000000000000  Base        PyNumber_Index
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_GetAttr
+0000000000000000      D  *UND*	0000000000000000  Base        PyBytes_AsStringAndSize
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_GetOptionalAttr
+0000000000000000      D  *UND*	0000000000000000  Base        PyCFunction_Type
+0000000000000000      D  *UND*	0000000000000000  Base        _PyDict_NewPresized
+0000000000000000      D  *UND*	0000000000000000  Base        PyImport_AddModuleRef
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnicode_Format
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnicode_FindChar
+0000000000000000      D  *UND*	0000000000000000  Base        PyMem_Malloc
+0000000000000000      D  *UND*	0000000000000000  Base        PyErr_WarnFormat
+0000000000000000  w   DF *UND*	0000000000000000 (GLIBC_2.2.5) __cxa_finalize
+0000000000000000      D  *UND*	0000000000000000  Base        PyNumber_Subtract
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnicode_New
+0000000000000000      D  *UND*	0000000000000000  Base        PyTuple_Pack
+0000000000000000      D  *UND*	0000000000000000  Base        PyCode_NewEmpty
+0000000000000000      D  *UND*	0000000000000000  Base        PyNumber_TrueDivide
+0000000000000000      D  *UND*	0000000000000000  Base        PyObject_GC_UnTrack
+0000000000000000      D  *UND*	0000000000000000  Base        PyErr_WriteUnraisable
+0000000000000000      D  *UND*	0000000000000000  Base        PyUnicode_Substring
+0000000000000000      D  *UND*	0000000000000000  Base        PyList_Type
+00000000000300c0 g    DO .bss	0000000000000004  Base        __pyx_module_is_main_msgpack___cmsgpack
+000000000000a587 g    DF .text	000000000000000c  Base        PyInit__cmsgpack
+
+
+
+Relocation entries of type R_X86_64_JUMP_SLOT
+000000000002e978  0000000100000007 R_X86_64_JUMP_SLOT     0000000000000000 PyUnicode_FromFormat + 0
+000000000002e980  0000000200000007 R_X86_64_JUMP_SLOT     0000000000000000 PyList_New + 0
+000000000002e988  0000000400000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_VisitManagedDict + 0
+000000000002e990  0000000500000007 R_X86_64_JUMP_SLOT     0000000000000000 PyType_FromMetaclass + 0
+000000000002e998  0000000600000007 R_X86_64_JUMP_SLOT     0000000000000000 PyDict_SetItemString + 0
+000000000002e9a0  0000000700000007 R_X86_64_JUMP_SLOT     0000000000000000 PyDict_Size + 0
+000000000002e9a8  0000000800000007 R_X86_64_JUMP_SLOT     0000000000000000 PyException_SetTraceback + 0
+000000000002e9b0  0000000e00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyList_AsTuple + 0
+000000000002e9b8  0000000f00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_ClearWeakRefs + 0
+000000000002e9c0  0000001000000007 R_X86_64_JUMP_SLOT     0000000000000000 PyModuleDef_Init + 0
+000000000002e9c8  0000001100000007 R_X86_64_JUMP_SLOT     0000000000000000 Py_EnterRecursiveCall + 0
+000000000002e9d0  0000001200000007 R_X86_64_JUMP_SLOT     0000000000000000 PyMemoryView_FromObject + 0
+000000000002e9d8  0000001300000007 R_X86_64_JUMP_SLOT     0000000000000000 PyFrame_New + 0
+000000000002e9e0  0000001400000007 R_X86_64_JUMP_SLOT     0000000000000000 PyMem_Free + 0
+000000000002e9e8  0000001500000007 R_X86_64_JUMP_SLOT     0000000000000000 PyLong_FromUnsignedLongLong + 0
+000000000002e9f0  0000001600000007 R_X86_64_JUMP_SLOT     0000000000000000 PyNumber_InPlaceAdd + 0
+000000000002e9f8  0000001700000007 R_X86_64_JUMP_SLOT     0000000000000000 PyBuffer_Release + 0
+000000000002ea00  0000001800000007 R_X86_64_JUMP_SLOT     0000000000000000 PyDict_GetItemRef + 0
+000000000002ea08  0000001900000007 R_X86_64_JUMP_SLOT     0000000000000000 PyNumber_Add + 0
+000000000002ea10  0000001a00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_GetAttrString + 0
+000000000002ea18  0000001b00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyFloat_Unpack4 + 0
+000000000002ea20  0000001c00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_CallMethodObjArgs + 0
+000000000002ea28  0000001f00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyBuffer_IsContiguous + 0
+000000000002ea30  0000002000000007 R_X86_64_JUMP_SLOT     0000000000000000 PyDict_Contains + 0
+000000000002ea38  0000002100000007 R_X86_64_JUMP_SLOT     0000000000000000 PyBytes_FromStringAndSize + 0
+000000000002ea40  0000002300000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_SetAttrString + 0
+000000000002ea48  0000002400000007 R_X86_64_JUMP_SLOT     0000000000000000 PyErr_WarnEx + 0
+000000000002ea50  0000002500000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_HasAttrWithError + 0
+000000000002ea58  0000002600000007 R_X86_64_JUMP_SLOT     0000000000000000 _Py_Dealloc + 0
+000000000002ea60  0000002800000007 R_X86_64_JUMP_SLOT     0000000000000000 PyModule_NewObject + 0
+000000000002ea68  0000002900000007 R_X86_64_JUMP_SLOT     0000000000000000 PyErr_NoMemory + 0
+000000000002ea70  0000002a00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_GenericGetDict + 0
+000000000002ea78  0000002b00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyErr_SetObject + 0
+000000000002ea80  0000002c00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_GC_Del + 0
+000000000002ea88  0000002d00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyFloat_Unpack8 + 0
+000000000002ea90  0000002e00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyIter_Next + 0
+000000000002ea98  0000002f00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyDict_SetDefaultRef + 0
+000000000002eaa0  0000003000000007 R_X86_64_JUMP_SLOT     0000000000000000 PyNumber_Multiply + 0
+000000000002eaa8  0000003100000007 R_X86_64_JUMP_SLOT     0000000000000000 PyLong_FromSize_t + 0
+000000000002eab0  0000003300000007 R_X86_64_JUMP_SLOT     0000000000000000 PyArg_ValidateKeywordArguments + 0
+000000000002eab8  0000003400000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_RichCompare + 0
+000000000002eac0  0000003500000007 R_X86_64_JUMP_SLOT     0000000000000000 PyGC_Disable + 0
+000000000002eac8  0000003600000007 R_X86_64_JUMP_SLOT     0000000000000000 PyImport_GetModuleDict + 0
+000000000002ead0  0000003700000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_GC_Track + 0
+000000000002ead8  0000003800000007 R_X86_64_JUMP_SLOT     0000000000000000 PyErr_GetRaisedException + 0
+000000000002eae0  0000003900000007 R_X86_64_JUMP_SLOT     0000000000000000 __stack_chk_fail@GLIBC_2.4 + 0
+000000000002eae8  0000003b00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyCMethod_New + 0
+000000000002eaf0  0000003d00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyErr_GivenExceptionMatches + 0
+000000000002eaf8  0000003e00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyErr_SetString + 0
+000000000002eb00  0000003f00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_IsInstance + 0
+000000000002eb08  0000004000000007 R_X86_64_JUMP_SLOT     0000000000000000 PyMethod_New + 0
+000000000002eb10  0000004100000007 R_X86_64_JUMP_SLOT     0000000000000000 _PyObject_GC_New + 0
+000000000002eb18  0000004200000007 R_X86_64_JUMP_SLOT     0000000000000000 PyException_GetTraceback + 0
+000000000002eb20  0000004300000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_GetItem + 0
+000000000002eb28  0000004600000007 R_X86_64_JUMP_SLOT     0000000000000000 strrchr@GLIBC_2.2.5 + 0
+000000000002eb30  0000004900000007 R_X86_64_JUMP_SLOT     0000000000000000 PyInterpreterState_GetID + 0
+000000000002eb38  0000004a00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyUnicode_AsEncodedString + 0
+000000000002eb40  0000004b00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyTuple_GetItem + 0
+000000000002eb48  0000004c00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyErr_PrintEx + 0
+000000000002eb50  0000004d00000007 R_X86_64_JUMP_SLOT     0000000000000000 memset@GLIBC_2.2.5 + 0
+000000000002eb58  0000004e00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyMem_Realloc + 0
+000000000002eb60  0000004f00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyErr_SetNone + 0
+000000000002eb68  0000005100000007 R_X86_64_JUMP_SLOT     0000000000000000 PyErr_ExceptionMatches + 0
+000000000002eb70  0000005200000007 R_X86_64_JUMP_SLOT     0000000000000000 PyOS_snprintf + 0
+000000000002eb78  0000005300000007 R_X86_64_JUMP_SLOT     0000000000000000 PyTraceBack_Here + 0
+000000000002eb80  0000005400000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_CallFinalizerFromDealloc + 0
+000000000002eb88  0000005500000007 R_X86_64_JUMP_SLOT     0000000000000000 PyUnicode_InternInPlace + 0
+000000000002eb90  0000005600000007 R_X86_64_JUMP_SLOT     0000000000000000 PyLong_FromSsize_t + 0
+000000000002eb98  0000005700000007 R_X86_64_JUMP_SLOT     0000000000000000 PyFloat_FromDouble + 0
+000000000002eba0  0000005800000007 R_X86_64_JUMP_SLOT     0000000000000000 PyCapsule_Import + 0
+000000000002eba8  0000005900000007 R_X86_64_JUMP_SLOT     0000000000000000 PyType_Ready + 0
+000000000002ebb0  0000005a00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyLong_FromLong + 0
+000000000002ebb8  0000005b00000007 R_X86_64_JUMP_SLOT     0000000000000000 memcmp@GLIBC_2.2.5 + 0
+000000000002ebc0  0000005c00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyLong_AsSsize_t + 0
+000000000002ebc8  0000005d00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyBytes_Size + 0
+000000000002ebd0  0000005e00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_RichCompareBool + 0
+000000000002ebd8  0000005f00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyBuffer_FillInfo + 0
+000000000002ebe0  0000006000000007 R_X86_64_JUMP_SLOT     0000000000000000 PyModule_GetName + 0
+000000000002ebe8  0000006100000007 R_X86_64_JUMP_SLOT     0000000000000000 PyErr_Clear + 0
+000000000002ebf0  0000006200000007 R_X86_64_JUMP_SLOT     0000000000000000 PyEval_GetBuiltins + 0
+000000000002ebf8  0000006300000007 R_X86_64_JUMP_SLOT     0000000000000000 PyList_Append + 0
+000000000002ec00  0000006400000007 R_X86_64_JUMP_SLOT     0000000000000000 PyDict_Pop + 0
+000000000002ec08  0000006600000007 R_X86_64_JUMP_SLOT     0000000000000000 PyImport_GetModule + 0
+000000000002ec10  0000006900000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_CallFunction + 0
+000000000002ec18  0000006a00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyTuple_New + 0
+000000000002ec20  0000006b00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyThreadState_Get + 0
+000000000002ec28  0000006c00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyErr_SetRaisedException + 0
+000000000002ec30  0000006e00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyDict_DelItem + 0
+000000000002ec38  0000006f00000007 R_X86_64_JUMP_SLOT     0000000000000000 memcpy@GLIBC_2.14 + 0
+000000000002ec40  0000007000000007 R_X86_64_JUMP_SLOT     0000000000000000 PyNumber_Remainder + 0
+000000000002ec48  0000007200000007 R_X86_64_JUMP_SLOT     0000000000000000 PyType_Modified + 0
+000000000002ec50  0000007300000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_SetAttr + 0
+000000000002ec58  0000007400000007 R_X86_64_JUMP_SLOT     0000000000000000 PyErr_Occurred + 0
+000000000002ec60  0000007500000007 R_X86_64_JUMP_SLOT     0000000000000000 PyLong_AsLong + 0
+000000000002ec68  0000007600000007 R_X86_64_JUMP_SLOT     0000000000000000 PyImport_ImportModule + 0
+000000000002ec70  0000007700000007 R_X86_64_JUMP_SLOT     0000000000000000 PyFloat_Pack4 + 0
+000000000002ec78  0000007800000007 R_X86_64_JUMP_SLOT     0000000000000000 PyFloat_Pack8 + 0
+000000000002ec80  0000007900000007 R_X86_64_JUMP_SLOT     0000000000000000 _PyDict_GetItem_KnownHash + 0
+000000000002ec88  0000007a00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_CallObject + 0
+000000000002ec90  0000007b00000007 R_X86_64_JUMP_SLOT     0000000000000000 Py_LeaveRecursiveCall + 0
+000000000002ec98  0000007c00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_VectorcallDict + 0
+000000000002eca0  0000007d00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyTuple_GetSlice + 0
+000000000002eca8  0000007e00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_CallFunctionObjArgs + 0
+000000000002ecb0  0000007f00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyDict_GetItemString + 0
+000000000002ecb8  0000008100000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_Size + 0
+000000000002ecc0  0000008200000007 R_X86_64_JUMP_SLOT     0000000000000000 PyUnicode_DecodeUTF8 + 0
+000000000002ecc8  0000008400000007 R_X86_64_JUMP_SLOT     0000000000000000 PyFloat_AsDouble + 0
+000000000002ecd0  0000008500000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_IsTrue + 0
+000000000002ecd8  0000008600000007 R_X86_64_JUMP_SLOT     0000000000000000 _PyType_Lookup + 0
+000000000002ece0  0000008700000007 R_X86_64_JUMP_SLOT     0000000000000000 PyImport_ImportModuleLevelObject + 0
+000000000002ece8  0000008900000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_Hash + 0
+000000000002ecf0  0000008a00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyThreadState_GetUnchecked + 0
+000000000002ecf8  0000008c00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyLong_AsDouble + 0
+000000000002ed00  0000008d00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyUnicode_AsASCIIString + 0
+000000000002ed08  0000008e00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyDict_SetDefault + 0
+000000000002ed10  0000008f00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyDict_New + 0
+000000000002ed18  0000009000000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_GC_IsFinalized + 0
+000000000002ed20  0000009100000007 R_X86_64_JUMP_SLOT     0000000000000000 PyCallable_Check + 0
+000000000002ed28  0000009200000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_GetBuffer + 0
+000000000002ed30  0000009300000007 R_X86_64_JUMP_SLOT     0000000000000000 PyLong_AsUnsignedLong + 0
+000000000002ed38  0000009500000007 R_X86_64_JUMP_SLOT     0000000000000000 PyDict_Next + 0
+000000000002ed40  0000009700000007 R_X86_64_JUMP_SLOT     0000000000000000 memmove@GLIBC_2.2.5 + 0
+000000000002ed48  0000009900000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_VectorcallMethod + 0
+000000000002ed50  0000009a00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyLong_FromUnsignedLong + 0
+000000000002ed58  0000009b00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyUnicode_AsUTF8 + 0
+000000000002ed60  0000009d00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyGC_Enable + 0
+000000000002ed68  0000009e00000007 R_X86_64_JUMP_SLOT     0000000000000000 _PyObject_GetDictPtr + 0
+000000000002ed70  0000009f00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyUnicode_FromString + 0
+000000000002ed78  000000a000000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_GetIter + 0
+000000000002ed80  000000a100000007 R_X86_64_JUMP_SLOT     0000000000000000 PyUnicode_InternFromString + 0
+000000000002ed88  000000a200000007 R_X86_64_JUMP_SLOT     0000000000000000 PyUnstable_Code_NewWithPosOnlyArgs + 0
+000000000002ed90  000000a400000007 R_X86_64_JUMP_SLOT     0000000000000000 PyDict_SetItem + 0
+000000000002ed98  000000a500000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_HasAttr + 0
+000000000002eda0  000000a700000007 R_X86_64_JUMP_SLOT     0000000000000000 PyBytes_AsString + 0
+000000000002eda8  000000a800000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_IsSubclass + 0
+000000000002edb0  000000ab00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_Call + 0
+000000000002edb8  000000ad00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyLong_AsInt + 0
+000000000002edc0  000000ae00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyCapsule_New + 0
+000000000002edc8  000000af00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyType_IsSubtype + 0
+000000000002edd0  000000b000000007 R_X86_64_JUMP_SLOT     0000000000000000 PyUnicode_AsUTF8AndSize + 0
+000000000002edd8  000000b100000007 R_X86_64_JUMP_SLOT     0000000000000000 PyErr_Format + 0
+000000000002ede0  000000b200000007 R_X86_64_JUMP_SLOT     0000000000000000 PyCapsule_GetPointer + 0
+000000000002ede8  000000b400000007 R_X86_64_JUMP_SLOT     0000000000000000 PyUnicode_FromStringAndSize + 0
+000000000002edf0  000000b500000007 R_X86_64_JUMP_SLOT     0000000000000000 PyModule_GetDict + 0
+000000000002edf8  000000b600000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_ClearManagedDict + 0
+000000000002ee00  000000b800000007 R_X86_64_JUMP_SLOT     0000000000000000 PyLong_FromLongLong + 0
+000000000002ee08  000000b900000007 R_X86_64_JUMP_SLOT     0000000000000000 PyMemoryView_GetContiguous + 0
+000000000002ee10  000000ba00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyUnicode_FromOrdinal + 0
+000000000002ee18  000000bb00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyUnicode_Concat + 0
+000000000002ee20  000000bc00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyNumber_Index + 0
+000000000002ee28  000000bd00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_GetAttr + 0
+000000000002ee30  000000be00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyBytes_AsStringAndSize + 0
+000000000002ee38  000000bf00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_GetOptionalAttr + 0
+000000000002ee40  000000c100000007 R_X86_64_JUMP_SLOT     0000000000000000 _PyDict_NewPresized + 0
+000000000002ee48  000000c200000007 R_X86_64_JUMP_SLOT     0000000000000000 PyImport_AddModuleRef + 0
+000000000002ee50  000000c300000007 R_X86_64_JUMP_SLOT     0000000000000000 PyUnicode_Format + 0
+000000000002ee58  000000c400000007 R_X86_64_JUMP_SLOT     0000000000000000 PyUnicode_FindChar + 0
+000000000002ee60  000000c500000007 R_X86_64_JUMP_SLOT     0000000000000000 PyMem_Malloc + 0
+000000000002ee68  000000c600000007 R_X86_64_JUMP_SLOT     0000000000000000 PyErr_WarnFormat + 0
+000000000002ee70  000000c700000007 R_X86_64_JUMP_SLOT     0000000000000000 __cxa_finalize@GLIBC_2.2.5 + 0
+000000000002ee78  000000c800000007 R_X86_64_JUMP_SLOT     0000000000000000 PyNumber_Subtract + 0
+000000000002ee80  000000c900000007 R_X86_64_JUMP_SLOT     0000000000000000 PyUnicode_New + 0
+000000000002ee88  000000ca00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyTuple_Pack + 0
+000000000002ee90  000000cb00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyCode_NewEmpty + 0
+000000000002ee98  000000cc00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyNumber_TrueDivide + 0
+000000000002eea0  000000cd00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyObject_GC_UnTrack + 0
+000000000002eea8  000000ce00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyErr_WriteUnraisable + 0
+000000000002eeb0  000000cf00000007 R_X86_64_JUMP_SLOT     0000000000000000 PyUnicode_Substring + 0
+endbr64 4
+    6000:	f3 0f 1e fa          	endbr64
+    a610:	f3 0f 1e fa          	endbr64
+    a650:	f3 0f 1e fa          	endbr64
+   25444:	f3 0f 1e fa          	endbr64
+%fs:0x28 99
+    6cbf:	64 48 8b 1c 25 28 00 	mov    %fs:0x28,%rbx
+    6d35:	64 48 2b 04 25 28 00 	sub    %fs:0x28,%rax
+    742a:	64 4c 8b 3c 25 28 00 	mov    %fs:0x28,%r15
+    7598:	64 48 2b 04 25 28 00 	sub    %fs:0x28,%rax
+    7661:	64 48 8b 3c 25 28 00 	mov    %fs:0x28,%rdi
+    781a:	64 48 2b 14 25 28 00 	sub    %fs:0x28,%rdx
+    7a5e:	64 48 8b 2c 25 28 00 	mov    %fs:0x28,%rbp
+    7d7c:	64 48 2b 04 25 28 00 	sub    %fs:0x28,%rax
+    7db5:	64 48 8b 04 25 28 00 	mov    %fs:0x28,%rax
+    a565:	64 48 2b 14 25 28 00 	sub    %fs:0x28,%rdx
+    acbd:	64 48 8b 2c 25 28 00 	mov    %fs:0x28,%rbp
+    ad21:	64 48 2b 14 25 28 00 	sub    %fs:0x28,%rdx
+canary calls 45
+    6d40:	e8 bb f5 ff ff       	call   6300 <__stack_chk_fail@plt>
+    75a3:	e8 58 ed ff ff       	call   6300 <__stack_chk_fail@plt>
+    7825:	e8 d6 ea ff ff       	call   6300 <__stack_chk_fail@plt>
+    7d87:	e8 74 e5 ff ff       	call   6300 <__stack_chk_fail@plt>
+    a570:	e8 8b bd ff ff       	call   6300 <__stack_chk_fail@plt>
+    ad84:	e8 77 b5 ff ff       	call   6300 <__stack_chk_fail@plt>
+    b73d:	e8 be ab ff ff       	call   6300 <__stack_chk_fail@plt>
+    bc03:	e8 f8 a6 ff ff       	call   6300 <__stack_chk_fail@plt>
+    be5f:	e8 9c a4 ff ff       	call   6300 <__stack_chk_fail@plt>
+    c077:	e8 84 a2 ff ff       	call   6300 <__stack_chk_fail@plt>
+    c104:	e8 f7 a1 ff ff       	call   6300 <__stack_chk_fail@plt>
+    c67f:	e8 7c 9c ff ff       	call   6300 <__stack_chk_fail@plt>

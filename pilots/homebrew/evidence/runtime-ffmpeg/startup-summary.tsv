@@ -1,0 +1,9 @@
+scenario	reference	comparison	pairs	failed_trials	reference_p50_ms	reference_p95_ms	comparison_p50_ms	comparison_p95_ms	paired_p50_delta_ms	bootstrap_low_ms	bootstrap_high_ms
+control_true	stock	now	60	0	0.47527	0.76002	0.47842	1.14464	-0.00932	-0.02458	0.01323
+control_true	stock	published	60	0	0.47527	0.76002	0.48972	0.69758	-0.00125	-0.03037	0.02230
+ffmpeg_ready	stock	now	60	0	12.55126	16.01189	12.69141	15.87440	0.09524	-0.14556	0.65552
+ffmpeg_ready	stock	published	60	0	12.55126	16.01189	12.41387	15.82930	-0.07308	-0.27089	0.15037
+ffmpeg_first_frame	stock	now	60	0	15.15516	20.93859	15.69197	19.36784	0.03998	-0.43687	0.60432
+ffmpeg_first_frame	stock	published	60	0	15.15516	20.93859	14.89815	18.61580	-0.36414	-0.80952	-0.16656
+ffmpegthumbnailer	stock	now	60	0	14.99339	18.62860	15.49959	19.87525	0.18427	-0.20126	0.64813
+ffmpegthumbnailer	stock	published	60	0	14.99339	18.62860	14.52211	18.67653	-0.35184	-0.66375	0.13341

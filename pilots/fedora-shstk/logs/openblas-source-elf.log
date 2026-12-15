@@ -1,0 +1,424 @@
+
+Dynamic section at offset 0x15aace0 contains 28 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+ 0x000000000000000e (SONAME)             Library soname: [libscipy_openblas64_.so]
+ 0x000000000000000c (INIT)               0x82000
+ 0x000000000000000d (FINI)               0x13bc3f0
+ 0x0000000000000019 (INIT_ARRAY)         0x15a4aa0
+ 0x000000000000001b (INIT_ARRAYSZ)       16 (bytes)
+ 0x000000000000001a (FINI_ARRAY)         0x15a4ab0
+ 0x000000000000001c (FINI_ARRAYSZ)       16 (bytes)
+ 0x000000006ffffef5 (GNU_HASH)           0x298
+ 0x0000000000000005 (STRTAB)             0x296c0
+ 0x0000000000000006 (SYMTAB)             0xa460
+ 0x000000000000000a (STRSZ)              118065 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x15abfe8
+ 0x0000000000000002 (PLTRELSZ)           52032 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0x75370
+ 0x0000000000000007 (RELA)               0x48e80
+ 0x0000000000000008 (RELASZ)             181488 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000006ffffffe (VERNEED)            0x48d80
+ 0x000000006fffffff (VERNEEDNUM)         4
+ 0x000000006ffffff0 (VERSYM)             0x463f2
+ 0x000000006ffffff9 (RELACOUNT)          7555
+ 0x0000000000000000 (NULL)               0x0
+
+Displaying notes found in: .note.gnu.build-id
+  Owner                Data size 	Description
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)
+    Build ID: 35bfe3faf208da944fbb5880c8172cbf70208488
+
+Displaying notes found in: .gnu.build.attributes
+  Owner                Data size 	Description
+  GA$<version>3a1      0x00000010	OPEN
+    Applies to region from 0x8a86b to 0x8a86b (.annobin_pthread_atfork.c.hot)
+  GA$<version>3a1      0x00000010	OPEN
+    Applies to region from 0x82000 to 0x82016
+  GA$<version>3a1      0x00000010	OPEN
+    Applies to region from 0x13bc3f0 to 0x13bc3f8 (.annobin_pthread_atfork.c_end)
+  GA$<version>3a1      0x00000010	OPEN
+    Applies to region from 0x8a870 to 0x8a929
+  GA$<version>3p1113   0x00000010	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0 (.annobin_pthread_atfork.c)
+  GA$<tool>runnin[...] 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA$<tool>annobi[...] 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA$<tool>plugin[...] 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA*GOW:0x000000002052a 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA*<stack prot>[...] 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA+stack_clash:true  0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA*cf_protection:0x008 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA*FORTIFY:0x000000002 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA+GLIBCXX_ASSERTION: 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA*<PIC>PIC          0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA!<short enum>false 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA+omit_frame_pointe: 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA*<ABI>0x000000000012 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA!stack_realign:[...] 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA*FORTIFY:0x000000002 0x00000010	func
+    Applies to region from 0x13bc3e0 to 0x13bc3f0 (__pthread_atfork)
+  GA+GLIBCXX_ASSERTION: 0x00000010	func
+    Applies to region from 0x13bc3e0 to 0x13bc3f0 (__pthread_atfork)
+  GA$<version>3p1113   0x00000010	OPEN
+    Applies to region from 0x8a86b to 0x8a86b (.annobin_pthread_atfork.c.hot)
+  GA$<tool>runnin[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA$<tool>annobi[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA$<tool>plugin[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*GOW:0x000000002052a 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*<stack prot>[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA+stack_clash:true  0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*cf_protection:0x008 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*FORTIFY:0x000000002 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA+GLIBCXX_ASSERTION: 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*<PIC>PIC          0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA!<short enum>false 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA+omit_frame_pointe: 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*<ABI>0x000000000012 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA!stack_realign:[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA$<version>3p1113   0x00000010	OPEN
+    Applies to region from 0x8a800 to 0x8a800 (.annobin_pthread_atfork.c.unlikely)
+  GA$<tool>runnin[...] 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA$<tool>annobi[...] 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA$<tool>plugin[...] 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA*GOW:0x000000002052a 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA*<stack prot>[...] 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA+stack_clash:true  0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA*cf_protection:0x008 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA*FORTIFY:0x000000002 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA+GLIBCXX_ASSERTION: 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA*<PIC>PIC          0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA!<short enum>false 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA+omit_frame_pointe: 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA*<ABI>0x000000000012 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA!stack_realign:[...] 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA$<version>3p1113   0x00000010	OPEN
+    Applies to region from 0x8a86b to 0x8a86b (.annobin_pthread_atfork.c.hot)
+  GA$<tool>runnin[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA$<tool>annobi[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA$<tool>plugin[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*GOW:0x000000002052a 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*<stack prot>[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA+stack_clash:true  0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*cf_protection:0x008 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*FORTIFY:0x000000002 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA+GLIBCXX_ASSERTION: 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*<PIC>PIC          0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA!<short enum>false 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA+omit_frame_pointe: 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*<ABI>0x000000000012 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA!stack_realign:[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA$<version>3p1113   0x00000010	OPEN
+    Applies to region from 0x8a820 to 0x8a820 (.annobin_pthread_atfork.c.exit)
+  GA$<tool>runnin[...] 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA$<tool>annobi[...] 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA$<tool>plugin[...] 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA*GOW:0x000000002052a 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA*<stack prot>[...] 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA+stack_clash:true  0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA*cf_protection:0x008 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA*FORTIFY:0x000000002 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA+GLIBCXX_ASSERTION: 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA*<PIC>PIC          0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA!<short enum>false 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA+omit_frame_pointe: 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA*<ABI>0x000000000012 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA!stack_realign:[...] 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA$<version>3a1      0x00000010	OPEN
+    Applies to region from 0x13bc3f0 to 0x13bc3f0 (.annobin_pthread_atfork.c_end)
+  GA$<version>3a1      0x00000010	OPEN
+    Applies to region from 0x13bc3f0 to 0x13bc3f0 (.annobin_pthread_atfork.c_end)
+  GA$<version>3a1      0x00000010	OPEN
+    Applies to region from 0x82016 to 0x8201b
+  GA$<version>3a1      0x00000010	OPEN
+    Applies to region from 0x13bc3f8 to 0x13bc3fd
+00000000000abc50 g    DF .text	000000000000069f  Base        scipy_cblas_dgemm64_
+0000000000418980 g    DF .text	0000000000000100  Base        scipy_openblas_get_config64_
+00000000000b1670 g    DF .text	000000000000026f  Base        scipy_dgesv_64_
+
+Dynamic section at offset 0x15aace0 contains 28 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+ 0x000000000000000e (SONAME)             Library soname: [libscipy_openblas64_-4b78795a.so]
+ 0x000000000000000c (INIT)               0x82000
+ 0x000000000000000d (FINI)               0x13bc3f0
+ 0x0000000000000019 (INIT_ARRAY)         0x15a4aa0
+ 0x000000000000001b (INIT_ARRAYSZ)       16 (bytes)
+ 0x000000000000001a (FINI_ARRAY)         0x15a4ab0
+ 0x000000000000001c (FINI_ARRAYSZ)       16 (bytes)
+ 0x000000006ffffef5 (GNU_HASH)           0x15c87a8
+ 0x0000000000000005 (STRTAB)             0x15d2970
+ 0x0000000000000006 (SYMTAB)             0xa460
+ 0x000000000000000a (STRSZ)              118098 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x15abfe8
+ 0x0000000000000002 (PLTRELSZ)           52032 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0x75370
+ 0x0000000000000007 (RELA)               0x48e80
+ 0x0000000000000008 (RELASZ)             181488 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000006ffffffe (VERNEED)            0x48d80
+ 0x000000006fffffff (VERNEEDNUM)         4
+ 0x000000006ffffff0 (VERSYM)             0x463f2
+ 0x000000006ffffff9 (RELACOUNT)          7555
+ 0x0000000000000000 (NULL)               0x0
+
+Displaying notes found in: .gnu.build.attributes
+  Owner                Data size 	Description
+  GA$<version>3a1      0x00000010	OPEN
+    Applies to region from 0x8a86b to 0x8a86b (.annobin_pthread_atfork.c.hot)
+  GA$<version>3a1      0x00000010	OPEN
+    Applies to region from 0x82000 to 0x82016
+  GA$<version>3a1      0x00000010	OPEN
+    Applies to region from 0x13bc3f0 to 0x13bc3f8 (.annobin_pthread_atfork.c_end)
+  GA$<version>3a1      0x00000010	OPEN
+    Applies to region from 0x8a870 to 0x8a929
+  GA$<version>3p1113   0x00000010	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0 (.annobin_pthread_atfork.c)
+  GA$<tool>runnin[...] 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA$<tool>annobi[...] 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA$<tool>plugin[...] 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA*GOW:0x000000002052a 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA*<stack prot>[...] 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA+stack_clash:true  0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA*cf_protection:0x008 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA*FORTIFY:0x000000002 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA+GLIBCXX_ASSERTION: 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA*<PIC>PIC          0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA!<short enum>false 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA+omit_frame_pointe: 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA*<ABI>0x000000000012 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA!stack_realign:[...] 0x00000000	OPEN
+    Applies to region from 0x13bc3e0 to 0x13bc3f0
+  GA*FORTIFY:0x000000002 0x00000010	func
+    Applies to region from 0x13bc3e0 to 0x13bc3f0 (__pthread_atfork)
+  GA+GLIBCXX_ASSERTION: 0x00000010	func
+    Applies to region from 0x13bc3e0 to 0x13bc3f0 (__pthread_atfork)
+  GA$<version>3p1113   0x00000010	OPEN
+    Applies to region from 0x8a86b to 0x8a86b (.annobin_pthread_atfork.c.hot)
+  GA$<tool>runnin[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA$<tool>annobi[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA$<tool>plugin[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*GOW:0x000000002052a 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*<stack prot>[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA+stack_clash:true  0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*cf_protection:0x008 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*FORTIFY:0x000000002 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA+GLIBCXX_ASSERTION: 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*<PIC>PIC          0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA!<short enum>false 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA+omit_frame_pointe: 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*<ABI>0x000000000012 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA!stack_realign:[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA$<version>3p1113   0x00000010	OPEN
+    Applies to region from 0x8a800 to 0x8a800 (.annobin_pthread_atfork.c.unlikely)
+  GA$<tool>runnin[...] 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA$<tool>annobi[...] 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA$<tool>plugin[...] 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA*GOW:0x000000002052a 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA*<stack prot>[...] 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA+stack_clash:true  0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA*cf_protection:0x008 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA*FORTIFY:0x000000002 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA+GLIBCXX_ASSERTION: 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA*<PIC>PIC          0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA!<short enum>false 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA+omit_frame_pointe: 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA*<ABI>0x000000000012 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA!stack_realign:[...] 0x00000000	OPEN
+    Applies to region from 0x8a800
+  GA$<version>3p1113   0x00000010	OPEN
+    Applies to region from 0x8a86b to 0x8a86b (.annobin_pthread_atfork.c.hot)
+  GA$<tool>runnin[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA$<tool>annobi[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA$<tool>plugin[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*GOW:0x000000002052a 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*<stack prot>[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA+stack_clash:true  0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*cf_protection:0x008 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*FORTIFY:0x000000002 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA+GLIBCXX_ASSERTION: 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*<PIC>PIC          0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA!<short enum>false 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA+omit_frame_pointe: 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA*<ABI>0x000000000012 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA!stack_realign:[...] 0x00000000	OPEN
+    Applies to region from 0x8a86b
+  GA$<version>3p1113   0x00000010	OPEN
+    Applies to region from 0x8a820 to 0x8a820 (.annobin_pthread_atfork.c.exit)
+  GA$<tool>runnin[...] 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA$<tool>annobi[...] 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA$<tool>plugin[...] 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA*GOW:0x000000002052a 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA*<stack prot>[...] 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA+stack_clash:true  0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA*cf_protection:0x008 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA*FORTIFY:0x000000002 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA+GLIBCXX_ASSERTION: 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA*<PIC>PIC          0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA!<short enum>false 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA+omit_frame_pointe: 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA*<ABI>0x000000000012 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA!stack_realign:[...] 0x00000000	OPEN
+    Applies to region from 0x8a820
+  GA$<version>3a1      0x00000010	OPEN
+    Applies to region from 0x13bc3f0 to 0x13bc3f0 (.annobin_pthread_atfork.c_end)
+  GA$<version>3a1      0x00000010	OPEN
+    Applies to region from 0x13bc3f0 to 0x13bc3f0 (.annobin_pthread_atfork.c_end)
+  GA$<version>3a1      0x00000010	OPEN
+    Applies to region from 0x82016 to 0x8201b
+  GA$<version>3a1      0x00000010	OPEN
+    Applies to region from 0x13bc3f8 to 0x13bc3fd
+
+Displaying notes found in: .note.gnu.build-id
+  Owner                Data size 	Description
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)
+    Build ID: 35bfe3faf208da944fbb5880c8172cbf70208488
+00000000000abc50 g    DF .text	000000000000069f  Base        scipy_cblas_dgemm64_
+0000000000418980 g    DF .text	0000000000000100  Base        scipy_openblas_get_config64_
+00000000000b1670 g    DF .text	000000000000026f  Base        scipy_dgesv_64_

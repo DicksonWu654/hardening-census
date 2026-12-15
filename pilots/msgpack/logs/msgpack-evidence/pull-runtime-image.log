@@ -1,0 +1,82 @@
++zsh:5> df /
+Filesystem                        1K-blocks      Used Available Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv 957682616 804770548 112886492  88% /
++zsh:6> df -k '--output=avail' /
++zsh:6> awk 'NR == 2 {print $1}'
++zsh:6> test 112886220 -gt 94371840
++zsh:7> docker pull --platform linux/amd64 quay.io/pypa/manylinux2014_x86_64@sha256:296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851
+quay.io/pypa/manylinux2014_x86_64@sha256:296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851: Pulling from pypa/manylinux2014_x86_64
+0b496dd955db: Pulling fs layer
+1d33cd311cbc: Pulling fs layer
+71fea434c944: Pulling fs layer
+5a4bce96b931: Pulling fs layer
+fa8d94973476: Pulling fs layer
+661f50a79ec7: Pulling fs layer
+6a87ff0cd643: Pulling fs layer
+042041c92f06: Pulling fs layer
+b898f4e97930: Pulling fs layer
+05c89ae7019d: Pulling fs layer
+5e510ca8d04c: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+23cd09ac27d8: Pulling fs layer
+14ff8a1bae17: Pulling fs layer
+4e6d73731aa9: Pulling fs layer
+14f24066096d: Pulling fs layer
+aa87e14ed43c: Pulling fs layer
+e45f1f58f811: Pulling fs layer
+201529546e37: Pulling fs layer
+8945bc53e6f3: Pulling fs layer
+976bf6932cfa: Pulling fs layer
+4d5f99e63dd3: Pulling fs layer
+a6371af18e0f: Pulling fs layer
+4f4fb700ef54: Already exists
+5a4bce96b931: Download complete
+0b496dd955db: Download complete
+661f50a79ec7: Download complete
+6a87ff0cd643: Download complete
+71fea434c944: Download complete
+1d33cd311cbc: Download complete
+b898f4e97930: Download complete
+042041c92f06: Download complete
+05c89ae7019d: Download complete
+23cd09ac27d8: Download complete
+e45f1f58f811: Download complete
+14ff8a1bae17: Download complete
+4e6d73731aa9: Download complete
+14f24066096d: Download complete
+aa87e14ed43c: Download complete
+5e510ca8d04c: Download complete
+8945bc53e6f3: Download complete
+fa8d94973476: Download complete
+201529546e37: Download complete
+976bf6932cfa: Download complete
+a6371af18e0f: Download complete
+4d5f99e63dd3: Download complete
+a6371af18e0f: Pull complete
+b898f4e97930: Pull complete
+5e510ca8d04c: Pull complete
+4f4fb700ef54: Pull complete
+6a87ff0cd643: Pull complete
+aa87e14ed43c: Pull complete
+e45f1f58f811: Pull complete
+23cd09ac27d8: Pull complete
+4e6d73731aa9: Pull complete
+1d33cd311cbc: Pull complete
+14ff8a1bae17: Pull complete
+71fea434c944: Pull complete
+976bf6932cfa: Pull complete
+042041c92f06: Pull complete
+201529546e37: Pull complete
+4d5f99e63dd3: Pull complete
+14f24066096d: Pull complete
+8945bc53e6f3: Pull complete
+05c89ae7019d: Pull complete
+5a4bce96b931: Pull complete
+661f50a79ec7: Pull complete
+fa8d94973476: Pull complete
+0b496dd955db: Pull complete
+Digest: sha256:296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851
+Status: Downloaded newer image for quay.io/pypa/manylinux2014_x86_64@sha256:296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851
+quay.io/pypa/manylinux2014_x86_64@sha256:296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851
++zsh:8> docker image inspect --format '{{.Id}} {{json .RepoDigests}} {{.Architecture}}' quay.io/pypa/manylinux2014_x86_64@sha256:296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851
+sha256:296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851 ["quay.io/pypa/manylinux2014_x86_64@sha256:296069bc05d85275248f168f6e3b34ba8aa06181b67e40cd7447c64d56d3a851"] amd64

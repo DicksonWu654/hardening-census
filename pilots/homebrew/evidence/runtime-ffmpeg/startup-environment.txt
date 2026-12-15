@@ -1,0 +1,6 @@
+affinity [19]
+seeds 1162026 71021; 60 rounds, three shuffled variants, three warms per cell
+commands {'control_true': (['/usr/bin/true'], None), 'ffmpeg_ready': (['/opt/homebrew/opt/ffmpeg/bin/ffmpeg', '-version'], None), 'ffmpeg_first_frame': (['/opt/homebrew/opt/ffmpeg/bin/ffmpeg', '-v', 'error', '-nostdin', '-threads', '1', '-i', '/tmp/pilot-video.mp4', '-frames:v', '1', '-threads', '1', '-f', 'null', '-'], None), 'ffmpegthumbnailer': (['/opt/homebrew/opt/ffmpegthumbnailer/bin/ffmpegthumbnailer', '-i', '/tmp/pilot-video.mp4', '-o', '/tmp/probe-thumb.jpg'], None)}
+stock /opt/homebrew/Cellar/ffmpeg/.pilot/stock
+now /opt/homebrew/Cellar/ffmpeg/.pilot/now
+published /opt/homebrew/Cellar/ffmpeg/.pilot/published

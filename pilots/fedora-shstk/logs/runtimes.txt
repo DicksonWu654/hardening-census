@@ -1,0 +1,182 @@
+sha256:711c4d6f50c62fe2c01d0566efb5ee1ac9418794bc1f9202dadce566423c7a59 ["pilot-fedora-shstk@sha256:711c4d6f50c62fe2c01d0566efb5ee1ac9418794bc1f9202dadce566423c7a59"]
++ uname -r
+6.8.0-151-generic
++ grep '^Seccomp' /proc/self/status
+Seccomp:	2
+Seccomp_filters:	1
++ rpm -q glibc glibc-common glibc-minimal-langpack python3.14 python3.14-libs binutils
+glibc-2.44-2.fc45.x86_64
+glibc-common-2.44-2.fc45.x86_64
+glibc-minimal-langpack-2.44-2.fc45.x86_64
+python3.14-3.14.10-2.fc45.x86_64
+python3.14-libs-3.14.10-2.fc45.x86_64
+binutils-2.47-1.fc45.x86_64
++ python3.14 -VV
+Python 3.14.10 (main, Nov  9 2026, 00:00:00) [GCC 16.2.1 20261029 (Red Hat 16.2.1-3)]
++ ldconfig -p
++ grep libpython3.14
+	libpython3.14.so.1.0 (libc6,x86-64) => /lib64/libpython3.14.so.1.0
++ readelf -Wd /usr/bin/python3.14
+
+Dynamic section at offset 0x1d80 contains 30 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libpython3.14.so.1.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000c (INIT)               0x1000
+ 0x000000000000000d (FINI)               0x116c
+ 0x0000000000000019 (INIT_ARRAY)         0x2d68
+ 0x000000000000001b (INIT_ARRAYSZ)       8 (bytes)
+ 0x000000000000001a (FINI_ARRAY)         0x2d70
+ 0x000000000000001c (FINI_ARRAYSZ)       8 (bytes)
+ 0x000000006ffffef5 (GNU_HASH)           0x358
+ 0x0000000000000005 (STRTAB)             0x4e8
+ 0x0000000000000006 (SYMTAB)             0x398
+ 0x000000000000000a (STRSZ)              240 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000015 (DEBUG)              0x0
+ 0x0000000000000003 (PLTGOT)             0x2fb0
+ 0x0000000000000002 (PLTRELSZ)           48 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0x6b0
+ 0x0000000000000007 (RELA)               0x638
+ 0x0000000000000008 (RELASZ)             120 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000000000001e (FLAGS)              BIND_NOW
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE
+ 0x000000006ffffffe (VERNEED)            0x5f8
+ 0x000000006fffffff (VERNEEDNUM)         1
+ 0x000000006ffffff0 (VERSYM)             0x5d8
+ 0x0000000000000024 (RELR)               0x6e0
+ 0x0000000000000023 (RELRSZ)             16 (bytes)
+ 0x0000000000000025 (RELRENT)            8 (bytes)
+ 0x0000000000000000 (NULL)               0x0
++ for f in /usr/bin/python3.14 /usr/lib64/libpython3.14.so.1.0 /usr/lib64/libc.so.6 /usr/lib64/libm.so.6 /usr/lib64/ld-linux-x86-64.so.2
++ sha256sum /usr/bin/python3.14
++ readelf -Wn /usr/bin/python3.14
++ grep -E 'Properties:|x86 feature:|Build ID:'
+5c9c797d03d53f6b794e45149567655d24ae00f4969aa8ee45c478d0a07256a5  /usr/bin/python3.14
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 0e4086a271eb92d0866d376c7a0ec62d4187e6f1
+  GNU                  0x00000040	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK, x86 ISA needed: x86-64-baseline, x86 feature used: x86, x86 ISA used: x86-64-baseline
++ for f in /usr/bin/python3.14 /usr/lib64/libpython3.14.so.1.0 /usr/lib64/libc.so.6 /usr/lib64/libm.so.6 /usr/lib64/ld-linux-x86-64.so.2
++ sha256sum /usr/lib64/libpython3.14.so.1.0
+6c877941f22a1feab6b2093f059f7fd2d6c72c8f3ecc2d21f668a6d5858aad8e  /usr/lib64/libpython3.14.so.1.0
++ readelf -Wn /usr/lib64/libpython3.14.so.1.0
++ grep -E 'Properties:|x86 feature:|Build ID:'
++ for f in /usr/bin/python3.14 /usr/lib64/libpython3.14.so.1.0 /usr/lib64/libc.so.6 /usr/lib64/libm.so.6 /usr/lib64/ld-linux-x86-64.so.2
++ sha256sum /usr/lib64/libc.so.6
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 96bd26ae9c24b0418184a957a83a7f8511f1e25e
+  GNU                  0x00000030	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK, x86 feature used: x86, XMM, x86 ISA used: x86-64-baseline
++ readelf -Wn /usr/lib64/libc.so.6
+1a5ca50598f2e49888a4ec486a7675888a02072753487ad310734021b6b4f512  /usr/lib64/libc.so.6
++ grep -E 'Properties:|x86 feature:|Build ID:'
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 02120880204b69a3b1f1e23a2eb47b2b12bc2636
+  GNU                  0x00000040	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK, x86 ISA needed: x86-64-baseline, x86 feature used: x86, x87, XMM, YMM, ZMM, MASK, x86 ISA used: x86-64-baseline, x86-64-v2, x86-64-v3, x86-64-v4
++ for f in /usr/bin/python3.14 /usr/lib64/libpython3.14.so.1.0 /usr/lib64/libc.so.6 /usr/lib64/libm.so.6 /usr/lib64/ld-linux-x86-64.so.2
++ sha256sum /usr/lib64/libm.so.6
+3244b7de99364c5cb8f743519edc41b1f7d125cf440f5aca27e2dcc32e888c3e  /usr/lib64/libm.so.6
++ readelf -Wn /usr/lib64/libm.so.6
++ grep -E 'Properties:|x86 feature:|Build ID:'
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 9bbecbfb18cdaad8e75e08e98c0a1b52b5412d05
+  GNU                  0x00000040	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK, x86 ISA needed: x86-64-baseline, x86 feature used: x86, x87, XMM, YMM, x86 ISA used: x86-64-baseline, x86-64-v2, x86-64-v3
++ for f in /usr/bin/python3.14 /usr/lib64/libpython3.14.so.1.0 /usr/lib64/libc.so.6 /usr/lib64/libm.so.6 /usr/lib64/ld-linux-x86-64.so.2
++ sha256sum /usr/lib64/ld-linux-x86-64.so.2
+b7e1a25492d68a62ced6ce8de70af79b02090e5e05431f706a18547514f845a7  /usr/lib64/ld-linux-x86-64.so.2
++ readelf -Wn /usr/lib64/ld-linux-x86-64.so.2
++ grep -E 'Properties:|x86 feature:|Build ID:'
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: a9e8b67e778838d039e459489e5f3c5d3b417fc5
+  GNU                  0x00000030	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK, x86 feature used: x86, XMM, YMM, ZMM, FXSR, XSAVE, XSAVEC, x86 ISA used: x86-64-baseline, x86-64-v3, x86-64-v4
++ rpm -q --changelog glibc
++ grep -i -m5 -E 'CET|SHSTK'
+- x86-64: Link tst-shstk-legacy-1{f,g} with -Wl,--no-as-needed (H.J. Lu)
+sha256:244a98150d0f4d86ba1dcb5b801805432008cc34793d9a9ee10752e2f5ac9def ["pilot-fedora-shstk@sha256:244a98150d0f4d86ba1dcb5b801805432008cc34793d9a9ee10752e2f5ac9def"]
++ uname -r
+6.8.0-151-generic
++ grep '^Seccomp' /proc/self/status
+Seccomp:	2
+Seccomp_filters:	1
++ rpm -q glibc glibc-common glibc-minimal-langpack python3.14 python3.14-libs binutils
+glibc-2.44.9000-99.fc45.x86_64
+glibc-common-2.44.9000-99.fc45.x86_64
+glibc-minimal-langpack-2.44.9000-99.fc45.x86_64
+python3.14-3.14.10-2.fc45.x86_64
+python3.14-libs-3.14.10-2.fc45.x86_64
+binutils-2.47-1.fc45.x86_64
++ python3.14 -VV
+Python 3.14.10 (main, Nov  9 2026, 00:00:00) [GCC 16.2.1 20261029 (Red Hat 16.2.1-3)]
++ ldconfig -p
++ grep libpython3.14
+	libpython3.14.so.1.0 (libc6,x86-64) => /lib64/libpython3.14.so.1.0
++ readelf -Wd /usr/bin/python3.14
+
+Dynamic section at offset 0x1d80 contains 30 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libpython3.14.so.1.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000c (INIT)               0x1000
+ 0x000000000000000d (FINI)               0x116c
+ 0x0000000000000019 (INIT_ARRAY)         0x2d68
+ 0x000000000000001b (INIT_ARRAYSZ)       8 (bytes)
+ 0x000000000000001a (FINI_ARRAY)         0x2d70
+ 0x000000000000001c (FINI_ARRAYSZ)       8 (bytes)
+ 0x000000006ffffef5 (GNU_HASH)           0x358
+ 0x0000000000000005 (STRTAB)             0x4e8
+ 0x0000000000000006 (SYMTAB)             0x398
+ 0x000000000000000a (STRSZ)              240 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000015 (DEBUG)              0x0
+ 0x0000000000000003 (PLTGOT)             0x2fb0
+ 0x0000000000000002 (PLTRELSZ)           48 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0x6b0
+ 0x0000000000000007 (RELA)               0x638
+ 0x0000000000000008 (RELASZ)             120 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000000000001e (FLAGS)              BIND_NOW
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE
+ 0x000000006ffffffe (VERNEED)            0x5f8
+ 0x000000006fffffff (VERNEEDNUM)         1
+ 0x000000006ffffff0 (VERSYM)             0x5d8
+ 0x0000000000000024 (RELR)               0x6e0
+ 0x0000000000000023 (RELRSZ)             16 (bytes)
+ 0x0000000000000025 (RELRENT)            8 (bytes)
+ 0x0000000000000000 (NULL)               0x0
++ for f in /usr/bin/python3.14 /usr/lib64/libpython3.14.so.1.0 /usr/lib64/libc.so.6 /usr/lib64/libm.so.6 /usr/lib64/ld-linux-x86-64.so.2
++ sha256sum /usr/bin/python3.14
+5c9c797d03d53f6b794e45149567655d24ae00f4969aa8ee45c478d0a07256a5  /usr/bin/python3.14
++ readelf -Wn /usr/bin/python3.14
++ grep -E 'Properties:|x86 feature:|Build ID:'
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 0e4086a271eb92d0866d376c7a0ec62d4187e6f1
+  GNU                  0x00000040	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK, x86 ISA needed: x86-64-baseline, x86 feature used: x86, x86 ISA used: x86-64-baseline
++ for f in /usr/bin/python3.14 /usr/lib64/libpython3.14.so.1.0 /usr/lib64/libc.so.6 /usr/lib64/libm.so.6 /usr/lib64/ld-linux-x86-64.so.2
++ sha256sum /usr/lib64/libpython3.14.so.1.0
+6c877941f22a1feab6b2093f059f7fd2d6c72c8f3ecc2d21f668a6d5858aad8e  /usr/lib64/libpython3.14.so.1.0
++ readelf -Wn /usr/lib64/libpython3.14.so.1.0
++ grep -E 'Properties:|x86 feature:|Build ID:'
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 96bd26ae9c24b0418184a957a83a7f8511f1e25e
+  GNU                  0x00000030	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK, x86 feature used: x86, XMM, x86 ISA used: x86-64-baseline
++ for f in /usr/bin/python3.14 /usr/lib64/libpython3.14.so.1.0 /usr/lib64/libc.so.6 /usr/lib64/libm.so.6 /usr/lib64/ld-linux-x86-64.so.2
++ sha256sum /usr/lib64/libc.so.6
+6baad9943badd057c9910db0fc51e1c24899fc5bc43e0a8db303fb8925744587  /usr/lib64/libc.so.6
++ readelf -Wn /usr/lib64/libc.so.6
++ grep -E 'Properties:|x86 feature:|Build ID:'
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 755df5bbf8b244e7a8ec0e508ab0d15eceb55e0b
+  GNU                  0x00000040	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK, x86 ISA needed: x86-64-baseline, x86 feature used: x86, x87, XMM, YMM, ZMM, MASK, x86 ISA used: x86-64-baseline, x86-64-v2, x86-64-v3, x86-64-v4
++ for f in /usr/bin/python3.14 /usr/lib64/libpython3.14.so.1.0 /usr/lib64/libc.so.6 /usr/lib64/libm.so.6 /usr/lib64/ld-linux-x86-64.so.2
++ sha256sum /usr/lib64/libm.so.6
+7df404ed027d375012cd595a186b908414ff765377889bc4d4e58e27b9f92665  /usr/lib64/libm.so.6
++ readelf -Wn /usr/lib64/libm.so.6
++ grep -E 'Properties:|x86 feature:|Build ID:'
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 2953b621d667d90c50ac240d1c98127d4662f825
+  GNU                  0x00000040	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK, x86 ISA needed: x86-64-baseline, x86 feature used: x86, x87, XMM, YMM, x86 ISA used: x86-64-baseline, x86-64-v2, x86-64-v3
++ for f in /usr/bin/python3.14 /usr/lib64/libpython3.14.so.1.0 /usr/lib64/libc.so.6 /usr/lib64/libm.so.6 /usr/lib64/ld-linux-x86-64.so.2
++ sha256sum /usr/lib64/ld-linux-x86-64.so.2
+919ef88445caeaef60c549ecd7a9bb3a5faac15af39956a3da64054dc4d757cb  /usr/lib64/ld-linux-x86-64.so.2
++ readelf -Wn /usr/lib64/ld-linux-x86-64.so.2
++ grep -E 'Properties:|x86 feature:|Build ID:'
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 5929f7249915a47194825511518516d412326fe0
+  GNU                  0x00000030	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK, x86 feature used: x86, XMM, YMM, ZMM, FXSR, XSAVE, XSAVEC, x86 ISA used: x86-64-baseline, x86-64-v3, x86-64-v4
++ rpm -q --changelog glibc
++ grep -i -m5 -E 'CET|SHSTK'
+- x86_64: Activate CET in permissive mode (RHBZ#2458434)
+- x86-64: Link tst-shstk-legacy-1{f,g} with -Wl,--no-as-needed (H.J. Lu)
+- manual: Use string values for glibc.cpu.x86_shstk in tunables example (Arjun Shankar)

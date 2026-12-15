@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:36f3a500a3ac058f3b4d2c684621d60fb33018d2abc5f6189c795a8c615ece00",
+      "size": 21343,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 27"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.55.0.arm64_golden_gate",
+        "sh.brew.bottle.digest": "bab3c73ad657dc64c76051ea27eb19f6c6aa9e6b763832ff9322aa8e64a777d5",
+        "sh.brew.bottle.size": "1854442",
+        "sh.brew.bottle.installed_size": "4226551",
+        "sh.brew.license": "blessing",
+        "sh.brew.tab": "{\"homebrew_version\":\"7.0.20-4-g43c4352\",\"changed_files\":[\"lib/pkgconfig/sqlite3.pc\"],\"linkage_files\":[\"bin/sqlite3\",\"lib/libsqlite3.3.55.0.dylib\"],\"binary_relocation_files\":[],\"source_modified_time\":1796654800,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"readline\",\"version\":\"8.3.6\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.3.6\",\"declared_directly\":true,\"compatibility_version\":1}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 27\",\"cpu_family\":\"dunno\",\"xcode\":\"27.2\",\"clt\":\"27.2.0.0.1792721180\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.sbom.supplement": "{\"documentDescribes\":[\"SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6\",\"SPDXRef-Compiler\",\"SPDXRef-Bottle-sqlite\"],\"packages\":[{\"SPDXID\":\"SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6\",\"name\":\"readline\",\"versionInfo\":\"8.3.6\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"licenseConcluded\":\"GPL-3.0-or-later\",\"downloadLocation\":\"https://ghcr.io/v2/homebrew/core/readline/blobs/sha256:74b458562c5a589a612ebba8f8fc12f3ecbe083223eb4a368c723d88b26a454d\",\"copyrightText\":\"NOASSERTION\",\"checksums\":[{\"algorithm\":\"SHA256\",\"checksumValue\":\"74b458562c5a589a612ebba8f8fc12f3ecbe083223eb4a368c723d88b26a454d\"}],\"externalRefs\":[{\"referenceCategory\":\"PACKAGE-MANAGER\",\"referenceLocator\":\"pkg:brew/readline@8.3.6\",\"referenceType\":\"purl\"}]},{\"SPDXID\":\"SPDXRef-Compiler\",\"name\":\"clang\",\"versionInfo\":\"27.2\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"licenseConcluded\":\"NOASSERTION\",\"copyrightText\":\"NOASSERTION\",\"downloadLocation\":\"NOASSERTION\",\"checksums\":[],\"externalRefs\":[]},{\"SPDXID\":\"SPDXRef-Bottle-sqlite\",\"name\":\"sqlite\",\"versionInfo\":\"3.55.0\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"builtDate\":\"2026-12-08T06:16:54Z\",\"licenseConcluded\":\"blessing\",\"downloadLocation\":\"https://ghcr.io/v2/homebrew/core/sqlite/blobs/sha256:bab3c73ad657dc64c76051ea27eb19f6c6aa9e6b763832ff9322aa8e64a777d5\",\"copyrightText\":\"NOASSERTION\",\"externalRefs\":[{\"referenceCategory\":\"PACKAGE-MANAGER\",\"referenceLocator\":\"pkg:brew/sqlite@3.55.0\",\"referenceType\":\"purl\"}],\"checksums\":[{\"algorithm\":\"SHA256\",\"checksumValue\":\"bab3c73ad657dc64c76051ea27eb19f6c6aa9e6b763832ff9322aa8e64a777d5\"}]}],\"relationships\":[{\"spdxElementId\":\"SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6\",\"relationshipType\":\"RUNTIME_DEPENDENCY_OF\",\"relatedSpdxElement\":\"SPDXRef-Bottle-sqlite\"},{\"spdxElementId\":\"SPDXRef-Compiler\",\"relationshipType\":\"BUILD_TOOL_OF\",\"relatedSpdxElement\":\"SPDXRef-Archive-sqlite-src\"}]}",
+        "sh.brew.path_exec_files": "bin/sqlite3"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:aea63039733e9287d782a5a157fc399f531057fca1739e474cd5091232f17b2c",
+      "size": 23524,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 24.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.55.0.arm64_linux",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "95d4ea88593b56b465fdd79442357ddb3622bf1ee2833d349482329ec9988b84",
+        "sh.brew.bottle.glibc.version": "2.39",
+        "sh.brew.bottle.size": "2286522",
+        "sh.brew.bottle.installed_size": "5395794",
+        "sh.brew.license": "blessing",
+        "sh.brew.tab": "{\"homebrew_version\":\"7.0.20-4-g43c4352\",\"changed_files\":[\"lib/pkgconfig/sqlite3.pc\"],\"linkage_files\":[\"bin/sqlite3\",\"lib/libsqlite3.so.3.55.0\"],\"binary_relocation_files\":[],\"source_modified_time\":1796654800,\"compiler\":\"gcc-13\",\"runtime_dependencies\":[{\"full_name\":\"ncurses\",\"version\":\"6.6\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"6.6\",\"declared_directly\":false,\"compatibility_version\":1},{\"full_name\":\"readline\",\"version\":\"8.3.6\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.3.6\",\"declared_directly\":true,\"compatibility_version\":1},{\"full_name\":\"zlib-ng-compat\",\"version\":\"2.3.3\",\"revision\":1,\"bottle_rebuild\":1,\"pkg_version\":\"2.3.3_1\",\"declared_directly\":true,\"compatibility_version\":1}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 24.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.39\",\"oldest_cpu_family\":\"armv8\"}}",
+        "sh.brew.sbom.supplement": "{\"documentDescribes\":[\"SPDXRef-Package-SPDXRef-ncurses-6.2e.6\",\"SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6\",\"SPDXRef-Package-SPDXRef-zlib-ng-compat-2.2e.3.2e.3.5f.1\",\"SPDXRef-Compiler\",\"SPDXRef-Bottle-sqlite\"],\"packages\":[{\"SPDXID\":\"SPDXRef-Package-SPDXRef-ncurses-6.2e.6\",\"name\":\"ncurses\",\"versionInfo\":\"6.6\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"licenseConcluded\":\"X11-distribute-modifications-variant\",\"downloadLocation\":\"https://ghcr.io/v2/homebrew/core/ncurses/blobs/sha256:02abc7eacf7d1f27c992888494a19a397bd4911fc6a92c34db232714488aec12\",\"copyrightText\":\"NOASSERTION\",\"checksums\":[{\"algorithm\":\"SHA256\",\"checksumValue\":\"02abc7eacf7d1f27c992888494a19a397bd4911fc6a92c34db232714488aec12\"}],\"externalRefs\":[{\"referenceCategory\":\"PACKAGE-MANAGER\",\"referenceLocator\":\"pkg:brew/ncurses@6.6\",\"referenceType\":\"purl\"}]},{\"SPDXID\":\"SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6\",\"name\":\"readline\",\"versionInfo\":\"8.3.6\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"licenseConcluded\":\"GPL-3.0-or-later\",\"downloadLocation\":\"https://ghcr.io/v2/homebrew/core/readline/blobs/sha256:ba75518e6b5d5376aa56fe6754deaf9188cf5df9b24f5885dbf0baf8e27a5bbe\",\"copyrightText\":\"NOASSERTION\",\"checksums\":[{\"algorithm\":\"SHA256\",\"checksumValue\":\"ba75518e6b5d5376aa56fe6754deaf9188cf5df9b24f5885dbf0baf8e27a5bbe\"}],\"externalRefs\":[{\"referenceCategory\":\"PACKAGE-MANAGER\",\"referenceLocator\":\"pkg:brew/readline@8.3.6\",\"referenceType\":\"purl\"}]},{\"SPDXID\":\"SPDXRef-Package-SPDXRef-zlib-ng-compat-2.2e.3.2e.3.5f.1\",\"name\":\"zlib-ng-compat\",\"versionInfo\":\"2.3.3_1\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"licenseConcluded\":\"Zlib\",\"downloadLocation\":\"https://ghcr.io/v2/homebrew/core/zlib-ng-compat/blobs/sha256:e5fb75f8592d741139b0490622f5d2b232cfefeb79397b3158aba630258da6a4\",\"copyrightText\":\"NOASSERTION\",\"checksums\":[{\"algorithm\":\"SHA256\",\"checksumValue\":\"e5fb75f8592d741139b0490622f5d2b232cfefeb79397b3158aba630258da6a4\"}],\"externalRefs\":[{\"referenceCategory\":\"PACKAGE-MANAGER\",\"referenceLocator\":\"pkg:brew/zlib-ng-compat@2.3.3_1\",\"referenceType\":\"purl\"}]},{\"SPDXID\":\"SPDXRef-Compiler\",\"name\":\"gcc-13\",\"versionInfo\":\"NOASSERTION\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"licenseConcluded\":\"NOASSERTION\",\"copyrightText\":\"NOASSERTION\",\"downloadLocation\":\"NOASSERTION\",\"checksums\":[],\"externalRefs\":[]},{\"SPDXID\":\"SPDXRef-Bottle-sqlite\",\"name\":\"sqlite\",\"versionInfo\":\"3.55.0\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"builtDate\":\"2026-12-08T06:16:54Z\",\"licenseConcluded\":\"blessing\",\"downloadLocation\":\"https://ghcr.io/v2/homebrew/core/sqlite/blobs/sha256:95d4ea88593b56b465fdd79442357ddb3622bf1ee2833d349482329ec9988b84\",\"copyrightText\":\"NOASSERTION\",\"externalRefs\":[{\"referenceCategory\":\"PACKAGE-MANAGER\",\"referenceLocator\":\"pkg:brew/sqlite@3.55.0\",\"referenceType\":\"purl\"}],\"checksums\":[{\"algorithm\":\"SHA256\",\"checksumValue\":\"95d4ea88593b56b465fdd79442357ddb3622bf1ee2833d349482329ec9988b84\"}]}],\"relationships\":[{\"spdxElementId\":\"SPDXRef-Package-SPDXRef-ncurses-6.2e.6\",\"relationshipType\":\"RUNTIME_DEPENDENCY_OF\",\"relatedSpdxElement\":\"SPDXRef-Bottle-sqlite\"},{\"spdxElementId\":\"SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6\",\"relationshipType\":\"RUNTIME_DEPENDENCY_OF\",\"relatedSpdxElement\":\"SPDXRef-Bottle-sqlite\"},{\"spdxElementId\":\"SPDXRef-Package-SPDXRef-zlib-ng-compat-2.2e.3.2e.3.5f.1\",\"relationshipType\":\"RUNTIME_DEPENDENCY_OF\",\"relatedSpdxElement\":\"SPDXRef-Bottle-sqlite\"},{\"spdxElementId\":\"SPDXRef-Compiler\",\"relationshipType\":\"BUILD_TOOL_OF\",\"relatedSpdxElement\":\"SPDXRef-Archive-sqlite-src\"}]}",
+        "sh.brew.path_exec_files": "bin/sqlite3"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:5e3cda3ed3a9b29d005ae1f5563f752e431fa516e08456faeb3d6302e99c64fb",
+      "size": 21335,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15.8"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.55.0.arm64_sequoia",
+        "sh.brew.bottle.digest": "886d8e4d904b3620857849082953f230e2851320c973516fa1e3343738c18b81",
+        "sh.brew.bottle.size": "1861864",
+        "sh.brew.bottle.installed_size": "4233843",
+        "sh.brew.license": "blessing",
+        "sh.brew.tab": "{\"homebrew_version\":\"7.0.20-4-g43c4352\",\"changed_files\":[\"lib/pkgconfig/sqlite3.pc\"],\"linkage_files\":[\"bin/sqlite3\",\"lib/libsqlite3.3.55.0.dylib\"],\"binary_relocation_files\":[],\"source_modified_time\":1796654800,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"readline\",\"version\":\"8.3.6\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.3.6\",\"declared_directly\":true,\"compatibility_version\":1}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15.8\",\"cpu_family\":\"dunno\",\"xcode\":\"26.3\",\"clt\":\"26.3.0.0.1.1771626560\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.sbom.supplement": "{\"documentDescribes\":[\"SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6\",\"SPDXRef-Compiler\",\"SPDXRef-Bottle-sqlite\"],\"packages\":[{\"SPDXID\":\"SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6\",\"name\":\"readline\",\"versionInfo\":\"8.3.6\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"licenseConcluded\":\"GPL-3.0-or-later\",\"downloadLocation\":\"https://ghcr.io/v2/homebrew/core/readline/blobs/sha256:461763fa21c050a59e5bbceedf67dcacf24e4aa4604490d73f0c9fa0f40e7fe5\",\"copyrightText\":\"NOASSERTION\",\"checksums\":[{\"algorithm\":\"SHA256\",\"checksumValue\":\"461763fa21c050a59e5bbceedf67dcacf24e4aa4604490d73f0c9fa0f40e7fe5\"}],\"externalRefs\":[{\"referenceCategory\":\"PACKAGE-MANAGER\",\"referenceLocator\":\"pkg:brew/readline@8.3.6\",\"referenceType\":\"purl\"}]},{\"SPDXID\":\"SPDXRef-Compiler\",\"name\":\"clang\",\"versionInfo\":\"26.3\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"licenseConcluded\":\"NOASSERTION\",\"copyrightText\":\"NOASSERTION\",\"downloadLocation\":\"NOASSERTION\",\"checksums\":[],\"externalRefs\":[]},{\"SPDXID\":\"SPDXRef-Bottle-sqlite\",\"name\":\"sqlite\",\"versionInfo\":\"3.55.0\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"builtDate\":\"2026-12-08T06:16:54Z\",\"licenseConcluded\":\"blessing\",\"downloadLocation\":\"https://ghcr.io/v2/homebrew/core/sqlite/blobs/sha256:886d8e4d904b3620857849082953f230e2851320c973516fa1e3343738c18b81\",\"copyrightText\":\"NOASSERTION\",\"externalRefs\":[{\"referenceCategory\":\"PACKAGE-MANAGER\",\"referenceLocator\":\"pkg:brew/sqlite@3.55.0\",\"referenceType\":\"purl\"}],\"checksums\":[{\"algorithm\":\"SHA256\",\"checksumValue\":\"886d8e4d904b3620857849082953f230e2851320c973516fa1e3343738c18b81\"}]}],\"relationships\":[{\"spdxElementId\":\"SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6\",\"relationshipType\":\"RUNTIME_DEPENDENCY_OF\",\"relatedSpdxElement\":\"SPDXRef-Bottle-sqlite\"},{\"spdxElementId\":\"SPDXRef-Compiler\",\"relationshipType\":\"BUILD_TOOL_OF\",\"relatedSpdxElement\":\"SPDXRef-Archive-sqlite-src\"}]}",
+        "sh.brew.path_exec_files": "bin/sqlite3"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:ab1cefaa2ee7d0c72a3e882fdd055071453fe17e522186831c1a58d27faaa6b8",
+      "size": 21327,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 26.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.55.0.arm64_tahoe",
+        "sh.brew.bottle.digest": "3c13e427ca0bff27f0a19946019f2428a94a0ad7bf334962019903279c9d997b",
+        "sh.brew.bottle.size": "1854444",
+        "sh.brew.bottle.installed_size": "4226553",
+        "sh.brew.license": "blessing",
+        "sh.brew.tab": "{\"homebrew_version\":\"7.0.20-4-g43c4352\",\"changed_files\":[\"lib/pkgconfig/sqlite3.pc\"],\"linkage_files\":[\"bin/sqlite3\",\"lib/libsqlite3.3.55.0.dylib\"],\"binary_relocation_files\":[],\"source_modified_time\":1796654800,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"readline\",\"version\":\"8.3.6\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.3.6\",\"declared_directly\":true,\"compatibility_version\":1}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 26.7\",\"cpu_family\":\"dunno\",\"xcode\":\"27.2\",\"clt\":\"27.2.0.0.1792721180\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.sbom.supplement": "{\"documentDescribes\":[\"SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6\",\"SPDXRef-Compiler\",\"SPDXRef-Bottle-sqlite\"],\"packages\":[{\"SPDXID\":\"SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6\",\"name\":\"readline\",\"versionInfo\":\"8.3.6\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"licenseConcluded\":\"GPL-3.0-or-later\",\"downloadLocation\":\"https://ghcr.io/v2/homebrew/core/readline/blobs/sha256:15cdd69af824537192843db389cbfd2459b3797cf4f36c906f8f8ab617d7d59f\",\"copyrightText\":\"NOASSERTION\",\"checksums\":[{\"algorithm\":\"SHA256\",\"checksumValue\":\"15cdd69af824537192843db389cbfd2459b3797cf4f36c906f8f8ab617d7d59f\"}],\"externalRefs\":[{\"referenceCategory\":\"PACKAGE-MANAGER\",\"referenceLocator\":\"pkg:brew/readline@8.3.6\",\"referenceType\":\"purl\"}]},{\"SPDXID\":\"SPDXRef-Compiler\",\"name\":\"clang\",\"versionInfo\":\"27.2\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"licenseConcluded\":\"NOASSERTION\",\"copyrightText\":\"NOASSERTION\",\"downloadLocation\":\"NOASSERTION\",\"checksums\":[],\"externalRefs\":[]},{\"SPDXID\":\"SPDXRef-Bottle-sqlite\",\"name\":\"sqlite\",\"versionInfo\":\"3.55.0\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"builtDate\":\"2026-12-08T06:16:54Z\",\"licenseConcluded\":\"blessing\",\"downloadLocation\":\"https://ghcr.io/v2/homebrew/core/sqlite/blobs/sha256:3c13e427ca0bff27f0a19946019f2428a94a0ad7bf334962019903279c9d997b\",\"copyrightText\":\"NOASSERTION\",\"externalRefs\":[{\"referenceCategory\":\"PACKAGE-MANAGER\",\"referenceLocator\":\"pkg:brew/sqlite@3.55.0\",\"referenceType\":\"purl\"}],\"checksums\":[{\"algorithm\":\"SHA256\",\"checksumValue\":\"3c13e427ca0bff27f0a19946019f2428a94a0ad7bf334962019903279c9d997b\"}]}],\"relationships\":[{\"spdxElementId\":\"SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6\",\"relationshipType\":\"RUNTIME_DEPENDENCY_OF\",\"relatedSpdxElement\":\"SPDXRef-Bottle-sqlite\"},{\"spdxElementId\":\"SPDXRef-Compiler\",\"relationshipType\":\"BUILD_TOOL_OF\",\"relatedSpdxElement\":\"SPDXRef-Archive-sqlite-src\"}]}",
+        "sh.brew.path_exec_files": "bin/sqlite3"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:481171c48f63b5cd045feed2ed2e387f594a6fba629a45207347d3f4d07d99b2",
+      "size": 23529,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 24.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.55.0.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "bad72cdd0ca70ca3a15cfab908c4f0475e87831b0e6bcc6f5ea4306dcc2bf100",
+        "sh.brew.bottle.glibc.version": "2.39",
+        "sh.brew.bottle.size": "2279356",
+        "sh.brew.bottle.installed_size": "5286588",
+        "sh.brew.license": "blessing",
+        "sh.brew.tab": "{\"homebrew_version\":\"7.0.20-4-g43c4352\",\"changed_files\":[\"lib/pkgconfig/sqlite3.pc\"],\"linkage_files\":[\"bin/sqlite3\",\"lib/libsqlite3.so.3.55.0\"],\"binary_relocation_files\":[],\"source_modified_time\":1796654800,\"compiler\":\"gcc-13\",\"runtime_dependencies\":[{\"full_name\":\"ncurses\",\"version\":\"6.6\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"6.6\",\"declared_directly\":false,\"compatibility_version\":1},{\"full_name\":\"readline\",\"version\":\"8.3.6\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.3.6\",\"declared_directly\":true,\"compatibility_version\":1},{\"full_name\":\"zlib-ng-compat\",\"version\":\"2.3.3\",\"revision\":1,\"bottle_rebuild\":1,\"pkg_version\":\"2.3.3_1\",\"declared_directly\":true,\"compatibility_version\":1}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 24.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.39\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.sbom.supplement": "{\"documentDescribes\":[\"SPDXRef-Package-SPDXRef-ncurses-6.2e.6\",\"SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6\",\"SPDXRef-Package-SPDXRef-zlib-ng-compat-2.2e.3.2e.3.5f.1\",\"SPDXRef-Compiler\",\"SPDXRef-Bottle-sqlite\"],\"packages\":[{\"SPDXID\":\"SPDXRef-Package-SPDXRef-ncurses-6.2e.6\",\"name\":\"ncurses\",\"versionInfo\":\"6.6\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"licenseConcluded\":\"X11-distribute-modifications-variant\",\"downloadLocation\":\"https://ghcr.io/v2/homebrew/core/ncurses/blobs/sha256:12c037b176c3300398cc53f0f278ba14195ae525cb6188dc085fd07236e5db48\",\"copyrightText\":\"NOASSERTION\",\"checksums\":[{\"algorithm\":\"SHA256\",\"checksumValue\":\"12c037b176c3300398cc53f0f278ba14195ae525cb6188dc085fd07236e5db48\"}],\"externalRefs\":[{\"referenceCategory\":\"PACKAGE-MANAGER\",\"referenceLocator\":\"pkg:brew/ncurses@6.6\",\"referenceType\":\"purl\"}]},{\"SPDXID\":\"SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6\",\"name\":\"readline\",\"versionInfo\":\"8.3.6\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"licenseConcluded\":\"GPL-3.0-or-later\",\"downloadLocation\":\"https://ghcr.io/v2/homebrew/core/readline/blobs/sha256:4edcc5d53fb104818fd0e642f18edaace69e60c24b5e892df2bd437670c32857\",\"copyrightText\":\"NOASSERTION\",\"checksums\":[{\"algorithm\":\"SHA256\",\"checksumValue\":\"4edcc5d53fb104818fd0e642f18edaace69e60c24b5e892df2bd437670c32857\"}],\"externalRefs\":[{\"referenceCategory\":\"PACKAGE-MANAGER\",\"referenceLocator\":\"pkg:brew/readline@8.3.6\",\"referenceType\":\"purl\"}]},{\"SPDXID\":\"SPDXRef-Package-SPDXRef-zlib-ng-compat-2.2e.3.2e.3.5f.1\",\"name\":\"zlib-ng-compat\",\"versionInfo\":\"2.3.3_1\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"licenseConcluded\":\"Zlib\",\"downloadLocation\":\"https://ghcr.io/v2/homebrew/core/zlib-ng-compat/blobs/sha256:b8d7e8802092be9ecc516a0a43f35da61f3a83c73ba2e65b55419195a7ce7718\",\"copyrightText\":\"NOASSERTION\",\"checksums\":[{\"algorithm\":\"SHA256\",\"checksumValue\":\"b8d7e8802092be9ecc516a0a43f35da61f3a83c73ba2e65b55419195a7ce7718\"}],\"externalRefs\":[{\"referenceCategory\":\"PACKAGE-MANAGER\",\"referenceLocator\":\"pkg:brew/zlib-ng-compat@2.3.3_1\",\"referenceType\":\"purl\"}]},{\"SPDXID\":\"SPDXRef-Compiler\",\"name\":\"gcc-13\",\"versionInfo\":\"NOASSERTION\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"licenseConcluded\":\"NOASSERTION\",\"copyrightText\":\"NOASSERTION\",\"downloadLocation\":\"NOASSERTION\",\"checksums\":[],\"externalRefs\":[]},{\"SPDXID\":\"SPDXRef-Bottle-sqlite\",\"name\":\"sqlite\",\"versionInfo\":\"3.55.0\",\"filesAnalyzed\":false,\"licenseDeclared\":\"NOASSERTION\",\"builtDate\":\"2026-12-08T06:16:54Z\",\"licenseConcluded\":\"blessing\",\"downloadLocation\":\"https://ghcr.io/v2/homebrew/core/sqlite/blobs/sha256:bad72cdd0ca70ca3a15cfab908c4f0475e87831b0e6bcc6f5ea4306dcc2bf100\",\"copyrightText\":\"NOASSERTION\",\"externalRefs\":[{\"referenceCategory\":\"PACKAGE-MANAGER\",\"referenceLocator\":\"pkg:brew/sqlite@3.55.0\",\"referenceType\":\"purl\"}],\"checksums\":[{\"algorithm\":\"SHA256\",\"checksumValue\":\"bad72cdd0ca70ca3a15cfab908c4f0475e87831b0e6bcc6f5ea4306dcc2bf100\"}]}],\"relationships\":[{\"spdxElementId\":\"SPDXRef-Package-SPDXRef-ncurses-6.2e.6\",\"relationshipType\":\"RUNTIME_DEPENDENCY_OF\",\"relatedSpdxElement\":\"SPDXRef-Bottle-sqlite\"},{\"spdxElementId\":\"SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6\",\"relationshipType\":\"RUNTIME_DEPENDENCY_OF\",\"relatedSpdxElement\":\"SPDXRef-Bottle-sqlite\"},{\"spdxElementId\":\"SPDXRef-Package-SPDXRef-zlib-ng-compat-2.2e.3.2e.3.5f.1\",\"relationshipType\":\"RUNTIME_DEPENDENCY_OF\",\"relatedSpdxElement\":\"SPDXRef-Bottle-sqlite\"},{\"spdxElementId\":\"SPDXRef-Compiler\",\"relationshipType\":\"BUILD_TOOL_OF\",\"relatedSpdxElement\":\"SPDXRef-Archive-sqlite-src\"}]}",
+        "sh.brew.path_exec_files": "bin/sqlite3"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2026-12-08T06:16:54Z",
+    "org.opencontainers.image.description": "Command-line interface for SQLite",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/sqlite",
+    "org.opencontainers.image.licenses": "blessing",
+    "org.opencontainers.image.ref.name": "3.55.0",
+    "org.opencontainers.image.revision": "1ef0590d70ee12aafd1996b6c73b702502d73faf",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/1ef0590d70ee12aafd1996b6c73b702502d73faf/Formula/s/sqlite.rb",
+    "org.opencontainers.image.title": "sqlite",
+    "org.opencontainers.image.url": "https://sqlite.org/index.html",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "3.55.0"
+  }
+}

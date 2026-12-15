@@ -1,0 +1,51 @@
+Selected executable, output and option fields from the paired FFmpeg shared-link traces.
+
+stock
+/opt/homebrew/Homebrew/Library/Homebrew/shims/linux/super/bin/gcc	libavutil/libavutil.so.61	-Wl,-z,noexecstack
+/usr/bin/gcc-13	libavutil/libavutil.so.61	-Wl,-z,noexecstack
+/usr/libexec/gcc/x86_64-linux-gnu/13/collect2	libavutil/libavutil.so.61	-z relro
+/opt/homebrew/Homebrew/Library/Homebrew/shims/linux/super/bin/gcc	libswresample/libswresample.so.7	-Wl,-z,noexecstack
+/usr/bin/gcc-13	libswresample/libswresample.so.7	-Wl,-z,noexecstack
+/usr/libexec/gcc/x86_64-linux-gnu/13/collect2	libswresample/libswresample.so.7	-z relro
+/opt/homebrew/Homebrew/Library/Homebrew/shims/linux/super/bin/gcc	libavcodec/libavcodec.so.63	-Wl,-z,noexecstack
+/usr/bin/gcc-13	libavcodec/libavcodec.so.63	-Wl,-z,noexecstack
+/usr/libexec/gcc/x86_64-linux-gnu/13/collect2	libavcodec/libavcodec.so.63	-z relro
+/opt/homebrew/Homebrew/Library/Homebrew/shims/linux/super/bin/gcc	libswscale/libswscale.so.10	-Wl,-z,noexecstack
+/usr/bin/gcc-13	libswscale/libswscale.so.10	-Wl,-z,noexecstack
+/usr/libexec/gcc/x86_64-linux-gnu/13/collect2	libswscale/libswscale.so.10	-z relro
+/opt/homebrew/Homebrew/Library/Homebrew/shims/linux/super/bin/gcc	libavformat/libavformat.so.63	-Wl,-z,noexecstack
+/usr/bin/gcc-13	libavformat/libavformat.so.63	-Wl,-z,noexecstack
+/usr/libexec/gcc/x86_64-linux-gnu/13/collect2	libavformat/libavformat.so.63	-z relro
+/opt/homebrew/Homebrew/Library/Homebrew/shims/linux/super/bin/gcc	libavfilter/libavfilter.so.12	-Wl,-z,noexecstack
+/usr/bin/gcc-13	libavfilter/libavfilter.so.12	-Wl,-z,noexecstack
+/usr/libexec/gcc/x86_64-linux-gnu/13/collect2	libavfilter/libavfilter.so.12	-z relro
+/opt/homebrew/Homebrew/Library/Homebrew/shims/linux/super/bin/gcc	libavdevice/libavdevice.so.63	-Wl,-z,noexecstack
+/usr/bin/gcc-13	libavdevice/libavdevice.so.63	-Wl,-z,noexecstack
+/usr/libexec/gcc/x86_64-linux-gnu/13/collect2	libavdevice/libavdevice.so.63	-z relro
+now
+/opt/homebrew/Homebrew/Library/Homebrew/shims/linux/super/bin/gcc	libavutil/libavutil.so.61	-Wl,-z,noexecstack
+/usr/bin/gcc-13	libavutil/libavutil.so.61	-Wl,-z,now,-Wl,-z,noexecstack
+/usr/libexec/gcc/x86_64-linux-gnu/13/collect2	libavutil/libavutil.so.61	-z relro
+/opt/homebrew/Homebrew/Library/Homebrew/shims/linux/super/bin/gcc	libswresample/libswresample.so.7	-Wl,-z,noexecstack
+/usr/bin/gcc-13	libswresample/libswresample.so.7	-Wl,-z,now,-Wl,-z,noexecstack
+/usr/libexec/gcc/x86_64-linux-gnu/13/collect2	libswresample/libswresample.so.7	-z relro
+/opt/homebrew/Homebrew/Library/Homebrew/shims/linux/super/bin/gcc	libavcodec/libavcodec.so.63	-Wl,-z,noexecstack
+/usr/bin/gcc-13	libavcodec/libavcodec.so.63	-Wl,-z,now,-Wl,-z,noexecstack
+/usr/libexec/gcc/x86_64-linux-gnu/13/collect2	libavcodec/libavcodec.so.63	-z relro
+/opt/homebrew/Homebrew/Library/Homebrew/shims/linux/super/bin/gcc	libswscale/libswscale.so.10	-Wl,-z,noexecstack
+/usr/bin/gcc-13	libswscale/libswscale.so.10	-Wl,-z,now,-Wl,-z,noexecstack
+/usr/libexec/gcc/x86_64-linux-gnu/13/collect2	libswscale/libswscale.so.10	-z relro
+/opt/homebrew/Homebrew/Library/Homebrew/shims/linux/super/bin/gcc	libavformat/libavformat.so.63	-Wl,-z,noexecstack
+/usr/bin/gcc-13	libavformat/libavformat.so.63	-Wl,-z,now,-Wl,-z,noexecstack
+/usr/libexec/gcc/x86_64-linux-gnu/13/collect2	libavformat/libavformat.so.63	-z relro
+/opt/homebrew/Homebrew/Library/Homebrew/shims/linux/super/bin/gcc	libavfilter/libavfilter.so.12	-Wl,-z,noexecstack
+/usr/bin/gcc-13	libavfilter/libavfilter.so.12	-Wl,-z,now,-Wl,-z,noexecstack
+/usr/libexec/gcc/x86_64-linux-gnu/13/collect2	libavfilter/libavfilter.so.12	-z relro
+/opt/homebrew/Homebrew/Library/Homebrew/shims/linux/super/bin/gcc	libavdevice/libavdevice.so.63	-Wl,-z,noexecstack
+/usr/bin/gcc-13	libavdevice/libavdevice.so.63	-Wl,-z,now,-Wl,-z,noexecstack
+/usr/libexec/gcc/x86_64-linux-gnu/13/collect2	libavdevice/libavdevice.so.63	-z relro
+
+GNU ld response-file invocations, stock then NOW.
+
+21973 execve("/usr/bin/ld", ["/usr/bin/ld", "@/var/tmp/s-4gq9Nb3R/ccacZjks"], 0x7ffdc6a51080 /* 160 vars */) = 0
+22041 execve("/usr/bin/ld", ["/usr/bin/ld", "@/var/tmp/s-sLZK6GHR/ccm49lFi"], 0x7ffcc9cab8b0 /* 160 vars */) = 0

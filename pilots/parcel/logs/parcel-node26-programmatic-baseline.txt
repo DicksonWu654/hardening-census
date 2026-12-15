@@ -1,0 +1,215 @@
+1 (process ID) old priority 5, new priority 0
+20240121.093135.0
+{
+    "version": "20240121.093135.0",
+    "sockname": "/usr/local/var/run/watchman/pilot-state/sock",
+    "unix_domain": "/usr/local/var/run/watchman/pilot-state/sock"
+}
+{"node":"26.15.0","acorn":"8.19.0","ada":"4.0.0","amaro":"1.3.0","ares":"1.34.9","brotli":"1.2.1","cldr":"48.0","icu":"78.3","libffi":"3.8.2","lief":"1.0.0","llhttp":"9.5.0","merve":"1.2.2","modules":"147","napi":"10","nbytes":"0.1.5","ncrypto":"0.0.1","nghttp2":"1.71.0","nghttp3":"","ngtcp2":"","openssl":"3.5.10","simdjson":"5.3.0","simdutf":"7.7.0","sqlite":"3.54.1","tz":"2026e","undici":"8.14.1","unicode":"17.0","uv":"1.52.1","uvwasi":"0.0.23","v8":"14.6.202.34-node.58","zlib":"1.4-02826db","zstd":"1.6.0"}
+glibc 2.41
+Top-level API
+WATCHER_DLOPEN /tmp/tmp.IQ2L4o0HuN/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea
+{"exports":["getEventsSince","subscribe","unsubscribe","writeSnapshot"],"live":[{"path":"/tmp/watcher-pilot-3iKuyX/watched/change.txt","type":"create"}],"since":[{"path":"/tmp/watcher-pilot-3iKuyX/watched/change.txt","type":"create"}],"unsubscribed":true}
+Top-level API status=0
+Direct platform import
+WATCHER_DLOPEN /tmp/tmp.IQ2L4o0HuN/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea
+getEventsSince,subscribe,unsubscribe,writeSnapshot
+Direct platform import status=0
+Upstream suite
+
+
+  since
+    inotify
+WATCHER_DLOPEN /tmp/tmp.IQ2L4o0HuN/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea
+      files
+        ✔ should emit when a file is created
+        ✔ should emit when a file is updated (41ms)
+        ✔ should emit when a file is renamed (41ms)
+        ✔ should emit when a file is deleted (41ms)
+      directories
+        ✔ should emit when a directory is created
+        ✔ should emit when a directory is renamed (41ms)
+        ✔ should emit when a directory is deleted (41ms)
+      sub-files
+        ✔ should emit when a sub-file is created (41ms)
+        ✔ should emit when a sub-file is updated (42ms)
+        ✔ should emit when a sub-file is renamed (41ms)
+        ✔ should emit when a sub-file is deleted (41ms)
+      sub-directories
+        ✔ should emit when a sub-directory is created (41ms)
+        ✔ should emit when a sub-directory is renamed (41ms)
+        ✔ should emit when a sub-directory is deleted with files inside (42ms)
+      symlinks
+        ✔ should emit when a symlink is created (41ms)
+        ✔ should emit when a symlink is updated (42ms)
+        ✔ should emit when a symlink is renamed (42ms)
+        ✔ should emit when a symlink is deleted (41ms)
+      rapid changes
+        ✔ should ignore files that are created and deleted rapidly (42ms)
+        ✔ should coalese create and update events
+        ✔ should coalese create and rename events
+        ✔ should coalese multiple rename events
+        ✔ should coalese multiple update events (41ms)
+        ✔ should coalese update and delete events (41ms)
+      ignore
+        ✔ should ignore a directory (41ms)
+        ✔ should ignore a file
+      errors
+        ✔ should error if the watched directory does not exist
+        ✔ should error if the watched path is not a directory
+    watchman
+      files
+        ✔ should emit when a file is created (56ms)
+        ✔ should emit when a file is updated (62ms)
+        ✔ should emit when a file is renamed (59ms)
+        ✔ should emit when a file is deleted (62ms)
+      directories
+        ✔ should emit when a directory is created (42ms)
+        ✔ should emit when a directory is renamed (55ms)
+        ✔ should emit when a directory is deleted (58ms)
+      sub-files
+        ✔ should emit when a sub-file is created (63ms)
+        ✔ should emit when a sub-file is updated (67ms)
+        ✔ should emit when a sub-file is renamed (61ms)
+        ✔ should emit when a sub-file is deleted (81ms)
+      sub-directories
+        ✔ should emit when a sub-directory is created (58ms)
+        ✔ should emit when a sub-directory is renamed (60ms)
+        ✔ should emit when a sub-directory is deleted with files inside (58ms)
+      symlinks
+        ✔ should emit when a symlink is created (60ms)
+        ✔ should emit when a symlink is updated (58ms)
+        ✔ should emit when a symlink is renamed (58ms)
+        ✔ should emit when a symlink is deleted (57ms)
+      rapid changes
+        ✔ should ignore files that are created and deleted rapidly (56ms)
+        ✔ should coalese create and update events
+        ✔ should coalese create and rename events
+        ✔ should coalese multiple rename events
+        ✔ should coalese multiple update events (58ms)
+        ✔ should coalese update and delete events (62ms)
+      ignore
+        ✔ should ignore a directory (59ms)
+        ✔ should ignore a file (42ms)
+      errors
+        ✔ should error if the watched directory does not exist
+        ✔ should error if the watched path is not a directory
+
+  watcher
+    inotify
+      files
+        ✔ should emit when a file is created
+        ✔ should emit when a file is updated (102ms)
+        ✔ should emit when a file is renamed (101ms)
+        ✔ should emit when an existing file is renamed (51ms)
+        ✔ should emit when a file is renamed only changing case (101ms)
+        ✔ should emit when a file is deleted (101ms)
+      directories
+        ✔ should emit when a directory is created (50ms)
+        ✔ should emit when a directory is renamed (101ms)
+        ✔ should emit when an existing directory is renamed (51ms)
+        ✔ should emit when a directory is deleted (101ms)
+        ✔ should handle when the directory to watch is deleted (251ms)
+      sub-files
+        ✔ should emit when a sub-file is created (100ms)
+        ✔ should emit when a sub-file is updated (151ms)
+        ✔ should emit when a sub-file is renamed (151ms)
+        ✔ should emit when a sub-file is deleted (151ms)
+      sub-directories
+        ✔ should emit when a sub-directory is created (101ms)
+        ✔ should emit when a sub-directory is renamed (151ms)
+        ✔ should emit when a sub-directory is deleted with files inside (151ms)
+        ✔ should emit when a sub-directory is deleted with directories inside (202ms)
+      symlinks
+        ✔ should emit when a symlink is created (100ms)
+        ✔ should emit when a symlink is updated (151ms)
+        ✔ should emit when a symlink is renamed (151ms)
+        ✔ should emit when a symlink is deleted (150ms)
+        ✔ should not crash when a folder symlink is created (151ms)
+      rapid changes
+        ✔ should coalese create and update events (50ms)
+        ✔ should coalese delete and create events into a single update event (101ms)
+        ✔ should ignore files that are created and deleted rapidly (51ms)
+        ✔ should coalese create and rename events (50ms)
+        ✔ should coalese multiple rename events (51ms)
+        ✔ should coalese multiple update events (101ms)
+        ✔ should coalese update and delete events (101ms)
+      multiple
+        ✔ should support multiple watchers for the same directory (251ms)
+        ✔ should support multiple watchers for the same directory with different ignore paths (252ms)
+        ✔ should support multiple watchers for different directories (252ms)
+        ✔ should work when getting events since a snapshot on an already watched directory (1405ms)
+      errors
+        ✔ should error if the watched directory does not exist
+        ✔ should error if the watched path is not a directory
+      worker threads
+WATCHER_DLOPEN /tmp/tmp.IQ2L4o0HuN/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea
+        ✔ should support worker threads (97ms)
+      ignore
+        ✔ should ignore a directory (50ms)
+        ✔ should ignore a file (50ms)
+        ✔ should ignore globs (51ms)
+        ✔ should ignore regex patterns (602ms)
+        ✔ should throw when a regex with flags is passed in ignore
+    watchman
+      files
+        ✔ should emit when a file is created
+        ✔ should emit when a file is updated (141ms)
+        ✔ should emit when a file is renamed (141ms)
+        ✔ should emit when an existing file is renamed (71ms)
+        ✔ should emit when a file is renamed only changing case (141ms)
+        ✔ should emit when a file is deleted (142ms)
+      directories
+        ✔ should emit when a directory is created (71ms)
+        ✔ should emit when a directory is renamed (141ms)
+        ✔ should emit when an existing directory is renamed (70ms)
+        ✔ should emit when a directory is deleted (142ms)
+        ✔ should handle when the directory to watch is deleted
+      sub-files
+        ✔ should emit when a sub-file is created (141ms)
+        ✔ should emit when a sub-file is updated (213ms)
+        ✔ should emit when a sub-file is renamed (212ms)
+        ✔ should emit when a sub-file is deleted (212ms)
+      sub-directories
+        ✔ should emit when a sub-directory is created (142ms)
+        ✔ should emit when a sub-directory is renamed (212ms)
+        ✔ should emit when a sub-directory is deleted with files inside (213ms)
+        ✔ should emit when a sub-directory is deleted with directories inside
+      symlinks
+        ✔ should emit when a symlink is created (141ms)
+        ✔ should emit when a symlink is updated (213ms)
+        ✔ should emit when a symlink is renamed (211ms)
+        ✔ should emit when a symlink is deleted (211ms)
+        ✔ should not crash when a folder symlink is created (212ms)
+      rapid changes
+        ✔ should coalese create and update events (71ms)
+        ✔ should coalese delete and create events into a single update event
+        ✔ should ignore files that are created and deleted rapidly (70ms)
+        ✔ should coalese create and rename events (72ms)
+        ✔ should coalese multiple rename events (72ms)
+        ✔ should coalese multiple update events (142ms)
+        ✔ should coalese update and delete events (142ms)
+      multiple
+        ✔ should support multiple watchers for the same directory (271ms)
+        ✔ should support multiple watchers for the same directory with different ignore paths (272ms)
+        ✔ should support multiple watchers for different directories (272ms)
+        ✔ should work when getting events since a snapshot on an already watched directory (1403ms)
+      errors
+        ✔ should error if the watched directory does not exist
+        ✔ should error if the watched path is not a directory
+      worker threads
+WATCHER_DLOPEN /tmp/tmp.IQ2L4o0HuN/node_modules/@parcel/watcher-linux-x64-glibc/watcher.node f5a86a5231fb33c6c1830649eafd2c9e72647edb45aad753148d08cee6a42dea
+        ✔ should support worker threads (90ms)
+      ignore
+        ✔ should ignore a directory (71ms)
+        ✔ should ignore a file (71ms)
+        ✔ should ignore globs (71ms)
+        ✔ should ignore regex patterns (603ms)
+        ✔ should throw when a regex with flags is passed in ignore
+    watchman errors
+      ✔ should emit an error when watchman dies (116ms)
+
+
+  143 passing (16s)
+
+Upstream suite status=0

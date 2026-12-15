@@ -1,0 +1,21 @@
+--- a/setup.py
++++ b/setup.py
+@@ -5,6 +5,10 @@
+ from setuptools import Extension, setup
+ 
+ PYPY = hasattr(sys, "pypy_version_info")
++manylinux_x86_64 = (
++    sys.platform == "linux"
++    and os.environ.get("CIBUILDWHEEL_BUILD_IDENTIFIER", "").endswith("-manylinux_x86_64")
++)
+ 
+ libraries = []
+ macros = []
+@@ -22,6 +26,7 @@
+             libraries=libraries,
+             include_dirs=["."],
+             define_macros=macros,
++            extra_compile_args=["-fcf-protection=full"] if manylinux_x86_64 else [],
+         )
+     )
+ del libraries, macros

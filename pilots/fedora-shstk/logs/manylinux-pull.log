@@ -1,0 +1,14 @@
++zsh:1> df -h /
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  766G  110G  88% /
++zsh:1> df -BG '--output=avail' /
++zsh:1> tail -1
++zsh:1> tr -dc 0-9
++zsh:1> test 110 -gt 90
++zsh:1> docker pull --platform linux/amd64 quay.io/pypa/manylinux_2_28_x86_64@sha256:e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3
+quay.io/pypa/manylinux_2_28_x86_64@sha256:e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3: Pulling from pypa/manylinux_2_28_x86_64
+3a05e60f8cfb: Pulling fs layer
+48c2a88cf609: Pulling fs layer
+Digest: sha256:e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3
+Status: Downloaded newer image for quay.io/pypa/manylinux_2_28_x86_64@sha256:e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3
+quay.io/pypa/manylinux_2_28_x86_64@sha256:e0adf18521ad35192df733a6c62d35df7801957d24e0470238aacecfab2188a3
