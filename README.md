@@ -9,11 +9,12 @@ Dickson Wu’s census measures compiler and linker hardening visible in publishe
 | Selected artifacts scanned | 1,200/1,200 (100.00%) | 649/650 (99.85%) |
 | Scanned projects with an eligible ELF, including bundled libraries | 1,192/1,200 (99.33%) | 183/637 (28.73%) |
 | Missing a canary marker in any eligible first-party C/C++ ELF | 706/855 (82.57%) | 27/75 (36.00%) |
+| No canary marker in every identified first-party C/C++ ELF (strict) | 621/853 (72.80%) | 26/75 (34.67%) |
 | Unfortified imports in at least one eligible first-party C/C++ ELF | 722/855 (84.44%) | 57/75 (76.00%) |
 | Missing full RELRO in any eligible first-party ELF | 854/1,190 (71.76%) | 76/179 (42.46%) |
 | Shadow-stack marker on every eligible first-party ELF | 17/1,190 (1.43%) | 36/179 (20.11%) |
 
-The headline targets x86-64 Linux glibc ELF. The denominator for each protection requires a qualifying first-party binary. Canary and FORTIFY use the C/C++ subset. Full RELRO and shadow stacks use all eligible languages. An npm project can have several artifacts, including platform packages or separately published prebuilds. [Main census and scan reconciliation](reports/numbers.md) · [Comparison and denominators](reports/compare.md)
+The headline targets x86-64 Linux glibc ELF. The denominator for each protection requires a qualifying first-party binary. Canary and FORTIFY use the C/C++ subset. Full RELRO and shadow stacks use all eligible languages. An npm project can have several artifacts, including platform packages or separately published prebuilds. [Main census and scan reconciliation](reports/numbers.md) · [Comparison and denominators](reports/compare.md) · [Strict canary rule](reports/compare.md#canary-sensitivity-to-language-and-package-rules)
 
 ## Evidence
 
