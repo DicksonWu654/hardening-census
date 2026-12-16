@@ -1,0 +1,104 @@
+Cleanup at 2026-12-16T23:24:08Z
+Stopped build runner 3968214
+Stopped build runner 3950855
+Stopped Docker client 3968224
+Stopped Docker client 3950883
+Removing trial image alpine@sha256:c64c687cbea9300178b30c95835354e34c4e4febc4badfe27102879de0483b5e (linux/amd64)
+Untagged: alpine@sha256:c64c687cbea9300178b30c95835354e34c4e4febc4badfe27102879de0483b5e
+Deleted: sha256:c64c687cbea9300178b30c95835354e34c4e4febc4badfe27102879de0483b5e
+Image removal exit 0
+Removing trial image alpine@sha256:45e09956dc667c5eff3583c9d94830261fb1ca0be10a0a7db36266edf5de9e1d (linux/arm64)
+Untagged: alpine@sha256:45e09956dc667c5eff3583c9d94830261fb1ca0be10a0a7db36266edf5de9e1d
+Deleted: sha256:45e09956dc667c5eff3583c9d94830261fb1ca0be10a0a7db36266edf5de9e1d
+Image removal exit 0
+Removing trial image multiarch/crossbuild@sha256:8dbaa86462270db93ae1b1b319bdd88d89272faf3a68632daf4fa36b414a326e (linux/amd64)
+Error response from daemon: conflict: unable to delete multiarch/crossbuild@sha256:8dbaa86462270db93ae1b1b319bdd88d89272faf3a68632daf4fa36b414a326e (must be forced) - container 2b65fb690efe is using its referenced image 8dbaa8646227
+Image removal exit 1
+Removing trial image dockcross/linux-x86@sha256:fbe45fcb0c2ce82f84a998a1d37d67b3906502723ed89f8191c3243d9d835d17 (linux/amd64)
+Untagged: dockcross/linux-x86@sha256:fbe45fcb0c2ce82f84a998a1d37d67b3906502723ed89f8191c3243d9d835d17
+Deleted: sha256:fbe45fcb0c2ce82f84a998a1d37d67b3906502723ed89f8191c3243d9d835d17
+Image removal exit 0
+Removing trial image dockcross/linux-armv6@sha256:a90a7deda7f561932d9ad658f8d661d17eeb44f4e7f7024ac087db1d0b95c6f5 (linux/amd64)
+Untagged: dockcross/linux-armv6@sha256:a90a7deda7f561932d9ad658f8d661d17eeb44f4e7f7024ac087db1d0b95c6f5
+Deleted: sha256:a90a7deda7f561932d9ad658f8d661d17eeb44f4e7f7024ac087db1d0b95c6f5
+Image removal exit 0
+Remaining trial containers
+wave3-jline-all-health Created
+wave3-jline-all-docker-health-now Created
+wave3-jline-all-docker-tag Created
+wave3-jline-all-docker-id Created
+wave3-jline-all-docker-check Created
+wave3-jline-all-x86_64 Created
+wave3-jline-all-musl-x86 Created
+wave3-jline-all-prep Created
+Remaining trial image references
+multiarch/crossbuild@sha256:8dbaa86462270db93ae1b1b319bdd88d89272faf3a68632daf4fa36b414a326e
+Scratch size before removal
+463M	build
+Final disk capacity
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  773G  103G  89% /
+
+Verified-lane image cleanup at 2026-12-16T23:29:58Z
+wave3-jline-all-alpine-export Created
+Removing multiarch/crossbuild@sha256:8dbaa86462270db93ae1b1b319bdd88d89272faf3a68632daf4fa36b414a326e
+Untagged: multiarch/crossbuild@sha256:8dbaa86462270db93ae1b1b319bdd88d89272faf3a68632daf4fa36b414a326e
+Deleted: sha256:8dbaa86462270db93ae1b1b319bdd88d89272faf3a68632daf4fa36b414a326e
+Exit 0
+Removing dockcross/linux-x86@sha256:fbe45fcb0c2ce82f84a998a1d37d67b3906502723ed89f8191c3243d9d835d17
+Untagged: dockcross/linux-x86@sha256:fbe45fcb0c2ce82f84a998a1d37d67b3906502723ed89f8191c3243d9d835d17
+Deleted: sha256:fbe45fcb0c2ce82f84a998a1d37d67b3906502723ed89f8191c3243d9d835d17
+Exit 0
+Removing dockcross/linux-armv6@sha256:a90a7deda7f561932d9ad658f8d661d17eeb44f4e7f7024ac087db1d0b95c6f5
+Untagged: dockcross/linux-armv6@sha256:a90a7deda7f561932d9ad658f8d661d17eeb44f4e7f7024ac087db1d0b95c6f5
+Deleted: sha256:a90a7deda7f561932d9ad658f8d661d17eeb44f4e7f7024ac087db1d0b95c6f5
+Exit 0
+Removing alpine@sha256:c64c687cbea9300178b30c95835354e34c4e4febc4badfe27102879de0483b5e
+Untagged: alpine@sha256:c64c687cbea9300178b30c95835354e34c4e4febc4badfe27102879de0483b5e
+Deleted: sha256:c64c687cbea9300178b30c95835354e34c4e4febc4badfe27102879de0483b5e
+Exit 0
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  779G   98G  89% /
+
+Pruned completed reactor scratch and unused emulators at 2026-12-16T23:37:58Z
+534M	build
+56M	build
+wave3-jline-all-alpine-export
+
+Final cleanup at 2026-12-16T23:40:51Z
+Error response from daemon: removal of container wave3-jline-all-musl-arm64-recovery is already in progress
+Untagged: alpine@sha256:45e09956dc667c5eff3583c9d94830261fb1ca0be10a0a7db36266edf5de9e1d
+Deleted: sha256:45e09956dc667c5eff3583c9d94830261fb1ca0be10a0a7db36266edf5de9e1d
+Image removal exit 0 for alpine@sha256:45e09956dc667c5eff3583c9d94830261fb1ca0be10a0a7db36266edf5de9e1d
+Remaining trial containers: none
+Remaining trial image count: 0
+find: cannot delete ‘build/stock/native/target/classes/org/jline/nativ/Linux-musl/x86_64’: Permission denied
+find: cannot delete ‘build/stock/native/target/classes/org/jline/nativ/Linux-musl/arm64’: Permission denied
+find: cannot delete ‘build/stock/native/target/classes/org/jline/nativ/Linux-musl’: Directory not empty
+find: cannot delete ‘build/stock/native/target/classes/org/jline/nativ’: Directory not empty
+find: cannot delete ‘build/stock/native/target/classes/org/jline’: Directory not empty
+find: cannot delete ‘build/stock/native/target/classes/org’: Directory not empty
+find: cannot delete ‘build/stock/native/target/classes’: Directory not empty
+find: cannot delete ‘build/stock/native/target’: Directory not empty
+find: cannot delete ‘build/stock/native’: Directory not empty
+find: cannot delete ‘build/stock’: Directory not empty
+find: cannot delete ‘build/patched/native/target/classes/org/jline/nativ/Linux-musl/x86_64’: Permission denied
+find: cannot delete ‘build/patched/native/target/classes/org/jline/nativ/Linux-musl/arm64’: Permission denied
+find: cannot delete ‘build/patched/native/target/classes/org/jline/nativ/Linux-musl’: Directory not empty
+find: cannot delete ‘build/patched/native/target/classes/org/jline/nativ’: Directory not empty
+find: cannot delete ‘build/patched/native/target/classes/org/jline’: Directory not empty
+find: cannot delete ‘build/patched/native/target/classes/org’: Directory not empty
+find: cannot delete ‘build/patched/native/target/classes’: Directory not empty
+find: cannot delete ‘build/patched/native/target’: Directory not empty
+find: cannot delete ‘build/patched/native’: Directory not empty
+find: cannot delete ‘build/patched’: Directory not empty
+find: cannot delete ‘build’: Directory not empty
+84K	build
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  783G   93G  90% /
+
+Restoring ownership on the remaining scratch directories at 2026-12-16T23:41:30Z
+Trial scratch removed
+Remaining trial containers
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  778G   98G  89% /

@@ -1,0 +1,402 @@
+Published member: org/jline/nativ/Linux/ppc64/libjlinenative.so
+Stock matches published: True
+Stock and patched exports/imports/GLIBC versions/NEEDED match: True / True / True / True
+Published and stock exports/imports/GLIBC versions/NEEDED match: True / True / True / True
+
+build/out/published-ppc64.so SHA-256 42d6ef79a03bd27a157722e389d742741634141ae9d21ea6bcbda940c0dec91a
+GNU_RELRO True; immediate binding False; highest GLIBC requirement GLIBC_2.17
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           PowerPC64
+  Version:                           0x1
+  Entry point address:               0xd40
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          71280 (bytes into file)
+  Flags:                             0x2, abiv2
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         6
+  Size of section headers:           64 (bytes)
+  Number of section headers:         26
+  Section header string table index: 25
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x0029a0 0x0029a0 R E 0x10000
+  LOAD           0x00fd28 0x000000000001fd28 0x000000000001fd28 0x000380 0x000408 RW  0x10000
+  DYNAMIC        0x00fd50 0x000000000001fd50 0x000000000001fd50 0x0001b0 0x0001b0 RW  0x8
+  NOTE           0x000190 0x0000000000000190 0x0000000000000190 0x000024 0x000024 R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x10
+  GNU_RELRO      0x00fd28 0x000000000001fd28 0x000000000001fd28 0x0002d8 0x0002d8 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .note.gnu.build-id .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rela.dyn .rela.plt .init .text .fini .rodata .eh_frame 
+   01     .ctors .dtors .jcr .dynamic .got .plt .data .bss 
+   02     .dynamic 
+   03     .note.gnu.build-id 
+   04     
+   05     .ctors .dtors .jcr .dynamic .got 
+
+Dynamic section at offset 0xfd50 contains 23 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libutil.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000c (INIT)               0xcf0
+ 0x000000000000000d (FINI)               0x27d8
+ 0x000000006ffffef5 (GNU_HASH)           0x1b8
+ 0x0000000000000005 (STRTAB)             0x670
+ 0x0000000000000006 (SYMTAB)             0x268
+ 0x000000000000000a (STRSZ)              891 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x20000
+ 0x0000000000000002 (PLTRELSZ)           432 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0xb18
+ 0x0000000070000000 (PPC64_GLINK)        0x2770
+ 0x0000000070000003 (PPC64_OPT)          0x0
+ 0x0000000000000007 (RELA)               0xa88
+ 0x0000000000000008 (RELASZ)             144 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000006ffffffe (VERNEED)            0xa48
+ 0x000000006fffffff (VERNEEDNUM)         2
+ 0x000000006ffffff0 (VERSYM)             0x9ec
+ 0x000000006ffffff9 (RELACOUNT)          1
+ 0x0000000000000000 (NULL)               0x0
+
+Version symbols section '.gnu.version' contains 43 entries:
+ Addr: 0x00000000000009ec  Offset: 0x000009ec  Link: 3 (.dynsym)
+  000:   0 (*local*)       0 (*local*)       0 (*local*)       0 (*local*)    
+  004:   2 (GLIBC_2.17)    2 (GLIBC_2.17)    2 (GLIBC_2.17)    2 (GLIBC_2.17) 
+  008:   2 (GLIBC_2.17)    2 (GLIBC_2.17)    2 (GLIBC_2.17)    2 (GLIBC_2.17) 
+  00c:   3 (GLIBC_2.17)    2 (GLIBC_2.17)    0 (*local*)       2 (GLIBC_2.17) 
+  010:   2 (GLIBC_2.17)    2 (GLIBC_2.17)    0 (*local*)       2 (GLIBC_2.17) 
+  014:   2 (GLIBC_2.17)    0 (*local*)       2 (GLIBC_2.17)    2 (GLIBC_2.17) 
+  018:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  01c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  020:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  024:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  028:   1 (*global*)      1 (*global*)      1 (*global*)   
+
+Version needs section '.gnu.version_r' contains 2 entries:
+ Addr: 0x0000000000000a48  Offset: 0x00000a48  Link: 4 (.dynstr)
+  000000: Version: 1  File: libutil.so.1  Cnt: 1
+  0x0010:   Name: GLIBC_2.17  Flags: none  Version: 3
+  0x0020: Version: 1  File: libc.so.6  Cnt: 1
+  0x0030:   Name: GLIBC_2.17  Flags: none  Version: 2
+
+Exports (19)
+8]	FUNC	GLOBAL	DEFAULT	0
+8]	FUNC	GLOBAL	DEFAULT	0
+8]	FUNC	GLOBAL	DEFAULT	116
+8]	FUNC	GLOBAL	DEFAULT	128
+8]	FUNC	GLOBAL	DEFAULT	128
+8]	FUNC	GLOBAL	DEFAULT	132
+8]	FUNC	GLOBAL	DEFAULT	144
+8]	FUNC	GLOBAL	DEFAULT	168
+8]	FUNC	GLOBAL	DEFAULT	312
+8]	FUNC	GLOBAL	DEFAULT	312
+8]	FUNC	GLOBAL	DEFAULT	364
+8]	FUNC	GLOBAL	DEFAULT	412
+8]	FUNC	GLOBAL	DEFAULT	488
+8]	FUNC	GLOBAL	DEFAULT	564
+8]	FUNC	GLOBAL	DEFAULT	60
+JNI_OnLoad	FUNC	GLOBAL	DEFAULT	24
+__bss_start	NOTYPE	GLOBAL	DEFAULT	0
+_edata	NOTYPE	GLOBAL	DEFAULT	0
+_end	NOTYPE	GLOBAL	DEFAULT	0
+
+Imports (21)
+_ITM_deregisterTMCloneTable	NOTYPE	WEAK	DEFAULT
+_ITM_registerTMCloneTable	NOTYPE	WEAK	DEFAULT
+_Jv_RegisterClasses	NOTYPE	WEAK	DEFAULT
+__cxa_finalize@GLIBC_2.17	FUNC	WEAK	DEFAULT
+__errno_location@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+__gmon_start__	NOTYPE	WEAK	DEFAULT
+calloc@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+cfgetispeed@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+cfgetospeed@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+cfsetispeed@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+cfsetospeed@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+clock_gettime@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+free@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+ioctl@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+isatty@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+memset@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+openpty@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+poll@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+tcgetattr@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+tcsetattr@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+ttyname_r@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+
+build/out/stock-ppc64.so SHA-256 42d6ef79a03bd27a157722e389d742741634141ae9d21ea6bcbda940c0dec91a
+GNU_RELRO True; immediate binding False; highest GLIBC requirement GLIBC_2.17
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           PowerPC64
+  Version:                           0x1
+  Entry point address:               0xd40
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          71280 (bytes into file)
+  Flags:                             0x2, abiv2
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         6
+  Size of section headers:           64 (bytes)
+  Number of section headers:         26
+  Section header string table index: 25
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x0029a0 0x0029a0 R E 0x10000
+  LOAD           0x00fd28 0x000000000001fd28 0x000000000001fd28 0x000380 0x000408 RW  0x10000
+  DYNAMIC        0x00fd50 0x000000000001fd50 0x000000000001fd50 0x0001b0 0x0001b0 RW  0x8
+  NOTE           0x000190 0x0000000000000190 0x0000000000000190 0x000024 0x000024 R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x10
+  GNU_RELRO      0x00fd28 0x000000000001fd28 0x000000000001fd28 0x0002d8 0x0002d8 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .note.gnu.build-id .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rela.dyn .rela.plt .init .text .fini .rodata .eh_frame 
+   01     .ctors .dtors .jcr .dynamic .got .plt .data .bss 
+   02     .dynamic 
+   03     .note.gnu.build-id 
+   04     
+   05     .ctors .dtors .jcr .dynamic .got 
+
+Dynamic section at offset 0xfd50 contains 23 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libutil.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000c (INIT)               0xcf0
+ 0x000000000000000d (FINI)               0x27d8
+ 0x000000006ffffef5 (GNU_HASH)           0x1b8
+ 0x0000000000000005 (STRTAB)             0x670
+ 0x0000000000000006 (SYMTAB)             0x268
+ 0x000000000000000a (STRSZ)              891 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x20000
+ 0x0000000000000002 (PLTRELSZ)           432 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0xb18
+ 0x0000000070000000 (PPC64_GLINK)        0x2770
+ 0x0000000070000003 (PPC64_OPT)          0x0
+ 0x0000000000000007 (RELA)               0xa88
+ 0x0000000000000008 (RELASZ)             144 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000006ffffffe (VERNEED)            0xa48
+ 0x000000006fffffff (VERNEEDNUM)         2
+ 0x000000006ffffff0 (VERSYM)             0x9ec
+ 0x000000006ffffff9 (RELACOUNT)          1
+ 0x0000000000000000 (NULL)               0x0
+
+Version symbols section '.gnu.version' contains 43 entries:
+ Addr: 0x00000000000009ec  Offset: 0x000009ec  Link: 3 (.dynsym)
+  000:   0 (*local*)       0 (*local*)       0 (*local*)       0 (*local*)    
+  004:   2 (GLIBC_2.17)    2 (GLIBC_2.17)    2 (GLIBC_2.17)    2 (GLIBC_2.17) 
+  008:   2 (GLIBC_2.17)    2 (GLIBC_2.17)    2 (GLIBC_2.17)    2 (GLIBC_2.17) 
+  00c:   3 (GLIBC_2.17)    2 (GLIBC_2.17)    0 (*local*)       2 (GLIBC_2.17) 
+  010:   2 (GLIBC_2.17)    2 (GLIBC_2.17)    0 (*local*)       2 (GLIBC_2.17) 
+  014:   2 (GLIBC_2.17)    0 (*local*)       2 (GLIBC_2.17)    2 (GLIBC_2.17) 
+  018:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  01c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  020:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  024:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  028:   1 (*global*)      1 (*global*)      1 (*global*)   
+
+Version needs section '.gnu.version_r' contains 2 entries:
+ Addr: 0x0000000000000a48  Offset: 0x00000a48  Link: 4 (.dynstr)
+  000000: Version: 1  File: libutil.so.1  Cnt: 1
+  0x0010:   Name: GLIBC_2.17  Flags: none  Version: 3
+  0x0020: Version: 1  File: libc.so.6  Cnt: 1
+  0x0030:   Name: GLIBC_2.17  Flags: none  Version: 2
+
+Exports (19)
+8]	FUNC	GLOBAL	DEFAULT	0
+8]	FUNC	GLOBAL	DEFAULT	0
+8]	FUNC	GLOBAL	DEFAULT	116
+8]	FUNC	GLOBAL	DEFAULT	128
+8]	FUNC	GLOBAL	DEFAULT	128
+8]	FUNC	GLOBAL	DEFAULT	132
+8]	FUNC	GLOBAL	DEFAULT	144
+8]	FUNC	GLOBAL	DEFAULT	168
+8]	FUNC	GLOBAL	DEFAULT	312
+8]	FUNC	GLOBAL	DEFAULT	312
+8]	FUNC	GLOBAL	DEFAULT	364
+8]	FUNC	GLOBAL	DEFAULT	412
+8]	FUNC	GLOBAL	DEFAULT	488
+8]	FUNC	GLOBAL	DEFAULT	564
+8]	FUNC	GLOBAL	DEFAULT	60
+JNI_OnLoad	FUNC	GLOBAL	DEFAULT	24
+__bss_start	NOTYPE	GLOBAL	DEFAULT	0
+_edata	NOTYPE	GLOBAL	DEFAULT	0
+_end	NOTYPE	GLOBAL	DEFAULT	0
+
+Imports (21)
+_ITM_deregisterTMCloneTable	NOTYPE	WEAK	DEFAULT
+_ITM_registerTMCloneTable	NOTYPE	WEAK	DEFAULT
+_Jv_RegisterClasses	NOTYPE	WEAK	DEFAULT
+__cxa_finalize@GLIBC_2.17	FUNC	WEAK	DEFAULT
+__errno_location@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+__gmon_start__	NOTYPE	WEAK	DEFAULT
+calloc@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+cfgetispeed@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+cfgetospeed@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+cfsetispeed@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+cfsetospeed@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+clock_gettime@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+free@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+ioctl@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+isatty@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+memset@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+openpty@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+poll@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+tcgetattr@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+tcsetattr@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+ttyname_r@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+
+build/out/patched-ppc64.so SHA-256 11be615da3f45e8efe28912cdb06059744f60c9587d40fe670c49bc0e4c0b730
+GNU_RELRO True; immediate binding True; highest GLIBC requirement GLIBC_2.17
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           PowerPC64
+  Version:                           0x1
+  Entry point address:               0xd40
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          71120 (bytes into file)
+  Flags:                             0x2, abiv2
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         6
+  Size of section headers:           64 (bytes)
+  Number of section headers:         26
+  Section header string table index: 25
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x002a00 0x002a00 R E 0x10000
+  LOAD           0x00fc68 0x000000000001fc68 0x000000000001fc68 0x0003a0 0x000428 RW  0x10000
+  DYNAMIC        0x00fc90 0x000000000001fc90 0x000000000001fc90 0x0001d0 0x0001d0 RW  0x8
+  NOTE           0x000190 0x0000000000000190 0x0000000000000190 0x000024 0x000024 R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x10
+  GNU_RELRO      0x00fc68 0x000000000001fc68 0x000000000001fc68 0x000398 0x000398 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .note.gnu.build-id .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rela.dyn .rela.plt .init .text .fini .rodata .eh_frame 
+   01     .ctors .dtors .jcr .dynamic .plt .got .data .bss 
+   02     .dynamic 
+   03     .note.gnu.build-id 
+   04     
+   05     .ctors .dtors .jcr .dynamic .plt .got 
+
+Dynamic section at offset 0xfc90 contains 25 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libutil.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000c (INIT)               0xcf4
+ 0x000000000000000d (FINI)               0x2838
+ 0x000000006ffffef5 (GNU_HASH)           0x1b8
+ 0x0000000000000005 (STRTAB)             0x670
+ 0x0000000000000006 (SYMTAB)             0x268
+ 0x000000000000000a (STRSZ)              891 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x1fe60
+ 0x0000000000000002 (PLTRELSZ)           432 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0xb18
+ 0x0000000070000000 (PPC64_GLINK)        0x27d0
+ 0x0000000070000003 (PPC64_OPT)          0x0
+ 0x0000000000000007 (RELA)               0xa88
+ 0x0000000000000008 (RELASZ)             144 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000000000001e (FLAGS)              BIND_NOW
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW
+ 0x000000006ffffffe (VERNEED)            0xa48
+ 0x000000006fffffff (VERNEEDNUM)         2
+ 0x000000006ffffff0 (VERSYM)             0x9ec
+ 0x000000006ffffff9 (RELACOUNT)          1
+ 0x0000000000000000 (NULL)               0x0
+
+Version symbols section '.gnu.version' contains 43 entries:
+ Addr: 0x00000000000009ec  Offset: 0x000009ec  Link: 3 (.dynsym)
+  000:   0 (*local*)       0 (*local*)       0 (*local*)       0 (*local*)    
+  004:   2 (GLIBC_2.17)    2 (GLIBC_2.17)    2 (GLIBC_2.17)    2 (GLIBC_2.17) 
+  008:   2 (GLIBC_2.17)    2 (GLIBC_2.17)    2 (GLIBC_2.17)    2 (GLIBC_2.17) 
+  00c:   3 (GLIBC_2.17)    2 (GLIBC_2.17)    0 (*local*)       2 (GLIBC_2.17) 
+  010:   2 (GLIBC_2.17)    2 (GLIBC_2.17)    0 (*local*)       2 (GLIBC_2.17) 
+  014:   2 (GLIBC_2.17)    0 (*local*)       2 (GLIBC_2.17)    2 (GLIBC_2.17) 
+  018:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  01c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  020:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  024:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  028:   1 (*global*)      1 (*global*)      1 (*global*)   
+
+Version needs section '.gnu.version_r' contains 2 entries:
+ Addr: 0x0000000000000a48  Offset: 0x00000a48  Link: 4 (.dynstr)
+  000000: Version: 1  File: libutil.so.1  Cnt: 1
+  0x0010:   Name: GLIBC_2.17  Flags: none  Version: 3
+  0x0020: Version: 1  File: libc.so.6  Cnt: 1
+  0x0030:   Name: GLIBC_2.17  Flags: none  Version: 2
+
+Exports (19)
+8]	FUNC	GLOBAL	DEFAULT	0
+8]	FUNC	GLOBAL	DEFAULT	0
+8]	FUNC	GLOBAL	DEFAULT	116
+8]	FUNC	GLOBAL	DEFAULT	128
+8]	FUNC	GLOBAL	DEFAULT	128
+8]	FUNC	GLOBAL	DEFAULT	132
+8]	FUNC	GLOBAL	DEFAULT	144
+8]	FUNC	GLOBAL	DEFAULT	168
+8]	FUNC	GLOBAL	DEFAULT	312
+8]	FUNC	GLOBAL	DEFAULT	312
+8]	FUNC	GLOBAL	DEFAULT	364
+8]	FUNC	GLOBAL	DEFAULT	412
+8]	FUNC	GLOBAL	DEFAULT	488
+8]	FUNC	GLOBAL	DEFAULT	564
+8]	FUNC	GLOBAL	DEFAULT	60
+JNI_OnLoad	FUNC	GLOBAL	DEFAULT	24
+__bss_start	NOTYPE	GLOBAL	DEFAULT	0
+_edata	NOTYPE	GLOBAL	DEFAULT	0
+_end	NOTYPE	GLOBAL	DEFAULT	0
+
+Imports (21)
+_ITM_deregisterTMCloneTable	NOTYPE	WEAK	DEFAULT
+_ITM_registerTMCloneTable	NOTYPE	WEAK	DEFAULT
+_Jv_RegisterClasses	NOTYPE	WEAK	DEFAULT
+__cxa_finalize@GLIBC_2.17	FUNC	WEAK	DEFAULT
+__errno_location@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+__gmon_start__	NOTYPE	WEAK	DEFAULT
+calloc@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+cfgetispeed@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+cfgetospeed@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+cfsetispeed@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+cfsetospeed@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+clock_gettime@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+free@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+ioctl@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+isatty@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+memset@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+openpty@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+poll@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+tcgetattr@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+tcsetattr@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+ttyname_r@GLIBC_2.17	FUNC	GLOBAL	DEFAULT

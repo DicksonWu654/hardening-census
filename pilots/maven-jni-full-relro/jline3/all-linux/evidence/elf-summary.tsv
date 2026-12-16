@@ -1,0 +1,11 @@
+arch	stock_matches_published	published_relro/now	stock_relro/now	patched_relro/now	export_count	import_count	exports_match	imports_match	glibc_versions_match	needed_match	stock_glibc	patched_glibc
+x86	True	1/0	1/0	1/1	14	19	True	True	True	True	GLIBC_2.34	GLIBC_2.34
+arm	True	1/0	1/0	1/1	23	22	True	True	True	True	GLIBC_2.17	GLIBC_2.17
+armv6	True	1/0	1/0	1/1	14	21	True	True	True	True	GLIBC_2.34	GLIBC_2.34
+armv7	True	1/0	1/0	1/1	23	22	True	True	True	True	GLIBC_2.17	GLIBC_2.17
+arm64	True	1/0	1/0	1/1	23	21	True	True	True	True	GLIBC_2.17	GLIBC_2.17
+ppc64	True	1/0	1/0	1/1	19	21	True	True	True	True	GLIBC_2.17	GLIBC_2.17
+riscv64	no member	unavailable	1/0	1/1	14	19	True	True	True	True	GLIBC_2.34	GLIBC_2.34
+musl-x86_64	True	1/1	1/1	1/1	16	21	True	True	True	True	none	none
+musl-arm64	True	1/1	1/1	1/1	16	23	True	True	True	True	none	none
+x86_64	False	1/0	1/1	1/1	19	20	True	True	True	True	GLIBC_2.17	GLIBC_2.17

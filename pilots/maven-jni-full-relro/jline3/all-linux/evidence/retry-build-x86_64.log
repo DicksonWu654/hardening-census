@@ -1,0 +1,35 @@
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  776G  100G  89% /
+/usr/bin/gcc
+x86_64-linux-gnu
+6.3.0
+GNU ld (GNU Binutils for Debian) 2.28
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  783G   93G  90% /
+rm -rf target/native-Linux-x86_64
+running: gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-x86_64/jlinenative.o
+running: gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-x86_64/clibrary.o
+running: gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-x86_64/kernel32.o
+gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-x86_64/jlinenative.o
+gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-x86_64/kernel32.o
+gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-x86_64/clibrary.o
+gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -o target/native-Linux-x86_64/libjlinenative.so target/native-Linux-x86_64/jlinenative.o target/native-Linux-x86_64/clibrary.o target/native-Linux-x86_64/kernel32.o -shared -static-libgcc -lutil -Wl,-z,relro,-z,now 
+cp target/native-Linux-x86_64/libjlinenative.so src/main/resources/org/jline/nativ/Linux/x86_64/libjlinenative.so
+cp target/native-Linux-x86_64/libjlinenative.so target/classes/org/jline/nativ/Linux/x86_64/libjlinenative.so
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  783G   93G  90% /
+rm -rf target/native-Linux-x86_64
+running: gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-x86_64/jlinenative.o
+running: gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-x86_64/clibrary.o
+running: gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-x86_64/kernel32.o
+gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-x86_64/jlinenative.o
+gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-x86_64/clibrary.o
+gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-x86_64/kernel32.o
+gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -o target/native-Linux-x86_64/libjlinenative.so target/native-Linux-x86_64/jlinenative.o target/native-Linux-x86_64/clibrary.o target/native-Linux-x86_64/kernel32.o -shared -static-libgcc -lutil -Wl,-z,relro,-z,now 
+cp target/native-Linux-x86_64/libjlinenative.so src/main/resources/org/jline/nativ/Linux/x86_64/libjlinenative.so
+cp target/native-Linux-x86_64/libjlinenative.so target/classes/org/jline/nativ/Linux/x86_64/libjlinenative.so
+Sysroot: /
+/job/out/stock-x86_64.so RTLD_LAZY JNI export resolved
+/job/out/stock-x86_64.so RTLD_NOW JNI export resolved
+/job/out/patched-x86_64.so RTLD_LAZY JNI export resolved
+/job/out/patched-x86_64.so RTLD_NOW JNI export resolved

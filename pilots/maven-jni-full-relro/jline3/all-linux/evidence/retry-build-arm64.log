@@ -1,0 +1,32 @@
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  783G   93G  90% /
+/usr/aarch64-linux-gnu/bin/gcc
+aarch64-linux-gnu
+6.3.0
+GNU ld (GNU Binutils for Debian) 2.28
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  783G   93G  90% /
+rm -rf target/native-Linux-arm64
+running: gcc -Itarget/native-Linux-arm64 -I/include -Itarget/inc -Itarget/inc/unix -Os -march=armv8-a -fPIC -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-arm64/jlinenative.o
+running: gcc -Itarget/native-Linux-arm64 -I/include -Itarget/inc -Itarget/inc/unix -Os -march=armv8-a -fPIC -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-arm64/clibrary.o
+running: gcc -Itarget/native-Linux-arm64 -I/include -Itarget/inc -Itarget/inc/unix -Os -march=armv8-a -fPIC -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-arm64/kernel32.o
+gcc -Itarget/native-Linux-arm64 -I/include -Itarget/inc -Itarget/inc/unix -Os -march=armv8-a -fPIC -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-arm64/kernel32.o
+gcc -Itarget/native-Linux-arm64 -I/include -Itarget/inc -Itarget/inc/unix -Os -march=armv8-a -fPIC -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-arm64/jlinenative.o
+gcc -Itarget/native-Linux-arm64 -I/include -Itarget/inc -Itarget/inc/unix -Os -march=armv8-a -fPIC -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-arm64/clibrary.o
+gcc -Itarget/native-Linux-arm64 -I/include -Itarget/inc -Itarget/inc/unix -Os -march=armv8-a -fPIC -fvisibility=hidden  -o target/native-Linux-arm64/libjlinenative.so target/native-Linux-arm64/jlinenative.o target/native-Linux-arm64/clibrary.o target/native-Linux-arm64/kernel32.o -shared -static-libgcc -lutil 
+cp target/native-Linux-arm64/libjlinenative.so src/main/resources/org/jline/nativ/Linux/arm64/libjlinenative.so
+cp target/native-Linux-arm64/libjlinenative.so target/classes/org/jline/nativ/Linux/arm64/libjlinenative.so
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  783G   93G  90% /
+rm -rf target/native-Linux-arm64
+running: gcc -Itarget/native-Linux-arm64 -I/include -Itarget/inc -Itarget/inc/unix -Os -march=armv8-a -fPIC -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-arm64/jlinenative.o
+running: gcc -Itarget/native-Linux-arm64 -I/include -Itarget/inc -Itarget/inc/unix -Os -march=armv8-a -fPIC -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-arm64/clibrary.o
+running: gcc -Itarget/native-Linux-arm64 -I/include -Itarget/inc -Itarget/inc/unix -Os -march=armv8-a -fPIC -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-arm64/kernel32.o
+gcc -Itarget/native-Linux-arm64 -I/include -Itarget/inc -Itarget/inc/unix -Os -march=armv8-a -fPIC -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-arm64/jlinenative.o
+gcc -Itarget/native-Linux-arm64 -I/include -Itarget/inc -Itarget/inc/unix -Os -march=armv8-a -fPIC -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-arm64/clibrary.o
+gcc -Itarget/native-Linux-arm64 -I/include -Itarget/inc -Itarget/inc/unix -Os -march=armv8-a -fPIC -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-arm64/kernel32.o
+gcc -Itarget/native-Linux-arm64 -I/include -Itarget/inc -Itarget/inc/unix -Os -march=armv8-a -fPIC -fvisibility=hidden  -o target/native-Linux-arm64/libjlinenative.so target/native-Linux-arm64/jlinenative.o target/native-Linux-arm64/clibrary.o target/native-Linux-arm64/kernel32.o -shared -static-libgcc -lutil -Wl,-z,relro,-z,now 
+cp target/native-Linux-arm64/libjlinenative.so src/main/resources/org/jline/nativ/Linux/arm64/libjlinenative.so
+cp target/native-Linux-arm64/libjlinenative.so target/classes/org/jline/nativ/Linux/arm64/libjlinenative.so
+Sysroot: /
+/usr/aarch64-linux-gnu/lib/ld-linux-aarch64.so.1

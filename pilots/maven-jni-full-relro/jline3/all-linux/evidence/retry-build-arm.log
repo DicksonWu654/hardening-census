@@ -1,0 +1,32 @@
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  784G   92G  90% /
+/usr/arm-linux-gnueabi/bin/gcc
+arm-linux-gnueabi
+6.3.0
+GNU ld (GNU Binutils for Debian) 2.28
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  784G   92G  90% /
+rm -rf target/native-Linux-arm
+running: gcc -Itarget/native-Linux-arm -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -mfloat-abi=softfp -mfpu=vfp -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-arm/jlinenative.o
+running: gcc -Itarget/native-Linux-arm -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -mfloat-abi=softfp -mfpu=vfp -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-arm/clibrary.o
+running: gcc -Itarget/native-Linux-arm -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -mfloat-abi=softfp -mfpu=vfp -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-arm/kernel32.o
+gcc -Itarget/native-Linux-arm -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -mfloat-abi=softfp -mfpu=vfp -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-arm/jlinenative.o
+gcc -Itarget/native-Linux-arm -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -mfloat-abi=softfp -mfpu=vfp -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-arm/clibrary.o
+gcc -Itarget/native-Linux-arm -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -mfloat-abi=softfp -mfpu=vfp -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-arm/kernel32.o
+gcc -Itarget/native-Linux-arm -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -mfloat-abi=softfp -mfpu=vfp -fvisibility=hidden  -o target/native-Linux-arm/libjlinenative.so target/native-Linux-arm/jlinenative.o target/native-Linux-arm/clibrary.o target/native-Linux-arm/kernel32.o -shared -static-libgcc -lutil 
+cp target/native-Linux-arm/libjlinenative.so src/main/resources/org/jline/nativ/Linux/arm/libjlinenative.so
+cp target/native-Linux-arm/libjlinenative.so target/classes/org/jline/nativ/Linux/arm/libjlinenative.so
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  784G   92G  90% /
+rm -rf target/native-Linux-arm
+running: gcc -Itarget/native-Linux-arm -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -mfloat-abi=softfp -mfpu=vfp -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-arm/jlinenative.o
+running: gcc -Itarget/native-Linux-arm -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -mfloat-abi=softfp -mfpu=vfp -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-arm/clibrary.o
+running: gcc -Itarget/native-Linux-arm -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -mfloat-abi=softfp -mfpu=vfp -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-arm/kernel32.o
+gcc -Itarget/native-Linux-arm -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -mfloat-abi=softfp -mfpu=vfp -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-arm/kernel32.o
+gcc -Itarget/native-Linux-arm -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -mfloat-abi=softfp -mfpu=vfp -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-arm/clibrary.o
+gcc -Itarget/native-Linux-arm -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -mfloat-abi=softfp -mfpu=vfp -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-arm/jlinenative.o
+gcc -Itarget/native-Linux-arm -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -mfloat-abi=softfp -mfpu=vfp -fvisibility=hidden  -o target/native-Linux-arm/libjlinenative.so target/native-Linux-arm/jlinenative.o target/native-Linux-arm/clibrary.o target/native-Linux-arm/kernel32.o -shared -static-libgcc -lutil -Wl,-z,relro,-z,now 
+cp target/native-Linux-arm/libjlinenative.so src/main/resources/org/jline/nativ/Linux/arm/libjlinenative.so
+cp target/native-Linux-arm/libjlinenative.so target/classes/org/jline/nativ/Linux/arm/libjlinenative.so
+Sysroot: /
+/usr/arm-linux-gnueabi/lib/ld-linux.so.3

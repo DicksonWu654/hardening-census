@@ -1,0 +1,73 @@
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  785G   91G  90% /
+Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+Maven home: /usr/share/maven
+Java version: 25.0.1, vendor: Eclipse Adoptium, runtime: /opt/java/openjdk
+Default locale: en_US, platform encoding: UTF-8
+OS name: "linux", version: "6.8.0-151-generic", arch: "amd64", family: "unix"
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  785G   91G  90% /
+Verifying stock
+stock Maven exit 0
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.119 s -- in org.jline.terminal.impl.StrictCloseTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.242 s -- in org.jline.terminal.impl.HeldStreamReferenceTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.038 s -- in org.jline.terminal.impl.DumbTerminalProviderTest
+[INFO] Tests run: 43, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.261 s -- in org.jline.terminal.impl.DecModeProbeTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in org.jline.terminal.impl.KittyKeyboardSupportTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.061 s -- in org.jline.terminal.impl.DoubleSizeCharactersTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.201 s -- in org.jline.terminal.impl.SignalInterceptionTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in org.jline.terminal.impl.TermiosMappingRoundtripTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.857 s -- in org.jline.terminal.impl.LineDisciplineTerminalTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in org.jline.terminal.impl.MouseSupportTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.155 s -- in org.jline.terminal.impl.SixelGraphicsTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in org.jline.terminal.impl.AbstractPtyTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.324 s -- in org.jline.terminal.impl.TerminalProbeTimeoutTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in org.jline.terminal.impl.exec.ExecPtyTest
+[INFO] Tests run: 701, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.111 s -- in org.jline.terminal.impl.jni.JniTerminalProviderTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in org.jline.terminal.impl.jni.JniNativePtyTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 1
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in org.jline.jansi.AnsiStringTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in org.jline.jansi.io.AnsiOutputStreamTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.030 s -- in org.jline.jansi.AnsiRendererTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in org.jline.jansi.EncodingTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.118 s -- in org.jline.jansi.InstallUninstallTest
+[INFO] Tests run: 109, Failures: 0, Errors: 0, Skipped: 1
+[INFO] BUILD SUCCESS
+native/target/jline-native-4.7.1-11-g84d7bbfc.jar bash: line 17: unzip: command not found
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  -
+jansi/target/jansi-4.7.1-11-g84d7bbfc.jar bash: line 17: unzip: command not found
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  -
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  777G   99G  89% /
+Verifying patched
+patched Maven exit 0
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.131 s -- in org.jline.terminal.impl.StrictCloseTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.278 s -- in org.jline.terminal.impl.HeldStreamReferenceTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.031 s -- in org.jline.terminal.impl.DumbTerminalProviderTest
+[INFO] Tests run: 43, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.300 s -- in org.jline.terminal.impl.DecModeProbeTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in org.jline.terminal.impl.KittyKeyboardSupportTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.710 s -- in org.jline.terminal.impl.DoubleSizeCharactersTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.212 s -- in org.jline.terminal.impl.SignalInterceptionTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in org.jline.terminal.impl.TermiosMappingRoundtripTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.954 s -- in org.jline.terminal.impl.LineDisciplineTerminalTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in org.jline.terminal.impl.MouseSupportTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.158 s -- in org.jline.terminal.impl.SixelGraphicsTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.jline.terminal.impl.AbstractPtyTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.305 s -- in org.jline.terminal.impl.TerminalProbeTimeoutTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in org.jline.terminal.impl.exec.ExecPtyTest
+[INFO] Tests run: 701, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.130 s -- in org.jline.terminal.impl.jni.JniTerminalProviderTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in org.jline.terminal.impl.jni.JniNativePtyTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 1
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.jline.jansi.AnsiStringTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in org.jline.jansi.io.AnsiOutputStreamTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in org.jline.jansi.AnsiRendererTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in org.jline.jansi.EncodingTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.088 s -- in org.jline.jansi.InstallUninstallTest
+[INFO] Tests run: 109, Failures: 0, Errors: 0, Skipped: 1
+[INFO] BUILD SUCCESS
+native/target/jline-native-4.7.1-12-gd5621217.jar bash: line 17: unzip: command not found
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  -
+jansi/target/jansi-4.7.1-12-gd5621217.jar bash: line 17: unzip: command not found
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  -

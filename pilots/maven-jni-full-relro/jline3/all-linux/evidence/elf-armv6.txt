@@ -1,0 +1,390 @@
+Published member: org/jline/nativ/Linux/armv6/libjlinenative.so
+Stock matches published: True
+Stock and patched exports/imports/GLIBC versions/NEEDED match: True / True / True / True
+Published and stock exports/imports/GLIBC versions/NEEDED match: True / True / True / True
+
+build/out/published-armv6.so SHA-256 068dc5296a1c5351cd291d31bf76c67ac464e1df6e0ed92ad394b81f9a3f3b67
+GNU_RELRO True; immediate binding False; highest GLIBC requirement GLIBC_2.34
+ELF Header:
+  Magic:   7f 45 4c 46 01 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF32
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           ARM
+  Version:                           0x1
+  Entry point address:               0xa78
+  Start of program headers:          52 (bytes into file)
+  Start of section headers:          14224 (bytes into file)
+  Flags:                             0x5000400, Version5 EABI, hard-float ABI
+  Size of this header:               52 (bytes)
+  Size of program headers:           32 (bytes)
+  Number of program headers:         6
+  Size of section headers:           40 (bytes)
+  Number of section headers:         35
+  Section header string table index: 34
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  LOAD           0x000000 0x00000000 0x00000000 0x01eb4 0x01eb4 R E 0x10000
+  LOAD           0x001f10 0x00011f10 0x00011f10 0x0015c 0x0019c RW  0x10000
+  DYNAMIC        0x001f18 0x00011f18 0x00011f18 0x000e8 0x000e8 RW  0x4
+  NOTE           0x0000f4 0x000000f4 0x000000f4 0x00024 0x00024 R   0x4
+  GNU_STACK      0x000000 0x00000000 0x00000000 0x00000 0x00000 RW  0x10
+  GNU_RELRO      0x001f10 0x00011f10 0x00011f10 0x000f0 0x000f0 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .note.gnu.build-id .hash .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rel.dyn .rel.plt .init .plt .text .fini .rodata .eh_frame 
+   01     .init_array .fini_array .dynamic .got .data .bss 
+   02     .dynamic 
+   03     .note.gnu.build-id 
+   04     
+   05     .init_array .fini_array .dynamic 
+
+Dynamic section at offset 0x1f18 contains 25 entries:
+  Tag        Type                         Name/Value
+ 0x00000001 (NEEDED)                     Shared library: [libc.so.6]
+ 0x0000000c (INIT)                       0x974
+ 0x0000000d (FINI)                       0x1c50
+ 0x00000019 (INIT_ARRAY)                 0x11f10
+ 0x0000001b (INIT_ARRAYSZ)               4 (bytes)
+ 0x0000001a (FINI_ARRAY)                 0x11f14
+ 0x0000001c (FINI_ARRAYSZ)               4 (bytes)
+ 0x00000004 (HASH)                       0x118
+ 0x6ffffef5 (GNU_HASH)                   0x1fc
+ 0x00000005 (STRTAB)                     0x4c0
+ 0x00000006 (SYMTAB)                     0x260
+ 0x0000000a (STRSZ)                      855 (bytes)
+ 0x0000000b (SYMENT)                     16 (bytes)
+ 0x00000003 (PLTGOT)                     0x12000
+ 0x00000002 (PLTRELSZ)                   152 (bytes)
+ 0x00000014 (PLTREL)                     REL
+ 0x00000017 (JMPREL)                     0x8dc
+ 0x00000011 (REL)                        0x8a4
+ 0x00000012 (RELSZ)                      56 (bytes)
+ 0x00000013 (RELENT)                     8 (bytes)
+ 0x6ffffffe (VERNEED)                    0x864
+ 0x6fffffff (VERNEEDNUM)                 1
+ 0x6ffffff0 (VERSYM)                     0x818
+ 0x6ffffffa (RELCOUNT)                   3
+ 0x00000000 (NULL)                       0x0
+
+Version symbols section '.gnu.version' contains 38 entries:
+ Addr: 0x0000000000000818  Offset: 0x00000818  Link: 4 (.dynsym)
+  000:   0 (*local*)       0 (*local*)       0 (*local*)       2 (GLIBC_2.4)  
+  004:   2 (GLIBC_2.4)     2 (GLIBC_2.4)     1 (*global*)      2 (GLIBC_2.4)  
+  008:   3 (GLIBC_2.17)    2 (GLIBC_2.4)     2 (GLIBC_2.4)     2 (GLIBC_2.4)  
+  00c:   2 (GLIBC_2.4)     2 (GLIBC_2.4)     1 (*global*)      2 (GLIBC_2.4)  
+  010:   2 (GLIBC_2.4)     2 (GLIBC_2.4)     2 (GLIBC_2.4)     2 (GLIBC_2.4)  
+  014:   4 (GLIBC_2.34)    1 (*global*)      2 (GLIBC_2.4)     2 (GLIBC_2.4)  
+  018:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  01c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  020:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  024:   1 (*global*)      1 (*global*)   
+
+Version needs section '.gnu.version_r' contains 1 entry:
+ Addr: 0x0000000000000864  Offset: 0x00000864  Link: 5 (.dynstr)
+  000000: Version: 1  File: libc.so.6  Cnt: 3
+  0x0010:   Name: GLIBC_2.34  Flags: none  Version: 4
+  0x0020:   Name: GLIBC_2.17  Flags: none  Version: 3
+  0x0030:   Name: GLIBC_2.4  Flags: none  Version: 2
+
+Exports (14)
+JNI_OnLoad	FUNC	GLOBAL	DEFAULT	12
+Java_org_jline_nativ_CLibrary_00024Termios_init	FUNC	GLOBAL	DEFAULT	80
+Java_org_jline_nativ_CLibrary_00024WinSize_init	FUNC	GLOBAL	DEFAULT	80
+Java_org_jline_nativ_CLibrary_init	FUNC	GLOBAL	DEFAULT	360
+Java_org_jline_nativ_CLibrary_ioctl__IJLorg_jline_nativ_CLibrary_00024WinSize_2	FUNC	GLOBAL	DEFAULT	120
+Java_org_jline_nativ_CLibrary_ioctl__IJ_3I	FUNC	GLOBAL	DEFAULT	288
+Java_org_jline_nativ_CLibrary_isatty	FUNC	GLOBAL	DEFAULT	8
+Java_org_jline_nativ_CLibrary_openpty	FUNC	GLOBAL	DEFAULT	424
+Java_org_jline_nativ_CLibrary_pollForInput	FUNC	GLOBAL	DEFAULT	320
+Java_org_jline_nativ_CLibrary_tcgetattr	FUNC	GLOBAL	DEFAULT	80
+Java_org_jline_nativ_CLibrary_tcsetattr	FUNC	GLOBAL	DEFAULT	72
+Java_org_jline_nativ_CLibrary_ttyname	FUNC	GLOBAL	DEFAULT	100
+Java_org_jline_nativ_JLineLibrary_newFileDescriptor	FUNC	GLOBAL	DEFAULT	224
+Java_org_jline_nativ_JLineLibrary_newRedirectPipe	FUNC	GLOBAL	DEFAULT	224
+
+Imports (21)
+_ITM_deregisterTMCloneTable	NOTYPE	WEAK	DEFAULT
+_ITM_registerTMCloneTable	NOTYPE	WEAK	DEFAULT
+__cxa_finalize@GLIBC_2.4	FUNC	WEAK	DEFAULT
+__errno_location@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+__gmon_start__	NOTYPE	WEAK	DEFAULT
+calloc@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+cfgetispeed@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+cfgetospeed@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+cfsetispeed@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+cfsetospeed@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+clock_gettime@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+free@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+ioctl@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+isatty@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+memset@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+openpty@GLIBC_2.34	FUNC	GLOBAL	DEFAULT
+poll@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+raise@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+tcgetattr@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+tcsetattr@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+ttyname_r@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+
+build/out/stock-armv6.so SHA-256 068dc5296a1c5351cd291d31bf76c67ac464e1df6e0ed92ad394b81f9a3f3b67
+GNU_RELRO True; immediate binding False; highest GLIBC requirement GLIBC_2.34
+ELF Header:
+  Magic:   7f 45 4c 46 01 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF32
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           ARM
+  Version:                           0x1
+  Entry point address:               0xa78
+  Start of program headers:          52 (bytes into file)
+  Start of section headers:          14224 (bytes into file)
+  Flags:                             0x5000400, Version5 EABI, hard-float ABI
+  Size of this header:               52 (bytes)
+  Size of program headers:           32 (bytes)
+  Number of program headers:         6
+  Size of section headers:           40 (bytes)
+  Number of section headers:         35
+  Section header string table index: 34
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  LOAD           0x000000 0x00000000 0x00000000 0x01eb4 0x01eb4 R E 0x10000
+  LOAD           0x001f10 0x00011f10 0x00011f10 0x0015c 0x0019c RW  0x10000
+  DYNAMIC        0x001f18 0x00011f18 0x00011f18 0x000e8 0x000e8 RW  0x4
+  NOTE           0x0000f4 0x000000f4 0x000000f4 0x00024 0x00024 R   0x4
+  GNU_STACK      0x000000 0x00000000 0x00000000 0x00000 0x00000 RW  0x10
+  GNU_RELRO      0x001f10 0x00011f10 0x00011f10 0x000f0 0x000f0 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .note.gnu.build-id .hash .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rel.dyn .rel.plt .init .plt .text .fini .rodata .eh_frame 
+   01     .init_array .fini_array .dynamic .got .data .bss 
+   02     .dynamic 
+   03     .note.gnu.build-id 
+   04     
+   05     .init_array .fini_array .dynamic 
+
+Dynamic section at offset 0x1f18 contains 25 entries:
+  Tag        Type                         Name/Value
+ 0x00000001 (NEEDED)                     Shared library: [libc.so.6]
+ 0x0000000c (INIT)                       0x974
+ 0x0000000d (FINI)                       0x1c50
+ 0x00000019 (INIT_ARRAY)                 0x11f10
+ 0x0000001b (INIT_ARRAYSZ)               4 (bytes)
+ 0x0000001a (FINI_ARRAY)                 0x11f14
+ 0x0000001c (FINI_ARRAYSZ)               4 (bytes)
+ 0x00000004 (HASH)                       0x118
+ 0x6ffffef5 (GNU_HASH)                   0x1fc
+ 0x00000005 (STRTAB)                     0x4c0
+ 0x00000006 (SYMTAB)                     0x260
+ 0x0000000a (STRSZ)                      855 (bytes)
+ 0x0000000b (SYMENT)                     16 (bytes)
+ 0x00000003 (PLTGOT)                     0x12000
+ 0x00000002 (PLTRELSZ)                   152 (bytes)
+ 0x00000014 (PLTREL)                     REL
+ 0x00000017 (JMPREL)                     0x8dc
+ 0x00000011 (REL)                        0x8a4
+ 0x00000012 (RELSZ)                      56 (bytes)
+ 0x00000013 (RELENT)                     8 (bytes)
+ 0x6ffffffe (VERNEED)                    0x864
+ 0x6fffffff (VERNEEDNUM)                 1
+ 0x6ffffff0 (VERSYM)                     0x818
+ 0x6ffffffa (RELCOUNT)                   3
+ 0x00000000 (NULL)                       0x0
+
+Version symbols section '.gnu.version' contains 38 entries:
+ Addr: 0x0000000000000818  Offset: 0x00000818  Link: 4 (.dynsym)
+  000:   0 (*local*)       0 (*local*)       0 (*local*)       2 (GLIBC_2.4)  
+  004:   2 (GLIBC_2.4)     2 (GLIBC_2.4)     1 (*global*)      2 (GLIBC_2.4)  
+  008:   3 (GLIBC_2.17)    2 (GLIBC_2.4)     2 (GLIBC_2.4)     2 (GLIBC_2.4)  
+  00c:   2 (GLIBC_2.4)     2 (GLIBC_2.4)     1 (*global*)      2 (GLIBC_2.4)  
+  010:   2 (GLIBC_2.4)     2 (GLIBC_2.4)     2 (GLIBC_2.4)     2 (GLIBC_2.4)  
+  014:   4 (GLIBC_2.34)    1 (*global*)      2 (GLIBC_2.4)     2 (GLIBC_2.4)  
+  018:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  01c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  020:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  024:   1 (*global*)      1 (*global*)   
+
+Version needs section '.gnu.version_r' contains 1 entry:
+ Addr: 0x0000000000000864  Offset: 0x00000864  Link: 5 (.dynstr)
+  000000: Version: 1  File: libc.so.6  Cnt: 3
+  0x0010:   Name: GLIBC_2.34  Flags: none  Version: 4
+  0x0020:   Name: GLIBC_2.17  Flags: none  Version: 3
+  0x0030:   Name: GLIBC_2.4  Flags: none  Version: 2
+
+Exports (14)
+JNI_OnLoad	FUNC	GLOBAL	DEFAULT	12
+Java_org_jline_nativ_CLibrary_00024Termios_init	FUNC	GLOBAL	DEFAULT	80
+Java_org_jline_nativ_CLibrary_00024WinSize_init	FUNC	GLOBAL	DEFAULT	80
+Java_org_jline_nativ_CLibrary_init	FUNC	GLOBAL	DEFAULT	360
+Java_org_jline_nativ_CLibrary_ioctl__IJLorg_jline_nativ_CLibrary_00024WinSize_2	FUNC	GLOBAL	DEFAULT	120
+Java_org_jline_nativ_CLibrary_ioctl__IJ_3I	FUNC	GLOBAL	DEFAULT	288
+Java_org_jline_nativ_CLibrary_isatty	FUNC	GLOBAL	DEFAULT	8
+Java_org_jline_nativ_CLibrary_openpty	FUNC	GLOBAL	DEFAULT	424
+Java_org_jline_nativ_CLibrary_pollForInput	FUNC	GLOBAL	DEFAULT	320
+Java_org_jline_nativ_CLibrary_tcgetattr	FUNC	GLOBAL	DEFAULT	80
+Java_org_jline_nativ_CLibrary_tcsetattr	FUNC	GLOBAL	DEFAULT	72
+Java_org_jline_nativ_CLibrary_ttyname	FUNC	GLOBAL	DEFAULT	100
+Java_org_jline_nativ_JLineLibrary_newFileDescriptor	FUNC	GLOBAL	DEFAULT	224
+Java_org_jline_nativ_JLineLibrary_newRedirectPipe	FUNC	GLOBAL	DEFAULT	224
+
+Imports (21)
+_ITM_deregisterTMCloneTable	NOTYPE	WEAK	DEFAULT
+_ITM_registerTMCloneTable	NOTYPE	WEAK	DEFAULT
+__cxa_finalize@GLIBC_2.4	FUNC	WEAK	DEFAULT
+__errno_location@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+__gmon_start__	NOTYPE	WEAK	DEFAULT
+calloc@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+cfgetispeed@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+cfgetospeed@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+cfsetispeed@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+cfsetospeed@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+clock_gettime@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+free@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+ioctl@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+isatty@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+memset@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+openpty@GLIBC_2.34	FUNC	GLOBAL	DEFAULT
+poll@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+raise@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+tcgetattr@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+tcsetattr@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+ttyname_r@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+
+build/out/patched-armv6.so SHA-256 7346ac4aaf94cde71f9bfb7d09f85cc75066a9d40582c2b864213c20bb8b1065
+GNU_RELRO True; immediate binding True; highest GLIBC requirement GLIBC_2.34
+ELF Header:
+  Magic:   7f 45 4c 46 01 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF32
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           ARM
+  Version:                           0x1
+  Entry point address:               0xa78
+  Start of program headers:          52 (bytes into file)
+  Start of section headers:          18216 (bytes into file)
+  Flags:                             0x5000400, Version5 EABI, hard-float ABI
+  Size of this header:               52 (bytes)
+  Size of program headers:           32 (bytes)
+  Number of program headers:         6
+  Size of section headers:           40 (bytes)
+  Number of section headers:         35
+  Section header string table index: 34
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  LOAD           0x000000 0x00000000 0x00000000 0x01eb4 0x01eb4 R E 0x10000
+  LOAD           0x002e98 0x00012e98 0x00012e98 0x0016c 0x001ac RW  0x10000
+  DYNAMIC        0x002ea0 0x00012ea0 0x00012ea0 0x000f8 0x000f8 RW  0x4
+  NOTE           0x0000f4 0x000000f4 0x000000f4 0x00024 0x00024 R   0x4
+  GNU_STACK      0x000000 0x00000000 0x00000000 0x00000 0x00000 RW  0x10
+  GNU_RELRO      0x002e98 0x00012e98 0x00012e98 0x00168 0x00168 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .note.gnu.build-id .hash .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rel.dyn .rel.plt .init .plt .text .fini .rodata .eh_frame 
+   01     .init_array .fini_array .dynamic .got .data .bss 
+   02     .dynamic 
+   03     .note.gnu.build-id 
+   04     
+   05     .init_array .fini_array .dynamic .got 
+
+Dynamic section at offset 0x2ea0 contains 27 entries:
+  Tag        Type                         Name/Value
+ 0x00000001 (NEEDED)                     Shared library: [libc.so.6]
+ 0x0000000c (INIT)                       0x974
+ 0x0000000d (FINI)                       0x1c50
+ 0x00000019 (INIT_ARRAY)                 0x12e98
+ 0x0000001b (INIT_ARRAYSZ)               4 (bytes)
+ 0x0000001a (FINI_ARRAY)                 0x12e9c
+ 0x0000001c (FINI_ARRAYSZ)               4 (bytes)
+ 0x00000004 (HASH)                       0x118
+ 0x6ffffef5 (GNU_HASH)                   0x1fc
+ 0x00000005 (STRTAB)                     0x4c0
+ 0x00000006 (SYMTAB)                     0x260
+ 0x0000000a (STRSZ)                      855 (bytes)
+ 0x0000000b (SYMENT)                     16 (bytes)
+ 0x00000003 (PLTGOT)                     0x12f98
+ 0x00000002 (PLTRELSZ)                   152 (bytes)
+ 0x00000014 (PLTREL)                     REL
+ 0x00000017 (JMPREL)                     0x8dc
+ 0x00000011 (REL)                        0x8a4
+ 0x00000012 (RELSZ)                      56 (bytes)
+ 0x00000013 (RELENT)                     8 (bytes)
+ 0x00000018 (BIND_NOW)                   
+ 0x6ffffffb (FLAGS_1)                    Flags: NOW
+ 0x6ffffffe (VERNEED)                    0x864
+ 0x6fffffff (VERNEEDNUM)                 1
+ 0x6ffffff0 (VERSYM)                     0x818
+ 0x6ffffffa (RELCOUNT)                   3
+ 0x00000000 (NULL)                       0x0
+
+Version symbols section '.gnu.version' contains 38 entries:
+ Addr: 0x0000000000000818  Offset: 0x00000818  Link: 4 (.dynsym)
+  000:   0 (*local*)       0 (*local*)       0 (*local*)       2 (GLIBC_2.4)  
+  004:   2 (GLIBC_2.4)     2 (GLIBC_2.4)     1 (*global*)      2 (GLIBC_2.4)  
+  008:   3 (GLIBC_2.17)    2 (GLIBC_2.4)     2 (GLIBC_2.4)     2 (GLIBC_2.4)  
+  00c:   2 (GLIBC_2.4)     2 (GLIBC_2.4)     1 (*global*)      2 (GLIBC_2.4)  
+  010:   2 (GLIBC_2.4)     2 (GLIBC_2.4)     2 (GLIBC_2.4)     2 (GLIBC_2.4)  
+  014:   4 (GLIBC_2.34)    1 (*global*)      2 (GLIBC_2.4)     2 (GLIBC_2.4)  
+  018:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  01c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  020:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  024:   1 (*global*)      1 (*global*)   
+
+Version needs section '.gnu.version_r' contains 1 entry:
+ Addr: 0x0000000000000864  Offset: 0x00000864  Link: 5 (.dynstr)
+  000000: Version: 1  File: libc.so.6  Cnt: 3
+  0x0010:   Name: GLIBC_2.34  Flags: none  Version: 4
+  0x0020:   Name: GLIBC_2.17  Flags: none  Version: 3
+  0x0030:   Name: GLIBC_2.4  Flags: none  Version: 2
+
+Exports (14)
+JNI_OnLoad	FUNC	GLOBAL	DEFAULT	12
+Java_org_jline_nativ_CLibrary_00024Termios_init	FUNC	GLOBAL	DEFAULT	80
+Java_org_jline_nativ_CLibrary_00024WinSize_init	FUNC	GLOBAL	DEFAULT	80
+Java_org_jline_nativ_CLibrary_init	FUNC	GLOBAL	DEFAULT	360
+Java_org_jline_nativ_CLibrary_ioctl__IJLorg_jline_nativ_CLibrary_00024WinSize_2	FUNC	GLOBAL	DEFAULT	120
+Java_org_jline_nativ_CLibrary_ioctl__IJ_3I	FUNC	GLOBAL	DEFAULT	288
+Java_org_jline_nativ_CLibrary_isatty	FUNC	GLOBAL	DEFAULT	8
+Java_org_jline_nativ_CLibrary_openpty	FUNC	GLOBAL	DEFAULT	424
+Java_org_jline_nativ_CLibrary_pollForInput	FUNC	GLOBAL	DEFAULT	320
+Java_org_jline_nativ_CLibrary_tcgetattr	FUNC	GLOBAL	DEFAULT	80
+Java_org_jline_nativ_CLibrary_tcsetattr	FUNC	GLOBAL	DEFAULT	72
+Java_org_jline_nativ_CLibrary_ttyname	FUNC	GLOBAL	DEFAULT	100
+Java_org_jline_nativ_JLineLibrary_newFileDescriptor	FUNC	GLOBAL	DEFAULT	224
+Java_org_jline_nativ_JLineLibrary_newRedirectPipe	FUNC	GLOBAL	DEFAULT	224
+
+Imports (21)
+_ITM_deregisterTMCloneTable	NOTYPE	WEAK	DEFAULT
+_ITM_registerTMCloneTable	NOTYPE	WEAK	DEFAULT
+__cxa_finalize@GLIBC_2.4	FUNC	WEAK	DEFAULT
+__errno_location@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+__gmon_start__	NOTYPE	WEAK	DEFAULT
+calloc@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+cfgetispeed@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+cfgetospeed@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+cfsetispeed@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+cfsetospeed@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+clock_gettime@GLIBC_2.17	FUNC	GLOBAL	DEFAULT
+free@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+ioctl@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+isatty@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+memset@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+openpty@GLIBC_2.34	FUNC	GLOBAL	DEFAULT
+poll@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+raise@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+tcgetattr@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+tcsetattr@GLIBC_2.4	FUNC	GLOBAL	DEFAULT
+ttyname_r@GLIBC_2.4	FUNC	GLOBAL	DEFAULT

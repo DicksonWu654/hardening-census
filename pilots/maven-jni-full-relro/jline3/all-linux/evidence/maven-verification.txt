@@ -1,0 +1,48 @@
+stock: mvn -B -ntp -pl native,terminal-jni,jansi -am verify
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 701, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 1
+[INFO] Tests run: 109, Failures: 0, Errors: 0, Skipped: 1
+Total 818, failures 0, errors 0, skipped 2, BUILD SUCCESS
+Rebuilt x86_64 SHA-256 bf904b5b7f1c58d4d339c61d8813b8b23ebda68f888eb9e80a5193fe409d4b61
+native/target/jline-native-4.7.1-11-g84d7bbfc.jar bf904b5b7f1c58d4d339c61d8813b8b23ebda68f888eb9e80a5193fe409d4b61 matches rebuild byte for byte
+jansi/target/jansi-4.7.1-11-g84d7bbfc.jar bf904b5b7f1c58d4d339c61d8813b8b23ebda68f888eb9e80a5193fe409d4b61 matches rebuild byte for byte
+native JVM observations
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[1.217s][info][library] Loaded library /tmp/jlinenative-unknown-588edd1381d8561f-libjlinenative.so, handle 0x0000794ba45883d0'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[1.240s][info][library] Found Java_org_jline_nativ_JLineLibrary_newRedirectPipe in library with handle 0x0000794ba45883d0'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[1.252s][info][library] Found Java_org_jline_nativ_JLineLibrary_newFileDescriptor in library with handle 0x0000794ba45883d0'.
+terminal-jni JVM observations
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.762s][info][library] Loaded library /tmp/jlinenative-4.7.111847-97b0c443286a0a80-libjlinenative.so, handle 0x00007e16685c2250'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.764s][info][library] Found Java_org_jline_nativ_CLibrary_init in library with handle 0x00007e16685c2250'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.764s][info][library] Found Java_org_jline_nativ_CLibrary_openpty in library with handle 0x00007e16685c2250'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.766s][info][library] Found Java_org_jline_nativ_JLineLibrary_newFileDescriptor in library with handle 0x00007e16685c2250'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.784s][info][library] Found Java_org_jline_nativ_CLibrary_00024Termios_init in library with handle 0x00007e16685c2250'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.784s][info][library] Found Java_org_jline_nativ_CLibrary_tcgetattr in library with handle 0x00007e16685c2250'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.788s][info][library] Found Java_org_jline_nativ_CLibrary_pollForInput in library with handle 0x00007e16685c2250'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.833s][info][library] Found Java_org_jline_nativ_CLibrary_tcsetattr in library with handle 0x00007e16685c2250'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.848s][info][library] Found Java_org_jline_nativ_CLibrary_isatty in library with handle 0x00007e16685c2250'.
+
+patched: mvn -B -ntp -pl native,terminal-jni,jansi -am verify
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 701, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 1
+[INFO] Tests run: 109, Failures: 0, Errors: 0, Skipped: 1
+Total 818, failures 0, errors 0, skipped 2, BUILD SUCCESS
+Rebuilt x86_64 SHA-256 bf904b5b7f1c58d4d339c61d8813b8b23ebda68f888eb9e80a5193fe409d4b61
+native/target/jline-native-4.7.1-12-gd5621217.jar bf904b5b7f1c58d4d339c61d8813b8b23ebda68f888eb9e80a5193fe409d4b61 matches rebuild byte for byte
+jansi/target/jansi-4.7.1-12-gd5621217.jar bf904b5b7f1c58d4d339c61d8813b8b23ebda68f888eb9e80a5193fe409d4b61 matches rebuild byte for byte
+native JVM observations
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.839s][info][library] Loaded library /tmp/jlinenative-unknown-bddd60e318f58435-libjlinenative.so, handle 0x00007bd750246b80'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.872s][info][library] Found Java_org_jline_nativ_JLineLibrary_newRedirectPipe in library with handle 0x00007bd750246b80'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.905s][info][library] Found Java_org_jline_nativ_JLineLibrary_newFileDescriptor in library with handle 0x00007bd750246b80'.
+terminal-jni JVM observations
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.793s][info][library] Loaded library /tmp/jlinenative-4.7.1125621217-daf19ad39770ef76-libjlinenative.so, handle 0x000079f9685992c0'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.795s][info][library] Found Java_org_jline_nativ_CLibrary_init in library with handle 0x000079f9685992c0'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.796s][info][library] Found Java_org_jline_nativ_CLibrary_openpty in library with handle 0x000079f9685992c0'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.805s][info][library] Found Java_org_jline_nativ_JLineLibrary_newFileDescriptor in library with handle 0x000079f9685992c0'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.815s][info][library] Found Java_org_jline_nativ_CLibrary_00024Termios_init in library with handle 0x000079f9685992c0'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.815s][info][library] Found Java_org_jline_nativ_CLibrary_tcgetattr in library with handle 0x000079f9685992c0'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.818s][info][library] Found Java_org_jline_nativ_CLibrary_pollForInput in library with handle 0x000079f9685992c0'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.861s][info][library] Found Java_org_jline_nativ_CLibrary_tcsetattr in library with handle 0x000079f9685992c0'.
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '[0.869s][info][library] Found Java_org_jline_nativ_CLibrary_isatty in library with handle 0x000079f9685992c0'.
+

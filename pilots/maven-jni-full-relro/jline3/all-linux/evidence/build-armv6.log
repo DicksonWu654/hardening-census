@@ -1,0 +1,36 @@
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  783G   93G  90% /
+/usr/xcc/armv6-unknown-linux-gnueabihf/bin/armv6-unknown-linux-gnueabihf-gcc
+armv6-unknown-linux-gnueabihf
+11.3.0
+GNU ld (crosstool-NG 1.25.0.26_db6f703) 2.37
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  783G   93G  90% /
+rm -rf target/native-Linux-armv6
+running: armv6-unknown-linux-gnueabihf-gcc -Itarget/native-Linux-armv6 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-armv6/jlinenative.o
+running: armv6-unknown-linux-gnueabihf-gcc -Itarget/native-Linux-armv6 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-armv6/clibrary.o
+armv6-unknown-linux-gnueabihf-gcc -Itarget/native-Linux-armv6 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-armv6/jlinenative.o
+armv6-unknown-linux-gnueabihf-gcc -Itarget/native-Linux-armv6 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-armv6/clibrary.o
+running: armv6-unknown-linux-gnueabihf-gcc -Itarget/native-Linux-armv6 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-armv6/kernel32.o
+armv6-unknown-linux-gnueabihf-gcc -Itarget/native-Linux-armv6 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-armv6/kernel32.o
+armv6-unknown-linux-gnueabihf-gcc -Itarget/native-Linux-armv6 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -o target/native-Linux-armv6/libjlinenative.so target/native-Linux-armv6/jlinenative.o target/native-Linux-armv6/clibrary.o target/native-Linux-armv6/kernel32.o -shared -static-libgcc -lutil 
+cp target/native-Linux-armv6/libjlinenative.so src/main/resources/org/jline/nativ/Linux/armv6/libjlinenative.so
+cp target/native-Linux-armv6/libjlinenative.so target/classes/org/jline/nativ/Linux/armv6/libjlinenative.so
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  783G   93G  90% /
+rm -rf target/native-Linux-armv6
+running: armv6-unknown-linux-gnueabihf-gcc -Itarget/native-Linux-armv6 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-armv6/jlinenative.o
+running: armv6-unknown-linux-gnueabihf-gcc -Itarget/native-Linux-armv6 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-armv6/clibrary.o
+armv6-unknown-linux-gnueabihf-gcc -Itarget/native-Linux-armv6 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-armv6/jlinenative.o
+armv6-unknown-linux-gnueabihf-gcc -Itarget/native-Linux-armv6 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-armv6/clibrary.o
+running: armv6-unknown-linux-gnueabihf-gcc -Itarget/native-Linux-armv6 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-armv6/kernel32.o
+armv6-unknown-linux-gnueabihf-gcc -Itarget/native-Linux-armv6 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-armv6/kernel32.o
+armv6-unknown-linux-gnueabihf-gcc -Itarget/native-Linux-armv6 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -o target/native-Linux-armv6/libjlinenative.so target/native-Linux-armv6/jlinenative.o target/native-Linux-armv6/clibrary.o target/native-Linux-armv6/kernel32.o -shared -static-libgcc -lutil -Wl,-z,relro,-z,now 
+cp target/native-Linux-armv6/libjlinenative.so src/main/resources/org/jline/nativ/Linux/armv6/libjlinenative.so
+cp target/native-Linux-armv6/libjlinenative.so target/classes/org/jline/nativ/Linux/armv6/libjlinenative.so
+Sysroot: /usr/xcc/armv6-unknown-linux-gnueabihf/armv6-unknown-linux-gnueabihf/sysroot
+qemu-arm version 7.2.22 (Debian 1:7.2+dfsg-7+deb12u18+b3)
+/job/out/stock-armv6.so RTLD_LAZY JNI export resolved
+/job/out/stock-armv6.so RTLD_NOW JNI export resolved
+/job/out/patched-armv6.so RTLD_LAZY JNI export resolved
+/job/out/patched-armv6.so RTLD_NOW JNI export resolved

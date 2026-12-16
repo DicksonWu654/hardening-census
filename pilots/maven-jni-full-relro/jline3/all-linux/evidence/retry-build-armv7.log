@@ -1,0 +1,33 @@
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  783G   93G  90% /
+/usr/arm-linux-gnueabihf/bin/gcc
+arm-linux-gnueabihf
+6.3.0
+GNU ld (GNU Binutils for Debian) 2.28
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  783G   93G  90% /
+rm -rf target/native-Linux-armv7
+running: gcc -Itarget/native-Linux-armv7 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-armv7/jlinenative.o
+running: gcc -Itarget/native-Linux-armv7 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-armv7/clibrary.o
+running: gcc -Itarget/native-Linux-armv7 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-armv7/kernel32.o
+gcc -Itarget/native-Linux-armv7 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-armv7/jlinenative.o
+gcc -Itarget/native-Linux-armv7 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-armv7/clibrary.o
+gcc -Itarget/native-Linux-armv7 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-armv7/kernel32.o
+gcc -Itarget/native-Linux-armv7 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -o target/native-Linux-armv7/libjlinenative.so target/native-Linux-armv7/jlinenative.o target/native-Linux-armv7/clibrary.o target/native-Linux-armv7/kernel32.o -shared -static-libgcc -lutil 
+cp target/native-Linux-armv7/libjlinenative.so src/main/resources/org/jline/nativ/Linux/armv7/libjlinenative.so
+cp target/native-Linux-armv7/libjlinenative.so target/classes/org/jline/nativ/Linux/armv7/libjlinenative.so
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  783G   93G  90% /
+rm -rf target/native-Linux-armv7
+running: gcc -Itarget/native-Linux-armv7 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-armv7/jlinenative.o
+running: gcc -Itarget/native-Linux-armv7 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-armv7/clibrary.o
+running: gcc -Itarget/native-Linux-armv7 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-armv7/kernel32.o
+gcc -Itarget/native-Linux-armv7 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-armv7/clibrary.o
+gcc -Itarget/native-Linux-armv7 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-armv7/jlinenative.o
+gcc -Itarget/native-Linux-armv7 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-armv7/kernel32.o
+gcc -Itarget/native-Linux-armv7 -I/include -Itarget/inc -Itarget/inc/unix -Os -mfloat-abi=hard -mfpu=vfp -fPIC -fvisibility=hidden  -o target/native-Linux-armv7/libjlinenative.so target/native-Linux-armv7/jlinenative.o target/native-Linux-armv7/clibrary.o target/native-Linux-armv7/kernel32.o -shared -static-libgcc -lutil -Wl,-z,relro,-z,now 
+cp target/native-Linux-armv7/libjlinenative.so src/main/resources/org/jline/nativ/Linux/armv7/libjlinenative.so
+cp target/native-Linux-armv7/libjlinenative.so target/classes/org/jline/nativ/Linux/armv7/libjlinenative.so
+Sysroot: /
+/usr/arm-linux-gnueabihf/lib/ld-linux-armhf.so.3
+/usr/arm-linux-gnueabihf/lib/ld-linux.so.3
