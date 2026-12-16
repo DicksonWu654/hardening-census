@@ -1,0 +1,8 @@
+{
+  "CIBW_ARCHS": "x86_64",
+  "CIBW_BUILD": "cp313-manylinux_x86_64",
+  "CIBW_CACHE_PATH": "/srv/manylinux-trial/tmp/psutil.ps13d3t8/cache",
+  "CIBW_CONTAINER_ENGINE": "docker; disable-host-mount: true; create_args: --cpus=4 --cpuset-cpus=4,5,6,7 --label=org.hardening-census.trial=psutil --mount=type=bind,source=/srv/manylinux-trial/psutil-test-constraints.txt,target=/trial-psutil-constraints.txt,readonly",
+  "CIBW_MANYLINUX_X86_64_IMAGE": "quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e",
+  "CIBW_TEST_ENVIRONMENT": "PIP_CONSTRAINT=/trial-psutil-constraints.txt"
+}

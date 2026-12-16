@@ -1,0 +1,1319 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/matplotlib.nmefeyyn/stock/wheelhouse", "/srv/manylinux-trial/tmp/matplotlib.nmefeyyn/sdist/matplotlib-3.11.2.tar.gz"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/cibw-sdist-j6y4atd1/matplotlib-3.11.2/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: *-musllinux_aarch64
+    requires_python: >=3.11
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/matplotlib.nmefeyyn/stock/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/cibw-sdist-j6y4atd1/matplotlib-3.11.2
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: 
+  before_build: rm -rf {package}/build
+  before_test: 
+  build_frontend: build
+  build_verbosity: 0
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=4,5,6,7', '--label=org.hardening-census.trial=matplotlib')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+  manylinux_images: 
+    x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: python {package}/ci/check_version_number.py
+  test_environment: 
+    PIP_PREFER_BINARY=true
+  test_extras: 
+  test_groups: 
+  test_requires: 
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/matplotlib.nmefeyyn/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e --format '{{.Os}}/{{.Architecture}}'
+694836f61cf55638a5bc936cd4292ec2a9fad3a6ae834908e02d02801732f4e6
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.66s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.19s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.11s
+Running before_build...
+
+    + sh -c 'rm -rf /project/build'
+
+                                                                       ✓ 0.00s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - meson-python>=0.13.2,!=0.17.*
+  - pybind11>=2.13.2,!=2.13.3
+  - setuptools_scm>=7,<10
+* Getting build dependencies for wheel...
+* Installing packages in isolated environment:
+  - ninja >= 1.8.2
+* Installed build dependency versions:
+  - meson-python==0.22.1
+  - ninja==1.13.2
+  - pybind11==3.1.0
+  - setuptools-scm==9.2.2
+* Building wheel...
++ meson setup /project /project/.mesonpy-thl7pdx8 -Dbuildtype=release -Db_ndebug=if-release -Db_vscrt=md --native-file=/project/.mesonpy-thl7pdx8/meson-python-native-file.ini
+The Meson build system
+Version: 1.12.1
+Source dir: /project
+Build dir: /project/.mesonpy-thl7pdx8
+Build type: native build
+Program python found: YES 3.13.18 3.13.18
+Project name: matplotlib
+Project version: 3.11.2
+C compiler for the host machine: cc (gcc 14.2.1 "cc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)")
+C linker for the host machine: cc ld.bfd 10.1
+C++ compiler for the host machine: c++ (gcc 14.2.1 "c++ (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)")
+C++ linker for the host machine: c++ ld.bfd 10.1
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Program python found: YES (/tmp/build-env-6pckxi4t/bin/python)
+Found pkg-config: YES (/usr/bin/pkg-config) 1.4.2
+Run-time dependency python found: YES 3.13
+Found pkg-config: YES (/usr/bin/pkg-config) 1.4.2
+pybind11-config found: YES (/tmp/build-env-6pckxi4t/bin/pybind11-config) 3.1.0
+Run-time dependency pybind11 found: YES 3.1.0
+Downloading freetype2 source from https://download.savannah.nongnu.org/releases/freetype/freetype-2.14.3.tar.xz
+Applying diff file "freetype-2.14.1-static-harfbuzz.patch"
+Applying diff file "freetype-2.14.1-wasm-visibility.patch"
+
+Executing subproject freetype2 for machine: host 
+
+freetype2| Project name: freetype2
+freetype2| Project version: 2.14.3
+freetype2| C compiler for the host machine: cc (gcc 14.2.1 "cc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)")
+freetype2| C linker for the host machine: cc ld.bfd 10.1
+freetype2| Program python3 found: YES (/tmp/build-env-6pckxi4t/bin/python3)
+freetype2| Has header "unistd.h" : YES
+freetype2| Has header "fcntl.h" : YES
+freetype2| Has header "sys/mman.h" : YES
+freetype2| Dependency bzip2 for host machine skipped: feature bzip2 disabled
+freetype2| Library bz2 skipped: feature bzip2 disabled
+freetype2| Dependency libpng for host machine skipped: feature png disabled
+freetype2| Dependency libbrotlidec for host machine skipped: feature brotli disabled
+freetype2| Found pkg-config: YES (/usr/bin/pkg-config) 1.4.2
+freetype2| Build targets in project: 5
+freetype2| Subproject freetype2 finished.
+
+Downloading harfbuzz source from https://github.com/harfbuzz/harfbuzz/releases/download/14.1.0/harfbuzz-14.1.0.tar.xz
+Applying diff file "0001-Don-t-force-any-diagnostics-to-be-errors.patch"
+
+Executing subproject harfbuzz for machine: host 
+
+harfbuzz| Project name: harfbuzz
+harfbuzz| Project version: 14.1.0
+harfbuzz| C compiler for the host machine: cc (gcc 14.2.1 "cc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)")
+harfbuzz| C linker for the host machine: cc ld.bfd 10.1
+harfbuzz| C++ compiler for the host machine: c++ (gcc 14.2.1 "c++ (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)")
+harfbuzz| C++ linker for the host machine: c++ ld.bfd 10.1
+harfbuzz| Compiler for C++ supports link arguments -Bsymbolic-functions: YES
+harfbuzz| Compiler for C++ supports arguments -fno-exceptions: YES
+harfbuzz| Compiler for C++ supports arguments -fno-rtti: YES
+harfbuzz| Compiler for C++ supports arguments -fno-threadsafe-statics: YES
+harfbuzz| Compiler for C++ supports arguments -fvisibility-inlines-hidden: YES
+harfbuzz| Library m found: YES
+harfbuzz| Dependency freetype2 for host machine found: YES 26.6.20 (overridden)
+harfbuzz| Dependency glib-2.0 for host machine skipped: feature glib disabled
+harfbuzz| Dependency gobject-2.0 for host machine skipped: feature gobject disabled
+harfbuzz| Dependency graphite2 for host machine skipped: feature graphite2 disabled
+harfbuzz| Dependency graphite2 for host machine skipped: feature graphite disabled
+harfbuzz| Library iwasm skipped: feature wasm disabled
+harfbuzz| Dependency icu-uc for host machine skipped: feature icu disabled
+harfbuzz| Dependency chafa for host machine skipped: feature chafa disabled
+harfbuzz| Dependency libpng for host machine skipped: feature png disabled
+harfbuzz| Dependency zlib for host machine skipped: feature zlib disabled
+harfbuzz| Run-time dependency threads found: YES
+harfbuzz| Has header "unistd.h" : YES
+harfbuzz| Has header "sys/mman.h" : YES
+harfbuzz| Has header "stdbool.h" : YES
+harfbuzz| Has header "xlocale.h" : NO
+harfbuzz| Checking for function "atexit" : YES
+harfbuzz| Checking for function "mprotect" : YES
+harfbuzz| Checking for function "sysconf" : YES
+harfbuzz| Checking for function "getpagesize" : YES
+harfbuzz| Checking for function "mmap" : YES
+harfbuzz| Checking for function "isatty" : YES
+harfbuzz| Checking for function "uselocale" : YES
+harfbuzz| Checking for function "newlocale" : YES
+harfbuzz| Checking for function "localeconv_l" : NO
+harfbuzz| Checking for function "sincos" : YES
+harfbuzz| Checking for function "sincosf" : YES
+harfbuzz| Program gen-hb-version.py found: YES (/project/subprojects/harfbuzz-14.1.0/src/gen-hb-version.py)
+harfbuzz| Configuring hb-version.h with command
+harfbuzz| Program ragel found: NO
+harfbuzz| Program gen-harfbuzzcc.py found: YES (/project/subprojects/harfbuzz-14.1.0/src/gen-harfbuzzcc.py)
+harfbuzz| Configuring hb-features.h using configuration
+harfbuzz| Configuring hb-supported-features.h using configuration
+harfbuzz| Program gen-def.py found: YES (/project/subprojects/harfbuzz-14.1.0/src/gen-def.py)
+harfbuzz| Program gen-gpu-shader-artifacts.py found: YES (/project/subprojects/harfbuzz-14.1.0/src/gen-gpu-shader-artifacts.py)
+harfbuzz| Configuring harfbuzz-config.cmake using configuration
+harfbuzz| Program gen-harfbuzz-world.py found: YES (/project/subprojects/harfbuzz-14.1.0/src/gen-harfbuzz-world.py)
+harfbuzz| Configuring config.h using configuration
+harfbuzz| Build targets in project: 19
+harfbuzz| Subproject harfbuzz finished.
+
+Downloading sheenbidi source from https://github.com/Tehreer/SheenBidi/archive/refs/tags/v3.0.0/sheenbidi-3.0.0.tar.gz
+
+Executing subproject sheenbidi for machine: host 
+
+sheenbidi| Project name: SheenBidi
+sheenbidi| Project version: 3.0.0
+sheenbidi| C compiler for the host machine: cc (gcc 14.2.1 "cc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)")
+sheenbidi| C linker for the host machine: cc ld.bfd 10.1
+sheenbidi| C++ compiler for the host machine: c++ (gcc 14.2.1 "c++ (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)")
+sheenbidi| C++ linker for the host machine: c++ ld.bfd 10.1
+sheenbidi| Build targets in project: 20
+sheenbidi| Subproject sheenbidi finished.
+
+Downloading libraqm source from https://github.com/HOST-Oman/libraqm/archive/v0.10.5/libraqm-0.10.5.tar.gz
+Downloading file of unknown size.
+Applying diff file "libraqm-0.10.2-bundle-freetype.patch"
+
+Executing subproject libraqm for machine: host 
+
+libraqm| Project name: raqm
+libraqm| Project version: 0.10.5
+libraqm| C compiler for the host machine: cc (gcc 14.2.1 "cc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)")
+libraqm| C linker for the host machine: cc ld.bfd 10.1
+libraqm| Dependency freetype2 for host machine found: YES 26.6.20 (overridden)
+libraqm| Dependency harfbuzz for host machine found: YES 14.1.0 (overridden)
+libraqm| Dependency sheenbidi for host machine from subproject subprojects/SheenBidi-3.0.0 found: YES 3.0.0
+libraqm| Configuring config.h using configuration
+libraqm| Configuring raqm-version.h using configuration
+libraqm| Build targets in project: 22
+libraqm| Subproject libraqm finished.
+
+Downloading qhull source from https://github.com/qhull/qhull/archive/v8.0.2/qhull-8.0.2.tar.gz
+Applying diff file "qhull-143.patch"
+
+Executing subproject qhull for machine: host 
+
+qhull| Project name: qhull
+qhull| Project version: 8.0.2
+qhull| C compiler for the host machine: cc (gcc 14.2.1 "cc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)")
+qhull| C linker for the host machine: cc ld.bfd 10.1
+qhull| Build targets in project: 23
+qhull| Subproject qhull finished.
+
+Run-time dependency dl found: YES
+Compiler for C supports link arguments -Wl,--version-script,/project/src/hidden-symbols.map: YES 
+Run-time dependency python found: YES 3.13
+Configuring _version.py using configuration
+Program /project/tools/generate_matplotlibrc.py found: YES (/project/tools/generate_matplotlibrc.py)
+Build targets in project: 32
+
+freetype2 2.14.3
+
+  Operating System
+    OS      : linux
+
+  Used Libraries
+    Zlib    : internal
+    Bzip2   : NO
+    Png     : NO
+    HarfBuzz: YES
+    Brotli  : NO
+
+harfbuzz 14.1.0
+
+  Directories
+    prefix                    : /usr/local
+    bindir                    : bin
+    libdir                    : lib64
+    includedir                : include
+    datadir                   : share
+    cmakepackagedir           : lib64/cmake
+
+  Unicode callbacks (you want at least one)
+    Builtin                   : YES
+    Glib                      : NO
+    ICU                       : NO
+
+  Font callbacks (the more the merrier)
+    Builtin                   : YES
+    FreeType                  : YES
+    Fontations                : NO
+
+  Additional shapers
+    Graphite2                 : NO
+    WebAssembly (experimental): NO
+
+  Platform / other shapers (not normally needed)
+    CoreText                  : NO
+    DirectWrite               : NO
+    GDI/Uniscribe             : NO
+    HarfRust                  : NO
+    kbts                      : NO
+
+  Additional libraries
+    Subset                    : NO
+    Raster (experimental)     : NO
+    Vector (experimental)     : NO
+    GPU (experimental)        : NO
+
+  Dependencies used by additional libraries
+    PNG                       : NO
+    Zlib                      : NO
+
+  Other features
+    Utilities                 : NO
+    Documentation             : NO
+    GObject bindings          : NO
+    Cairo integration         : NO
+    Introspection             : NO
+    Experimental APIs         : NO
+
+  Dependencies used by command-line utilities
+    Cairo                     : NO
+    Chafa                     : NO
+
+  Testing
+    Tests                     : NO
+    Benchmark                 : NO
+
+matplotlib 3.11.2
+
+  Subprojects (for host machine)
+    freetype2   : YES
+    harfbuzz    : YES
+    libraqm     : YES
+    qhull       : YES
+    sheenbidi   : YES
+
+  User defined options
+    Native files: /project/.mesonpy-thl7pdx8/meson-python-native-file.ini
+    b_ndebug    : if-release
+    b_vscrt     : md
+    buildtype   : release
+
+Found ninja-1.13.2.git.kitware.jobserver-pipe-1 at /tmp/build-env-6pckxi4t/bin/ninja
++ /tmp/build-env-6pckxi4t/bin/ninja
+[1/165] Generating subprojects/freetype-2.14.3/ftoption.h with a custom command
+[2/165] Generating subprojects/freetype-2.14.3/ftmodule.h with a custom command
+[3/165] Compiling C++ object extern/agg24-svn/libagg.a.p/src_agg_bezier_arc.cpp.o
+[4/165] Compiling C++ object extern/agg24-svn/libagg.a.p/src_agg_trans_affine.cpp.o
+[5/165] Compiling C++ object extern/agg24-svn/libagg.a.p/src_agg_curves.cpp.o
+[6/165] Compiling C++ object extern/agg24-svn/libagg.a.p/src_agg_vcgen_contour.cpp.o
+[7/165] Compiling C++ object extern/agg24-svn/libagg.a.p/src_agg_image_filters.cpp.o
+[8/165] Compiling C++ object extern/agg24-svn/libagg.a.p/src_agg_vcgen_dash.cpp.o
+[9/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftinit.c.o
+[10/165] Compiling C++ object extern/agg24-svn/libagg.a.p/src_agg_vpgen_segmentator.cpp.o
+[11/165] Compiling C++ object extern/agg24-svn/libagg.a.p/src_agg_vcgen_stroke.cpp.o
+[12/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_type1_type1.c.o
+[13/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_cid_type1cid.c.o
+[14/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_cff_cff.c.o
+[15/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_type42_type42.c.o
+[16/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_pfr_pfr.c.o
+[17/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_winfonts_winfnt.c.o
+[18/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_pcf_pcf.c.o
+[19/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_bdf_bdf.c.o
+[20/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftbase.c.o
+[21/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_smooth_smooth.c.o
+[22/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_svg_svg.c.o
+[23/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_raster_raster.c.o
+[24/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_truetype_truetype.c.o
+[25/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_pshinter_pshinter.c.o
+[26/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_cache_ftcache.c.o
+[27/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_lzw_ftlzw.c.o
+[28/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_sdf_sdf.c.o
+[29/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftbbox.c.o
+[30/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_autofit_autofit.c.o
+[31/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_sfnt_sfnt.c.o
+[32/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftbdf.c.o
+[33/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_gzip_ftgzip.c.o
+[34/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftcid.c.o
+[35/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftbitmap.c.o
+[36/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftfstype.c.o
+[37/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_psnames_psnames.c.o
+[38/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftgxval.c.o
+[39/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftgasp.c.o
+[40/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftotval.c.o
+[41/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftglyph.c.o
+[42/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftmm.c.o
+[43/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftpatent.c.o
+[44/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftpfr.c.o
+[45/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftsynth.c.o
+[46/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftwinfnt.c.o
+[47/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_fttype1.c.o
+[48/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_psaux_psaux.c.o
+[49/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftstroke.c.o
+[50/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftsystem.c.o
+[51/165] Compiling C object subprojects/freetype-2.14.3/libfreetype.a.p/src_base_ftdebug.c.o
+[52/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-buffer-verify.cc.o
+[53/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-buffer-serialize.cc.o
+[54/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-blob.cc.o
+[55/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-common.cc.o
+[56/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-draw.cc.o
+[57/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-paint.cc.o
+[58/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-buffer.cc.o
+[59/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-paint-bounded.cc.o
+[60/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-paint-extents.cc.o
+[61/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-fallback-shape.cc.o
+[62/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-aat-map.cc.o
+[63/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-face-builder.cc.o
+[64/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-map.cc.o
+[65/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-number.cc.o
+[66/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-font.cc.o
+[67/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-face.cc.o
+[68/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-cff1-table.cc.o
+[69/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-cff2-table.cc.o
+[70/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-outline.cc.o
+[71/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-color.cc.o
+[72/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-map.cc.o
+[73/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-aat-layout.cc.o
+[74/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-meta.cc.o
+[75/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/OT_Var_VARC_VARC.cc.o
+[76/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-math.cc.o
+[77/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-face.cc.o
+[78/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-name.cc.o
+[79/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-font.cc.o
+[80/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-metrics.cc.o
+[81/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-shaper-hangul.cc.o
+[82/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-shaper-default.cc.o
+[83/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-shaper-hebrew.cc.o
+[84/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-shaper-indic-table.cc.o
+[85/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-shaper-khmer.cc.o
+[86/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-shaper-indic.cc.o
+[87/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-shaper-myanmar.cc.o
+[88/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-shaper-syllabic.cc.o
+[89/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-shaper-thai.cc.o
+[90/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-shaper-vowel-constraints.cc.o
+[91/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-shaper-use.cc.o
+[92/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-shaper-arabic.cc.o
+[93/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-shape-normalize.cc.o
+[94/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-tag.cc.o
+[95/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-layout.cc.o
+[96/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-shape.cc.o
+[97/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-set.cc.o
+[98/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-shape-plan.cc.o
+[99/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-shaper.cc.o
+[100/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ucd.cc.o
+[101/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-shape.cc.o
+[102/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-var.cc.o
+[103/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ot-shape-fallback.cc.o
+[104/165] Compiling C object subprojects/libraqm-0.10.5/src/libraqm.a.p/raqm.c.o
+[105/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-unicode.cc.o
+[106/165] Compiling C object subprojects/SheenBidi-3.0.0/libSheenBidi.a.p/Source_SheenBidi.c.o
+In file included from ../subprojects/SheenBidi-3.0.0/Source/SheenBidi.c:32:
+../subprojects/SheenBidi-3.0.0/Source/API/SBParagraph.c: In function ‘SBParagraphCreateWithAlgorithm’:
+../subprojects/SheenBidi-3.0.0/Source/API/SBParagraph.c:676:16: warning: unused variable ‘stringLength’ [-Wunused-variable]
+  676 |     SBUInteger stringLength = algorithm->codepointSequence.stringLength;
+      |                ^~~~~~~~~~~~
+../subprojects/SheenBidi-3.0.0/Source/API/SBParagraph.c: In function ‘SBParagraphCreateWithCodepointSequence’:
+../subprojects/SheenBidi-3.0.0/Source/API/SBParagraph.c:688:16: warning: unused variable ‘stringLength’ [-Wunused-variable]
+  688 |     SBUInteger stringLength = codepointSequence->stringLength;
+      |                ^~~~~~~~~~~~
+In file included from ../subprojects/SheenBidi-3.0.0/Source/Core/Object.h:23,
+                 from ../subprojects/SheenBidi-3.0.0/Source/API/SBParagraph.h:24,
+                 from ../subprojects/SheenBidi-3.0.0/Source/API/SBAlgorithm.c:22,
+                 from ../subprojects/SheenBidi-3.0.0/Source/SheenBidi.c:22:
+../subprojects/SheenBidi-3.0.0/Source/Core/Object.c: In function ‘ObjectRetain’:
+../subprojects/SheenBidi-3.0.0/Source/Core/AtomicUInt.h:74:46: warning: value computed is not used [-Wunused-value]
+   74 | #define AtomicUIntIncrement(aui)            ((SBUInteger)(atomic_fetch_add(aui, 1) + 1))
+      |                                             ~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../subprojects/SheenBidi-3.0.0/Source/Core/Object.c:68:5: note: in expansion of macro ‘AtomicUIntIncrement’
+   68 |     AtomicUIntIncrement(&base->retainCount);
+      |     ^~~~~~~~~~~~~~~~~~~
+In file included from ../subprojects/SheenBidi-3.0.0/Source/SheenBidi.c:40:
+../subprojects/SheenBidi-3.0.0/Source/Core/Object.c: At top level:
+../subprojects/SheenBidi-3.0.0/Source/Core/Object.c:57:24: warning: ‘ObjectGetRetainCount’ defined but not used [-Wunused-function]
+   57 | SB_INTERNAL SBUInteger ObjectGetRetainCount(ObjectRef object)
+      |                        ^~~~~~~~~~~~~~~~~~~~
+../subprojects/SheenBidi-3.0.0/Source/Core/Object.c:26:18: warning: ‘ObjectBaseInitialize’ defined but not used [-Wunused-function]
+   26 | SB_INTERNAL void ObjectBaseInitialize(ObjectBaseRef objectBase)
+      |                  ^~~~~~~~~~~~~~~~~~~~
+In file included from ../subprojects/SheenBidi-3.0.0/Source/SheenBidi.c:38:
+../subprojects/SheenBidi-3.0.0/Source/Core/List.c:191:17: warning: ‘SortItemRange’ defined but not used [-Wunused-function]
+  191 | SB_PRIVATE void SortItemRange(ListRef list, SBUInteger index, SBUInteger count,
+      |                 ^~~~~~~~~~~~~
+../subprojects/SheenBidi-3.0.0/Source/Core/List.c:173:23: warning: ‘SearchItemInRange’ defined but not used [-Wunused-function]
+  173 | SB_PRIVATE SBUInteger SearchItemInRange(ListRef list, const void *itemPtr,
+      |                       ^~~~~~~~~~~~~~~~~
+../subprojects/SheenBidi-3.0.0/Source/Core/List.c:168:22: warning: ‘TrimExcessCapacity’ defined but not used [-Wunused-function]
+  168 | SB_PRIVATE SBBoolean TrimExcessCapacity(ListRef list)
+      |                      ^~~~~~~~~~~~~~~~~~
+../subprojects/SheenBidi-3.0.0/Source/Core/List.c:163:17: warning: ‘RemoveAllItems’ defined but not used [-Wunused-function]
+  163 | SB_PRIVATE void RemoveAllItems(ListRef list)
+      |                 ^~~~~~~~~~~~~~
+../subprojects/SheenBidi-3.0.0/Source/Core/List.c:152:17: warning: ‘RemoveItemRange’ defined but not used [-Wunused-function]
+  152 | SB_PRIVATE void RemoveItemRange(ListRef list, SBUInteger index, SBUInteger count)
+      |                 ^~~~~~~~~~~~~~~
+../subprojects/SheenBidi-3.0.0/Source/Core/List.c:135:22: warning: ‘InsertItemAtIndex’ defined but not used [-Wunused-function]
+  135 | SB_PRIVATE SBBoolean InsertItemAtIndex(ListRef list, SBUInteger index, const void *itemPtr)
+      |                      ^~~~~~~~~~~~~~~~~
+../subprojects/SheenBidi-3.0.0/Source/Core/List.c:47:17: warning: ‘ExtractItemsBuffer’ defined but not used [-Wunused-function]
+   47 | SB_PRIVATE void ExtractItemsBuffer(ListRef list, void **outArray, SBUInteger *outCount)
+      |                 ^~~~~~~~~~~~~~~~~~
+../subprojects/SheenBidi-3.0.0/Source/Core/List.c:29:17: warning: ‘InitializeList’ defined but not used [-Wunused-function]
+   29 | SB_PRIVATE void InitializeList(ListRef list, SBUInteger itemSize)
+      |                 ^~~~~~~~~~~~~~
+../subprojects/SheenBidi-3.0.0/Source/API/SBParagraph.c:684:28: warning: ‘SBParagraphCreateWithCodepointSequence’ defined but not used [-Wunused-function]
+  684 | SB_INTERNAL SBParagraphRef SBParagraphCreateWithCodepointSequence(
+      |                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from ../subprojects/SheenBidi-3.0.0/Source/SheenBidi.c:27:
+../subprojects/SheenBidi-3.0.0/Source/API/SBCodepoint.c:144:18: warning: ‘SBCodepointSkipToEnd’ defined but not used [-Wunused-function]
+  144 | SB_INTERNAL void SBCodepointSkipToEnd(const void *buffer, SBUInteger length,
+      |                  ^~~~~~~~~~~~~~~~~~~~
+../subprojects/SheenBidi-3.0.0/Source/API/SBCodepoint.c:95:18: warning: ‘SBCodepointSkipToStart’ defined but not used [-Wunused-function]
+   95 | SB_INTERNAL void SBCodepointSkipToStart(const void *buffer, SBUInteger length,
+      |                  ^~~~~~~~~~~~~~~~~~~~~~
+../subprojects/SheenBidi-3.0.0/Source/API/SBCodepoint.c:77:25: warning: ‘SBCodepointGetBufferOffset’ defined but not used [-Wunused-function]
+   77 | SB_INTERNAL const void *SBCodepointGetBufferOffset(const void *buffer,
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from ../subprojects/SheenBidi-3.0.0/Source/SheenBidi.c:26:
+../subprojects/SheenBidi-3.0.0/Source/API/SBBase.c:79:23: warning: ‘SBUIntegerVerifyRange’ defined but not used [-Wunused-function]
+   79 | SB_INTERNAL SBBoolean SBUIntegerVerifyRange(SBUInteger actualLength,
+      |                       ^~~~~~~~~~~~~~~~~~~~~
+[107/165] Compiling C object subprojects/qhull-8.0.2/libqhull_r.a.p/src_libqhull_r_geom2_r.c.o
+[108/165] Compiling C object subprojects/qhull-8.0.2/libqhull_r.a.p/src_libqhull_r_geom_r.c.o
+[109/165] Compiling C object subprojects/qhull-8.0.2/libqhull_r.a.p/src_libqhull_r_global_r.c.o
+[110/165] Compiling C object subprojects/qhull-8.0.2/libqhull_r.a.p/src_libqhull_r_libqhull_r.c.o
+[111/165] Compiling C object subprojects/qhull-8.0.2/libqhull_r.a.p/src_libqhull_r_mem_r.c.o
+[112/165] Compiling C object subprojects/qhull-8.0.2/libqhull_r.a.p/src_libqhull_r_io_r.c.o
+[113/165] Compiling C object subprojects/qhull-8.0.2/libqhull_r.a.p/src_libqhull_r_poly_r.c.o
+[114/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-style.cc.o
+[115/165] Compiling C object subprojects/qhull-8.0.2/libqhull_r.a.p/src_libqhull_r_qset_r.c.o
+[116/165] Compiling C object subprojects/qhull-8.0.2/libqhull_r.a.p/src_libqhull_r_random_r.c.o
+[117/165] Compiling C object subprojects/qhull-8.0.2/libqhull_r.a.p/src_libqhull_r_merge_r.c.o
+[118/165] Compiling C object subprojects/qhull-8.0.2/libqhull_r.a.p/src_libqhull_r_poly2_r.c.o
+[119/165] Compiling C object subprojects/qhull-8.0.2/libqhull_r.a.p/src_libqhull_r_usermem_r.c.o
+[120/165] Compiling C object subprojects/qhull-8.0.2/libqhull_r.a.p/src_libqhull_r_userprintf_rbox_r.c.o
+[121/165] Compiling C object subprojects/qhull-8.0.2/libqhull_r.a.p/src_libqhull_r_rboxlib_r.c.o
+[122/165] Linking static target extern/agg24-svn/libagg.a
+[123/165] Compiling C object subprojects/qhull-8.0.2/libqhull_r.a.p/src_libqhull_r_userprintf_r.c.o
+[124/165] Linking static target subprojects/freetype-2.14.3/libfreetype.a
+[125/165] Linking static target subprojects/SheenBidi-3.0.0/libSheenBidi.a
+[126/165] Linking static target subprojects/libraqm-0.10.5/src/libraqm.a
+[127/165] Compiling C object subprojects/qhull-8.0.2/libqhull_r.a.p/src_libqhull_r_user_r.c.o
+[128/165] Compiling C object subprojects/qhull-8.0.2/libqhull_r.a.p/src_libqhull_r_stat_r.c.o
+[129/165] Linking static target subprojects/qhull-8.0.2/libqhull_r.a
+[130/165] Compiling C object subprojects/libraqm-0.10.5/src/libraqm-test.a.p/raqm.c.o
+[131/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-static.cc.o
+[132/165] Compiling C++ object subprojects/harfbuzz-14.1.0/src/libharfbuzz.a.p/hb-ft.cc.o
+[133/165] Linking static target subprojects/harfbuzz-14.1.0/src/libharfbuzz.a
+[134/165] Compiling C++ object src/_c_internal_utils.cpython-313-x86_64-linux-gnu.so.p/_c_internal_utils.cpp.o
+[135/165] Compiling C++ object src/_backend_agg.cpython-313-x86_64-linux-gnu.so.p/_backend_agg.cpp.o
+[136/165] Compiling C++ object src/ft2font.cpython-313-x86_64-linux-gnu.so.p/ft2font.cpp.o
+[137/165] Compiling C++ object src/_image.cpython-313-x86_64-linux-gnu.so.p/py_converters.cpp.o
+[138/165] Compiling C++ object src/_image.cpython-313-x86_64-linux-gnu.so.p/_image_wrapper.cpp.o
+[139/165] Compiling C++ object src/_qhull.cpython-313-x86_64-linux-gnu.so.p/_qhull_wrapper.cpp.o
+[140/165] Compiling C++ object src/_backend_agg.cpython-313-x86_64-linux-gnu.so.p/_backend_agg_wrapper.cpp.o
+[141/165] Generating subprojects/harfbuzz-14.1.0/src/harfbuzz.cc with a custom command
+[142/165] Generating subprojects/harfbuzz-14.1.0/src/hb-gpu-fragment-glsl.hh with a custom command
+[143/165] Generating subprojects/harfbuzz-14.1.0/src/hb-gpu-vertex-glsl.hh with a custom command
+[144/165] Generating subprojects/harfbuzz-14.1.0/src/hb-gpu-fragment-wgsl.hh with a custom command
+[145/165] Generating subprojects/harfbuzz-14.1.0/src/hb-gpu-vertex-wgsl.hh with a custom command
+[146/165] Generating subprojects/harfbuzz-14.1.0/src/hb-gpu-fragment-msl.hh with a custom command
+[147/165] Generating subprojects/harfbuzz-14.1.0/src/hb-gpu-vertex-msl.hh with a custom command
+[148/165] Generating subprojects/harfbuzz-14.1.0/src/hb-gpu-fragment-hlsl.hh with a custom command
+[149/165] Generating subprojects/harfbuzz-14.1.0/src/hb-gpu-vertex-hlsl.hh with a custom command
+[150/165] Generating subprojects/harfbuzz-14.1.0/src/harfbuzz-world.cc with a custom command
+[151/165] Linking static target subprojects/libraqm-0.10.5/src/libraqm-test.a
+[152/165] Compiling C++ object src/ft2font.cpython-313-x86_64-linux-gnu.so.p/ft2font_wrapper.cpp.o
+[153/165] Compiling C++ object src/_path.cpython-313-x86_64-linux-gnu.so.p/_path_wrapper.cpp.o
+[154/165] Compiling C++ object src/_tkagg.cpython-313-x86_64-linux-gnu.so.p/_tkagg.cpp.o
+[155/165] Linking target src/_backend_agg.cpython-313-x86_64-linux-gnu.so
+[156/165] Linking target src/_c_internal_utils.cpython-313-x86_64-linux-gnu.so
+[157/165] Compiling C++ object src/_tri.cpython-313-x86_64-linux-gnu.so.p/tri__tri.cpp.o
+[158/165] Compiling C++ object src/_tri.cpython-313-x86_64-linux-gnu.so.p/tri__tri_wrapper.cpp.o
+[159/165] Linking target src/_path.cpython-313-x86_64-linux-gnu.so
+[160/165] Generating lib/matplotlib/mpl-data/matplotlibrc with a custom command
+[161/165] Linking target src/_image.cpython-313-x86_64-linux-gnu.so
+[162/165] Linking target src/_tkagg.cpython-313-x86_64-linux-gnu.so
+[163/165] Linking target src/_qhull.cpython-313-x86_64-linux-gnu.so
+[164/165] Linking target src/_tri.cpython-313-x86_64-linux-gnu.so
+[165/165] Linking target src/ft2font.cpython-313-x86_64-linux-gnu.so
+[1/597] /project/.mesonpy-thl7pdx8/src/_backend_agg.cpython-313-x86_64-linux-gnu.so
+[2/597] /project/.mesonpy-thl7pdx8/src/_c_internal_utils.cpython-313-x86_64-linux-gnu.so
+[3/597] /project/.mesonpy-thl7pdx8/src/ft2font.cpython-313-x86_64-linux-gnu.so
+[4/597] /project/.mesonpy-thl7pdx8/src/_image.cpython-313-x86_64-linux-gnu.so
+[5/597] /project/.mesonpy-thl7pdx8/src/_path.cpython-313-x86_64-linux-gnu.so
+[6/597] /project/.mesonpy-thl7pdx8/src/_qhull.cpython-313-x86_64-linux-gnu.so
+[7/597] /project/.mesonpy-thl7pdx8/src/_tkagg.cpython-313-x86_64-linux-gnu.so
+[8/597] /project/.mesonpy-thl7pdx8/src/_tri.cpython-313-x86_64-linux-gnu.so
+[9/597] /project/.mesonpy-thl7pdx8/lib/matplotlib/mpl-data/matplotlibrc
+[10/597] /project/lib/matplotlib/backends/web_backend/all_figures.html
+[11/597] /project/lib/matplotlib/backends/web_backend/ipython_inline_figure.html
+[12/597] /project/lib/matplotlib/backends/web_backend/single_figure.html
+[13/597] /project/lib/matplotlib/mpl-data/kpsewhich.lua
+[14/597] /project/.mesonpy-thl7pdx8/lib/matplotlib/_version.py
+[15/597] /project/lib/pylab.py
+[16/597] /project/lib/matplotlib/__init__.py
+[17/597] /project/lib/matplotlib/_afm.py
+[18/597] /project/lib/matplotlib/_animation_data.py
+[19/597] /project/lib/matplotlib/_blocking_input.py
+[20/597] /project/lib/matplotlib/_cm.py
+[21/597] /project/lib/matplotlib/_cm_bivar.py
+[22/597] /project/lib/matplotlib/_cm_listed.py
+[23/597] /project/lib/matplotlib/_cm_multivar.py
+[24/597] /project/lib/matplotlib/_color_data.py
+[25/597] /project/lib/matplotlib/_constrained_layout.py
+[26/597] /project/lib/matplotlib/_docstring.py
+[27/597] /project/lib/matplotlib/_enums.py
+[28/597] /project/lib/matplotlib/_fontconfig_pattern.py
+[29/597] /project/lib/matplotlib/_internal_utils.py
+[30/597] /project/lib/matplotlib/_layoutgrid.py
+[31/597] /project/lib/matplotlib/_mathtext.py
+[32/597] /project/lib/matplotlib/_mathtext_data.py
+[33/597] /project/lib/matplotlib/_pylab_helpers.py
+[34/597] /project/lib/matplotlib/_style_helpers.py
+[35/597] /project/lib/matplotlib/_text_helpers.py
+[36/597] /project/lib/matplotlib/_tight_bbox.py
+[37/597] /project/lib/matplotlib/_tight_layout.py
+[38/597] /project/lib/matplotlib/_type1font.py
+[39/597] /project/lib/matplotlib/animation.py
+[40/597] /project/lib/matplotlib/artist.py
+[41/597] /project/lib/matplotlib/axis.py
+[42/597] /project/lib/matplotlib/backend_bases.py
+[43/597] /project/lib/matplotlib/backend_managers.py
+[44/597] /project/lib/matplotlib/backend_tools.py
+[45/597] /project/lib/matplotlib/bezier.py
+[46/597] /project/lib/matplotlib/category.py
+[47/597] /project/lib/matplotlib/cbook.py
+[48/597] /project/lib/matplotlib/cm.py
+[49/597] /project/lib/matplotlib/collections.py
+[50/597] /project/lib/matplotlib/colorbar.py
+[51/597] /project/lib/matplotlib/colorizer.py
+[52/597] /project/lib/matplotlib/colors.py
+[53/597] /project/lib/matplotlib/container.py
+[54/597] /project/lib/matplotlib/contour.py
+[55/597] /project/lib/matplotlib/dates.py
+[56/597] /project/lib/matplotlib/dviread.py
+[57/597] /project/lib/matplotlib/figure.py
+[58/597] /project/lib/matplotlib/font_manager.py
+[59/597] /project/lib/matplotlib/gridspec.py
+[60/597] /project/lib/matplotlib/hatch.py
+[61/597] /project/lib/matplotlib/image.py
+[62/597] /project/lib/matplotlib/inset.py
+[63/597] /project/lib/matplotlib/layout_engine.py
+[64/597] /project/lib/matplotlib/legend_handler.py
+[65/597] /project/lib/matplotlib/legend.py
+[66/597] /project/lib/matplotlib/lines.py
+[67/597] /project/lib/matplotlib/markers.py
+[68/597] /project/lib/matplotlib/mathtext.py
+[69/597] /project/lib/matplotlib/mlab.py
+[70/597] /project/lib/matplotlib/offsetbox.py
+[71/597] /project/lib/matplotlib/patches.py
+[72/597] /project/lib/matplotlib/patheffects.py
+[73/597] /project/lib/matplotlib/path.py
+[74/597] /project/lib/matplotlib/pylab.py
+[75/597] /project/lib/matplotlib/pyplot.py
+[76/597] /project/lib/matplotlib/quiver.py
+[77/597] /project/lib/matplotlib/rcsetup.py
+[78/597] /project/lib/matplotlib/sankey.py
+[79/597] /project/lib/matplotlib/scale.py
+[80/597] /project/lib/matplotlib/spines.py
+[81/597] /project/lib/matplotlib/stackplot.py
+[82/597] /project/lib/matplotlib/streamplot.py
+[83/597] /project/lib/matplotlib/table.py
+[84/597] /project/lib/matplotlib/texmanager.py
+[85/597] /project/lib/matplotlib/textpath.py
+[86/597] /project/lib/matplotlib/text.py
+[87/597] /project/lib/matplotlib/ticker.py
+[88/597] /project/lib/matplotlib/transforms.py
+[89/597] /project/lib/matplotlib/typing.py
+[90/597] /project/lib/matplotlib/units.py
+[91/597] /project/lib/matplotlib/widgets.py
+[92/597] /project/lib/matplotlib/py.typed
+[93/597] /project/lib/matplotlib/_c_internal_utils.pyi
+[94/597] /project/lib/matplotlib/ft2font.pyi
+[95/597] /project/lib/matplotlib/_image.pyi
+[96/597] /project/lib/matplotlib/_qhull.pyi
+[97/597] /project/lib/matplotlib/_tri.pyi
+[98/597] /project/lib/matplotlib/__init__.pyi
+[99/597] /project/lib/matplotlib/_color_data.pyi
+[100/597] /project/lib/matplotlib/_docstring.pyi
+[101/597] /project/lib/matplotlib/_enums.pyi
+[102/597] /project/lib/matplotlib/_path.pyi
+[103/597] /project/lib/matplotlib/_pylab_helpers.pyi
+[104/597] /project/lib/matplotlib/animation.pyi
+[105/597] /project/lib/matplotlib/artist.pyi
+[106/597] /project/lib/matplotlib/axis.pyi
+[107/597] /project/lib/matplotlib/backend_bases.pyi
+[108/597] /project/lib/matplotlib/backend_managers.pyi
+[109/597] /project/lib/matplotlib/backend_tools.pyi
+[110/597] /project/lib/matplotlib/bezier.pyi
+[111/597] /project/lib/matplotlib/cbook.pyi
+[112/597] /project/lib/matplotlib/cm.pyi
+[113/597] /project/lib/matplotlib/collections.pyi
+[114/597] /project/lib/matplotlib/colorbar.pyi
+[115/597] /project/lib/matplotlib/colorizer.pyi
+[116/597] /project/lib/matplotlib/colors.pyi
+[117/597] /project/lib/matplotlib/container.pyi
+[118/597] /project/lib/matplotlib/contour.pyi
+[119/597] /project/lib/matplotlib/dviread.pyi
+[120/597] /project/lib/matplotlib/figure.pyi
+[121/597] /project/lib/matplotlib/font_manager.pyi
+[122/597] /project/lib/matplotlib/gridspec.pyi
+[123/597] /project/lib/matplotlib/hatch.pyi
+[124/597] /project/lib/matplotlib/image.pyi
+[125/597] /project/lib/matplotlib/inset.pyi
+[126/597] /project/lib/matplotlib/layout_engine.pyi
+[127/597] /project/lib/matplotlib/legend_handler.pyi
+[128/597] /project/lib/matplotlib/legend.pyi
+[129/597] /project/lib/matplotlib/lines.pyi
+[130/597] /project/lib/matplotlib/markers.pyi
+[131/597] /project/lib/matplotlib/mathtext.pyi
+[132/597] /project/lib/matplotlib/mlab.pyi
+[133/597] /project/lib/matplotlib/offsetbox.pyi
+[134/597] /project/lib/matplotlib/patches.pyi
+[135/597] /project/lib/matplotlib/patheffects.pyi
+[136/597] /project/lib/matplotlib/path.pyi
+[137/597] /project/lib/matplotlib/quiver.pyi
+[138/597] /project/lib/matplotlib/rcsetup.pyi
+[139/597] /project/lib/matplotlib/sankey.pyi
+[140/597] /project/lib/matplotlib/scale.pyi
+[141/597] /project/lib/matplotlib/spines.pyi
+[142/597] /project/lib/matplotlib/stackplot.pyi
+[143/597] /project/lib/matplotlib/streamplot.pyi
+[144/597] /project/lib/matplotlib/table.pyi
+[145/597] /project/lib/matplotlib/texmanager.pyi
+[146/597] /project/lib/matplotlib/textpath.pyi
+[147/597] /project/lib/matplotlib/text.pyi
+[148/597] /project/lib/matplotlib/ticker.pyi
+[149/597] /project/lib/matplotlib/transforms.pyi
+[150/597] /project/lib/matplotlib/widgets.pyi
+[151/597] /project/lib/matplotlib/_api/__init__.py
+[152/597] /project/lib/matplotlib/_api/deprecation.py
+[153/597] /project/lib/matplotlib/_api/__init__.pyi
+[154/597] /project/lib/matplotlib/_api/deprecation.pyi
+[155/597] /project/lib/matplotlib/axes/__init__.py
+[156/597] /project/lib/matplotlib/axes/_axes.py
+[157/597] /project/lib/matplotlib/axes/_base.py
+[158/597] /project/lib/matplotlib/axes/_secondary_axes.py
+[159/597] /project/lib/matplotlib/axes/__init__.pyi
+[160/597] /project/lib/matplotlib/axes/_axes.pyi
+[161/597] /project/lib/matplotlib/axes/_base.pyi
+[162/597] /project/lib/matplotlib/axes/_secondary_axes.pyi
+[163/597] /project/lib/matplotlib/backends/__init__.py
+[164/597] /project/lib/matplotlib/backends/backend_agg.py
+[165/597] /project/lib/matplotlib/backends/backend_cairo.py
+[166/597] /project/lib/matplotlib/backends/_backend_gtk.py
+[167/597] /project/lib/matplotlib/backends/backend_gtk3.py
+[168/597] /project/lib/matplotlib/backends/backend_gtk3agg.py
+[169/597] /project/lib/matplotlib/backends/backend_gtk3cairo.py
+[170/597] /project/lib/matplotlib/backends/backend_gtk4.py
+[171/597] /project/lib/matplotlib/backends/backend_gtk4agg.py
+[172/597] /project/lib/matplotlib/backends/backend_gtk4cairo.py
+[173/597] /project/lib/matplotlib/backends/backend_macosx.py
+[174/597] /project/lib/matplotlib/backends/backend_mixed.py
+[175/597] /project/lib/matplotlib/backends/backend_nbagg.py
+[176/597] /project/lib/matplotlib/backends/_backend_pdf_ps.py
+[177/597] /project/lib/matplotlib/backends/backend_pdf.py
+[178/597] /project/lib/matplotlib/backends/backend_pgf.py
+[179/597] /project/lib/matplotlib/backends/backend_ps.py
+[180/597] /project/lib/matplotlib/backends/backend_qt.py
+[181/597] /project/lib/matplotlib/backends/backend_qtagg.py
+[182/597] /project/lib/matplotlib/backends/backend_qtcairo.py
+[183/597] /project/lib/matplotlib/backends/backend_qt5.py
+[184/597] /project/lib/matplotlib/backends/backend_qt5agg.py
+[185/597] /project/lib/matplotlib/backends/backend_qt5cairo.py
+[186/597] /project/lib/matplotlib/backends/backend_svg.py
+[187/597] /project/lib/matplotlib/backends/backend_template.py
+[188/597] /project/lib/matplotlib/backends/_backend_tk.py
+[189/597] /project/lib/matplotlib/backends/backend_tkagg.py
+[190/597] /project/lib/matplotlib/backends/backend_tkcairo.py
+[191/597] /project/lib/matplotlib/backends/backend_webagg.py
+[192/597] /project/lib/matplotlib/backends/backend_webagg_core.py
+[193/597] /project/lib/matplotlib/backends/backend_wx.py
+[194/597] /project/lib/matplotlib/backends/backend_wxagg.py
+[195/597] /project/lib/matplotlib/backends/backend_wxcairo.py
+[196/597] /project/lib/matplotlib/backends/qt_compat.py
+[197/597] /project/lib/matplotlib/backends/registry.py
+[198/597] /project/lib/matplotlib/backends/_backend_agg.pyi
+[199/597] /project/lib/matplotlib/backends/_macosx.pyi
+[200/597] /project/lib/matplotlib/backends/_tkagg.pyi
+[201/597] /project/lib/matplotlib/backends/qt_editor/__init__.py
+[202/597] /project/lib/matplotlib/backends/qt_editor/_formlayout.py
+[203/597] /project/lib/matplotlib/backends/qt_editor/figureoptions.py
+[204/597] /project/lib/matplotlib/projections/__init__.py
+[205/597] /project/lib/matplotlib/projections/geo.py
+[206/597] /project/lib/matplotlib/projections/polar.py
+[207/597] /project/lib/matplotlib/projections/__init__.pyi
+[208/597] /project/lib/matplotlib/projections/geo.pyi
+[209/597] /project/lib/matplotlib/projections/polar.pyi
+[210/597] /project/lib/matplotlib/sphinxext/__init__.py
+[211/597] /project/lib/matplotlib/sphinxext/figmpl_directive.py
+[212/597] /project/lib/matplotlib/sphinxext/mathmpl.py
+[213/597] /project/lib/matplotlib/sphinxext/plot_directive.py
+[214/597] /project/lib/matplotlib/sphinxext/roles.py
+[215/597] /project/lib/matplotlib/style/__init__.py
+[216/597] /project/lib/matplotlib/style/core.py
+[217/597] /project/lib/matplotlib/style/__init__.pyi
+[218/597] /project/lib/matplotlib/style/core.pyi
+[219/597] /project/lib/matplotlib/testing/__init__.py
+[220/597] /project/lib/matplotlib/testing/_markers.py
+[221/597] /project/lib/matplotlib/testing/compare.py
+[222/597] /project/lib/matplotlib/testing/conftest.py
+[223/597] /project/lib/matplotlib/testing/decorators.py
+[224/597] /project/lib/matplotlib/testing/exceptions.py
+[225/597] /project/lib/matplotlib/testing/widgets.py
+[226/597] /project/lib/matplotlib/testing/__init__.pyi
+[227/597] /project/lib/matplotlib/testing/compare.pyi
+[228/597] /project/lib/matplotlib/testing/conftest.pyi
+[229/597] /project/lib/matplotlib/testing/decorators.pyi
+[230/597] /project/lib/matplotlib/testing/widgets.pyi
+[231/597] /project/lib/matplotlib/testing/jpl_units/__init__.py
+[232/597] /project/lib/matplotlib/testing/jpl_units/Duration.py
+[233/597] /project/lib/matplotlib/testing/jpl_units/EpochConverter.py
+[234/597] /project/lib/matplotlib/testing/jpl_units/Epoch.py
+[235/597] /project/lib/matplotlib/testing/jpl_units/StrConverter.py
+[236/597] /project/lib/matplotlib/testing/jpl_units/UnitDblConverter.py
+[237/597] /project/lib/matplotlib/testing/jpl_units/UnitDblFormatter.py
+[238/597] /project/lib/matplotlib/testing/jpl_units/UnitDbl.py
+[239/597] /project/lib/matplotlib/tests/__init__.py
+[240/597] /project/lib/matplotlib/tests/conftest.py
+[241/597] /project/lib/matplotlib/tests/test_afm.py
+[242/597] /project/lib/matplotlib/tests/test_agg.py
+[243/597] /project/lib/matplotlib/tests/test_agg_filter.py
+[244/597] /project/lib/matplotlib/tests/test_animation.py
+[245/597] /project/lib/matplotlib/tests/test_api.py
+[246/597] /project/lib/matplotlib/tests/test_arrow_patches.py
+[247/597] /project/lib/matplotlib/tests/test_artist.py
+[248/597] /project/lib/matplotlib/tests/test_axes.py
+[249/597] /project/lib/matplotlib/tests/test_axis.py
+[250/597] /project/lib/matplotlib/tests/test_backend_bases.py
+[251/597] /project/lib/matplotlib/tests/test_backend_cairo.py
+[252/597] /project/lib/matplotlib/tests/test_backend_gtk3.py
+[253/597] /project/lib/matplotlib/tests/test_backend_inline.py
+[254/597] /project/lib/matplotlib/tests/test_backend_macosx.py
+[255/597] /project/lib/matplotlib/tests/test_backend_nbagg.py
+[256/597] /project/lib/matplotlib/tests/test_backend_pdf.py
+[257/597] /project/lib/matplotlib/tests/test_backend_pgf.py
+[258/597] /project/lib/matplotlib/tests/test_backend_ps.py
+[259/597] /project/lib/matplotlib/tests/test_backend_qt.py
+[260/597] /project/lib/matplotlib/tests/test_backend_registry.py
+[261/597] /project/lib/matplotlib/tests/test_backend_svg.py
+[262/597] /project/lib/matplotlib/tests/test_backend_template.py
+[263/597] /project/lib/matplotlib/tests/test_backend_tk.py
+[264/597] /project/lib/matplotlib/tests/test_backend_tools.py
+[265/597] /project/lib/matplotlib/tests/test_backend_webagg.py
+[266/597] /project/lib/matplotlib/tests/test_backends_interactive.py
+[267/597] /project/lib/matplotlib/tests/test_basic.py
+[268/597] /project/lib/matplotlib/tests/test_bbox_tight.py
+[269/597] /project/lib/matplotlib/tests/test_bezier.py
+[270/597] /project/lib/matplotlib/tests/test_category.py
+[271/597] /project/lib/matplotlib/tests/test_cbook.py
+[272/597] /project/lib/matplotlib/tests/test_collections.py
+[273/597] /project/lib/matplotlib/tests/test_colorbar.py
+[274/597] /project/lib/matplotlib/tests/test_colors.py
+[275/597] /project/lib/matplotlib/tests/test_compare_images.py
+[276/597] /project/lib/matplotlib/tests/test_constrainedlayout.py
+[277/597] /project/lib/matplotlib/tests/test_container.py
+[278/597] /project/lib/matplotlib/tests/test_contour.py
+[279/597] /project/lib/matplotlib/tests/test_cycles.py
+[280/597] /project/lib/matplotlib/tests/test_dates.py
+[281/597] /project/lib/matplotlib/tests/test_datetime.py
+[282/597] /project/lib/matplotlib/tests/test_determinism.py
+[283/597] /project/lib/matplotlib/tests/test_doc.py
+[284/597] /project/lib/matplotlib/tests/test_dviread.py
+[285/597] /project/lib/matplotlib/tests/test_figure.py
+[286/597] /project/lib/matplotlib/tests/test_font_manager.py
+[287/597] /project/lib/matplotlib/tests/test_fontconfig_pattern.py
+[288/597] /project/lib/matplotlib/tests/test_ft2font.py
+[289/597] /project/lib/matplotlib/tests/test_getattr.py
+[290/597] /project/lib/matplotlib/tests/test_gridspec.py
+[291/597] /project/lib/matplotlib/tests/test_image.py
+[292/597] /project/lib/matplotlib/tests/test_legend.py
+[293/597] /project/lib/matplotlib/tests/test_lines.py
+[294/597] /project/lib/matplotlib/tests/test_marker.py
+[295/597] /project/lib/matplotlib/tests/test_mathtext.py
+[296/597] /project/lib/matplotlib/tests/test_matplotlib.py
+[297/597] /project/lib/matplotlib/tests/test_multivariate_colormaps.py
+[298/597] /project/lib/matplotlib/tests/test_mlab.py
+[299/597] /project/lib/matplotlib/tests/test_offsetbox.py
+[300/597] /project/lib/matplotlib/tests/test_patches.py
+[301/597] /project/lib/matplotlib/tests/test_path.py
+[302/597] /project/lib/matplotlib/tests/test_patheffects.py
+[303/597] /project/lib/matplotlib/tests/test_pickle.py
+[304/597] /project/lib/matplotlib/tests/test_png.py
+[305/597] /project/lib/matplotlib/tests/test_polar.py
+[306/597] /project/lib/matplotlib/tests/test_preprocess_data.py
+[307/597] /project/lib/matplotlib/tests/test_pyplot.py
+[308/597] /project/lib/matplotlib/tests/test_quiver.py
+[309/597] /project/lib/matplotlib/tests/test_rcparams.py
+[310/597] /project/lib/matplotlib/tests/test_sankey.py
+[311/597] /project/lib/matplotlib/tests/test_scale.py
+[312/597] /project/lib/matplotlib/tests/test_simplification.py
+[313/597] /project/lib/matplotlib/tests/test_skew.py
+[314/597] /project/lib/matplotlib/tests/test_sphinxext.py
+[315/597] /project/lib/matplotlib/tests/test_spines.py
+[316/597] /project/lib/matplotlib/tests/test_streamplot.py
+[317/597] /project/lib/matplotlib/tests/test_style.py
+[318/597] /project/lib/matplotlib/tests/test_subplots.py
+[319/597] /project/lib/matplotlib/tests/test_table.py
+[320/597] /project/lib/matplotlib/tests/test_testing.py
+[321/597] /project/lib/matplotlib/tests/test_texmanager.py
+[322/597] /project/lib/matplotlib/tests/test_text.py
+[323/597] /project/lib/matplotlib/tests/test_textpath.py
+[324/597] /project/lib/matplotlib/tests/test_ticker.py
+[325/597] /project/lib/matplotlib/tests/test_tightlayout.py
+[326/597] /project/lib/matplotlib/tests/test_transforms.py
+[327/597] /project/lib/matplotlib/tests/test_triangulation.py
+[328/597] /project/lib/matplotlib/tests/test_type1font.py
+[329/597] /project/lib/matplotlib/tests/test_units.py
+[330/597] /project/lib/matplotlib/tests/test_usetex.py
+[331/597] /project/lib/matplotlib/tests/test_widgets.py
+[332/597] /project/lib/matplotlib/tri/__init__.py
+[333/597] /project/lib/matplotlib/tri/_triangulation.py
+[334/597] /project/lib/matplotlib/tri/_tricontour.py
+[335/597] /project/lib/matplotlib/tri/_trifinder.py
+[336/597] /project/lib/matplotlib/tri/_triinterpolate.py
+[337/597] /project/lib/matplotlib/tri/_tripcolor.py
+[338/597] /project/lib/matplotlib/tri/_triplot.py
+[339/597] /project/lib/matplotlib/tri/_trirefine.py
+[340/597] /project/lib/matplotlib/tri/_tritools.py
+[341/597] /project/lib/matplotlib/tri/_triangulation.pyi
+[342/597] /project/lib/matplotlib/tri/_tricontour.pyi
+[343/597] /project/lib/matplotlib/tri/_trifinder.pyi
+[344/597] /project/lib/matplotlib/tri/_triinterpolate.pyi
+[345/597] /project/lib/matplotlib/tri/_tripcolor.pyi
+[346/597] /project/lib/matplotlib/tri/_triplot.pyi
+[347/597] /project/lib/matplotlib/tri/_trirefine.pyi
+[348/597] /project/lib/matplotlib/tri/_tritools.pyi
+[349/597] /project/lib/mpl_toolkits/axes_grid1/__init__.py
+[350/597] /project/lib/mpl_toolkits/axes_grid1/anchored_artists.py
+[351/597] /project/lib/mpl_toolkits/axes_grid1/axes_divider.py
+[352/597] /project/lib/mpl_toolkits/axes_grid1/axes_grid.py
+[353/597] /project/lib/mpl_toolkits/axes_grid1/axes_rgb.py
+[354/597] /project/lib/mpl_toolkits/axes_grid1/axes_size.py
+[355/597] /project/lib/mpl_toolkits/axes_grid1/inset_locator.py
+[356/597] /project/lib/mpl_toolkits/axes_grid1/mpl_axes.py
+[357/597] /project/lib/mpl_toolkits/axes_grid1/parasite_axes.py
+[358/597] /project/lib/mpl_toolkits/axes_grid1/tests/__init__.py
+[359/597] /project/lib/mpl_toolkits/axes_grid1/tests/conftest.py
+[360/597] /project/lib/mpl_toolkits/axes_grid1/tests/test_axes_grid1.py
+[361/597] /project/lib/mpl_toolkits/axisartist/__init__.py
+[362/597] /project/lib/mpl_toolkits/axisartist/angle_helper.py
+[363/597] /project/lib/mpl_toolkits/axisartist/axes_divider.py
+[364/597] /project/lib/mpl_toolkits/axisartist/axis_artist.py
+[365/597] /project/lib/mpl_toolkits/axisartist/axislines.py
+[366/597] /project/lib/mpl_toolkits/axisartist/axisline_style.py
+[367/597] /project/lib/mpl_toolkits/axisartist/floating_axes.py
+[368/597] /project/lib/mpl_toolkits/axisartist/grid_finder.py
+[369/597] /project/lib/mpl_toolkits/axisartist/grid_helper_curvelinear.py
+[370/597] /project/lib/mpl_toolkits/axisartist/parasite_axes.py
+[371/597] /project/lib/mpl_toolkits/axisartist/tests/__init__.py
+[372/597] /project/lib/mpl_toolkits/axisartist/tests/conftest.py
+[373/597] /project/lib/mpl_toolkits/axisartist/tests/test_angle_helper.py
+[374/597] /project/lib/mpl_toolkits/axisartist/tests/test_axis_artist.py
+[375/597] /project/lib/mpl_toolkits/axisartist/tests/test_axislines.py
+[376/597] /project/lib/mpl_toolkits/axisartist/tests/test_floating_axes.py
+[377/597] /project/lib/mpl_toolkits/axisartist/tests/test_grid_finder.py
+[378/597] /project/lib/mpl_toolkits/axisartist/tests/test_grid_helper_curvelinear.py
+[379/597] /project/lib/mpl_toolkits/mplot3d/__init__.py
+[380/597] /project/lib/mpl_toolkits/mplot3d/art3d.py
+[381/597] /project/lib/mpl_toolkits/mplot3d/axes3d.py
+[382/597] /project/lib/mpl_toolkits/mplot3d/axis3d.py
+[383/597] /project/lib/mpl_toolkits/mplot3d/proj3d.py
+[384/597] /project/lib/mpl_toolkits/mplot3d/tests/__init__.py
+[385/597] /project/lib/mpl_toolkits/mplot3d/tests/conftest.py
+[386/597] /project/lib/mpl_toolkits/mplot3d/tests/test_art3d.py
+[387/597] /project/lib/mpl_toolkits/mplot3d/tests/test_axes3d.py
+[388/597] /project/lib/mpl_toolkits/mplot3d/tests/test_legend3d.py
+[389/597] /project/lib/matplotlib/backends/web_backend/css/boilerplate.css
+[390/597] /project/lib/matplotlib/backends/web_backend/css/fbm.css
+[391/597] /project/lib/matplotlib/backends/web_backend/css/mpl.css
+[392/597] /project/lib/matplotlib/backends/web_backend/css/page.css
+[393/597] /project/lib/matplotlib/backends/web_backend/js/mpl.js
+[394/597] /project/lib/matplotlib/backends/web_backend/js/mpl_tornado.js
+[395/597] /project/lib/matplotlib/backends/web_backend/js/nbagg_mpl.js
+[396/597] /project/lib/matplotlib/mpl-data/fonts/afm/cmex10.afm
+[397/597] /project/lib/matplotlib/mpl-data/fonts/afm/cmmi10.afm
+[398/597] /project/lib/matplotlib/mpl-data/fonts/afm/cmr10.afm
+[399/597] /project/lib/matplotlib/mpl-data/fonts/afm/cmsy10.afm
+[400/597] /project/lib/matplotlib/mpl-data/fonts/afm/cmti10.afm
+[401/597] /project/lib/matplotlib/mpl-data/fonts/afm/cmtt10.afm
+[402/597] /project/lib/matplotlib/mpl-data/fonts/afm/pagd8a.afm
+[403/597] /project/lib/matplotlib/mpl-data/fonts/afm/pagdo8a.afm
+[404/597] /project/lib/matplotlib/mpl-data/fonts/afm/pagk8a.afm
+[405/597] /project/lib/matplotlib/mpl-data/fonts/afm/pagko8a.afm
+[406/597] /project/lib/matplotlib/mpl-data/fonts/afm/pbkd8a.afm
+[407/597] /project/lib/matplotlib/mpl-data/fonts/afm/pbkdi8a.afm
+[408/597] /project/lib/matplotlib/mpl-data/fonts/afm/pbkl8a.afm
+[409/597] /project/lib/matplotlib/mpl-data/fonts/afm/pbkli8a.afm
+[410/597] /project/lib/matplotlib/mpl-data/fonts/afm/pcrb8a.afm
+[411/597] /project/lib/matplotlib/mpl-data/fonts/afm/pcrbo8a.afm
+[412/597] /project/lib/matplotlib/mpl-data/fonts/afm/pcrr8a.afm
+[413/597] /project/lib/matplotlib/mpl-data/fonts/afm/pcrro8a.afm
+[414/597] /project/lib/matplotlib/mpl-data/fonts/afm/phvb8a.afm
+[415/597] /project/lib/matplotlib/mpl-data/fonts/afm/phvb8an.afm
+[416/597] /project/lib/matplotlib/mpl-data/fonts/afm/phvbo8a.afm
+[417/597] /project/lib/matplotlib/mpl-data/fonts/afm/phvbo8an.afm
+[418/597] /project/lib/matplotlib/mpl-data/fonts/afm/phvl8a.afm
+[419/597] /project/lib/matplotlib/mpl-data/fonts/afm/phvlo8a.afm
+[420/597] /project/lib/matplotlib/mpl-data/fonts/afm/phvr8a.afm
+[421/597] /project/lib/matplotlib/mpl-data/fonts/afm/phvr8an.afm
+[422/597] /project/lib/matplotlib/mpl-data/fonts/afm/phvro8a.afm
+[423/597] /project/lib/matplotlib/mpl-data/fonts/afm/phvro8an.afm
+[424/597] /project/lib/matplotlib/mpl-data/fonts/afm/pncb8a.afm
+[425/597] /project/lib/matplotlib/mpl-data/fonts/afm/pncbi8a.afm
+[426/597] /project/lib/matplotlib/mpl-data/fonts/afm/pncr8a.afm
+[427/597] /project/lib/matplotlib/mpl-data/fonts/afm/pncri8a.afm
+[428/597] /project/lib/matplotlib/mpl-data/fonts/afm/pplb8a.afm
+[429/597] /project/lib/matplotlib/mpl-data/fonts/afm/pplbi8a.afm
+[430/597] /project/lib/matplotlib/mpl-data/fonts/afm/pplr8a.afm
+[431/597] /project/lib/matplotlib/mpl-data/fonts/afm/pplri8a.afm
+[432/597] /project/lib/matplotlib/mpl-data/fonts/afm/psyr.afm
+[433/597] /project/lib/matplotlib/mpl-data/fonts/afm/ptmb8a.afm
+[434/597] /project/lib/matplotlib/mpl-data/fonts/afm/ptmbi8a.afm
+[435/597] /project/lib/matplotlib/mpl-data/fonts/afm/ptmr8a.afm
+[436/597] /project/lib/matplotlib/mpl-data/fonts/afm/ptmri8a.afm
+[437/597] /project/lib/matplotlib/mpl-data/fonts/afm/putb8a.afm
+[438/597] /project/lib/matplotlib/mpl-data/fonts/afm/putbi8a.afm
+[439/597] /project/lib/matplotlib/mpl-data/fonts/afm/putr8a.afm
+[440/597] /project/lib/matplotlib/mpl-data/fonts/afm/putri8a.afm
+[441/597] /project/lib/matplotlib/mpl-data/fonts/afm/pzcmi8a.afm
+[442/597] /project/lib/matplotlib/mpl-data/fonts/afm/pzdr.afm
+[443/597] /project/lib/matplotlib/mpl-data/fonts/pdfcorefonts/Courier-Bold.afm
+[444/597] /project/lib/matplotlib/mpl-data/fonts/pdfcorefonts/Courier-BoldOblique.afm
+[445/597] /project/lib/matplotlib/mpl-data/fonts/pdfcorefonts/Courier-Oblique.afm
+[446/597] /project/lib/matplotlib/mpl-data/fonts/pdfcorefonts/Courier.afm
+[447/597] /project/lib/matplotlib/mpl-data/fonts/pdfcorefonts/Helvetica-Bold.afm
+[448/597] /project/lib/matplotlib/mpl-data/fonts/pdfcorefonts/Helvetica-BoldOblique.afm
+[449/597] /project/lib/matplotlib/mpl-data/fonts/pdfcorefonts/Helvetica-Oblique.afm
+[450/597] /project/lib/matplotlib/mpl-data/fonts/pdfcorefonts/Helvetica.afm
+[451/597] /project/lib/matplotlib/mpl-data/fonts/pdfcorefonts/Symbol.afm
+[452/597] /project/lib/matplotlib/mpl-data/fonts/pdfcorefonts/Times-Bold.afm
+[453/597] /project/lib/matplotlib/mpl-data/fonts/pdfcorefonts/Times-BoldItalic.afm
+[454/597] /project/lib/matplotlib/mpl-data/fonts/pdfcorefonts/Times-Italic.afm
+[455/597] /project/lib/matplotlib/mpl-data/fonts/pdfcorefonts/Times-Roman.afm
+[456/597] /project/lib/matplotlib/mpl-data/fonts/pdfcorefonts/ZapfDingbats.afm
+[457/597] /project/lib/matplotlib/mpl-data/fonts/pdfcorefonts/readme.txt
+[458/597] /project/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSans-Bold.ttf
+[459/597] /project/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSans-BoldOblique.ttf
+[460/597] /project/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSans-Oblique.ttf
+[461/597] /project/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf
+[462/597] /project/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSansDisplay.ttf
+[463/597] /project/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSansMono-Bold.ttf
+[464/597] /project/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSansMono-BoldOblique.ttf
+[465/597] /project/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSansMono-Oblique.ttf
+[466/597] /project/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSansMono.ttf
+[467/597] /project/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSerif-Bold.ttf
+[468/597] /project/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSerif-BoldItalic.ttf
+[469/597] /project/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSerif-Italic.ttf
+[470/597] /project/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSerif.ttf
+[471/597] /project/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSerifDisplay.ttf
+[472/597] /project/lib/matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU
+[473/597] /project/lib/matplotlib/mpl-data/fonts/ttf/LICENSE_STIX
+[474/597] /project/lib/matplotlib/mpl-data/fonts/ttf/LastResortHE-Regular.ttf
+[475/597] /project/lib/matplotlib/mpl-data/fonts/ttf/STIXGeneral.ttf
+[476/597] /project/lib/matplotlib/mpl-data/fonts/ttf/STIXGeneralBol.ttf
+[477/597] /project/lib/matplotlib/mpl-data/fonts/ttf/STIXGeneralBolIta.ttf
+[478/597] /project/lib/matplotlib/mpl-data/fonts/ttf/STIXGeneralItalic.ttf
+[479/597] /project/lib/matplotlib/mpl-data/fonts/ttf/STIXNonUni.ttf
+[480/597] /project/lib/matplotlib/mpl-data/fonts/ttf/STIXNonUniBol.ttf
+[481/597] /project/lib/matplotlib/mpl-data/fonts/ttf/STIXNonUniBolIta.ttf
+[482/597] /project/lib/matplotlib/mpl-data/fonts/ttf/STIXNonUniIta.ttf
+[483/597] /project/lib/matplotlib/mpl-data/fonts/ttf/STIXSizFiveSymReg.ttf
+[484/597] /project/lib/matplotlib/mpl-data/fonts/ttf/STIXSizFourSymBol.ttf
+[485/597] /project/lib/matplotlib/mpl-data/fonts/ttf/STIXSizFourSymReg.ttf
+[486/597] /project/lib/matplotlib/mpl-data/fonts/ttf/STIXSizOneSymBol.ttf
+[487/597] /project/lib/matplotlib/mpl-data/fonts/ttf/STIXSizOneSymReg.ttf
+[488/597] /project/lib/matplotlib/mpl-data/fonts/ttf/STIXSizThreeSymBol.ttf
+[489/597] /project/lib/matplotlib/mpl-data/fonts/ttf/STIXSizThreeSymReg.ttf
+[490/597] /project/lib/matplotlib/mpl-data/fonts/ttf/STIXSizTwoSymBol.ttf
+[491/597] /project/lib/matplotlib/mpl-data/fonts/ttf/STIXSizTwoSymReg.ttf
+[492/597] /project/lib/matplotlib/mpl-data/fonts/ttf/cmb10.ttf
+[493/597] /project/lib/matplotlib/mpl-data/fonts/ttf/cmex10.ttf
+[494/597] /project/lib/matplotlib/mpl-data/fonts/ttf/cmmi10.ttf
+[495/597] /project/lib/matplotlib/mpl-data/fonts/ttf/cmr10.ttf
+[496/597] /project/lib/matplotlib/mpl-data/fonts/ttf/cmss10.ttf
+[497/597] /project/lib/matplotlib/mpl-data/fonts/ttf/cmsy10.ttf
+[498/597] /project/lib/matplotlib/mpl-data/fonts/ttf/cmti10.ttf
+[499/597] /project/lib/matplotlib/mpl-data/fonts/ttf/cmtt10.ttf
+[500/597] /project/lib/matplotlib/mpl-data/images/back-symbolic.svg
+[501/597] /project/lib/matplotlib/mpl-data/images/back.pdf
+[502/597] /project/lib/matplotlib/mpl-data/images/back.png
+[503/597] /project/lib/matplotlib/mpl-data/images/back.svg
+[504/597] /project/lib/matplotlib/mpl-data/images/back_large.png
+[505/597] /project/lib/matplotlib/mpl-data/images/filesave-symbolic.svg
+[506/597] /project/lib/matplotlib/mpl-data/images/filesave.pdf
+[507/597] /project/lib/matplotlib/mpl-data/images/filesave.png
+[508/597] /project/lib/matplotlib/mpl-data/images/filesave.svg
+[509/597] /project/lib/matplotlib/mpl-data/images/filesave_large.png
+[510/597] /project/lib/matplotlib/mpl-data/images/forward-symbolic.svg
+[511/597] /project/lib/matplotlib/mpl-data/images/forward.pdf
+[512/597] /project/lib/matplotlib/mpl-data/images/forward.png
+[513/597] /project/lib/matplotlib/mpl-data/images/forward.svg
+[514/597] /project/lib/matplotlib/mpl-data/images/forward_large.png
+[515/597] /project/lib/matplotlib/mpl-data/images/hand.pdf
+[516/597] /project/lib/matplotlib/mpl-data/images/hand.png
+[517/597] /project/lib/matplotlib/mpl-data/images/hand.svg
+[518/597] /project/lib/matplotlib/mpl-data/images/help-symbolic.svg
+[519/597] /project/lib/matplotlib/mpl-data/images/help.pdf
+[520/597] /project/lib/matplotlib/mpl-data/images/help.png
+[521/597] /project/lib/matplotlib/mpl-data/images/help.svg
+[522/597] /project/lib/matplotlib/mpl-data/images/help_large.png
+[523/597] /project/lib/matplotlib/mpl-data/images/home-symbolic.svg
+[524/597] /project/lib/matplotlib/mpl-data/images/home.pdf
+[525/597] /project/lib/matplotlib/mpl-data/images/home.png
+[526/597] /project/lib/matplotlib/mpl-data/images/home.svg
+[527/597] /project/lib/matplotlib/mpl-data/images/home_large.png
+[528/597] /project/lib/matplotlib/mpl-data/images/matplotlib.pdf
+[529/597] /project/lib/matplotlib/mpl-data/images/matplotlib.png
+[530/597] /project/lib/matplotlib/mpl-data/images/matplotlib.svg
+[531/597] /project/lib/matplotlib/mpl-data/images/matplotlib_large.png
+[532/597] /project/lib/matplotlib/mpl-data/images/move-symbolic.svg
+[533/597] /project/lib/matplotlib/mpl-data/images/move.pdf
+[534/597] /project/lib/matplotlib/mpl-data/images/move.png
+[535/597] /project/lib/matplotlib/mpl-data/images/move.svg
+[536/597] /project/lib/matplotlib/mpl-data/images/move_large.png
+[537/597] /project/lib/matplotlib/mpl-data/images/qt4_editor_options.pdf
+[538/597] /project/lib/matplotlib/mpl-data/images/qt4_editor_options.png
+[539/597] /project/lib/matplotlib/mpl-data/images/qt4_editor_options.svg
+[540/597] /project/lib/matplotlib/mpl-data/images/qt4_editor_options_large.png
+[541/597] /project/lib/matplotlib/mpl-data/images/subplots-symbolic.svg
+[542/597] /project/lib/matplotlib/mpl-data/images/subplots.pdf
+[543/597] /project/lib/matplotlib/mpl-data/images/subplots.png
+[544/597] /project/lib/matplotlib/mpl-data/images/subplots.svg
+[545/597] /project/lib/matplotlib/mpl-data/images/subplots_large.png
+[546/597] /project/lib/matplotlib/mpl-data/images/zoom_to_rect-symbolic.svg
+[547/597] /project/lib/matplotlib/mpl-data/images/zoom_to_rect.pdf
+[548/597] /project/lib/matplotlib/mpl-data/images/zoom_to_rect.png
+[549/597] /project/lib/matplotlib/mpl-data/images/zoom_to_rect.svg
+[550/597] /project/lib/matplotlib/mpl-data/images/zoom_to_rect_large.png
+[551/597] /project/lib/matplotlib/mpl-data/plot_directive/plot_directive.css
+[552/597] /project/lib/matplotlib/mpl-data/sample_data/Minduka_Present_Blue_Pack.png
+[553/597] /project/lib/matplotlib/mpl-data/sample_data/README.txt
+[554/597] /project/lib/matplotlib/mpl-data/sample_data/Stocks.csv
+[555/597] /project/lib/matplotlib/mpl-data/sample_data/data_x_x2_x3.csv
+[556/597] /project/lib/matplotlib/mpl-data/sample_data/eeg.dat
+[557/597] /project/lib/matplotlib/mpl-data/sample_data/embedding_in_wx3.xrc
+[558/597] /project/lib/matplotlib/mpl-data/sample_data/goog.npz
+[559/597] /project/lib/matplotlib/mpl-data/sample_data/grace_hopper.jpg
+[560/597] /project/lib/matplotlib/mpl-data/sample_data/jacksboro_fault_dem.npz
+[561/597] /project/lib/matplotlib/mpl-data/sample_data/logo2.png
+[562/597] /project/lib/matplotlib/mpl-data/sample_data/membrane.dat
+[563/597] /project/lib/matplotlib/mpl-data/sample_data/msft.csv
+[564/597] /project/lib/matplotlib/mpl-data/sample_data/s1045.ima.gz
+[565/597] /project/lib/matplotlib/mpl-data/sample_data/topobathy.npz
+[566/597] /project/lib/matplotlib/mpl-data/sample_data/axes_grid/bivariate_normal.npy
+[567/597] /project/lib/matplotlib/mpl-data/stylelib/Solarize_Light2.mplstyle
+[568/597] /project/lib/matplotlib/mpl-data/stylelib/_classic_test_patch.mplstyle
+[569/597] /project/lib/matplotlib/mpl-data/stylelib/_mpl-gallery-nogrid.mplstyle
+[570/597] /project/lib/matplotlib/mpl-data/stylelib/_mpl-gallery.mplstyle
+[571/597] /project/lib/matplotlib/mpl-data/stylelib/bmh.mplstyle
+[572/597] /project/lib/matplotlib/mpl-data/stylelib/classic.mplstyle
+[573/597] /project/lib/matplotlib/mpl-data/stylelib/dark_background.mplstyle
+[574/597] /project/lib/matplotlib/mpl-data/stylelib/fast.mplstyle
+[575/597] /project/lib/matplotlib/mpl-data/stylelib/fivethirtyeight.mplstyle
+[576/597] /project/lib/matplotlib/mpl-data/stylelib/ggplot.mplstyle
+[577/597] /project/lib/matplotlib/mpl-data/stylelib/grayscale.mplstyle
+[578/597] /project/lib/matplotlib/mpl-data/stylelib/petroff10.mplstyle
+[579/597] /project/lib/matplotlib/mpl-data/stylelib/petroff6.mplstyle
+[580/597] /project/lib/matplotlib/mpl-data/stylelib/petroff8.mplstyle
+[581/597] /project/lib/matplotlib/mpl-data/stylelib/seaborn-v0_8-bright.mplstyle
+[582/597] /project/lib/matplotlib/mpl-data/stylelib/seaborn-v0_8-colorblind.mplstyle
+[583/597] /project/lib/matplotlib/mpl-data/stylelib/seaborn-v0_8-dark-palette.mplstyle
+[584/597] /project/lib/matplotlib/mpl-data/stylelib/seaborn-v0_8-dark.mplstyle
+[585/597] /project/lib/matplotlib/mpl-data/stylelib/seaborn-v0_8-darkgrid.mplstyle
+[586/597] /project/lib/matplotlib/mpl-data/stylelib/seaborn-v0_8-deep.mplstyle
+[587/597] /project/lib/matplotlib/mpl-data/stylelib/seaborn-v0_8-muted.mplstyle
+[588/597] /project/lib/matplotlib/mpl-data/stylelib/seaborn-v0_8-notebook.mplstyle
+[589/597] /project/lib/matplotlib/mpl-data/stylelib/seaborn-v0_8-paper.mplstyle
+[590/597] /project/lib/matplotlib/mpl-data/stylelib/seaborn-v0_8-pastel.mplstyle
+[591/597] /project/lib/matplotlib/mpl-data/stylelib/seaborn-v0_8-poster.mplstyle
+[592/597] /project/lib/matplotlib/mpl-data/stylelib/seaborn-v0_8-talk.mplstyle
+[593/597] /project/lib/matplotlib/mpl-data/stylelib/seaborn-v0_8-ticks.mplstyle
+[594/597] /project/lib/matplotlib/mpl-data/stylelib/seaborn-v0_8-white.mplstyle
+[595/597] /project/lib/matplotlib/mpl-data/stylelib/seaborn-v0_8-whitegrid.mplstyle
+[596/597] /project/lib/matplotlib/mpl-data/stylelib/seaborn-v0_8.mplstyle
+[597/597] /project/lib/matplotlib/mpl-data/stylelib/tableau-colorblind10.mplstyle
+Successfully built matplotlib-3.11.2-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-6f444f3c-6317-4239-bf51-698ebd56ef63:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/matplotlib.nmefeyyn/stock/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                      ✓ 82.20s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/matplotlib-3.11.2-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing matplotlib-3.11.2-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_27_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_27_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_27_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/matplotlib-3.11.2-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-6f444f3c-6317-4239-bf51-698ebd56ef63:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/matplotlib.nmefeyyn/stock/repaired_wheel
+
+                                                                       ✓ 2.30s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + pip install virtualenv -c /constraints.txt
+Collecting virtualenv
+  Downloading virtualenv-21.17.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting distlib<1,>=0.4.3 (from virtualenv)
+  Downloading distlib-0.4.4-py2.py3-none-any.whl.metadata (5.3 kB)
+Collecting filelock<5,>=3.24.2 (from virtualenv)
+  Downloading filelock-4.4.1-py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: packaging>=26.3 in /opt/_internal/cpython-3.13.18/lib/python3.13/site-packages (from virtualenv) (26.4)
+Collecting platformdirs<5,>=4.4 (from virtualenv)
+  Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+Collecting python-discovery>=1.6.1 (from virtualenv)
+  Downloading python_discovery-1.9.11-py3-none-any.whl.metadata (4.2 kB)
+Downloading virtualenv-21.17.0-py3-none-any.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 48.6 MB/s  0:00:00
+Downloading distlib-0.4.4-py2.py3-none-any.whl (472 kB)
+Downloading filelock-4.4.1-py3-none-any.whl (245 kB)
+Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+Downloading python_discovery-1.9.11-py3-none-any.whl (100 kB)
+Installing collected packages: distlib, platformdirs, filelock, python-discovery, virtualenv
+
+Successfully installed distlib-0.4.4 filelock-4.4.1 platformdirs-4.14.10 python-discovery-1.9.11 virtualenv-21.17.0
+    + mktemp -d
+    + python -m virtualenv --no-periodic-update --pip=embed --no-setuptools /tmp/tmp.tkP0oJC2VI/venv
+created virtual environment CPython3.13.18.final.0-64-x86_64 in 234ms
+  creator CPython3Posix(dest=/tmp/tmp.tkP0oJC2VI/venv, clear=False, no_vcs_ignore=False, venv_redirect=None, global=False)
+  seeder FromAppData(download=False, pip=embed, via=copy, app_data_dir=/root/.cache/virtualenv)
+    added seed packages: pip==26.3
+  activators BashActivator,CShellActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator,XonshActivator
+    + pip install /tmp/cibuildwheel/repaired_wheel/matplotlib-3.11.2-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Processing /tmp/cibuildwheel/repaired_wheel/matplotlib-3.11.2-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Collecting contourpy>=1.0.1 (from matplotlib==3.11.2)
+  Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+Collecting cycler>=0.10 (from matplotlib==3.11.2)
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.28.2 (from matplotlib==3.11.2)
+  Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib==3.11.2)
+  Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+Collecting numpy>=1.25 (from matplotlib==3.11.2)
+  Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting packaging>=20.0 (from matplotlib==3.11.2)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pillow>=9 (from matplotlib==3.11.2)
+  Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting pyparsing>=3 (from matplotlib==3.11.2)
+  Downloading pyparsing-3.3.4-py3-none-any.whl.metadata (5.8 kB)
+Collecting python-dateutil>=2.7 (from matplotlib==3.11.2)
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting tzdata (from python-dateutil>=2.7->matplotlib==3.11.2)
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (384 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 74.9 MB/s  0:00:00
+Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 43.1 MB/s  0:00:00
+Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 90.7 MB/s  0:00:00
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 78.8 MB/s  0:00:00
+Downloading pyparsing-3.3.4-py3-none-any.whl (124 kB)
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: tzdata, pyparsing, pillow, packaging, numpy, kiwisolver, fonttools, cycler, python-dateutil, contourpy, matplotlib
+
+Successfully installed contourpy-1.4.0 cycler-0.12.1 fonttools-4.69.1 kiwisolver-1.5.1 matplotlib-3.11.2 numpy-2.5.5 packaging-26.4 pillow-13.0.0 pyparsing-3.3.4 python-dateutil-4.0.0 tzdata-2026.6
+    + mkdir -p /tmp/tmp.tkP0oJC2VI/test_cwd
+    + mkdir -p /tmp/tmp.tkP0oJC2VI/test_cwd
+    + sh -c 'python /project/ci/check_version_number.py'
+Version 3.11.2 installed
+    + rm -rf /tmp/tmp.tkP0oJC2VI
+    + mkdir -p /output
+    + mv /tmp/cibuildwheel/repaired_wheel/matplotlib-3.11.2-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl /output
+
+                                                                      ✓ 28.40s
+
+✓ cp313-manylinux_x86_64 finished in 2 minutes
+Copying wheels back to host...
+
++ docker cp cibuildwheel-6f444f3c-6317-4239-bf51-698ebd56ef63:/output/. /srv/manylinux-trial/tmp/matplotlib.nmefeyyn/stock/wheelhouse
+
+                                                                       ✓ 0.02s
+
+1 wheel produced in 2 minutes
+
+  cp313-manylinux_x86_64: matplotlib-3.11.2-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl 10.9 MB in 2 minutes, SHA256=bf1d3ee1669ca055907094af00e8c6c942fac005ef9c5b417ae55fc055deb4ac
+

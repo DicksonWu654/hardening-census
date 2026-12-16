@@ -1,0 +1,9 @@
+{
+  "CIBW_ARCHS": "x86_64",
+  "CIBW_BUILD": "cp313-manylinux_x86_64",
+  "CIBW_CACHE_PATH": "/srv/manylinux-trial/tmp/markupsafe.1fd7u7eg/cache",
+  "CIBW_CONTAINER_ENGINE": "docker; disable-host-mount: true; create_args: --cpus=4 --cpuset-cpus=0,1,2,3 --label=org.hardening-census.trial=markupsafe",
+  "CIBW_MANYLINUX_X86_64_IMAGE": "manylinux-relro-trial:20261216-a68affc83eb8",
+  "CIBW_TEST_COMMAND": "tox -c {project}/pyproject.toml run -e py3.13 --installpkg {wheel}",
+  "CIBW_TEST_REQUIRES": "tox tox-uv"
+}

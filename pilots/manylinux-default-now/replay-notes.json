@@ -1,0 +1,85 @@
+{
+  "aiohttp": {
+    "additional_error": "The first paired builds and repairs succeeded. Both test environments lacked pip because the release config uses build[uv]. The follow-up uses uv pip, as in the project CI, to install the same test requirements.",
+    "cause": "The project\u2019s preparation job initializes llhttp and generates its C sources and the Cython outputs before building the sdist.",
+    "initial_error": "Install submodules when building from git clone",
+    "replay": "Initialize release submodules and run the project\u2019s Node 18 and Cython preparation in a disposable stock container."
+  },
+  "asyncpg": {
+    "cause": "The first checkout omitted the upstream pgproto git submodule that the release workflow requests.",
+    "initial_error": "ValueError: 'asyncpg/pgproto/pgproto.pyx' doesn't match any files",
+    "replay": "Fetch the recursive release submodules before making each variant."
+  },
+  "cffi": {
+    "cause": "The local translation of the upstream dependency setup left the libffi source tree in the project. The CFFI test command then collected libffi\u2019s Emscripten tests.",
+    "initial_error": "ModuleNotFoundError: No module named 'pytest_pyodide'",
+    "replay": "Restore upstream cleanup of the libffi source after installation on both sides."
+  },
+  "chardet": {
+    "cause": "The release workflow supplies HATCH_BUILD_HOOK_ENABLE_MYPYC and HATCH_BUILD_HOOK_ENABLE_CUSTOM to the manylinux build.",
+    "initial_error": "Build failed because a pure Python wheel was generated.",
+    "replay": "Enable both native hooks in both variants."
+  },
+  "frozenlist": {
+    "cause": "The release config uses a group supported by cibuildwheel 3.2.0 and removed by 4.4.0.",
+    "initial_error": "Unknown enable group: cpython-freethreading.",
+    "replay": "Use the project's cibuildwheel 3.2.0 on both sides."
+  },
+  "librt": {
+    "cause": "The packaging checkout needs the release workflow\u2019s Copy library content step to expose the extension sources.",
+    "initial_error": "Build failed because a pure Python wheel was generated.",
+    "replay": "Run the repository\u2019s cp -r lib-rt/* . preparation on both sides."
+  },
+  "lxml": {
+    "additional_error": "The second replay used --no-src on both images. The installed wheel excludes lxml.html.tests, so the suite raised ModuleNotFoundError during collection. The wheel-aware harness adds the checkout's test packages to the installed package search paths and uses the source root for relative test fixtures. It runs the external-document case in a separate process because the original child invocation imports the unbuilt checkout.",
+    "cause": "The commented-out wheel test in the tagged config adds the source directory before the installed wheel, then imports etree from the unbuilt source package. Both variants built and repaired normally.",
+    "initial_error": "ImportError: cannot import name 'etree' from 'lxml' (/project/src/lxml/__init__.py)",
+    "replay": "The upstream runner accepts --no-src, which prevents the checkout shadowing the installed wheel."
+  },
+  "markupsafe": {
+    "cause": "The additional project tox suite requires tox-uv through its dev dependency group. The wheel release job itself has no test command.",
+    "initial_error": "runner 'uv-venv-lock-runner' for environment 'py3.13' is not available (plugin may not be installed)",
+    "replay": "Install both tox and tox-uv in the cibuildwheel test environment."
+  },
+  "numpy": {
+    "cause": "The separate release config references a requirements filename absent from the selected release tag.",
+    "initial_error": "ERROR: Could not open requirements file: [Errno 2] No such file or directory: '/project/requirements/wheel_test_requirements.txt'",
+    "replay": "Use the tagged source's own before-test path, requirements/test_requirements.txt, with the same test script."
+  },
+  "pandas": {
+    "cause": "Git rejected the source-directory ownership when Meson created the trial source distribution as container root.",
+    "initial_error": "Dist currently only works with Git or Mercurial repos",
+    "replay": "Mark only the copied Git directory as safe in the disposable preparation container."
+  },
+  "pillow": {
+    "cause": "The checked-out tree lacked Pillow's release submodules, so the dependency bootstrap missed the intended sources.",
+    "initial_error": "wheels/multibuild/common_utils.sh: No such file or directory",
+    "replay": "Fetch the release submodules as the publishing workflow does."
+  },
+  "psutil": {
+    "cause": "Pytest 9.2.0 rejects the tagged psutil configuration\u2019s string setting. The failure happens while loading pytest options.",
+    "initial_error": "ERROR: /project/pyproject.toml: config option 'verbosity_subtests' expects one of int | 'auto', got str: '0'",
+    "replay": "Pass a pytest 8.4.2 constraint to the unchanged project test command so it reaches the Makefile's dependency install on both sides."
+  },
+  "psycopg-binary": {
+    "cause": "psycopg_binary is a backend loaded by the psycopg package. Importing the backend directly violates its initialization rule.",
+    "initial_error": "ImportError: the psycopg package should be imported before psycopg_binary",
+    "replay": "Time import psycopg with the binary backend explicitly selected and identical companion wheel versions."
+  },
+  "scikit-learn": {
+    "additional_error": "The tagged source config has no test dependencies. One intermediate stock run failed at pytest: command not found while the specs run received the missing dependencies. The final pair supplies the test dependencies to both images and runs the same script.",
+    "cause": "The source hook reads the GitHub Actions runner OS, which the release workflow passes to the container.",
+    "initial_error": "/project/build_tools/wheels/cibw_before_build.sh: line 12: RUNNER_OS: unbound variable",
+    "replay": "Pass RUNNER_OS=Linux and the workflow\u2019s Python hash seed to both builds."
+  },
+  "tomli": {
+    "cause": "The upstream workflow runs its own use_setuptools.py before cibuildwheel and sets TOMLI_USE_MYPYC.",
+    "initial_error": "Build failed because a pure Python wheel was generated.",
+    "replay": "Run the upstream preparation script and set its native-build switch on both sides."
+  },
+  "xxhash": {
+    "cause": "The C implementation lives in the upstream xxHash git submodule.",
+    "initial_error": "cc1: fatal error: deps/xxhash/xxh_x86dispatch.c: No such file or directory",
+    "replay": "Fetch the recursive release submodules as the publishing workflow does."
+  }
+}

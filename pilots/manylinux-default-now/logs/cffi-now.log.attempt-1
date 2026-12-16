@@ -1,0 +1,734 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/cffi.7pys973c/now/wheelhouse", "/srv/manylinux-trial/tmp/cffi.7pys973c/sdist/cffi-2.1.1.tar.gz"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/cibw-sdist-1i1bwvh9/cffi-2.1.1/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: 
+    requires_python: >=3.10
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/cffi.7pys973c/now/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/cibw-sdist-1i1bwvh9/cffi-2.1.1
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: 
+  before_build: set -eux; curl -fL -O https://github.com/libffi/libffi/archive/v3.4.6.tar.gz; tar zxf v3.4.6.tar.gz; cd libffi-3.4.6; ./autogen.sh; ./configure --without-gcc-arch --disable-docs --with-pic --enable-shared=no; make install; cd ..
+  before_test: 
+  build_frontend: build
+  build_verbosity: 0
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=4,5,6,7', '--label=org.hardening-census.trial=cffi')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+    CFLAGS=-Dffi_call=cffistatic_ffi_call
+  manylinux_images: 
+    x86_64: manylinux-relro-trial:20261216-a68affc83eb8
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: PYTHONUNBUFFERED=1 python -m pytest {project}
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+    pytest
+    setuptools
+    meson-python
+    ninja
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/cffi.7pys973c/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image manylinux-relro-trial:20261216-a68affc83eb8...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect manylinux-relro-trial:20261216-a68affc83eb8 --format '{{.Os}}/{{.Architecture}}'
+4800a11b1aca04ace62303a28dd32c05f36756650fe1278d5b88eb3ea72f17b3
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.73s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.09s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.12s
+Running before_build...
+
+    + sh -c 'set -eux; curl -fL -O https://github.com/libffi/libffi/archive/v3.4.6.tar.gz; tar zxf v3.4.6.tar.gz; cd libffi-3.4.6; ./autogen.sh; ./configure --without-gcc-arch --disable-docs --with-pic --enable-shared=no; make install; cd ..'
++ curl -fL -O https://github.com/libffi/libffi/archive/v3.4.6.tar.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+
+100  584k    0  584k    0     0   422k      0 --:--:--  0:00:01 --:--:--  422k
++ tar zxf v3.4.6.tar.gz
++ cd libffi-3.4.6
++ ./autogen.sh
+autoreconf: export WARNINGS=
+autoreconf: Entering directory '.'
+autoreconf: configure.ac: no obvious need to run autopoint
+autoreconf: running: aclocal -I m4
+autoreconf: configure.ac: tracing
+autoreconf: running: libtoolize --copy
+libtoolize: putting auxiliary files in '.'.
+libtoolize: copying file './ltmain.sh'
+libtoolize: putting macros in AC_CONFIG_MACRO_DIRS, 'm4'.
+libtoolize: copying file 'm4/libtool.m4'
+libtoolize: copying file 'm4/ltoptions.m4'
+libtoolize: copying file 'm4/ltsugar.m4'
+libtoolize: copying file 'm4/ltversion.m4'
+libtoolize: copying file 'm4/lt~obsolete.m4'
+autoreconf: configure.ac: not using Intltool
+autoreconf: configure.ac: not using Gtkdoc
+autoreconf: configure.ac: no need to run autopoint (confirmed)
+autoreconf: running: aclocal -I m4
+autoreconf: running: /usr/local/bin/autoconf
+configure.ac:88: warning: The preprocessor macro `STDC_HEADERS' is obsolete.
+configure.ac:88:   Except in unusual embedded environments, you can safely include all
+configure.ac:88:   ISO C90 headers unconditionally.
+configure.ac:123: warning: The macro 'AC_TRY_COMPILE' is obsolete.
+configure.ac:123: You should run autoupdate.
+./lib/autoconf/general.m4:2903: AC_TRY_COMPILE is expanded from...
+lib/m4sugar/m4sh.m4:689: _AS_IF_ELSE is expanded from...
+lib/m4sugar/m4sh.m4:696: AS_IF is expanded from...
+./lib/autoconf/general.m4:2305: AC_CACHE_VAL is expanded from...
+./lib/autoconf/general.m4:2326: AC_CACHE_CHECK is expanded from...
+m4/asmcfi.m4:1: GCC_AS_CFI_PSEUDO_OP is expanded from...
+configure.ac:123: the top level
+autoreconf: running: /usr/local/bin/autoheader
+autoreconf: running: automake --add-missing --copy --no-force
+configure.ac:31: installing './compile'
+configure.ac:19: installing './install-sh'
+configure.ac:19: installing './missing'
+Makefile.am: installing './depcomp'
+doc/Makefile.am:3: installing 'doc/mdate-sh'
+doc/Makefile.am:3: installing 'doc/texinfo.tex'
+autoreconf: configure.ac: not running make: --make not given
+autoreconf: Leaving directory '.'
++ ./configure --without-gcc-arch --disable-docs --with-pic --enable-shared=no
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking target system type... x86_64-pc-linux-gnu
+continue configure in default builddir "./x86_64-pc-linux-gnu"
+....exec /bin/sh .././configure "--srcdir=.." "--enable-builddir=x86_64-pc-linux-gnu" "linux
+gnu"
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking target system type... x86_64-pc-linux-gnu
+checking for gsed... sed
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '0' is supported by ustar format... yes
+checking whether GID '0' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C23 features... -std=gnu23
+checking whether gcc -std=gnu23 understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc -std=gnu23... gcc3
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking dependency style of g++... gcc3
+checking dependency style of gcc -std=gnu23... gcc3
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking how to print strings... printf
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc -std=gnu23... /opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld
+checking if the linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /opt/rh/gcc-toolset-14/root/usr/bin/nm -B
+checking the name lister (/opt/rh/gcc-toolset-14/root/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ranlib... ranlib
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking command to parse /opt/rh/gcc-toolset-14/root/usr/bin/nm -B output from gcc -std=gnu23 object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking which variant of shared library versioning to provide... (default) aix
+checking for objdir... .libs
+checking if gcc -std=gnu23 supports -fno-rtti -fno-exceptions... no
+checking for gcc -std=gnu23 option to produce PIC... -fPIC -DPIC
+checking if gcc -std=gnu23 PIC flag -fPIC -DPIC works... yes
+checking if gcc -std=gnu23 static flag -static works... no
+checking if gcc -std=gnu23 supports -c -o file.o... yes
+checking if gcc -std=gnu23 supports -c -o file.o... (cached) yes
+checking whether the gcc -std=gnu23 linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld -m elf_x86_64) supports shared libraries... yes
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... no
+checking whether to build static libraries... yes
+checking how to run the C++ preprocessor... g++ -E
+checking for ld used by g++... /opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld -m elf_x86_64
+checking if the linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld -m elf_x86_64) is GNU ld... yes
+checking whether the g++ linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld -m elf_x86_64) supports shared libraries... yes
+checking for g++ option to produce PIC... -fPIC -DPIC
+checking if g++ PIC flag -fPIC -DPIC works... yes
+checking if g++ static flag -static works... no
+checking if g++ supports -c -o file.o... yes
+checking if g++ supports -c -o file.o... (cached) yes
+checking whether the g++ linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld -m elf_x86_64) supports shared libraries... yes
+checking dynamic linker characteristics... (cached) GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking for readelf... readelf
+checking size of size_t... 8
+checking for C compiler vendor... gnu
+checking CFLAGS for most reasonable warnings... -Wall
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking for sys/memfd.h... no
+checking for memfd_create... yes
+checking for egrep... (cached) /usr/bin/grep -E
+checking for memcpy... yes
+checking for alloca.h... yes
+checking size of double... 8
+checking size of long double... 16
+checking whether byte ordering is bigendian... no
+checking assembler .cfi pseudo-op support... yes
+checking assembler supports pc related relocs... yes
+checking whether compiler supports pointer authentication... no
+checking for _ prefix in compiled symbols... no
+checking toolchain supports unwind section type... yes
+checking whether C compiler accepts -fno-lto... yes
+checking whether .eh_frame section should be read-only... yes
+checking for __attribute__((visibility("hidden")))... yes
+configure: versioning on shared library symbols is no
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating include/Makefile
+config.status: creating include/ffi.h
+config.status: creating Makefile
+config.status: creating testsuite/Makefile
+config.status: creating man/Makefile
+config.status: creating doc/Makefile
+config.status: creating libffi.pc
+config.status: creating fficonfig.h
+config.status: executing buildir commands
+config.status: create top_srcdir/Makefile guessed from local Makefile
+config.status: build in x86_64-pc-linux-gnu (HOST=)
+config.status: executing depfiles commands
+config.status: executing libtool commands
+config.status: executing include commands
+config.status: executing src commands
++ make install
+MAKE x86_64-pc-linux-gnu : 0 * install
+make[1]: Entering directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu'
+Making install in include
+make[2]: Entering directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu/include'
+make[3]: Entering directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu/include'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/local/include'
+ /usr/bin/install -c -m 644 ffi.h ffitarget.h '/usr/local/include'
+make[3]: Leaving directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu/include'
+make[2]: Leaving directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu/include'
+Making install in testsuite
+make[2]: Entering directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu/testsuite'
+make[3]: Entering directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu/testsuite'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu/testsuite'
+make[2]: Leaving directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu/testsuite'
+Making install in man
+make[2]: Entering directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu/man'
+make[3]: Entering directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu/man'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/local/share/man/man3'
+ /usr/bin/install -c -m 644 ../../man/ffi.3 ../../man/ffi_call.3 ../../man/ffi_prep_cif.3 ../../man/ffi_prep_cif_var.3 '/usr/local/share/man/man3'
+make[3]: Leaving directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu/man'
+make[2]: Leaving directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu/man'
+make[2]: Entering directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu'
+depbase=`echo src/prep_cif.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src   -Wall -Dffi_call=cffistatic_ffi_call -fexceptions -MT src/prep_cif.lo -MD -MP -MF $depbase.Tpo -c -o src/prep_cif.lo ../src/prep_cif.c &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -Wall -Dffi_call=cffistatic_ffi_call -fexceptions -MT src/prep_cif.lo -MD -MP -MF src/.deps/prep_cif.Tpo -c ../src/prep_cif.c  -fPIC -DPIC -o src/prep_cif.o
+depbase=`echo src/types.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src   -Wall -Dffi_call=cffistatic_ffi_call -fexceptions -MT src/types.lo -MD -MP -MF $depbase.Tpo -c -o src/types.lo ../src/types.c &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -Wall -Dffi_call=cffistatic_ffi_call -fexceptions -MT src/types.lo -MD -MP -MF src/.deps/types.Tpo -c ../src/types.c  -fPIC -DPIC -o src/types.o
+depbase=`echo src/raw_api.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src   -Wall -Dffi_call=cffistatic_ffi_call -fexceptions -MT src/raw_api.lo -MD -MP -MF $depbase.Tpo -c -o src/raw_api.lo ../src/raw_api.c &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -Wall -Dffi_call=cffistatic_ffi_call -fexceptions -MT src/raw_api.lo -MD -MP -MF src/.deps/raw_api.Tpo -c ../src/raw_api.c  -fPIC -DPIC -o src/raw_api.o
+depbase=`echo src/java_raw_api.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src   -Wall -Dffi_call=cffistatic_ffi_call -fexceptions -MT src/java_raw_api.lo -MD -MP -MF $depbase.Tpo -c -o src/java_raw_api.lo ../src/java_raw_api.c &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -Wall -Dffi_call=cffistatic_ffi_call -fexceptions -MT src/java_raw_api.lo -MD -MP -MF src/.deps/java_raw_api.Tpo -c ../src/java_raw_api.c  -fPIC -DPIC -o src/java_raw_api.o
+../src/java_raw_api.c: In function ‘ffi_java_raw_call’:
+../src/java_raw_api.c:317:3: warning: ‘ffi_java_raw_to_ptrarray’ is deprecated [-Wdeprecated-declarations]
+  317 |   ffi_java_raw_to_ptrarray (cif, raw, avalue);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~
+../src/java_raw_api.c:76:1: note: declared here
+   76 | ffi_java_raw_to_ptrarray (ffi_cif *cif, ffi_java_raw *raw, void **args)
+      | ^~~~~~~~~~~~~~~~~~~~~~~~
+../src/java_raw_api.c: In function ‘ffi_java_translate_args’:
+../src/java_raw_api.c:328:3: warning: ‘ffi_java_raw_size’ is deprecated [-Wdeprecated-declarations]
+  328 |   ffi_java_raw *raw = (ffi_java_raw*)alloca (ffi_java_raw_size (cif));
+      |   ^~~~~~~~~~~~
+../src/java_raw_api.c:45:1: note: declared here
+   45 | ffi_java_raw_size (ffi_cif *cif)
+      | ^~~~~~~~~~~~~~~~~
+../src/java_raw_api.c:331:3: warning: ‘ffi_java_ptrarray_to_raw’ is deprecated [-Wdeprecated-declarations]
+  331 |   ffi_java_ptrarray_to_raw (cif, avalue, raw);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~
+../src/java_raw_api.c:157:1: note: declared here
+  157 | ffi_java_ptrarray_to_raw (ffi_cif *cif, void **args, ffi_java_raw *raw)
+      | ^~~~~~~~~~~~~~~~~~~~~~~~
+../src/java_raw_api.c: In function ‘ffi_prep_java_raw_closure’:
+../src/java_raw_api.c:369:3: warning: ‘ffi_prep_java_raw_closure_loc’ is deprecated [-Wdeprecated-declarations]
+  369 |   return ffi_prep_java_raw_closure_loc (cl, cif, fun, user_data, cl);
+      |   ^~~~~~
+../src/java_raw_api.c:337:1: note: declared here
+  337 | ffi_prep_java_raw_closure_loc (ffi_java_raw_closure* cl,
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+depbase=`echo src/closures.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src   -Wall -Dffi_call=cffistatic_ffi_call -fexceptions -MT src/closures.lo -MD -MP -MF $depbase.Tpo -c -o src/closures.lo ../src/closures.c &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -Wall -Dffi_call=cffistatic_ffi_call -fexceptions -MT src/closures.lo -MD -MP -MF src/.deps/closures.Tpo -c ../src/closures.c  -fPIC -DPIC -o src/closures.o
+depbase=`echo src/tramp.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src   -Wall -Dffi_call=cffistatic_ffi_call -fexceptions -MT src/tramp.lo -MD -MP -MF $depbase.Tpo -c -o src/tramp.lo ../src/tramp.c &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -Wall -Dffi_call=cffistatic_ffi_call -fexceptions -MT src/tramp.lo -MD -MP -MF src/.deps/tramp.Tpo -c ../src/tramp.c  -fPIC -DPIC -o src/tramp.o
+depbase=`echo src/x86/ffi64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src   -Wall -Dffi_call=cffistatic_ffi_call -fexceptions -MT src/x86/ffi64.lo -MD -MP -MF $depbase.Tpo -c -o src/x86/ffi64.lo ../src/x86/ffi64.c &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -Wall -Dffi_call=cffistatic_ffi_call -fexceptions -MT src/x86/ffi64.lo -MD -MP -MF src/x86/.deps/ffi64.Tpo -c ../src/x86/ffi64.c  -fPIC -DPIC -o src/x86/ffi64.o
+depbase=`echo src/x86/unix64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src  -I. -I../include -Iinclude -I../src -Dffi_call=cffistatic_ffi_call -MT src/x86/unix64.lo -MD -MP -MF $depbase.Tpo -c -o src/x86/unix64.lo ../src/x86/unix64.S &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -I. -I../include -Iinclude -I../src -Dffi_call=cffistatic_ffi_call -MT src/x86/unix64.lo -MD -MP -MF src/x86/.deps/unix64.Tpo -c ../src/x86/unix64.S  -fPIC -DPIC -o src/x86/unix64.o
+depbase=`echo src/x86/ffiw64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src   -Wall -Dffi_call=cffistatic_ffi_call -fexceptions -MT src/x86/ffiw64.lo -MD -MP -MF $depbase.Tpo -c -o src/x86/ffiw64.lo ../src/x86/ffiw64.c &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -Wall -Dffi_call=cffistatic_ffi_call -fexceptions -MT src/x86/ffiw64.lo -MD -MP -MF src/x86/.deps/ffiw64.Tpo -c ../src/x86/ffiw64.c  -fPIC -DPIC -o src/x86/ffiw64.o
+depbase=`echo src/x86/win64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src  -I. -I../include -Iinclude -I../src -Dffi_call=cffistatic_ffi_call -MT src/x86/win64.lo -MD -MP -MF $depbase.Tpo -c -o src/x86/win64.lo ../src/x86/win64.S &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -I. -I../include -Iinclude -I../src -Dffi_call=cffistatic_ffi_call -MT src/x86/win64.lo -MD -MP -MF src/x86/.deps/win64.Tpo -c ../src/x86/win64.S  -fPIC -DPIC -o src/x86/win64.o
+/bin/sh ./libtool  --tag=CC   --mode=link gcc -std=gnu23  -Wall -Dffi_call=cffistatic_ffi_call -fexceptions   -o libffi_convenience.la  src/prep_cif.lo src/types.lo src/raw_api.lo src/java_raw_api.lo src/closures.lo src/tramp.lo   src/x86/ffi64.lo src/x86/unix64.lo src/x86/ffiw64.lo src/x86/win64.lo 
+libtool: link: ar cr .libs/libffi_convenience.a src/prep_cif.o src/types.o src/raw_api.o src/java_raw_api.o src/closures.o src/tramp.o src/x86/ffi64.o src/x86/unix64.o src/x86/ffiw64.o src/x86/win64.o
+libtool: link: ranlib .libs/libffi_convenience.a
+libtool: link: ( cd ".libs" && rm -f "libffi_convenience.la" && ln -s "../libffi_convenience.la" "libffi_convenience.la" )
+/bin/sh ./libtool  --tag=CC   --mode=link gcc -std=gnu23  -Wall -Dffi_call=cffistatic_ffi_call -fexceptions -no-undefined -version-info `grep -v '^#' ../libtool-version`     -o libffi.la -rpath /usr/local/lib/../lib64 src/prep_cif.lo src/types.lo src/raw_api.lo src/java_raw_api.lo src/closures.lo src/tramp.lo  src/x86/ffi64.lo src/x86/unix64.lo src/x86/ffiw64.lo src/x86/win64.lo 
+libtool: link: ar cr .libs/libffi.a src/prep_cif.o src/types.o src/raw_api.o src/java_raw_api.o src/closures.o src/tramp.o src/x86/ffi64.o src/x86/unix64.o src/x86/ffiw64.o src/x86/win64.o
+libtool: link: ranlib .libs/libffi.a
+libtool: link: ( cd ".libs" && rm -f "libffi.la" && ln -s "../libffi.la" "libffi.la" )
+make[3]: Entering directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu'
+ /usr/bin/mkdir -p '/usr/local/lib/../lib64'
+ /bin/sh ./libtool   --mode=install /usr/bin/install -c   libffi.la '/usr/local/lib/../lib64'
+libtool: install: /usr/bin/install -c .libs/libffi.lai /usr/local/lib/../lib64/libffi.la
+libtool: install: /usr/bin/install -c .libs/libffi.a /usr/local/lib/../lib64/libffi.a
+libtool: install: chmod 644 /usr/local/lib/../lib64/libffi.a
+libtool: install: ranlib /usr/local/lib/../lib64/libffi.a
+libtool: finish: PATH="/opt/python/cp313-cp313/bin:/opt/clang/bin:/opt/rh/gcc-toolset-14/root/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/sbin" ldconfig -n /usr/local/lib/../lib64
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /usr/local/lib/../lib64
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+After a 'make install' for many GNU/Linux systems, 'ldconfig LIBDIR'
+may need to be executed to help locate newly installed libraries,
+but you should consult with a system administrator before updating
+the shared library cache as this should be done with great care
+and consideration. (See the 'Platform-specific configuration notes'
+section of the documentation for more information.)
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+ /usr/bin/mkdir -p '/usr/local/lib/pkgconfig'
+ /usr/bin/install -c -m 644 libffi.pc '/usr/local/lib/pkgconfig'
+make[3]: Leaving directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu'
+make[2]: Leaving directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu'
+make[1]: Leaving directory '/project/libffi-3.4.6/x86_64-pc-linux-gnu'
++ cd ..
+
+                                                                       ✓ 8.86s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools >= 77.0.3
+* Getting build dependencies for wheel...
+running egg_info
+writing src/cffi.egg-info/PKG-INFO
+writing dependency_links to src/cffi.egg-info/dependency_links.txt
+writing entry points to src/cffi.egg-info/entry_points.txt
+writing requirements to src/cffi.egg-info/requires.txt
+writing top-level names to src/cffi.egg-info/top_level.txt
+reading manifest file 'src/cffi.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+writing manifest file 'src/cffi.egg-info/SOURCES.txt'
+* Installed build dependency versions:
+  - setuptools==84.2.1
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/model.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/recompiler.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/_shimmed_dist_utils.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/_cffi_gen_src.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/vengine_cpy.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/pkgconfig.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/error.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/cparser.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/gen_src.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/setuptools_ext.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/commontypes.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/lock.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/__init__.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/api.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/cffi_opcode.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/vengine_gen.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/ffiplatform.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/verifier.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/backend_ctypes.py -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/_imp_emulation.py -> build/lib.linux-x86_64-cpython-313/cffi
+running egg_info
+writing src/cffi.egg-info/PKG-INFO
+writing dependency_links to src/cffi.egg-info/dependency_links.txt
+writing entry points to src/cffi.egg-info/entry_points.txt
+writing requirements to src/cffi.egg-info/requires.txt
+writing top-level names to src/cffi.egg-info/top_level.txt
+reading manifest file 'src/cffi.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+writing manifest file 'src/cffi.egg-info/SOURCES.txt'
+copying src/cffi/_cffi_errors.h -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/_cffi_include.h -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/_embedding.h -> build/lib.linux-x86_64-cpython-313/cffi
+copying src/cffi/parse_c_type.h -> build/lib.linux-x86_64-cpython-313/cffi
+running build_ext
+building '_cffi_backend' extension
+gcc -pthread -Dffi_call=cffistatic_ffi_call -fPIC -DFFI_BUILDING=1 -DUSE__THREAD -DHAVE_SYNC_SYNCHRONIZE -I/usr/local/include -I/tmp/build-env-d26culgg/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c src/c/_cffi_backend.c -o build/temp.linux-x86_64-cpython-313/src/c/_cffi_backend.o
+src/c/_cffi_backend.c: In function ‘b_do_dlopen’:
+src/c/_cffi_backend.c:4522:22: warning: ‘Py_FileSystemDefaultEncoding’ is deprecated [-Wdeprecated-declarations]
+ 4522 |                      Py_FileSystemDefaultEncoding, &filename_or_null, &flags))
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /opt/_internal/cpython-3.13.18/include/python3.13/Python.h:100,
+                 from src/c/_cffi_backend.c:2:
+/opt/_internal/cpython-3.13.18/include/python3.13/fileobject.h:22:46: note: declared here
+   22 | Py_DEPRECATED(3.12) PyAPI_DATA(const char *) Py_FileSystemDefaultEncoding;
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -pthread -shared -Dffi_call=cffistatic_ffi_call build/temp.linux-x86_64-cpython-313/src/c/_cffi_backend.o -L/usr/local/lib/../lib64 -lffi -o build/lib.linux-x86_64-cpython-313/_cffi_backend.cpython-313-x86_64-linux-gnu.so
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+copying build/lib.linux-x86_64-cpython-313/_cffi_backend.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/.
+creating build/bdist.linux-x86_64/wheel/cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/_embedding.h -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/model.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/recompiler.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/_shimmed_dist_utils.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/_cffi_gen_src.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/vengine_cpy.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/pkgconfig.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/error.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/cparser.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/gen_src.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/setuptools_ext.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/commontypes.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/_cffi_errors.h -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/lock.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/__init__.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/api.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/cffi_opcode.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/vengine_gen.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/_cffi_include.h -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/ffiplatform.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/verifier.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/backend_ctypes.py -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/parse_c_type.h -> build/bdist.linux-x86_64/wheel/./cffi
+copying build/lib.linux-x86_64-cpython-313/cffi/_imp_emulation.py -> build/bdist.linux-x86_64/wheel/./cffi
+running install_egg_info
+Copying src/cffi.egg-info to build/bdist.linux-x86_64/wheel/./cffi-2.1.1-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/cffi-2.1.1.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-cluivj5s/cffi-2.1.1-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding '_cffi_backend.cpython-313-x86_64-linux-gnu.so'
+adding 'cffi/__init__.py'
+adding 'cffi/_cffi_errors.h'
+adding 'cffi/_cffi_gen_src.py'
+adding 'cffi/_cffi_include.h'
+adding 'cffi/_embedding.h'
+adding 'cffi/_imp_emulation.py'
+adding 'cffi/_shimmed_dist_utils.py'
+adding 'cffi/api.py'
+adding 'cffi/backend_ctypes.py'
+adding 'cffi/cffi_opcode.py'
+adding 'cffi/commontypes.py'
+adding 'cffi/cparser.py'
+adding 'cffi/error.py'
+adding 'cffi/ffiplatform.py'
+adding 'cffi/gen_src.py'
+adding 'cffi/lock.py'
+adding 'cffi/model.py'
+adding 'cffi/parse_c_type.h'
+adding 'cffi/pkgconfig.py'
+adding 'cffi/recompiler.py'
+adding 'cffi/setuptools_ext.py'
+adding 'cffi/vengine_cpy.py'
+adding 'cffi/vengine_gen.py'
+adding 'cffi/verifier.py'
+adding 'cffi-2.1.1.dist-info/licenses/LICENSE'
+adding 'cffi-2.1.1.dist-info/METADATA'
+adding 'cffi-2.1.1.dist-info/WHEEL'
+adding 'cffi-2.1.1.dist-info/entry_points.txt'
+adding 'cffi-2.1.1.dist-info/top_level.txt'
+adding 'cffi-2.1.1.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built cffi-2.1.1-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-8ba15a6a-3cdd-4098-a5d6-785e9f2c6bbe:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/cffi.7pys973c/now/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                       ✓ 2.90s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/cffi-2.1.1-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing cffi-2.1.1-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_27_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_27_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_27_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/cffi-2.1.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-8ba15a6a-3cdd-4098-a5d6-785e9f2c6bbe:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/cffi.7pys973c/now/repaired_wheel
+
+                                                                       ✓ 0.55s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + pip install virtualenv -c /constraints.txt
+Collecting virtualenv
+  Downloading virtualenv-21.17.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting distlib<1,>=0.4.3 (from virtualenv)
+  Downloading distlib-0.4.4-py2.py3-none-any.whl.metadata (5.3 kB)
+Collecting filelock<5,>=3.24.2 (from virtualenv)
+  Downloading filelock-4.4.1-py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: packaging>=26.3 in /opt/_internal/cpython-3.13.18/lib/python3.13/site-packages (from virtualenv) (26.4)
+Collecting platformdirs<5,>=4.4 (from virtualenv)
+  Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+Collecting python-discovery>=1.6.1 (from virtualenv)
+  Downloading python_discovery-1.9.11-py3-none-any.whl.metadata (4.2 kB)
+Downloading virtualenv-21.17.0-py3-none-any.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 48.9 MB/s  0:00:00
+Downloading distlib-0.4.4-py2.py3-none-any.whl (472 kB)
+Downloading filelock-4.4.1-py3-none-any.whl (245 kB)
+Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+Downloading python_discovery-1.9.11-py3-none-any.whl (100 kB)
+Installing collected packages: distlib, platformdirs, filelock, python-discovery, virtualenv
+
+Successfully installed distlib-0.4.4 filelock-4.4.1 platformdirs-4.14.10 python-discovery-1.9.11 virtualenv-21.17.0
+    + mktemp -d
+    + python -m virtualenv --no-periodic-update --pip=embed --no-setuptools /tmp/tmp.QM1Wdyc6VX/venv
+created virtual environment CPython3.13.18.final.0-64-x86_64 in 243ms
+  creator CPython3Posix(dest=/tmp/tmp.QM1Wdyc6VX/venv, clear=False, no_vcs_ignore=False, venv_redirect=None, global=False)
+  seeder FromAppData(download=False, pip=embed, via=copy, app_data_dir=/root/.cache/virtualenv)
+    added seed packages: pip==26.3
+  activators BashActivator,CShellActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator,XonshActivator
+    + pip install /tmp/cibuildwheel/repaired_wheel/cffi-2.1.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Processing /tmp/cibuildwheel/repaired_wheel/cffi-2.1.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Collecting pycparser (from cffi==2.1.1)
+  Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+Installing collected packages: pycparser, cffi
+
+Successfully installed cffi-2.1.1 pycparser-3.12
+    + pip install pytest setuptools meson-python ninja
+Collecting pytest
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting setuptools
+  Using cached setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting meson-python
+  Downloading meson_python-0.22.1-py3-none-any.whl.metadata (2.1 kB)
+Collecting ninja
+  Downloading ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.4 kB)
+Collecting iniconfig>=2 (from pytest)
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest)
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest)
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting meson>=1.2.3 (from meson-python)
+  Downloading meson-1.12.1-py3-none-any.whl.metadata (1.7 kB)
+Collecting pyproject-metadata>=0.9.0 (from meson-python)
+  Downloading pyproject_metadata-0.12.1-py3-none-any.whl.metadata (6.5 kB)
+Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Using cached setuptools-84.2.1-py3-none-any.whl (876 kB)
+Downloading meson_python-0.22.1-py3-none-any.whl (31 kB)
+Downloading ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (183 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading meson-1.12.1-py3-none-any.whl (1.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.1/1.1 MB 33.2 MB/s  0:00:00
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 23.3 MB/s  0:00:00
+Downloading pyproject_metadata-0.12.1-py3-none-any.whl (23 kB)
+Installing collected packages: setuptools, pygments, pluggy, packaging, ninja, meson, iniconfig, pytest, pyproject-metadata, meson-python
+
+Successfully installed iniconfig-2.3.1 meson-1.12.1 meson-python-0.22.1 ninja-1.13.2 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pyproject-metadata-0.12.1 pytest-9.2.0 setuptools-84.2.1
+    + mkdir -p /tmp/tmp.QM1Wdyc6VX/test_cwd
+    + mkdir -p /tmp/tmp.QM1Wdyc6VX/test_cwd
+    + sh -c 'PYTHONUNBUFFERED=1 python -m pytest /project'
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: /project
+configfile: pyproject.toml
+collected 2082 items / 1 error
+
+==================================== ERRORS ====================================
+______________ ERROR collecting libffi-3.4.6/testsuite/emscripten ______________
+/opt/python/cp313-cp313/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<frozen importlib._bootstrap>:1404: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1369: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1340: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+../venv/lib/python3.13/site-packages/_pytest/assertion/rewrite.py:185: in exec_module
+    exec(co, module.__dict__)
+/project/libffi-3.4.6/testsuite/emscripten/conftest.py:3: in <module>
+    from pytest_pyodide.server import spawn_web_server
+E   ModuleNotFoundError: No module named 'pytest_pyodide'
+=========================== short test summary info ============================
+ERROR ../../../project/libffi-3.4.6/testsuite/emscripten - ModuleNotFoundErro...
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+=============================== 1 error in 2.39s ===============================
+
+                                                                       ✕ 8.68s
+cibuildwheel: error: Command ['sh', '-c', 'PYTHONUNBUFFERED=1 python -m pytest /project'] failed with code 2. 
+

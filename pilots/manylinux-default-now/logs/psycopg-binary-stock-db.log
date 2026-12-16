@@ -1,0 +1,48 @@
+["docker", "run", "--rm", "--detach", "--name", "relro-psycopg-binary-stock-pg", "--platform=linux/amd64", "--cpuset-cpus=0,1,2,3", "--label=org.hardening-census.trial=psycopg-binary-db", "--env", "POSTGRES_PASSWORD=password", "--health-cmd=pg_isready -U postgres", "--health-interval=2s", "--health-start-period=2s", "--health-retries=25", "docker.io/library/postgres@sha256:270cb53984b19f6c4aef23ccfe061d64d2715dfcd1246c7e1b2c42f8efeee263"]
+Unable to find image 'postgres@sha256:270cb53984b19f6c4aef23ccfe061d64d2715dfcd1246c7e1b2c42f8efeee263' locally
+docker.io/library/postgres@sha256:270cb53984b19f6c4aef23ccfe061d64d2715dfcd1246c7e1b2c42f8efeee263: Pulling from library/postgres
+37fb86c2a767: Pulling fs layer
+ffe89d3fdd58: Pulling fs layer
+006111a7fa37: Pulling fs layer
+c18f3c4e97d4: Pulling fs layer
+aa59ca706586: Pulling fs layer
+0364acb7b7f6: Pulling fs layer
+27d6f21260a0: Pulling fs layer
+8fb810914793: Pulling fs layer
+e3f1858cb92e: Pulling fs layer
+535b5dc7967d: Pulling fs layer
+7e8f499c3f88: Pulling fs layer
+4abaab6950ec: Pulling fs layer
+d7b4ee5d27af: Pulling fs layer
+78e374c1b166: Pulling fs layer
+006111a7fa37: Download complete
+ffe89d3fdd58: Download complete
+0364acb7b7f6: Download complete
+27d6f21260a0: Download complete
+e3f1858cb92e: Download complete
+37fb86c2a767: Download complete
+aa59ca706586: Download complete
+c18f3c4e97d4: Download complete
+8fb810914793: Download complete
+7e8f499c3f88: Download complete
+535b5dc7967d: Download complete
+4abaab6950ec: Download complete
+78e374c1b166: Download complete
+e3f1858cb92e: Pull complete
+37fb86c2a767: Pull complete
+8fb810914793: Pull complete
+0364acb7b7f6: Pull complete
+aa59ca706586: Pull complete
+c18f3c4e97d4: Pull complete
+d7b4ee5d27af: Download complete
+27d6f21260a0: Pull complete
+4abaab6950ec: Pull complete
+78e374c1b166: Pull complete
+d7b4ee5d27af: Pull complete
+006111a7fa37: Pull complete
+7e8f499c3f88: Pull complete
+535b5dc7967d: Pull complete
+ffe89d3fdd58: Pull complete
+Digest: sha256:270cb53984b19f6c4aef23ccfe061d64d2715dfcd1246c7e1b2c42f8efeee263
+Status: Downloaded newer image for postgres@sha256:270cb53984b19f6c4aef23ccfe061d64d2715dfcd1246c7e1b2c42f8efeee263
+72a04a9d65b47d29ed11614e62770603471669f3d4fc552a3481d65faef9b823

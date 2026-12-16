@@ -1,0 +1,167 @@
+[
+    {
+        "Id": "sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e",
+        "RepoTags": [
+            "quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e"
+        ],
+        "RepoDigests": [
+            "quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-11T20:33:23.899285959Z",
+        "Config": {
+            "Env": [
+                "PATH=/opt/clang/bin:/opt/rh/gcc-toolset-14/root/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=en_US.UTF-8",
+                "AUDITWHEEL_POLICY=manylinux_2_28",
+                "AUDITWHEEL_ARCH=x86_64",
+                "AUDITWHEEL_PLAT=manylinux_2_28_x86_64",
+                "LC_ALL=en_US.UTF-8",
+                "LANGUAGE=en_US.UTF-8",
+                "DEVTOOLSET_ROOTPATH=/opt/rh/gcc-toolset-14/root",
+                "LD_LIBRARY_PATH=/opt/rh/gcc-toolset-14/root/usr/lib64:/opt/rh/gcc-toolset-14/root/usr/lib:/opt/rh/gcc-toolset-14/root/usr/lib64/dyninst:/opt/rh/gcc-toolset-14/root/usr/lib/dyninst",
+                "PKG_CONFIG_PATH=/usr/local/lib/pkgconfig",
+                "SSL_CERT_FILE=/opt/_internal/certs.pem",
+                "PIPX_DISABLE_SHARED_LIBS_AUTO_UPGRADE=1"
+            ],
+            "Entrypoint": [
+                "manylinux-entrypoint"
+            ],
+            "Cmd": [
+                "/bin/bash"
+            ],
+            "WorkingDir": "/",
+            "Labels": {
+                "maintainer": "The ManyLinux project"
+            },
+            "ArgsEscaped": true
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 637772911,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:35bd2faf3a85862c72d27052c1d05181c0a4634c31735d222335c84220f960b3",
+                "sha256:50b204ce1f7bab2cf62503e031e55a4468a45054310758d82a8974ec4fd35556",
+                "sha256:0349c5c0cf937cb9856780098a0e4eb8dee8c15597639630b628bd1407fd5690",
+                "sha256:5454e30307241806ac6556278caafee0d4577d020361762ee3f88ff69115f007",
+                "sha256:da05efb5356654f75ce7bf1160b23d338adb36057a277813c945c508c9dfa573",
+                "sha256:dc0ccdb320948abf1840dc92d75793bdf8b3f9011c65fca51ae61e84740735f6",
+                "sha256:4392bc958546bc06ebbe330f97cdea07584950f0af2fa8ee098105bd3df952b3",
+                "sha256:652a956c3fd47d7549fb17148d493b047fb3a9b9064bfd53437913b5458852bc",
+                "sha256:ed7cd0817c59861cf5cb22e9897986d58f9c604b376e22c59065495645046889",
+                "sha256:21118d99920e74b7b64eb2f6deddf03b83e7dc110c3fb41d7c0208cf243ad90d",
+                "sha256:5a4c4d626538ca4cc5be6e8160adcd5abbd6e4585c03d160f45537c0ec8d366c",
+                "sha256:0f99cee675b03970a769fe4891dc5618e09acd7648f5caad53dafcf6eb9fdab3",
+                "sha256:7ade6d0f77942123811760c27760f683c70dfb8c635937a7057317ccae1bd22f",
+                "sha256:6d81196f6039f5a84cb316e27e58d46dcc4ceab0962ff516b815cb4cb868d86e",
+                "sha256:a41b4ec3bf595067407eb19abcbfd128af84f17acf15cbfd26720ca2dd52ccf3",
+                "sha256:3907dfad9241d22433125baeb08fc2f9484e82fc782f719cd082cdc8869fa218",
+                "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+                "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+                "sha256:ba48a6b7669db9fbfd43808448223b535b9ee2ca87d2d8f5c89e9e748d3d0b21",
+                "sha256:77ba105fd0bfb9082e9ecabc76c86e8298e000f5e95e4129d34818b063f52772",
+                "sha256:67e1f097eaea40e383956f620d52c9e8d5b0546ae2727bd5668093ed87ea7dd0",
+                "sha256:c5456a7f30e82e1f5734489411f60313a31efe4c5548d20deaebc0083e652f6e",
+                "sha256:ae9557a63cef449a258d2916983623a3c9a1231e4b1dad8569b9f98e8966ef56",
+                "sha256:cfa3f96fc7ace5be9d52b1cb2a4f4ccb8d6f97f1e3452cc4667694455e8c28c3",
+                "sha256:da58d985e95d75ff4bdc268b00f9d0b283bfb758fa65ea807758b097cde6c64b"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-16T16:44:37.909346187Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+            "digest": "sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e",
+            "size": 5545
+        },
+        "Identity": {
+            "Pull": [
+                {
+                    "Repository": "quay.io/pypa/manylinux_2_28_x86_64"
+                }
+            ]
+        }
+    },
+    {
+        "Architecture": "amd64",
+        "Config": {
+            "Cmd": [
+                "/bin/bash"
+            ],
+            "Entrypoint": [
+                "manylinux-entrypoint"
+            ],
+            "Env": [
+                "PATH=/opt/clang/bin:/opt/rh/gcc-toolset-14/root/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=en_US.UTF-8",
+                "AUDITWHEEL_POLICY=manylinux_2_28",
+                "AUDITWHEEL_ARCH=x86_64",
+                "AUDITWHEEL_PLAT=manylinux_2_28_x86_64",
+                "LC_ALL=en_US.UTF-8",
+                "LANGUAGE=en_US.UTF-8",
+                "DEVTOOLSET_ROOTPATH=/opt/rh/gcc-toolset-14/root",
+                "LD_LIBRARY_PATH=/opt/rh/gcc-toolset-14/root/usr/lib64:/opt/rh/gcc-toolset-14/root/usr/lib:/opt/rh/gcc-toolset-14/root/usr/lib64/dyninst:/opt/rh/gcc-toolset-14/root/usr/lib/dyninst",
+                "PKG_CONFIG_PATH=/usr/local/lib/pkgconfig",
+                "SSL_CERT_FILE=/opt/_internal/certs.pem",
+                "PIPX_DISABLE_SHARED_LIBS_AUTO_UPGRADE=1"
+            ],
+            "Labels": {
+                "maintainer": "The ManyLinux project"
+            },
+            "WorkingDir": "/"
+        },
+        "Created": "2026-12-16T16:44:56.283963475Z",
+        "Descriptor": {
+            "digest": "sha256:f9666b9fcb38420184b926a98abfe3c5206c5c5f27faf0e9d83304c5b994cbb5",
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "size": 6081
+        },
+        "Id": "sha256:f9666b9fcb38420184b926a98abfe3c5206c5c5f27faf0e9d83304c5b994cbb5",
+        "Metadata": {
+            "LastTagTime": "2026-12-16T16:44:56.460570429Z"
+        },
+        "Os": "linux",
+        "Parent": "sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e",
+        "RepoDigests": [
+            "manylinux-relro-trial@sha256:f9666b9fcb38420184b926a98abfe3c5206c5c5f27faf0e9d83304c5b994cbb5"
+        ],
+        "RepoTags": [
+            "manylinux-relro-trial:20261216-a68affc83eb8"
+        ],
+        "RootFS": {
+            "Layers": [
+                "sha256:35bd2faf3a85862c72d27052c1d05181c0a4634c31735d222335c84220f960b3",
+                "sha256:50b204ce1f7bab2cf62503e031e55a4468a45054310758d82a8974ec4fd35556",
+                "sha256:0349c5c0cf937cb9856780098a0e4eb8dee8c15597639630b628bd1407fd5690",
+                "sha256:5454e30307241806ac6556278caafee0d4577d020361762ee3f88ff69115f007",
+                "sha256:da05efb5356654f75ce7bf1160b23d338adb36057a277813c945c508c9dfa573",
+                "sha256:dc0ccdb320948abf1840dc92d75793bdf8b3f9011c65fca51ae61e84740735f6",
+                "sha256:4392bc958546bc06ebbe330f97cdea07584950f0af2fa8ee098105bd3df952b3",
+                "sha256:652a956c3fd47d7549fb17148d493b047fb3a9b9064bfd53437913b5458852bc",
+                "sha256:ed7cd0817c59861cf5cb22e9897986d58f9c604b376e22c59065495645046889",
+                "sha256:21118d99920e74b7b64eb2f6deddf03b83e7dc110c3fb41d7c0208cf243ad90d",
+                "sha256:5a4c4d626538ca4cc5be6e8160adcd5abbd6e4585c03d160f45537c0ec8d366c",
+                "sha256:0f99cee675b03970a769fe4891dc5618e09acd7648f5caad53dafcf6eb9fdab3",
+                "sha256:7ade6d0f77942123811760c27760f683c70dfb8c635937a7057317ccae1bd22f",
+                "sha256:6d81196f6039f5a84cb316e27e58d46dcc4ceab0962ff516b815cb4cb868d86e",
+                "sha256:a41b4ec3bf595067407eb19abcbfd128af84f17acf15cbfd26720ca2dd52ccf3",
+                "sha256:3907dfad9241d22433125baeb08fc2f9484e82fc782f719cd082cdc8869fa218",
+                "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+                "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+                "sha256:ba48a6b7669db9fbfd43808448223b535b9ee2ca87d2d8f5c89e9e748d3d0b21",
+                "sha256:77ba105fd0bfb9082e9ecabc76c86e8298e000f5e95e4129d34818b063f52772",
+                "sha256:67e1f097eaea40e383956f620d52c9e8d5b0546ae2727bd5668093ed87ea7dd0",
+                "sha256:c5456a7f30e82e1f5734489411f60313a31efe4c5548d20deaebc0083e652f6e",
+                "sha256:ae9557a63cef449a258d2916983623a3c9a1231e4b1dad8569b9f98e8966ef56",
+                "sha256:cfa3f96fc7ace5be9d52b1cb2a4f4ccb8d6f97f1e3452cc4667694455e8c28c3",
+                "sha256:da58d985e95d75ff4bdc268b00f9d0b283bfb758fa65ea807758b097cde6c64b",
+                "sha256:98944ac3a534480392f90e306f763ce06fcf83aabb74a797e98da06246c0651b"
+            ],
+            "Type": "layers"
+        },
+        "Size": 637776921
+    }
+]

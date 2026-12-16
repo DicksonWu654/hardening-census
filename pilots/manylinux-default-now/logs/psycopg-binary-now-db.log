@@ -1,0 +1,2 @@
+["docker", "run", "--rm", "--detach", "--name", "relro-psycopg-binary-now-pg", "--platform=linux/amd64", "--cpuset-cpus=0,1,2,3", "--label=org.hardening-census.trial=psycopg-binary-db", "--env", "POSTGRES_PASSWORD=password", "--health-cmd=pg_isready -U postgres", "--health-interval=2s", "--health-start-period=2s", "--health-retries=25", "docker.io/library/postgres@sha256:270cb53984b19f6c4aef23ccfe061d64d2715dfcd1246c7e1b2c42f8efeee263"]
+b5a184f5f02fbdf5564e303e86307a74125a4260ebdcde4e947cb4117d793508

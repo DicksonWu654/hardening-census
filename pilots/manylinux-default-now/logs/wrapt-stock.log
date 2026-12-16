@@ -1,0 +1,1936 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/wrapt.oxrb79a9/stock/wheelhouse"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/wrapt.oxrb79a9/src/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: 
+    requires_python: >=3.9
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/wrapt.oxrb79a9/stock/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/wrapt.oxrb79a9/src
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: 
+  before_build: 
+  before_test: 
+  build_frontend: build
+  build_verbosity: 1
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=8,9,10,11', '--label=org.hardening-census.trial=wrapt')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+  manylinux_images: 
+    x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: tox -c {project}/tox.ini -e py313 --installpkg {wheel}
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+    tox
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/wrapt.oxrb79a9/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e --format '{{.Os}}/{{.Architecture}}'
+c841377ba8b89763a24d9541aca1c5a8e78d820a5613219501ee2e9e978080b5
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.98s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.10s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.12s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools>=62.0
+  - wheel
+* Getting build dependencies for wheel...
+running egg_info
+creating src/wrapt.egg-info
+writing src/wrapt.egg-info/PKG-INFO
+writing dependency_links to src/wrapt.egg-info/dependency_links.txt
+writing requirements to src/wrapt.egg-info/requires.txt
+writing top-level names to src/wrapt.egg-info/top_level.txt
+writing manifest file 'src/wrapt.egg-info/SOURCES.txt'
+reading manifest file 'src/wrapt.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+writing manifest file 'src/wrapt.egg-info/SOURCES.txt'
+* Installed build dependency versions:
+  - setuptools==84.2.1
+  - wheel==0.48.0
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-313/wrapt
+copying src/wrapt/importer.py -> build/lib.linux-x86_64-cpython-313/wrapt
+copying src/wrapt/wrappers.py -> build/lib.linux-x86_64-cpython-313/wrapt
+copying src/wrapt/caching.py -> build/lib.linux-x86_64-cpython-313/wrapt
+copying src/wrapt/weakrefs.py -> build/lib.linux-x86_64-cpython-313/wrapt
+copying src/wrapt/arguments.py -> build/lib.linux-x86_64-cpython-313/wrapt
+copying src/wrapt/patches.py -> build/lib.linux-x86_64-cpython-313/wrapt
+copying src/wrapt/__init__.py -> build/lib.linux-x86_64-cpython-313/wrapt
+copying src/wrapt/proxies.py -> build/lib.linux-x86_64-cpython-313/wrapt
+copying src/wrapt/exceptions.py -> build/lib.linux-x86_64-cpython-313/wrapt
+copying src/wrapt/synchronization.py -> build/lib.linux-x86_64-cpython-313/wrapt
+copying src/wrapt/decorators.py -> build/lib.linux-x86_64-cpython-313/wrapt
+copying src/wrapt/__wrapt__.py -> build/lib.linux-x86_64-cpython-313/wrapt
+copying src/wrapt/signature.py -> build/lib.linux-x86_64-cpython-313/wrapt
+copying src/wrapt/doc.py -> build/lib.linux-x86_64-cpython-313/wrapt
+running egg_info
+writing src/wrapt.egg-info/PKG-INFO
+writing dependency_links to src/wrapt.egg-info/dependency_links.txt
+writing requirements to src/wrapt.egg-info/requires.txt
+writing top-level names to src/wrapt.egg-info/top_level.txt
+reading manifest file 'src/wrapt.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+writing manifest file 'src/wrapt.egg-info/SOURCES.txt'
+copying src/wrapt/_wrappers.c -> build/lib.linux-x86_64-cpython-313/wrapt
+creating build/lib.linux-x86_64-cpython-313/wrapt-stubs
+copying src/wrapt-stubs/__init__.pyi -> build/lib.linux-x86_64-cpython-313/wrapt-stubs
+running build_ext
+building 'wrapt._wrappers' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-_70wf7eo/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c src/wrapt/_wrappers.c -o build/temp.linux-x86_64-cpython-313/src/wrapt/_wrappers.o
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/src/wrapt/_wrappers.o -o build/lib.linux-x86_64-cpython-313/wrapt/_wrappers.cpython-313-x86_64-linux-gnu.so
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/wrapt
+copying build/lib.linux-x86_64-cpython-313/wrapt/importer.py -> build/bdist.linux-x86_64/wheel/./wrapt
+copying build/lib.linux-x86_64-cpython-313/wrapt/wrappers.py -> build/bdist.linux-x86_64/wheel/./wrapt
+copying build/lib.linux-x86_64-cpython-313/wrapt/caching.py -> build/bdist.linux-x86_64/wheel/./wrapt
+copying build/lib.linux-x86_64-cpython-313/wrapt/_wrappers.c -> build/bdist.linux-x86_64/wheel/./wrapt
+copying build/lib.linux-x86_64-cpython-313/wrapt/weakrefs.py -> build/bdist.linux-x86_64/wheel/./wrapt
+copying build/lib.linux-x86_64-cpython-313/wrapt/arguments.py -> build/bdist.linux-x86_64/wheel/./wrapt
+copying build/lib.linux-x86_64-cpython-313/wrapt/patches.py -> build/bdist.linux-x86_64/wheel/./wrapt
+copying build/lib.linux-x86_64-cpython-313/wrapt/__init__.py -> build/bdist.linux-x86_64/wheel/./wrapt
+copying build/lib.linux-x86_64-cpython-313/wrapt/proxies.py -> build/bdist.linux-x86_64/wheel/./wrapt
+copying build/lib.linux-x86_64-cpython-313/wrapt/exceptions.py -> build/bdist.linux-x86_64/wheel/./wrapt
+copying build/lib.linux-x86_64-cpython-313/wrapt/synchronization.py -> build/bdist.linux-x86_64/wheel/./wrapt
+copying build/lib.linux-x86_64-cpython-313/wrapt/decorators.py -> build/bdist.linux-x86_64/wheel/./wrapt
+copying build/lib.linux-x86_64-cpython-313/wrapt/__wrapt__.py -> build/bdist.linux-x86_64/wheel/./wrapt
+copying build/lib.linux-x86_64-cpython-313/wrapt/signature.py -> build/bdist.linux-x86_64/wheel/./wrapt
+copying build/lib.linux-x86_64-cpython-313/wrapt/_wrappers.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./wrapt
+copying build/lib.linux-x86_64-cpython-313/wrapt/doc.py -> build/bdist.linux-x86_64/wheel/./wrapt
+creating build/bdist.linux-x86_64/wheel/wrapt-stubs
+copying build/lib.linux-x86_64-cpython-313/wrapt-stubs/__init__.pyi -> build/bdist.linux-x86_64/wheel/./wrapt-stubs
+running install_egg_info
+Copying src/wrapt.egg-info to build/bdist.linux-x86_64/wheel/./wrapt-2.5.2-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/wrapt-2.5.2.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-zcdyaqa6/wrapt-2.5.2-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'wrapt/__init__.py'
+adding 'wrapt/__wrapt__.py'
+adding 'wrapt/_wrappers.c'
+adding 'wrapt/_wrappers.cpython-313-x86_64-linux-gnu.so'
+adding 'wrapt/arguments.py'
+adding 'wrapt/caching.py'
+adding 'wrapt/decorators.py'
+adding 'wrapt/doc.py'
+adding 'wrapt/exceptions.py'
+adding 'wrapt/importer.py'
+adding 'wrapt/patches.py'
+adding 'wrapt/proxies.py'
+adding 'wrapt/signature.py'
+adding 'wrapt/synchronization.py'
+adding 'wrapt/weakrefs.py'
+adding 'wrapt/wrappers.py'
+adding 'wrapt-2.5.2.dist-info/licenses/LICENSE'
+adding 'wrapt-stubs/__init__.pyi'
+adding 'wrapt-2.5.2.dist-info/METADATA'
+adding 'wrapt-2.5.2.dist-info/WHEEL'
+adding 'wrapt-2.5.2.dist-info/top_level.txt'
+adding 'wrapt-2.5.2.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built wrapt-2.5.2-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-5c373077-b29e-488b-82e3-e36549985b65:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/wrapt.oxrb79a9/stock/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                       ✓ 4.18s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/wrapt-2.5.2-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing wrapt-2.5.2-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_5_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_5_x86_64, manylinux1_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_5_x86_64, cp313-cp313-manylinux1_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/wrapt-2.5.2-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-5c373077-b29e-488b-82e3-e36549985b65:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/wrapt.oxrb79a9/stock/repaired_wheel
+
+                                                                       ✓ 0.57s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + pip install virtualenv -c /constraints.txt
+Collecting virtualenv
+  Downloading virtualenv-21.17.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting distlib<1,>=0.4.3 (from virtualenv)
+  Downloading distlib-0.4.4-py2.py3-none-any.whl.metadata (5.3 kB)
+Collecting filelock<5,>=3.24.2 (from virtualenv)
+  Downloading filelock-4.4.1-py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: packaging>=26.3 in /opt/_internal/cpython-3.13.18/lib/python3.13/site-packages (from virtualenv) (26.4)
+Collecting platformdirs<5,>=4.4 (from virtualenv)
+  Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+Collecting python-discovery>=1.6.1 (from virtualenv)
+  Downloading python_discovery-1.9.11-py3-none-any.whl.metadata (4.2 kB)
+Downloading virtualenv-21.17.0-py3-none-any.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 46.6 MB/s  0:00:00
+Downloading distlib-0.4.4-py2.py3-none-any.whl (472 kB)
+Downloading filelock-4.4.1-py3-none-any.whl (245 kB)
+Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+Downloading python_discovery-1.9.11-py3-none-any.whl (100 kB)
+Installing collected packages: distlib, platformdirs, filelock, python-discovery, virtualenv
+
+Successfully installed distlib-0.4.4 filelock-4.4.1 platformdirs-4.14.10 python-discovery-1.9.11 virtualenv-21.17.0
+    + mktemp -d
+    + python -m virtualenv --no-periodic-update --pip=embed --no-setuptools /tmp/tmp.VAjYYbILEI/venv
+created virtual environment CPython3.13.18.final.0-64-x86_64 in 291ms
+  creator CPython3Posix(dest=/tmp/tmp.VAjYYbILEI/venv, clear=False, no_vcs_ignore=False, venv_redirect=None, global=False)
+  seeder FromAppData(download=False, pip=embed, via=copy, app_data_dir=/root/.cache/virtualenv)
+    added seed packages: pip==26.3
+  activators BashActivator,CShellActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator,XonshActivator
+    + pip install /tmp/cibuildwheel/repaired_wheel/wrapt-2.5.2-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl
+Processing /tmp/cibuildwheel/repaired_wheel/wrapt-2.5.2-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl
+Installing collected packages: wrapt
+Successfully installed wrapt-2.5.2
+    + pip install tox
+Collecting tox
+  Downloading tox-4.69.1-py3-none-any.whl.metadata (4.0 kB)
+Collecting cachetools>=7.0.3 (from tox)
+  Downloading cachetools-8.0.5-py3-none-any.whl.metadata (5.6 kB)
+Collecting colorama>=0.4.6 (from tox)
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting filelock>=3.25 (from tox)
+  Downloading filelock-4.6.1-py3-none-any.whl.metadata (2.3 kB)
+Collecting packaging>=26 (from tox)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting platformdirs>=4.9.4 (from tox)
+  Downloading platformdirs-4.15.1-py3-none-any.whl.metadata (5.7 kB)
+Collecting pluggy>=1.6 (from tox)
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pyproject-api>=1.12 (from tox)
+  Downloading pyproject_api-1.14.1-py3-none-any.whl.metadata (2.3 kB)
+Collecting python-discovery>=1.9 (from tox)
+  Downloading python_discovery-1.9.14-py3-none-any.whl.metadata (4.2 kB)
+Collecting tomli-w>=1.2 (from tox)
+  Downloading tomli_w-1.2.0-py3-none-any.whl.metadata (5.7 kB)
+Collecting virtualenv>=21.1 (from tox)
+  Downloading virtualenv-21.18.1-py3-none-any.whl.metadata (3.9 kB)
+Collecting distlib<1,>=0.4.3 (from virtualenv>=21.1->tox)
+  Downloading distlib-0.4.5-py2.py3-none-any.whl.metadata (5.3 kB)
+Downloading tox-4.69.1-py3-none-any.whl (426 kB)
+Downloading cachetools-8.0.5-py3-none-any.whl (19 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading filelock-4.6.1-py3-none-any.whl (250 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Downloading platformdirs-4.15.1-py3-none-any.whl (95 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading pyproject_api-1.14.1-py3-none-any.whl (69 kB)
+Downloading python_discovery-1.9.14-py3-none-any.whl (101 kB)
+Downloading tomli_w-1.2.0-py3-none-any.whl (6.7 kB)
+Downloading virtualenv-21.18.1-py3-none-any.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 44.4 MB/s  0:00:00
+Downloading distlib-0.4.5-py2.py3-none-any.whl (474 kB)
+Installing collected packages: distlib, tomli-w, pluggy, platformdirs, packaging, filelock, colorama, cachetools, python-discovery, pyproject-api, virtualenv, tox
+
+Successfully installed cachetools-8.0.5 colorama-0.4.6 distlib-0.4.5 filelock-4.6.1 packaging-26.4 platformdirs-4.15.1 pluggy-1.7.0 pyproject-api-1.14.1 python-discovery-1.9.14 tomli-w-1.2.0 tox-4.69.1 virtualenv-21.18.1
+    + mkdir -p /tmp/tmp.VAjYYbILEI/test_cwd
+    + mkdir -p /tmp/tmp.VAjYYbILEI/test_cwd
+    + sh -c 'tox -c /project/tox.ini -e py313 --installpkg /tmp/cibuildwheel/repaired_wheel/wrapt-2.5.2-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl'
+py313: install_deps /project> python -I -m pip install pytest
+py313: install_package /project> python -I -m pip install --force-reinstall --no-deps /tmp/cibuildwheel/repaired_wheel/wrapt-2.5.2-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl
+py313: commands[0] /project> python -m pytest -v /project/tests
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /project/.tox/py313/bin/python
+cachedir: .tox/py313/.pytest_cache
+rootdir: /project
+configfile: pytest.ini
+collecting ... collected 1418 items
+
+tests/conftest.py::mypy_auto_object_proxy_t1 SKIPPED (mypy command n...) [  0%]
+tests/conftest.py::mypy_decorator_t1 SKIPPED (mypy command not found)    [  0%]
+tests/conftest.py::mypy_function_wrapper_cls_t1 SKIPPED (mypy comman...) [  0%]
+tests/conftest.py::mypy_function_wrapper_cls_t2 SKIPPED (mypy comman...) [  0%]
+tests/conftest.py::mypy_function_wrapper_cls_t3 SKIPPED (mypy comman...) [  0%]
+tests/conftest.py::mypy_function_wrapper_cls_t4 SKIPPED (mypy comman...) [  0%]
+tests/conftest.py::mypy_function_wrapper_cls_t5 SKIPPED (mypy comman...) [  0%]
+tests/conftest.py::mypy_function_wrapper_cls_t6 SKIPPED (mypy comman...) [  0%]
+tests/conftest.py::mypy_function_wrapper_cls_t7 SKIPPED (mypy comman...) [  0%]
+tests/conftest.py::mypy_function_wrapper_cls_t8 SKIPPED (mypy comman...) [  0%]
+tests/conftest.py::mypy_function_wrapper_fn_t1 SKIPPED (mypy command...) [  0%]
+tests/conftest.py::mypy_function_wrapper_fn_t2 SKIPPED (mypy command...) [  0%]
+tests/conftest.py::mypy_function_wrapper_fn_t3 SKIPPED (mypy command...) [  0%]
+tests/conftest.py::mypy_function_wrapper_fn_t4 SKIPPED (mypy command...) [  0%]
+tests/conftest.py::mypy_function_wrapper_fn_t5 SKIPPED (mypy command...) [  1%]
+tests/conftest.py::mypy_function_wrapper_fn_t6 SKIPPED (mypy command...) [  1%]
+tests/conftest.py::mypy_function_wrapper_fn_t7 SKIPPED (mypy command...) [  1%]
+tests/conftest.py::mypy_object_proxy_arithmetic_t1 SKIPPED (mypy com...) [  1%]
+tests/conftest.py::mypy_object_proxy_container_t1 SKIPPED (mypy comm...) [  1%]
+tests/conftest.py::mypy_object_proxy_context_t1 SKIPPED (mypy comman...) [  1%]
+tests/conftest.py::mypy_partial_callable_t1 SKIPPED (mypy command no...) [  1%]
+tests/conftest.py::mypy_patch_function_wrapper_t1 SKIPPED (mypy comm...) [  1%]
+tests/conftest.py::mypy_patching_primitives_t1 SKIPPED (mypy command...) [  1%]
+tests/conftest.py::mypy_post_import_hooks_t1 SKIPPED (mypy command n...) [  1%]
+tests/conftest.py::mypy_proxy_new_t1 SKIPPED (mypy command not found)    [  1%]
+tests/conftest.py::mypy_synchronized_lock_t1 SKIPPED (mypy command n...) [  1%]
+tests/conftest.py::mypy_transient_function_wrapper_t1 SKIPPED (mypy ...) [  1%]
+tests/conftest.py::mypy_weak_function_proxy_t1 SKIPPED (mypy command...) [  1%]
+tests/conftest.py::mypy_with_doc_t1 SKIPPED (mypy command not found)     [  2%]
+tests/conftest.py::mypy_wrap_function_wrapper_t1 SKIPPED (mypy comma...) [  2%]
+tests/conftest.py::mypy_wrap_function_wrapper_t2 SKIPPED (mypy comma...) [  2%]
+tests/conftest.py::mypy_wrap_function_wrapper_t3 SKIPPED (mypy comma...) [  2%]
+tests/conftest.py::mypy_wrap_function_wrapper_t4 SKIPPED (mypy comma...) [  2%]
+tests/conftest.py::mypy_wrap_function_wrapper_t5 SKIPPED (mypy comma...) [  2%]
+tests/conftest.py::mypy_wrap_function_wrapper_t6 SKIPPED (mypy comma...) [  2%]
+tests/conftest.py::mypy_wrap_function_wrapper_t7 SKIPPED (mypy comma...) [  2%]
+tests/conftest.py::mypy_wrap_function_wrapper_t8 SKIPPED (mypy comma...) [  2%]
+tests/core/test_adapter.py::TestAdapterAttributes::test_doc_string PASSED [  2%]
+tests/core/test_adapter.py::TestAdapterAttributes::test_module_name PASSED [  2%]
+tests/core/test_adapter.py::TestAdapterAttributes::test_object_name PASSED [  2%]
+tests/core/test_adapter.py::TestAdapterAttributes::test_object_qualname PASSED [  2%]
+tests/core/test_adapter.py::TestArgumentSpecification::test_argspec PASSED [  2%]
+tests/core/test_adapter.py::TestArgumentSpecification::test_isinstance PASSED [  3%]
+tests/core/test_adapter.py::TestArgumentSpecification::test_signature PASSED [  3%]
+tests/core/test_adapter.py::TestDynamicAdapter::test_adapter_evaluates_false 
+tests/core/test_adapter.py::TestDynamicAdapter::test_adapter_evaluates_false PASSED [  3%]
+tests/core/test_adapter.py::TestDynamicAdapter::test_adapter_factory PASSED [  3%]
+tests/core/test_adapter.py::TestDynamicAdapter::test_adapter_factory_evaluates_false 
+tests/core/test_adapter.py::TestDynamicAdapter::test_adapter_factory_evaluates_false PASSED [  3%]
+tests/core/test_adapter.py::TestDynamicAdapter::test_adapter_factory_returns_none 
+tests/core/test_adapter.py::TestDynamicAdapter::test_adapter_factory_returns_none PASSED [  3%]
+tests/core/test_adapter.py::TestDynamicAdapter::test_dynamic_adapter_classmethod PASSED [  3%]
+tests/core/test_adapter.py::TestDynamicAdapter::test_dynamic_adapter_function PASSED [  3%]
+tests/core/test_adapter.py::TestDynamicAdapter::test_dynamic_adapter_instancemethod PASSED [  3%]
+tests/core/test_adapter_annotations.py::TestAdapterAttributesWithAnnotations::test_annotations PASSED [  3%]
+tests/core/test_adapter_annotations.py::TestArgumentSpecificationWithAnnotations::test_argspec PASSED [  3%]
+tests/core/test_adapter_annotations.py::TestArgumentSpecificationWithAnnotations::test_isinstance PASSED [  3%]
+tests/core/test_adapter_annotations.py::TestArgumentSpecificationWithAnnotations::test_signature PASSED [  3%]
+tests/core/test_adapter_annotations.py::TestDynamicAdapterWithAnnotations::test_adapter_factory PASSED [  3%]
+tests/core/test_adapter_annotations.py::TestDynamicAdapterWithAnnotations::test_dynamic_adapter_classmethod PASSED [  4%]
+tests/core/test_adapter_annotations.py::TestDynamicAdapterWithAnnotations::test_dynamic_adapter_function PASSED [  4%]
+tests/core/test_adapter_annotations.py::TestDynamicAdapterWithAnnotations::test_dynamic_adapter_instancemethod PASSED [  4%]
+tests/core/test_adapter_kwonly.py::TestArgumentSpecification::test_getfullargspec PASSED [  4%]
+tests/core/test_adapter_kwonly.py::TestArgumentSpecification::test_signature PASSED [  4%]
+tests/core/test_annotations.py::TestAnnotationPreservationFunctionWrapper::test_args_kwargs_annotations PASSED [  4%]
+tests/core/test_annotations.py::TestAnnotationPreservationFunctionWrapper::test_both_annotations PASSED [  4%]
+tests/core/test_annotations.py::TestAnnotationPreservationFunctionWrapper::test_complex_annotations PASSED [  4%]
+tests/core/test_annotations.py::TestAnnotationPreservationFunctionWrapper::test_default_with_annotations PASSED [  4%]
+tests/core/test_annotations.py::TestAnnotationPreservationFunctionWrapper::test_keyword_only_annotations PASSED [  4%]
+tests/core/test_annotations.py::TestAnnotationPreservationFunctionWrapper::test_no_annotations PASSED [  4%]
+tests/core/test_annotations.py::TestAnnotationPreservationFunctionWrapper::test_param_annotations PASSED [  4%]
+tests/core/test_annotations.py::TestAnnotationPreservationFunctionWrapper::test_return_annotation PASSED [  4%]
+tests/core/test_annotations.py::TestAnnotationPreservationDecorator::test_both_annotations PASSED [  4%]
+tests/core/test_annotations.py::TestAnnotationPreservationDecorator::test_complex_annotations PASSED [  5%]
+tests/core/test_annotations.py::TestAnnotationPreservationDecorator::test_keyword_only_annotations PASSED [  5%]
+tests/core/test_annotations.py::TestAnnotationPreservationDecorator::test_no_annotations PASSED [  5%]
+tests/core/test_annotations.py::TestAnnotationPreservationDecorator::test_param_annotations PASSED [  5%]
+tests/core/test_annotations.py::TestAnnotationPreservationDecorator::test_return_annotation PASSED [  5%]
+tests/core/test_annotations.py::TestAnnotationPreservationObjectProxy::test_complex_annotations PASSED [  5%]
+tests/core/test_annotations.py::TestAnnotationPreservationObjectProxy::test_no_annotations PASSED [  5%]
+tests/core/test_annotations.py::TestAnnotationPreservationObjectProxy::test_param_annotations PASSED [  5%]
+tests/core/test_annotations.py::TestAnnotationPreservationObjectProxy::test_return_annotation PASSED [  5%]
+tests/core/test_annotations.py::TestAnnotationMutation::test_delete_annotations_on_decorator_wrapped PASSED [  5%]
+tests/core/test_annotations.py::TestAnnotationMutation::test_delete_annotations_on_wrapper PASSED [  5%]
+tests/core/test_annotations.py::TestAnnotationMutation::test_set_annotations_on_decorator_wrapped PASSED [  5%]
+tests/core/test_annotations.py::TestAnnotationMutation::test_set_annotations_on_object_proxy PASSED [  5%]
+tests/core/test_annotations.py::TestAnnotationMutation::test_set_annotations_on_wrapper_propagates PASSED [  5%]
+tests/core/test_annotations.py::TestAnnotationWrappedReassignment::test_reassign_wrapped_annotations_to_no_annotations PASSED [  5%]
+tests/core/test_annotations.py::TestAnnotationWrappedReassignment::test_reassign_wrapped_no_annotations_to_annotations PASSED [  6%]
+tests/core/test_annotations.py::TestAnnotationWrappedReassignment::test_reassign_wrapped_updates_annotations PASSED [  6%]
+tests/core/test_annotations.py::TestDeferredAnnotationEvaluation::test_annotate_preserved_on_object_proxy SKIPPED [  6%]
+tests/core/test_annotations.py::TestDeferredAnnotationEvaluation::test_annotate_preserved_on_wrapper SKIPPED [  6%]
+tests/core/test_annotations.py::TestDeferredAnnotationEvaluation::test_annotations_still_accessible_after_wrapping SKIPPED [  6%]
+tests/core/test_annotations.py::TestDeferredAnnotationEvaluation::test_shadowed_builtin_function_wrapper SKIPPED [  6%]
+tests/core/test_annotations.py::TestDeferredAnnotationEvaluation::test_shadowed_builtin_function_wrapper_decorator SKIPPED [  6%]
+tests/core/test_annotations.py::TestDeferredAnnotationEvaluation::test_shadowed_builtin_object_proxy SKIPPED [  6%]
+tests/core/test_attribute_wrapper.py::TestAttributeProxy::test_class_access_through_property PASSED [  6%]
+tests/core/test_attribute_wrapper.py::TestAttributeProxy::test_class_access_transparent PASSED [  6%]
+tests/core/test_attribute_wrapper.py::TestAttributeProxy::test_class_default_fallback PASSED [  6%]
+tests/core/test_attribute_wrapper.py::TestAttributeProxy::test_composes_over_descriptor PASSED [  6%]
+tests/core/test_attribute_wrapper.py::TestAttributeProxy::test_delete_instance_value PASSED [  6%]
+tests/core/test_attribute_wrapper.py::TestAttributeProxy::test_missing_terminal_raises_attribute_error PASSED [  6%]
+tests/core/test_attribute_wrapper.py::TestAttributeProxy::test_prior_descriptor_validation PASSED [  7%]
+tests/core/test_attribute_wrapper.py::TestAttributeProxy::test_prior_property PASSED [  7%]
+tests/core/test_attribute_wrapper.py::TestAttributeProxy::test_prior_read_only_property PASSED [  7%]
+tests/core/test_attribute_wrapper.py::TestAttributeProxy::test_returns_handle PASSED [  7%]
+tests/core/test_attribute_wrapper.py::TestAttributeProxy::test_stacked_application_composes PASSED [  7%]
+tests/core/test_attribute_wrapper.py::TestAttributeProxy::test_wrap_attribute PASSED [  7%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_aiter PASSED [  7%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_await PASSED [  7%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_call PASSED [  7%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_descriptor PASSED [  7%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_descriptor_optional_owner 
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_descriptor_optional_owner PASSED [  7%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_descriptor_optional_owner_required_by_wrapped PASSED [  7%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_fspath PASSED [  7%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_fspath_not_pathlike PASSED [  7%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_fspath_pathlib PASSED [  8%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_instance_attributes_are_not_awaitable PASSED [  8%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_instance_attributes_are_not_special_methods PASSED [  8%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_instance_dir_does_not_hide_special_methods PASSED [  8%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_iter PASSED [  8%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_length_hint PASSED [  8%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_next PASSED [  8%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_wrapped_class_is_not_awaitable_or_iterable PASSED [  8%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_wrapped_class_is_not_descriptor PASSED [  8%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxy::test_wrapped_class_metaclass_iter PASSED [  8%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_aiter_added_on_reassignment PASSED [  8%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_aiter_removed_on_reassignment PASSED [  8%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_anext_added_on_reassignment PASSED [  8%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_anext_removed_on_reassignment PASSED [  8%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_await_added_on_reassignment PASSED [  9%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_await_removed_on_reassignment PASSED [  9%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_call_added_on_reassignment PASSED [  9%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_call_removed_on_reassignment PASSED [  9%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_delete_added_on_reassignment PASSED [  9%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_delete_removed_on_reassignment PASSED [  9%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_fspath_added_on_reassignment PASSED [  9%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_fspath_removed_on_reassignment PASSED [  9%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_get_added_on_reassignment PASSED [  9%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_get_removed_on_reassignment PASSED [  9%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_instance_attributes_are_not_awaitable_on_reassignment PASSED [  9%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_instance_attributes_are_not_special_methods_on_reassignment PASSED [  9%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_iter_added_on_reassignment PASSED [  9%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_iter_removed_on_reassignment PASSED [  9%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_length_hint_added_on_reassignment PASSED [ 10%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_length_hint_removed_on_reassignment PASSED [ 10%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_next_added_on_reassignment PASSED [ 10%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_next_removed_on_reassignment PASSED [ 10%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_set_added_on_reassignment PASSED [ 10%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_set_name_added_on_reassignment PASSED [ 10%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_set_name_removed_on_reassignment PASSED [ 10%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_set_removed_on_reassignment PASSED [ 10%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_wrapped_class_is_not_descriptor_on_reassignment PASSED [ 10%]
+tests/core/test_auto_object_proxy.py::TestAutoObjectProxyReassignment::test_wrapped_class_metaclass_iter_on_reassignment PASSED [ 10%]
+tests/core/test_callable_binding_no_args.py::TestCallableBindingNoArgs::test_bound_access_succeeds PASSED [ 10%]
+tests/core/test_callable_binding_no_args.py::TestCallableBindingNoArgs::test_callable_binding_no_args_calls_wrapper PASSED [ 10%]
+tests/core/test_callable_binding_no_args.py::TestCallableBindingNoArgs::test_callable_binding_with_instance_arg_succeeds PASSED [ 10%]
+tests/core/test_callable_binding_no_args.py::TestCallableBindingNoArgs::test_unbound_access_produces_callable_binding PASSED [ 10%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxy::test_1_keyword_argument PASSED [ 11%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxy::test_1_positional_argument PASSED [ 11%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxy::test_bound_arguments_keyword PASSED [ 11%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxy::test_bound_arguments_mixed PASSED [ 11%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxy::test_bound_arguments_no_arguments PASSED [ 11%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxy::test_bound_arguments_not_forwarded_to_wrapped PASSED [ 11%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxy::test_bound_arguments_positional PASSED [ 11%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxy::test_empty_arguments PASSED [ 11%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxy::test_multiple_keyword_arguments PASSED [ 11%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxy::test_multiple_positional_arguments PASSED [ 11%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxy::test_no_arguments PASSED [ 11%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxySignature::test_attribute_on_instance_only PASSED [ 11%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxySignature::test_attribute_via_non_interned_name PASSED [ 11%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxySignature::test_bound_method_limitation PASSED [ 11%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxySignature::test_function_wrapper_called_via_class PASSED [ 11%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxySignature::test_keyword_argument PASSED [ 12%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxySignature::test_method_with_instance_bound PASSED [ 12%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxySignature::test_no_bound_arguments PASSED [ 12%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxySignature::test_positional_argument PASSED [ 12%]
+tests/core/test_callable_object_proxy.py::TestPartialCallableObjectProxySignature::test_too_many_positional_arguments PASSED [ 12%]
+tests/core/test_class.py::TestIntrospection::test_getmembers PASSED      [ 12%]
+tests/core/test_class.py::TestInheritance::test_single_inheritance PASSED [ 12%]
+tests/core/test_class_mro_entries.py::TestInheritance::test_multiple_inheritance PASSED [ 12%]
+tests/core/test_class_mro_entries.py::TestInheritance::test_multiple_inheritance_common PASSED [ 12%]
+tests/core/test_class_mro_entries.py::TestInheritance::test_single_inheritance PASSED [ 12%]
+tests/core/test_copy.py::TestObjectCopy::test_copy PASSED                [ 12%]
+tests/core/test_copy.py::TestObjectCopy::test_copy_proxy PASSED          [ 12%]
+tests/core/test_copy.py::TestObjectCopy::test_deepcopy PASSED            [ 12%]
+tests/core/test_copy.py::TestObjectCopy::test_deepcopy_proxy PASSED      [ 12%]
+tests/core/test_decorator_state.py::TestNormalFunctionWrapperAttrs::test_count_increments PASSED [ 13%]
+tests/core/test_decorator_state.py::TestNormalFunctionWrapperAttrs::test_function_still_works PASSED [ 13%]
+tests/core/test_decorator_state.py::TestNormalFunctionWrapperAttrs::test_initial_count_zero PASSED [ 13%]
+tests/core/test_decorator_state.py::TestNormalFunctionWrapperAttrs::test_reset PASSED [ 13%]
+tests/core/test_decorator_state.py::TestInstanceMethodWrapperAttrs::test_count_increments PASSED [ 13%]
+tests/core/test_decorator_state.py::TestInstanceMethodWrapperAttrs::test_method_still_works PASSED [ 13%]
+tests/core/test_decorator_state.py::TestInstanceMethodWrapperAttrs::test_reset PASSED [ 13%]
+tests/core/test_decorator_state.py::TestInstanceMethodWrapperAttrs::test_separate_instances_share_count PASSED [ 13%]
+tests/core/test_decorator_state.py::TestClassMethodWrapperAttrs::test_access_via_instance PASSED [ 13%]
+tests/core/test_decorator_state.py::TestClassMethodWrapperAttrs::test_classmethod_still_works PASSED [ 13%]
+tests/core/test_decorator_state.py::TestClassMethodWrapperAttrs::test_count_increments PASSED [ 13%]
+tests/core/test_decorator_state.py::TestClassMethodWrapperAttrs::test_reset PASSED [ 13%]
+tests/core/test_decorator_state.py::TestStaticMethodWrapperAttrs::test_access_via_instance PASSED [ 13%]
+tests/core/test_decorator_state.py::TestStaticMethodWrapperAttrs::test_count_increments PASSED [ 13%]
+tests/core/test_decorator_state.py::TestStaticMethodWrapperAttrs::test_reset PASSED [ 14%]
+tests/core/test_decorator_state.py::TestStaticMethodWrapperAttrs::test_staticmethod_still_works PASSED [ 14%]
+tests/core/test_decorator_state.py::TestNormalFunctionWrappedAttrs::test_count_increments PASSED [ 14%]
+tests/core/test_decorator_state.py::TestNormalFunctionWrappedAttrs::test_function_still_works PASSED [ 14%]
+tests/core/test_decorator_state.py::TestNormalFunctionWrappedAttrs::test_initial_count_zero PASSED [ 14%]
+tests/core/test_decorator_state.py::TestNormalFunctionWrappedAttrs::test_reset PASSED [ 14%]
+tests/core/test_decorator_state.py::TestInstanceMethodWrappedAttrs::test_count_increments PASSED [ 14%]
+tests/core/test_decorator_state.py::TestInstanceMethodWrappedAttrs::test_method_still_works PASSED [ 14%]
+tests/core/test_decorator_state.py::TestInstanceMethodWrappedAttrs::test_reset PASSED [ 14%]
+tests/core/test_decorator_state.py::TestInstanceMethodWrappedAttrs::test_separate_instances_share_count PASSED [ 14%]
+tests/core/test_decorator_state.py::TestClassMethodWrappedAttrs::test_access_via_instance PASSED [ 14%]
+tests/core/test_decorator_state.py::TestClassMethodWrappedAttrs::test_classmethod_still_works PASSED [ 14%]
+tests/core/test_decorator_state.py::TestClassMethodWrappedAttrs::test_count_increments PASSED [ 14%]
+tests/core/test_decorator_state.py::TestClassMethodWrappedAttrs::test_reset PASSED [ 14%]
+tests/core/test_decorator_state.py::TestStaticMethodWrappedAttrs::test_access_via_instance PASSED [ 15%]
+tests/core/test_decorator_state.py::TestStaticMethodWrappedAttrs::test_count_increments PASSED [ 15%]
+tests/core/test_decorator_state.py::TestStaticMethodWrappedAttrs::test_reset PASSED [ 15%]
+tests/core/test_decorator_state.py::TestStaticMethodWrappedAttrs::test_staticmethod_still_works PASSED [ 15%]
+tests/core/test_decorator_state.py::TestNormalFunctionCountedWrapper::test_count_increments PASSED [ 15%]
+tests/core/test_decorator_state.py::TestNormalFunctionCountedWrapper::test_function_still_works PASSED [ 15%]
+tests/core/test_decorator_state.py::TestInstanceMethodCountedWrapper::test_count_increments PASSED [ 15%]
+tests/core/test_decorator_state.py::TestInstanceMethodCountedWrapper::test_method_still_works PASSED [ 15%]
+tests/core/test_decorator_state.py::TestInstanceMethodCountedWrapper::test_separate_instances_share_count PASSED [ 15%]
+tests/core/test_decorator_state.py::TestClassMethodCountedWrapper::test_access_via_instance PASSED [ 15%]
+tests/core/test_decorator_state.py::TestClassMethodCountedWrapper::test_classmethod_still_works PASSED [ 15%]
+tests/core/test_decorator_state.py::TestClassMethodCountedWrapper::test_count_increments PASSED [ 15%]
+tests/core/test_decorator_state.py::TestStaticMethodCountedWrapper::test_access_via_instance PASSED [ 15%]
+tests/core/test_decorator_state.py::TestStaticMethodCountedWrapper::test_count_increments PASSED [ 15%]
+tests/core/test_decorator_state.py::TestStaticMethodCountedWrapper::test_staticmethod_still_works PASSED [ 16%]
+tests/core/test_decorator_state.py::TestNormalFunctionTracker::test_count_increments PASSED [ 16%]
+tests/core/test_decorator_state.py::TestNormalFunctionTracker::test_function_still_works PASSED [ 16%]
+tests/core/test_decorator_state.py::TestNormalFunctionTracker::test_initial_count_zero PASSED [ 16%]
+tests/core/test_decorator_state.py::TestNormalFunctionTracker::test_reset PASSED [ 16%]
+tests/core/test_decorator_state.py::TestInstanceMethodTracker::test_count_increments PASSED [ 16%]
+tests/core/test_decorator_state.py::TestInstanceMethodTracker::test_method_still_works PASSED [ 16%]
+tests/core/test_decorator_state.py::TestInstanceMethodTracker::test_reset PASSED [ 16%]
+tests/core/test_decorator_state.py::TestInstanceMethodTracker::test_separate_instances_share_count PASSED [ 16%]
+tests/core/test_decorator_state.py::TestClassMethodTracker::test_access_via_instance PASSED [ 16%]
+tests/core/test_decorator_state.py::TestClassMethodTracker::test_classmethod_still_works PASSED [ 16%]
+tests/core/test_decorator_state.py::TestClassMethodTracker::test_count_increments PASSED [ 16%]
+tests/core/test_decorator_state.py::TestClassMethodTracker::test_reset PASSED [ 16%]
+tests/core/test_decorator_state.py::TestStaticMethodTracker::test_access_via_instance PASSED [ 16%]
+tests/core/test_decorator_state.py::TestStaticMethodTracker::test_count_increments PASSED [ 16%]
+tests/core/test_decorator_state.py::TestStaticMethodTracker::test_reset PASSED [ 17%]
+tests/core/test_decorator_state.py::TestStaticMethodTracker::test_staticmethod_still_works PASSED [ 17%]
+tests/core/test_decorator_state.py::TestNormalFunctionBoundTracker::test_count_increments PASSED [ 17%]
+tests/core/test_decorator_state.py::TestNormalFunctionBoundTracker::test_function_still_works PASSED [ 17%]
+tests/core/test_decorator_state.py::TestNormalFunctionBoundTracker::test_initial_count_zero PASSED [ 17%]
+tests/core/test_decorator_state.py::TestNormalFunctionBoundTracker::test_reset PASSED [ 17%]
+tests/core/test_decorator_state.py::TestInstanceMethodBoundTracker::test_count_increments PASSED [ 17%]
+tests/core/test_decorator_state.py::TestInstanceMethodBoundTracker::test_method_still_works PASSED [ 17%]
+tests/core/test_decorator_state.py::TestInstanceMethodBoundTracker::test_reset PASSED [ 17%]
+tests/core/test_decorator_state.py::TestInstanceMethodBoundTracker::test_separate_instances_share_count PASSED [ 17%]
+tests/core/test_decorator_state.py::TestClassMethodBoundTracker::test_access_via_instance PASSED [ 17%]
+tests/core/test_decorator_state.py::TestClassMethodBoundTracker::test_classmethod_still_works PASSED [ 17%]
+tests/core/test_decorator_state.py::TestClassMethodBoundTracker::test_count_increments PASSED [ 17%]
+tests/core/test_decorator_state.py::TestClassMethodBoundTracker::test_reset PASSED [ 17%]
+tests/core/test_decorator_state.py::TestStaticMethodBoundTracker::test_access_via_instance PASSED [ 18%]
+tests/core/test_decorator_state.py::TestStaticMethodBoundTracker::test_count_increments PASSED [ 18%]
+tests/core/test_decorator_state.py::TestStaticMethodBoundTracker::test_reset PASSED [ 18%]
+tests/core/test_decorator_state.py::TestStaticMethodBoundTracker::test_staticmethod_still_works PASSED [ 18%]
+tests/core/test_decorator_state.py::TestBoundTrackerIntrospection::test_bound_method_preserves_name PASSED [ 18%]
+tests/core/test_decorator_state.py::TestBoundTrackerIntrospection::test_bound_method_preserves_signature PASSED [ 18%]
+tests/core/test_decorator_state.py::TestBoundTrackerIntrospection::test_descriptor_proxies_name PASSED [ 18%]
+tests/core/test_decorator_state.py::TestBoundTrackerIntrospection::test_descriptor_proxies_qualname PASSED [ 18%]
+tests/core/test_decorator_state.py::TestBoundTrackerIntrospection::test_descriptor_proxies_signature PASSED [ 18%]
+tests/core/test_decorator_state.py::TestBoundTrackerIntrospection::test_function_preserves_name PASSED [ 18%]
+tests/core/test_decorator_state.py::TestBoundTrackerIntrospection::test_function_preserves_qualname PASSED [ 18%]
+tests/core/test_decorator_state.py::TestBoundTrackerIntrospection::test_function_preserves_signature PASSED [ 18%]
+tests/core/test_decorator_state.py::TestBoundTrackerIntrospection::test_method_preserves_name PASSED [ 18%]
+tests/core/test_decorator_state.py::TestBoundTrackerIntrospection::test_method_preserves_qualname PASSED [ 18%]
+tests/core/test_decorator_state.py::TestBoundSetattr::test_internal_slots_not_delegated PASSED [ 19%]
+tests/core/test_decorator_state.py::TestBoundSetattr::test_non_self_prefixed_on_bound_raises PASSED [ 19%]
+tests/core/test_decorator_state.py::TestBoundSetattr::test_non_self_prefixed_on_normal_function PASSED [ 19%]
+tests/core/test_decorator_state.py::TestBoundSetattr::test_set_self_prefixed_on_normal_function PASSED [ 19%]
+tests/core/test_decorator_state.py::TestBoundSetattr::test_set_self_prefixed_shared_across_instances PASSED [ 19%]
+tests/core/test_decorator_state.py::TestBoundSetattr::test_set_self_prefixed_via_bound_persists PASSED [ 19%]
+tests/core/test_decorator_state.py::TestBoundSetattr::test_set_self_prefixed_via_bound_visible_on_class PASSED [ 19%]
+tests/core/test_decorators.py::TestDecorator::test_call_semantics_for_assorted_decorator_use_cases PASSED [ 19%]
+tests/core/test_decorators.py::TestDecorator::test_call_semantics_for_assorted_wrapped_descriptor_use_cases PASSED [ 19%]
+tests/core/test_decorators.py::TestDecorator::test_class_method_as_decorator PASSED [ 19%]
+tests/core/test_decorators.py::TestDecorator::test_class_type_as_decorator PASSED [ 19%]
+tests/core/test_decorators.py::TestDecorator::test_class_type_as_decorator_args PASSED [ 19%]
+tests/core/test_decorators.py::TestDecorator::test_decorated_builtin_as_class_attribute PASSED [ 19%]
+tests/core/test_decorators.py::TestDecorator::test_decorated_function_as_class_attribute PASSED [ 19%]
+tests/core/test_decorators.py::TestDecorator::test_decorated_function_as_instance_attribute PASSED [ 20%]
+tests/core/test_decorators.py::TestDecorator::test_instance_method_as_decorator PASSED [ 20%]
+tests/core/test_decorators.py::TestDecorator::test_no_parameters PASSED  [ 20%]
+tests/core/test_deferred_patching.py::TestDeferredWrapFunctionWrapper::test_deferred_wrap_after_import PASSED [ 20%]
+tests/core/test_deferred_patching.py::TestDeferredWrapFunctionWrapper::test_deferred_wrap_before_import PASSED [ 20%]
+tests/core/test_deferred_patching.py::TestDeferredWrapFunctionWrapper::test_deferred_wrap_returns_none PASSED [ 20%]
+tests/core/test_deferred_patching.py::TestDeferredWrapFunctionWrapper::test_immediate_wrap_returns_wrapper PASSED [ 20%]
+tests/core/test_deferred_patching.py::TestDeferredWrapFunctionWrapper::test_without_question_mark_imports_immediately PASSED [ 20%]
+tests/core/test_deferred_patching.py::TestDeferredPatchFunctionWrapper::test_deferred_patch_after_import PASSED [ 20%]
+tests/core/test_deferred_patching.py::TestDeferredPatchFunctionWrapper::test_deferred_patch_before_import PASSED [ 20%]
+tests/core/test_deferred_patching.py::TestDeferredPatchFunctionWrapper::test_deferred_patch_returns_wrapper_function PASSED [ 20%]
+tests/core/test_deferred_patching.py::TestDeferredPatchFunctionWrapper::test_deferred_patch_with_enabled PASSED [ 20%]
+tests/core/test_deferred_patching.py::TestDeferredPatchFunctionWrapper::test_immediate_patch_returns_wrapper_function PASSED [ 20%]
+tests/core/test_deferred_patching.py::TestDeferredPatchFunctionWrapper::test_without_question_mark_imports_immediately PASSED [ 20%]
+tests/core/test_descriptor_get_class_access.py::TestSlotWrapperDescriptor::test_class_level_get PASSED [ 21%]
+tests/core/test_descriptor_get_class_access.py::TestSlotWrapperDescriptor::test_instance_level_get PASSED [ 21%]
+tests/core/test_descriptor_get_class_access.py::TestSlotWrapperDescriptor::test_subclass_class_level_get PASSED [ 21%]
+tests/core/test_descriptor_get_class_access.py::TestMethodDescriptor::test_class_level_get PASSED [ 21%]
+tests/core/test_descriptor_get_class_access.py::TestMethodDescriptor::test_instance_level_call PASSED [ 21%]
+tests/core/test_descriptor_get_class_access.py::TestMethodDescriptor::test_subclass_class_level_get PASSED [ 21%]
+tests/core/test_descriptor_get_class_access.py::TestClassMethodDescriptor::test_class_level_get PASSED [ 21%]
+tests/core/test_descriptor_get_class_access.py::TestGetSetDescriptor::test_class_level_get PASSED [ 21%]
+tests/core/test_descriptor_get_class_access.py::TestGetSetDescriptor::test_instance_level_get PASSED [ 21%]
+tests/core/test_descriptor_get_class_access.py::TestMemberDescriptor::test_class_level_get PASSED [ 21%]
+tests/core/test_descriptor_get_class_access.py::TestProperty::test_class_level_get PASSED [ 21%]
+tests/core/test_descriptor_get_class_access.py::TestProperty::test_instance_level_get PASSED [ 21%]
+tests/core/test_descriptor_get_class_access.py::TestClassMethod::test_class_level_get PASSED [ 21%]
+tests/core/test_descriptor_get_class_access.py::TestStaticMethod::test_class_level_get PASSED [ 21%]
+tests/core/test_descriptor_get_class_access.py::TestCustomDescriptor::test_class_level_get_forwards_to_descriptor_get PASSED [ 22%]
+tests/core/test_descriptor_get_class_access.py::TestSubclassAttributeAccess::test_wrapped_dict_slot_via_subclass PASSED [ 22%]
+tests/core/test_descriptor_get_class_access.py::TestSubclassAttributeAccess::test_wrapped_python_method_via_subclass PASSED [ 22%]
+tests/core/test_descriptor_get_class_access.py::TestSubclassAttributeAccess::test_wrapped_slot_wrapper_via_subclass PASSED [ 22%]
+tests/core/test_descriptors.py::TestObjectDescriptors::test_set_name PASSED [ 22%]
+tests/core/test_enabled_bool_error.py::TestEnabledBoolErrorFunctionWrapper::test_callable_enabled_returning_object_whose_bool_raises PASSED [ 22%]
+tests/core/test_enabled_bool_error.py::TestEnabledBoolErrorFunctionWrapper::test_noncallable_enabled_whose_bool_raises PASSED [ 22%]
+tests/core/test_enabled_bool_error.py::TestEnabledBoolErrorBoundFunctionWrapper::test_callable_enabled_returning_object_whose_bool_raises PASSED [ 22%]
+tests/core/test_enabled_bool_error.py::TestEnabledBoolErrorBoundFunctionWrapper::test_noncallable_enabled_whose_bool_raises PASSED [ 22%]
+tests/core/test_enabled_bool_error.py::TestEnabledFalsyControl::test_callable_enabled_returning_false_skips_wrapper PASSED [ 22%]
+tests/core/test_entry_points.py::TestEntryPoints::test_discover_post_import_hooks_python310_style PASSED [ 22%]
+tests/core/test_entry_points.py::TestEntryPoints::test_discover_post_import_hooks_python38_style PASSED [ 22%]
+tests/core/test_entry_points.py::TestEntryPoints::test_multiple_entry_points_same_group PASSED [ 22%]
+tests/core/test_entry_points.py::TestEntryPoints::test_entry_point_for_already_imported_module PASSED [ 22%]
+tests/core/test_entry_points.py::TestEntryPoints::test_entry_point_hook_exception_handling PASSED [ 22%]
+tests/core/test_entry_points.py::TestEntryPoints::test_entry_point_with_different_target_modules PASSED [ 23%]
+tests/core/test_entry_points.py::TestEntryPoints::test_empty_entry_points_group PASSED [ 23%]
+tests/core/test_entry_points.py::TestEntryPoints::test_entry_point_load_failure PASSED [ 23%]
+tests/core/test_entry_points.py::TestEntryPoints::test_threading_safety_with_entry_points PASSED [ 23%]
+tests/core/test_find_wrapper.py::TestFindWrapper::test_buried_under_closure PASSED [ 23%]
+tests/core/test_find_wrapper.py::TestFindWrapper::test_buried_wrapper PASSED [ 23%]
+tests/core/test_find_wrapper.py::TestFindWrapper::test_class_attribute_getattr_trap PASSED [ 23%]
+tests/core/test_find_wrapper.py::TestFindWrapper::test_deep_chain_raises PASSED [ 23%]
+tests/core/test_find_wrapper.py::TestFindWrapper::test_equality_is_not_identity PASSED [ 23%]
+tests/core/test_find_wrapper.py::TestFindWrapper::test_handle_and_predicate_both_match PASSED [ 23%]
+tests/core/test_find_wrapper.py::TestFindWrapper::test_no_criteria_raises PASSED [ 23%]
+tests/core/test_find_wrapper.py::TestFindWrapper::test_outermost_wrapper PASSED [ 23%]
+tests/core/test_find_wrapper.py::TestFindWrapper::test_predicate PASSED  [ 23%]
+tests/core/test_find_wrapper.py::TestFindWrapper::test_same_wrapper_function_twice PASSED [ 23%]
+tests/core/test_find_wrapper.py::TestFindWrapper::test_wholesale_replacement PASSED [ 24%]
+tests/core/test_find_wrapper.py::TestFindWrapper::test_wrapped_by_someone_else PASSED [ 24%]
+tests/core/test_find_wrapper.py::TestFindWrapper::test_wrapped_call_still_works PASSED [ 24%]
+tests/core/test_formatargspec.py::TestFormatargspec::test_formatargspec PASSED [ 24%]
+tests/core/test_formatargspec.py::TestFormatargspecPositionalOnly::test_formatargspec PASSED [ 24%]
+tests/core/test_function.py::TestNamingFunction::test_argspec PASSED     [ 24%]
+tests/core/test_function.py::TestNamingFunction::test_doc_string PASSED  [ 24%]
+tests/core/test_function.py::TestNamingFunction::test_getmembers PASSED  [ 24%]
+tests/core/test_function.py::TestNamingFunction::test_isinstance PASSED  [ 24%]
+tests/core/test_function.py::TestNamingFunction::test_module_name PASSED [ 24%]
+tests/core/test_function.py::TestNamingFunction::test_object_name PASSED [ 24%]
+tests/core/test_function.py::TestNamingFunction::test_object_qualname PASSED [ 24%]
+tests/core/test_function.py::TestCallingFunction::test_call_function PASSED [ 24%]
+tests/core/test_function_wrapper.py::TestClassInheritence::test_classmethod_type_inheritence PASSED [ 24%]
+tests/core/test_function_wrapper.py::TestClassInheritence::test_function_type_inheritence PASSED [ 25%]
+tests/core/test_function_wrapper.py::TestClassInheritence::test_instancemethod_type_inheritence PASSED [ 25%]
+tests/core/test_function_wrapper.py::TestClassInheritence::test_staticmethod_type_inheritence PASSED [ 25%]
+tests/core/test_function_wrapper.py::TestAttributeAccess::test_classmethod_attributes PASSED [ 25%]
+tests/core/test_function_wrapper.py::TestAttributeAccess::test_classmethod_attributes_external_class PASSED [ 25%]
+tests/core/test_function_wrapper.py::TestAttributeAccess::test_classmethod_attributes_external_instance PASSED [ 25%]
+tests/core/test_function_wrapper.py::TestAttributeAccess::test_function_attributes PASSED [ 25%]
+tests/core/test_function_wrapper.py::TestAttributeAccess::test_instancemethod_attributes PASSED [ 25%]
+tests/core/test_function_wrapper.py::TestAttributeAccess::test_instancemethod_attributes_external_class PASSED [ 25%]
+tests/core/test_function_wrapper.py::TestAttributeAccess::test_instancemethod_attributes_external_instance PASSED [ 25%]
+tests/core/test_function_wrapper.py::TestAttributeAccess::test_staticmethod_attributes PASSED [ 25%]
+tests/core/test_function_wrapper.py::TestAttributeAccess::test_staticmethod_attributes_external_class PASSED [ 25%]
+tests/core/test_function_wrapper.py::TestAttributeAccess::test_staticmethod_attributes_external_instance PASSED [ 25%]
+tests/core/test_function_wrapper.py::TestParentReference::test_class_decorator PASSED [ 25%]
+tests/core/test_function_wrapper.py::TestParentReference::test_classmethod PASSED [ 26%]
+tests/core/test_function_wrapper.py::TestParentReference::test_function_decorator PASSED [ 26%]
+tests/core/test_function_wrapper.py::TestParentReference::test_instancemethod PASSED [ 26%]
+tests/core/test_function_wrapper.py::TestParentReference::test_nested_class_decorator PASSED [ 26%]
+tests/core/test_function_wrapper.py::TestParentReference::test_staticmethod_inner PASSED [ 26%]
+tests/core/test_function_wrapper.py::TestGuardArgument::test_boolean_dynamic_guard_on_decorator PASSED [ 26%]
+tests/core/test_function_wrapper.py::TestGuardArgument::test_boolean_false_guard_on_decorator PASSED [ 26%]
+tests/core/test_function_wrapper.py::TestGuardArgument::test_boolean_true_guard_on_decorator PASSED [ 26%]
+tests/core/test_function_wrapper.py::TestGuardArgument::test_function_guard_on_decorator PASSED [ 26%]
+tests/core/test_function_wrapper.py::TestGuardArgument::test_guard_on_instancemethod PASSED [ 26%]
+tests/core/test_function_wrapper.py::TestDerivedFunctionWrapper::test_override_bound_type PASSED [ 26%]
+tests/core/test_function_wrapper.py::TestFunctionBinding::test_double_binding PASSED [ 26%]
+tests/core/test_function_wrapper.py::TestFunctionBinding::test_re_bind_after_none PASSED [ 26%]
+tests/core/test_function_wrapper.py::TestInvalidWrapper::test_none_for_wrapped PASSED [ 26%]
+tests/core/test_function_wrapper.py::TestInvalidCalling::test_missing_self_via_class PASSED [ 27%]
+tests/core/test_inheritance.py::TestClassInheritance::test_abc_inheritance PASSED [ 27%]
+tests/core/test_inheritance.py::TestClassInheritance::test_basic_inheritance PASSED [ 27%]
+tests/core/test_inheritance.py::TestClassInheritance::test_py_abc_inheritance PASSED [ 27%]
+tests/core/test_inner_classmethod.py::TestNamingInnerClassMethod::test_class_argspec PASSED [ 27%]
+tests/core/test_inner_classmethod.py::TestNamingInnerClassMethod::test_class_doc_string PASSED [ 27%]
+tests/core/test_inner_classmethod.py::TestNamingInnerClassMethod::test_class_isinstance PASSED [ 27%]
+tests/core/test_inner_classmethod.py::TestNamingInnerClassMethod::test_class_module_name PASSED [ 27%]
+tests/core/test_inner_classmethod.py::TestNamingInnerClassMethod::test_class_object_name PASSED [ 27%]
+tests/core/test_inner_classmethod.py::TestNamingInnerClassMethod::test_class_object_qualname PASSED [ 27%]
+tests/core/test_inner_classmethod.py::TestNamingInnerClassMethod::test_instance_argspec PASSED [ 27%]
+tests/core/test_inner_classmethod.py::TestNamingInnerClassMethod::test_instance_doc_string PASSED [ 27%]
+tests/core/test_inner_classmethod.py::TestNamingInnerClassMethod::test_instance_isinstance PASSED [ 27%]
+tests/core/test_inner_classmethod.py::TestNamingInnerClassMethod::test_instance_module_name PASSED [ 27%]
+tests/core/test_inner_classmethod.py::TestNamingInnerClassMethod::test_instance_object_name PASSED [ 27%]
+tests/core/test_inner_classmethod.py::TestNamingInnerClassMethod::test_instance_object_qualname PASSED [ 28%]
+tests/core/test_inner_classmethod.py::TestCallingInnerClassMethod::test_class_call_function PASSED [ 28%]
+tests/core/test_inner_classmethod.py::TestCallingInnerClassMethod::test_class_call_function_nested_decorators PASSED [ 28%]
+tests/core/test_inner_classmethod.py::TestCallingInnerClassMethod::test_class_externally_applied_wrapper PASSED [ 28%]
+tests/core/test_inner_classmethod.py::TestCallingInnerClassMethod::test_class_externally_passed_wrapper PASSED [ 28%]
+tests/core/test_inner_classmethod.py::TestCallingInnerClassMethod::test_instance_call_function PASSED [ 28%]
+tests/core/test_inner_classmethod.py::TestCallingInnerClassMethod::test_instance_call_function_nested_decorators PASSED [ 28%]
+tests/core/test_inner_classmethod.py::TestCallingInnerClassMethod::test_instance_externally_applied_wrapper PASSED [ 28%]
+tests/core/test_inner_classmethod.py::TestCallingInnerClassMethod::test_instance_externally_passed_wrapper PASSED [ 28%]
+tests/core/test_inner_staticmethod.py::TestNamingInnerStaticMethod::test_class_argspec PASSED [ 28%]
+tests/core/test_inner_staticmethod.py::TestNamingInnerStaticMethod::test_class_doc_string PASSED [ 28%]
+tests/core/test_inner_staticmethod.py::TestNamingInnerStaticMethod::test_class_isinstance PASSED [ 28%]
+tests/core/test_inner_staticmethod.py::TestNamingInnerStaticMethod::test_class_module_name PASSED [ 28%]
+tests/core/test_inner_staticmethod.py::TestNamingInnerStaticMethod::test_class_object_name PASSED [ 28%]
+tests/core/test_inner_staticmethod.py::TestNamingInnerStaticMethod::test_class_object_qualname PASSED [ 29%]
+tests/core/test_inner_staticmethod.py::TestNamingInnerStaticMethod::test_instance_argspec PASSED [ 29%]
+tests/core/test_inner_staticmethod.py::TestNamingInnerStaticMethod::test_instance_doc_string PASSED [ 29%]
+tests/core/test_inner_staticmethod.py::TestNamingInnerStaticMethod::test_instance_isinstance PASSED [ 29%]
+tests/core/test_inner_staticmethod.py::TestNamingInnerStaticMethod::test_instance_module_name PASSED [ 29%]
+tests/core/test_inner_staticmethod.py::TestNamingInnerStaticMethod::test_instance_object_name PASSED [ 29%]
+tests/core/test_inner_staticmethod.py::TestNamingInnerStaticMethod::test_instance_object_qualname PASSED [ 29%]
+tests/core/test_inner_staticmethod.py::TestCallingInnerStaticMethod::test_class_call_function PASSED [ 29%]
+tests/core/test_inner_staticmethod.py::TestCallingInnerStaticMethod::test_class_call_function_nested_decorator PASSED [ 29%]
+tests/core/test_inner_staticmethod.py::TestCallingInnerStaticMethod::test_class_externally_applied_wrapper PASSED [ 29%]
+tests/core/test_inner_staticmethod.py::TestCallingInnerStaticMethod::test_instance_call_function PASSED [ 29%]
+tests/core/test_inner_staticmethod.py::TestCallingInnerStaticMethod::test_instance_call_function_nested_decorator PASSED [ 29%]
+tests/core/test_inner_staticmethod.py::TestCallingInnerStaticMethod::test_instance_externally_applied_wrapper PASSED [ 29%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_add_base_object_proxy PASSED [ 29%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_add_custom_object_proxy1 PASSED [ 30%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_add_custom_object_proxy2 PASSED [ 30%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_add_custom_object_proxy3 PASSED [ 30%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_add_integer PASSED [ 30%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_add_list PASSED [ 30%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_add_string PASSED [ 30%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_add_tuple PASSED [ 30%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_and_base_object_proxy PASSED [ 30%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_and_custom_object_proxy1 PASSED [ 30%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_and_custom_object_proxy2 PASSED [ 30%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_and_custom_object_proxy3 PASSED [ 30%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_and_integer PASSED [ 30%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_floor_divide_base_object_proxy PASSED [ 30%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_floor_divide_custom_object_proxy1 PASSED [ 30%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_floor_divide_custom_object_proxy2 PASSED [ 31%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_floor_divide_custom_object_proxy3 PASSED [ 31%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_floor_divide_integer PASSED [ 31%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_lshift_base_object_proxy PASSED [ 31%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_lshift_custom_object_proxy1 PASSED [ 31%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_lshift_custom_object_proxy2 PASSED [ 31%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_lshift_custom_object_proxy3 PASSED [ 31%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_lshift_integer PASSED [ 31%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_matmul PASSED [ 31%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_matmul_immutable PASSED [ 31%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_multiply_base_object_proxy PASSED [ 31%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_multiply_custom_object_proxy1 PASSED [ 31%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_multiply_custom_object_proxy2 PASSED [ 31%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_multiply_custom_object_proxy3 PASSED [ 31%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_multiply_integer PASSED [ 32%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_or_base_object_proxy PASSED [ 32%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_or_custom_object_proxy1 PASSED [ 32%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_or_custom_object_proxy2 PASSED [ 32%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_or_custom_object_proxy3 PASSED [ 32%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_or_integer PASSED [ 32%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_power_base_object_proxy PASSED [ 32%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_power_custom_object_proxy1 PASSED [ 32%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_power_custom_object_proxy2 PASSED [ 32%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_power_custom_object_proxy3 PASSED [ 32%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_power_integer PASSED [ 32%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_remainder_base_object_proxy PASSED [ 32%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_remainder_custom_object_proxy1 PASSED [ 32%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_remainder_custom_object_proxy2 PASSED [ 32%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_remainder_custom_object_proxy3 PASSED [ 33%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_remainder_integer PASSED [ 33%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_rshift_base_object_proxy PASSED [ 33%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_rshift_custom_object_proxy1 PASSED [ 33%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_rshift_custom_object_proxy2 PASSED [ 33%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_rshift_custom_object_proxy3 PASSED [ 33%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_rshift_integer PASSED [ 33%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_subtract_base_object_proxy PASSED [ 33%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_subtract_custom_object_proxy1 PASSED [ 33%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_subtract_custom_object_proxy2 PASSED [ 33%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_subtract_custom_object_proxy3 PASSED [ 33%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_subtract_integer PASSED [ 33%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_true_divide_base_object_proxy PASSED [ 33%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_true_divide_custom_object_proxy1 PASSED [ 33%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_true_divide_custom_object_proxy2 PASSED [ 33%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_true_divide_custom_object_proxy3 PASSED [ 34%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_true_divide_integer PASSED [ 34%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_xor_base_object_proxy PASSED [ 34%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_xor_custom_object_proxy1 PASSED [ 34%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_xor_custom_object_proxy2 PASSED [ 34%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_xor_custom_object_proxy3 PASSED [ 34%]
+tests/core/test_inplace_operators.py::InplaceOperatorsTests::test_inplace_xor_integer PASSED [ 34%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodOldStyle::test_class_argspec PASSED [ 34%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodOldStyle::test_class_doc_string PASSED [ 34%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodOldStyle::test_class_isinstance PASSED [ 34%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodOldStyle::test_class_module_name PASSED [ 34%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodOldStyle::test_class_object_name PASSED [ 34%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodOldStyle::test_class_object_qualname PASSED [ 34%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodOldStyle::test_getmembers PASSED [ 34%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodOldStyle::test_instance_argspec PASSED [ 35%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodOldStyle::test_instance_doc_string PASSED [ 35%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodOldStyle::test_instance_isinstance PASSED [ 35%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodOldStyle::test_instance_module_name PASSED [ 35%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodOldStyle::test_instance_object_name PASSED [ 35%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodOldStyle::test_instance_object_qualname PASSED [ 35%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodNewStyle::test_class_argspec PASSED [ 35%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodNewStyle::test_class_doc_string PASSED [ 35%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodNewStyle::test_class_isinstance PASSED [ 35%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodNewStyle::test_class_module_name PASSED [ 35%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodNewStyle::test_class_object_name PASSED [ 35%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodNewStyle::test_class_object_qualname PASSED [ 35%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodNewStyle::test_instance_argspec PASSED [ 35%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodNewStyle::test_instance_doc_string PASSED [ 35%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodNewStyle::test_instance_isinstance PASSED [ 36%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodNewStyle::test_instance_module_name PASSED [ 36%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodNewStyle::test_instance_object_name PASSED [ 36%]
+tests/core/test_instancemethod.py::TestNamingInstanceMethodNewStyle::test_instance_object_qualname PASSED [ 36%]
+tests/core/test_instancemethod.py::TestCallingInstanceMethodOldStyle::test_class_call_function PASSED [ 36%]
+tests/core/test_instancemethod.py::TestCallingInstanceMethodOldStyle::test_class_call_function_nested PASSED [ 36%]
+tests/core/test_instancemethod.py::TestCallingInstanceMethodOldStyle::test_instance_call_function PASSED [ 36%]
+tests/core/test_instancemethod.py::TestCallingInstanceMethodOldStyle::test_instance_call_function_nested PASSED [ 36%]
+tests/core/test_instancemethod.py::TestCallingInstanceMethodNewStyle::test_class_call_function PASSED [ 36%]
+tests/core/test_instancemethod.py::TestCallingInstanceMethodNewStyle::test_class_call_function_nested PASSED [ 36%]
+tests/core/test_instancemethod.py::TestCallingInstanceMethodNewStyle::test_instance_call_function PASSED [ 36%]
+tests/core/test_instancemethod.py::TestCallingInstanceMethodNewStyle::test_instance_call_function_nested PASSED [ 36%]
+tests/core/test_lazy_object_proxy.py::TestLazyObjectProxy::test_descriptor_optional_owner 
+tests/core/test_lazy_object_proxy.py::TestLazyObjectProxy::test_descriptor_optional_owner PASSED [ 36%]
+tests/core/test_lazy_object_proxy.py::TestLazyObjectProxy::test_descriptor_optional_owner_required_by_wrapped PASSED [ 36%]
+tests/core/test_lazy_object_proxy.py::TestLazyObjectProxy::test_lazy_class_is_not_descriptor PASSED [ 37%]
+tests/core/test_lazy_object_proxy.py::TestLazyObjectProxy::test_lazy_import PASSED [ 37%]
+tests/core/test_lazy_object_proxy.py::TestLazyObjectProxy::test_lazy_import_attribute PASSED [ 37%]
+tests/core/test_lazy_object_proxy.py::TestLazyObjectProxy::test_lazy_import_callable PASSED [ 37%]
+tests/core/test_lazy_object_proxy.py::TestLazyObjectProxy::test_lazy_import_dotted PASSED [ 37%]
+tests/core/test_lazy_object_proxy.py::TestLazyObjectProxy::test_lazy_import_iterable PASSED [ 37%]
+tests/core/test_lazy_object_proxy.py::TestLazyObjectProxy::test_lazy_instance_attributes_are_not_special_methods PASSED [ 37%]
+tests/core/test_lazy_object_proxy.py::TestLazyObjectProxy::test_lazy_object_proxy PASSED [ 37%]
+tests/core/test_lazy_object_proxy.py::TestLazyObjectProxy::test_pathlike_interface_is_lazy 
+tests/core/test_lazy_object_proxy.py::TestLazyObjectProxy::test_pathlike_interface_is_lazy PASSED [ 37%]
+tests/core/test_lru_cache.py::TestPlainFunction::test_cache_clear PASSED [ 37%]
+tests/core/test_lru_cache.py::TestPlainFunction::test_cache_info_before_call PASSED [ 37%]
+tests/core/test_lru_cache.py::TestPlainFunction::test_caching PASSED     [ 37%]
+tests/core/test_lru_cache.py::TestPlainFunction::test_different_args_cached_separately PASSED [ 37%]
+tests/core/test_lru_cache.py::TestPlainFunction::test_returns_correct_result PASSED [ 37%]
+tests/core/test_lru_cache.py::TestPlainFunctionWithArgs::test_cache_parameters PASSED [ 38%]
+tests/core/test_lru_cache.py::TestPlainFunctionWithArgs::test_maxsize_passed_through PASSED [ 38%]
+tests/core/test_lru_cache.py::TestPlainFunctionWithArgs::test_returns_correct_result PASSED [ 38%]
+tests/core/test_lru_cache.py::TestInstanceMethod::test_cache_clear_per_instance PASSED [ 38%]
+tests/core/test_lru_cache.py::TestInstanceMethod::test_cache_info_before_call PASSED [ 38%]
+tests/core/test_lru_cache.py::TestInstanceMethod::test_caching PASSED    [ 38%]
+tests/core/test_lru_cache.py::TestInstanceMethod::test_instance_not_retained_by_cache PASSED [ 38%]
+tests/core/test_lru_cache.py::TestInstanceMethod::test_non_hashable_instance PASSED [ 38%]
+tests/core/test_lru_cache.py::TestInstanceMethod::test_per_instance_correct_self PASSED [ 38%]
+tests/core/test_lru_cache.py::TestInstanceMethod::test_per_instance_separate_caches PASSED [ 38%]
+tests/core/test_lru_cache.py::TestInstanceMethod::test_returns_correct_result PASSED [ 38%]
+tests/core/test_lru_cache.py::TestInstanceMethodCacheParameters::test_cache_parameters PASSED [ 38%]
+tests/core/test_lru_cache.py::TestInstanceMethodCacheParameters::test_cache_parameters_before_call PASSED [ 38%]
+tests/core/test_lru_cache.py::TestInstanceMethodEviction::test_eviction_independent_across_instances PASSED [ 38%]
+tests/core/test_lru_cache.py::TestInstanceMethodEviction::test_eviction_within_instance PASSED [ 38%]
+tests/core/test_lru_cache.py::TestInstanceMethodEviction::test_per_instance_maxsize PASSED [ 39%]
+tests/core/test_lru_cache.py::TestClassMethod::test_access_via_instance PASSED [ 39%]
+tests/core/test_lru_cache.py::TestClassMethod::test_caching PASSED       [ 39%]
+tests/core/test_lru_cache.py::TestClassMethod::test_maxsize_passed_through PASSED [ 39%]
+tests/core/test_lru_cache.py::TestClassMethod::test_returns_correct_result PASSED [ 39%]
+tests/core/test_lru_cache.py::TestStaticMethod::test_access_via_instance PASSED [ 39%]
+tests/core/test_lru_cache.py::TestStaticMethod::test_caching PASSED      [ 39%]
+tests/core/test_lru_cache.py::TestStaticMethod::test_returns_correct_result PASSED [ 39%]
+tests/core/test_lru_cache.py::TestOverriddenMethodWithSuper::test_base_and_derived_cached_independently PASSED [ 39%]
+tests/core/test_lru_cache.py::TestOverriddenMethodWithSuper::test_base_class_instance_unaffected PASSED [ 39%]
+tests/core/test_lru_cache.py::TestOverriddenMethodWithSuper::test_both_bodies_execute_once PASSED [ 39%]
+tests/core/test_lru_cache.py::TestOverriddenMethodWithSuper::test_separate_instances_have_separate_caches PASSED [ 39%]
+tests/core/test_lru_cache.py::TestOverriddenMethodWithSuper::test_super_call_does_not_recurse PASSED [ 39%]
+tests/core/test_lru_cache.py::TestOverriddenMethodWithSuper::test_super_call_returns_correct_result PASSED [ 39%]
+tests/core/test_lru_cache.py::TestObjectProxySubclass::test_cache_not_stored_on_wrapped_object PASSED [ 40%]
+tests/core/test_lru_cache.py::TestObjectProxySubclass::test_caching PASSED [ 40%]
+tests/core/test_lru_cache.py::TestObjectProxySubclass::test_per_proxy_state_not_shared_for_same_wrapped_object PASSED [ 40%]
+tests/core/test_lru_cache.py::TestObjectProxySubclass::test_proxy_garbage_collected_with_long_lived_wrapped PASSED [ 40%]
+tests/core/test_lru_cache.py::TestObjectProxySubclass::test_returns_correct_result PASSED [ 40%]
+tests/core/test_lru_cache.py::TestObjectProxySubclass::test_wrapped_object_without_dict PASSED [ 40%]
+tests/core/test_lru_cache.py::TestIntrospection::test_bound_method_signature PASSED [ 40%]
+tests/core/test_lru_cache.py::TestIntrospection::test_function_name PASSED [ 40%]
+tests/core/test_lru_cache.py::TestIntrospection::test_function_qualname PASSED [ 40%]
+tests/core/test_lru_cache.py::TestIntrospection::test_function_signature PASSED [ 40%]
+tests/core/test_lru_cache.py::TestIntrospection::test_method_name PASSED [ 40%]
+tests/core/test_lru_cache.py::TestIntrospection::test_method_qualname PASSED [ 40%]
+tests/core/test_memoize.py::TestSynchronized::test_classmethod PASSED    [ 40%]
+tests/core/test_memoize.py::TestSynchronized::test_function PASSED       [ 40%]
+tests/core/test_memoize.py::TestSynchronized::test_instancemethod PASSED [ 41%]
+tests/core/test_memoize.py::TestSynchronized::test_staticmethod PASSED   [ 41%]
+tests/core/test_missing_sentinel.py::TestMissingSentinel::test_copy PASSED [ 41%]
+tests/core/test_missing_sentinel.py::TestMissingSentinel::test_distinct_from_other_sentinels PASSED [ 41%]
+tests/core/test_missing_sentinel.py::TestMissingSentinel::test_exported PASSED [ 41%]
+tests/core/test_missing_sentinel.py::TestMissingSentinel::test_pickle_round_trip PASSED [ 41%]
+tests/core/test_missing_sentinel.py::TestMissingSentinel::test_repr PASSED [ 41%]
+tests/core/test_missing_sentinel.py::TestMissingSentinel::test_singleton PASSED [ 41%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_function_wrapper PASSED [ 41%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_function_wrapper_class_method PASSED [ 41%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_function_wrapper_instance_method PASSED [ 41%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_patch_function_enabled_positional_and_keyword PASSED [ 41%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_patch_function_enabled_positional_and_keyword_none PASSED [ 41%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_patch_function_module PASSED [ 41%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_patch_function_module_name PASSED [ 42%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_patch_function_module_name_enabled_callable PASSED [ 42%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_patch_function_module_name_enabled_literal_false PASSED [ 42%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_patch_function_module_name_enabled_literal_true PASSED [ 42%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_patch_function_module_name_enabled_none PASSED [ 42%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_patch_function_module_name_enabled_positional PASSED [ 42%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_wrap_class_method_inherited PASSED [ 42%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_wrap_class_method_module_name PASSED [ 42%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_wrap_function_module PASSED [ 42%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_wrap_function_module_name PASSED [ 42%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_wrap_instance_method_module_name PASSED [ 42%]
+tests/core/test_monkey_patching.py::TestMonkeyPatching::test_wrap_static_method_module_name PASSED [ 42%]
+tests/core/test_monkey_patching.py::TestExplicitMonkeyPatching::test_patch_instance_method_class PASSED [ 42%]
+tests/core/test_monkey_patching.py::TestExplicitMonkeyPatching::test_patch_instance_method_dict PASSED [ 42%]
+tests/core/test_monkey_patching.py::TestExplicitMonkeyPatching::test_patch_instance_method_extracted PASSED [ 43%]
+tests/core/test_monkey_patching.py::TestExplicitMonkeyPatching::test_patch_instance_method_instance PASSED [ 43%]
+tests/core/test_nested_function.py::TestNamingNestedFunction::test_argspec PASSED [ 43%]
+tests/core/test_nested_function.py::TestNamingNestedFunction::test_doc_string PASSED [ 43%]
+tests/core/test_nested_function.py::TestNamingNestedFunction::test_isinstance PASSED [ 43%]
+tests/core/test_nested_function.py::TestNamingNestedFunction::test_module_name PASSED [ 43%]
+tests/core/test_nested_function.py::TestNamingNestedFunction::test_object_name PASSED [ 43%]
+tests/core/test_nested_function.py::TestNamingNestedFunction::test_object_qualname PASSED [ 43%]
+tests/core/test_nested_function.py::TestCallingNestedFunction::test_call_function PASSED [ 43%]
+tests/core/test_object_proxy.py::TestAttributeAccess::test_attribute_lookup_attribute_exception PASSED [ 43%]
+tests/core/test_object_proxy.py::TestAttributeAccess::test_attribute_lookup_modified PASSED [ 43%]
+tests/core/test_object_proxy.py::TestAttributeAccess::test_attribute_lookup_value_exception PASSED [ 43%]
+tests/core/test_object_proxy.py::TestAttributeAccess::test_attributes PASSED [ 43%]
+tests/core/test_object_proxy.py::TestAttributeAccess::test_delete_wrapped PASSED [ 43%]
+tests/core/test_object_proxy.py::TestAttributeAccess::test_get_wrapped PASSED [ 44%]
+tests/core/test_object_proxy.py::TestAttributeAccess::test_init_called_wrapped_deleted PASSED [ 44%]
+tests/core/test_object_proxy.py::TestAttributeAccess::test_init_not_called PASSED [ 44%]
+tests/core/test_object_proxy.py::TestAttributeAccess::test_proxy_attribute PASSED [ 44%]
+tests/core/test_object_proxy.py::TestAttributeAccess::test_set_wrapped PASSED [ 44%]
+tests/core/test_object_proxy.py::TestAttributeAccess::test_wrapped_attribute PASSED [ 44%]
+tests/core/test_object_proxy.py::TestNamingObjectProxy::test_class_doc_string PASSED [ 44%]
+tests/core/test_object_proxy.py::TestNamingObjectProxy::test_class_module_name PASSED [ 44%]
+tests/core/test_object_proxy.py::TestNamingObjectProxy::test_class_object_name PASSED [ 44%]
+tests/core/test_object_proxy.py::TestNamingObjectProxy::test_class_object_qualname PASSED [ 44%]
+tests/core/test_object_proxy.py::TestNamingObjectProxy::test_function_doc_string PASSED [ 44%]
+tests/core/test_object_proxy.py::TestNamingObjectProxy::test_function_module_name PASSED [ 44%]
+tests/core/test_object_proxy.py::TestNamingObjectProxy::test_function_object_name PASSED [ 44%]
+tests/core/test_object_proxy.py::TestNamingObjectProxy::test_function_object_qualname PASSED [ 44%]
+tests/core/test_object_proxy.py::TestNamingObjectProxy::test_instance_doc_string PASSED [ 44%]
+tests/core/test_object_proxy.py::TestNamingObjectProxy::test_instance_module_name PASSED [ 45%]
+tests/core/test_object_proxy.py::TestTypeObjectProxy::test_class_of_class PASSED [ 45%]
+tests/core/test_object_proxy.py::TestTypeObjectProxy::test_class_of_function PASSED [ 45%]
+tests/core/test_object_proxy.py::TestTypeObjectProxy::test_class_of_instance PASSED [ 45%]
+tests/core/test_object_proxy.py::TestDirObjectProxy::test_dir_of_class PASSED [ 45%]
+tests/core/test_object_proxy.py::TestDirObjectProxy::test_dir_of_function PASSED [ 45%]
+tests/core/test_object_proxy.py::TestDirObjectProxy::test_dir_of_instance PASSED [ 45%]
+tests/core/test_object_proxy.py::TestDirObjectProxy::test_vars_of_class PASSED [ 45%]
+tests/core/test_object_proxy.py::TestDirObjectProxy::test_vars_of_function PASSED [ 45%]
+tests/core/test_object_proxy.py::TestDirObjectProxy::test_vars_of_instance PASSED [ 45%]
+tests/core/test_object_proxy.py::TestCallingObject::test_classmethod_args PASSED [ 45%]
+tests/core/test_object_proxy.py::TestCallingObject::test_classmethod_args_plus_kwargs PASSED [ 45%]
+tests/core/test_object_proxy.py::TestCallingObject::test_classmethod_kwargs PASSED [ 45%]
+tests/core/test_object_proxy.py::TestCallingObject::test_classmethod_no_args PASSED [ 45%]
+tests/core/test_object_proxy.py::TestCallingObject::test_classmethod_via_class_args PASSED [ 46%]
+tests/core/test_object_proxy.py::TestCallingObject::test_classmethod_via_class_args_plus_kwargs PASSED [ 46%]
+tests/core/test_object_proxy.py::TestCallingObject::test_classmethod_via_class_kwargs PASSED [ 46%]
+tests/core/test_object_proxy.py::TestCallingObject::test_classmethod_via_class_no_args PASSED [ 46%]
+tests/core/test_object_proxy.py::TestCallingObject::test_function_args PASSED [ 46%]
+tests/core/test_object_proxy.py::TestCallingObject::test_function_args_plus_kwargs PASSED [ 46%]
+tests/core/test_object_proxy.py::TestCallingObject::test_function_kwargs PASSED [ 46%]
+tests/core/test_object_proxy.py::TestCallingObject::test_function_no_args PASSED [ 46%]
+tests/core/test_object_proxy.py::TestCallingObject::test_instancemethod_args PASSED [ 46%]
+tests/core/test_object_proxy.py::TestCallingObject::test_instancemethod_args_plus_kwargs PASSED [ 46%]
+tests/core/test_object_proxy.py::TestCallingObject::test_instancemethod_kwargs PASSED [ 46%]
+tests/core/test_object_proxy.py::TestCallingObject::test_instancemethod_no_args PASSED [ 46%]
+tests/core/test_object_proxy.py::TestCallingObject::test_instancemethod_via_class_args PASSED [ 46%]
+tests/core/test_object_proxy.py::TestCallingObject::test_instancemethod_via_class_args_plus_kwargs PASSED [ 46%]
+tests/core/test_object_proxy.py::TestCallingObject::test_instancemethod_via_class_kwargs PASSED [ 47%]
+tests/core/test_object_proxy.py::TestCallingObject::test_instancemethod_via_class_no_args PASSED [ 47%]
+tests/core/test_object_proxy.py::TestCallingObject::test_staticmethod_args PASSED [ 47%]
+tests/core/test_object_proxy.py::TestCallingObject::test_staticmethod_args_plus_kwargs PASSED [ 47%]
+tests/core/test_object_proxy.py::TestCallingObject::test_staticmethod_kwargs PASSED [ 47%]
+tests/core/test_object_proxy.py::TestCallingObject::test_staticmethod_no_args PASSED [ 47%]
+tests/core/test_object_proxy.py::TestCallingObject::test_staticmethod_via_class_args PASSED [ 47%]
+tests/core/test_object_proxy.py::TestCallingObject::test_staticmethod_via_class_args_plus_kwargs PASSED [ 47%]
+tests/core/test_object_proxy.py::TestCallingObject::test_staticmethod_via_class_kwargs PASSED [ 47%]
+tests/core/test_object_proxy.py::TestCallingObject::test_staticmethod_via_class_no_args PASSED [ 47%]
+tests/core/test_object_proxy.py::TestCallingObjectAuto::test_function_no_args PASSED [ 47%]
+tests/core/test_object_proxy.py::TestIterObjectProxy::test_iteration PASSED [ 47%]
+tests/core/test_object_proxy.py::TestContextManagerObjectProxy::test_async_context_manager PASSED [ 47%]
+tests/core/test_object_proxy.py::TestContextManagerObjectProxy::test_context_manager PASSED [ 47%]
+tests/core/test_object_proxy.py::TestEqualityObjectProxy::test_comparison PASSED [ 48%]
+tests/core/test_object_proxy.py::TestEqualityObjectProxy::test_mapping_key PASSED [ 48%]
+tests/core/test_object_proxy.py::TestEqualityObjectProxy::test_object_hash PASSED [ 48%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_abs PASSED [ 48%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_add PASSED [ 48%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_add_uninitialized_args PASSED [ 48%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_and PASSED [ 48%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_and_uninitialized_args PASSED [ 48%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_div PASSED [ 48%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_div_uninitialized_args PASSED [ 48%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_divmod PASSED [ 48%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_divmod_uninitialized_args PASSED [ 48%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_float PASSED [ 48%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_floordiv PASSED [ 48%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_floordiv_uninitialized_args PASSED [ 49%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_hex PASSED [ 49%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_iadd PASSED [ 49%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_iand PASSED [ 49%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_idiv PASSED [ 49%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_ifloordiv PASSED [ 49%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_ilshift PASSED [ 49%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_imod PASSED [ 49%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_imul PASSED [ 49%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_index PASSED [ 49%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_int PASSED [ 49%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_invert PASSED [ 49%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_ior PASSED [ 49%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_ior_list_self PASSED [ 49%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_ipow PASSED [ 50%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_irshift PASSED [ 50%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_isub PASSED [ 50%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_ixor PASSED [ 50%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_lshift PASSED [ 50%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_lshift_uninitialized_args PASSED [ 50%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_mod PASSED [ 50%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_mod_uninitialized_args PASSED [ 50%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_mul PASSED [ 50%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_mul_uninitialized_args PASSED [ 50%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_neg PASSED [ 50%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_nonzero PASSED [ 50%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_oct PASSED [ 50%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_or PASSED [ 50%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_or_uninitialized_args PASSED [ 50%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_pos PASSED [ 51%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_pow PASSED [ 51%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_pow_modulo_proxy_raises PASSED [ 51%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_pow_uninitialized_args PASSED [ 51%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_rshift PASSED [ 51%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_rshift_uninitialized_args PASSED [ 51%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_sub PASSED [ 51%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_sub_uninitialized_args PASSED [ 51%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_xor PASSED [ 51%]
+tests/core/test_object_proxy.py::TestAsNumberObjectProxy::test_xor_uninitialized_args PASSED [ 51%]
+tests/core/test_object_proxy.py::TestAsSequenceObjectProxy::test_contains PASSED [ 51%]
+tests/core/test_object_proxy.py::TestAsSequenceObjectProxy::test_delitem PASSED [ 51%]
+tests/core/test_object_proxy.py::TestAsSequenceObjectProxy::test_delslice PASSED [ 51%]
+tests/core/test_object_proxy.py::TestAsSequenceObjectProxy::test_getitem PASSED [ 51%]
+tests/core/test_object_proxy.py::TestAsSequenceObjectProxy::test_getslice PASSED [ 52%]
+tests/core/test_object_proxy.py::TestAsSequenceObjectProxy::test_length PASSED [ 52%]
+tests/core/test_object_proxy.py::TestAsSequenceObjectProxy::test_setitem PASSED [ 52%]
+tests/core/test_object_proxy.py::TestAsSequenceObjectProxy::test_setslice PASSED [ 52%]
+tests/core/test_object_proxy.py::TestAsMappingObjectProxy::test_contains PASSED [ 52%]
+tests/core/test_object_proxy.py::TestAsMappingObjectProxy::test_delitem PASSED [ 52%]
+tests/core/test_object_proxy.py::TestAsMappingObjectProxy::test_getitem PASSED [ 52%]
+tests/core/test_object_proxy.py::TestAsMappingObjectProxy::test_length PASSED [ 52%]
+tests/core/test_object_proxy.py::TestAsMappingObjectProxy::test_setitem PASSED [ 52%]
+tests/core/test_object_proxy.py::TestObjectRepresentationObjectProxy::test_format PASSED [ 52%]
+tests/core/test_object_proxy.py::TestObjectRepresentationObjectProxy::test_repr PASSED [ 52%]
+tests/core/test_object_proxy.py::TestObjectRepresentationObjectProxy::test_str PASSED [ 52%]
+tests/core/test_object_proxy.py::TestDerivedClassCreation::test_derived_missing_init PASSED [ 52%]
+tests/core/test_object_proxy.py::TestDerivedClassCreation::test_derived_new PASSED [ 52%]
+tests/core/test_object_proxy.py::TestDerivedClassCreation::test_derived_setattr PASSED [ 53%]
+tests/core/test_object_proxy.py::DerivedClassAttributes::test_class_properties PASSED [ 53%]
+tests/core/test_object_proxy.py::DerivedClassAttributes::test_override_class_attributes PASSED [ 53%]
+tests/core/test_object_proxy.py::DerivedClassAttributes::test_setup_class_attributes PASSED [ 53%]
+tests/core/test_object_proxy.py::OverrideAttributeAccess::test_attr_functions PASSED [ 53%]
+tests/core/test_object_proxy.py::OverrideAttributeAccess::test_override_getattr PASSED [ 53%]
+tests/core/test_object_proxy.py::CallableFunction::test_callable_proxy_getattr_call PASSED [ 53%]
+tests/core/test_object_proxy.py::CallableFunction::test_callable_proxy_hasattr_call PASSED [ 53%]
+tests/core/test_object_proxy.py::CallableFunction::test_callable_proxy_is_callable PASSED [ 53%]
+tests/core/test_object_proxy.py::CallableFunction::test_proxy_getattr_call PASSED [ 53%]
+tests/core/test_object_proxy.py::CallableFunction::test_proxy_hasattr_call PASSED [ 53%]
+tests/core/test_object_proxy.py::CallableFunction::test_proxy_is_callable PASSED [ 53%]
+tests/core/test_object_proxy.py::SpecialMethods::test_buffer_bytes PASSED [ 53%]
+tests/core/test_object_proxy.py::SpecialMethods::test_class_bytes PASSED [ 53%]
+tests/core/test_object_proxy.py::SpecialMethods::test_complex PASSED     [ 54%]
+tests/core/test_object_proxy.py::SpecialMethods::test_decimal_complex PASSED [ 54%]
+tests/core/test_object_proxy.py::SpecialMethods::test_float_ceil PASSED  [ 54%]
+tests/core/test_object_proxy.py::SpecialMethods::test_float_floor PASSED [ 54%]
+tests/core/test_object_proxy.py::SpecialMethods::test_float_trunc PASSED [ 54%]
+tests/core/test_object_proxy.py::SpecialMethods::test_fractions_ceil PASSED [ 54%]
+tests/core/test_object_proxy.py::SpecialMethods::test_fractions_floor PASSED [ 54%]
+tests/core/test_object_proxy.py::SpecialMethods::test_fractions_round PASSED [ 54%]
+tests/core/test_object_proxy.py::SpecialMethods::test_fractions_trunc PASSED [ 54%]
+tests/core/test_object_proxy.py::SpecialMethods::test_index_bytes PASSED [ 54%]
+tests/core/test_object_proxy.py::SpecialMethods::test_int_bytes PASSED   [ 54%]
+tests/core/test_object_proxy.py::SpecialMethods::test_iterable_bytes PASSED [ 54%]
+tests/core/test_object_proxy.py::SpecialMethods::test_list_reversed PASSED [ 54%]
+tests/core/test_object_proxy.py::SpecialMethods::test_math_float_fallback PASSED [ 54%]
+tests/core/test_object_proxy.py::SpecialMethods::test_math_integral_protocol_methods PASSED [ 55%]
+tests/core/test_object_proxy.py::SpecialMethods::test_math_integral_protocol_methods_override_float PASSED [ 55%]
+tests/core/test_object_proxy.py::SpecialMethods::test_negative_float_ceil PASSED [ 55%]
+tests/core/test_object_proxy.py::SpecialMethods::test_negative_float_floor PASSED [ 55%]
+tests/core/test_object_proxy.py::SpecialMethods::test_negative_float_trunc PASSED [ 55%]
+tests/core/test_object_proxy.py::SpecialMethods::test_str_bytes PASSED   [ 55%]
+tests/core/test_object_proxy.py::SpecialMethods::test_str_format PASSED  [ 55%]
+tests/core/test_object_proxy.py::TestArgumentUnpacking::test_self_keyword_argument_on_class_init_1 PASSED [ 55%]
+tests/core/test_object_proxy.py::TestArgumentUnpacking::test_self_keyword_argument_on_class_init_2 PASSED [ 55%]
+tests/core/test_object_proxy.py::TestArgumentUnpacking::test_self_keyword_argument_on_class_init_overloaded_1 PASSED [ 55%]
+tests/core/test_object_proxy.py::TestArgumentUnpacking::test_self_keyword_argument_on_class_init_overloaded_2 PASSED [ 55%]
+tests/core/test_object_proxy.py::TestArgumentUnpacking::test_self_keyword_argument_on_class_init_renamed PASSED [ 55%]
+tests/core/test_object_proxy.py::TestArgumentUnpacking::test_self_keyword_argument_on_dict PASSED [ 55%]
+tests/core/test_object_proxy.py::TestArgumentUnpacking::test_self_positional_argument_on_class_init PASSED [ 55%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingPartial::test_self_keyword_argument_on_class_init_1a PASSED [ 55%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingPartial::test_self_keyword_argument_on_class_init_1b PASSED [ 56%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingPartial::test_self_keyword_argument_on_class_init_2a PASSED [ 56%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingPartial::test_self_keyword_argument_on_class_init_2b PASSED [ 56%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingPartial::test_self_keyword_argument_on_class_init_overloaded_1a PASSED [ 56%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingPartial::test_self_keyword_argument_on_class_init_overloaded_1b PASSED [ 56%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingPartial::test_self_keyword_argument_on_class_init_overloaded_2a PASSED [ 56%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingPartial::test_self_keyword_argument_on_class_init_overloaded_2b PASSED [ 56%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingPartial::test_self_keyword_argument_on_class_init_renamed_1 PASSED [ 56%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingPartial::test_self_keyword_argument_on_class_init_renamed_2 PASSED [ 56%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingPartial::test_self_keyword_argument_on_dict_1 PASSED [ 56%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingPartial::test_self_keyword_argument_on_dict_2 PASSED [ 56%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingPartial::test_self_positional_argument_on_class_init_1 PASSED [ 56%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingPartial::test_self_positional_argument_on_class_init_2 PASSED [ 56%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingWrapperBase::test_self_keyword_argument_on_class_init_1 PASSED [ 56%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingWrapperBase::test_self_keyword_argument_on_class_init_2 PASSED [ 57%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingWrapperBase::test_self_keyword_argument_on_class_init_overloaded_1 PASSED [ 57%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingWrapperBase::test_self_keyword_argument_on_class_init_overloaded_2 PASSED [ 57%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingWrapperBase::test_self_keyword_argument_on_class_init_renamed PASSED [ 57%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingWrapperBase::test_self_keyword_argument_on_dict PASSED [ 57%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingWrapperBase::test_self_positional_argument_on_class_init PASSED [ 57%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingBoundFunctionWrapper::test_self_keyword_argument_on_classmethod PASSED [ 57%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingBoundFunctionWrapper::test_self_keyword_argument_on_instancemethod PASSED [ 57%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingDecorator::test_self_keyword_argument_on_classmethod PASSED [ 57%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingDecorator::test_self_keyword_argument_on_function PASSED [ 57%]
+tests/core/test_object_proxy.py::TestArgumentUnpackingDecorator::test_self_keyword_argument_on_instancemethod PASSED [ 57%]
+tests/core/test_object_proxy.py::TestOverridingSpecialAttributes::test_overriding_class_attribute PASSED [ 57%]
+tests/core/test_object_proxy.py::TestClassGetItem::test_class_getitem PASSED [ 57%]
+tests/core/test_object_proxy_hook.py::ObjectProxyHookTests::test_inplace_add_propagates_object_proxy_error PASSED [ 57%]
+tests/core/test_object_proxy_hook.py::ObjectProxyHookTests::test_inplace_and_propagates_object_proxy_error PASSED [ 58%]
+tests/core/test_object_proxy_hook.py::ObjectProxyHookTests::test_inplace_floor_divide_propagates_object_proxy_error PASSED [ 58%]
+tests/core/test_object_proxy_hook.py::ObjectProxyHookTests::test_inplace_lshift_propagates_object_proxy_error PASSED [ 58%]
+tests/core/test_object_proxy_hook.py::ObjectProxyHookTests::test_inplace_matrix_multiply_propagates_object_proxy_error PASSED [ 58%]
+tests/core/test_object_proxy_hook.py::ObjectProxyHookTests::test_inplace_multiply_propagates_object_proxy_error PASSED [ 58%]
+tests/core/test_object_proxy_hook.py::ObjectProxyHookTests::test_inplace_or_propagates_object_proxy_error PASSED [ 58%]
+tests/core/test_object_proxy_hook.py::ObjectProxyHookTests::test_inplace_power_propagates_object_proxy_error PASSED [ 58%]
+tests/core/test_object_proxy_hook.py::ObjectProxyHookTests::test_inplace_remainder_propagates_object_proxy_error PASSED [ 58%]
+tests/core/test_object_proxy_hook.py::ObjectProxyHookTests::test_inplace_rshift_propagates_object_proxy_error PASSED [ 58%]
+tests/core/test_object_proxy_hook.py::ObjectProxyHookTests::test_inplace_subtract_propagates_object_proxy_error PASSED [ 58%]
+tests/core/test_object_proxy_hook.py::ObjectProxyHookTests::test_inplace_true_divide_propagates_object_proxy_error PASSED [ 58%]
+tests/core/test_object_proxy_hook.py::ObjectProxyHookTests::test_inplace_xor_propagates_object_proxy_error PASSED [ 58%]
+tests/core/test_object_proxy_self_dict.py::TestSelfDict::test_attribute_assignment_visible_in_self_dict PASSED [ 58%]
+tests/core/test_object_proxy_self_dict.py::TestSelfDict::test_contains_self_prefixed_attributes PASSED [ 58%]
+tests/core/test_object_proxy_self_dict.py::TestSelfDict::test_custom_dict_property_preserved PASSED [ 59%]
+tests/core/test_object_proxy_self_dict.py::TestSelfDict::test_does_not_contain_wrapped_attributes PASSED [ 59%]
+tests/core/test_object_proxy_self_dict.py::TestSelfDict::test_mutations_affect_proxy PASSED [ 59%]
+tests/core/test_object_proxy_self_dict.py::TestSelfDict::test_returns_dict PASSED [ 59%]
+tests/core/test_object_proxy_self_dict.py::TestSelfDict::test_self_dict_is_read_only PASSED [ 59%]
+tests/core/test_object_proxy_self_dict.py::TestSelfDict::test_vars_still_returns_wrapped_dict PASSED [ 59%]
+tests/core/test_object_proxy_self_dict.py::TestSelfDict::test_works_on_deep_subclass PASSED [ 59%]
+tests/core/test_object_proxy_self_dict.py::TestSelfDict::test_works_on_plain_object_proxy PASSED [ 59%]
+tests/core/test_object_proxy_self_dict.py::TestSelfDict::test_wrapping_object_without_dict PASSED [ 59%]
+tests/core/test_object_proxy_type_checks.py::TestIssubclassProxyOnRight::test_grandchild PASSED [ 59%]
+tests/core/test_object_proxy_type_checks.py::TestIssubclassProxyOnRight::test_not_subclass PASSED [ 59%]
+tests/core/test_object_proxy_type_checks.py::TestIssubclassProxyOnRight::test_proxy_in_tuple PASSED [ 59%]
+tests/core/test_object_proxy_type_checks.py::TestIssubclassProxyOnRight::test_proxy_in_tuple_mixed PASSED [ 59%]
+tests/core/test_object_proxy_type_checks.py::TestIssubclassProxyOnRight::test_same_class PASSED [ 59%]
+tests/core/test_object_proxy_type_checks.py::TestIssubclassProxyOnRight::test_subclass PASSED [ 60%]
+tests/core/test_object_proxy_type_checks.py::TestIssubclassProxyOnRight::test_subclass_is_also_proxy PASSED [ 60%]
+tests/core/test_object_proxy_type_checks.py::TestIssubclassProxyOnRight::test_unrelated_class PASSED [ 60%]
+tests/core/test_object_proxy_type_checks.py::TestIssubclassProxyOnLeft::test_ancestor PASSED [ 60%]
+tests/core/test_object_proxy_type_checks.py::TestIssubclassProxyOnLeft::test_not_subclass PASSED [ 60%]
+tests/core/test_object_proxy_type_checks.py::TestIssubclassProxyOnLeft::test_object PASSED [ 60%]
+tests/core/test_object_proxy_type_checks.py::TestIssubclassProxyOnLeft::test_same_class PASSED [ 60%]
+tests/core/test_object_proxy_type_checks.py::TestIssubclassProxyOnLeftWithABC::test_abc_raises_type_error PASSED [ 60%]
+tests/core/test_object_proxy_type_checks.py::TestIsinstanceProxyOnRight::test_direct_instance PASSED [ 60%]
+tests/core/test_object_proxy_type_checks.py::TestIsinstanceProxyOnRight::test_grandchild_instance PASSED [ 60%]
+tests/core/test_object_proxy_type_checks.py::TestIsinstanceProxyOnRight::test_not_instance PASSED [ 60%]
+tests/core/test_object_proxy_type_checks.py::TestIsinstanceProxyOnRight::test_proxied_instance_against_proxy_type PASSED [ 60%]
+tests/core/test_object_proxy_type_checks.py::TestIsinstanceProxyOnRight::test_subclass_instance PASSED [ 60%]
+tests/core/test_object_proxy_type_checks.py::TestIssubclassBothProxied::test_child_of_base PASSED [ 60%]
+tests/core/test_object_proxy_type_checks.py::TestIssubclassBothProxied::test_not_subclass PASSED [ 61%]
+tests/core/test_object_proxy_type_checks.py::TestIssubclassBothProxied::test_same_class PASSED [ 61%]
+tests/core/test_object_proxy_type_checks.py::TestPathLikeProtocol::test_fspath_fails_for_wrapped_path PASSED [ 61%]
+tests/core/test_object_proxy_type_checks.py::TestPathLikeProtocol::test_fspath_via_instance_access PASSED [ 61%]
+tests/core/test_object_proxy_type_checks.py::TestPathLikeProtocol::test_isinstance_pathlike_false_for_wrapped_non_path PASSED [ 61%]
+tests/core/test_object_proxy_type_checks.py::TestPathLikeProtocol::test_isinstance_pathlike_true_for_wrapped_path PASSED [ 61%]
+tests/core/test_object_proxy_type_checks.py::TestBufferProtocol::test_buffer_proxy_subclass PASSED [ 61%]
+tests/core/test_object_proxy_type_checks.py::TestBufferProtocol::test_buffer_proxy_subclass_immutable PASSED [ 61%]
+tests/core/test_object_proxy_type_checks.py::TestBufferProtocol::test_isinstance_buffer_false_for_wrapped_non_buffer PASSED [ 61%]
+tests/core/test_object_proxy_type_checks.py::TestBufferProtocol::test_isinstance_buffer_true_for_wrapped_bytes_like PASSED [ 61%]
+tests/core/test_object_proxy_type_checks.py::TestBufferProtocol::test_memoryview_fails_for_wrapped_bytes_like PASSED [ 61%]
+tests/core/test_outer_classmethod.py::TestNamingOuterClassMethod::test_class_argspec PASSED [ 61%]
+tests/core/test_outer_classmethod.py::TestNamingOuterClassMethod::test_class_doc_string PASSED [ 61%]
+tests/core/test_outer_classmethod.py::TestNamingOuterClassMethod::test_class_isinstance PASSED [ 61%]
+tests/core/test_outer_classmethod.py::TestNamingOuterClassMethod::test_class_module_name PASSED [ 61%]
+tests/core/test_outer_classmethod.py::TestNamingOuterClassMethod::test_class_object_name PASSED [ 62%]
+tests/core/test_outer_classmethod.py::TestNamingOuterClassMethod::test_class_object_qualname PASSED [ 62%]
+tests/core/test_outer_classmethod.py::TestNamingOuterClassMethod::test_instance_argspec PASSED [ 62%]
+tests/core/test_outer_classmethod.py::TestNamingOuterClassMethod::test_instance_doc_string PASSED [ 62%]
+tests/core/test_outer_classmethod.py::TestNamingOuterClassMethod::test_instance_isinstance PASSED [ 62%]
+tests/core/test_outer_classmethod.py::TestNamingOuterClassMethod::test_instance_module_name PASSED [ 62%]
+tests/core/test_outer_classmethod.py::TestNamingOuterClassMethod::test_instance_object_name PASSED [ 62%]
+tests/core/test_outer_classmethod.py::TestNamingOuterClassMethod::test_instance_object_qualname PASSED [ 62%]
+tests/core/test_outer_classmethod.py::TestCallingOuterClassMethod::test_class_call_function PASSED [ 62%]
+tests/core/test_outer_classmethod.py::TestCallingOuterClassMethod::test_instance_call_function PASSED [ 62%]
+tests/core/test_outer_staticmethod.py::TestNamingOuterStaticMethod::test_class_argspec PASSED [ 62%]
+tests/core/test_outer_staticmethod.py::TestNamingOuterStaticMethod::test_class_doc_string PASSED [ 62%]
+tests/core/test_outer_staticmethod.py::TestNamingOuterStaticMethod::test_class_isinstance PASSED [ 62%]
+tests/core/test_outer_staticmethod.py::TestNamingOuterStaticMethod::test_class_module_name PASSED [ 62%]
+tests/core/test_outer_staticmethod.py::TestNamingOuterStaticMethod::test_class_object_name PASSED [ 63%]
+tests/core/test_outer_staticmethod.py::TestNamingOuterStaticMethod::test_class_object_qualname PASSED [ 63%]
+tests/core/test_outer_staticmethod.py::TestNamingOuterStaticMethod::test_instance_argspec PASSED [ 63%]
+tests/core/test_outer_staticmethod.py::TestNamingOuterStaticMethod::test_instance_doc_string PASSED [ 63%]
+tests/core/test_outer_staticmethod.py::TestNamingOuterStaticMethod::test_instance_isinstance PASSED [ 63%]
+tests/core/test_outer_staticmethod.py::TestNamingOuterStaticMethod::test_instance_module_name PASSED [ 63%]
+tests/core/test_outer_staticmethod.py::TestNamingOuterStaticMethod::test_instance_object_name PASSED [ 63%]
+tests/core/test_outer_staticmethod.py::TestNamingOuterStaticMethod::test_instance_object_qualname PASSED [ 63%]
+tests/core/test_outer_staticmethod.py::TestCallingOuterStaticMethod::test_class_call_function PASSED [ 63%]
+tests/core/test_outer_staticmethod.py::TestCallingOuterStaticMethod::test_instance_call_function PASSED [ 63%]
+tests/core/test_pickle.py::TestObjectPickle::test_pickle PASSED          [ 63%]
+tests/core/test_pickle.py::TestObjectPickle::test_pickle_restoring_proxy PASSED [ 63%]
+tests/core/test_pickle.py::TestObjectPickle::test_pickle_unwrapping_proxy PASSED [ 63%]
+tests/core/test_pickle.py::TestProxyRoundTrip::test_roundtrip_across_pickle_protocols PASSED [ 63%]
+tests/core/test_pickle.py::TestProxyRoundTrip::test_roundtrip_preserves_proxy_state PASSED [ 64%]
+tests/core/test_pickle.py::TestProxyRoundTrip::test_roundtrip_preserves_proxy_type PASSED [ 64%]
+tests/core/test_pickle.py::TestProxyRoundTrip::test_roundtrip_preserves_wrapped_object PASSED [ 64%]
+tests/core/test_pickle.py::TestProxyRoundTrip::test_unpickleable_wrapped_object_raises PASSED [ 64%]
+tests/core/test_post_import_hooks.py::TestPostImportHooks::test_after_import PASSED [ 64%]
+tests/core/test_post_import_hooks.py::TestPostImportHooks::test_before_and_after_import PASSED [ 64%]
+tests/core/test_post_import_hooks.py::TestPostImportHooks::test_before_import PASSED [ 64%]
+tests/core/test_post_import_hooks.py::TestPostImportHooks::test_import_deadlock_1 PASSED [ 64%]
+tests/core/test_post_import_hooks.py::TestPostImportHooks::test_import_deadlock_2 PASSED [ 64%]
+tests/core/test_post_import_hooks.py::TestPostImportHooks::test_import_deadlock_3 PASSED [ 64%]
+tests/core/test_post_import_hooks.py::TestPostImportHooks::test_loader PASSED [ 64%]
+tests/core/test_post_import_hooks.py::TestPostImportHooks::test_remove_from_sys_modules PASSED [ 64%]
+tests/core/test_post_import_hooks.py::TestPostImportHooksStringForm::test_string_hook_callback_in_synthetic_module PASSED [ 64%]
+tests/core/test_proxy_doc_descriptor.py::TestDocDescriptor::test_class_docstring_not_replaced_by_descriptor PASSED [ 64%]
+tests/core/test_proxy_doc_descriptor.py::TestDocDescriptor::test_descriptor_found_by_generic_attribute_lookup PASSED [ 65%]
+tests/core/test_proxy_doc_descriptor.py::TestDocDescriptor::test_descriptor_setter_and_deleter_used PASSED [ 65%]
+tests/core/test_proxy_doc_descriptor.py::TestDocDescriptor::test_descriptor_used_for_instances PASSED [ 65%]
+tests/core/test_proxy_doc_descriptor.py::TestDocDescriptor::test_module_still_delegates PASSED [ 65%]
+tests/core/test_proxy_doc_descriptor.py::TestDocDescriptor::test_read_only_descriptor_rejects_assignment PASSED [ 65%]
+tests/core/test_proxy_doc_descriptor.py::TestInheritedDocDescriptor::test_inherited_by_class_with_docstring PASSED [ 65%]
+tests/core/test_proxy_doc_descriptor.py::TestInheritedDocDescriptor::test_inherited_by_class_without_docstring PASSED [ 65%]
+tests/core/test_proxy_doc_descriptor.py::TestInheritedDocDescriptor::test_inherited_descriptor_rejects_assignment PASSED [ 65%]
+tests/core/test_proxy_doc_descriptor.py::TestInheritedDocDescriptor::test_inherited_setter_used PASSED [ 65%]
+tests/core/test_proxy_doc_descriptor.py::TestDefaultDelegation::test_derived_class_of_delegating_class_delegates PASSED [ 65%]
+tests/core/test_proxy_doc_descriptor.py::TestDefaultDelegation::test_derived_class_with_docstring_delegates PASSED [ 65%]
+tests/core/test_proxy_doc_descriptor.py::TestDefaultDelegation::test_function_wrapper_subclass PASSED [ 65%]
+tests/core/test_proxy_doc_descriptor.py::TestDefaultDelegation::test_plain_proxy_delegates PASSED [ 65%]
+tests/core/test_proxy_new_arguments.py::TestBaseObjectProxyNewArguments::test_init_extra_keyword_argument PASSED [ 65%]
+tests/core/test_proxy_new_arguments.py::TestBaseObjectProxyNewArguments::test_init_extra_positional_argument PASSED [ 66%]
+tests/core/test_proxy_new_arguments.py::TestBaseObjectProxyNewArguments::test_new_passes_arguments_through PASSED [ 66%]
+tests/core/test_proxy_new_arguments.py::TestBaseObjectProxyNewArguments::test_new_passes_keyword_arguments_through PASSED [ 66%]
+tests/core/test_proxy_new_arguments.py::TestBaseObjectProxyNewArguments::test_new_without_arguments PASSED [ 66%]
+tests/core/test_proxy_new_arguments.py::TestObjectProxyNewArguments::test_init_extra_keyword_argument PASSED [ 66%]
+tests/core/test_proxy_new_arguments.py::TestObjectProxyNewArguments::test_init_extra_positional_argument PASSED [ 66%]
+tests/core/test_proxy_new_arguments.py::TestObjectProxyNewArguments::test_new_passes_arguments_through PASSED [ 66%]
+tests/core/test_proxy_new_arguments.py::TestObjectProxyNewArguments::test_new_passes_keyword_arguments_through PASSED [ 66%]
+tests/core/test_proxy_new_arguments.py::TestObjectProxyNewArguments::test_new_without_arguments PASSED [ 66%]
+tests/core/test_proxy_new_arguments.py::TestCallableObjectProxyNewArguments::test_init_extra_keyword_argument PASSED [ 66%]
+tests/core/test_proxy_new_arguments.py::TestCallableObjectProxyNewArguments::test_init_extra_positional_argument PASSED [ 66%]
+tests/core/test_proxy_new_arguments.py::TestCallableObjectProxyNewArguments::test_new_passes_arguments_through PASSED [ 66%]
+tests/core/test_proxy_new_arguments.py::TestCallableObjectProxyNewArguments::test_new_passes_keyword_arguments_through PASSED [ 66%]
+tests/core/test_proxy_new_arguments.py::TestCallableObjectProxyNewArguments::test_new_without_arguments PASSED [ 66%]
+tests/core/test_proxy_new_arguments.py::TestAutoObjectProxyNewArguments::test_dunder_methods_still_injected PASSED [ 66%]
+tests/core/test_proxy_new_arguments.py::TestAutoObjectProxyNewArguments::test_init_extra_keyword_argument PASSED [ 67%]
+tests/core/test_proxy_new_arguments.py::TestAutoObjectProxyNewArguments::test_init_extra_positional_argument PASSED [ 67%]
+tests/core/test_proxy_new_arguments.py::TestAutoObjectProxyNewArguments::test_new_passes_arguments_through PASSED [ 67%]
+tests/core/test_proxy_new_arguments.py::TestAutoObjectProxyNewArguments::test_new_passes_keyword_arguments_through PASSED [ 67%]
+tests/core/test_proxy_new_arguments.py::TestAutoObjectProxyNewArguments::test_new_without_arguments PASSED [ 67%]
+tests/core/test_proxy_new_arguments.py::TestLazyObjectProxyNewArguments::test_init_extra_keyword_argument PASSED [ 67%]
+tests/core/test_proxy_new_arguments.py::TestLazyObjectProxyNewArguments::test_init_extra_positional_argument PASSED [ 67%]
+tests/core/test_proxy_new_arguments.py::TestLazyObjectProxyNewArguments::test_interface_with_extra_arguments PASSED [ 67%]
+tests/core/test_proxy_new_arguments.py::TestLazyObjectProxyNewArguments::test_new_passes_arguments_through PASSED [ 67%]
+tests/core/test_proxy_new_arguments.py::TestLazyObjectProxyNewArguments::test_new_passes_keyword_arguments_through PASSED [ 67%]
+tests/core/test_proxy_new_arguments.py::TestLazyObjectProxyNewArguments::test_new_without_arguments PASSED [ 67%]
+tests/core/test_proxy_operands.py::TestStrictOperandBinary::test_add PASSED [ 67%]
+tests/core/test_proxy_operands.py::TestStrictOperandBinary::test_and PASSED [ 67%]
+tests/core/test_proxy_operands.py::TestStrictOperandBinary::test_divmod PASSED [ 67%]
+tests/core/test_proxy_operands.py::TestStrictOperandBinary::test_floordiv PASSED [ 68%]
+tests/core/test_proxy_operands.py::TestStrictOperandBinary::test_lshift PASSED [ 68%]
+tests/core/test_proxy_operands.py::TestStrictOperandBinary::test_matmul PASSED [ 68%]
+tests/core/test_proxy_operands.py::TestStrictOperandBinary::test_mod PASSED [ 68%]
+tests/core/test_proxy_operands.py::TestStrictOperandBinary::test_mul PASSED [ 68%]
+tests/core/test_proxy_operands.py::TestStrictOperandBinary::test_or PASSED [ 68%]
+tests/core/test_proxy_operands.py::TestStrictOperandBinary::test_pow PASSED [ 68%]
+tests/core/test_proxy_operands.py::TestStrictOperandBinary::test_rshift PASSED [ 68%]
+tests/core/test_proxy_operands.py::TestStrictOperandBinary::test_sub PASSED [ 68%]
+tests/core/test_proxy_operands.py::TestStrictOperandBinary::test_truediv PASSED [ 68%]
+tests/core/test_proxy_operands.py::TestStrictOperandBinary::test_xor PASSED [ 68%]
+tests/core/test_proxy_operands.py::TestStrictOperandInplace::test_iadd PASSED [ 68%]
+tests/core/test_proxy_operands.py::TestStrictOperandInplace::test_iand PASSED [ 68%]
+tests/core/test_proxy_operands.py::TestStrictOperandInplace::test_ifloordiv PASSED [ 68%]
+tests/core/test_proxy_operands.py::TestStrictOperandInplace::test_ilshift PASSED [ 69%]
+tests/core/test_proxy_operands.py::TestStrictOperandInplace::test_imatmul PASSED [ 69%]
+tests/core/test_proxy_operands.py::TestStrictOperandInplace::test_imod PASSED [ 69%]
+tests/core/test_proxy_operands.py::TestStrictOperandInplace::test_imul PASSED [ 69%]
+tests/core/test_proxy_operands.py::TestStrictOperandInplace::test_ior PASSED [ 69%]
+tests/core/test_proxy_operands.py::TestStrictOperandInplace::test_ipow PASSED [ 69%]
+tests/core/test_proxy_operands.py::TestStrictOperandInplace::test_irshift PASSED [ 69%]
+tests/core/test_proxy_operands.py::TestStrictOperandInplace::test_isub PASSED [ 69%]
+tests/core/test_proxy_operands.py::TestStrictOperandInplace::test_itruediv PASSED [ 69%]
+tests/core/test_proxy_operands.py::TestStrictOperandInplace::test_ixor PASSED [ 69%]
+tests/core/test_proxy_operands.py::TestSubclassReflectedPriority::test_add PASSED [ 69%]
+tests/core/test_proxy_operands.py::TestSubclassReflectedPriority::test_and PASSED [ 69%]
+tests/core/test_proxy_operands.py::TestSubclassReflectedPriority::test_divmod PASSED [ 69%]
+tests/core/test_proxy_operands.py::TestSubclassReflectedPriority::test_floordiv PASSED [ 69%]
+tests/core/test_proxy_operands.py::TestSubclassReflectedPriority::test_lshift PASSED [ 70%]
+tests/core/test_proxy_operands.py::TestSubclassReflectedPriority::test_matmul PASSED [ 70%]
+tests/core/test_proxy_operands.py::TestSubclassReflectedPriority::test_mod PASSED [ 70%]
+tests/core/test_proxy_operands.py::TestSubclassReflectedPriority::test_mul PASSED [ 70%]
+tests/core/test_proxy_operands.py::TestSubclassReflectedPriority::test_or PASSED [ 70%]
+tests/core/test_proxy_operands.py::TestSubclassReflectedPriority::test_pow PASSED [ 70%]
+tests/core/test_proxy_operands.py::TestSubclassReflectedPriority::test_rshift PASSED [ 70%]
+tests/core/test_proxy_operands.py::TestSubclassReflectedPriority::test_sub PASSED [ 70%]
+tests/core/test_proxy_operands.py::TestSubclassReflectedPriority::test_truediv PASSED [ 70%]
+tests/core/test_proxy_operands.py::TestSubclassReflectedPriority::test_xor PASSED [ 70%]
+tests/core/test_pyerr_clear_propagation.py::TestRawInitAttributeLookups::test_raw_init_doc_propagates PASSED [ 70%]
+tests/core/test_pyerr_clear_propagation.py::TestRawInitAttributeLookups::test_raw_init_module_propagates PASSED [ 70%]
+tests/core/test_pyerr_clear_propagation.py::TestRawInitAttributeLookups::test_raw_init_wrapped_factory_propagates PASSED [ 70%]
+tests/core/test_pyerr_clear_propagation.py::TestSetWrappedFixups::test_set_wrapped_fixups_propagates PASSED [ 70%]
+tests/core/test_pyerr_clear_propagation.py::TestMroEntries::test_mro_entries_propagates PASSED [ 71%]
+tests/core/test_pyerr_clear_propagation.py::TestFunctionWrapperSelfLookups::test_bound_function_wrapper_call_self_propagates PASSED [ 71%]
+tests/core/test_pyerr_clear_propagation.py::TestFunctionWrapperSelfLookups::test_function_wrapper_call_self_propagates PASSED [ 71%]
+tests/core/test_pyerr_clear_propagation.py::TestFunctionWrapperSelfLookups::test_function_wrapper_init_self_propagates PASSED [ 71%]
+tests/core/test_pyerr_clear_propagation.py::TestDescrGetBoundType::test_descr_get_bound_type_propagates PASSED [ 71%]
+tests/core/test_pyerr_clear_propagation.py::TestSetNameLookup::test_set_name_propagates PASSED [ 71%]
+tests/core/test_pyerr_clear_propagation.py::TestSubclassCheckWrappedLookup::test_subclasscheck_wrapped_propagates PASSED [ 71%]
+tests/core/test_pyerr_clear_propagation.py::TestAttributeLookupFallback::test_bound_function_wrapper_getattr_attribute_error_falls_through PASSED [ 71%]
+tests/core/test_pyerr_clear_propagation.py::TestAttributeLookupFallback::test_bound_function_wrapper_getattr_other_exception_propagates PASSED [ 71%]
+tests/core/test_pyerr_clear_propagation.py::TestAttributeLookupFallback::test_object_proxy_getattro_attribute_error_falls_through PASSED [ 71%]
+tests/core/test_pyerr_clear_propagation.py::TestAttributeLookupFallback::test_object_proxy_getattro_other_exception_propagates PASSED [ 71%]
+tests/core/test_resolve_path.py::TestResolvePath::test_class_attribute PASSED [ 71%]
+tests/core/test_resolve_path.py::TestResolvePath::test_class_method PASSED [ 71%]
+tests/core/test_resolve_path.py::TestResolvePath::test_dotted_path PASSED [ 71%]
+tests/core/test_resolve_path.py::TestResolvePath::test_dynamic_attribute PASSED [ 72%]
+tests/core/test_resolve_path.py::TestResolvePath::test_inherited_attribute PASSED [ 72%]
+tests/core/test_resolve_path.py::TestResolvePath::test_instance_attribute PASSED [ 72%]
+tests/core/test_resolve_path.py::TestResolvePath::test_module_as_object PASSED [ 72%]
+tests/core/test_resolve_path.py::TestResolvePath::test_module_as_string PASSED [ 72%]
+tests/core/test_resolve_path.py::TestResolvePath::test_nonexistent_attribute PASSED [ 72%]
+tests/core/test_resolve_path.py::TestResolvePath::test_nonexistent_dotted_path PASSED [ 72%]
+tests/core/test_resolve_path.py::TestResolvePath::test_simple_attribute PASSED [ 72%]
+tests/core/test_resolve_path.py::TestResolvePathErrors::test_exceptions_exported PASSED [ 72%]
+tests/core/test_resolve_path.py::TestResolvePathErrors::test_nonexistent_attribute_compatibility PASSED [ 72%]
+tests/core/test_resolve_path.py::TestResolvePathErrors::test_nonexistent_attribute_error PASSED [ 72%]
+tests/core/test_resolve_path.py::TestResolvePathErrors::test_nonexistent_dotted_path_error PASSED [ 72%]
+tests/core/test_resolve_path.py::TestResolvePathErrors::test_nonexistent_final_segment_error PASSED [ 72%]
+tests/core/test_resolve_path.py::TestResolvePathErrors::test_nonexistent_module_compatibility PASSED [ 72%]
+tests/core/test_resolve_path.py::TestResolvePathErrors::test_nonexistent_module_error PASSED [ 72%]
+tests/core/test_resolve_path.py::TestResolvePathErrors::test_wrap_object_error PASSED [ 73%]
+tests/core/test_resolve_path.py::TestResolveOwner::test_absent_attribute_propagates PASSED [ 73%]
+tests/core/test_resolve_path.py::TestResolveOwner::test_directly_defined PASSED [ 73%]
+tests/core/test_resolve_path.py::TestResolveOwner::test_dotted_path_inherited_final_segment PASSED [ 73%]
+tests/core/test_resolve_path.py::TestResolveOwner::test_dynamic_attribute_raises PASSED [ 73%]
+tests/core/test_resolve_path.py::TestResolveOwner::test_inherited_attribute PASSED [ 73%]
+tests/core/test_resolve_path.py::TestResolveOwner::test_instance_attribute PASSED [ 73%]
+tests/core/test_resolve_path.py::TestResolveOwner::test_instance_attribute_on_class PASSED [ 73%]
+tests/core/test_resolve_path.py::TestResolvePathSyntheticModule::test_synthetic_module_with_missing_parent PASSED [ 73%]
+tests/core/test_runtime_type_hints.py::TestDirectSubscripting::test_auto_object_proxy PASSED [ 73%]
+tests/core/test_runtime_type_hints.py::TestDirectSubscripting::test_base_object_proxy PASSED [ 73%]
+tests/core/test_runtime_type_hints.py::TestDirectSubscripting::test_bound_function_wrapper PASSED [ 73%]
+tests/core/test_runtime_type_hints.py::TestDirectSubscripting::test_callable_object_proxy PASSED [ 73%]
+tests/core/test_runtime_type_hints.py::TestDirectSubscripting::test_function_wrapper PASSED [ 73%]
+tests/core/test_runtime_type_hints.py::TestDirectSubscripting::test_lazy_object_proxy PASSED [ 74%]
+tests/core/test_runtime_type_hints.py::TestDirectSubscripting::test_object_proxy PASSED [ 74%]
+tests/core/test_runtime_type_hints.py::TestAnnotatedAssignment::test_auto_object_proxy PASSED [ 74%]
+tests/core/test_runtime_type_hints.py::TestAnnotatedAssignment::test_base_object_proxy PASSED [ 74%]
+tests/core/test_runtime_type_hints.py::TestAnnotatedAssignment::test_bound_function_wrapper PASSED [ 74%]
+tests/core/test_runtime_type_hints.py::TestAnnotatedAssignment::test_callable_object_proxy PASSED [ 74%]
+tests/core/test_runtime_type_hints.py::TestAnnotatedAssignment::test_function_wrapper PASSED [ 74%]
+tests/core/test_runtime_type_hints.py::TestAnnotatedAssignment::test_lazy_object_proxy PASSED [ 74%]
+tests/core/test_runtime_type_hints.py::TestAnnotatedAssignment::test_object_proxy PASSED [ 74%]
+tests/core/test_runtime_type_hints.py::TestSubclassWithSubscriptedBase::test_auto_object_proxy PASSED [ 74%]
+tests/core/test_runtime_type_hints.py::TestSubclassWithSubscriptedBase::test_base_object_proxy PASSED [ 74%]
+tests/core/test_runtime_type_hints.py::TestSubclassWithSubscriptedBase::test_callable_object_proxy PASSED [ 74%]
+tests/core/test_runtime_type_hints.py::TestSubclassWithSubscriptedBase::test_function_wrapper PASSED [ 74%]
+tests/core/test_runtime_type_hints.py::TestSubclassWithSubscriptedBase::test_lazy_object_proxy PASSED [ 74%]
+tests/core/test_runtime_type_hints.py::TestSubclassWithSubscriptedBase::test_object_proxy PASSED [ 75%]
+tests/core/test_runtime_type_hints.py::TestConstructionAfterSubscripting::test_base_object_proxy_instance PASSED [ 75%]
+tests/core/test_runtime_type_hints.py::TestConstructionAfterSubscripting::test_function_wrapper_instance PASSED [ 75%]
+tests/core/test_runtime_type_hints.py::TestConstructionAfterSubscripting::test_object_proxy_instance PASSED [ 75%]
+tests/core/test_scoped_function_wrapper.py::TestScopedFunctionWrapper::test_class_method_target PASSED [ 75%]
+tests/core/test_scoped_function_wrapper.py::TestScopedFunctionWrapper::test_deferred_target_rejected PASSED [ 75%]
+tests/core/test_scoped_function_wrapper.py::TestScopedFunctionWrapper::test_nested_scopes PASSED [ 75%]
+tests/core/test_scoped_function_wrapper.py::TestScopedFunctionWrapper::test_non_wrapt_wrapper_left_on_top_raises PASSED [ 75%]
+tests/core/test_scoped_function_wrapper.py::TestScopedFunctionWrapper::test_patch_scoped_to_block PASSED [ 75%]
+tests/core/test_scoped_function_wrapper.py::TestScopedFunctionWrapper::test_removed_during_block_raises PASSED [ 75%]
+tests/core/test_scoped_function_wrapper.py::TestScopedFunctionWrapper::test_removed_on_exception PASSED [ 75%]
+tests/core/test_scoped_function_wrapper.py::TestScopedFunctionWrapper::test_wrapt_wrapper_left_on_top_spliced PASSED [ 75%]
+tests/core/test_scoped_function_wrapper.py::TestScopedFunctionWrapper::test_yields_nothing PASSED [ 75%]
+tests/core/test_synchronized_async.py::TestAsyncDecorator::test_async_classmethod PASSED [ 75%]
+tests/core/test_synchronized_async.py::TestAsyncDecorator::test_async_function PASSED [ 76%]
+tests/core/test_synchronized_async.py::TestAsyncDecorator::test_async_method PASSED [ 76%]
+tests/core/test_synchronized_async.py::TestAsyncDecorator::test_async_staticmethod PASSED [ 76%]
+tests/core/test_synchronized_async.py::TestAsyncDecorator::test_async_wrapper_is_coroutine_function PASSED [ 76%]
+tests/core/test_synchronized_async.py::TestAsyncDecorator::test_mutual_exclusion PASSED [ 76%]
+tests/core/test_synchronized_async.py::TestAsyncDecorator::test_per_instance_lock_created_lazily PASSED [ 76%]
+tests/core/test_synchronized_async.py::TestAsyncContextManager::test_async_context_mutual_exclusion PASSED [ 76%]
+tests/core/test_synchronized_async.py::TestAsyncContextManager::test_async_with_creates_independent_lock PASSED [ 76%]
+tests/core/test_synchronized_async.py::TestAsyncContextManager::test_async_with_on_decorator PASSED [ 76%]
+tests/core/test_synchronized_async.py::TestAsyncContextManager::test_sync_and_async_context_managers_coexist PASSED [ 76%]
+tests/core/test_synchronized_async.py::TestExplicitAsyncLock::test_async_with_synchronized_arbitrary_shared_object PASSED [ 76%]
+tests/core/test_synchronized_async.py::TestExplicitAsyncLock::test_async_with_synchronized_cls_in_classmethod PASSED [ 76%]
+tests/core/test_synchronized_async.py::TestExplicitAsyncLock::test_async_with_synchronized_self_in_instance_method PASSED [ 76%]
+tests/core/test_synchronized_async.py::TestExplicitAsyncLock::test_asyncio_lock_mutual_exclusion PASSED [ 76%]
+tests/core/test_synchronized_async.py::TestExplicitAsyncLock::test_context_manager_with_asyncio_lock PASSED [ 77%]
+tests/core/test_synchronized_async.py::TestExplicitAsyncLock::test_decorator_with_asyncio_lock PASSED [ 77%]
+tests/core/test_synchronized_async.py::TestExplicitAsyncLock::test_sync_lock_path_unchanged PASSED [ 77%]
+tests/core/test_synchronized_lock.py::TestSynchronized::test_synchronized_false_instance PASSED [ 77%]
+tests/core/test_synchronized_lock.py::TestSynchronized::test_synchronized_function PASSED [ 77%]
+tests/core/test_synchronized_lock.py::TestSynchronized::test_synchronized_inner_classmethod PASSED [ 77%]
+tests/core/test_synchronized_lock.py::TestSynchronized::test_synchronized_inner_staticmethod PASSED [ 77%]
+tests/core/test_synchronized_lock.py::TestSynchronized::test_synchronized_instancemethod PASSED [ 77%]
+tests/core/test_synchronized_lock.py::TestSynchronized::test_synchronized_outer_classmethod PASSED [ 77%]
+tests/core/test_synchronized_lock.py::TestSynchronized::test_synchronized_outer_staticmethod PASSED [ 77%]
+tests/core/test_synchronized_lock.py::TestSynchronized::test_synchronized_type_new_style PASSED [ 77%]
+tests/core/test_synchronized_lock.py::TestSynchronized::test_synchronized_type_old_style PASSED [ 77%]
+tests/core/test_synchronized_lock.py::TestSynchronized::test_with_synchronized_arbitrary_shared_object PASSED [ 77%]
+tests/core/test_synchronized_lock.py::TestSynchronized::test_with_synchronized_cls_in_classmethod PASSED [ 77%]
+tests/core/test_synchronized_lock.py::TestSynchronized::test_with_synchronized_self_in_instance_method PASSED [ 77%]
+tests/core/test_synchronized_markers.py::TestMarkAsSync::test_async_def_reports_not_coroutine PASSED [ 78%]
+tests/core/test_synchronized_markers.py::TestMarkAsSync::test_on_method_class_and_instance_access PASSED [ 78%]
+tests/core/test_synchronized_markers.py::TestMarkAsSync::test_signature_preserved PASSED [ 78%]
+tests/core/test_synchronized_markers.py::TestMarkAsSync::test_survives_passthrough_decorator PASSED [ 78%]
+tests/core/test_synchronized_markers.py::TestMarkAsSync::test_sync_def_reports_not_coroutine PASSED [ 78%]
+tests/core/test_synchronized_markers.py::TestMarkAsAsync::test_async_def_reports_coroutine PASSED [ 78%]
+tests/core/test_synchronized_markers.py::TestMarkAsAsync::test_on_method_class_and_instance_access PASSED [ 78%]
+tests/core/test_synchronized_markers.py::TestMarkAsAsync::test_signature_preserved PASSED [ 78%]
+tests/core/test_synchronized_markers.py::TestMarkAsAsync::test_survives_passthrough_decorator PASSED [ 78%]
+tests/core/test_synchronized_markers.py::TestMarkAsAsync::test_sync_def_reports_coroutine PASSED [ 78%]
+tests/core/test_synchronized_markers.py::TestMarkAsSyncCallBehavior::test_async_def_returns_coroutine_single_await PASSED [ 78%]
+tests/core/test_synchronized_markers.py::TestMarkAsSyncCallBehavior::test_generator_returns_generator PASSED [ 78%]
+tests/core/test_synchronized_markers.py::TestMarkAsSyncCallBehavior::test_method_call_returns_value PASSED [ 78%]
+tests/core/test_synchronized_markers.py::TestMarkAsSyncCallBehavior::test_plain_def_returns_value PASSED [ 78%]
+tests/core/test_synchronized_markers.py::TestMarkAsAsyncCallBehavior::test_async_def_single_await PASSED [ 79%]
+tests/core/test_synchronized_markers.py::TestMarkAsAsyncCallBehavior::test_coroutine_returning_def_no_leaked_coroutine PASSED [ 79%]
+tests/core/test_synchronized_markers.py::TestMarkAsAsyncCallBehavior::test_coroutine_returning_def_single_await PASSED [ 79%]
+tests/core/test_synchronized_markers.py::TestMarkAsAsyncCallBehavior::test_generator_returns_generator PASSED [ 79%]
+tests/core/test_synchronized_markers.py::TestMarkAsAsyncCallBehavior::test_method_call_single_await PASSED [ 79%]
+tests/core/test_synchronized_markers.py::TestMarkAsAsyncCallBehavior::test_plain_def_returns_value PASSED [ 79%]
+tests/core/test_synchronized_markers.py::TestAsyncToSync::test_runs_async_synchronously PASSED [ 79%]
+tests/core/test_synchronized_markers.py::TestAsyncToSync::test_signature_preserved PASSED [ 79%]
+tests/core/test_synchronized_markers.py::TestAsyncToSync::test_stacked_under_passthrough PASSED [ 79%]
+tests/core/test_synchronized_markers.py::TestSyncToAsync::test_runs_sync_in_executor PASSED [ 79%]
+tests/core/test_synchronized_markers.py::TestSyncToAsync::test_signature_preserved PASSED [ 79%]
+tests/core/test_synchronized_markers.py::TestSyncToAsync::test_stacked_under_passthrough PASSED [ 79%]
+tests/core/test_synchronized_markers.py::TestAsyncToSyncValidation::test_async_def_no_warning PASSED [ 79%]
+tests/core/test_synchronized_markers.py::TestAsyncToSyncValidation::test_mark_as_async_fixup_suppresses_warning PASSED [ 79%]
+tests/core/test_synchronized_markers.py::TestAsyncToSyncValidation::test_plain_def_warns_but_works_if_coroutine_returning PASSED [ 80%]
+tests/core/test_synchronized_markers.py::TestAsyncToSyncValidation::test_rejects_async_generator_function PASSED [ 80%]
+tests/core/test_synchronized_markers.py::TestAsyncToSyncValidation::test_rejects_sync_generator_function PASSED [ 80%]
+tests/core/test_synchronized_markers.py::TestSyncToAsyncValidation::test_mark_as_sync_fixup_accepted PASSED [ 80%]
+tests/core/test_synchronized_markers.py::TestSyncToAsyncValidation::test_plain_def_accepted PASSED [ 80%]
+tests/core/test_synchronized_markers.py::TestSyncToAsyncValidation::test_rejects_async_generator_function PASSED [ 80%]
+tests/core/test_synchronized_markers.py::TestSyncToAsyncValidation::test_rejects_coroutine_function PASSED [ 80%]
+tests/core/test_synchronized_markers.py::TestSyncToAsyncValidation::test_rejects_sync_generator_function PASSED [ 80%]
+tests/core/test_synchronized_markers.py::TestAdapterConventionReporting::test_async_to_sync_reports_plain_sync PASSED [ 80%]
+tests/core/test_synchronized_markers.py::TestAdapterConventionReporting::test_sync_to_async_reports_plain_coroutine PASSED [ 80%]
+tests/core/test_synchronized_markers.py::TestSynchronizedWithMarkers::test_synchronized_over_async_to_sync_async_def PASSED [ 80%]
+tests/core/test_synchronized_markers.py::TestSynchronizedWithMarkers::test_synchronized_over_mark_as_async_single_await PASSED [ 80%]
+tests/core/test_synchronized_markers.py::TestSynchronizedWithMarkers::test_synchronized_over_mark_as_async_sync_def PASSED [ 80%]
+tests/core/test_synchronized_markers.py::TestSynchronizedWithMarkers::test_synchronized_over_sync_to_async_sync_def PASSED [ 80%]
+tests/core/test_synchronized_markers.py::TestSynchronizedWithMarkers::test_unmarked_async_def_still_auto_detects PASSED [ 81%]
+tests/core/test_synchronized_markers.py::TestSynchronizedWithMarkers::test_unmarked_sync_def_still_auto_detects PASSED [ 81%]
+tests/core/test_synchronized_markers.py::TestDetectionInternals::test_classmethod_at_each_layer PASSED [ 81%]
+tests/core/test_synchronized_markers.py::TestDetectionInternals::test_cycle_raises PASSED [ 81%]
+tests/core/test_synchronized_markers.py::TestDetectionInternals::test_first_true_wins PASSED [ 81%]
+tests/core/test_synchronized_markers.py::TestDetectionInternals::test_functools_wraps_sync_over_async_descends PASSED [ 81%]
+tests/core/test_synchronized_markers.py::TestDetectionInternals::test_not_coroutine_marker_short_circuits PASSED [ 81%]
+tests/core/test_synchronized_markers.py::TestMarkAsSyncGenerator::test_default_on_async_generator_flips_to_sync_generator PASSED [ 81%]
+tests/core/test_synchronized_markers.py::TestMarkAsSyncGenerator::test_default_on_plain_function_is_plain PASSED [ 81%]
+tests/core/test_synchronized_markers.py::TestMarkAsSyncGenerator::test_default_preserves_sync_generator PASSED [ 81%]
+tests/core/test_synchronized_markers.py::TestMarkAsSyncGenerator::test_generator_false_clears_existing_generator_bit PASSED [ 81%]
+tests/core/test_synchronized_markers.py::TestMarkAsSyncGenerator::test_generator_true_forces_generator PASSED [ 81%]
+tests/core/test_synchronized_markers.py::TestMarkAsSyncGenerator::test_generator_true_on_async_generator PASSED [ 81%]
+tests/core/test_synchronized_markers.py::TestMarkAsAsyncGenerator::test_default_on_async_generator_preserves_async_generator PASSED [ 81%]
+tests/core/test_synchronized_markers.py::TestMarkAsAsyncGenerator::test_default_on_sync_function_is_coroutine PASSED [ 82%]
+tests/core/test_synchronized_markers.py::TestMarkAsAsyncGenerator::test_default_on_sync_generator_flips_to_async_generator PASSED [ 82%]
+tests/core/test_synchronized_markers.py::TestMarkAsAsyncGenerator::test_generator_false_forces_coroutine PASSED [ 82%]
+tests/core/test_synchronized_markers.py::TestMarkAsAsyncGenerator::test_generator_false_on_sync_generator_forces_coroutine PASSED [ 82%]
+tests/core/test_synchronized_markers.py::TestMarkAsAsyncGenerator::test_generator_true_forces_async_generator PASSED [ 82%]
+tests/core/test_synchronized_markers.py::TestGeneratorModifierOnMethods::test_mark_as_async_generator_true_on_method PASSED [ 82%]
+tests/core/test_synchronized_markers.py::TestGeneratorModifierOnMethods::test_mark_as_sync_generator_true_on_method PASSED [ 82%]
+tests/core/test_synchronized_markers.py::TestIterableCoroutineStripped::test_mark_as_async_clears_iterable_coroutine PASSED [ 82%]
+tests/core/test_synchronized_markers.py::TestIterableCoroutineStripped::test_mark_as_sync_clears_iterable_coroutine PASSED [ 82%]
+tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_class_method_restored_exactly PASSED [ 82%]
+tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_dynamic_module_attribute_no_shadow PASSED [ 82%]
+tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_exception_restores_without_shadow PASSED [ 82%]
+tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_scope_and_no_shadow PASSED [ 82%]
+tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_target_scope_and_no_shadow PASSED [ 82%]
+tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_function_restored_exactly PASSED [ 83%]
+tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_nested_application PASSED [ 83%]
+tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_transient_function_wrapper PASSED [ 83%]
+tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_transient_function_wrapper_instance_method PASSED [ 83%]
+tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapperInterference::test_non_wrapt_wrapper_left_on_top_raises PASSED [ 83%]
+tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapperInterference::test_removed_during_call_raises PASSED [ 83%]
+tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapperInterference::test_removed_during_call_with_exception_in_flight PASSED [ 83%]
+tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapperInterference::test_wrapt_wrapper_left_on_top_spliced PASSED [ 83%]
+tests/core/test_type_module_attribute.py::TestBaseTypeModuleAttribute::test_base_object_proxy_type_module_is_string PASSED [ 83%]
+tests/core/test_type_module_attribute.py::TestBaseTypeModuleAttribute::test_bound_function_wrapper_type_module_is_string PASSED [ 83%]
+tests/core/test_type_module_attribute.py::TestBaseTypeModuleAttribute::test_callable_object_proxy_type_module_is_string PASSED [ 83%]
+tests/core/test_type_module_attribute.py::TestBaseTypeModuleAttribute::test_function_wrapper_type_module_is_string PASSED [ 83%]
+tests/core/test_type_module_attribute.py::TestBaseTypeModuleAttribute::test_partial_callable_object_proxy_type_module_is_string PASSED [ 83%]
+tests/core/test_type_module_attribute.py::TestBaseTypeDocAttribute::test_base_object_proxy_type_doc_is_string_or_none PASSED [ 83%]
+tests/core/test_type_module_attribute.py::TestBaseTypeDocAttribute::test_callable_object_proxy_type_doc_is_string_or_none PASSED [ 83%]
+tests/core/test_type_module_attribute.py::TestBaseTypeDocAttribute::test_function_wrapper_type_doc_is_string_or_none PASSED [ 84%]
+tests/core/test_type_module_attribute.py::TestPythonSubclassTypeModuleAttribute::test_object_proxy_type_module_is_string PASSED [ 84%]
+tests/core/test_type_module_attribute.py::TestPythonSubclassTypeModuleAttribute::test_user_subclass_no_doc_is_none PASSED [ 84%]
+tests/core/test_type_module_attribute.py::TestPythonSubclassTypeModuleAttribute::test_user_subclass_of_callable_proxy_type_module_is_string PASSED [ 84%]
+tests/core/test_type_module_attribute.py::TestPythonSubclassTypeModuleAttribute::test_user_subclass_of_function_wrapper_type_module_is_string PASSED [ 84%]
+tests/core/test_type_module_attribute.py::TestPythonSubclassTypeModuleAttribute::test_user_subclass_type_doc_is_string_or_none PASSED [ 84%]
+tests/core/test_type_module_attribute.py::TestPythonSubclassTypeModuleAttribute::test_user_subclass_type_module_is_string PASSED [ 84%]
+tests/core/test_type_module_attribute.py::TestInstanceModuleProxying::test_callable_object_proxy PASSED [ 84%]
+tests/core/test_type_module_attribute.py::TestInstanceModuleProxying::test_function_wrapper PASSED [ 84%]
+tests/core/test_type_module_attribute.py::TestInstanceModuleProxying::test_object_proxy_class_target PASSED [ 84%]
+tests/core/test_type_module_attribute.py::TestInstanceModuleProxying::test_object_proxy_function_target PASSED [ 84%]
+tests/core/test_type_module_attribute.py::TestInstanceModuleProxying::test_object_proxy_instance_target PASSED [ 84%]
+tests/core/test_type_module_attribute.py::TestInstanceModuleProxying::test_user_subclass_of_callable_proxy PASSED [ 84%]
+tests/core/test_type_module_attribute.py::TestInstanceModuleProxying::test_user_subclass_of_function_wrapper PASSED [ 84%]
+tests/core/test_type_module_attribute.py::TestInstanceModuleProxying::test_user_subclass_of_object_proxy PASSED [ 85%]
+tests/core/test_type_module_attribute.py::TestInstanceDocProxying::test_callable_object_proxy PASSED [ 85%]
+tests/core/test_type_module_attribute.py::TestInstanceDocProxying::test_function_wrapper PASSED [ 85%]
+tests/core/test_type_module_attribute.py::TestInstanceDocProxying::test_object_proxy_class_target PASSED [ 85%]
+tests/core/test_type_module_attribute.py::TestInstanceDocProxying::test_object_proxy_function_target PASSED [ 85%]
+tests/core/test_type_module_attribute.py::TestInstanceDocProxying::test_object_proxy_instance_target PASSED [ 85%]
+tests/core/test_type_module_attribute.py::TestInstanceDocProxying::test_user_subclass_of_function_wrapper PASSED [ 85%]
+tests/core/test_type_module_attribute.py::TestInstanceDocProxying::test_user_subclass_of_object_proxy PASSED [ 85%]
+tests/core/test_type_module_attribute.py::TestSetModuleAndDoc::test_set_doc_on_object_proxy PASSED [ 85%]
+tests/core/test_type_module_attribute.py::TestSetModuleAndDoc::test_set_module_on_function_wrapper PASSED [ 85%]
+tests/core/test_type_module_attribute.py::TestSetModuleAndDoc::test_set_module_on_object_proxy PASSED [ 85%]
+tests/core/test_type_module_attribute.py::TestSetModuleAndDoc::test_set_module_on_user_subclass PASSED [ 85%]
+tests/core/test_type_module_attribute.py::TestDeleteModuleAndDoc::test_delete_doc_after_set PASSED [ 85%]
+tests/core/test_type_module_attribute.py::TestDeleteModuleAndDoc::test_delete_doc_on_class_target PASSED [ 85%]
+tests/core/test_type_module_attribute.py::TestDeleteModuleAndDoc::test_delete_doc_on_function_wrapper PASSED [ 86%]
+tests/core/test_type_module_attribute.py::TestDeleteModuleAndDoc::test_delete_doc_on_object_proxy PASSED [ 86%]
+tests/core/test_type_module_attribute.py::TestDeleteModuleAndDoc::test_delete_doc_on_user_subclass PASSED [ 86%]
+tests/core/test_type_module_attribute.py::TestDeleteModuleAndDoc::test_delete_module_after_set PASSED [ 86%]
+tests/core/test_type_module_attribute.py::TestDeleteModuleAndDoc::test_delete_module_on_class_target PASSED [ 86%]
+tests/core/test_type_module_attribute.py::TestDeleteModuleAndDoc::test_delete_module_on_function_wrapper PASSED [ 86%]
+tests/core/test_type_module_attribute.py::TestDeleteModuleAndDoc::test_delete_module_on_object_proxy PASSED [ 86%]
+tests/core/test_type_module_attribute.py::TestDeleteModuleAndDoc::test_delete_module_on_user_subclass PASSED [ 86%]
+tests/core/test_type_module_attribute.py::TestDeleteModuleAndDoc::test_proxy_state_matches_fresh_proxy_after_delete PASSED [ 86%]
+tests/core/test_type_module_attribute.py::TestWrappedReplacement::test_doc_after_wrapped_replacement PASSED [ 86%]
+tests/core/test_type_module_attribute.py::TestWrappedReplacement::test_module_after_wrapped_replacement PASSED [ 86%]
+tests/core/test_type_module_attribute.py::TestWrappedReplacement::test_module_after_wrapped_replacement_on_function_wrapper PASSED [ 86%]
+tests/core/test_type_module_attribute.py::TestNonInternedAttributeNames::test_delete_module_and_doc_via_non_interned_name PASSED [ 86%]
+tests/core/test_type_module_attribute.py::TestNonInternedAttributeNames::test_get_module_and_doc_via_non_interned_name PASSED [ 86%]
+tests/core/test_type_module_attribute.py::TestNonInternedAttributeNames::test_set_module_and_doc_via_non_interned_name PASSED [ 87%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedFunctionWrapper::test_call_created_by_new PASSED [ 87%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedFunctionWrapper::test_call_derived_class_not_calling_base_init PASSED [ 87%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedFunctionWrapper::test_call_with_arguments_created_by_new PASSED [ 87%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedFunctionWrapper::test_descriptor_access_derived_class_not_calling_base_init PASSED [ 87%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedFunctionWrapper::test_descriptor_access_via_class PASSED [ 87%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedFunctionWrapper::test_descriptor_access_via_instance PASSED [ 87%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedFunctionWrapper::test_initialized_wrapper_unaffected PASSED [ 87%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedBoundFunctionWrapper::test_assign_wrapped_created_by_new PASSED [ 87%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedBoundFunctionWrapper::test_call_created_by_new PASSED [ 87%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedBoundFunctionWrapper::test_call_with_arguments_created_by_new PASSED [ 87%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedPartialCallableObjectProxy::test_call_created_by_new PASSED [ 87%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedPartialCallableObjectProxy::test_call_derived_class_not_calling_base_init PASSED [ 87%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedPartialCallableObjectProxy::test_call_with_arguments_created_by_new PASSED [ 87%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedPartialCallableObjectProxy::test_initialized_partial_without_keywords_unaffected PASSED [ 88%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedWrapperAttributes::test_attributes_of_wrapped_wrapper_are_returned PASSED [ 88%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedWrapperAttributes::test_bound_function_wrapper_created_by_new 
+tests/core/test_uninitialized_wrapper.py::TestUninitializedWrapperAttributes::test_bound_function_wrapper_created_by_new PASSED [ 88%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedWrapperAttributes::test_error_is_that_of_the_wrapped_object PASSED [ 88%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedWrapperAttributes::test_function_wrapper_created_by_new 
+tests/core/test_uninitialized_wrapper.py::TestUninitializedWrapperAttributes::test_function_wrapper_created_by_new PASSED [ 88%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedWrapperAttributes::test_function_wrapper_derived_class_not_calling_base_init 
+tests/core/test_uninitialized_wrapper.py::TestUninitializedWrapperAttributes::test_function_wrapper_derived_class_not_calling_base_init PASSED [ 88%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedWrapperAttributes::test_initialized_function_wrapper_unaffected PASSED [ 88%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedWrapperAttributes::test_initialized_partial_with_keywords_unaffected PASSED [ 88%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedWrapperAttributes::test_initialized_partial_without_keywords_unaffected PASSED [ 88%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedWrapperAttributes::test_partial_created_by_new 
+tests/core/test_uninitialized_wrapper.py::TestUninitializedWrapperAttributes::test_partial_created_by_new PASSED [ 88%]
+tests/core/test_uninitialized_wrapper.py::TestUninitializedWrapperAttributes::test_partial_derived_class_not_calling_base_init 
+tests/core/test_uninitialized_wrapper.py::TestUninitializedWrapperAttributes::test_partial_derived_class_not_calling_base_init PASSED [ 88%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_buried_under_closure_raises PASSED [ 88%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_class_attribute PASSED [ 88%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_deferred_wrap_and_handle_recovery PASSED [ 88%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_dynamic_attribute_not_found PASSED [ 88%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_dynamic_attribute_with_wrapper_raises PASSED [ 89%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_equal_but_distinct_proxy PASSED [ 89%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_inherited_owner PASSED [ 89%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_not_found PASSED [ 89%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_remove_buried_splices PASSED [ 89%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_remove_outermost PASSED [ 89%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_same_wrapper_function_twice PASSED [ 89%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_shadow_removed_without_residue PASSED [ 89%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_terminal_original_as_handle PASSED [ 89%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_too_deep_not_suppressed PASSED [ 89%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_unwrap_twice PASSED [ 89%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_value_proxy PASSED [ 89%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_wholesale_replacement PASSED [ 89%]
+tests/core/test_unwrap_object.py::TestUnwrapObject::test_wrapper_function_as_handle PASSED [ 89%]
+tests/core/test_unwrap_object.py::TestUnwrapObjectAttribute::test_buried_interceptor_spliced PASSED [ 90%]
+tests/core/test_unwrap_object.py::TestUnwrapObjectAttribute::test_class_default_restored PASSED [ 90%]
+tests/core/test_unwrap_object.py::TestUnwrapObjectAttribute::test_missing_terminal_removed PASSED [ 90%]
+tests/core/test_unwrap_object.py::TestUnwrapObjectAttribute::test_outermost_restores_descriptor PASSED [ 90%]
+tests/core/test_unwrap_object.py::TestUnwrapObjectCreatedSlot::test_dynamic_attribute_no_residue PASSED [ 90%]
+tests/core/test_unwrap_object.py::TestUnwrapObjectCreatedSlot::test_fallback_without_record PASSED [ 90%]
+tests/core/test_unwrap_object.py::TestUnwrapObjectCreatedSlot::test_instance_target_no_residue PASSED [ 90%]
+tests/core/test_unwrap_object.py::TestUnwrapObjectCreatedSlot::test_record_not_read_through_delegation PASSED [ 90%]
+tests/core/test_update_attributes.py::TestUpdateAttributes::test_delete_annotations PASSED [ 90%]
+tests/core/test_update_attributes.py::TestUpdateAttributes::test_delete_annotations_modified_on_original PASSED [ 90%]
+tests/core/test_update_attributes.py::TestUpdateAttributes::test_delete_qualname PASSED [ 90%]
+tests/core/test_update_attributes.py::TestUpdateAttributes::test_delete_qualname_modified_on_original PASSED [ 90%]
+tests/core/test_update_attributes.py::TestUpdateAttributes::test_update_annotations PASSED [ 90%]
+tests/core/test_update_attributes.py::TestUpdateAttributes::test_update_annotations_modified_on_original PASSED [ 90%]
+tests/core/test_update_attributes.py::TestUpdateAttributes::test_update_doc PASSED [ 91%]
+tests/core/test_update_attributes.py::TestUpdateAttributes::test_update_doc_modified_on_original PASSED [ 91%]
+tests/core/test_update_attributes.py::TestUpdateAttributes::test_update_module PASSED [ 91%]
+tests/core/test_update_attributes.py::TestUpdateAttributes::test_update_module_modified_on_original PASSED [ 91%]
+tests/core/test_update_attributes.py::TestUpdateAttributes::test_update_name PASSED [ 91%]
+tests/core/test_update_attributes.py::TestUpdateAttributes::test_update_name_modified_on_original PASSED [ 91%]
+tests/core/test_update_attributes.py::TestUpdateAttributes::test_update_qualname PASSED [ 91%]
+tests/core/test_update_attributes.py::TestUpdateAttributes::test_update_qualname_modified_on_original PASSED [ 91%]
+tests/core/test_weak_function_proxy.py::TestWeakFunctionProxy::test_call_expired PASSED [ 91%]
+tests/core/test_weak_function_proxy.py::TestWeakFunctionProxy::test_classmethod PASSED [ 91%]
+tests/core/test_weak_function_proxy.py::TestWeakFunctionProxy::test_decorated_classmethod_does_not_retain_owner PASSED [ 91%]
+tests/core/test_weak_function_proxy.py::TestWeakFunctionProxy::test_decorated_descriptors 
+tests/core/test_weak_function_proxy.py::TestWeakFunctionProxy::test_decorated_descriptors PASSED [ 91%]
+tests/core/test_weak_function_proxy.py::TestWeakFunctionProxy::test_decorated_function PASSED [ 91%]
+tests/core/test_weak_function_proxy.py::TestWeakFunctionProxy::test_decorator_method PASSED [ 91%]
+tests/core/test_weak_function_proxy.py::TestWeakFunctionProxy::test_falsey_callback_receives_proxy PASSED [ 92%]
+tests/core/test_weak_function_proxy.py::TestWeakFunctionProxy::test_falsey_callback_runs_once_when_method_and_instance_expire PASSED [ 92%]
+tests/core/test_weak_function_proxy.py::TestWeakFunctionProxy::test_function PASSED [ 92%]
+tests/core/test_weak_function_proxy.py::TestWeakFunctionProxy::test_instancemethod_delete_function PASSED [ 92%]
+tests/core/test_weak_function_proxy.py::TestWeakFunctionProxy::test_instancemethod_delete_function_and_instance PASSED [ 92%]
+tests/core/test_weak_function_proxy.py::TestWeakFunctionProxy::test_instancemethod_delete_instance PASSED [ 92%]
+tests/core/test_weak_function_proxy.py::TestWeakFunctionProxy::test_isinstance PASSED [ 92%]
+tests/core/test_weak_function_proxy.py::TestWeakFunctionProxy::test_no_callback PASSED [ 92%]
+tests/core/test_weak_function_proxy.py::TestWeakFunctionProxy::test_staticmethod PASSED [ 92%]
+tests/core/test_weak_function_proxy.py::TestArgumentUnpackingWeakFunctionProxy::test_self_keyword_argument PASSED [ 92%]
+tests/core/test_with_doc.py::TestDoc::test_call_delegates_to_wrapped PASSED [ 92%]
+tests/core/test_with_doc.py::TestDoc::test_docstring_overridden PASSED   [ 92%]
+tests/core/test_with_doc.py::TestDoc::test_none_docstring PASSED         [ 92%]
+tests/core/test_with_doc.py::TestDoc::test_original_function_not_mutated PASSED [ 92%]
+tests/core/test_with_doc.py::TestDoc::test_pydoc_shows_override PASSED   [ 93%]
+tests/core/test_with_doc.py::TestDoc::test_signature_of_wrapped_still_reported PASSED [ 93%]
+tests/core/test_with_doc.py::TestFactory::test_factory_called_once_at_decoration_time PASSED [ 93%]
+tests/core/test_with_doc.py::TestFactory::test_factory_receives_wrapped PASSED [ 93%]
+tests/core/test_with_doc.py::TestFactory::test_factory_sees_overridden_signature_when_stacked_above PASSED [ 93%]
+tests/core/test_with_doc.py::TestAssignment::test_assignment_after_deletion_writes_through PASSED [ 93%]
+tests/core/test_with_doc.py::TestAssignment::test_assignment_of_none PASSED [ 93%]
+tests/core/test_with_doc.py::TestAssignment::test_assignment_replaces_override PASSED [ 93%]
+tests/core/test_with_doc.py::TestAssignment::test_deletion_restores_delegation PASSED [ 93%]
+tests/core/test_with_doc.py::TestValidation::test_bare_decorator_raises PASSED [ 93%]
+tests/core/test_with_doc.py::TestValidation::test_multiple_specs_raises PASSED [ 93%]
+tests/core/test_with_doc.py::TestValidation::test_no_spec_raises PASSED  [ 93%]
+tests/core/test_with_doc.py::TestInstanceMethod::test_bound_view PASSED  [ 93%]
+tests/core/test_with_doc.py::TestInstanceMethod::test_bound_view_is_read_only PASSED [ 93%]
+tests/core/test_with_doc.py::TestInstanceMethod::test_call_through_binding PASSED [ 94%]
+tests/core/test_with_doc.py::TestInstanceMethod::test_class_view PASSED  [ 94%]
+tests/core/test_with_doc.py::TestInstanceMethod::test_pydoc_on_bound_method PASSED [ 94%]
+tests/core/test_with_doc.py::TestInstanceMethod::test_pydoc_on_class PASSED [ 94%]
+tests/core/test_with_doc.py::TestClassmethod::test_above_classmethod PASSED [ 94%]
+tests/core/test_with_doc.py::TestClassmethod::test_below_classmethod PASSED [ 94%]
+tests/core/test_with_doc.py::TestStaticmethod::test_above_staticmethod PASSED [ 94%]
+tests/core/test_with_doc.py::TestStaticmethod::test_below_staticmethod PASSED [ 94%]
+tests/core/test_with_doc.py::TestStacking::test_docstring_propagates_through_outer_decorator PASSED [ 94%]
+tests/core/test_with_doc.py::TestStacking::test_docstring_propagates_through_outer_decorator_on_method PASSED [ 94%]
+tests/core/test_with_doc.py::TestStacking::test_with_doc_above_with_signature PASSED [ 94%]
+tests/core/test_with_doc.py::TestStacking::test_with_doc_below_with_signature PASSED [ 94%]
+tests/core/test_with_doc.py::TestStacking::test_with_doc_on_top_of_with_doc PASSED [ 94%]
+tests/core/test_with_signature.py::TestPrototype::test_call_delegates_to_wrapped PASSED [ 94%]
+tests/core/test_with_signature.py::TestPrototype::test_getfullargspec PASSED [ 94%]
+tests/core/test_with_signature.py::TestPrototype::test_original_function_not_mutated PASSED [ 95%]
+tests/core/test_with_signature.py::TestPrototype::test_signature_and_annotations PASSED [ 95%]
+tests/core/test_with_signature.py::TestSignatureObject::test_signature_used_directly PASSED [ 95%]
+tests/core/test_with_signature.py::TestFactory::test_factory_returning_callable_prototype PASSED [ 95%]
+tests/core/test_with_signature.py::TestFactory::test_factory_returning_signature PASSED [ 95%]
+tests/core/test_with_signature.py::TestValidation::test_bare_decorator_raises PASSED [ 95%]
+tests/core/test_with_signature.py::TestValidation::test_multiple_specs_raises PASSED [ 95%]
+tests/core/test_with_signature.py::TestValidation::test_no_spec_raises PASSED [ 95%]
+tests/core/test_with_signature.py::TestInstanceMethod::test_bound_view_strips_self PASSED [ 95%]
+tests/core/test_with_signature.py::TestInstanceMethod::test_call_through_binding PASSED [ 95%]
+tests/core/test_with_signature.py::TestInstanceMethod::test_class_view PASSED [ 95%]
+tests/core/test_with_signature.py::TestClassmethod::test_above_classmethod PASSED [ 95%]
+tests/core/test_with_signature.py::TestClassmethod::test_below_classmethod PASSED [ 95%]
+tests/core/test_with_signature.py::TestStaticmethod::test_above_staticmethod PASSED [ 95%]
+tests/core/test_with_signature.py::TestStaticmethod::test_below_staticmethod PASSED [ 96%]
+tests/core/test_with_signature.py::TestDerivedCodeAttributes::test_co_argcount PASSED [ 96%]
+tests/core/test_with_signature.py::TestDerivedCodeAttributes::test_co_flags_varargs PASSED [ 96%]
+tests/core/test_with_signature.py::TestDerivedCodeAttributes::test_co_flags_varkeywords PASSED [ 96%]
+tests/core/test_with_signature.py::TestDerivedCodeAttributes::test_co_kwonlyargcount PASSED [ 96%]
+tests/core/test_with_signature.py::TestDerivedCodeAttributes::test_co_posonlyargcount PASSED [ 96%]
+tests/core/test_with_signature.py::TestDerivedCodeAttributes::test_co_varnames PASSED [ 96%]
+tests/core/test_with_signature.py::TestDerivedCodeAttributes::test_defaults PASSED [ 96%]
+tests/core/test_with_signature.py::TestDerivedCodeAttributes::test_kwdefaults PASSED [ 96%]
+tests/core/test_with_signature.py::TestDerivedCodeAttributes::test_no_defaults_returns_none PASSED [ 96%]
+tests/core/test_with_signature.py::TestBoundMethodSurrogate::test_bound_surrogate_exposes_derived_attrs PASSED [ 96%]
+tests/core/test_with_signature.py::TestCaching::test_annotations_cached PASSED [ 96%]
+tests/core/test_with_signature.py::TestCaching::test_code_object_cached PASSED [ 96%]
+tests/core/test_with_signature.py::TestCaching::test_derived_co_attr_cached PASSED [ 96%]
+tests/core/test_with_signature.py::TestPassThroughStacking::test_annotations_propagate_up PASSED [ 97%]
+tests/core/test_with_signature.py::TestPassThroughStacking::test_call_still_works PASSED [ 97%]
+tests/core/test_with_signature.py::TestPassThroughStacking::test_code_co_attrs_propagate_up PASSED [ 97%]
+tests/core/test_with_signature.py::TestPassThroughStacking::test_defaults_propagate_up PASSED [ 97%]
+tests/core/test_with_signature.py::TestPassThroughStacking::test_getfullargspec_propagates_up PASSED [ 97%]
+tests/core/test_with_signature.py::TestPassThroughStacking::test_instance_method_bound_view PASSED [ 97%]
+tests/core/test_with_signature.py::TestPassThroughStacking::test_instance_method_unbound_view PASSED [ 97%]
+tests/core/test_with_signature.py::TestPassThroughStacking::test_nested_pass_through_layers PASSED [ 97%]
+tests/core/test_with_signature.py::TestPassThroughStacking::test_signature_propagates_up PASSED [ 97%]
+tests/core/test_with_signature.py::TestMarkerStacking::test_mark_as_async_generator_over_with_signature PASSED [ 97%]
+tests/core/test_with_signature.py::TestMarkerStacking::test_mark_as_async_over_with_signature PASSED [ 97%]
+tests/core/test_with_signature.py::TestMarkerStacking::test_mark_as_sync_over_with_signature PASSED [ 97%]
+tests/core/test_with_signature.py::TestMarkerStacking::test_stacking_on_instance_method PASSED [ 97%]
+tests/core/test_with_signature.py::TestMarkerStacking::test_varargs_flag_preserved_through_marker PASSED [ 97%]
+tests/core/test_with_signature.py::TestMarkerStacking::test_with_signature_over_mark_as_sync PASSED [ 98%]
+tests/core/test_with_signature.py::TestDocstring::test_bound_method_reports_doc PASSED [ 98%]
+tests/core/test_with_signature.py::TestDocstring::test_doc_argument PASSED [ 98%]
+tests/core/test_with_signature.py::TestDocstring::test_doc_argument_takes_precedence_over_tuple PASSED [ 98%]
+tests/core/test_with_signature.py::TestDocstring::test_doc_given_assignment_replaces_override PASSED [ 98%]
+tests/core/test_with_signature.py::TestDocstring::test_doc_not_given_delegates PASSED [ 98%]
+tests/core/test_with_signature.py::TestDocstring::test_doc_not_given_writes_through PASSED [ 98%]
+tests/core/test_with_signature.py::TestDocstring::test_docstring_propagates_through_outer_decorator PASSED [ 98%]
+tests/core/test_with_signature.py::TestDocstring::test_factory_returning_tuple_with_none_docstring PASSED [ 98%]
+tests/core/test_with_signature.py::TestDocstring::test_factory_returning_tuple_with_prototype PASSED [ 98%]
+tests/core/test_with_signature.py::TestDocstring::test_factory_returning_tuple_with_signature PASSED [ 98%]
+tests/core/test_with_signature.py::TestDocstring::test_pydoc_shows_doc_and_signature PASSED [ 98%]
+tests/core/test_wrapper_chain.py::TestWrapperChain::test_attribute_wrapper_missing_terminal PASSED [ 98%]
+tests/core/test_wrapper_chain.py::TestWrapperChain::test_broken_proxy_error_propagates PASSED [ 98%]
+tests/core/test_wrapper_chain.py::TestWrapperChain::test_chain_of_exactly_limit PASSED [ 99%]
+tests/core/test_wrapper_chain.py::TestWrapperChain::test_custom_limit PASSED [ 99%]
+tests/core/test_wrapper_chain.py::TestWrapperChain::test_cycle_terminates PASSED [ 99%]
+tests/core/test_wrapper_chain.py::TestWrapperChain::test_deep_chain_raises PASSED [ 99%]
+tests/core/test_wrapper_chain.py::TestWrapperChain::test_function_wrapper_stack PASSED [ 99%]
+tests/core/test_wrapper_chain.py::TestWrapperChain::test_functools_wraps_interop PASSED [ 99%]
+tests/core/test_wrapper_chain.py::TestWrapperChain::test_generative_chain_raises PASSED [ 99%]
+tests/core/test_wrapper_chain.py::TestWrapperChain::test_lazy_factory_error_propagates PASSED [ 99%]
+tests/core/test_wrapper_chain.py::TestWrapperChain::test_lazy_proxy_materializes PASSED [ 99%]
+tests/core/test_wrapper_chain.py::TestWrapperChain::test_unwrapped_object PASSED [ 99%]
+tests/core/test_wrapper_chain.py::TestUnwrapped::test_custom_limit PASSED [ 99%]
+tests/core/test_wrapper_chain.py::TestUnwrapped::test_deep_chain_raises PASSED [ 99%]
+tests/core/test_wrapper_chain.py::TestUnwrapped::test_lazy_proxy PASSED  [ 99%]
+tests/core/test_wrapper_chain.py::TestUnwrapped::test_unwrapped_object PASSED [ 99%]
+tests/core/test_wrapper_chain.py::TestUnwrapped::test_wrapper_stack PASSED [100%]
+
+=============================== warnings summary ===============================
+tests/conftest.py::mypy_auto_object_proxy_t1
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_auto_object_proxy_t1.py
+    item.runtest()
+
+tests/conftest.py::mypy_decorator_t1
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_decorator_t1.py
+    item.runtest()
+
+tests/conftest.py::mypy_function_wrapper_cls_t1
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_function_wrapper_cls_t1.py
+    item.runtest()
+
+tests/conftest.py::mypy_function_wrapper_cls_t2
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_function_wrapper_cls_t2.py
+    item.runtest()
+
+tests/conftest.py::mypy_function_wrapper_cls_t3
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_function_wrapper_cls_t3.py
+    item.runtest()
+
+tests/conftest.py::mypy_function_wrapper_cls_t4
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_function_wrapper_cls_t4.py
+    item.runtest()
+
+tests/conftest.py::mypy_function_wrapper_cls_t5
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_function_wrapper_cls_t5.py
+    item.runtest()
+
+tests/conftest.py::mypy_function_wrapper_cls_t6
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_function_wrapper_cls_t6.py
+    item.runtest()
+
+tests/conftest.py::mypy_function_wrapper_cls_t7
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_function_wrapper_cls_t7.py
+    item.runtest()
+
+tests/conftest.py::mypy_function_wrapper_cls_t8
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_function_wrapper_cls_t8.py
+    item.runtest()
+
+tests/conftest.py::mypy_function_wrapper_fn_t1
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_function_wrapper_fn_t1.py
+    item.runtest()
+
+tests/conftest.py::mypy_function_wrapper_fn_t2
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_function_wrapper_fn_t2.py
+    item.runtest()
+
+tests/conftest.py::mypy_function_wrapper_fn_t3
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_function_wrapper_fn_t3.py
+    item.runtest()
+
+tests/conftest.py::mypy_function_wrapper_fn_t4
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_function_wrapper_fn_t4.py
+    item.runtest()
+
+tests/conftest.py::mypy_function_wrapper_fn_t5
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_function_wrapper_fn_t5.py
+    item.runtest()
+
+tests/conftest.py::mypy_function_wrapper_fn_t6
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_function_wrapper_fn_t6.py
+    item.runtest()
+
+tests/conftest.py::mypy_function_wrapper_fn_t7
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_function_wrapper_fn_t7.py
+    item.runtest()
+
+tests/conftest.py::mypy_object_proxy_arithmetic_t1
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_object_proxy_arithmetic_t1.py
+    item.runtest()
+
+tests/conftest.py::mypy_object_proxy_container_t1
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_object_proxy_container_t1.py
+    item.runtest()
+
+tests/conftest.py::mypy_object_proxy_context_t1
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_object_proxy_context_t1.py
+    item.runtest()
+
+tests/conftest.py::mypy_partial_callable_t1
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_partial_callable_t1.py
+    item.runtest()
+
+tests/conftest.py::mypy_patch_function_wrapper_t1
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_patch_function_wrapper_t1.py
+    item.runtest()
+
+tests/conftest.py::mypy_patching_primitives_t1
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_patching_primitives_t1.py
+    item.runtest()
+
+tests/conftest.py::mypy_post_import_hooks_t1
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_post_import_hooks_t1.py
+    item.runtest()
+
+tests/conftest.py::mypy_proxy_new_t1
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_proxy_new_t1.py
+    item.runtest()
+
+tests/conftest.py::mypy_synchronized_lock_t1
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_synchronized_lock_t1.py
+    item.runtest()
+
+tests/conftest.py::mypy_transient_function_wrapper_t1
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_transient_function_wrapper_t1.py
+    item.runtest()
+
+tests/conftest.py::mypy_weak_function_proxy_t1
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_weak_function_proxy_t1.py
+    item.runtest()
+
+tests/conftest.py::mypy_with_doc_t1
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_with_doc_t1.py
+    item.runtest()
+
+tests/conftest.py::mypy_wrap_function_wrapper_t1
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_wrap_function_wrapper_t1.py
+    item.runtest()
+
+tests/conftest.py::mypy_wrap_function_wrapper_t2
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_wrap_function_wrapper_t2.py
+    item.runtest()
+
+tests/conftest.py::mypy_wrap_function_wrapper_t3
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_wrap_function_wrapper_t3.py
+    item.runtest()
+
+tests/conftest.py::mypy_wrap_function_wrapper_t4
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_wrap_function_wrapper_t4.py
+    item.runtest()
+
+tests/conftest.py::mypy_wrap_function_wrapper_t5
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_wrap_function_wrapper_t5.py
+    item.runtest()
+
+tests/conftest.py::mypy_wrap_function_wrapper_t6
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_wrap_function_wrapper_t6.py
+    item.runtest()
+
+tests/conftest.py::mypy_wrap_function_wrapper_t7
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_wrap_function_wrapper_t7.py
+    item.runtest()
+
+tests/conftest.py::mypy_wrap_function_wrapper_t8
+  /project/.tox/py313/lib/python3.13/site-packages/_pytest/runner.py:184: UserWarning: mypy not found; skipping test mypy_wrap_function_wrapper_t8.py
+    item.runtest()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+====== 1375 passed, 43 skipped, 37 warnings, 43 subtests passed in 1.66s =======
+  py313: OK (49.60=setup[47.68]+cmd[1.92] seconds)
+  congratulations :) (49.64 seconds)
+    + rm -rf /tmp/tmp.VAjYYbILEI
+    + mkdir -p /output
+    + mv /tmp/cibuildwheel/repaired_wheel/wrapt-2.5.2-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl /output
+
+                                                                      ✓ 59.86s
+
+✓ cp313-manylinux_x86_64 finished in a minute
+Copying wheels back to host...
+
++ docker cp cibuildwheel-5c373077-b29e-488b-82e3-e36549985b65:/output/. /srv/manylinux-trial/tmp/wrapt.oxrb79a9/stock/wheelhouse
+
+                                                                       ✓ 0.01s
+
+1 wheel produced in a minute
+
+  cp313-manylinux_x86_64: wrapt-2.5.2-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl 248.7 kB in a minute, SHA256=81b543c5c9274f14f6a4c90255e4555b77b1d33ebd60bcb2d3ede602bdab175c
+

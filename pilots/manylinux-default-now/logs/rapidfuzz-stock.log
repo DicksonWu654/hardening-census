@@ -1,0 +1,443 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/rapidfuzz.dcs1yk30/stock/wheelhouse"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/rapidfuzz.dcs1yk30/src/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: 
+    requires_python: >=3.11
+    enable: ['pypy']
+  output_dir: /srv/manylinux-trial/tmp/rapidfuzz.dcs1yk30/stock/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/rapidfuzz.dcs1yk30/src
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: 
+  before_build: 
+  before_test: 
+  build_frontend: build
+  build_verbosity: 0
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=8,9,10,11', '--label=org.hardening-census.trial=rapidfuzz')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+  manylinux_images: 
+    x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: pytest {package}/tests
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+    pytest
+    hypothesis==6.155.7
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/rapidfuzz.dcs1yk30/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e --format '{{.Os}}/{{.Architecture}}'
+ffc653b6a6788b178ddf60f4195e69d1dd72469abd68834feed1baa22a18091f
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.75s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.33s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.14s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - Cython >=3.1.6, <3.4.0
+  - scikit-build-core>=0.11
+* Getting build dependencies for wheel...
+* Installing packages in isolated environment:
+  - ninja>=1.5
+* Installed build dependency versions:
+  - cython==3.3.2
+  - ninja==1.13.2
+  - scikit-build-core==1.2.0
+* Building wheel...
+*** scikit-build-core 1.2.0 using CMake 4.5.1 (wheel)
+*** Configuring CMake...
+loading initial cache file /tmp/tmppl6ctxc6/build/CMakeInit.txt
+-- The C compiler identification is GNU 14.2.1
+-- The CXX compiler identification is GNU 14.2.1
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /opt/rh/gcc-toolset-14/root/usr/bin/gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /opt/rh/gcc-toolset-14/root/usr/bin/g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Warning (deprecated) at /opt/_internal/pipx/venvs/cmake/lib/python3.14/site-packages/cmake/data/share/cmake-4.5/Modules/CMakePrintHelpers.cmake:97 (message):
+  cmake_print_variables() is deprecated.  Use cmake_language(PRINT_VARIABLES)
+  instead.
+Call Stack (most recent call first):
+  CMakeLists.txt:13 (cmake_print_variables)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at /opt/_internal/pipx/venvs/cmake/lib/python3.14/site-packages/cmake/data/share/cmake-4.5/Modules/CMakePrintHelpers.cmake:97 (message):
+  cmake_print_variables() is deprecated.  Use cmake_language(PRINT_VARIABLES)
+  instead.
+Call Stack (most recent call first):
+  CMakeLists.txt:14 (cmake_print_variables)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- CMAKE_AR="/opt/rh/gcc-toolset-14/root/usr/bin/ar" ; CMAKE_C_COMPILER_AR="/opt/rh/gcc-toolset-14/root/usr/bin/gcc-ar" ; CMAKE_CXX_COMPILER_AR="/opt/rh/gcc-toolset-14/root/usr/bin/gcc-ar"
+-- CMAKE_RANLIB="/opt/rh/gcc-toolset-14/root/usr/bin/ranlib" ; CMAKE_C_COMPILER_RANLIB="/opt/rh/gcc-toolset-14/root/usr/bin/gcc-ranlib" ; CMAKE_CXX_COMPILER_RANLIB="/opt/rh/gcc-toolset-14/root/usr/bin/gcc-ranlib"
+-- Found Python: /tmp/build-env-am8mns23/bin/python (found version "3.13.18") found components: Interpreter Development.Module
+-- Check CPU architecture is x64
+-- Check CPU architecture is x64 - yes
+-- Check CPU architecture is x86
+-- Check CPU architecture is x86 - no
+-- Using packaged version of Taskflow
+-- CMAKE_ROOT: /opt/_internal/pipx/venvs/cmake/lib/python3.14/site-packages/cmake/data/share/cmake-4.5
+-- Performing Test HAVE_CXX_ATOMICS_WITHOUT_LIB
+-- Performing Test HAVE_CXX_ATOMICS_WITHOUT_LIB - Success
+-- PROJECT_NAME: Taskflow
+-- CMAKE_HOST_SYSTEM: Linux-6.8.0-151-generic
+-- CMAKE_BUILD_TYPE: Release
+-- CMAKE_SYSTEM: Linux-6.8.0-151-generic
+-- CMAKE_SYSTEM_PROCESSOR: x86_64
+-- CMAKE_CXX_COMPILER: /opt/rh/gcc-toolset-14/root/usr/bin/g++
+-- CMAKE_CXX_COMPILER_ID: GNU
+-- CMAKE_CXX_COMPILER_VERSION: 14.2.1
+-- CMAKE_CXX_FLAGS: 
+-- CMAKE_CXX_STANDARD: 
+-- CMAKE_CUDA_COMPILER: 
+-- CMAKE_CUDA_COMPILER_ID: 
+-- CMAKE_CUDA_COMPILER_VERSION: 
+-- CMAKE_CUDA_FLAGS: 
+-- CMAKE_CUDA_STANDARD: 
+-- CMAKE_MODULE_PATH: /project/cmake
+-- CMAKE_CURRENT_SOURCE_DIR: /project/extern/taskflow
+-- CMAKE_CURRENT_BINARY_DIR: /tmp/tmppl6ctxc6/build/extern/taskflow
+-- CMAKE_CURRENT_LIST_DIR: /project/extern/taskflow
+-- CMAKE_EXE_LINKER_FLAGS: 
+-- CMAKE_INSTALL_PREFIX: /tmp/tmppl6ctxc6/wheel/platlib
+-- CMAKE_INSTALL_FULL_INCLUDEDIR: /tmp/tmppl6ctxc6/wheel/platlib/include
+-- CMAKE_INSTALL_FULL_LIBDIR: /tmp/tmppl6ctxc6/wheel/platlib/lib64
+-- CMAKE_MODULE_PATH: /project/cmake
+-- CMAKE_PREFIX_PATH: /tmp/build-env-am8mns23/lib/python3.13/site-packages
+-- TF_BUILD_BENCHMARKS: OFF
+-- TF_BUILD_PROFILER: OFF
+-- TF_BUILD_CUDA: OFF
+-- TF_BUILD_SYCL: OFF
+-- TF_BUILD_SYCL_BITCODE: 
+-- TF_BUILD_TESTS: OFF
+-- TF_BUILD_EXAMPLES: OFF
+-- TF_UTEST_DIR: /project/extern/taskflow/unittests
+-- TF_EXAMPLE_DIR: /project/extern/taskflow/examples
+-- TF_BENCHMARK_DIR: /project/extern/taskflow/benchmarks
+-- TF_3RD_PARTY_DIR: /project/extern/taskflow/3rd-party
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Check if compiler accepts -pthread
+-- Check if compiler accepts -pthread - yes
+-- Found Threads: TRUE
+-- Using packaged version of rapidfuzz-cpp
+-- Performing Test HAVE_CXX_ATOMICS_INT_WITHOUT_LIB
+-- Performing Test HAVE_CXX_ATOMICS_INT_WITHOUT_LIB - Success
+-- Performing Test HAVE_CXX_ATOMICS_SIZE_T_WITHOUT_LIB
+-- Performing Test HAVE_CXX_ATOMICS_SIZE_T_WITHOUT_LIB - Success
+-- Performing Test HAVE_CXX_ATOMICS_VOID_PTR_WITHOUT_LIB
+-- Performing Test HAVE_CXX_ATOMICS_VOID_PTR_WITHOUT_LIB - Success
+-- Performing Test HAVE_CXX_ATOMICS_UNSIGNED_WITHOUT_LIB
+-- Performing Test HAVE_CXX_ATOMICS_UNSIGNED_WITHOUT_LIB - Success
+-- Performing Test HAVE_CXX_ATOMICS_UINT64_WITHOUT_LIB
+-- Performing Test HAVE_CXX_ATOMICS_UINT64_WITHOUT_LIB - Success
+-- Configuring done (1.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/tmppl6ctxc6/build
+*** Building project with Ninja...
+[1/26] Generating _feature_detector_cpp.cxx
+[2/26] Generating utils_cpp.cxx
+[3/26] Generating fuzz_cpp.cxx
+[4/26] Generating fuzz_cpp_avx2.cxx
+[5/26] Building CXX object src/rapidfuzz/CMakeFiles/_feature_detector_cpp.dir/FeatureDetector/CpuInfo.cpp.o
+[6/26] Generating _initialize_cpp.cxx
+[7/26] Building CXX object src/rapidfuzz/CMakeFiles/_feature_detector_cpp.dir/_feature_detector_cpp.cxx.o
+[8/26] Building CXX object src/rapidfuzz/CMakeFiles/utils_cpp.dir/utils.cpp.o
+[9/26] Generating metrics_cpp.cxx
+[10/26] Generating process_cpp_impl.cxx
+[11/26] Building CXX object src/rapidfuzz/CMakeFiles/utils_cpp.dir/utils_cpp.cxx.o
+[12/26] Generating metrics_cpp_avx2.cxx
+[13/26] Building CXX object src/rapidfuzz/distance/CMakeFiles/_initialize_cpp.dir/_initialize_cpp.cxx.o
+[14/26] Linking CXX shared module src/rapidfuzz/_feature_detector_cpp.cpython-313-x86_64-linux-gnu.so
+[15/26] Linking CXX shared module src/rapidfuzz/utils_cpp.cpython-313-x86_64-linux-gnu.so
+[16/26] Linking CXX shared module src/rapidfuzz/distance/_initialize_cpp.cpython-313-x86_64-linux-gnu.so
+[17/26] Building CXX object src/rapidfuzz/CMakeFiles/process_cpp_impl.dir/process_cpp_impl.cxx.o
+[18/26] Linking CXX shared module src/rapidfuzz/process_cpp_impl.cpython-313-x86_64-linux-gnu.so
+[19/26] Building CXX object src/rapidfuzz/CMakeFiles/fuzz_cpp.dir/fuzz_cpp.cxx.o
+[20/26] Building CXX object src/rapidfuzz/CMakeFiles/fuzz_cpp_avx2.dir/fuzz_cpp_avx2.cxx.o
+[21/26] Linking CXX shared module src/rapidfuzz/fuzz_cpp.cpython-313-x86_64-linux-gnu.so
+[22/26] Building CXX object src/rapidfuzz/distance/CMakeFiles/metrics_cpp.dir/metrics_cpp.cxx.o
+[23/26] Linking CXX shared module src/rapidfuzz/fuzz_cpp_avx2.cpython-313-x86_64-linux-gnu.so
+[24/26] Building CXX object src/rapidfuzz/distance/CMakeFiles/metrics_cpp_avx2.dir/metrics_cpp_avx2.cxx.o
+[25/26] Linking CXX shared module src/rapidfuzz/distance/metrics_cpp.cpython-313-x86_64-linux-gnu.so
+[26/26] Linking CXX shared module src/rapidfuzz/distance/metrics_cpp_avx2.cpython-313-x86_64-linux-gnu.so
+*** Installing project into wheel...
+-- Install configuration: "Release"
+-- Installing: /tmp/tmppl6ctxc6/wheel/platlib/rapidfuzz/_feature_detector_cpp.cpython-313-x86_64-linux-gnu.so
+-- Installing: /tmp/tmppl6ctxc6/wheel/platlib/rapidfuzz/utils_cpp.cpython-313-x86_64-linux-gnu.so
+-- Installing: /tmp/tmppl6ctxc6/wheel/platlib/rapidfuzz/fuzz_cpp.cpython-313-x86_64-linux-gnu.so
+-- Installing: /tmp/tmppl6ctxc6/wheel/platlib/rapidfuzz/fuzz_cpp_avx2.cpython-313-x86_64-linux-gnu.so
+-- Installing: /tmp/tmppl6ctxc6/wheel/platlib/rapidfuzz/process_cpp_impl.cpython-313-x86_64-linux-gnu.so
+-- Installing: /tmp/tmppl6ctxc6/wheel/platlib/rapidfuzz/distance/_initialize_cpp.cpython-313-x86_64-linux-gnu.so
+-- Installing: /tmp/tmppl6ctxc6/wheel/platlib/rapidfuzz/distance/metrics_cpp.cpython-313-x86_64-linux-gnu.so
+-- Installing: /tmp/tmppl6ctxc6/wheel/platlib/rapidfuzz/distance/metrics_cpp_avx2.cpython-313-x86_64-linux-gnu.so
+*** Making wheel...
+*** Created rapidfuzz-3.14.6-cp313-cp313-linux_x86_64.whl
+C++ Extension built successfully
+Successfully built rapidfuzz-3.14.6-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-ce9104a8-47e2-4e33-a9a5-cc3e79db9117:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/rapidfuzz.dcs1yk30/stock/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                     ✓ 125.28s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/rapidfuzz-3.14.6-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing rapidfuzz-3.14.6-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_27_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_27_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_27_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/rapidfuzz-3.14.6-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-ce9104a8-47e2-4e33-a9a5-cc3e79db9117:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/rapidfuzz.dcs1yk30/stock/repaired_wheel
+
+                                                                       ✓ 1.22s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + pip install virtualenv -c /constraints.txt
+Collecting virtualenv
+  Downloading virtualenv-21.17.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting distlib<1,>=0.4.3 (from virtualenv)
+  Downloading distlib-0.4.4-py2.py3-none-any.whl.metadata (5.3 kB)
+Collecting filelock<5,>=3.24.2 (from virtualenv)
+  Downloading filelock-4.4.1-py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: packaging>=26.3 in /opt/_internal/cpython-3.13.18/lib/python3.13/site-packages (from virtualenv) (26.4)
+Collecting platformdirs<5,>=4.4 (from virtualenv)
+  Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+Collecting python-discovery>=1.6.1 (from virtualenv)
+  Downloading python_discovery-1.9.11-py3-none-any.whl.metadata (4.2 kB)
+Downloading virtualenv-21.17.0-py3-none-any.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 43.3 MB/s  0:00:00
+Downloading distlib-0.4.4-py2.py3-none-any.whl (472 kB)
+Downloading filelock-4.4.1-py3-none-any.whl (245 kB)
+Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+Downloading python_discovery-1.9.11-py3-none-any.whl (100 kB)
+Installing collected packages: distlib, platformdirs, filelock, python-discovery, virtualenv
+
+Successfully installed distlib-0.4.4 filelock-4.4.1 platformdirs-4.14.10 python-discovery-1.9.11 virtualenv-21.17.0
+    + mktemp -d
+    + python -m virtualenv --no-periodic-update --pip=embed --no-setuptools /tmp/tmp.KP3JhaKMGi/venv
+created virtual environment CPython3.13.18.final.0-64-x86_64 in 241ms
+  creator CPython3Posix(dest=/tmp/tmp.KP3JhaKMGi/venv, clear=False, no_vcs_ignore=False, venv_redirect=None, global=False)
+  seeder FromAppData(download=False, pip=embed, via=copy, app_data_dir=/root/.cache/virtualenv)
+    added seed packages: pip==26.3
+  activators BashActivator,CShellActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator,XonshActivator
+    + pip install /tmp/cibuildwheel/repaired_wheel/rapidfuzz-3.14.6-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Processing /tmp/cibuildwheel/repaired_wheel/rapidfuzz-3.14.6-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: rapidfuzz
+Successfully installed rapidfuzz-3.14.6
+    + pip install pytest hypothesis==6.155.7
+Collecting pytest
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting hypothesis==6.155.7
+  Downloading hypothesis-6.155.7-py3-none-any.whl.metadata (5.6 kB)
+Collecting sortedcontainers<3.0.0,>=2.1.0 (from hypothesis==6.155.7)
+  Downloading sortedcontainers-2.4.0-py2.py3-none-any.whl.metadata (10 kB)
+Collecting iniconfig>=2 (from pytest)
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest)
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest)
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Downloading hypothesis-6.155.7-py3-none-any.whl (544 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 544.8/544.8 kB 11.6 MB/s  0:00:00
+Downloading sortedcontainers-2.4.0-py2.py3-none-any.whl (29 kB)
+Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 38.1 MB/s  0:00:00
+Installing collected packages: sortedcontainers, pygments, pluggy, packaging, iniconfig, hypothesis, pytest
+
+Successfully installed hypothesis-6.155.7 iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 sortedcontainers-2.4.0
+    + mkdir -p /tmp/tmp.KP3JhaKMGi/test_cwd
+    + mkdir -p /tmp/tmp.KP3JhaKMGi/test_cwd
+    + sh -c 'pytest /project/tests'
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: /project
+configfile: pyproject.toml
+plugins: hypothesis-6.155.7
+collected 1124 items
+
+../../../project/tests/distance/test_DamerauLevenshtein.py ............. [  1%]
+...                                                                      [  1%]
+../../../project/tests/distance/test_Hamming.py .....                    [  1%]
+../../../project/tests/distance/test_Indel.py ....                       [  2%]
+../../../project/tests/distance/test_Jaro.py ....                        [  2%]
+../../../project/tests/distance/test_JaroWinkler.py .....                [  3%]
+../../../project/tests/distance/test_LCSseq.py ....                      [  3%]
+../../../project/tests/distance/test_Levenshtein.py .........            [  4%]
+../../../project/tests/distance/test_OSA.py ......                       [  4%]
+../../../project/tests/distance/test_Postfix.py ...                      [  4%]
+../../../project/tests/distance/test_Prefix.py ...                       [  5%]
+../../../project/tests/distance/test_distance.py ....................... [  7%]
+...................................................................      [ 13%]
+../../../project/tests/distance/test_init.py ........................... [ 15%]
+........................................................................ [ 22%]
+...............                                                          [ 23%]
+../../../project/tests/distance/test_levenshtein_zero_deletion.py ...... [ 23%]
+..................................................ss                     [ 28%]
+../../../project/tests/test_fuzz.py .................................... [ 31%]
+........................................................................ [ 38%]
+.....................................................................    [ 44%]
+../../../project/tests/test_hypothesis.py .........................s...  [ 46%]
+../../../project/tests/test_process.py ............ssssssssss....s...... [ 49%]
+ssssssssssss.sssssssssssssssssssssssssssssssssssssssssssssssssssssssss   [ 56%]
+../../../project/tests/test_sequence_truth.py .......................... [ 58%]
+..............................................................ssssssssss [ 64%]
+ssssssssssssssssssssssssssssssssss...................................... [ 71%]
+......ssssssssssssssssssssss........ssss..................ssss.......... [ 77%]
+........ssss..................ssss..........ssssssssssssssssssssssssssss [ 83%]
+ssssssssssssssss............ssssssssssssssssssssssssssssssssssssssssssss [ 90%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 96%]
+ssssssssssssssssssssssssssssssssss                                       [ 99%]
+../../../project/tests/test_utils.py ..                                  [100%]
+
+=========================== short test summary info ============================
+SKIPPED [2] ../../../project/tests/distance/test_levenshtein_zero_deletion.py:53: could not import 'numpy': No module named 'numpy'
+SKIPPED [1] ../../../project/tests/test_hypothesis.py:438: could not import 'numpy': No module named 'numpy'
+SKIPPED [1] ../../../project/tests/test_process.py:381: could not import 'numpy': No module named 'numpy'
+SKIPPED [8] ../../../project/tests/test_process.py:446: could not import 'numpy': No module named 'numpy'
+SKIPPED [1] ../../../project/tests/test_process.py:461: could not import 'pandas': No module named 'pandas'
+SKIPPED [1] ../../../project/tests/test_process.py:607: could not import 'pandas': No module named 'pandas'
+SKIPPED [3] ../../../project/tests/test_process.py:645: could not import 'numpy': No module named 'numpy'
+SKIPPED [3] ../../../project/tests/test_process.py:652: could not import 'numpy': No module named 'numpy'
+SKIPPED [1] ../../../project/tests/test_process.py:658: could not import 'numpy': No module named 'numpy'
+SKIPPED [1] ../../../project/tests/test_process.py:678: could not import 'numpy': No module named 'numpy'
+SKIPPED [1] ../../../project/tests/test_process.py:688: could not import 'numpy': No module named 'numpy'
+SKIPPED [1] ../../../project/tests/test_process.py:696: could not import 'numpy': No module named 'numpy'
+SKIPPED [1] ../../../project/tests/test_process.py:714: could not import 'numpy': No module named 'numpy'
+SKIPPED [1] ../../../project/tests/test_process.py:740: could not import 'numpy': No module named 'numpy'
+SKIPPED [1] ../../../project/tests/test_process.py:764: could not import 'numpy': No module named 'numpy'
+SKIPPED [1] ../../../project/tests/test_process.py:772: could not import 'numpy': No module named 'numpy'
+SKIPPED [1] ../../../project/tests/test_process.py:780: could not import 'numpy': No module named 'numpy'
+SKIPPED [24] ../../../project/tests/test_process.py:821: could not import 'numpy': No module named 'numpy'
+SKIPPED [6] ../../../project/tests/test_process.py:835: could not import 'numpy': No module named 'numpy'
+SKIPPED [24] ../../../project/tests/test_process.py:847: could not import 'numpy': No module named 'numpy'
+SKIPPED [44] ../../../project/tests/test_sequence_truth.py:70: could not import 'numpy': No module named 'numpy'
+SKIPPED [22] ../../../project/tests/test_sequence_truth.py:87: could not import 'numpy': No module named 'numpy'
+SKIPPED [16] ../../../project/tests/test_sequence_truth.py:98: raw LCS scorers do not define missing-value scores
+SKIPPED [44] ../../../project/tests/test_sequence_truth.py:94: could not import 'numpy': No module named 'numpy'
+SKIPPED [6] ../../../project/tests/test_sequence_truth.py:106: could not import 'numpy': No module named 'numpy'
+SKIPPED [96] ../../../project/tests/test_sequence_truth.py:137: could not import 'numpy': No module named 'numpy'
+SKIPPED [48] ../../../project/tests/test_sequence_truth.py:116: could not import 'numpy': No module named 'numpy'
+======================= 765 passed, 359 skipped in 8.83s =======================
+    + rm -rf /tmp/tmp.KP3JhaKMGi
+    + mkdir -p /output
+    + mv /tmp/cibuildwheel/repaired_wheel/rapidfuzz-3.14.6-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl /output
+
+                                                                      ✓ 14.40s
+
+✓ cp313-manylinux_x86_64 finished in 2 minutes
+Copying wheels back to host...
+
++ docker cp cibuildwheel-ce9104a8-47e2-4e33-a9a5-cc3e79db9117:/output/. /srv/manylinux-trial/tmp/rapidfuzz.dcs1yk30/stock/wheelhouse
+
+                                                                       ✓ 0.02s
+
+1 wheel produced in 2 minutes
+
+  cp313-manylinux_x86_64: rapidfuzz-3.14.6-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl 3.2 MB in 2 minutes, SHA256=1d5fff14eb6973c74e7c15509c4f55ccc29803f9cddba3e6f785fbccd5e3d13c
+

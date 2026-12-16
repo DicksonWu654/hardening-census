@@ -1,0 +1,624 @@
+{
+  "name": "regex",
+  "paired_import_timings": {
+    "cpu": 4,
+    "module": "regex",
+    "now_median_ns": 37355436,
+    "paired_median_delta_ns": -364890,
+    "paired_median_delta_percent": -0.9852178544758838,
+    "pairs": [
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 35566299,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 38511319,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36654211,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36650325,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 35288128,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 37667982,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 35477377,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 37122993,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 35827428,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 35606206,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 35846773,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36763895,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36204956,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 37309422,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36111696,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 38930178,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36048549,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 38421157,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 38163997,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 40674614,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 37797818,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 39343465,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36167802,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 39115391,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 37355436,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 38906419,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 37610390,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 37975280,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 37692178,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 44650944,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36641605,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 41125091,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 40336491,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36633913,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 37158273,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36707743,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 37891955,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 38517909,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 38213039,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36211224,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 39091723,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 37001709,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 41439213,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 40672259,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 39902904,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 37059031,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 38009977,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36387832,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 42600528,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 43267795,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 45001512,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 37070170,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 39412747,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 37975450,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36386469,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36748522,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36780587,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36420036,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36524255,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 36218909,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 37802248,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/now/lib/python3.13/site-packages/regex/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 35861011,
+          "module_file": "/var/tmp/tmp.DEliNlYwzt/stock/lib/python3.13/site-packages/regex/__init__.py"
+        }
+      }
+    ],
+    "stock_median_ns": 37309422
+  },
+  "regression_classification": "no_cibuildwheel_failure",
+  "specs_default_now": {
+    "auditwheel_repair": {
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}",
+        "+ sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/regex-2026.12.10-cp313-cp313-linux_x86_64.whl'",
+        "Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/regex-2026.12.10-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+      ],
+      "status": "ok"
+    },
+    "build": {
+      "status": "ok"
+    },
+    "cibuildwheel": "ok",
+    "errors": [],
+    "exit_code": 0,
+    "log": "logs/regex-now.log",
+    "repaired_wheel": {
+      "bytes": 824553,
+      "elf": [
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "28ad4f67572ea349c209c266a95e1cbd47d37fa5"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "regex/_regex.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "f822c51c24dfa57c7652803c1c8ecc5e11860efa3f7aacda77c952a91d0e376c",
+          "size": 2626048,
+          "soname": null
+        }
+      ],
+      "filename": "regex-2026.12.10-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "47c7da5b101626a399423dc07acecf8536706d2c16f7eaa0d9105b327136a182"
+    },
+    "tests": {
+      "status": "ok",
+      "summaries": [
+        "Ran 105 tests in 0.434s",
+        "OK"
+      ]
+    },
+    "wheel_size_bytes": 824553
+  },
+  "stock": {
+    "auditwheel_repair": {
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}",
+        "+ sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/regex-2026.12.10-cp313-cp313-linux_x86_64.whl'",
+        "Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/regex-2026.12.10-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+      ],
+      "status": "ok"
+    },
+    "build": {
+      "status": "ok"
+    },
+    "cibuildwheel": "ok",
+    "errors": [],
+    "exit_code": 0,
+    "log": "logs/regex-stock.log",
+    "repaired_wheel": {
+      "bytes": 824558,
+      "elf": [
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "7b5cafa9e1e27c5285501fdbf2790a37f2fb133b"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "regex/_regex.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "209f3aa3fd1d34ce636a517eac5bedb4fa59eb44f170e5d8c48fd6d20f6b0c12",
+          "size": 2626952,
+          "soname": null
+        }
+      ],
+      "filename": "regex-2026.12.10-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "06ae0e3b7a0cac2ad1ade05c0952bf4f50a6a46f66fe12a10b73db044b34d2e1"
+    },
+    "tests": {
+      "status": "ok",
+      "summaries": [
+        "Ran 105 tests in 0.474s",
+        "OK"
+      ]
+    },
+    "wheel_size_bytes": 824558
+  },
+  "wheel_size_delta_bytes": -5,
+  "wheel_size_delta_percent": -0.0006063854816718006
+}

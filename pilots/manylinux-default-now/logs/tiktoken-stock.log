@@ -1,0 +1,522 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/tiktoken.qiuz2tgh/stock/wheelhouse"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/tiktoken.qiuz2tgh/src/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: *-manylinux_i686 *-musllinux_i686 *-win32
+    requires_python: >=3.9
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/tiktoken.qiuz2tgh/stock/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/tiktoken.qiuz2tgh/src
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
+  before_build: 
+  before_test: pip install pytest hypothesis
+  build_frontend: build
+  build_verbosity: 1
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=8,9,10,11', '--label=org.hardening-census.trial=tiktoken')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+    PATH="$PATH:$HOME/.cargo/bin"
+  manylinux_images: 
+    x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: pytest {project}/tests --import-mode=append
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/tiktoken.qiuz2tgh/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e --format '{{.Os}}/{{.Architecture}}'
+067d22719618400ee0d40fc1788d379ed85138c428ffcdb3a39ee21301878867
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.68s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.09s
+Running before_all...
+
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + sh -c "curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y"
+info: downloading installer
+info: profile set to default
+info: default host tuple is x86_64-unknown-linux-gnu
+info: syncing channel updates for stable-x86_64-unknown-linux-gnu
+info: latest update on 2026-11-27 for version 1.100.1 (20ddd0171 2026-11-25)
+info: downloading 6 components
+info: default toolchain set to stable-x86_64-unknown-linux-gnu
+
+  stable-x86_64-unknown-linux-gnu installed - rustc 1.100.1 (20ddd0171 2026-11-25)
+
+
+Rust is installed now. Great!
+
+To get started you may need to restart your current shell.
+This would reload your PATH environment variable to include
+Cargo's bin directory ($HOME/.cargo/bin).
+
+To configure your current shell, you need to source the
+corresponding env file under $HOME/.cargo.
+
+Consider running the right command for your shell (note the leading DOT):
+. "$HOME/.cargo/env" # For sh/ash/dash/pdksh/bash
+cargo:rerun-if-env-changed=CC_x86_64-unknown-linux-gnu
+CC_x86_64-unknown-linux-gnu = None
+cargo:rerun-if-env-changed=CC_x86_64_unknown_linux_gnu
+CC_x86_64_unknown_linux_gnu = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rerun-if-env-changed=CC_ENABLE_DEBUG_OUTPUT
+cargo:rerun-if-env-changed=CPATH
+cargo:rerun-if-env-changed=C_INCLUDE_PATH
+cargo:rerun-if-env-changed=CPLUS_INCLUDE_PATH
+cargo:rerun-if-env-changed=OBJC_INCLUDE_PATH
+cargo:rerun-if-env-changed=OBJCPLUS_INCLUDE_PATH
+cargo:rerun-if-env-changed=COMPILER_PATH
+cargo:rerun-if-env-changed=SOURCE_DATE_EPOCH
+cargo:rerun-if-env-changed=GCC_EXEC_PREFIX
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=HOST_CFLAGS
+HOST_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64_unknown_linux_gnu
+CFLAGS_x86_64_unknown_linux_gnu = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64-unknown-linux-gnu
+CFLAGS_x86_64-unknown-linux-gnu = None
+
+                                                                      ✓ 14.34s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.06s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools-rust>=1.5.2
+  - setuptools>=62.4
+  - wheel
+* Getting build dependencies for wheel...
+running egg_info
+creating tiktoken.egg-info
+writing tiktoken.egg-info/PKG-INFO
+writing dependency_links to tiktoken.egg-info/dependency_links.txt
+writing requirements to tiktoken.egg-info/requires.txt
+writing top-level names to tiktoken.egg-info/top_level.txt
+writing manifest file 'tiktoken.egg-info/SOURCES.txt'
+warning: no files found matching 'Makefile'
+reading manifest file 'tiktoken.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+writing manifest file 'tiktoken.egg-info/SOURCES.txt'
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+* Installed build dependency versions:
+  - setuptools==84.2.1
+  - setuptools-rust==1.14.0
+  - wheel==0.48.0
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-313/tiktoken
+copying tiktoken/registry.py -> build/lib.linux-x86_64-cpython-313/tiktoken
+copying tiktoken/model.py -> build/lib.linux-x86_64-cpython-313/tiktoken
+copying tiktoken/core.py -> build/lib.linux-x86_64-cpython-313/tiktoken
+copying tiktoken/_educational.py -> build/lib.linux-x86_64-cpython-313/tiktoken
+copying tiktoken/__init__.py -> build/lib.linux-x86_64-cpython-313/tiktoken
+copying tiktoken/load.py -> build/lib.linux-x86_64-cpython-313/tiktoken
+creating build/lib.linux-x86_64-cpython-313/tiktoken_ext
+copying tiktoken_ext/openai_public.py -> build/lib.linux-x86_64-cpython-313/tiktoken_ext
+running egg_info
+writing tiktoken.egg-info/PKG-INFO
+writing dependency_links to tiktoken.egg-info/dependency_links.txt
+writing requirements to tiktoken.egg-info/requires.txt
+writing top-level names to tiktoken.egg-info/top_level.txt
+reading manifest file 'tiktoken.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching 'Makefile'
+adding license file 'LICENSE'
+writing manifest file 'tiktoken.egg-info/SOURCES.txt'
+copying tiktoken/py.typed -> build/lib.linux-x86_64-cpython-313/tiktoken
+running build_ext
+running build_rust
+cargo rustc --lib --message-format=json-render-diagnostics --manifest-path Cargo.toml --release -v --features python pyo3/extension-module --crate-type cdylib
+    Updating crates.io index
+     Locking 27 packages to highest Rust 1.100.1 compatible versions
+      Adding fancy-regex v0.19.2 (available: v0.21.0)
+      Adding pyo3 v0.29.3 (available: v0.30.1)
+ Downloading crates ...
+  Downloaded bit-set v0.8.0
+  Downloaded bit-vec v0.8.0
+  Downloaded pyo3-macros v0.29.3
+  Downloaded rustc-hash v2.1.5
+  Downloaded heck v0.5.0
+  Downloaded target-lexicon v0.13.6
+  Downloaded quote v1.0.47
+  Downloaded once_cell v1.21.4
+  Downloaded unicode-ident v1.0.27
+  Downloaded pyo3-build-config v0.29.3
+  Downloaded serde_core v1.0.230
+  Downloaded proc-macro2 v1.0.107
+  Downloaded pyo3-ffi v0.29.3
+  Downloaded pyo3-macros-backend v0.29.3
+  Downloaded memchr v2.8.4
+  Downloaded aho-corasick v1.1.5
+  Downloaded regex v1.13.2
+  Downloaded fancy-regex v0.19.2
+  Downloaded syn v2.0.119
+  Downloaded bstr v1.14.0
+  Downloaded regex-syntax v0.8.12
+  Downloaded regex-automata v0.4.19
+  Downloaded libc v0.2.191
+  Downloaded pyo3 v0.29.3
+   Compiling target-lexicon v0.13.6
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name build_script_build --edition=2018 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.6/build.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type bin --emit=dep-info,link -C embed-bitcode=no -C debug-assertions=off --cfg 'feature="default"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("arch_z80", "arch_zkasm", "default", "serde", "serde_support", "std"))' -C metadata=0e06c68e21a72680 --out-dir /project/target/release/build/target-lexicon/a5ab4288b649d5e0/out -C strip=debuginfo --cap-lints allow --force-warn=unused_crate_dependencies`
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name build_script_build --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/proc-macro2-1.0.107/build.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type bin --emit=dep-info,link -C embed-bitcode=no -C debug-assertions=off --cfg 'feature="proc-macro"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("default", "nightly", "proc-macro", "span-locations"))' -C metadata=839e3e357e9e2b49 --out-dir /project/target/release/build/proc-macro2/2bc028d3800ac2b0/out -C strip=debuginfo --cap-lints allow --force-warn=unused_crate_dependencies`
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name unicode_ident --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.27/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C embed-bitcode=no -C debug-assertions=off --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values())' -C metadata=e79fe0681e82d1ed -C extra-filename=-cceb6299c04331e8 --out-dir /project/target/release/build/unicode-ident/cceb6299c04331e8/out -C strip=debuginfo --cap-lints allow --force-warn=unused_crate_dependencies`
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name build_script_build --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/quote-1.0.47/build.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type bin --emit=dep-info,link -C embed-bitcode=no -C debug-assertions=off --cfg 'feature="default"' --cfg 'feature="proc-macro"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("default", "proc-macro"))' -C metadata=9e81fb8ff21795af --out-dir /project/target/release/build/quote/d85528592fcf59a0/out -C strip=debuginfo --cap-lints allow --force-warn=unused_crate_dependencies`
+   Compiling memchr v2.8.4
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name memchr --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/memchr-2.8.4/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no --cfg 'feature="alloc"' --cfg 'feature="std"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("alloc", "core", "default", "libc", "logging", "rustc-dep-of-std", "std", "use_std"))' -C metadata=7fd92e5132e19f76 -C extra-filename=-d52586f98c567dba --out-dir /project/target/release/build/memchr/d52586f98c567dba/out -C strip=debuginfo --cap-lints allow --force-warn=unused_crate_dependencies`
+     Running `/project/target/release/build/quote/d85528592fcf59a0/out/build_script_build`
+   Compiling regex-syntax v0.8.12
+     Running `/project/target/release/build/proc-macro2/2bc028d3800ac2b0/out/build_script_build`
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name regex_syntax --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.8.12/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no --cfg 'feature="default"' --cfg 'feature="std"' --cfg 'feature="unicode"' --cfg 'feature="unicode-age"' --cfg 'feature="unicode-bool"' --cfg 'feature="unicode-case"' --cfg 'feature="unicode-gencat"' --cfg 'feature="unicode-perl"' --cfg 'feature="unicode-script"' --cfg 'feature="unicode-segment"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("arbitrary", "default", "std", "unicode", "unicode-age", "unicode-bool", "unicode-case", "unicode-gencat", "unicode-perl", "unicode-script", "unicode-segment"))' -C metadata=63ae2c05a69215f1 -C extra-filename=-41650da45a5c9cbd --out-dir /project/target/release/build/regex-syntax/41650da45a5c9cbd/out -C strip=debuginfo --cap-lints allow --force-warn=unused_crate_dependencies`
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name proc_macro2 --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/proc-macro2-1.0.107/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C embed-bitcode=no -C debug-assertions=off --cfg 'feature="proc-macro"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("default", "nightly", "proc-macro", "span-locations"))' -C metadata=09004592b7e35134 -C extra-filename=-9d363180b33bcc2b --out-dir /project/target/release/build/proc-macro2/9d363180b33bcc2b/out -C strip=debuginfo --extern unicode_ident=/project/target/release/build/unicode-ident/cceb6299c04331e8/out/libunicode_ident-cceb6299c04331e8.rmeta --cap-lints allow --force-warn=unused_crate_dependencies --cfg wrap_proc_macro --cfg proc_macro_span_location --cfg proc_macro_span_file --check-cfg 'cfg(fuzzing)' --check-cfg 'cfg(no_is_available)' --check-cfg 'cfg(no_literal_byte_character)' --check-cfg 'cfg(no_literal_c_string)' --check-cfg 'cfg(no_source_text)' --check-cfg 'cfg(proc_macro_span)' --check-cfg 'cfg(proc_macro_span_file)' --check-cfg 'cfg(proc_macro_span_location)' --check-cfg 'cfg(procmacro2_backtrace)' --check-cfg 'cfg(procmacro2_build_probe)' --check-cfg 'cfg(procmacro2_nightly_testing)' --check-cfg 'cfg(procmacro2_semver_exempt)' --check-cfg 'cfg(randomize_layout)' --check-cfg 'cfg(span_locations)' --check-cfg 'cfg(super_unstable)' --check-cfg 'cfg(wrap_proc_macro)'`
+     Running `/project/target/release/build/target-lexicon/a5ab4288b649d5e0/out/build_script_build`
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name target_lexicon --edition=2018 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.6/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C embed-bitcode=no -C debug-assertions=off --cfg 'feature="default"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("arch_z80", "arch_zkasm", "default", "serde", "serde_support", "std"))' -C metadata=bd97d41e40ae7ae9 -C extra-filename=-40d18c156f23a8cd --out-dir /project/target/release/build/target-lexicon/40d18c156f23a8cd/out -C strip=debuginfo --cap-lints allow --force-warn=unused_crate_dependencies --cfg 'feature="rust_1_40"'`
+   Compiling pyo3-build-config v0.29.3
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name pyo3_build_config --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pyo3-build-config-0.29.3/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C embed-bitcode=no -C debug-assertions=off --cfg 'feature="default"' --cfg 'feature="extension-module"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("default", "extension-module", "generate-import-lib", "resolve-config"))' -C metadata=a516b1d20dcfa8d8 -C extra-filename=-d542d3cc0ccb66d8 --out-dir /project/target/release/build/pyo3-build-config/d542d3cc0ccb66d8/out -C strip=debuginfo --extern target_lexicon=/project/target/release/build/target-lexicon/40d18c156f23a8cd/out/libtarget_lexicon-40d18c156f23a8cd.rmeta --cap-lints allow --force-warn=unused_crate_dependencies`
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name quote --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/quote-1.0.47/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C embed-bitcode=no -C debug-assertions=off --cfg 'feature="default"' --cfg 'feature="proc-macro"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("default", "proc-macro"))' -C metadata=751b203824264914 -C extra-filename=-cdf733703aef331c --out-dir /project/target/release/build/quote/cdf733703aef331c/out -C strip=debuginfo -L dependency=/project/target/release/build/unicode-ident/cceb6299c04331e8/out --extern proc_macro2=/project/target/release/build/proc-macro2/9d363180b33bcc2b/out/libproc_macro2-9d363180b33bcc2b.rmeta --cap-lints allow --force-warn=unused_crate_dependencies --check-cfg 'cfg(no_diagnostic_namespace)'`
+   Compiling aho-corasick v1.1.5
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name aho_corasick --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aho-corasick-1.1.5/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no --cfg 'feature="perf-literal"' --cfg 'feature="std"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("default", "logging", "perf-literal", "std"))' -C metadata=ae6118703fed4fdf -C extra-filename=-0ff7d35b6d55f6d3 --out-dir /project/target/release/build/aho-corasick/0ff7d35b6d55f6d3/out -C strip=debuginfo --extern memchr=/project/target/release/build/memchr/d52586f98c567dba/out/libmemchr-d52586f98c567dba.rmeta --cap-lints allow --force-warn=unused_crate_dependencies`
+   Compiling libc v0.2.191
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name build_script_build --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.191/build.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type bin --emit=dep-info,link -C embed-bitcode=no -C debug-assertions=off --cfg 'feature="default"' --cfg 'feature="std"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("align", "const-extern-fn", "default", "extra_traits", "rustc-dep-of-std", "rustc-std-workspace-core", "std", "use_std"))' -C metadata=6a7ccc220e187308 --out-dir /project/target/release/build/libc/0daee75d13467763/out -C strip=debuginfo --cap-lints allow --force-warn=unused_crate_dependencies`
+   Compiling pyo3-ffi v0.29.3
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name build_script_build --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pyo3-ffi-0.29.3/build.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type bin --emit=dep-info,link -C embed-bitcode=no -C debug-assertions=off --cfg 'feature="default"' --cfg 'feature="extension-module"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("abi3", "abi3-py310", "abi3-py311", "abi3-py312", "abi3-py313", "abi3-py314", "abi3-py315", "abi3-py38", "abi3-py39", "abi3t", "abi3t-py315", "default", "extension-module", "generate-import-lib"))' -C metadata=975dc17cac7bb92b --out-dir /project/target/release/build/pyo3-ffi/674f465df74b7335/out -C strip=debuginfo -L dependency=/project/target/release/build/target-lexicon/40d18c156f23a8cd/out --extern pyo3_build_config=/project/target/release/build/pyo3-build-config/d542d3cc0ccb66d8/out/libpyo3_build_config-d542d3cc0ccb66d8.rlib --cap-lints allow --force-warn=unused_crate_dependencies`
+     Running `/project/target/release/build/pyo3-ffi/674f465df74b7335/out/build_script_build`
+     Running `/project/target/release/build/libc/0daee75d13467763/out/build_script_build`
+   Compiling syn v2.0.119
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name syn --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/syn-2.0.119/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C embed-bitcode=no -C debug-assertions=off --cfg 'feature="clone-impls"' --cfg 'feature="default"' --cfg 'feature="derive"' --cfg 'feature="extra-traits"' --cfg 'feature="full"' --cfg 'feature="parsing"' --cfg 'feature="printing"' --cfg 'feature="proc-macro"' --cfg 'feature="visit-mut"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("clone-impls", "default", "derive", "extra-traits", "fold", "full", "parsing", "printing", "proc-macro", "test", "visit", "visit-mut"))' -C metadata=82ac542054012703 -C extra-filename=-d2065f8134ac599c --out-dir /project/target/release/build/syn/d2065f8134ac599c/out -C strip=debuginfo -L dependency=/project/target/release/build/proc-macro2/9d363180b33bcc2b/out -L dependency=/project/target/release/build/unicode-ident/cceb6299c04331e8/out --extern proc_macro2=/project/target/release/build/proc-macro2/9d363180b33bcc2b/out/libproc_macro2-9d363180b33bcc2b.rmeta --extern quote=/project/target/release/build/quote/cdf733703aef331c/out/libquote-cdf733703aef331c.rmeta --extern unicode_ident=/project/target/release/build/unicode-ident/cceb6299c04331e8/out/libunicode_ident-cceb6299c04331e8.rmeta --cap-lints allow --force-warn=unused_crate_dependencies`
+   Compiling heck v0.5.0
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name heck --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/heck-0.5.0/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C embed-bitcode=no -C debug-assertions=off --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values())' -C metadata=83671abcad9886ac -C extra-filename=-e0afd426495e2969 --out-dir /project/target/release/build/heck/e0afd426495e2969/out -C strip=debuginfo --cap-lints allow --force-warn=unused_crate_dependencies`
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name libc --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.191/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no --cfg 'feature="default"' --cfg 'feature="std"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("align", "const-extern-fn", "default", "extra_traits", "rustc-dep-of-std", "rustc-std-workspace-core", "std", "use_std"))' -C metadata=05ce624fa8801e6c -C extra-filename=-04822c0ab944ef2a --out-dir /project/target/release/build/libc/04822c0ab944ef2a/out -C strip=debuginfo --cap-lints allow --force-warn=unused_crate_dependencies --cfg linux_time_bits64 --check-cfg 'cfg(libc_deny_warnings)' --check-cfg 'cfg(emscripten_old_stat_abi)' --check-cfg 'cfg(emscripten_fsblkcnt_is_32bit)' --check-cfg 'cfg(emscripten_sigset_large)' --check-cfg 'cfg(emscripten_nfds_is_ulong)' --check-cfg 'cfg(espidf_picolibc)' --check-cfg 'cfg(espidf_time32)' --check-cfg 'cfg(freebsd10)' --check-cfg 'cfg(freebsd11)' --check-cfg 'cfg(freebsd12)' --check-cfg 'cfg(freebsd13)' --check-cfg 'cfg(freebsd14)' --check-cfg 'cfg(freebsd15)' --check-cfg 'cfg(libc_elfv2)' --check-cfg 'cfg(vxworks_lt_25_09)' --check-cfg 'cfg(libc_pauthtest)' --check-cfg 'cfg(gnu_file_offset_bits64)' --check-cfg 'cfg(gnu_time_bits64)' --check-cfg 'cfg(linux_time_bits64)' --check-cfg 'cfg(musl_v1_2)' --check-cfg 'cfg(musl32_time64)' --check-cfg 'cfg(musl_redir_time64)' --check-cfg 'cfg(uclibc32_time64)' --check-cfg 'cfg(target_os,values("switch","aix","ohos","hurd","rtems","visionos","nuttx","cygwin","qurt","qnx","helenos"))' --check-cfg 'cfg(target_env,values("illumos","wasi","aix","ohos","nto71_iosock"))' --check-cfg 'cfg(target_arch,values("loongarch64","mips32r6","mips64r6","csky"))'`
+   Compiling regex-automata v0.4.19
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name regex_automata --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-automata-0.4.19/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no --cfg 'feature="alloc"' --cfg 'feature="dfa-onepass"' --cfg 'feature="dfa-search"' --cfg 'feature="hybrid"' --cfg 'feature="meta"' --cfg 'feature="nfa"' --cfg 'feature="nfa-backtrack"' --cfg 'feature="nfa-pikevm"' --cfg 'feature="nfa-thompson"' --cfg 'feature="perf"' --cfg 'feature="perf-inline"' --cfg 'feature="perf-literal"' --cfg 'feature="perf-literal-multisubstring"' --cfg 'feature="perf-literal-substring"' --cfg 'feature="std"' --cfg 'feature="syntax"' --cfg 'feature="unicode"' --cfg 'feature="unicode-age"' --cfg 'feature="unicode-bool"' --cfg 'feature="unicode-case"' --cfg 'feature="unicode-gencat"' --cfg 'feature="unicode-perl"' --cfg 'feature="unicode-script"' --cfg 'feature="unicode-segment"' --cfg 'feature="unicode-word-boundary"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("alloc", "default", "dfa", "dfa-build", "dfa-onepass", "dfa-search", "hybrid", "internal-instrument", "internal-instrument-pikevm", "logging", "meta", "nfa", "nfa-backtrack", "nfa-pikevm", "nfa-thompson", "perf", "perf-inline", "perf-literal", "perf-literal-multisubstring", "perf-literal-substring", "std", "syntax", "unicode", "unicode-age", "unicode-bool", "unicode-case", "unicode-gencat", "unicode-perl", "unicode-script", "unicode-segment", "unicode-word-boundary"))' -C metadata=c5c06066ebc75440 -C extra-filename=-a614678e626e169f --out-dir /project/target/release/build/regex-automata/a614678e626e169f/out -C strip=debuginfo -L dependency=/project/target/release/build/memchr/d52586f98c567dba/out --extern aho_corasick=/project/target/release/build/aho-corasick/0ff7d35b6d55f6d3/out/libaho_corasick-0ff7d35b6d55f6d3.rmeta --extern memchr=/project/target/release/build/memchr/d52586f98c567dba/out/libmemchr-d52586f98c567dba.rmeta --extern regex_syntax=/project/target/release/build/regex-syntax/41650da45a5c9cbd/out/libregex_syntax-41650da45a5c9cbd.rmeta --cap-lints allow --force-warn=unused_crate_dependencies`
+   Compiling pyo3-macros-backend v0.29.3
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name pyo3_macros_backend --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pyo3-macros-backend-0.29.3/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C embed-bitcode=no -C debug-assertions=off --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("experimental-async", "experimental-inspect"))' -C metadata=54c7e994ecb09700 -C extra-filename=-6cf6fc54f970137e --out-dir /project/target/release/build/pyo3-macros-backend/6cf6fc54f970137e/out -C strip=debuginfo -L dependency=/project/target/release/build/proc-macro2/9d363180b33bcc2b/out -L dependency=/project/target/release/build/quote/cdf733703aef331c/out -L dependency=/project/target/release/build/unicode-ident/cceb6299c04331e8/out --extern heck=/project/target/release/build/heck/e0afd426495e2969/out/libheck-e0afd426495e2969.rmeta --extern proc_macro2=/project/target/release/build/proc-macro2/9d363180b33bcc2b/out/libproc_macro2-9d363180b33bcc2b.rmeta --extern quote=/project/target/release/build/quote/cdf733703aef331c/out/libquote-cdf733703aef331c.rmeta --extern syn=/project/target/release/build/syn/d2065f8134ac599c/out/libsyn-d2065f8134ac599c.rmeta --cap-lints allow --force-warn=unused_crate_dependencies`
+   Compiling pyo3 v0.29.3
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name build_script_build --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pyo3-0.29.3/build.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type bin --emit=dep-info,link -C embed-bitcode=no -C debug-assertions=off --cfg 'feature="extension-module"' --cfg 'feature="macros"' --cfg 'feature="pyo3-macros"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("abi3", "abi3-py310", "abi3-py311", "abi3-py312", "abi3-py313", "abi3-py314", "abi3-py315", "abi3-py38", "abi3-py39", "abi3t", "abi3t-py315", "anyhow", "arc_lock", "auto-initialize", "bigdecimal", "bytes", "chrono", "chrono-local", "chrono-tz", "default", "either", "experimental-async", "experimental-inspect", "extension-module", "eyre", "full", "generate-import-lib", "hashbrown", "indexmap", "inventory", "jiff-02", "lock_api", "macros", "multiple-pymethods", "nightly", "num-bigint", "num-complex", "num-rational", "ordered-float", "parking_lot", "py-clone", "pyo3-macros", "rust_decimal", "serde", "smallvec", "time", "uuid"))' -C metadata=46947aa6486d0189 --out-dir /project/target/release/build/pyo3/66d8c78c8fd5811a/out -C strip=debuginfo -L dependency=/project/target/release/build/target-lexicon/40d18c156f23a8cd/out --extern pyo3_build_config=/project/target/release/build/pyo3-build-config/d542d3cc0ccb66d8/out/libpyo3_build_config-d542d3cc0ccb66d8.rlib --cap-lints allow --force-warn=unused_crate_dependencies`
+   Compiling bit-vec v0.8.0
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name bit_vec --edition=2015 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bit-vec-0.8.0/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no --cfg 'feature="std"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("borsh", "borsh_std", "default", "miniserde", "nanoserde", "serde", "serde_no_std", "serde_std", "std"))' -C metadata=29e50db8cef13e7f -C extra-filename=-56db4f92565e5d6b --out-dir /project/target/release/build/bit-vec/56db4f92565e5d6b/out -C strip=debuginfo --cap-lints allow --force-warn=unused_crate_dependencies`
+   Compiling bit-set v0.8.0
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name bit_set --edition=2015 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bit-set-0.8.0/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no --cfg 'feature="std"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("default", "serde", "std"))' -C metadata=7991c8d1d5379a42 -C extra-filename=-d044d80bd0cbc803 --out-dir /project/target/release/build/bit-set/d044d80bd0cbc803/out -C strip=debuginfo --extern bit_vec=/project/target/release/build/bit-vec/56db4f92565e5d6b/out/libbit_vec-56db4f92565e5d6b.rmeta --cap-lints allow --force-warn=unused_crate_dependencies`
+     Running `/project/target/release/build/pyo3/66d8c78c8fd5811a/out/build_script_build`
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name pyo3_ffi --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pyo3-ffi-0.29.3/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no --cfg 'feature="default"' --cfg 'feature="extension-module"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("abi3", "abi3-py310", "abi3-py311", "abi3-py312", "abi3-py313", "abi3-py314", "abi3-py315", "abi3-py38", "abi3-py39", "abi3t", "abi3t-py315", "default", "extension-module", "generate-import-lib"))' -C metadata=3c215ee49f6c56dc -C extra-filename=-f156a16d7a2828e4 --out-dir /project/target/release/build/pyo3-ffi/f156a16d7a2828e4/out -C strip=debuginfo --extern libc=/project/target/release/build/libc/04822c0ab944ef2a/out/liblibc-04822c0ab944ef2a.rmeta --cap-lints allow --force-warn=unused_crate_dependencies --cfg Py_3_8 --cfg Py_3_9 --cfg Py_3_10 --cfg Py_3_11 --cfg Py_3_12 --cfg Py_3_13 --cfg const_is_null --cfg fn_ptr_eq --cfg from_bytes_with_nul_error --cfg cfg_select --check-cfg 'cfg(Py_LIMITED_API)' --check-cfg 'cfg(Py_GIL_DISABLED)' --check-cfg 'cfg(PyPy)' --check-cfg 'cfg(GraalPy)' --check-cfg 'cfg(RustPython)' --check-cfg 'cfg(py_sys_config, values("Py_DEBUG", "Py_REF_DEBUG", "Py_TRACE_REFS", "COUNT_ALLOCS"))' --check-cfg 'cfg(Py_3_8)' --check-cfg 'cfg(Py_3_9)' --check-cfg 'cfg(Py_3_10)' --check-cfg 'cfg(Py_3_11)' --check-cfg 'cfg(Py_3_12)' --check-cfg 'cfg(Py_3_13)' --check-cfg 'cfg(Py_3_14)' --check-cfg 'cfg(Py_3_15)' --check-cfg 'cfg(Py_3_16)' --check-cfg 'cfg(const_is_null)' --check-cfg 'cfg(fn_ptr_eq)' --check-cfg 'cfg(from_bytes_with_nul_error)' --check-cfg 'cfg(cfg_select)'`
+   Compiling once_cell v1.21.4
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name once_cell --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/once_cell-1.21.4/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no --cfg 'feature="alloc"' --cfg 'feature="default"' --cfg 'feature="race"' --cfg 'feature="std"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("alloc", "atomic-polyfill", "critical-section", "default", "parking_lot", "portable-atomic", "race", "std", "unstable"))' -C metadata=2cc92aa42622c198 -C extra-filename=-7f3be20b23d2bf3b --out-dir /project/target/release/build/once_cell/7f3be20b23d2bf3b/out -C strip=debuginfo --cap-lints allow --force-warn=unused_crate_dependencies`
+   Compiling fancy-regex v0.19.2
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name fancy_regex --edition=2018 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fancy-regex-0.19.2/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no --cfg 'feature="default"' --cfg 'feature="perf"' --cfg 'feature="std"' --cfg 'feature="unicode"' --cfg 'feature="variable-lookbehinds"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("default", "leftmost_longest", "perf", "perf-dfa-full", "std", "track_caller", "unicode", "variable-lookbehinds"))' -C metadata=47b7871eace9ddbd -C extra-filename=-aace15c69b677a28 --out-dir /project/target/release/build/fancy-regex/aace15c69b677a28/out -C strip=debuginfo -L dependency=/project/target/release/build/aho-corasick/0ff7d35b6d55f6d3/out -L dependency=/project/target/release/build/bit-vec/56db4f92565e5d6b/out -L dependency=/project/target/release/build/memchr/d52586f98c567dba/out -L dependency=/project/target/release/build/regex-syntax/41650da45a5c9cbd/out --extern bit_set=/project/target/release/build/bit-set/d044d80bd0cbc803/out/libbit_set-d044d80bd0cbc803.rmeta --extern regex_automata=/project/target/release/build/regex-automata/a614678e626e169f/out/libregex_automata-a614678e626e169f.rmeta --extern regex_syntax=/project/target/release/build/regex-syntax/41650da45a5c9cbd/out/libregex_syntax-41650da45a5c9cbd.rmeta --cap-lints allow --force-warn=unused_crate_dependencies`
+   Compiling bstr v1.14.0
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name bstr --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bstr-1.14.0/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no --cfg 'feature="alloc"' --cfg 'feature="default"' --cfg 'feature="std"' --cfg 'feature="unicode"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("alloc", "default", "serde", "std", "unicode"))' -C metadata=086e9fa2bea263eb -C extra-filename=-40251dd074d4c9d7 --out-dir /project/target/release/build/bstr/40251dd074d4c9d7/out -C strip=debuginfo -L dependency=/project/target/release/build/aho-corasick/0ff7d35b6d55f6d3/out -L dependency=/project/target/release/build/memchr/d52586f98c567dba/out -L dependency=/project/target/release/build/regex-syntax/41650da45a5c9cbd/out --extern memchr=/project/target/release/build/memchr/d52586f98c567dba/out/libmemchr-d52586f98c567dba.rmeta --extern regex_automata=/project/target/release/build/regex-automata/a614678e626e169f/out/libregex_automata-a614678e626e169f.rmeta --cap-lints allow --force-warn=unused_crate_dependencies`
+   Compiling pyo3-macros v0.29.3
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name pyo3_macros --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pyo3-macros-0.29.3/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type proc-macro --emit=dep-info,link -C prefer-dynamic -C embed-bitcode=no -C debug-assertions=off --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("experimental-async", "experimental-inspect", "multiple-pymethods"))' -C metadata=a831b0d2bc6f4aea -C extra-filename=-3d47e6b7c5a461e7 --out-dir /project/target/release/build/pyo3-macros/3d47e6b7c5a461e7/out -C strip=debuginfo -L dependency=/project/target/release/build/heck/e0afd426495e2969/out -L dependency=/project/target/release/build/proc-macro2/9d363180b33bcc2b/out -L dependency=/project/target/release/build/quote/cdf733703aef331c/out -L dependency=/project/target/release/build/syn/d2065f8134ac599c/out -L dependency=/project/target/release/build/unicode-ident/cceb6299c04331e8/out --extern proc_macro2=/project/target/release/build/proc-macro2/9d363180b33bcc2b/out/libproc_macro2-9d363180b33bcc2b.rlib --extern pyo3_macros_backend=/project/target/release/build/pyo3-macros-backend/6cf6fc54f970137e/out/libpyo3_macros_backend-6cf6fc54f970137e.rlib --extern quote=/project/target/release/build/quote/cdf733703aef331c/out/libquote-cdf733703aef331c.rlib --extern syn=/project/target/release/build/syn/d2065f8134ac599c/out/libsyn-d2065f8134ac599c.rlib --extern proc_macro --cap-lints allow --force-warn=unused_crate_dependencies`
+   Compiling regex v1.13.2
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name regex --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-1.13.2/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no --cfg 'feature="default"' --cfg 'feature="perf"' --cfg 'feature="perf-backtrack"' --cfg 'feature="perf-cache"' --cfg 'feature="perf-dfa"' --cfg 'feature="perf-inline"' --cfg 'feature="perf-literal"' --cfg 'feature="perf-onepass"' --cfg 'feature="std"' --cfg 'feature="unicode"' --cfg 'feature="unicode-age"' --cfg 'feature="unicode-bool"' --cfg 'feature="unicode-case"' --cfg 'feature="unicode-gencat"' --cfg 'feature="unicode-perl"' --cfg 'feature="unicode-script"' --cfg 'feature="unicode-segment"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("default", "logging", "pattern", "perf", "perf-backtrack", "perf-cache", "perf-dfa", "perf-dfa-full", "perf-inline", "perf-literal", "perf-onepass", "std", "unicode", "unicode-age", "unicode-bool", "unicode-case", "unicode-gencat", "unicode-perl", "unicode-script", "unicode-segment", "unstable", "use_std"))' -C metadata=bb9b1c7b9c6f0576 -C extra-filename=-2a51ab3b50a5863c --out-dir /project/target/release/build/regex/2a51ab3b50a5863c/out -C strip=debuginfo -L dependency=/project/target/release/build/aho-corasick/0ff7d35b6d55f6d3/out -L dependency=/project/target/release/build/memchr/d52586f98c567dba/out -L dependency=/project/target/release/build/regex-syntax/41650da45a5c9cbd/out --extern aho_corasick=/project/target/release/build/aho-corasick/0ff7d35b6d55f6d3/out/libaho_corasick-0ff7d35b6d55f6d3.rmeta --extern memchr=/project/target/release/build/memchr/d52586f98c567dba/out/libmemchr-d52586f98c567dba.rmeta --extern regex_automata=/project/target/release/build/regex-automata/a614678e626e169f/out/libregex_automata-a614678e626e169f.rmeta --extern regex_syntax=/project/target/release/build/regex-syntax/41650da45a5c9cbd/out/libregex_syntax-41650da45a5c9cbd.rmeta --cap-lints allow --force-warn=unused_crate_dependencies`
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name pyo3 --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pyo3-0.29.3/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no --cfg 'feature="extension-module"' --cfg 'feature="macros"' --cfg 'feature="pyo3-macros"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("abi3", "abi3-py310", "abi3-py311", "abi3-py312", "abi3-py313", "abi3-py314", "abi3-py315", "abi3-py38", "abi3-py39", "abi3t", "abi3t-py315", "anyhow", "arc_lock", "auto-initialize", "bigdecimal", "bytes", "chrono", "chrono-local", "chrono-tz", "default", "either", "experimental-async", "experimental-inspect", "extension-module", "eyre", "full", "generate-import-lib", "hashbrown", "indexmap", "inventory", "jiff-02", "lock_api", "macros", "multiple-pymethods", "nightly", "num-bigint", "num-complex", "num-rational", "ordered-float", "parking_lot", "py-clone", "pyo3-macros", "rust_decimal", "serde", "smallvec", "time", "uuid"))' -C metadata=50a39842c72ee9ca -C extra-filename=-8a22b20230c1bc64 --out-dir /project/target/release/build/pyo3/8a22b20230c1bc64/out -C strip=debuginfo -L dependency=/project/target/release/build/libc/04822c0ab944ef2a/out --extern libc=/project/target/release/build/libc/04822c0ab944ef2a/out/liblibc-04822c0ab944ef2a.rmeta --extern once_cell=/project/target/release/build/once_cell/7f3be20b23d2bf3b/out/libonce_cell-7f3be20b23d2bf3b.rmeta --extern pyo3_ffi=/project/target/release/build/pyo3-ffi/f156a16d7a2828e4/out/libpyo3_ffi-f156a16d7a2828e4.rmeta --extern pyo3_macros=/project/target/release/build/pyo3-macros/3d47e6b7c5a461e7/out/libpyo3_macros-3d47e6b7c5a461e7.so --cap-lints allow --force-warn=unused_crate_dependencies --cfg Py_3_8 --cfg Py_3_9 --cfg Py_3_10 --cfg Py_3_11 --cfg Py_3_12 --cfg Py_3_13 --cfg const_is_null --cfg fn_ptr_eq --cfg from_bytes_with_nul_error --cfg cfg_select --check-cfg 'cfg(Py_LIMITED_API)' --check-cfg 'cfg(Py_GIL_DISABLED)' --check-cfg 'cfg(PyPy)' --check-cfg 'cfg(GraalPy)' --check-cfg 'cfg(RustPython)' --check-cfg 'cfg(py_sys_config, values("Py_DEBUG", "Py_REF_DEBUG", "Py_TRACE_REFS", "COUNT_ALLOCS"))' --check-cfg 'cfg(Py_3_8)' --check-cfg 'cfg(Py_3_9)' --check-cfg 'cfg(Py_3_10)' --check-cfg 'cfg(Py_3_11)' --check-cfg 'cfg(Py_3_12)' --check-cfg 'cfg(Py_3_13)' --check-cfg 'cfg(Py_3_14)' --check-cfg 'cfg(Py_3_15)' --check-cfg 'cfg(Py_3_16)' --check-cfg 'cfg(const_is_null)' --check-cfg 'cfg(fn_ptr_eq)' --check-cfg 'cfg(from_bytes_with_nul_error)' --check-cfg 'cfg(cfg_select)'`
+   Compiling rustc-hash v2.1.5
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name rustc_hash --edition=2021 /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustc-hash-2.1.5/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no --cfg 'feature="default"' --cfg 'feature="std"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("default", "nightly", "rand", "std"))' -C metadata=c70d1cd01e244ea8 -C extra-filename=-53800c4172488213 --out-dir /project/target/release/build/rustc-hash/53800c4172488213/out -C strip=debuginfo --cap-lints allow --force-warn=unused_crate_dependencies`
+   Compiling tiktoken v0.14.0 (/project)
+     Running `/root/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustc --crate-name tiktoken --edition=2024 src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type cdylib --emit=dep-info,link -C opt-level=3 -C embed-bitcode=no --cfg 'feature="default"' --cfg 'feature="pyo3"' --cfg 'feature="python"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("default", "pyo3", "python"))' -C metadata=e5fd76d3116c5bc0 --out-dir /project/target/release/build/tiktoken/4b48474b305289d3/out -C strip=debuginfo -L dependency=/project/target/release/build/aho-corasick/0ff7d35b6d55f6d3/out -L dependency=/project/target/release/build/bit-set/d044d80bd0cbc803/out -L dependency=/project/target/release/build/bit-vec/56db4f92565e5d6b/out -L dependency=/project/target/release/build/libc/04822c0ab944ef2a/out -L dependency=/project/target/release/build/memchr/d52586f98c567dba/out -L dependency=/project/target/release/build/once_cell/7f3be20b23d2bf3b/out -L dependency=/project/target/release/build/pyo3-ffi/f156a16d7a2828e4/out -L dependency=/project/target/release/build/pyo3-macros/3d47e6b7c5a461e7/out -L dependency=/project/target/release/build/regex-automata/a614678e626e169f/out -L dependency=/project/target/release/build/regex-syntax/41650da45a5c9cbd/out --extern bstr=/project/target/release/build/bstr/40251dd074d4c9d7/out/libbstr-40251dd074d4c9d7.rlib --extern fancy_regex=/project/target/release/build/fancy-regex/aace15c69b677a28/out/libfancy_regex-aace15c69b677a28.rlib --extern pyo3=/project/target/release/build/pyo3/8a22b20230c1bc64/out/libpyo3-8a22b20230c1bc64.rlib --extern regex=/project/target/release/build/regex/2a51ab3b50a5863c/out/libregex-2a51ab3b50a5863c.rlib --extern rustc_hash=/project/target/release/build/rustc-hash/53800c4172488213/out/librustc_hash-53800c4172488213.rlib --force-warn=unused_crate_dependencies`
+warning: use of deprecated associated constant `pyo3::impl_::deprecated::HasAutomaticFromPyObject::<true>::MSG`: The `FromPyObject` implementation for `#[pyclass]` types which implement `Clone` is changing to an opt-in option. Use `#[pyclass(from_py_object)]` to opt-in to the `FromPyObject` derive now, or `#[pyclass(skip_from_py_object)]` to skip the `FromPyObject` implementation.
+   --> src/lib.rs:318:32
+    |
+318 | #[cfg_attr(feature = "python", pyclass(frozen))]
+    |                                ^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(deprecated)]` on by default
+    = note: this warning originates in the attribute macro `pyclass` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: `tiktoken` (lib) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 13.38s
+Copying rust artifact from target/release/libtiktoken.so to build/lib.linux-x86_64-cpython-313/tiktoken/_tiktoken.cpython-313-x86_64-linux-gnu.so
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/tiktoken
+copying build/lib.linux-x86_64-cpython-313/tiktoken/registry.py -> build/bdist.linux-x86_64/wheel/./tiktoken
+copying build/lib.linux-x86_64-cpython-313/tiktoken/model.py -> build/bdist.linux-x86_64/wheel/./tiktoken
+copying build/lib.linux-x86_64-cpython-313/tiktoken/core.py -> build/bdist.linux-x86_64/wheel/./tiktoken
+copying build/lib.linux-x86_64-cpython-313/tiktoken/_tiktoken.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./tiktoken
+copying build/lib.linux-x86_64-cpython-313/tiktoken/_educational.py -> build/bdist.linux-x86_64/wheel/./tiktoken
+copying build/lib.linux-x86_64-cpython-313/tiktoken/__init__.py -> build/bdist.linux-x86_64/wheel/./tiktoken
+copying build/lib.linux-x86_64-cpython-313/tiktoken/load.py -> build/bdist.linux-x86_64/wheel/./tiktoken
+copying build/lib.linux-x86_64-cpython-313/tiktoken/py.typed -> build/bdist.linux-x86_64/wheel/./tiktoken
+creating build/bdist.linux-x86_64/wheel/tiktoken_ext
+copying build/lib.linux-x86_64-cpython-313/tiktoken_ext/openai_public.py -> build/bdist.linux-x86_64/wheel/./tiktoken_ext
+running install_egg_info
+Copying tiktoken.egg-info to build/bdist.linux-x86_64/wheel/./tiktoken-0.14.0-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/tiktoken-0.14.0.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-fosuune4/tiktoken-0.14.0-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'tiktoken/__init__.py'
+adding 'tiktoken/_educational.py'
+adding 'tiktoken/_tiktoken.cpython-313-x86_64-linux-gnu.so'
+adding 'tiktoken/core.py'
+adding 'tiktoken/load.py'
+adding 'tiktoken/model.py'
+adding 'tiktoken/py.typed'
+adding 'tiktoken/registry.py'
+adding 'tiktoken-0.14.0.dist-info/licenses/LICENSE'
+adding 'tiktoken_ext/openai_public.py'
+adding 'tiktoken-0.14.0.dist-info/METADATA'
+adding 'tiktoken-0.14.0.dist-info/WHEEL'
+adding 'tiktoken-0.14.0.dist-info/top_level.txt'
+adding 'tiktoken-0.14.0.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+Successfully built tiktoken-0.14.0-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-b5a2d543-0d74-4417-aa46-3770798ccc32:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/tiktoken.qiuz2tgh/stock/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                      ✓ 16.60s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/tiktoken-0.14.0-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing tiktoken-0.14.0-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/tiktoken-0.14.0-cp313-cp313-manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-b5a2d543-0d74-4417-aa46-3770798ccc32:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/tiktoken.qiuz2tgh/stock/repaired_wheel
+
+                                                                       ✓ 0.69s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + pip install virtualenv -c /constraints.txt
+Collecting virtualenv
+  Downloading virtualenv-21.17.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting distlib<1,>=0.4.3 (from virtualenv)
+  Downloading distlib-0.4.4-py2.py3-none-any.whl.metadata (5.3 kB)
+Collecting filelock<5,>=3.24.2 (from virtualenv)
+  Downloading filelock-4.4.1-py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: packaging>=26.3 in /opt/_internal/cpython-3.13.18/lib/python3.13/site-packages (from virtualenv) (26.4)
+Collecting platformdirs<5,>=4.4 (from virtualenv)
+  Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+Collecting python-discovery>=1.6.1 (from virtualenv)
+  Downloading python_discovery-1.9.11-py3-none-any.whl.metadata (4.2 kB)
+Downloading virtualenv-21.17.0-py3-none-any.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 50.3 MB/s  0:00:00
+Downloading distlib-0.4.4-py2.py3-none-any.whl (472 kB)
+Downloading filelock-4.4.1-py3-none-any.whl (245 kB)
+Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+Downloading python_discovery-1.9.11-py3-none-any.whl (100 kB)
+Installing collected packages: distlib, platformdirs, filelock, python-discovery, virtualenv
+
+Successfully installed distlib-0.4.4 filelock-4.4.1 platformdirs-4.14.10 python-discovery-1.9.11 virtualenv-21.17.0
+    + mktemp -d
+    + python -m virtualenv --no-periodic-update --pip=embed --no-setuptools /tmp/tmp.JTf9cCLRwz/venv
+created virtual environment CPython3.13.18.final.0-64-x86_64 in 241ms
+  creator CPython3Posix(dest=/tmp/tmp.JTf9cCLRwz/venv, clear=False, no_vcs_ignore=False, venv_redirect=None, global=False)
+  seeder FromAppData(download=False, pip=embed, via=copy, app_data_dir=/root/.cache/virtualenv)
+    added seed packages: pip==26.3
+  activators BashActivator,CShellActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator,XonshActivator
+    + sh -c 'pip install pytest hypothesis'
+Collecting pytest
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting hypothesis
+  Downloading hypothesis-6.177.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.4 kB)
+Collecting iniconfig>=2 (from pytest)
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest)
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest)
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting sortedcontainers<3.0.0,>=2.1.0 (from hypothesis)
+  Downloading sortedcontainers-2.4.0-py2.py3-none-any.whl.metadata (10 kB)
+Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading hypothesis-6.177.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 32.8 MB/s  0:00:00
+Downloading sortedcontainers-2.4.0-py2.py3-none-any.whl (29 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 22.6 MB/s  0:00:00
+Installing collected packages: sortedcontainers, pygments, pluggy, packaging, iniconfig, hypothesis, pytest
+
+Successfully installed hypothesis-6.177.0 iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 sortedcontainers-2.4.0
+    + pip install /tmp/cibuildwheel/repaired_wheel/tiktoken-0.14.0-cp313-cp313-manylinux_2_28_x86_64.whl
+Processing /tmp/cibuildwheel/repaired_wheel/tiktoken-0.14.0-cp313-cp313-manylinux_2_28_x86_64.whl
+Collecting regex (from tiktoken==0.14.0)
+  Downloading regex-2026.12.10-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (42 kB)
+Collecting requests (from tiktoken==0.14.0)
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting charset_normalizer<4,>=2 (from requests->tiktoken==0.14.0)
+  Downloading charset_normalizer-3.5.3-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+Collecting idna<4,>=2.5 (from requests->tiktoken==0.14.0)
+  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests->tiktoken==0.14.0)
+  Downloading urllib3-2.8.1-py3-none-any.whl.metadata (6.9 kB)
+Collecting certifi>=2023.5.7 (from requests->tiktoken==0.14.0)
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Downloading regex-2026.12.10-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (824 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 824.6/824.6 kB 22.7 MB/s  0:00:00
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading charset_normalizer-3.5.3-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (256 kB)
+Downloading idna-3.22-py3-none-any.whl (70 kB)
+Downloading urllib3-2.8.1-py3-none-any.whl (137 kB)
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Installing collected packages: urllib3, regex, idna, charset_normalizer, certifi, requests, tiktoken
+
+Successfully installed certifi-2026.11.20 charset_normalizer-3.5.3 idna-3.22 regex-2026.12.10 requests-2.34.2 tiktoken-0.14.0 urllib3-2.8.1
+    + mkdir -p /tmp/tmp.JTf9cCLRwz/test_cwd
+    + mkdir -p /tmp/tmp.JTf9cCLRwz/test_cwd
+    + sh -c 'pytest /project/tests --import-mode=append'
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: /project
+configfile: pyproject.toml
+plugins: hypothesis-6.177.0
+collected 33 items
+
+../../../project/tests/test_encoding.py .........................        [ 75%]
+../../../project/tests/test_misc.py ..                                   [ 81%]
+../../../project/tests/test_offsets.py ..                                [ 87%]
+../../../project/tests/test_pickle.py .                                  [ 90%]
+../../../project/tests/test_simple_public.py ...                         [100%]
+
+============================== 33 passed in 5.32s ==============================
+    + rm -rf /tmp/tmp.JTf9cCLRwz
+    + mkdir -p /output
+    + mv /tmp/cibuildwheel/repaired_wheel/tiktoken-0.14.0-cp313-cp313-manylinux_2_28_x86_64.whl /output
+
+                                                                      ✓ 12.06s
+
+✓ cp313-manylinux_x86_64 finished in 29 seconds
+Copying wheels back to host...
+
++ docker cp cibuildwheel-b5a2d543-0d74-4417-aa46-3770798ccc32:/output/. /srv/manylinux-trial/tmp/tiktoken.qiuz2tgh/stock/wheelhouse
+
+                                                                       ✓ 0.02s
+
+1 wheel produced in 46 seconds
+
+  cp313-manylinux_x86_64: tiktoken-0.14.0-cp313-cp313-manylinux_2_28_x86_64.whl 1.1 MB in 29 seconds, SHA256=17ef18be07b4c9bdfa94b2feacb52456620645b157a95ef389f684c37717eecd
+

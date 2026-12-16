@@ -1,0 +1,92 @@
+["docker", "run", "--rm", "--platform=linux/amd64", "--pull=never", "--cpus=4", "--cpuset-cpus=4,5,6,7", "--label=org.hardening-census.trial=pandas", "--mount", "type=bind,source=/srv/manylinux-trial/tmp/pandas.kutpngt7/src,target=/input,readonly", "--mount", "type=bind,source=/srv/manylinux-trial/tmp/pandas.kutpngt7/sdist,target=/sdist", "-e", "TMPDIR=/var/tmp", "quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e", "bash", "-euc", "mkdir /var/tmp/source; cp -a /input/. /var/tmp/source/; cd /var/tmp/source; git -c safe.directory=/var/tmp/source status --short; export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=safe.directory GIT_CONFIG_VALUE_0=/var/tmp/source; /opt/python/cp313-cp313/bin/python -Im pip install build; /opt/python/cp313-cp313/bin/python -Im build --sdist --outdir /sdist"]
+Requirement already satisfied: build in /opt/python/cp313-cp313/lib/python3.13/site-packages (1.6.1)
+Requirement already satisfied: packaging>=24.0 in /opt/python/cp313-cp313/lib/python3.13/site-packages (from build) (26.4)
+Requirement already satisfied: pyproject_hooks in /opt/python/cp313-cp313/lib/python3.13/site-packages (from build) (1.3.3)
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - Cython>3.1.0,<4
+  - meson-python>=0.19.0,<1
+  - meson>=1.2.3,<2
+  - numpy>=2.0.0,!=2.5.0
+  - versioneer[toml]
+  - wheel
+* Getting build dependencies for sdist...
+* Installing packages in isolated environment:
+  - ninja >= 1.8.2
+* Installed build dependency versions:
+  - cython==3.3.2
+  - meson==1.12.1
+  - meson-python==0.22.1
+  - ninja==1.13.2
+  - numpy==2.5.5
+  - versioneer==0.30
+  - wheel==0.48.0
+* Building sdist...
++ meson setup /var/tmp/source /var/tmp/source/.mesonpy-_jxwlmcx -Dbuildtype=release -Db_ndebug=if-release -Db_vscrt=md --native-file=/var/tmp/source/.mesonpy-_jxwlmcx/meson-python-native-file.ini
+The Meson build system
+Version: 1.12.1
+Source dir: /var/tmp/source
+Build dir: /var/tmp/source/.mesonpy-_jxwlmcx
+Build type: native build
+Program python found: YES
+Project name: pandas
+Project version: 3.1.2
+C compiler for the host machine: cc (gcc 14.2.1 "cc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)")
+C linker for the host machine: cc ld.bfd 10.1
+C++ compiler for the host machine: c++ (gcc 14.2.1 "c++ (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)")
+C++ linker for the host machine: c++ ld.bfd 10.1
+Cython compiler for the host machine: cython (cython 3.3.2)
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Program python found: YES (/var/tmp/build-env-4wfy45re/bin/python)
+Found pkg-config: YES (/usr/bin/pkg-config) 1.4.2
+Run-time dependency python found: YES 3.13
+Library m found: YES
+Downloading fast_float source from https://github.com/fastfloat/fast_float/archive/refs/tags/v8.2.10.tar.gz
+
+Executing subproject fast_float for machine: host 
+
+fast_float| Project name: fast_float
+fast_float| Project version: 8.2.10
+fast_float| C++ compiler for the host machine: c++ (gcc 14.2.1 "c++ (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)")
+fast_float| C++ linker for the host machine: c++ ld.bfd 10.1
+fast_float| Build targets in project: 12
+fast_float| Subproject fast_float finished.
+
+Found CMake: /usr/local/bin/cmake (4.5.1)
+Run-time dependency xsimd found: NO  (tried pkg-config and cmake)
+Looking for a fallback subproject for the dependency xsimd
+Downloading xsimd source from https://github.com/xtensor-stack/xsimd/archive/refs/tags/14.2.0.tar.gz
+
+Executing subproject xsimd for machine: host 
+
+xsimd| Project name: xsimd
+xsimd| Project version: 14.2.0
+xsimd| C++ compiler for the host machine: c++ (gcc 14.2.1 "c++ (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)")
+xsimd| C++ linker for the host machine: c++ ld.bfd 10.1
+xsimd| Build targets in project: 12
+xsimd| Subproject xsimd finished.
+
+Dependency xsimd for host machine found: YES 14.2.0 (overridden)
+Configuring pandas_simd_config.h using configuration
+Run-time dependency python found: YES 3.13
+Build targets in project: 58
+
+pandas 3.1.2
+
+  Subprojects (for host machine)
+    fast_float  : YES
+    xsimd       : YES
+
+  User defined options
+    Native files: /var/tmp/source/.mesonpy-_jxwlmcx/meson-python-native-file.ini
+    b_ndebug    : if-release
+    b_vscrt     : md
+    buildtype   : release
+
+Found ninja-1.13.2.git.kitware.jobserver-pipe-1 at /var/tmp/build-env-4wfy45re/bin/ninja
++ meson dist --allow-dirty --no-tests --formats gztar --include-subprojects
+Running custom dist script '/var/tmp/build-env-4wfy45re/bin/python /var/tmp/source/generate_version.py -o _version_meson.py'
+Created /var/tmp/source/.mesonpy-_jxwlmcx/meson-dist/pandas-3.1.2.tar.gz
+Successfully built pandas-3.1.2.tar.gz

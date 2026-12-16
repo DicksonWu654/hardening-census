@@ -1,0 +1,559 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/multidict.bzqarky8/stock/wheelhouse"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/multidict.bzqarky8/src/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: 
+    requires_python: >=3.11
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/multidict.bzqarky8/stock/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/multidict.bzqarky8/src
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: yum install -y libffi-devel || apk add --upgrade libffi-dev || apt-get install libffi-dev
+  before_build: 
+  before_test: 
+  build_frontend: build[uv]
+  build_verbosity: 0
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=4,5,6,7', '--label=org.hardening-census.trial=multidict')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+  manylinux_images: 
+    x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: pytest -m "not leaks and not hypothesis and not capi" --no-cov {project}/tests
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+    -r
+    requirements/pytest.txt
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/multidict.bzqarky8/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e --format '{{.Os}}/{{.Architecture}}'
+091d82220f8e71f241ffef5b43a66675fe8dcb1680feb5efa733ada501edb3cf
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.70s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.10s
+Running before_all...
+
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + sh -c 'yum install -y libffi-devel || apk add --upgrade libffi-dev || apt-get install libffi-dev'
+AlmaLinux 8 - BaseOS                             76 MB/s | 127 MB     00:01    
+AlmaLinux 8 - AppStream                          45 MB/s |  37 MB     00:00    
+AlmaLinux 8 - Extras                            115 kB/s |  24 kB     00:00    
+AlmaLinux 8 - PowerTools                         17 MB/s | 7.5 MB     00:00    
+Extra Packages for Enterprise Linux 8 - x86_64   28 MB/s |  14 MB     00:00    
+Dependencies resolved.
+================================================================================
+ Package              Architecture   Version               Repository      Size
+================================================================================
+Installing:
+ libffi-devel         x86_64         3.1-24.el8            baseos          28 k
+
+Transaction Summary
+================================================================================
+Install  1 Package
+
+Total download size: 28 k
+Installed size: 27 k
+Downloading Packages:
+libffi-devel-3.1-24.el8.x86_64.rpm              345 kB/s |  28 kB     00:00    
+--------------------------------------------------------------------------------
+Total                                           171 kB/s |  28 kB     00:00     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Installing       : libffi-devel-3.1-24.el8.x86_64                         1/1 
+  Running scriptlet: libffi-devel-3.1-24.el8.x86_64                         1/1 
+install-info: No such file or directory for /usr/share/info/libffi.info.gz
+
+  Verifying        : libffi-devel-3.1-24.el8.x86_64                         1/1 
+
+Installed:
+  libffi-devel-3.1-24.el8.x86_64                                                
+
+Complete!
+
+                                                                      ✓ 27.52s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which uv
+
+                                                                       ✓ 0.08s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel --installer=uv
+* Creating isolated environment: venv+uv...
+  Using external uv from /usr/local/bin/uv
+* Installing packages in isolated environment:
+  - setuptools >= 77.0
+* Getting build dependencies for wheel...
+*********************
+* Accelerated build *
+*********************
+running egg_info
+creating multidict.egg-info
+writing multidict.egg-info/PKG-INFO
+writing dependency_links to multidict.egg-info/dependency_links.txt
+writing top-level names to multidict.egg-info/top_level.txt
+writing manifest file 'multidict.egg-info/SOURCES.txt'
+reading manifest file 'multidict.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '*.pyc' found anywhere in distribution
+warning: no previously-included files found matching 'multidict/_multidict.html'
+warning: no previously-included files found matching 'multidict/_testcyapi.c'
+warning: no previously-included files found matching 'multidict/_testcyapi.html'
+warning: no previously-included files found matching 'multidict/*.so'
+warning: no previously-included files found matching 'multidict/*.pyd'
+no previously-included directories found matching 'docs/_build'
+adding license file 'LICENSE'
+writing manifest file 'multidict.egg-info/SOURCES.txt'
+* Installed build dependency versions:
+  - setuptools==84.2.1
+* Building wheel...
+*********************
+* Accelerated build *
+*********************
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-313/multidict
+copying multidict/_multidict_py.py -> build/lib.linux-x86_64-cpython-313/multidict
+copying multidict/_abc.py -> build/lib.linux-x86_64-cpython-313/multidict
+copying multidict/__init__.py -> build/lib.linux-x86_64-cpython-313/multidict
+copying multidict/_compat.py -> build/lib.linux-x86_64-cpython-313/multidict
+copying multidict/py.typed -> build/lib.linux-x86_64-cpython-313/multidict
+copying multidict/multidict_capi.h -> build/lib.linux-x86_64-cpython-313/multidict
+copying multidict/multidict_capi_struct.h -> build/lib.linux-x86_64-cpython-313/multidict
+copying multidict/__init__.pxd -> build/lib.linux-x86_64-cpython-313/multidict
+running build_ext
+building 'multidict._multidict' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-064a8u5p/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c multidict/_multidict.c -o build/temp.linux-x86_64-cpython-313/multidict/_multidict.o -O3 -DNDEBUG -std=c11 -Wall -Wsign-compare -Wconversion -fno-strict-aliasing -Werror
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/multidict/_multidict.o -o build/lib.linux-x86_64-cpython-313/multidict/_multidict.cpython-313-x86_64-linux-gnu.so
+building 'multidict._testcapi' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-064a8u5p/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c multidict/_testcapi.c -o build/temp.linux-x86_64-cpython-313/multidict/_testcapi.o -O3 -DNDEBUG -std=c11 -Wall -Wsign-compare -Wconversion -fno-strict-aliasing -Werror
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/multidict/_testcapi.o -o build/lib.linux-x86_64-cpython-313/multidict/_testcapi.cpython-313-x86_64-linux-gnu.so
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/multidict
+copying build/lib.linux-x86_64-cpython-313/multidict/_multidict_py.py -> build/bdist.linux-x86_64/wheel/./multidict
+copying build/lib.linux-x86_64-cpython-313/multidict/_abc.py -> build/bdist.linux-x86_64/wheel/./multidict
+copying build/lib.linux-x86_64-cpython-313/multidict/multidict_capi.h -> build/bdist.linux-x86_64/wheel/./multidict
+copying build/lib.linux-x86_64-cpython-313/multidict/_testcapi.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./multidict
+copying build/lib.linux-x86_64-cpython-313/multidict/__init__.py -> build/bdist.linux-x86_64/wheel/./multidict
+copying build/lib.linux-x86_64-cpython-313/multidict/multidict_capi_struct.h -> build/bdist.linux-x86_64/wheel/./multidict
+copying build/lib.linux-x86_64-cpython-313/multidict/_multidict.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./multidict
+copying build/lib.linux-x86_64-cpython-313/multidict/__init__.pxd -> build/bdist.linux-x86_64/wheel/./multidict
+copying build/lib.linux-x86_64-cpython-313/multidict/py.typed -> build/bdist.linux-x86_64/wheel/./multidict
+copying build/lib.linux-x86_64-cpython-313/multidict/_compat.py -> build/bdist.linux-x86_64/wheel/./multidict
+running install_egg_info
+running egg_info
+writing multidict.egg-info/PKG-INFO
+writing dependency_links to multidict.egg-info/dependency_links.txt
+writing top-level names to multidict.egg-info/top_level.txt
+reading manifest file 'multidict.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '*.pyc' found anywhere in distribution
+warning: no previously-included files found matching 'multidict/_multidict.html'
+warning: no previously-included files found matching 'multidict/_testcyapi.c'
+warning: no previously-included files found matching 'multidict/_testcyapi.html'
+warning: no previously-included files found matching 'multidict/*.so'
+warning: no previously-included files found matching 'multidict/*.pyd'
+no previously-included directories found matching 'docs/_build'
+adding license file 'LICENSE'
+writing manifest file 'multidict.egg-info/SOURCES.txt'
+Copying multidict.egg-info to build/bdist.linux-x86_64/wheel/./multidict-7.3.0-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/multidict-7.3.0.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-cnzum6cp/multidict-7.3.0-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'multidict/__init__.pxd'
+adding 'multidict/__init__.py'
+adding 'multidict/_abc.py'
+adding 'multidict/_compat.py'
+adding 'multidict/_multidict.cpython-313-x86_64-linux-gnu.so'
+adding 'multidict/_multidict_py.py'
+adding 'multidict/_testcapi.cpython-313-x86_64-linux-gnu.so'
+adding 'multidict/multidict_capi.h'
+adding 'multidict/multidict_capi_struct.h'
+adding 'multidict/py.typed'
+adding 'multidict-7.3.0.dist-info/licenses/LICENSE'
+adding 'multidict-7.3.0.dist-info/METADATA'
+adding 'multidict-7.3.0.dist-info/WHEEL'
+adding 'multidict-7.3.0.dist-info/top_level.txt'
+adding 'multidict-7.3.0.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built multidict-7.3.0-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-122fafbb-b81f-4f52-9962-3cb01932c7a3:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/multidict.bzqarky8/stock/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                       ✓ 5.46s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/multidict-7.3.0-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing multidict-7.3.0-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_17_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_17_x86_64, manylinux2014_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_17_x86_64, cp313-cp313-manylinux2014_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/multidict-7.3.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-122fafbb-b81f-4f52-9962-3cb01932c7a3:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/multidict.bzqarky8/stock/repaired_wheel
+
+                                                                       ✓ 0.63s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + mktemp -d
+    + uv venv /tmp/tmp.okHT8laex0/venv --python /opt/python/cp313-cp313/bin/python
+Using CPython 3.13.18 interpreter at: /opt/python/cp313-cp313/bin/python
+Creating virtual environment at: /tmp/tmp.okHT8laex0/venv
+Activate with: source /tmp/tmp.okHT8laex0/venv/bin/activate
+    + uv pip install /tmp/cibuildwheel/repaired_wheel/multidict-7.3.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Using Python 3.13.18 environment at: /tmp/tmp.okHT8laex0/venv
+Resolved 1 package in 0.69ms
+Prepared 1 package in 5ms
+Installed 1 package in 0.48ms
+ + multidict==7.3.0 (from file:///tmp/cibuildwheel/repaired_wheel/multidict-7.3.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl)
+    + uv pip install -r requirements/pytest.txt
+Using Python 3.13.18 environment at: /tmp/tmp.okHT8laex0/venv
+Resolved 15 packages in 388ms
+Downloading pygments (1.2MiB)
+ Downloaded pygments
+Prepared 15 packages in 178ms
+Installed 15 packages in 10ms
+ + cffi==1.17.1
+ + coverage==7.18.0
+ + iniconfig==2.3.1
+ + markdown-it-py==4.4.0
+ + mdurl==0.1.2
+ + objgraph==3.6.2
+ + packaging==26.4
+ + pluggy==1.7.0
+ + psutil==7.2.2
+ + pycparser==3.12
+ + pygments==2.21.0
+ + pytest==9.1.1
+ + pytest-codspeed==5.0.3
+ + pytest-cov==7.1.0
+ + rich==15.0.0
+    + mkdir -p /tmp/tmp.okHT8laex0/test_cwd
+    + mkdir -p /tmp/tmp.okHT8laex0/test_cwd
+    + sh -c 'pytest -m "not leaks and not hypothesis and not capi" --no-cov /project/tests'
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.7.0
+codspeed: 5.0.3 (disabled, mode: walltime, callgraph: enabled, timer_resolution: 1.0ns)
+rootdir: /project
+configfile: pytest.ini
+plugins: cov-7.1.0, codspeed-5.0.3
+collected 5279 items / 339 deselected / 9 skipped / 4940 selected
+
+../../../project/tests/test_abc.py ...                                   [  0%]
+../../../project/tests/test_copy.py ....                                 [  0%]
+../../../project/tests/test_free_threading.py .....                      [  0%]
+../../../project/tests/test_freelist.py ................................ [  0%]
+..........                                                               [  1%]
+../../../project/tests/test_guard.py ................                    [  1%]
+../../../project/tests/test_incorrect_args.py .......................... [  1%]
+........................................................................ [  3%]
+..............                                                           [  3%]
+../../../project/tests/test_keys_dedup.py .........................      [  4%]
+../../../project/tests/test_multidict.py ............................... [  4%]
+................................................................         [  6%]
+../../../project/tests/test_multidict_benchmarks.py .................... [  6%]
+.......................                                                  [  6%]
+../../../project/tests/test_mutable_multidict.py ....................... [  7%]
+..................................................................       [  8%]
+../../../project/tests/test_pickle.py .........................          [  9%]
+../../../project/tests/test_to_dict.py ............s                     [  9%]
+../../../project/tests/test_types.py ......                              [  9%]
+../../../project/tests/test_update.py .................................. [ 10%]
+..............................                                           [ 10%]
+../../../project/tests/test_update_marks.py ..........                   [ 11%]
+../../../project/tests/test_version.py .......................           [ 11%]
+../../../project/tests/test_views_benchmarks.py ........................ [ 12%]
+..                                                                       [ 12%]
+../../../project/tests/test_abc.py ..                                    [ 12%]
+../../../project/tests/test_copy.py ....                                 [ 12%]
+../../../project/tests/test_free_threading.py ssss.                      [ 12%]
+../../../project/tests/test_freelist.py ................................ [ 13%]
+..........                                                               [ 13%]
+../../../project/tests/test_guard.py ................                    [ 13%]
+../../../project/tests/test_incorrect_args.py .......................... [ 14%]
+........................................................................ [ 15%]
+..............                                                           [ 15%]
+../../../project/tests/test_keys_dedup.py .........................      [ 16%]
+../../../project/tests/test_multidict.py ............................... [ 16%]
+................................................................         [ 18%]
+../../../project/tests/test_multidict_benchmarks.py .................... [ 18%]
+.......................                                                  [ 19%]
+../../../project/tests/test_mutable_multidict.py ....................... [ 19%]
+..................................................................       [ 20%]
+../../../project/tests/test_pickle.py .........................          [ 21%]
+../../../project/tests/test_to_dict.py ............s                     [ 21%]
+../../../project/tests/test_types.py ......                              [ 21%]
+../../../project/tests/test_update.py .................................. [ 22%]
+..............................                                           [ 23%]
+../../../project/tests/test_update_marks.py ..........                   [ 23%]
+../../../project/tests/test_version.py ......................s           [ 23%]
+../../../project/tests/test_views_benchmarks.py ........................ [ 24%]
+..                                                                       [ 24%]
+../../../project/tests/test_abc.py ..                                    [ 24%]
+../../../project/tests/test_copy.py ....                                 [ 24%]
+../../../project/tests/test_free_threading.py ssss.                      [ 24%]
+../../../project/tests/test_freelist.py ................................ [ 25%]
+..........                                                               [ 25%]
+../../../project/tests/test_guard.py ................                    [ 25%]
+../../../project/tests/test_incorrect_args.py .......................... [ 26%]
+........................................................................ [ 27%]
+..............                                                           [ 27%]
+../../../project/tests/test_keys_dedup.py .........................      [ 28%]
+../../../project/tests/test_multidict.py ............................... [ 29%]
+................................................................         [ 30%]
+../../../project/tests/test_multidict_benchmarks.py .................... [ 30%]
+.......................                                                  [ 31%]
+../../../project/tests/test_mutable_multidict.py ....................... [ 31%]
+..................................................................       [ 33%]
+../../../project/tests/test_pickle.py .............                      [ 33%]
+../../../project/tests/test_to_dict.py ............s                     [ 33%]
+../../../project/tests/test_types.py ......                              [ 33%]
+../../../project/tests/test_update.py .................................. [ 34%]
+..............................                                           [ 35%]
+../../../project/tests/test_update_marks.py ..........                   [ 35%]
+../../../project/tests/test_version.py ......................s           [ 35%]
+../../../project/tests/test_views_benchmarks.py ........................ [ 36%]
+..                                                                       [ 36%]
+../../../project/tests/test_abc.py ..                                    [ 36%]
+../../../project/tests/test_copy.py ....                                 [ 36%]
+../../../project/tests/test_free_threading.py .....                      [ 36%]
+../../../project/tests/test_freelist.py ................................ [ 37%]
+..........                                                               [ 37%]
+../../../project/tests/test_guard.py ................                    [ 37%]
+../../../project/tests/test_incorrect_args.py .......................... [ 38%]
+........................................................................ [ 39%]
+..............                                                           [ 39%]
+../../../project/tests/test_keys_dedup.py .........................      [ 40%]
+../../../project/tests/test_multidict.py ............................... [ 41%]
+................................................................         [ 42%]
+../../../project/tests/test_multidict_benchmarks.py .................... [ 42%]
+.......................                                                  [ 43%]
+../../../project/tests/test_mutable_multidict.py ....................... [ 43%]
+..................................................................       [ 44%]
+../../../project/tests/test_pickle.py .............                      [ 45%]
+../../../project/tests/test_to_dict.py ............s                     [ 45%]
+../../../project/tests/test_types.py ......                              [ 45%]
+../../../project/tests/test_update.py .................................. [ 46%]
+..............................                                           [ 46%]
+../../../project/tests/test_update_marks.py ..........                   [ 47%]
+../../../project/tests/test_version.py .......................           [ 47%]
+../../../project/tests/test_views_benchmarks.py ........................ [ 48%]
+..                                                                       [ 48%]
+../../../project/tests/test_multidict.py ..                              [ 48%]
+../../../project/tests/test_freelist.py .                                [ 48%]
+../../../project/tests/test_guard.py ...                                 [ 48%]
+../../../project/tests/test_istr.py ...........................          [ 48%]
+../../../project/tests/test_keys_dedup.py .........                      [ 48%]
+../../../project/tests/test_multidict.py ............................... [ 49%]
+........................................................................ [ 51%]
+........................................................................ [ 52%]
+........................................................................ [ 53%]
+........................................................................ [ 55%]
+........................................................................ [ 56%]
+........................................................................ [ 58%]
+........................................................................ [ 59%]
+.......................................................                  [ 60%]
+../../../project/tests/test_multidict_benchmarks.py .................... [ 61%]
+...........                                                              [ 61%]
+../../../project/tests/test_mutable_multidict.py ....................... [ 62%]
+......................................................                   [ 63%]
+../../../project/tests/test_to_dict.py ...                               [ 63%]
+../../../project/tests/test_types.py ...............................     [ 63%]
+../../../project/tests/test_update.py .................................. [ 64%]
+............                                                             [ 64%]
+../../../project/tests/test_version.py .                                 [ 64%]
+../../../project/tests/test_multidict.py ..                              [ 64%]
+../../../project/tests/test_freelist.py .                                [ 64%]
+../../../project/tests/test_guard.py ...                                 [ 64%]
+../../../project/tests/test_istr.py ...........................          [ 65%]
+../../../project/tests/test_keys_dedup.py .........                      [ 65%]
+../../../project/tests/test_multidict.py ............................... [ 66%]
+........................................................................ [ 67%]
+........................................................................ [ 69%]
+........................................................................ [ 70%]
+........................................................................ [ 72%]
+........................................................................ [ 73%]
+........................................................................ [ 74%]
+........................................................................ [ 76%]
+.......................................................                  [ 77%]
+../../../project/tests/test_multidict_benchmarks.py .................... [ 77%]
+...........                                                              [ 78%]
+../../../project/tests/test_mutable_multidict.py ....................... [ 78%]
+......................................................                   [ 79%]
+../../../project/tests/test_to_dict.py ...                               [ 79%]
+../../../project/tests/test_types.py ...............................     [ 80%]
+../../../project/tests/test_update.py .................................. [ 81%]
+............                                                             [ 81%]
+../../../project/tests/test_version.py .                                 [ 81%]
+../../../project/tests/test_abc.py .                                     [ 81%]
+../../../project/tests/test_callgrind_driver.py ......                   [ 81%]
+../../../project/tests/test_circular_imports.py .......                  [ 81%]
+../../../project/tests/test_finalizer_reentrancy.py .................... [ 82%]
+........................................................................ [ 83%]
+........................................................................ [ 84%]
+........................................................................ [ 86%]
+........................................................................ [ 87%]
+........................................................................ [ 89%]
+........................................................................ [ 90%]
+........................................................................ [ 92%]
+........................................................................ [ 93%]
+................                                                         [ 94%]
+../../../project/tests/test_free_threading.py ..                         [ 94%]
+../../../project/tests/test_freelist.py ..                               [ 94%]
+../../../project/tests/test_get_include.py .                             [ 94%]
+../../../project/tests/test_istr.py ....                                 [ 94%]
+../../../project/tests/test_multidict.py ............................... [ 94%]
+...................s...ssss............................................. [ 96%]
+............                                                             [ 96%]
+../../../project/tests/test_multidict_benchmarks.py ...                  [ 96%]
+../../../project/tests/test_mutable_multidict.py ...............         [ 96%]
+../../../project/tests/test_mypy.py .................                    [ 97%]
+../../../project/tests/test_pure_python_table_walk.py .................. [ 97%]
+...........                                                              [ 97%]
+../../../project/tests/test_release_notes_md.py ...................      [ 98%]
+../../../project/tests/test_table_kinds.py ............................. [ 98%]
+.........................................                                [ 99%]
+../../../project/tests/test_to_dict.py ..                                [ 99%]
+../../../project/tests/test_types.py ..........                          [ 99%]
+../../../project/tests/test_update.py ....                               [ 99%]
+../../../project/tests/test_version.py ..                                [100%]
+
+============================= slowest 10 durations =============================
+0.40s call     tests/test_mutable_multidict.py::test_add_many_duplicate_keys_after_delete[ci-py]
+0.38s call     tests/test_mutable_multidict.py::test_add_many_duplicate_keys_after_delete[cs-py]
+0.34s call     tests/test_multidict.py::test_update_from_pair_list_shrunk_by_another_thread
+0.31s call     tests/test_multidict.py::test_drain_retired_retries_after_pushing_back_thread_safety
+0.30s call     tests/test_multidict.py::test_dealloc_after_clear_drains_retired_thread_safety
+0.29s call     tests/test_multidict.py::test_collect_cycle_through_retired_entries_thread_safety
+0.29s call     tests/test_multidict.py::test_update_from_list_shrunk_by_another_thread
+0.23s call     tests/test_multidict_benchmarks.py::test_multidict_getall_str_hit_large_table_many_values[ci-py]
+0.22s call     tests/test_multidict_benchmarks.py::test_multidict_getall_str_hit_large_table_many_values[cs-py]
+0.21s call     tests/test_free_threading.py::test_proxy_reinit_vs_readers[ci-py]
+=========================== short test summary info ============================
+SKIPPED [1] ../../../project/tests/hypothesis_helpers.py:12: could not import 'hypothesis': No module named 'hypothesis'
+SKIPPED [2] ../../../project/tests/test_hypothesis_concurrency.py:25: could not import 'hypothesis': No module named 'hypothesis'
+SKIPPED [2] ../../../project/tests/test_hypothesis_iters.py:17: could not import 'hypothesis': No module named 'hypothesis'
+SKIPPED [2] ../../../project/tests/test_hypothesis_multidict.py:12: could not import 'hypothesis': No module named 'hypothesis'
+SKIPPED [2] ../../../project/tests/test_hypothesis_views.py:14: could not import 'hypothesis': No module named 'hypothesis'
+SKIPPED [4] ../../../project/tests/test_to_dict.py:268: 3.12 and later collect only from the eval loop, never mid-call
+SKIPPED [2] ../../../project/tests/test_free_threading.py:32: Test is only applicable to the C extension
+SKIPPED [2] ../../../project/tests/test_free_threading.py:110: Test is only applicable to the C extension
+SKIPPED [2] ../../../project/tests/test_free_threading.py:178: Test is only applicable to the C extension
+SKIPPED [2] ../../../project/tests/test_free_threading.py:244: Test is only applicable to the C extension
+SKIPPED [2] ../../../project/tests/test_version.py:372: pure-Python _incr_version() is unlocked on GIL builds
+SKIPPED [1] ../../../project/tests/test_multidict.py:3804: shares a pre-existing, unlocked GIL-build race with other pure-Python multidict operations (out of scope here: GIL builds intentionally get no locking from this change); only reliable where the locking this change adds actually applies
+SKIPPED [1] ../../../project/tests/test_multidict.py:3921: shares a pre-existing, unlocked GIL-build race with other pure-Python multidict operations (out of scope here: GIL builds intentionally get no locking from this change); only reliable where the locking this change adds actually applies
+SKIPPED [1] ../../../project/tests/test_multidict.py:3943: shares a pre-existing, unlocked GIL-build race with other pure-Python multidict operations (out of scope here: GIL builds intentionally get no locking from this change); only reliable where the locking this change adds actually applies
+SKIPPED [1] ../../../project/tests/test_multidict.py:4018: the two-lock pairing this test exercises is a no-op without it
+SKIPPED [1] ../../../project/tests/test_multidict.py:4062: the two-lock pairing this test exercises is a no-op without it
+============== 4921 passed, 28 skipped, 339 deselected in 18.58s ===============
+    + rm -rf /tmp/tmp.okHT8laex0
+    + mkdir -p /output
+    + mv /tmp/cibuildwheel/repaired_wheel/multidict-7.3.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl /output
+
+                                                                      ✓ 20.05s
+
+✓ cp313-manylinux_x86_64 finished in 26 seconds
+Copying wheels back to host...
+
++ docker cp cibuildwheel-122fafbb-b81f-4f52-9962-3cb01932c7a3:/output/. /srv/manylinux-trial/tmp/multidict.bzqarky8/stock/wheelhouse
+
+                                                                       ✓ 0.02s
+
+1 wheel produced in 54 seconds
+
+  cp313-manylinux_x86_64: multidict-7.3.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 542.0 kB in 26 seconds, SHA256=62cc925680b829200d4071d953e6da76c711a067663550e2a686102026c4bba2
+

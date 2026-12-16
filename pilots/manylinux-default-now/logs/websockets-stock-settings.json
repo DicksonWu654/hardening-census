@@ -1,0 +1,9 @@
+{
+  "CIBW_ARCHS": "x86_64",
+  "CIBW_BUILD": "cp313-manylinux_x86_64",
+  "CIBW_CACHE_PATH": "/srv/manylinux-trial/tmp/websockets.k_yhtdvr/cache",
+  "CIBW_CONTAINER_ENGINE": "docker; disable-host-mount: true; create_args: --cpus=4 --cpuset-cpus=0,1,2,3 --label=org.hardening-census.trial=websockets",
+  "CIBW_MANYLINUX_X86_64_IMAGE": "quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e",
+  "CIBW_TEST_COMMAND": "tox -c {project}/tox.ini -e py --installpkg {wheel}",
+  "CIBW_TEST_REQUIRES": "tox"
+}

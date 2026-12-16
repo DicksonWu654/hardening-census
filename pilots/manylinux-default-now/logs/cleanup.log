@@ -1,0 +1,36 @@
+$ docker ps -a --filter label=org.hardening-census.trial --format {{.Names}}
+
+$ docker ps -a --filter name=^/manylinux-trial-specs-stage-20261216$ --format {{.Names}}
+
+$ docker ps -a --filter name=^/manylinux-trial-stock-probe$ --format {{.Names}}
+
+$ docker ps -a --filter name=^/manylinux-trial-now-probe$ --format {{.Names}}
+
+$ docker image inspect --format {{.Id}} manylinux-relro-trial:20261216-a68affc83eb8
+sha256:f9666b9fcb38420184b926a98abfe3c5206c5c5f27faf0e9d83304c5b994cbb5
+$ docker image rm manylinux-relro-trial:20261216-a68affc83eb8
+Untagged: manylinux-relro-trial:20261216-a68affc83eb8
+Deleted: sha256:f9666b9fcb38420184b926a98abfe3c5206c5c5f27faf0e9d83304c5b994cbb5
+$ docker image inspect --format {{.Id}} manylinux-relro-trial:20261216-a68affc83eb8
+
+Error response from daemon: No such image: manylinux-relro-trial:20261216-a68affc83eb8
+$ docker image inspect --format {{.Id}} quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+$ docker image rm quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+Untagged: quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+Deleted: sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+$ docker image inspect --format {{.Id}} quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+
+Error response from daemon: No such image: quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+$ docker image inspect --format {{.Id}} docker.io/library/postgres@sha256:93ae0bbaa24901043cb60b584589bc6b899e162bce714b9a78b2d4db5bbce11a
+sha256:93ae0bbaa24901043cb60b584589bc6b899e162bce714b9a78b2d4db5bbce11a
+$ docker image rm docker.io/library/postgres@sha256:93ae0bbaa24901043cb60b584589bc6b899e162bce714b9a78b2d4db5bbce11a
+Untagged: postgres@sha256:93ae0bbaa24901043cb60b584589bc6b899e162bce714b9a78b2d4db5bbce11a
+Deleted: sha256:93ae0bbaa24901043cb60b584589bc6b899e162bce714b9a78b2d4db5bbce11a
+$ docker image inspect --format {{.Id}} docker.io/library/postgres@sha256:93ae0bbaa24901043cb60b584589bc6b899e162bce714b9a78b2d4db5bbce11a
+
+Error response from daemon: No such image: postgres@sha256:93ae0bbaa24901043cb60b584589bc6b899e162bce714b9a78b2d4db5bbce11a
+$ docker image inspect --format {{.Id}} docker.io/library/postgres@sha256:270cb53984b19f6c4aef23ccfe061d64d2715dfcd1246c7e1b2c42f8efeee263
+
+Error response from daemon: No such image: postgres@sha256:270cb53984b19f6c4aef23ccfe061d64d2715dfcd1246c7e1b2c42f8efeee263
+{"scratch_entries_remaining": 0, "trial_containers_remaining": 0, "trial_image_references_remaining": 0}

@@ -1,0 +1,986 @@
+{
+  "name": "lxml",
+  "paired_import_timings": {
+    "cpu": 8,
+    "module": "lxml.etree",
+    "now_median_ns": 18265556,
+    "paired_median_delta_ns": 136107,
+    "paired_median_delta_percent": 0.7642369430432394,
+    "pairs": [
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18967672,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18532517,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18505378,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18694247,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19654687,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 13414758,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19820186,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18480579,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18677474,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18990506,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18406047,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18654911,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18930507,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18560759,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18524922,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19033916,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18567975,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18666825,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18376682,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18492509,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 17716857,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 17922324,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18761822,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 17874883,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18265556,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 17713801,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 17859629,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 12808218,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 17959896,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18062133,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18166403,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18210694,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18110435,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18251509,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 17641704,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 17697388,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 17841669,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 17957249,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18333834,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18001211,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 17945636,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 17809529,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 17585764,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 17812722,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18265083,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 17627719,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 16625964,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 12569720,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 17870972,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18517119,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18467374,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 16446181,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18627908,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 17178189,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18662753,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18483569,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 12727646,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 16562681,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 13241071,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 12937504,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 14042380,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/now/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 12984272,
+          "module_file": "/var/tmp/tmp.xEQwsn6LFW/stock/lib/python3.13/site-packages/lxml/etree.cpython-313-x86_64-linux-gnu.so"
+        }
+      }
+    ],
+    "stock_median_ns": 17957249
+  },
+  "regression_classification": "same_errors_in_both_variants",
+  "specs_default_now": {
+    "auditwheel_repair": {
+      "cibuildwheel_repair_step": "ok",
+      "log_lines": [
+        "repair_command: auditwheel repair --strip -w {dest_dir} {wheel}",
+        "+ sh -c 'auditwheel repair --strip -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/lxml-6.2.1-cp313-cp313-linux_x86_64.whl'",
+        "Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/lxml-6.2.1-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl"
+      ],
+      "status": "ok"
+    },
+    "build": {
+      "status": "ok"
+    },
+    "cibuildwheel": "fail",
+    "errors": [
+      "ImportError: cannot import name 'etree' from 'lxml' (/project/src/lxml/__init__.py)",
+      "cibuildwheel: error: Command ['sh', '-c', 'python /project/test.py -vv'] failed with code 1."
+    ],
+    "exit_code": 1,
+    "log": "logs/lxml-now.log",
+    "repaired_wheel": {
+      "bytes": 5261071,
+      "elf": [
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "5c4a421fda51954b64ca075e8eae0f0edeedbca8"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "lxml/_elementpath.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "3cf19d3f9ae01138d3a2614ed391058f8c09b7a34deb9b7584fc4a1aba35f008",
+          "size": 236640,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "fb67fa22762073174394d8db73ffb42bbbf533c6"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "lxml/builder.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "3d763c048afe37d78d6b6be04b6037b6a028e8d4953ce83d01d407201e815271",
+          "size": 123848,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "e8fcadffc98ed92f7d2cfcd41dee515bd65f3c92"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "libxml2",
+              "lib_version": "2.14.6"
+            },
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "libxslt",
+              "lib_version": "1.1.43"
+            },
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "zlib",
+              "lib_version": "1.4"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "librt.so.1",
+            "libm.so.6",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "lxml/etree.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "0192ee9a4e2434edf25cede675600360ee33aa185d8515769baa4f1a1a1e91a0",
+          "size": 5344392,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "d5742ca53d63924205670c0e7f04753e1c076bf1"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "libxml2",
+              "lib_version": "2.14.6"
+            },
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "zlib",
+              "lib_version": "1.4"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "librt.so.1",
+            "libm.so.6",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "lxml/objectify.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "072bb8ebade368ac0dbc472a38f9891c283592ab9c9d2b886064aa743ebc1b16",
+          "size": 2949904,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "f56e0763840e28029497a562fe9c57e513993704"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "lxml/sax.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "1c9dd298084ce27bbced66534e5f1b7f71943ac23b079b375ebd0d0db3a8d7d8",
+          "size": 189168,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "5b4551589d48363c93204ecd7de6e1a23eec5cd2"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "lxml/html/_difflib.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "658c1c3981c8a37eb890906bba0e9722c64122b556fd33809c125691eb220354",
+          "size": 581136,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "4e32978d8eba60b9c5b74eba5a67cad4c53fcc3e"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "lxml/html/diff.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "49def6397afce6202512fd8f3cfaa7f58738c577eddeda5cd7beb48f4e2ce66d",
+          "size": 372360,
+          "soname": null
+        }
+      ],
+      "filename": "lxml-6.2.1-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "ccbd2c33c8ca856cc4aa29f3baf5e27bee80b1c572cb342535ebaebeb0851f51"
+    },
+    "tests": {
+      "status": "fail",
+      "summaries": []
+    },
+    "wheel_size_bytes": 5261071
+  },
+  "stock": {
+    "auditwheel_repair": {
+      "cibuildwheel_repair_step": "ok",
+      "log_lines": [
+        "repair_command: auditwheel repair --strip -w {dest_dir} {wheel}",
+        "+ sh -c 'auditwheel repair --strip -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/lxml-6.2.1-cp313-cp313-linux_x86_64.whl'",
+        "Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/lxml-6.2.1-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl"
+      ],
+      "status": "ok"
+    },
+    "build": {
+      "status": "ok"
+    },
+    "cibuildwheel": "fail",
+    "errors": [
+      "ImportError: cannot import name 'etree' from 'lxml' (/project/src/lxml/__init__.py)",
+      "cibuildwheel: error: Command ['sh', '-c', 'python /project/test.py -vv'] failed with code 1."
+    ],
+    "exit_code": 1,
+    "log": "logs/lxml-stock.log",
+    "repaired_wheel": {
+      "bytes": 5261241,
+      "elf": [
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "4400ed2b320d80a8760240a304e0d1d0fa5bf349"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "lxml/_elementpath.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "0ce0d60b02eb06e28886211a52723cc25d760d4faba50de21b400a92d5664db7",
+          "size": 237832,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "76376c77f37d4e43092ae302c28b90cca8e5fc99"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "lxml/builder.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "b1d3745d7519d517c09a281bc64766b1498190c8c4ab3c5ccb52d113cbb62c3b",
+          "size": 125072,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "490e6e08d3b3a4562a182413ec5ba83122105ab2"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "libxml2",
+              "lib_version": "2.14.6"
+            },
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "libxslt",
+              "lib_version": "1.1.43"
+            },
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "zlib",
+              "lib_version": "1.4"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "librt.so.1",
+            "libm.so.6",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "lxml/etree.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "524ff886538a23c2679f3c2db84f78f3e1b98f208cbe0468ed0ccb2d869b7ffc",
+          "size": 5342672,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "5cd94ad08d7ee5347ce4309af45a3542d9f531dc"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "libxml2",
+              "lib_version": "2.14.6"
+            },
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "zlib",
+              "lib_version": "1.4"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "librt.so.1",
+            "libm.so.6",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "lxml/objectify.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "b424e8c59fd866f467ce49e054cc3a5d17aebd30f515dba43b4b7721ad01c4a8",
+          "size": 2949624,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "27e7025c0e459c29b0ddf58d774ae35802c90d0a"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "lxml/sax.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "e4d90db020326ecfd0fb66de466a5b0e56c14742497e9f256ba0374ca7346c05",
+          "size": 190392,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "4c2b0138fe728e3dad307ea0008df4c03e546d31"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "lxml/html/_difflib.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "4c8fc298bcb4d553f05daf9b9cd5afc0e0e61816192dfb6a743b0c1725f2f62d",
+          "size": 582616,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "b0e2172abc0fc775a47bf606652070ba7aac6666"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "lxml/html/diff.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "eb4c5e70f1531700411859a9234e952187bd623bdf010bc4761ff784ff701405",
+          "size": 373744,
+          "soname": null
+        }
+      ],
+      "filename": "lxml-6.2.1-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "99708bff3703bcac00818c134083b0eb8e955c199a23f960072b686c27c5dc8c"
+    },
+    "tests": {
+      "status": "fail",
+      "summaries": []
+    },
+    "wheel_size_bytes": 5261241
+  },
+  "wheel_size_delta_bytes": -170,
+  "wheel_size_delta_percent": -0.0032311768269122076
+}

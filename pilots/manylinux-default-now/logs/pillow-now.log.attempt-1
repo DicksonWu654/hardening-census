@@ -1,0 +1,459 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/pillow.hhr03m4e/now/wheelhouse"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/pillow.hhr03m4e/src/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: 
+    requires_python: >=3.11
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/pillow.hhr03m4e/now/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/pillow.hhr03m4e/src
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: .github/workflows/wheels-dependencies.sh
+  before_build: 
+  before_test: 
+  build_frontend: build
+  build_verbosity: 1
+  config_settings: 
+    raqm: ['enable', 'vendor']
+    fribidi: vendor
+    imagequant: disable
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=0,1,2,3', '--label=org.hardening-census.trial=pillow')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+  manylinux_images: 
+    x86_64: manylinux-relro-trial:20261216-a68affc83eb8
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: cd {project} && .github/workflows/wheels-test.sh
+  test_environment: 
+  test_extras: [tests]
+  test_groups: 
+  test_requires: 
+    numpy
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: 
+
+Cache folder: /srv/manylinux-trial/tmp/pillow.hhr03m4e/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image manylinux-relro-trial:20261216-a68affc83eb8...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect manylinux-relro-trial:20261216-a68affc83eb8 --format '{{.Os}}/{{.Architecture}}'
+cbc7dbc1ad8e9f59f49ca2eb3f3881681fb793948693562ea2cafab69c3f9073
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.98s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.20s
+Running before_all...
+
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + sh -c .github/workflows/wheels-dependencies.sh
+.github/workflows/wheels-dependencies.sh: line 85: wheels/multibuild/common_utils.sh: No such file or directory
+.github/workflows/wheels-dependencies.sh: line 86: wheels/multibuild/library_builders.sh: No such file or directory
+.github/workflows/wheels-dependencies.sh: line 88: wheels/multibuild/manylinux_utils.sh: No such file or directory
+Download pillow dependency sources...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+100 13.4M    0 13.4M    0     0  17.7M      0 --:--:-- --:--:-- --:--:-- 17.7M
+100 33.8M    0 33.8M    0     0  15.9M      0 --:--:--  0:00:02 --:--:-- 14.8M
+100 59.1M    0 59.1M    0     0  20.0M      0 --:--:--  0:00:02 --:--:-- 20.8M
+100 91.7M    0 91.7M    0     0  24.6M      0 --:--:--  0:00:03 --:--:-- 26.3M
+100  112M    0  112M    0     0  24.8M      0 --:--:--  0:00:04 --:--:-- 26.3M
+Unpacking pillow dependency sources...
+.github/workflows/wheels-dependencies.sh: line 377: untar: command not found
+.github/workflows/wheels-dependencies.sh: line 417: wrap_wheel_builder: command not found
+
+                                                                       ✓ 4.89s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.07s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel -Craqm=enable -Craqm=vendor -Cfribidi=vendor -Cimagequant=disable
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - pybind11
+  - setuptools>=77
+* Getting build dependencies for wheel...
+running egg_info
+creating src/pillow.egg-info
+writing src/pillow.egg-info/PKG-INFO
+writing dependency_links to src/pillow.egg-info/dependency_links.txt
+writing requirements to src/pillow.egg-info/requires.txt
+writing top-level names to src/pillow.egg-info/top_level.txt
+writing manifest file 'src/pillow.egg-info/SOURCES.txt'
+reading manifest file 'src/pillow.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching '*.c'
+warning: no files found matching '*.h'
+warning: no files found matching '*.sh'
+warning: no files found matching '*.txt'
+warning: no files found matching '.flake8'
+warning: no directories found matching '.claude'
+warning: no previously-included files found matching '.clang-format'
+warning: no previously-included files found matching '.coveragerc'
+warning: no previously-included files found matching '.editorconfig'
+warning: no previously-included files found matching '.readthedocs.yml'
+warning: no previously-included files found matching 'codecov.yml'
+warning: no previously-included files found matching 'renovate.json'
+warning: no previously-included files found matching 'Tests/images/README.md'
+warning: no previously-included files found matching 'Tests/images/string_dimension.tiff'
+warning: no previously-included files matching '.git*' found anywhere in distribution
+warning: no previously-included files matching '*.so' found anywhere in distribution
+no previously-included directories found matching '.ci'
+no previously-included directories found matching 'wheels'
+no previously-included directories found matching 'winbuild/build'
+no previously-included directories found matching 'winbuild/depends'
+no previously-included directories found matching 'Tests/errors'
+no previously-included directories found matching 'Tests/images/jpeg2000'
+no previously-included directories found matching 'Tests/images/msp'
+no previously-included directories found matching 'Tests/images/picins'
+no previously-included directories found matching 'Tests/images/sunraster'
+no previously-included directories found matching 'Tests/test-images'
+adding license file 'LICENSE'
+writing manifest file 'src/pillow.egg-info/SOURCES.txt'
+* Installed build dependency versions:
+  - pybind11==3.1.0
+  - setuptools==84.2.1
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/SunImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/JpegImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/GimpGradientFile.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageTransform.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/_util.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageMath.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/PixarImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/MpoImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/DcxImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/PcfFontFile.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageSequence.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageFile.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/BlpImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/TgaImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/TiffImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/XbmImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/WalImageFile.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/IcoImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/GifImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/GribStubImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageQt.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageEnhance.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImtImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ExifTags.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/WmfImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageText.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageTk.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageMode.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/features.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/BufrStubImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageDraw.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/PdfParser.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/_deprecate.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/IptcImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageFilter.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/FontFile.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/AvifImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/_typing.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/Jpeg2KImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/Hdf5StubImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageDraw2.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/PaletteFile.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/TiffTags.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/__main__.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/JpegPresets.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/__init__.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/TarIO.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageCms.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/DdsImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ContainerIO.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageGrab.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/GimpPaletteFile.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/PcdImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/PngImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/_version.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/_binary.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/report.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/WebPImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/PsdImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/IcnsImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/_tkinter_finder.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/SpiderImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/EpsImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/Image.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/BmpImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/MpegImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImagePalette.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/FliImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageMorph.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/CurImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/PdfImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/FpxImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/PalmImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/PcxImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageWin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/MicImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageStat.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/SgiImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/XpmImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/MspImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageChops.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImagePath.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/XVThumbImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/QoiImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/FitsImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageShow.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageFont.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageColor.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/BdfFontFile.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/GdImageFile.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/McIdasImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/PSDraw.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/GbrImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/ImageOps.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/FtexImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/PpmImagePlugin.py -> build/lib.linux-x86_64-cpython-313/PIL
+running egg_info
+writing src/pillow.egg-info/PKG-INFO
+writing dependency_links to src/pillow.egg-info/dependency_links.txt
+writing requirements to src/pillow.egg-info/requires.txt
+writing top-level names to src/pillow.egg-info/top_level.txt
+reading manifest file 'src/pillow.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching '*.c'
+warning: no files found matching '*.h'
+warning: no files found matching '*.sh'
+warning: no files found matching '*.txt'
+warning: no files found matching '.flake8'
+warning: no directories found matching '.claude'
+warning: no previously-included files found matching '.clang-format'
+warning: no previously-included files found matching '.coveragerc'
+warning: no previously-included files found matching '.editorconfig'
+warning: no previously-included files found matching '.readthedocs.yml'
+warning: no previously-included files found matching 'codecov.yml'
+warning: no previously-included files found matching 'renovate.json'
+warning: no previously-included files found matching 'Tests/images/README.md'
+warning: no previously-included files found matching 'Tests/images/string_dimension.tiff'
+warning: no previously-included files matching '.git*' found anywhere in distribution
+warning: no previously-included files matching '*.so' found anywhere in distribution
+no previously-included directories found matching '.ci'
+no previously-included directories found matching 'wheels'
+no previously-included directories found matching 'winbuild/build'
+no previously-included directories found matching 'winbuild/depends'
+no previously-included directories found matching 'Tests/errors'
+no previously-included directories found matching 'Tests/images/jpeg2000'
+no previously-included directories found matching 'Tests/images/msp'
+no previously-included directories found matching 'Tests/images/picins'
+no previously-included directories found matching 'Tests/images/sunraster'
+no previously-included directories found matching 'Tests/test-images'
+adding license file 'LICENSE'
+writing manifest file 'src/pillow.egg-info/SOURCES.txt'
+copying src/PIL/_avif.pyi -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/_imaging.pyi -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/_imagingcms.pyi -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/_imagingft.pyi -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/_imagingmath.pyi -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/_imagingmorph.pyi -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/_imagingtk.pyi -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/_webp.pyi -> build/lib.linux-x86_64-cpython-313/PIL
+copying src/PIL/py.typed -> build/lib.linux-x86_64-cpython-313/PIL
+running build_clib
+building 'pil_imaging_mode' library
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -c src/libImaging/Mode.c -o build/temp.linux-x86_64-cpython-313/src/libImaging/Mode.o
+ar rcs build/temp.linux-x86_64-cpython-313/libpil_imaging_mode.a build/temp.linux-x86_64-cpython-313/src/libImaging/Mode.o
+running build_ext
+
+
+The headers or library files could not be found for jpeg,
+a required dependency when compiling Pillow from source.
+
+Please see the install instructions at:
+   https://pillow.readthedocs.io/en/latest/installation/basic-installation.html
+
+Traceback (most recent call last):
+  File "<string>", line 1105, in <module>
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/__init__.py", line 117, in setup
+    return distutils.core.setup(**attrs)  # type: ignore[return-value]
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/_distutils/core.py", line 168, in setup
+    return run_commands(dist)
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/_distutils/core.py", line 184, in run_commands
+    dist.run_commands()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/_distutils/dist.py", line 1028, in run_commands
+    self.run_command(cmd)
+    ~~~~~~~~~~~~~~~~^^^^^
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/dist.py", line 1106, in run_command
+    super().run_command(command)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/_distutils/dist.py", line 1047, in run_command
+    cmd_obj.run()
+    ~~~~~~~~~~~^^
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/command/bdist_wheel.py", line 454, in run
+    self.run_command("build")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/_distutils/cmd.py", line 342, in run_command
+    self.distribution.run_command(command)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/dist.py", line 1106, in run_command
+    super().run_command(command)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/_distutils/dist.py", line 1047, in run_command
+    cmd_obj.run()
+    ~~~~~~~~~~~^^
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/_distutils/command/build.py", line 137, in run
+    self.run_command(cmd_name)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/_distutils/cmd.py", line 342, in run_command
+    self.distribution.run_command(command)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/dist.py", line 1106, in run_command
+    super().run_command(command)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/_distutils/dist.py", line 1047, in run_command
+    cmd_obj.run()
+    ~~~~~~~~~~~^^
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/command/build_ext.py", line 108, in run
+    _build_ext.run(self)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/_distutils/command/build_ext.py", line 382, in run
+    self.build_extensions()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 902, in build_extensions
+RequiredDependencyException: jpeg
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/python/cp313-cp313/lib/python3.13/site-packages/pyproject_hooks/_in_process/_in_process.py", line 406, in <module>
+    main()
+    ~~~~^^
+  File "/opt/python/cp313-cp313/lib/python3.13/site-packages/pyproject_hooks/_in_process/_in_process.py", line 381, in main
+    json_out["return_val"] = hook(**hook_input["kwargs"])
+                             ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cp313-cp313/lib/python3.13/site-packages/pyproject_hooks/_in_process/_in_process.py", line 286, in build_wheel
+    return _build_backend().build_wheel(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        wheel_directory, config_settings, metadata_directory
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/project/_custom_build/backend.py", line 26, in build_wheel
+    return super().build_wheel(wheel_directory, config_settings, metadata_directory)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/build_meta.py", line 438, in build_wheel
+    return _build(['bdist_wheel'])
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/build_meta.py", line 429, in _build
+    return self._build_with_temp_dir(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        cmd,
+        ^^^^
+    ...<3 lines>...
+        self._arbitrary_args(config_settings),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/build_meta.py", line 410, in _build_with_temp_dir
+    self.run_setup()
+    ~~~~~~~~~~~~~~^^
+  File "/project/_custom_build/backend.py", line 20, in run_setup
+    return super().run_setup(setup_script)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/tmp/build-env-yye2c5ey/lib/python3.13/site-packages/setuptools/build_meta.py", line 317, in run_setup
+    exec(code, locals())  # noqa: S102 # exec is intentional here
+    ~~~~^^^^^^^^^^^^^^^^
+  File "<string>", line 1121, in <module>
+RequiredDependencyException: 
+
+The headers or library files could not be found for jpeg,
+a required dependency when compiling Pillow from source.
+
+Please see the install instructions at:
+   https://pillow.readthedocs.io/en/latest/installation/basic-installation.html
+
+
+TIP pass --env-dir and --sdist-extract-dir to keep the build environment and sources, then see https://build.pypa.io/en/stable/how-to/troubleshooting.html#debug-a-failed-build for help debugging a failed build
+ERROR Backend subprocess exited when trying to invoke build_wheel
+
+
+                                                                       ✕ 3.48s
+cibuildwheel: error: Command ['python', '-m', 'build', PurePosixPath('/project'), '--wheel', '--outdir=/tmp/cibuildwheel/built_wheel', '-Craqm=enable', '-Craqm=vendor', '-Cfribidi=vendor', '-Cimagequant=disable'] failed with code 1. 
+

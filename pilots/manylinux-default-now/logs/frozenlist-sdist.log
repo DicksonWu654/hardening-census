@@ -1,0 +1,112 @@
+["docker", "run", "--rm", "--platform=linux/amd64", "--pull=never", "--cpus=4", "--cpuset-cpus=0,1,2,3", "--label=org.hardening-census.trial=frozenlist", "--mount", "type=bind,source=/srv/manylinux-trial/tmp/frozenlist.09g49rn8/src,target=/input,readonly", "--mount", "type=bind,source=/srv/manylinux-trial/tmp/frozenlist.09g49rn8/sdist,target=/sdist", "-e", "TMPDIR=/var/tmp", "quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e", "bash", "-euc", "mkdir /var/tmp/source; cp -a /input/. /var/tmp/source/; cd /var/tmp/source; /opt/python/cp313-cp313/bin/python -Im pip install build; /opt/python/cp313-cp313/bin/python -Im build --sdist --outdir /sdist"]
+Requirement already satisfied: build in /opt/python/cp313-cp313/lib/python3.13/site-packages (1.6.1)
+Requirement already satisfied: packaging>=24.0 in /opt/python/cp313-cp313/lib/python3.13/site-packages (from build) (26.4)
+Requirement already satisfied: pyproject_hooks in /opt/python/cp313-cp313/lib/python3.13/site-packages (from build) (1.3.3)
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - expandvars
+  - setuptools >= 47
+  - tomli; python_version < '3.11'
+* Getting build dependencies for sdist...
+running egg_info
+creating frozenlist.egg-info
+writing frozenlist.egg-info/PKG-INFO
+writing dependency_links to frozenlist.egg-info/dependency_links.txt
+writing top-level names to frozenlist.egg-info/top_level.txt
+writing manifest file 'frozenlist.egg-info/SOURCES.txt'
+reading manifest file 'frozenlist.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '*.pyd' found anywhere in distribution
+warning: no previously-included files matching '*.so' found anywhere in distribution
+warning: no previously-included files matching '*.lib' found anywhere in distribution
+warning: no previously-included files matching '*.dll' found anywhere in distribution
+warning: no previously-included files matching '*.a' found anywhere in distribution
+warning: no previously-included files matching '*.obj' found anywhere in distribution
+warning: no previously-included files found matching 'frozenlist/*.c'
+warning: no previously-included files found matching 'frozenlist/*.html'
+no previously-included directories found matching 'docs/_build'
+adding license file 'LICENSE'
+writing manifest file 'frozenlist.egg-info/SOURCES.txt'
+* Installed build dependency versions:
+  - expandvars==1.1.2
+  - setuptools==84.2.1
+* Building sdist...
+running sdist
+running egg_info
+writing frozenlist.egg-info/PKG-INFO
+writing dependency_links to frozenlist.egg-info/dependency_links.txt
+writing top-level names to frozenlist.egg-info/top_level.txt
+reading manifest file 'frozenlist.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '*.pyd' found anywhere in distribution
+warning: no previously-included files matching '*.so' found anywhere in distribution
+warning: no previously-included files matching '*.lib' found anywhere in distribution
+warning: no previously-included files matching '*.dll' found anywhere in distribution
+warning: no previously-included files matching '*.a' found anywhere in distribution
+warning: no previously-included files matching '*.obj' found anywhere in distribution
+warning: no previously-included files found matching 'frozenlist/*.c'
+warning: no previously-included files found matching 'frozenlist/*.html'
+no previously-included directories found matching 'docs/_build'
+adding license file 'LICENSE'
+writing manifest file 'frozenlist.egg-info/SOURCES.txt'
+running check
+creating frozenlist-1.8.0
+creating frozenlist-1.8.0/.github/actions/cache-keys
+creating frozenlist-1.8.0/docs
+creating frozenlist-1.8.0/docs/contributing
+creating frozenlist-1.8.0/frozenlist
+creating frozenlist-1.8.0/frozenlist.egg-info
+creating frozenlist-1.8.0/packaging
+creating frozenlist-1.8.0/packaging/pep517_backend
+creating frozenlist-1.8.0/requirements
+creating frozenlist-1.8.0/tests
+copying files to frozenlist-1.8.0...
+copying .coveragerc -> frozenlist-1.8.0
+copying CHANGES.rst -> frozenlist-1.8.0
+copying CONTRIBUTORS.txt -> frozenlist-1.8.0
+copying LICENSE -> frozenlist-1.8.0
+copying MANIFEST.in -> frozenlist-1.8.0
+copying README.rst -> frozenlist-1.8.0
+copying pyproject.toml -> frozenlist-1.8.0
+copying pytest.ini -> frozenlist-1.8.0
+copying setup.cfg -> frozenlist-1.8.0
+copying .github/actions/cache-keys/action.yml -> frozenlist-1.8.0/.github/actions/cache-keys
+copying docs/Makefile -> frozenlist-1.8.0/docs
+copying docs/changes.rst -> frozenlist-1.8.0/docs
+copying docs/conf.py -> frozenlist-1.8.0/docs
+copying docs/index.rst -> frozenlist-1.8.0/docs
+copying docs/make.bat -> frozenlist-1.8.0/docs
+copying docs/spelling_wordlist.txt -> frozenlist-1.8.0/docs
+copying docs/contributing/guidelines.rst -> frozenlist-1.8.0/docs/contributing
+copying docs/contributing/release_guide.rst -> frozenlist-1.8.0/docs/contributing
+copying frozenlist/__init__.py -> frozenlist-1.8.0/frozenlist
+copying frozenlist/__init__.pyi -> frozenlist-1.8.0/frozenlist
+copying frozenlist/_frozenlist.pyx -> frozenlist-1.8.0/frozenlist
+copying frozenlist/py.typed -> frozenlist-1.8.0/frozenlist
+copying frozenlist.egg-info/PKG-INFO -> frozenlist-1.8.0/frozenlist.egg-info
+copying frozenlist.egg-info/SOURCES.txt -> frozenlist-1.8.0/frozenlist.egg-info
+copying frozenlist.egg-info/dependency_links.txt -> frozenlist-1.8.0/frozenlist.egg-info
+copying frozenlist.egg-info/not-zip-safe -> frozenlist-1.8.0/frozenlist.egg-info
+copying frozenlist.egg-info/top_level.txt -> frozenlist-1.8.0/frozenlist.egg-info
+copying packaging/README.md -> frozenlist-1.8.0/packaging
+copying packaging/pep517_backend/__init__.py -> frozenlist-1.8.0/packaging/pep517_backend
+copying packaging/pep517_backend/__main__.py -> frozenlist-1.8.0/packaging/pep517_backend
+copying packaging/pep517_backend/_backend.py -> frozenlist-1.8.0/packaging/pep517_backend
+copying packaging/pep517_backend/_compat.py -> frozenlist-1.8.0/packaging/pep517_backend
+copying packaging/pep517_backend/_cython_configuration.py -> frozenlist-1.8.0/packaging/pep517_backend
+copying packaging/pep517_backend/_transformers.py -> frozenlist-1.8.0/packaging/pep517_backend
+copying packaging/pep517_backend/cli.py -> frozenlist-1.8.0/packaging/pep517_backend
+copying packaging/pep517_backend/hooks.py -> frozenlist-1.8.0/packaging/pep517_backend
+copying requirements/cython.txt -> frozenlist-1.8.0/requirements
+copying requirements/dev.txt -> frozenlist-1.8.0/requirements
+copying requirements/doc.txt -> frozenlist-1.8.0/requirements
+copying requirements/lint.txt -> frozenlist-1.8.0/requirements
+copying requirements/test.txt -> frozenlist-1.8.0/requirements
+copying requirements/towncrier.txt -> frozenlist-1.8.0/requirements
+copying tests/conftest.py -> frozenlist-1.8.0/tests
+copying tests/test_frozenlist.py -> frozenlist-1.8.0/tests
+Writing frozenlist-1.8.0/setup.cfg
+Creating tar archive
+removing 'frozenlist-1.8.0' (and everything under it)
+Successfully built frozenlist-1.8.0.tar.gz

@@ -1,0 +1,42 @@
+["docker", "run", "--rm", "--detach", "--name", "relro-psycopg2-binary-stock-pg", "--platform=linux/amd64", "--cpuset-cpus=0,1,2,3", "--label=org.hardening-census.trial=psycopg2-binary-db", "--env", "POSTGRES_PASSWORD=password", "--health-cmd=pg_isready -U postgres", "--health-interval=2s", "--health-start-period=2s", "--health-retries=25", "docker.io/library/postgres@sha256:93ae0bbaa24901043cb60b584589bc6b899e162bce714b9a78b2d4db5bbce11a"]
+Unable to find image 'postgres@sha256:93ae0bbaa24901043cb60b584589bc6b899e162bce714b9a78b2d4db5bbce11a' locally
+docker.io/library/postgres@sha256:93ae0bbaa24901043cb60b584589bc6b899e162bce714b9a78b2d4db5bbce11a: Pulling from library/postgres
+a7263c26aee2: Pulling fs layer
+f1455b3e5767: Pulling fs layer
+1a564f044627: Pulling fs layer
+327c2b405d52: Pulling fs layer
+1c50fdadfc41: Pulling fs layer
+675277a66854: Pulling fs layer
+0db06145b6a5: Pulling fs layer
+8cdb35e48808: Pulling fs layer
+f4be63d1704d: Pulling fs layer
+d4a7a0674683: Pulling fs layer
+8b9edd50d105: Pulling fs layer
+1873dc196d86: Pulling fs layer
+a7263c26aee2: Download complete
+675277a66854: Download complete
+f1455b3e5767: Download complete
+327c2b405d52: Download complete
+1c50fdadfc41: Download complete
+675277a66854: Pull complete
+8cdb35e48808: Download complete
+f4be63d1704d: Download complete
+a7263c26aee2: Pull complete
+d4a7a0674683: Download complete
+8b9edd50d105: Download complete
+1873dc196d86: Download complete
+1a564f044627: Download complete
+1c50fdadfc41: Pull complete
+1a564f044627: Pull complete
+8cdb35e48808: Pull complete
+f1455b3e5767: Pull complete
+d4a7a0674683: Pull complete
+0db06145b6a5: Download complete
+0db06145b6a5: Pull complete
+f4be63d1704d: Pull complete
+8b9edd50d105: Pull complete
+1873dc196d86: Pull complete
+327c2b405d52: Pull complete
+Digest: sha256:93ae0bbaa24901043cb60b584589bc6b899e162bce714b9a78b2d4db5bbce11a
+Status: Downloaded newer image for postgres@sha256:93ae0bbaa24901043cb60b584589bc6b899e162bce714b9a78b2d4db5bbce11a
+ebbe3fe35402561df01177965122f21d8c7667db7d21e4bcba15607037379d99

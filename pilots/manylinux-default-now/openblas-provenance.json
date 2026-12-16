@@ -1,0 +1,200 @@
+[
+  {
+    "consumer": "numpy",
+    "consumer_wheel": "numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "graft_matches": [
+      {
+        "auditwheel_source_sha256_prefix": "4b78795a",
+        "consumer_file_sha256": "ad494a874a8241624183202c0313c67605d648c3b3d6807d899bd6b350347472",
+        "consumer_path": "numpy.libs/libscipy_openblas64_-4b78795a.so",
+        "consumer_relro": "partial",
+        "gnu_build_ids": [
+          "35bfe3faf208da944fbb5880c8172cbf70208488"
+        ],
+        "provider_file_sha256": "4b78795aad13ea4a4eea31ef69b31e95cc3df69261aa1fd1f6b8c5ac5dd300ef",
+        "provider_path": "scipy_openblas64/lib/libscipy_openblas64_.so",
+        "provider_relro": "partial"
+      }
+    ],
+    "provider": "scipy-openblas64",
+    "provider_version": "0.3.34.237.2",
+    "provider_wheel": {
+      "bytes": 7623087,
+      "elf": [
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)",
+            "GCC: (GNU) 8.5.0 20210514 (Red Hat 8.5.0-28)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "35bfe3faf208da944fbb5880c8172cbf70208488"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "version_string",
+              "lib": "openblas",
+              "lib_version": "0.3.34.237.2"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libpthread.so.0",
+            "libc.so.6",
+            "ld-linux-x86-64.so.2"
+          ],
+          "parse_error": null,
+          "path": "scipy_openblas64/lib/libscipy_openblas64_.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "4b78795aad13ea4a4eea31ef69b31e95cc3df69261aa1fd1f6b8c5ac5dd300ef",
+          "size": 23685856,
+          "soname": "libscipy_openblas64_.so"
+        }
+      ],
+      "filename": "scipy_openblas64-0.3.34.237.2-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "name": "scipy-openblas64",
+      "sha256": "291e1e4f9ce4b60decbd2e29fd6a45d0270d84d936bb3321853e006325f719ff",
+      "status": "ok",
+      "url": "https://files.pythonhosted.org/packages/6a/0b/ddc916bf24605bcd67184b7a76981b1fdfbbc23d15675fada2d4101432e9/scipy_openblas64-0.3.34.237.2-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl"
+    }
+  },
+  {
+    "consumer": "scipy",
+    "consumer_wheel": "scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "graft_matches": [
+      {
+        "auditwheel_source_sha256_prefix": "0352e75f",
+        "consumer_file_sha256": "c6090048eccc763522c12ef016f81da6b627cb3a044f55cf0479a839c41c0980",
+        "consumer_path": "scipy.libs/libgfortran-040039e1-0352e75f.so.5.0.0",
+        "consumer_relro": "partial",
+        "gnu_build_ids": [
+          "5bbe74eb6855e0a2c043c0bec2f484bf3e9f14c0"
+        ],
+        "provider_file_sha256": "0352e75f0719d9a299cb52919977eb5d7bd249d1fcad06d5e14030b272aae619",
+        "provider_path": "scipy_openblas32/lib/libgfortran-040039e1.so.5.0.0",
+        "provider_relro": "partial"
+      },
+      {
+        "auditwheel_source_sha256_prefix": "934c22de",
+        "consumer_file_sha256": "6ed5137f412781ad7863439fb543613f620b43c32b63292a0029246162f5bbc6",
+        "consumer_path": "scipy.libs/libquadmath-96973f99-934c22de.so.0.0.0",
+        "consumer_relro": "partial",
+        "gnu_build_ids": [
+          "549b4c82347785459571c79239872ad31509dcf4"
+        ],
+        "provider_file_sha256": "934c22ded0e7d169c4d4678876c96051adf3d94545da962f60b41659b075da3b",
+        "provider_path": "scipy_openblas32/lib/libquadmath-96973f99.so.0.0.0",
+        "provider_relro": "partial"
+      },
+      {
+        "auditwheel_source_sha256_prefix": "5f890258",
+        "consumer_file_sha256": "2a5b4c1a6311873c59132b2ceaaf3c26258a17350b7cd27ea8782a47e3322981",
+        "consumer_path": "scipy.libs/libscipy_openblas-5f890258.so",
+        "consumer_relro": "partial",
+        "gnu_build_ids": [],
+        "provider_file_sha256": "5f8902584161d1315c6bd106a4a47a8da6b19d3ac7caec0e5db5090484422392",
+        "provider_path": "scipy_openblas32/lib/libscipy_openblas.so",
+        "provider_relro": "partial"
+      }
+    ],
+    "provider": "scipy-openblas32",
+    "provider_version": "0.3.31.22.0",
+    "provider_wheel": {
+      "bytes": 8846980,
+      "elf": [
+        {
+          "bind_now": false,
+          "compiler_comments": [],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "5bbe74eb6855e0a2c043c0bec2f484bf3e9f14c0"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libquadmath-96973f99.so.0.0.0",
+            "libz.so.1",
+            "libm.so.6",
+            "libgcc_s.so.1",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "scipy_openblas32/lib/libgfortran-040039e1.so.5.0.0",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "0352e75f0719d9a299cb52919977eb5d7bd249d1fcad06d5e14030b272aae619",
+          "size": 2723513,
+          "soname": "libgfortran-040039e1.so.5.0.0"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "549b4c82347785459571c79239872ad31509dcf4"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "scipy_openblas32/lib/libquadmath-96973f99.so.0.0.0",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "934c22ded0e7d169c4d4678876c96051adf3d94545da962f60b41659b075da3b",
+          "size": 247609,
+          "soname": "libquadmath-96973f99.so.0.0.0"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 10.2.1 20210130 (Red Hat 10.2.1-11)",
+            "clang version 21.1.6 (https://github.com/llvm/llvm-project.git a832a5222e489298337fbb5876f8dcaf072c5cca)",
+            "GCC: (GNU) 4.8.5 20150623 (Red Hat 4.8.5-44)",
+            "Linker: LLD 21.1.6 (https://github.com/llvm/llvm-project.git a832a5222e489298337fbb5876f8dcaf072c5cca)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "version_string",
+              "lib": "openblas",
+              "lib_version": "0.3.31.dev"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libpthread.so.0",
+            "libgfortran-040039e1.so.5.0.0",
+            "libc.so.6",
+            "ld-linux-x86-64.so.2"
+          ],
+          "parse_error": null,
+          "path": "scipy_openblas32/lib/libscipy_openblas.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "5f8902584161d1315c6bd106a4a47a8da6b19d3ac7caec0e5db5090484422392",
+          "size": 24419177,
+          "soname": "libscipy_openblas.so"
+        }
+      ],
+      "filename": "scipy_openblas32-0.3.31.22.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "name": "scipy-openblas32",
+      "sha256": "f47105a360afdb2a9307ee51802eb55c7ad8ca00db900a5fdf58e3f002b565da",
+      "status": "ok",
+      "url": "https://files.pythonhosted.org/packages/40/57/9401e4e8356f890d9afbd2f69dacd560613a9b6c43ae0cf224eaaf3590d3/scipy_openblas32-0.3.31.22.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+    }
+  }
+]

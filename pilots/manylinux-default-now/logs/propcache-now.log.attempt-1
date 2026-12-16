@@ -1,0 +1,378 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/propcache.8ahbb2sg/now/wheelhouse"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/propcache.8ahbb2sg/src/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: 
+    requires_python: >=3.10
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/propcache.8ahbb2sg/now/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/propcache.8ahbb2sg/src
+  test_selector: 
+    skip_config: *t-musllinux_armv7l
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: 
+  before_build: 
+  before_test: 
+  build_frontend: build[uv]
+  build_verbosity: 0
+  config_settings: 
+    pure-python: false
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=0,1,2,3', '--label=org.hardening-census.trial=propcache')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+    COLOR="yes"
+    FORCE_COLOR="1"
+    MYPY_FORCE_COLOR="1"
+    PIP_BUILD_CONSTRAINT="requirements/cython.txt"
+    PIP_CONSTRAINT="requirements/cython.txt"
+    PRE_COMMIT_COLOR="always"
+    PY_COLORS="1"
+    UV_BUILD_CONSTRAINT="requirements/cython.txt"
+    UV_CONSTRAINT="requirements/cython.txt"
+  manylinux_images: 
+    x86_64: manylinux-relro-trial:20261216-a68affc83eb8
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: pytest -v --no-cov {project}/tests
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+    -r
+    requirements/test.txt
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/propcache.8ahbb2sg/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image manylinux-relro-trial:20261216-a68affc83eb8...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect manylinux-relro-trial:20261216-a68affc83eb8 --format '{{.Os}}/{{.Architecture}}'
+4a84fd9f6cf206e3f8b741762ef8faa575cbd8171931a8b52d5558005aef83ab
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.76s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.10s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which uv
+
+                                                                       ✓ 0.16s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel -Cpure-python=false --installer=uv
+[1m* Creating isolated environment: venv+uv...[0m
+  Using external uv from /usr/local/bin/uv
+[1m* Installing packages in isolated environment:[0m
+  - expandvars
+  - setuptools >= 47
+  - tomli; python_version < '3.11'
+[1m* Getting build dependencies for wheel...[0m
+running egg_info
+creating src/propcache.egg-info
+writing src/propcache.egg-info/PKG-INFO
+writing dependency_links to src/propcache.egg-info/dependency_links.txt
+writing top-level names to src/propcache.egg-info/top_level.txt
+writing manifest file 'src/propcache.egg-info/SOURCES.txt'
+reading manifest file 'src/propcache.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no directories found matching 'propcache'
+warning: no previously-included files matching '*.cache' found anywhere in distribution
+warning: no previously-included files found matching 'src/propcache/*.c'
+warning: no previously-included files found matching 'src/propcache/*.html'
+warning: no previously-included files found matching 'src/propcache/*.so'
+warning: no previously-included files found matching 'src/propcache/*.pyd'
+no previously-included directories found matching 'docs/_build'
+adding license file 'LICENSE'
+adding license file 'NOTICE'
+writing manifest file 'src/propcache.egg-info/SOURCES.txt'
+[1m* Installing packages in isolated environment:[0m
+  - Cython >= 3.2.0
+[1m* Installed build dependency versions:[0m
+  - cython==3.3.0
+  - expandvars==1.1.2
+  - setuptools==84.2.1
+[1m* Building wheel...[0m
+**********************
+* Accelerated build *
+* Build location: tmp dir *
+**********************
+[1/1] Cythonizing /tmp/.tmp-propcache-pep517-_hkyvh1_/src/src/propcache/_helpers_c.pyx
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-313/propcache
+copying src/propcache/__init__.py -> build/lib.linux-x86_64-cpython-313/propcache
+copying src/propcache/_helpers.py -> build/lib.linux-x86_64-cpython-313/propcache
+copying src/propcache/api.py -> build/lib.linux-x86_64-cpython-313/propcache
+copying src/propcache/_helpers_py.py -> build/lib.linux-x86_64-cpython-313/propcache
+running egg_info
+writing src/propcache.egg-info/PKG-INFO
+writing dependency_links to src/propcache.egg-info/dependency_links.txt
+writing top-level names to src/propcache.egg-info/top_level.txt
+reading manifest file 'src/propcache.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no directories found matching 'propcache'
+warning: no previously-included files matching '*.cache' found anywhere in distribution
+warning: no previously-included files found matching 'src/propcache/*.c'
+warning: no previously-included files found matching 'src/propcache/*.html'
+warning: no previously-included files found matching 'src/propcache/*.pyd'
+no previously-included directories found matching 'docs/_build'
+adding license file 'LICENSE'
+adding license file 'NOTICE'
+writing manifest file 'src/propcache.egg-info/SOURCES.txt'
+copying src/propcache/_helpers_c.pyx -> build/lib.linux-x86_64-cpython-313/propcache
+copying src/propcache/py.typed -> build/lib.linux-x86_64-cpython-313/propcache
+copying src/propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so -> build/lib.linux-x86_64-cpython-313/propcache
+running build_ext
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/propcache
+copying build/lib.linux-x86_64-cpython-313/propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./propcache
+copying build/lib.linux-x86_64-cpython-313/propcache/_helpers_c.pyx -> build/bdist.linux-x86_64/wheel/./propcache
+copying build/lib.linux-x86_64-cpython-313/propcache/__init__.py -> build/bdist.linux-x86_64/wheel/./propcache
+copying build/lib.linux-x86_64-cpython-313/propcache/_helpers.py -> build/bdist.linux-x86_64/wheel/./propcache
+copying build/lib.linux-x86_64-cpython-313/propcache/api.py -> build/bdist.linux-x86_64/wheel/./propcache
+copying build/lib.linux-x86_64-cpython-313/propcache/_helpers_py.py -> build/bdist.linux-x86_64/wheel/./propcache
+copying build/lib.linux-x86_64-cpython-313/propcache/py.typed -> build/bdist.linux-x86_64/wheel/./propcache
+running install_egg_info
+Copying src/propcache.egg-info to build/bdist.linux-x86_64/wheel/./propcache-0.5.4-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/propcache-0.5.4.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-of3e5ywd/propcache-0.5.4-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'propcache/__init__.py'
+adding 'propcache/_helpers.py'
+adding 'propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so'
+adding 'propcache/_helpers_c.pyx'
+adding 'propcache/_helpers_py.py'
+adding 'propcache/api.py'
+adding 'propcache/py.typed'
+adding 'propcache-0.5.4.dist-info/licenses/LICENSE'
+adding 'propcache-0.5.4.dist-info/licenses/NOTICE'
+adding 'propcache-0.5.4.dist-info/METADATA'
+adding 'propcache-0.5.4.dist-info/WHEEL'
+adding 'propcache-0.5.4.dist-info/top_level.txt'
+adding 'propcache-0.5.4.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+[1m[92mSuccessfully built [4mpropcache-0.5.4-cp313-cp313-linux_x86_64.whl[0m[1m[92m[0m
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-4037bddd-6599-485a-a641-2c699b717f21:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/propcache.8ahbb2sg/now/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                       ✓ 4.77s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/propcache-0.5.4-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing propcache-0.5.4-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_17_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_17_x86_64, manylinux2014_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_17_x86_64, cp313-cp313-manylinux2014_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/propcache-0.5.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-4037bddd-6599-485a-a641-2c699b717f21:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/propcache.8ahbb2sg/now/repaired_wheel
+
+                                                                       ✓ 0.60s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + mktemp -d
+    + uv venv /tmp/tmp.6cTOdTTaw5/venv --python /opt/python/cp313-cp313/bin/python
+Using CPython 3.13.18 interpreter at: [36m/opt/python/cp313-cp313/bin/python[39m
+Creating virtual environment at: [36m/tmp/tmp.6cTOdTTaw5/venv[39m
+Activate with: [32msource /tmp/tmp.6cTOdTTaw5/venv/bin/activate[39m
+    + uv pip install /tmp/cibuildwheel/repaired_wheel/propcache-0.5.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+[2mUsing Python 3.13.18 environment at: /tmp/tmp.6cTOdTTaw5/venv[0m
+[2mResolved [1m1 package[0m [2min 0.77ms[0m[0m
+[2mPrepared [1m1 package[0m [2min 3ms[0m[0m
+[2mInstalled [1m1 package[0m [2min 0.50ms[0m[0m
+ [32m+[39m [1mpropcache[0m[2m==0.5.4 (from file:///tmp/cibuildwheel/repaired_wheel/propcache-0.5.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl)[0m
+    + uv pip install -r requirements/test.txt
+[2mUsing Python 3.13.18 environment at: /tmp/tmp.6cTOdTTaw5/venv[0m
+[2mResolved [1m13 packages[0m [2min 319ms[0m[0m
+[36m[1mDownloading[0m[39m pygments [2m(1.2MiB)[0m
+ [36m[1mDownloaded[0m[39m pygments
+[2mPrepared [1m10 packages[0m [2min 92ms[0m[0m
+[2mInstalled [1m13 packages[0m [2min 13ms[0m[0m
+ [32m+[39m [1mcovdefaults[0m[2m==2.3.0[0m
+ [32m+[39m [1mcoverage[0m[2m==7.18.0[0m
+ [32m+[39m [1mcython[0m[2m==3.3.0[0m
+ [32m+[39m [1mexecnet[0m[2m==2.1.2[0m
+ [32m+[39m [1mexpandvars[0m[2m==1.1.2[0m
+ [32m+[39m [1miniconfig[0m[2m==2.3.1[0m
+ [32m+[39m [1mpackaging[0m[2m==26.4[0m
+ [32m+[39m [1mpluggy[0m[2m==1.7.0[0m
+ [32m+[39m [1mpygments[0m[2m==2.21.0[0m
+ [32m+[39m [1mpytest[0m[2m==9.1.1[0m
+ [32m+[39m [1mpytest-cov[0m[2m==7.1.0[0m
+ [32m+[39m [1mpytest-xdist[0m[2m==3.9.0[0m
+ [32m+[39m [1msetuptools[0m[2m==84.2.1[0m
+    + mkdir -p /tmp/tmp.6cTOdTTaw5/test_cwd
+    + mkdir -p /tmp/tmp.6cTOdTTaw5/test_cwd
+    + sh -c 'pytest -v --no-cov /project/tests'
+[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.7.0 -- /tmp/tmp.6cTOdTTaw5/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /project
+configfile: pytest.ini
+plugins: cov-7.1.0, xdist-3.9.0
+[1mcollecting ... [0mcollected 57 items / 2 skipped
+
+../../../project/tests/test_api.py::test_api [32mPASSED[0m[32m                      [  1%][0m
+../../../project/tests/test_cached_property.py::test_cached_property[c-extension-module] [32mPASSED[0m[32m [  3%][0m
+../../../project/tests/test_cached_property.py::test_cached_property_without_cache[c-extension-module] [32mPASSED[0m[32m [  5%][0m
+../../../project/tests/test_cached_property.py::test_cached_property_check_without_cache[c-extension-module] [32mPASSED[0m[32m [  7%][0m
+../../../project/tests/test_cached_property.py::test_cached_property_caching[c-extension-module] [32mPASSED[0m[32m [  8%][0m
+../../../project/tests/test_cached_property.py::test_cached_property_class_docstring[c-extension-module] [32mPASSED[0m[32m [ 10%][0m
+../../../project/tests/test_cached_property.py::test_set_name[c-extension-module] [32mPASSED[0m[32m [ 12%][0m
+../../../project/tests/test_cached_property.py::test_get_without_set_name[c-extension-module] [32mPASSED[0m[32m [ 14%][0m
+../../../project/tests/test_cached_property.py::test_ensured_wrapped_function_is_accessible[c-extension-module] [32mPASSED[0m[32m [ 15%][0m
+../../../project/tests/test_cached_property.py::test_cached_property_no_refcount_leak[c-extension-module] [32mPASSED[0m[32m [ 17%][0m
+../../../project/tests/test_cached_property.py::test_cached_property_concurrent_eviction[c-extension-module] [32mPASSED[0m[32m [ 19%][0m
+../../../project/tests/test_cached_property.py::test_cached_property_lookup_error_propagates[c-extension-module] [32mPASSED[0m[32m [ 21%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property[c-extension-module] [32mPASSED[0m[32m [ 22%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_typeddict[c-extension-module] [32mPASSED[0m[32m [ 24%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_assignment[c-extension-module] [32mPASSED[0m[32m [ 26%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_without_cache[c-extension-module] [32mPASSED[0m[32m [ 28%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_check_without_cache[c-extension-module] [32mPASSED[0m[32m [ 29%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_caching[c-extension-module] [32mPASSED[0m[32m [ 31%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_class_docstring[c-extension-module] [32mPASSED[0m[32m [ 33%][0m
+../../../project/tests/test_under_cached_property.py::test_ensured_wrapped_function_is_accessible[c-extension-module] [32mPASSED[0m[32m [ 35%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_no_refcount_leak[c-extension-module] [32mPASSED[0m[32m [ 36%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_concurrent_eviction[c-extension-module] [32mPASSED[0m[32m [ 38%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_lookup_error_propagates[c-extension-module] [32mPASSED[0m[32m [ 40%][0m
+../../../project/tests/test_cached_property.py::test_cached_property[pure-python-module] [32mPASSED[0m[32m [ 42%][0m
+../../../project/tests/test_cached_property.py::test_cached_property_without_cache[pure-python-module] [32mPASSED[0m[32m [ 43%][0m
+../../../project/tests/test_cached_property.py::test_cached_property_check_without_cache[pure-python-module] [32mPASSED[0m[32m [ 45%][0m
+../../../project/tests/test_cached_property.py::test_cached_property_caching[pure-python-module] [32mPASSED[0m[32m [ 47%][0m
+../../../project/tests/test_cached_property.py::test_cached_property_class_docstring[pure-python-module] [32mPASSED[0m[32m [ 49%][0m
+../../../project/tests/test_cached_property.py::test_set_name[pure-python-module] [32mPASSED[0m[32m [ 50%][0m
+../../../project/tests/test_cached_property.py::test_get_without_set_name[pure-python-module] [32mPASSED[0m[32m [ 52%][0m
+../../../project/tests/test_cached_property.py::test_ensured_wrapped_function_is_accessible[pure-python-module] [32mPASSED[0m[32m [ 54%][0m
+../../../project/tests/test_cached_property.py::test_cached_property_no_refcount_leak[pure-python-module] [32mPASSED[0m[32m [ 56%][0m
+../../../project/tests/test_cached_property.py::test_cached_property_concurrent_eviction[pure-python-module] [32mPASSED[0m[32m [ 57%][0m
+../../../project/tests/test_cached_property.py::test_cached_property_lookup_error_propagates[pure-python-module] [32mPASSED[0m[32m [ 59%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property[pure-python-module] [32mPASSED[0m[32m [ 61%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_typeddict[pure-python-module] [32mPASSED[0m[32m [ 63%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_assignment[pure-python-module] [32mPASSED[0m[32m [ 64%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_without_cache[pure-python-module] [32mPASSED[0m[32m [ 66%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_check_without_cache[pure-python-module] [32mPASSED[0m[32m [ 68%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_caching[pure-python-module] [32mPASSED[0m[32m [ 70%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_class_docstring[pure-python-module] [32mPASSED[0m[32m [ 71%][0m
+../../../project/tests/test_under_cached_property.py::test_ensured_wrapped_function_is_accessible[pure-python-module] [32mPASSED[0m[32m [ 73%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_no_refcount_leak[pure-python-module] [32mPASSED[0m[32m [ 75%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_concurrent_eviction[pure-python-module] [32mPASSED[0m[32m [ 77%][0m
+../../../project/tests/test_under_cached_property.py::test_under_cached_property_lookup_error_propagates[pure-python-module] [32mPASSED[0m[32m [ 78%][0m
+../../../project/tests/test_init.py::test_api_at_top_level [32mPASSED[0m[32m        [ 80%][0m
+../../../project/tests/test_init.py::test_public_api_is_discoverable_in_dir[cached_property] [32mPASSED[0m[32m [ 82%][0m
+../../../project/tests/test_init.py::test_public_api_is_discoverable_in_dir[under_cached_property] [32mPASSED[0m[32m [ 84%][0m
+../../../project/tests/test_init.py::test_importing_invalid_attr_raises [32mPASSED[0m[32m [ 85%][0m
+../../../project/tests/test_init.py::test_import_error_invalid_attr [32mPASSED[0m[32m [ 87%][0m
+../../../project/tests/test_init.py::test_no_wildcard_imports [32mPASSED[0m[32m     [ 89%][0m
+../../../project/tests/test_pep517_backend.py::test_extra_flags_go_through_cppflags[linux-True] [32mPASSED[0m[32m [ 91%][0m
+../../../project/tests/test_pep517_backend.py::test_extra_flags_go_through_cppflags[darwin-True] [32mPASSED[0m[32m [ 92%][0m
+../../../project/tests/test_pep517_backend.py::test_extra_flags_go_through_cppflags[win32-False] [32mPASSED[0m[32m [ 94%][0m
+../../../project/tests/test_pep517_backend.py::test_tracing_macro_follows_the_request[True] [32mPASSED[0m[32m [ 96%][0m
+../../../project/tests/test_pep517_backend.py::test_tracing_macro_follows_the_request[False] [32mPASSED[0m[32m [ 98%][0m
+../../../project/tests/test_pep517_backend.py::test_interpreter_flags_survive_the_build_env [32mPASSED[0m[32m [100%][0m
+
+============================= slowest 10 durations =============================
+0.04s call     tests/test_cached_property.py::test_cached_property_no_refcount_leak[pure-python-module]
+0.04s call     tests/test_under_cached_property.py::test_under_cached_property_no_refcount_leak[c-extension-module]
+0.04s call     tests/test_under_cached_property.py::test_under_cached_property_no_refcount_leak[pure-python-module]
+0.04s call     tests/test_cached_property.py::test_cached_property_no_refcount_leak[c-extension-module]
+0.01s call     tests/test_pep517_backend.py::test_interpreter_flags_survive_the_build_env
+
+(5 durations < 0.005s hidden.  Use -vv to show these durations.)
+[36m[1m=========================== short test summary info ============================[0m
+[33mSKIPPED[0m [2] ../../../project/tests/test_benchmarks.py:10: could not import 'pytest_codspeed': No module named 'pytest_codspeed'
+[32m======================== [32m[1m57 passed[0m, [33m2 skipped[0m[32m in 0.44s[0m[32m =========================[0m
+    + rm -rf /tmp/tmp.6cTOdTTaw5
+    + mkdir -p /output
+    + mv /tmp/cibuildwheel/repaired_wheel/propcache-0.5.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl /output
+
+                                                                       ✓ 1.58s
+
+✓ cp313-manylinux_x86_64 finished in 7 seconds
+Copying wheels back to host...
+
++ docker cp cibuildwheel-4037bddd-6599-485a-a641-2c699b717f21:/output/. /srv/manylinux-trial/tmp/propcache.8ahbb2sg/now/wheelhouse
+
+                                                                       ✓ 0.03s
+
+1 wheel produced in 8 seconds
+
+  cp313-manylinux_x86_64: propcache-0.5.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 234.3 kB in 7 seconds, SHA256=e34b7693c38d7166453d3228d96f540c291ed9b017a06fed06afd3b12b943ad1
+

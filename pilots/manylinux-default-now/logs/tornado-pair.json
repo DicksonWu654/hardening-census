@@ -1,0 +1,624 @@
+{
+  "name": "tornado",
+  "paired_import_timings": {
+    "cpu": 4,
+    "module": "tornado.speedups",
+    "now_median_ns": 3190943,
+    "paired_median_delta_ns": -9952,
+    "paired_median_delta_percent": -0.22494463445710267,
+    "pairs": [
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4316577,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4277837,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4400101,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4377243,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4425085,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4460722,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4320483,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4371620,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4303093,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4397554,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4222043,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4219429,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3504873,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3128966,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3175609,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3113741,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3335787,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3202020,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3260600,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3197073,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3108363,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3179691,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3206501,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3164379,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3083851,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3052903,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3203987,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3186138,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3166387,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3077460,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3171812,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3199564,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3243878,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3033891,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3092060,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3102012,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3022681,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3135417,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3090840,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3052445,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3156573,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3176707,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3138816,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3158581,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3190943,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3171258,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3045120,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4329376,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4334609,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4459145,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4549659,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4438757,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4440861,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 4450873,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3038008,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3093196,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3064799,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3085889,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3053982,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3084964,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3143512,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/now/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 3165361,
+          "module_file": "/var/tmp/tmp.zKtLR4I3nG/stock/lib/python3.13/site-packages/tornado/speedups.abi3.so"
+        }
+      }
+    ],
+    "stock_median_ns": 3176707
+  },
+  "regression_classification": "no_cibuildwheel_failure",
+  "specs_default_now": {
+    "auditwheel_repair": {
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}",
+        "+ sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/tornado-6.6.2-cp311-abi3-linux_x86_64.whl'",
+        "Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
+      ],
+      "status": "ok"
+    },
+    "build": {
+      "status": "ok"
+    },
+    "cibuildwheel": "ok",
+    "errors": [],
+    "exit_code": 0,
+    "log": "logs/tornado-now.log",
+    "repaired_wheel": {
+      "bytes": 542569,
+      "elf": [
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "9f2e65982356f28b80e3c599a00936bd4a2404ab"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "tornado/speedups.abi3.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "d7271d9b46ee155e9690007b5aaaa0ae6b0cdf143ec183f5cf214e0933150957",
+          "size": 20928,
+          "soname": null
+        }
+      ],
+      "filename": "tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+      "sha256": "6a02f42976daad5f96069a929b71d7853785dcf92fe822b8087111b099794682"
+    },
+    "tests": {
+      "status": "ok",
+      "summaries": [
+        "Ran 1554 tests in 24.224s",
+        "OK (skipped=109)"
+      ]
+    },
+    "wheel_size_bytes": 542569
+  },
+  "stock": {
+    "auditwheel_repair": {
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}",
+        "+ sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/tornado-6.6.2-cp311-abi3-linux_x86_64.whl'",
+        "Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
+      ],
+      "status": "ok"
+    },
+    "build": {
+      "status": "ok"
+    },
+    "cibuildwheel": "ok",
+    "errors": [],
+    "exit_code": 0,
+    "log": "logs/tornado-stock.log",
+    "repaired_wheel": {
+      "bytes": 542581,
+      "elf": [
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "001f7bb5ac3f430cba6ea2b8e96f86f7606cb22a"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "tornado/speedups.abi3.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "3029ddbd92f8dc1b66c4df7a0671081fdbb0521b3189e98c72f0638df92cdb66",
+          "size": 21064,
+          "soname": null
+        }
+      ],
+      "filename": "tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+      "sha256": "a12de4bbfa52c8683c72c3bb86de9e3de9bd5bdcd973c9facff92845dfbcb1d3"
+    },
+    "tests": {
+      "status": "ok",
+      "summaries": [
+        "Ran 1554 tests in 23.883s",
+        "OK (skipped=109)"
+      ]
+    },
+    "wheel_size_bytes": 542581
+  },
+  "wheel_size_delta_bytes": -12,
+  "wheel_size_delta_percent": -0.0022116513479053523
+}

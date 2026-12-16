@@ -1,0 +1,2165 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/fonttools.2slo93zt/stock/wheelhouse"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/fonttools.2slo93zt/src/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: pp* cp*linux_i686
+    requires_python: >=3.11
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/fonttools.2slo93zt/stock/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/fonttools.2slo93zt/src
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: 
+  before_build: 
+  before_test: 
+  build_frontend: build
+  build_verbosity: 0
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=0,1,2,3', '--label=org.hardening-census.trial=fonttools')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+    FONTTOOLS_WITH_CYTHON=1
+  manylinux_images: 
+    x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: tox -c {package}/tox.ini -e py-cy-noextra --installpkg {wheel}
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+    tox
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/fonttools.2slo93zt/cache
+
+cibuildwheel: warning: Invalid skip selector: 'pp*'. This selector matches a group that wasn't enabled. Enable it using the `enable` option or remove this selector. This selector will have no effect. 
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e --format '{{.Os}}/{{.Architecture}}'
+49edc7998b79b77f7cf84ce580ea42fba4d05065714d52a06927b6e1d72c7cd1
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.79s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.17s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.13s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools >= 40.8.0
+* Getting build dependencies for wheel...
+* Installing packages in isolated environment:
+  - cython
+* Installed build dependency versions:
+  - cython==3.3.2
+  - setuptools==84.2.1
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-313/fontTools
+copying Lib/fontTools/tfmLib.py -> build/lib.linux-x86_64-cpython-313/fontTools
+copying Lib/fontTools/fontBuilder.py -> build/lib.linux-x86_64-cpython-313/fontTools
+copying Lib/fontTools/unicode.py -> build/lib.linux-x86_64-cpython-313/fontTools
+copying Lib/fontTools/afmLib.py -> build/lib.linux-x86_64-cpython-313/fontTools
+copying Lib/fontTools/__main__.py -> build/lib.linux-x86_64-cpython-313/fontTools
+copying Lib/fontTools/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools
+copying Lib/fontTools/ttx.py -> build/lib.linux-x86_64-cpython-313/fontTools
+copying Lib/fontTools/annotations.py -> build/lib.linux-x86_64-cpython-313/fontTools
+copying Lib/fontTools/help.py -> build/lib.linux-x86_64-cpython-313/fontTools
+copying Lib/fontTools/agl.py -> build/lib.linux-x86_64-cpython-313/fontTools
+creating build/lib.linux-x86_64-cpython-313/fontTools/encodings
+copying Lib/fontTools/encodings/MacRoman.py -> build/lib.linux-x86_64-cpython-313/fontTools/encodings
+copying Lib/fontTools/encodings/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/encodings
+copying Lib/fontTools/encodings/StandardEncoding.py -> build/lib.linux-x86_64-cpython-313/fontTools/encodings
+copying Lib/fontTools/encodings/codecs.py -> build/lib.linux-x86_64-cpython-313/fontTools/encodings
+creating build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/interpolatable.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/multiVarStore.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/errors.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/featureVars.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/varStore.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/interpolatableHelpers.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/iup.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/interpolate_layout.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/__main__.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/hvar.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/avarPlanner.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/cff.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/plot.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/stat.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/builder.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/interpolatablePlot.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/merger.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/interpolatableTestStartingPoint.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/interpolatableTestContourOrder.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/models.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/mutator.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/varLib/mvar.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+creating build/lib.linux-x86_64-cpython-313/fontTools/unicodedata
+copying Lib/fontTools/unicodedata/OTTags.py -> build/lib.linux-x86_64-cpython-313/fontTools/unicodedata
+copying Lib/fontTools/unicodedata/Scripts.py -> build/lib.linux-x86_64-cpython-313/fontTools/unicodedata
+copying Lib/fontTools/unicodedata/Mirrored.py -> build/lib.linux-x86_64-cpython-313/fontTools/unicodedata
+copying Lib/fontTools/unicodedata/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/unicodedata
+copying Lib/fontTools/unicodedata/Blocks.py -> build/lib.linux-x86_64-cpython-313/fontTools/unicodedata
+copying Lib/fontTools/unicodedata/ScriptExtensions.py -> build/lib.linux-x86_64-cpython-313/fontTools/unicodedata
+creating build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/quartzPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/wxPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/reverseContourPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/transformPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/statisticsPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/cu2quPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/pointInsidePen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/cairoPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/roundingPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/qtPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/hashPointPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/momentsPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/reportLabPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/t2CharStringPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/svgPathPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/freetypePen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/boundsPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/cocoaPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/explicitClosingLinePen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/basePen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/areaPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/qu2cuPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/ttGlyphPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/teePen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/filterPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/perimeterPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/pointPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/pens/recordingPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+creating build/lib.linux-x86_64-cpython-313/fontTools/ttLib
+copying Lib/fontTools/ttLib/beyond64k.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib
+copying Lib/fontTools/ttLib/standardGlyphOrder.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib
+copying Lib/fontTools/ttLib/sfnt.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib
+copying Lib/fontTools/ttLib/macUtils.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib
+copying Lib/fontTools/ttLib/ttGlyphSet.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib
+copying Lib/fontTools/ttLib/scaleUpem.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib
+copying Lib/fontTools/ttLib/ttCollection.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib
+copying Lib/fontTools/ttLib/__main__.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib
+copying Lib/fontTools/ttLib/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib
+copying Lib/fontTools/ttLib/woff2.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib
+copying Lib/fontTools/ttLib/removeOverlaps.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib
+copying Lib/fontTools/ttLib/ttVisitor.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib
+copying Lib/fontTools/ttLib/ttFont.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib
+copying Lib/fontTools/ttLib/reorderGlyphs.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib
+creating build/lib.linux-x86_64-cpython-313/fontTools/otlLib
+copying Lib/fontTools/otlLib/error.py -> build/lib.linux-x86_64-cpython-313/fontTools/otlLib
+copying Lib/fontTools/otlLib/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/otlLib
+copying Lib/fontTools/otlLib/maxContextCalc.py -> build/lib.linux-x86_64-cpython-313/fontTools/otlLib
+copying Lib/fontTools/otlLib/builder.py -> build/lib.linux-x86_64-cpython-313/fontTools/otlLib
+creating build/lib.linux-x86_64-cpython-313/fontTools/qu2cu
+copying Lib/fontTools/qu2cu/cli.py -> build/lib.linux-x86_64-cpython-313/fontTools/qu2cu
+copying Lib/fontTools/qu2cu/benchmark.py -> build/lib.linux-x86_64-cpython-313/fontTools/qu2cu
+copying Lib/fontTools/qu2cu/__main__.py -> build/lib.linux-x86_64-cpython-313/fontTools/qu2cu
+copying Lib/fontTools/qu2cu/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/qu2cu
+copying Lib/fontTools/qu2cu/qu2cu.py -> build/lib.linux-x86_64-cpython-313/fontTools/qu2cu
+creating build/lib.linux-x86_64-cpython-313/fontTools/cu2qu
+copying Lib/fontTools/cu2qu/cli.py -> build/lib.linux-x86_64-cpython-313/fontTools/cu2qu
+copying Lib/fontTools/cu2qu/errors.py -> build/lib.linux-x86_64-cpython-313/fontTools/cu2qu
+copying Lib/fontTools/cu2qu/cu2qu.py -> build/lib.linux-x86_64-cpython-313/fontTools/cu2qu
+copying Lib/fontTools/cu2qu/benchmark.py -> build/lib.linux-x86_64-cpython-313/fontTools/cu2qu
+copying Lib/fontTools/cu2qu/__main__.py -> build/lib.linux-x86_64-cpython-313/fontTools/cu2qu
+copying Lib/fontTools/cu2qu/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/cu2qu
+copying Lib/fontTools/cu2qu/ufo.py -> build/lib.linux-x86_64-cpython-313/fontTools/cu2qu
+creating build/lib.linux-x86_64-cpython-313/fontTools/ufoLib
+copying Lib/fontTools/ufoLib/errors.py -> build/lib.linux-x86_64-cpython-313/fontTools/ufoLib
+copying Lib/fontTools/ufoLib/glifLib.py -> build/lib.linux-x86_64-cpython-313/fontTools/ufoLib
+copying Lib/fontTools/ufoLib/filenames.py -> build/lib.linux-x86_64-cpython-313/fontTools/ufoLib
+copying Lib/fontTools/ufoLib/kerning.py -> build/lib.linux-x86_64-cpython-313/fontTools/ufoLib
+copying Lib/fontTools/ufoLib/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/ufoLib
+copying Lib/fontTools/ufoLib/utils.py -> build/lib.linux-x86_64-cpython-313/fontTools/ufoLib
+copying Lib/fontTools/ufoLib/validators.py -> build/lib.linux-x86_64-cpython-313/fontTools/ufoLib
+copying Lib/fontTools/ufoLib/converters.py -> build/lib.linux-x86_64-cpython-313/fontTools/ufoLib
+copying Lib/fontTools/ufoLib/etree.py -> build/lib.linux-x86_64-cpython-313/fontTools/ufoLib
+copying Lib/fontTools/ufoLib/pointPen.py -> build/lib.linux-x86_64-cpython-313/fontTools/ufoLib
+copying Lib/fontTools/ufoLib/plistlib.py -> build/lib.linux-x86_64-cpython-313/fontTools/ufoLib
+creating build/lib.linux-x86_64-cpython-313/fontTools/subset
+copying Lib/fontTools/subset/svg.py -> build/lib.linux-x86_64-cpython-313/fontTools/subset
+copying Lib/fontTools/subset/util.py -> build/lib.linux-x86_64-cpython-313/fontTools/subset
+copying Lib/fontTools/subset/__main__.py -> build/lib.linux-x86_64-cpython-313/fontTools/subset
+copying Lib/fontTools/subset/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/subset
+copying Lib/fontTools/subset/cff.py -> build/lib.linux-x86_64-cpython-313/fontTools/subset
+creating build/lib.linux-x86_64-cpython-313/fontTools/mtiLib
+copying Lib/fontTools/mtiLib/__main__.py -> build/lib.linux-x86_64-cpython-313/fontTools/mtiLib
+copying Lib/fontTools/mtiLib/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/mtiLib
+creating build/lib.linux-x86_64-cpython-313/fontTools/merge
+copying Lib/fontTools/merge/unicode.py -> build/lib.linux-x86_64-cpython-313/fontTools/merge
+copying Lib/fontTools/merge/tables.py -> build/lib.linux-x86_64-cpython-313/fontTools/merge
+copying Lib/fontTools/merge/options.py -> build/lib.linux-x86_64-cpython-313/fontTools/merge
+copying Lib/fontTools/merge/layout.py -> build/lib.linux-x86_64-cpython-313/fontTools/merge
+copying Lib/fontTools/merge/util.py -> build/lib.linux-x86_64-cpython-313/fontTools/merge
+copying Lib/fontTools/merge/cmap.py -> build/lib.linux-x86_64-cpython-313/fontTools/merge
+copying Lib/fontTools/merge/base.py -> build/lib.linux-x86_64-cpython-313/fontTools/merge
+copying Lib/fontTools/merge/__main__.py -> build/lib.linux-x86_64-cpython-313/fontTools/merge
+copying Lib/fontTools/merge/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/merge
+creating build/lib.linux-x86_64-cpython-313/fontTools/designspaceLib
+copying Lib/fontTools/designspaceLib/split.py -> build/lib.linux-x86_64-cpython-313/fontTools/designspaceLib
+copying Lib/fontTools/designspaceLib/statNames.py -> build/lib.linux-x86_64-cpython-313/fontTools/designspaceLib
+copying Lib/fontTools/designspaceLib/__main__.py -> build/lib.linux-x86_64-cpython-313/fontTools/designspaceLib
+copying Lib/fontTools/designspaceLib/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/designspaceLib
+copying Lib/fontTools/designspaceLib/types.py -> build/lib.linux-x86_64-cpython-313/fontTools/designspaceLib
+creating build/lib.linux-x86_64-cpython-313/fontTools/voltLib
+copying Lib/fontTools/voltLib/ast.py -> build/lib.linux-x86_64-cpython-313/fontTools/voltLib
+copying Lib/fontTools/voltLib/error.py -> build/lib.linux-x86_64-cpython-313/fontTools/voltLib
+copying Lib/fontTools/voltLib/voltToFea.py -> build/lib.linux-x86_64-cpython-313/fontTools/voltLib
+copying Lib/fontTools/voltLib/__main__.py -> build/lib.linux-x86_64-cpython-313/fontTools/voltLib
+copying Lib/fontTools/voltLib/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/voltLib
+copying Lib/fontTools/voltLib/lexer.py -> build/lib.linux-x86_64-cpython-313/fontTools/voltLib
+copying Lib/fontTools/voltLib/parser.py -> build/lib.linux-x86_64-cpython-313/fontTools/voltLib
+creating build/lib.linux-x86_64-cpython-313/fontTools/t1Lib
+copying Lib/fontTools/t1Lib/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/t1Lib
+creating build/lib.linux-x86_64-cpython-313/fontTools/diff
+copying Lib/fontTools/diff/color.py -> build/lib.linux-x86_64-cpython-313/fontTools/diff
+copying Lib/fontTools/diff/__main__.py -> build/lib.linux-x86_64-cpython-313/fontTools/diff
+copying Lib/fontTools/diff/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/diff
+copying Lib/fontTools/diff/utils.py -> build/lib.linux-x86_64-cpython-313/fontTools/diff
+copying Lib/fontTools/diff/diff.py -> build/lib.linux-x86_64-cpython-313/fontTools/diff
+creating build/lib.linux-x86_64-cpython-313/fontTools/cffLib
+copying Lib/fontTools/cffLib/CFF2ToCFF.py -> build/lib.linux-x86_64-cpython-313/fontTools/cffLib
+copying Lib/fontTools/cffLib/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/cffLib
+copying Lib/fontTools/cffLib/specializer.py -> build/lib.linux-x86_64-cpython-313/fontTools/cffLib
+copying Lib/fontTools/cffLib/CFFToCFF2.py -> build/lib.linux-x86_64-cpython-313/fontTools/cffLib
+copying Lib/fontTools/cffLib/transforms.py -> build/lib.linux-x86_64-cpython-313/fontTools/cffLib
+copying Lib/fontTools/cffLib/width.py -> build/lib.linux-x86_64-cpython-313/fontTools/cffLib
+creating build/lib.linux-x86_64-cpython-313/fontTools/feaLib
+copying Lib/fontTools/feaLib/location.py -> build/lib.linux-x86_64-cpython-313/fontTools/feaLib
+copying Lib/fontTools/feaLib/ast.py -> build/lib.linux-x86_64-cpython-313/fontTools/feaLib
+copying Lib/fontTools/feaLib/error.py -> build/lib.linux-x86_64-cpython-313/fontTools/feaLib
+copying Lib/fontTools/feaLib/__main__.py -> build/lib.linux-x86_64-cpython-313/fontTools/feaLib
+copying Lib/fontTools/feaLib/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/feaLib
+copying Lib/fontTools/feaLib/lexer.py -> build/lib.linux-x86_64-cpython-313/fontTools/feaLib
+copying Lib/fontTools/feaLib/builder.py -> build/lib.linux-x86_64-cpython-313/fontTools/feaLib
+copying Lib/fontTools/feaLib/parser.py -> build/lib.linux-x86_64-cpython-313/fontTools/feaLib
+copying Lib/fontTools/feaLib/lookupDebugInfo.py -> build/lib.linux-x86_64-cpython-313/fontTools/feaLib
+copying Lib/fontTools/feaLib/variableScalar.py -> build/lib.linux-x86_64-cpython-313/fontTools/feaLib
+creating build/lib.linux-x86_64-cpython-313/fontTools/svgLib
+copying Lib/fontTools/svgLib/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/svgLib
+creating build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/encodingTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/psOperators.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/transform.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/macCreatorType.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/classifyTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/xmlWriter.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/bezierTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/iftSparseBitSet.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/cliTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/roundTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/textTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/sstruct.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/fixedTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/filenames.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/psCharStrings.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/enumTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/psLib.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/vector.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/lazyTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/visitor.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/xmlReader.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/cython.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/eexec.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/configTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/timeTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/testTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/py23.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/arrayTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/intTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/loggingTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/symfont.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/treeTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/dictTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/iterTools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/etree.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/misc/macRes.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+creating build/lib.linux-x86_64-cpython-313/fontTools/config
+copying Lib/fontTools/config/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/config
+creating build/lib.linux-x86_64-cpython-313/fontTools/colorLib
+copying Lib/fontTools/colorLib/errors.py -> build/lib.linux-x86_64-cpython-313/fontTools/colorLib
+copying Lib/fontTools/colorLib/unbuilder.py -> build/lib.linux-x86_64-cpython-313/fontTools/colorLib
+copying Lib/fontTools/colorLib/geometry.py -> build/lib.linux-x86_64-cpython-313/fontTools/colorLib
+copying Lib/fontTools/colorLib/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/colorLib
+copying Lib/fontTools/colorLib/builder.py -> build/lib.linux-x86_64-cpython-313/fontTools/colorLib
+copying Lib/fontTools/colorLib/table_builder.py -> build/lib.linux-x86_64-cpython-313/fontTools/colorLib
+creating build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar
+copying Lib/fontTools/varLib/avar/_scorer.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar
+copying Lib/fontTools/varLib/avar/roundtrip.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar
+copying Lib/fontTools/varLib/avar/build.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar
+copying Lib/fontTools/varLib/avar/unbuild.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar
+copying Lib/fontTools/varLib/avar/__main__.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar
+copying Lib/fontTools/varLib/avar/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar
+copying Lib/fontTools/varLib/avar/reverse.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar
+copying Lib/fontTools/varLib/avar/plan.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar
+copying Lib/fontTools/varLib/avar/plot.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar
+copying Lib/fontTools/varLib/avar/reachability.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar
+copying Lib/fontTools/varLib/avar/map.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar
+copying Lib/fontTools/varLib/avar/_mapping.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar
+copying Lib/fontTools/varLib/avar/analyze.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar
+creating build/lib.linux-x86_64-cpython-313/fontTools/varLib/instancer
+copying Lib/fontTools/varLib/instancer/featureVars.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/instancer
+copying Lib/fontTools/varLib/instancer/colr.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/instancer
+copying Lib/fontTools/varLib/instancer/__main__.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/instancer
+copying Lib/fontTools/varLib/instancer/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/instancer
+copying Lib/fontTools/varLib/instancer/solver.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/instancer
+copying Lib/fontTools/varLib/instancer/cff.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/instancer
+copying Lib/fontTools/varLib/instancer/names.py -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/instancer
+creating build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/C_F_F_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/E_B_D_T_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/D__e_b_g.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/F_F_T_M_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/otTraverse.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/I_F_T_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/ttProgram.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_m_e_t_a.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/M_A_X_P_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/T_T_F_A_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/T_S_I_P_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/asciiTable.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/G_D_E_F_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/G_P_O_S_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/V_O_R_G_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_h_m_t_x.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/G_S_U_B_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/TupleVariation.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/G__l_o_c.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_f_e_a_t.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_n_a_m_e.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/otData.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/T_S_I_V_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/T_S_I_C_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/H_H_E_A_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/T_S_I_S_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_l_o_c_a.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_b_l_o_c.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/D_M_A_P_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/sbixStrike.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/V_H_E_A_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/otBase.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_m_o_r_x.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/H_M_T_X_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_o_p_b_d.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/S__i_l_l.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/C_B_L_C_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_h_h_e_a.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_t_r_a_k.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/D_S_I_G_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/V_M_T_X_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/DefaultTable.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/V_A_R_C_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_l_t_a_g.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_l_c_a_r.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/otDataSchema.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_v_m_t_x.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_g_a_s_p.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/L_T_S_H_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_g_l_y_f.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_s_b_i_x.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/C_B_D_T_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/T_S_I_B_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/T_S_I__3.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/M_A_T_H_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/T_S_I__5.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/O_S_2f_2.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/T_S_I_J_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/C_O_L_R_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/T_S_I__0.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/B_A_S_E_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_p_o_s_t.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_a_n_k_r.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_m_o_r_t.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_c_m_a_p.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/G_V_A_R_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/E_B_S_C_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_h_d_m_x.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/otConverters.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/E_B_L_C_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_p_r_o_p.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/J_S_T_F_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_b_g_c_l.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_p_r_e_p.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/grUtils.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/H_V_A_R_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_v_h_e_a.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/T_S_I__1.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/S_T_A_T_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/M_V_A_R_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_f_p_g_m.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_b_s_l_n.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/T_S_I_D_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_b_d_a_t.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_c_i_d_g.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_b_h_e_d.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_c_v_t.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_g_v_a_r.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/otTables.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/V_D_M_X_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/V_V_A_R_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_g_c_i_d.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/G__l_a_t.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/S_V_G_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/L_O_C_A_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/C_F_F__2.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_a_v_a_r.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/G_L_Y_F_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/C_P_A_L_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/I_F_T_X_.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_m_a_x_p.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_c_v_a_r.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_h_e_a_d.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/F__e_a_t.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/BitmapGlyphMetrics.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/S__i_l_f.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_k_e_r_n.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/_f_v_a_r.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/T_S_I__2.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/ttLib/tables/sbixGlyph.py -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+creating build/lib.linux-x86_64-cpython-313/fontTools/otlLib/optimize
+copying Lib/fontTools/otlLib/optimize/__main__.py -> build/lib.linux-x86_64-cpython-313/fontTools/otlLib/optimize
+copying Lib/fontTools/otlLib/optimize/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/otlLib/optimize
+copying Lib/fontTools/otlLib/optimize/gsub.py -> build/lib.linux-x86_64-cpython-313/fontTools/otlLib/optimize
+copying Lib/fontTools/otlLib/optimize/gpos.py -> build/lib.linux-x86_64-cpython-313/fontTools/otlLib/optimize
+creating build/lib.linux-x86_64-cpython-313/fontTools/svgLib/path
+copying Lib/fontTools/svgLib/path/shapes.py -> build/lib.linux-x86_64-cpython-313/fontTools/svgLib/path
+copying Lib/fontTools/svgLib/path/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/svgLib/path
+copying Lib/fontTools/svgLib/path/arc.py -> build/lib.linux-x86_64-cpython-313/fontTools/svgLib/path
+copying Lib/fontTools/svgLib/path/parser.py -> build/lib.linux-x86_64-cpython-313/fontTools/svgLib/path
+creating build/lib.linux-x86_64-cpython-313/fontTools/misc/plistlib
+copying Lib/fontTools/misc/plistlib/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc/plistlib
+creating build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem
+copying Lib/fontTools/misc/filesystem/_walk.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem
+copying Lib/fontTools/misc/filesystem/_osfs.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem
+copying Lib/fontTools/misc/filesystem/_info.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem
+copying Lib/fontTools/misc/filesystem/_subfs.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem
+copying Lib/fontTools/misc/filesystem/_path.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem
+copying Lib/fontTools/misc/filesystem/_base.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem
+copying Lib/fontTools/misc/filesystem/__init__.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem
+copying Lib/fontTools/misc/filesystem/_tools.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem
+copying Lib/fontTools/misc/filesystem/_copy.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem
+copying Lib/fontTools/misc/filesystem/_zipfs.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem
+copying Lib/fontTools/misc/filesystem/_tempfs.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem
+copying Lib/fontTools/misc/filesystem/_errors.py -> build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem
+running egg_info
+creating Lib/fonttools.egg-info
+writing Lib/fonttools.egg-info/PKG-INFO
+writing dependency_links to Lib/fonttools.egg-info/dependency_links.txt
+writing entry points to Lib/fonttools.egg-info/entry_points.txt
+writing requirements to Lib/fonttools.egg-info/requires.txt
+writing top-level names to Lib/fonttools.egg-info/top_level.txt
+writing manifest file 'Lib/fonttools.egg-info/SOURCES.txt'
+Compiling Lib/fontTools/cu2qu/cu2qu.py because it changed.
+Compiling Lib/fontTools/qu2cu/qu2cu.py because it changed.
+Compiling Lib/fontTools/misc/bezierTools.py because it changed.
+Compiling Lib/fontTools/pens/momentsPen.py because it changed.
+Compiling Lib/fontTools/varLib/iup.py because it changed.
+Compiling Lib/fontTools/varLib/avar/_mapping.py because it changed.
+Compiling Lib/fontTools/feaLib/lexer.py because it changed.
+[1/7] Cythonizing Lib/fontTools/cu2qu/cu2qu.py
+[2/7] Cythonizing Lib/fontTools/feaLib/lexer.py
+[3/7] Cythonizing Lib/fontTools/misc/bezierTools.py
+[4/7] Cythonizing Lib/fontTools/pens/momentsPen.py
+[5/7] Cythonizing Lib/fontTools/qu2cu/qu2cu.py
+[6/7] Cythonizing Lib/fontTools/varLib/avar/_mapping.py
+[7/7] Cythonizing Lib/fontTools/varLib/iup.py
+reading manifest file 'Lib/fonttools.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching 'Makefile'
+warning: no files found matching '.appveyor.yml'
+warning: no files found matching '.travis.yml'
+warning: no files found matching '*.sh' under directory '.travis'
+adding license file 'LICENSE'
+adding license file 'LICENSE.external'
+writing manifest file 'Lib/fonttools.egg-info/SOURCES.txt'
+copying Lib/fontTools/varLib/iup.c -> build/lib.linux-x86_64-cpython-313/fontTools/varLib
+copying Lib/fontTools/pens/momentsPen.c -> build/lib.linux-x86_64-cpython-313/fontTools/pens
+copying Lib/fontTools/qu2cu/qu2cu.c -> build/lib.linux-x86_64-cpython-313/fontTools/qu2cu
+copying Lib/fontTools/cu2qu/cu2qu.c -> build/lib.linux-x86_64-cpython-313/fontTools/cu2qu
+copying Lib/fontTools/feaLib/lexer.c -> build/lib.linux-x86_64-cpython-313/fontTools/feaLib
+copying Lib/fontTools/misc/bezierTools.c -> build/lib.linux-x86_64-cpython-313/fontTools/misc
+copying Lib/fontTools/varLib/avar/_mapping.c -> build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar
+copying Lib/fontTools/ttLib/tables/table_API_readme.txt -> build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables
+copying Lib/fontTools/misc/plistlib/py.typed -> build/lib.linux-x86_64-cpython-313/fontTools/misc/plistlib
+running build_ext
+building 'fontTools.cu2qu.cu2qu' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -DCYTHON_TRACE_NOGIL=1 -I/tmp/build-env-tkab0i0p/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c Lib/fontTools/cu2qu/cu2qu.c -o build/temp.linux-x86_64-cpython-313/Lib/fontTools/cu2qu/cu2qu.o
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/Lib/fontTools/cu2qu/cu2qu.o -lm -o build/lib.linux-x86_64-cpython-313/fontTools/cu2qu/cu2qu.cpython-313-x86_64-linux-gnu.so
+building 'fontTools.qu2cu.qu2cu' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -DCYTHON_TRACE_NOGIL=1 -I/tmp/build-env-tkab0i0p/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c Lib/fontTools/qu2cu/qu2cu.c -o build/temp.linux-x86_64-cpython-313/Lib/fontTools/qu2cu/qu2cu.o
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/Lib/fontTools/qu2cu/qu2cu.o -lm -o build/lib.linux-x86_64-cpython-313/fontTools/qu2cu/qu2cu.cpython-313-x86_64-linux-gnu.so
+building 'fontTools.misc.bezierTools' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-tkab0i0p/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c Lib/fontTools/misc/bezierTools.c -o build/temp.linux-x86_64-cpython-313/Lib/fontTools/misc/bezierTools.o
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/Lib/fontTools/misc/bezierTools.o -lm -o build/lib.linux-x86_64-cpython-313/fontTools/misc/bezierTools.cpython-313-x86_64-linux-gnu.so
+building 'fontTools.pens.momentsPen' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-tkab0i0p/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c Lib/fontTools/pens/momentsPen.c -o build/temp.linux-x86_64-cpython-313/Lib/fontTools/pens/momentsPen.o
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/Lib/fontTools/pens/momentsPen.o -lm -o build/lib.linux-x86_64-cpython-313/fontTools/pens/momentsPen.cpython-313-x86_64-linux-gnu.so
+building 'fontTools.varLib.iup' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-tkab0i0p/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c Lib/fontTools/varLib/iup.c -o build/temp.linux-x86_64-cpython-313/Lib/fontTools/varLib/iup.o
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/Lib/fontTools/varLib/iup.o -o build/lib.linux-x86_64-cpython-313/fontTools/varLib/iup.cpython-313-x86_64-linux-gnu.so
+building 'fontTools.varLib.avar._mapping' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-tkab0i0p/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c Lib/fontTools/varLib/avar/_mapping.c -o build/temp.linux-x86_64-cpython-313/Lib/fontTools/varLib/avar/_mapping.o
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/Lib/fontTools/varLib/avar/_mapping.o -o build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar/_mapping.cpython-313-x86_64-linux-gnu.so
+building 'fontTools.feaLib.lexer' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-tkab0i0p/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c Lib/fontTools/feaLib/lexer.c -o build/temp.linux-x86_64-cpython-313/Lib/fontTools/feaLib/lexer.o
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/Lib/fontTools/feaLib/lexer.o -o build/lib.linux-x86_64-cpython-313/fontTools/feaLib/lexer.cpython-313-x86_64-linux-gnu.so
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/fontTools
+copying build/lib.linux-x86_64-cpython-313/fontTools/tfmLib.py -> build/bdist.linux-x86_64/wheel/./fontTools
+creating build/bdist.linux-x86_64/wheel/fontTools/encodings
+copying build/lib.linux-x86_64-cpython-313/fontTools/encodings/MacRoman.py -> build/bdist.linux-x86_64/wheel/./fontTools/encodings
+copying build/lib.linux-x86_64-cpython-313/fontTools/encodings/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/encodings
+copying build/lib.linux-x86_64-cpython-313/fontTools/encodings/StandardEncoding.py -> build/bdist.linux-x86_64/wheel/./fontTools/encodings
+copying build/lib.linux-x86_64-cpython-313/fontTools/encodings/codecs.py -> build/bdist.linux-x86_64/wheel/./fontTools/encodings
+creating build/bdist.linux-x86_64/wheel/fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/interpolatable.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/multiVarStore.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/errors.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+creating build/bdist.linux-x86_64/wheel/fontTools/varLib/avar
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar/_scorer.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/avar
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar/roundtrip.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/avar
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar/build.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/avar
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar/unbuild.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/avar
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar/__main__.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/avar
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/avar
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar/_mapping.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/avar
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar/reverse.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/avar
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar/plan.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/avar
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar/plot.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/avar
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar/reachability.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/avar
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar/map.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/avar
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar/_mapping.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/avar
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar/analyze.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/avar
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/avar/_mapping.c -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/avar
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/featureVars.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/varStore.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/interpolatableHelpers.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/iup.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/interpolate_layout.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/__main__.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/hvar.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/avarPlanner.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/cff.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/plot.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/iup.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/stat.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/builder.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/interpolatablePlot.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/merger.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/interpolatableTestStartingPoint.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+creating build/bdist.linux-x86_64/wheel/fontTools/varLib/instancer
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/instancer/featureVars.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/instancer
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/instancer/colr.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/instancer
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/instancer/__main__.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/instancer
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/instancer/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/instancer
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/instancer/solver.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/instancer
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/instancer/cff.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/instancer
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/instancer/names.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib/instancer
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/iup.c -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/interpolatableTestContourOrder.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/models.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/mutator.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/varLib/mvar.py -> build/bdist.linux-x86_64/wheel/./fontTools/varLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/fontBuilder.py -> build/bdist.linux-x86_64/wheel/./fontTools
+creating build/bdist.linux-x86_64/wheel/fontTools/unicodedata
+copying build/lib.linux-x86_64-cpython-313/fontTools/unicodedata/OTTags.py -> build/bdist.linux-x86_64/wheel/./fontTools/unicodedata
+copying build/lib.linux-x86_64-cpython-313/fontTools/unicodedata/Scripts.py -> build/bdist.linux-x86_64/wheel/./fontTools/unicodedata
+copying build/lib.linux-x86_64-cpython-313/fontTools/unicodedata/Mirrored.py -> build/bdist.linux-x86_64/wheel/./fontTools/unicodedata
+copying build/lib.linux-x86_64-cpython-313/fontTools/unicodedata/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/unicodedata
+copying build/lib.linux-x86_64-cpython-313/fontTools/unicodedata/Blocks.py -> build/bdist.linux-x86_64/wheel/./fontTools/unicodedata
+copying build/lib.linux-x86_64-cpython-313/fontTools/unicodedata/ScriptExtensions.py -> build/bdist.linux-x86_64/wheel/./fontTools/unicodedata
+creating build/bdist.linux-x86_64/wheel/fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/quartzPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/momentsPen.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/wxPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/reverseContourPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/transformPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/statisticsPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/cu2quPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/pointInsidePen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/cairoPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/roundingPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/qtPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/hashPointPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/momentsPen.c -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/momentsPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/reportLabPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/t2CharStringPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/svgPathPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/freetypePen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/boundsPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/cocoaPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/explicitClosingLinePen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/basePen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/areaPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/qu2cuPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/ttGlyphPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/teePen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/filterPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/perimeterPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/pointPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/pens/recordingPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/pens
+copying build/lib.linux-x86_64-cpython-313/fontTools/unicode.py -> build/bdist.linux-x86_64/wheel/./fontTools
+copying build/lib.linux-x86_64-cpython-313/fontTools/afmLib.py -> build/bdist.linux-x86_64/wheel/./fontTools
+creating build/bdist.linux-x86_64/wheel/fontTools/ttLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/beyond64k.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/standardGlyphOrder.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/sfnt.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/macUtils.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/ttGlyphSet.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/scaleUpem.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib
+creating build/bdist.linux-x86_64/wheel/fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/C_F_F_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/E_B_D_T_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/D__e_b_g.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/F_F_T_M_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/otTraverse.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/I_F_T_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/ttProgram.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_m_e_t_a.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/M_A_X_P_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/T_T_F_A_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/T_S_I_P_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/asciiTable.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/G_D_E_F_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/G_P_O_S_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/V_O_R_G_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_h_m_t_x.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/G_S_U_B_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/TupleVariation.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/G__l_o_c.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_f_e_a_t.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_n_a_m_e.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/otData.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/T_S_I_V_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/T_S_I_C_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/H_H_E_A_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/T_S_I_S_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_l_o_c_a.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_b_l_o_c.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/D_M_A_P_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/sbixStrike.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/V_H_E_A_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/otBase.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_m_o_r_x.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/H_M_T_X_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_o_p_b_d.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/S__i_l_l.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/C_B_L_C_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_h_h_e_a.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_t_r_a_k.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/D_S_I_G_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/V_M_T_X_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/DefaultTable.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/V_A_R_C_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_l_t_a_g.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_l_c_a_r.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/otDataSchema.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_v_m_t_x.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_g_a_s_p.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/L_T_S_H_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_g_l_y_f.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_s_b_i_x.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/C_B_D_T_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/T_S_I_B_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/T_S_I__3.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/M_A_T_H_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/T_S_I__5.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/O_S_2f_2.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/T_S_I_J_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/C_O_L_R_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/T_S_I__0.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/B_A_S_E_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_p_o_s_t.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_a_n_k_r.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_m_o_r_t.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_c_m_a_p.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/G_V_A_R_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/E_B_S_C_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_h_d_m_x.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/otConverters.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/E_B_L_C_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_p_r_o_p.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/J_S_T_F_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_b_g_c_l.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_p_r_e_p.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/grUtils.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/H_V_A_R_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_v_h_e_a.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/T_S_I__1.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/S_T_A_T_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/M_V_A_R_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_f_p_g_m.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_b_s_l_n.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/T_S_I_D_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_b_d_a_t.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_c_i_d_g.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_b_h_e_d.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_c_v_t.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_g_v_a_r.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/otTables.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/V_D_M_X_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/table_API_readme.txt -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/V_V_A_R_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_g_c_i_d.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/G__l_a_t.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/S_V_G_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/L_O_C_A_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/C_F_F__2.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_a_v_a_r.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/G_L_Y_F_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/C_P_A_L_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/I_F_T_X_.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_m_a_x_p.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_c_v_a_r.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_h_e_a_d.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/F__e_a_t.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/BitmapGlyphMetrics.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/S__i_l_f.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_k_e_r_n.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/_f_v_a_r.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/T_S_I__2.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/tables/sbixGlyph.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib/tables
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/ttCollection.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/__main__.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/woff2.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/removeOverlaps.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/ttVisitor.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/ttFont.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttLib/reorderGlyphs.py -> build/bdist.linux-x86_64/wheel/./fontTools/ttLib
+creating build/bdist.linux-x86_64/wheel/fontTools/otlLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/otlLib/error.py -> build/bdist.linux-x86_64/wheel/./fontTools/otlLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/otlLib/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/otlLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/otlLib/maxContextCalc.py -> build/bdist.linux-x86_64/wheel/./fontTools/otlLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/otlLib/builder.py -> build/bdist.linux-x86_64/wheel/./fontTools/otlLib
+creating build/bdist.linux-x86_64/wheel/fontTools/otlLib/optimize
+copying build/lib.linux-x86_64-cpython-313/fontTools/otlLib/optimize/__main__.py -> build/bdist.linux-x86_64/wheel/./fontTools/otlLib/optimize
+copying build/lib.linux-x86_64-cpython-313/fontTools/otlLib/optimize/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/otlLib/optimize
+copying build/lib.linux-x86_64-cpython-313/fontTools/otlLib/optimize/gsub.py -> build/bdist.linux-x86_64/wheel/./fontTools/otlLib/optimize
+copying build/lib.linux-x86_64-cpython-313/fontTools/otlLib/optimize/gpos.py -> build/bdist.linux-x86_64/wheel/./fontTools/otlLib/optimize
+creating build/bdist.linux-x86_64/wheel/fontTools/qu2cu
+copying build/lib.linux-x86_64-cpython-313/fontTools/qu2cu/cli.py -> build/bdist.linux-x86_64/wheel/./fontTools/qu2cu
+copying build/lib.linux-x86_64-cpython-313/fontTools/qu2cu/benchmark.py -> build/bdist.linux-x86_64/wheel/./fontTools/qu2cu
+copying build/lib.linux-x86_64-cpython-313/fontTools/qu2cu/__main__.py -> build/bdist.linux-x86_64/wheel/./fontTools/qu2cu
+copying build/lib.linux-x86_64-cpython-313/fontTools/qu2cu/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/qu2cu
+copying build/lib.linux-x86_64-cpython-313/fontTools/qu2cu/qu2cu.c -> build/bdist.linux-x86_64/wheel/./fontTools/qu2cu
+copying build/lib.linux-x86_64-cpython-313/fontTools/qu2cu/qu2cu.py -> build/bdist.linux-x86_64/wheel/./fontTools/qu2cu
+copying build/lib.linux-x86_64-cpython-313/fontTools/qu2cu/qu2cu.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./fontTools/qu2cu
+creating build/bdist.linux-x86_64/wheel/fontTools/cu2qu
+copying build/lib.linux-x86_64-cpython-313/fontTools/cu2qu/cli.py -> build/bdist.linux-x86_64/wheel/./fontTools/cu2qu
+copying build/lib.linux-x86_64-cpython-313/fontTools/cu2qu/errors.py -> build/bdist.linux-x86_64/wheel/./fontTools/cu2qu
+copying build/lib.linux-x86_64-cpython-313/fontTools/cu2qu/cu2qu.py -> build/bdist.linux-x86_64/wheel/./fontTools/cu2qu
+copying build/lib.linux-x86_64-cpython-313/fontTools/cu2qu/cu2qu.c -> build/bdist.linux-x86_64/wheel/./fontTools/cu2qu
+copying build/lib.linux-x86_64-cpython-313/fontTools/cu2qu/benchmark.py -> build/bdist.linux-x86_64/wheel/./fontTools/cu2qu
+copying build/lib.linux-x86_64-cpython-313/fontTools/cu2qu/__main__.py -> build/bdist.linux-x86_64/wheel/./fontTools/cu2qu
+copying build/lib.linux-x86_64-cpython-313/fontTools/cu2qu/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/cu2qu
+copying build/lib.linux-x86_64-cpython-313/fontTools/cu2qu/ufo.py -> build/bdist.linux-x86_64/wheel/./fontTools/cu2qu
+copying build/lib.linux-x86_64-cpython-313/fontTools/cu2qu/cu2qu.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./fontTools/cu2qu
+creating build/bdist.linux-x86_64/wheel/fontTools/ufoLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ufoLib/errors.py -> build/bdist.linux-x86_64/wheel/./fontTools/ufoLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ufoLib/glifLib.py -> build/bdist.linux-x86_64/wheel/./fontTools/ufoLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ufoLib/filenames.py -> build/bdist.linux-x86_64/wheel/./fontTools/ufoLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ufoLib/kerning.py -> build/bdist.linux-x86_64/wheel/./fontTools/ufoLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ufoLib/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/ufoLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ufoLib/utils.py -> build/bdist.linux-x86_64/wheel/./fontTools/ufoLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ufoLib/validators.py -> build/bdist.linux-x86_64/wheel/./fontTools/ufoLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ufoLib/converters.py -> build/bdist.linux-x86_64/wheel/./fontTools/ufoLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ufoLib/etree.py -> build/bdist.linux-x86_64/wheel/./fontTools/ufoLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ufoLib/pointPen.py -> build/bdist.linux-x86_64/wheel/./fontTools/ufoLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ufoLib/plistlib.py -> build/bdist.linux-x86_64/wheel/./fontTools/ufoLib
+creating build/bdist.linux-x86_64/wheel/fontTools/subset
+copying build/lib.linux-x86_64-cpython-313/fontTools/subset/svg.py -> build/bdist.linux-x86_64/wheel/./fontTools/subset
+copying build/lib.linux-x86_64-cpython-313/fontTools/subset/util.py -> build/bdist.linux-x86_64/wheel/./fontTools/subset
+copying build/lib.linux-x86_64-cpython-313/fontTools/subset/__main__.py -> build/bdist.linux-x86_64/wheel/./fontTools/subset
+copying build/lib.linux-x86_64-cpython-313/fontTools/subset/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/subset
+copying build/lib.linux-x86_64-cpython-313/fontTools/subset/cff.py -> build/bdist.linux-x86_64/wheel/./fontTools/subset
+copying build/lib.linux-x86_64-cpython-313/fontTools/__main__.py -> build/bdist.linux-x86_64/wheel/./fontTools
+copying build/lib.linux-x86_64-cpython-313/fontTools/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools
+creating build/bdist.linux-x86_64/wheel/fontTools/mtiLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/mtiLib/__main__.py -> build/bdist.linux-x86_64/wheel/./fontTools/mtiLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/mtiLib/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/mtiLib
+creating build/bdist.linux-x86_64/wheel/fontTools/merge
+copying build/lib.linux-x86_64-cpython-313/fontTools/merge/unicode.py -> build/bdist.linux-x86_64/wheel/./fontTools/merge
+copying build/lib.linux-x86_64-cpython-313/fontTools/merge/tables.py -> build/bdist.linux-x86_64/wheel/./fontTools/merge
+copying build/lib.linux-x86_64-cpython-313/fontTools/merge/options.py -> build/bdist.linux-x86_64/wheel/./fontTools/merge
+copying build/lib.linux-x86_64-cpython-313/fontTools/merge/layout.py -> build/bdist.linux-x86_64/wheel/./fontTools/merge
+copying build/lib.linux-x86_64-cpython-313/fontTools/merge/util.py -> build/bdist.linux-x86_64/wheel/./fontTools/merge
+copying build/lib.linux-x86_64-cpython-313/fontTools/merge/cmap.py -> build/bdist.linux-x86_64/wheel/./fontTools/merge
+copying build/lib.linux-x86_64-cpython-313/fontTools/merge/base.py -> build/bdist.linux-x86_64/wheel/./fontTools/merge
+copying build/lib.linux-x86_64-cpython-313/fontTools/merge/__main__.py -> build/bdist.linux-x86_64/wheel/./fontTools/merge
+copying build/lib.linux-x86_64-cpython-313/fontTools/merge/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/merge
+creating build/bdist.linux-x86_64/wheel/fontTools/designspaceLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/designspaceLib/split.py -> build/bdist.linux-x86_64/wheel/./fontTools/designspaceLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/designspaceLib/statNames.py -> build/bdist.linux-x86_64/wheel/./fontTools/designspaceLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/designspaceLib/__main__.py -> build/bdist.linux-x86_64/wheel/./fontTools/designspaceLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/designspaceLib/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/designspaceLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/designspaceLib/types.py -> build/bdist.linux-x86_64/wheel/./fontTools/designspaceLib
+creating build/bdist.linux-x86_64/wheel/fontTools/voltLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/voltLib/ast.py -> build/bdist.linux-x86_64/wheel/./fontTools/voltLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/voltLib/error.py -> build/bdist.linux-x86_64/wheel/./fontTools/voltLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/voltLib/voltToFea.py -> build/bdist.linux-x86_64/wheel/./fontTools/voltLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/voltLib/__main__.py -> build/bdist.linux-x86_64/wheel/./fontTools/voltLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/voltLib/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/voltLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/voltLib/lexer.py -> build/bdist.linux-x86_64/wheel/./fontTools/voltLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/voltLib/parser.py -> build/bdist.linux-x86_64/wheel/./fontTools/voltLib
+creating build/bdist.linux-x86_64/wheel/fontTools/t1Lib
+copying build/lib.linux-x86_64-cpython-313/fontTools/t1Lib/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/t1Lib
+copying build/lib.linux-x86_64-cpython-313/fontTools/ttx.py -> build/bdist.linux-x86_64/wheel/./fontTools
+creating build/bdist.linux-x86_64/wheel/fontTools/diff
+copying build/lib.linux-x86_64-cpython-313/fontTools/diff/color.py -> build/bdist.linux-x86_64/wheel/./fontTools/diff
+copying build/lib.linux-x86_64-cpython-313/fontTools/diff/__main__.py -> build/bdist.linux-x86_64/wheel/./fontTools/diff
+copying build/lib.linux-x86_64-cpython-313/fontTools/diff/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/diff
+copying build/lib.linux-x86_64-cpython-313/fontTools/diff/utils.py -> build/bdist.linux-x86_64/wheel/./fontTools/diff
+copying build/lib.linux-x86_64-cpython-313/fontTools/diff/diff.py -> build/bdist.linux-x86_64/wheel/./fontTools/diff
+creating build/bdist.linux-x86_64/wheel/fontTools/cffLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/cffLib/CFF2ToCFF.py -> build/bdist.linux-x86_64/wheel/./fontTools/cffLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/cffLib/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/cffLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/cffLib/specializer.py -> build/bdist.linux-x86_64/wheel/./fontTools/cffLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/cffLib/CFFToCFF2.py -> build/bdist.linux-x86_64/wheel/./fontTools/cffLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/cffLib/transforms.py -> build/bdist.linux-x86_64/wheel/./fontTools/cffLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/cffLib/width.py -> build/bdist.linux-x86_64/wheel/./fontTools/cffLib
+creating build/bdist.linux-x86_64/wheel/fontTools/feaLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/feaLib/location.py -> build/bdist.linux-x86_64/wheel/./fontTools/feaLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/feaLib/ast.py -> build/bdist.linux-x86_64/wheel/./fontTools/feaLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/feaLib/error.py -> build/bdist.linux-x86_64/wheel/./fontTools/feaLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/feaLib/lexer.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./fontTools/feaLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/feaLib/__main__.py -> build/bdist.linux-x86_64/wheel/./fontTools/feaLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/feaLib/lexer.c -> build/bdist.linux-x86_64/wheel/./fontTools/feaLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/feaLib/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/feaLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/feaLib/lexer.py -> build/bdist.linux-x86_64/wheel/./fontTools/feaLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/feaLib/builder.py -> build/bdist.linux-x86_64/wheel/./fontTools/feaLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/feaLib/parser.py -> build/bdist.linux-x86_64/wheel/./fontTools/feaLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/feaLib/lookupDebugInfo.py -> build/bdist.linux-x86_64/wheel/./fontTools/feaLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/feaLib/variableScalar.py -> build/bdist.linux-x86_64/wheel/./fontTools/feaLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/annotations.py -> build/bdist.linux-x86_64/wheel/./fontTools
+copying build/lib.linux-x86_64-cpython-313/fontTools/help.py -> build/bdist.linux-x86_64/wheel/./fontTools
+creating build/bdist.linux-x86_64/wheel/fontTools/svgLib
+creating build/bdist.linux-x86_64/wheel/fontTools/svgLib/path
+copying build/lib.linux-x86_64-cpython-313/fontTools/svgLib/path/shapes.py -> build/bdist.linux-x86_64/wheel/./fontTools/svgLib/path
+copying build/lib.linux-x86_64-cpython-313/fontTools/svgLib/path/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/svgLib/path
+copying build/lib.linux-x86_64-cpython-313/fontTools/svgLib/path/arc.py -> build/bdist.linux-x86_64/wheel/./fontTools/svgLib/path
+copying build/lib.linux-x86_64-cpython-313/fontTools/svgLib/path/parser.py -> build/bdist.linux-x86_64/wheel/./fontTools/svgLib/path
+copying build/lib.linux-x86_64-cpython-313/fontTools/svgLib/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/svgLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/agl.py -> build/bdist.linux-x86_64/wheel/./fontTools
+creating build/bdist.linux-x86_64/wheel/fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/encodingTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/psOperators.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/transform.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/macCreatorType.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/classifyTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/xmlWriter.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+creating build/bdist.linux-x86_64/wheel/fontTools/misc/plistlib
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/plistlib/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc/plistlib
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/plistlib/py.typed -> build/bdist.linux-x86_64/wheel/./fontTools/misc/plistlib
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/bezierTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/iftSparseBitSet.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/cliTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/bezierTools.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/roundTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/textTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/sstruct.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/fixedTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/filenames.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/psCharStrings.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/enumTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/psLib.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/vector.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/lazyTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/visitor.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/xmlReader.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/cython.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/bezierTools.c -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/eexec.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/configTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/timeTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/testTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/py23.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/arrayTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/intTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+creating build/bdist.linux-x86_64/wheel/fontTools/misc/filesystem
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem/_walk.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc/filesystem
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem/_osfs.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc/filesystem
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem/_info.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc/filesystem
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem/_subfs.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc/filesystem
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem/_path.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc/filesystem
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem/_base.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc/filesystem
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc/filesystem
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem/_tools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc/filesystem
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem/_copy.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc/filesystem
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem/_zipfs.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc/filesystem
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem/_tempfs.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc/filesystem
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/filesystem/_errors.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc/filesystem
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/loggingTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/symfont.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/treeTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/dictTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/iterTools.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/etree.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+copying build/lib.linux-x86_64-cpython-313/fontTools/misc/macRes.py -> build/bdist.linux-x86_64/wheel/./fontTools/misc
+creating build/bdist.linux-x86_64/wheel/fontTools/config
+copying build/lib.linux-x86_64-cpython-313/fontTools/config/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/config
+creating build/bdist.linux-x86_64/wheel/fontTools/colorLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/colorLib/errors.py -> build/bdist.linux-x86_64/wheel/./fontTools/colorLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/colorLib/unbuilder.py -> build/bdist.linux-x86_64/wheel/./fontTools/colorLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/colorLib/geometry.py -> build/bdist.linux-x86_64/wheel/./fontTools/colorLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/colorLib/__init__.py -> build/bdist.linux-x86_64/wheel/./fontTools/colorLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/colorLib/builder.py -> build/bdist.linux-x86_64/wheel/./fontTools/colorLib
+copying build/lib.linux-x86_64-cpython-313/fontTools/colorLib/table_builder.py -> build/bdist.linux-x86_64/wheel/./fontTools/colorLib
+running install_data
+creating build/bdist.linux-x86_64/wheel/fonttools-4.69.1.data/data
+creating build/bdist.linux-x86_64/wheel/fonttools-4.69.1.data/data/share/man/man1
+copying Doc/man/man1/ttx.1 -> build/bdist.linux-x86_64/wheel/fonttools-4.69.1.data/data/share/man/man1
+running install_egg_info
+Copying Lib/fonttools.egg-info to build/bdist.linux-x86_64/wheel/./fonttools-4.69.1-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/fonttools-4.69.1.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-24bs8zr8/fonttools-4.69.1-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'fontTools/__init__.py'
+adding 'fontTools/__main__.py'
+adding 'fontTools/afmLib.py'
+adding 'fontTools/agl.py'
+adding 'fontTools/annotations.py'
+adding 'fontTools/fontBuilder.py'
+adding 'fontTools/help.py'
+adding 'fontTools/tfmLib.py'
+adding 'fontTools/ttx.py'
+adding 'fontTools/unicode.py'
+adding 'fontTools/cffLib/CFF2ToCFF.py'
+adding 'fontTools/cffLib/CFFToCFF2.py'
+adding 'fontTools/cffLib/__init__.py'
+adding 'fontTools/cffLib/specializer.py'
+adding 'fontTools/cffLib/transforms.py'
+adding 'fontTools/cffLib/width.py'
+adding 'fontTools/colorLib/__init__.py'
+adding 'fontTools/colorLib/builder.py'
+adding 'fontTools/colorLib/errors.py'
+adding 'fontTools/colorLib/geometry.py'
+adding 'fontTools/colorLib/table_builder.py'
+adding 'fontTools/colorLib/unbuilder.py'
+adding 'fontTools/config/__init__.py'
+adding 'fontTools/cu2qu/__init__.py'
+adding 'fontTools/cu2qu/__main__.py'
+adding 'fontTools/cu2qu/benchmark.py'
+adding 'fontTools/cu2qu/cli.py'
+adding 'fontTools/cu2qu/cu2qu.c'
+adding 'fontTools/cu2qu/cu2qu.cpython-313-x86_64-linux-gnu.so'
+adding 'fontTools/cu2qu/cu2qu.py'
+adding 'fontTools/cu2qu/errors.py'
+adding 'fontTools/cu2qu/ufo.py'
+adding 'fontTools/designspaceLib/__init__.py'
+adding 'fontTools/designspaceLib/__main__.py'
+adding 'fontTools/designspaceLib/split.py'
+adding 'fontTools/designspaceLib/statNames.py'
+adding 'fontTools/designspaceLib/types.py'
+adding 'fontTools/diff/__init__.py'
+adding 'fontTools/diff/__main__.py'
+adding 'fontTools/diff/color.py'
+adding 'fontTools/diff/diff.py'
+adding 'fontTools/diff/utils.py'
+adding 'fontTools/encodings/MacRoman.py'
+adding 'fontTools/encodings/StandardEncoding.py'
+adding 'fontTools/encodings/__init__.py'
+adding 'fontTools/encodings/codecs.py'
+adding 'fontTools/feaLib/__init__.py'
+adding 'fontTools/feaLib/__main__.py'
+adding 'fontTools/feaLib/ast.py'
+adding 'fontTools/feaLib/builder.py'
+adding 'fontTools/feaLib/error.py'
+adding 'fontTools/feaLib/lexer.c'
+adding 'fontTools/feaLib/lexer.cpython-313-x86_64-linux-gnu.so'
+adding 'fontTools/feaLib/lexer.py'
+adding 'fontTools/feaLib/location.py'
+adding 'fontTools/feaLib/lookupDebugInfo.py'
+adding 'fontTools/feaLib/parser.py'
+adding 'fontTools/feaLib/variableScalar.py'
+adding 'fontTools/merge/__init__.py'
+adding 'fontTools/merge/__main__.py'
+adding 'fontTools/merge/base.py'
+adding 'fontTools/merge/cmap.py'
+adding 'fontTools/merge/layout.py'
+adding 'fontTools/merge/options.py'
+adding 'fontTools/merge/tables.py'
+adding 'fontTools/merge/unicode.py'
+adding 'fontTools/merge/util.py'
+adding 'fontTools/misc/__init__.py'
+adding 'fontTools/misc/arrayTools.py'
+adding 'fontTools/misc/bezierTools.c'
+adding 'fontTools/misc/bezierTools.cpython-313-x86_64-linux-gnu.so'
+adding 'fontTools/misc/bezierTools.py'
+adding 'fontTools/misc/classifyTools.py'
+adding 'fontTools/misc/cliTools.py'
+adding 'fontTools/misc/configTools.py'
+adding 'fontTools/misc/cython.py'
+adding 'fontTools/misc/dictTools.py'
+adding 'fontTools/misc/eexec.py'
+adding 'fontTools/misc/encodingTools.py'
+adding 'fontTools/misc/enumTools.py'
+adding 'fontTools/misc/etree.py'
+adding 'fontTools/misc/filenames.py'
+adding 'fontTools/misc/fixedTools.py'
+adding 'fontTools/misc/iftSparseBitSet.py'
+adding 'fontTools/misc/intTools.py'
+adding 'fontTools/misc/iterTools.py'
+adding 'fontTools/misc/lazyTools.py'
+adding 'fontTools/misc/loggingTools.py'
+adding 'fontTools/misc/macCreatorType.py'
+adding 'fontTools/misc/macRes.py'
+adding 'fontTools/misc/psCharStrings.py'
+adding 'fontTools/misc/psLib.py'
+adding 'fontTools/misc/psOperators.py'
+adding 'fontTools/misc/py23.py'
+adding 'fontTools/misc/roundTools.py'
+adding 'fontTools/misc/sstruct.py'
+adding 'fontTools/misc/symfont.py'
+adding 'fontTools/misc/testTools.py'
+adding 'fontTools/misc/textTools.py'
+adding 'fontTools/misc/timeTools.py'
+adding 'fontTools/misc/transform.py'
+adding 'fontTools/misc/treeTools.py'
+adding 'fontTools/misc/vector.py'
+adding 'fontTools/misc/visitor.py'
+adding 'fontTools/misc/xmlReader.py'
+adding 'fontTools/misc/xmlWriter.py'
+adding 'fontTools/misc/filesystem/__init__.py'
+adding 'fontTools/misc/filesystem/_base.py'
+adding 'fontTools/misc/filesystem/_copy.py'
+adding 'fontTools/misc/filesystem/_errors.py'
+adding 'fontTools/misc/filesystem/_info.py'
+adding 'fontTools/misc/filesystem/_osfs.py'
+adding 'fontTools/misc/filesystem/_path.py'
+adding 'fontTools/misc/filesystem/_subfs.py'
+adding 'fontTools/misc/filesystem/_tempfs.py'
+adding 'fontTools/misc/filesystem/_tools.py'
+adding 'fontTools/misc/filesystem/_walk.py'
+adding 'fontTools/misc/filesystem/_zipfs.py'
+adding 'fontTools/misc/plistlib/__init__.py'
+adding 'fontTools/misc/plistlib/py.typed'
+adding 'fontTools/mtiLib/__init__.py'
+adding 'fontTools/mtiLib/__main__.py'
+adding 'fontTools/otlLib/__init__.py'
+adding 'fontTools/otlLib/builder.py'
+adding 'fontTools/otlLib/error.py'
+adding 'fontTools/otlLib/maxContextCalc.py'
+adding 'fontTools/otlLib/optimize/__init__.py'
+adding 'fontTools/otlLib/optimize/__main__.py'
+adding 'fontTools/otlLib/optimize/gpos.py'
+adding 'fontTools/otlLib/optimize/gsub.py'
+adding 'fontTools/pens/__init__.py'
+adding 'fontTools/pens/areaPen.py'
+adding 'fontTools/pens/basePen.py'
+adding 'fontTools/pens/boundsPen.py'
+adding 'fontTools/pens/cairoPen.py'
+adding 'fontTools/pens/cocoaPen.py'
+adding 'fontTools/pens/cu2quPen.py'
+adding 'fontTools/pens/explicitClosingLinePen.py'
+adding 'fontTools/pens/filterPen.py'
+adding 'fontTools/pens/freetypePen.py'
+adding 'fontTools/pens/hashPointPen.py'
+adding 'fontTools/pens/momentsPen.c'
+adding 'fontTools/pens/momentsPen.cpython-313-x86_64-linux-gnu.so'
+adding 'fontTools/pens/momentsPen.py'
+adding 'fontTools/pens/perimeterPen.py'
+adding 'fontTools/pens/pointInsidePen.py'
+adding 'fontTools/pens/pointPen.py'
+adding 'fontTools/pens/qtPen.py'
+adding 'fontTools/pens/qu2cuPen.py'
+adding 'fontTools/pens/quartzPen.py'
+adding 'fontTools/pens/recordingPen.py'
+adding 'fontTools/pens/reportLabPen.py'
+adding 'fontTools/pens/reverseContourPen.py'
+adding 'fontTools/pens/roundingPen.py'
+adding 'fontTools/pens/statisticsPen.py'
+adding 'fontTools/pens/svgPathPen.py'
+adding 'fontTools/pens/t2CharStringPen.py'
+adding 'fontTools/pens/teePen.py'
+adding 'fontTools/pens/transformPen.py'
+adding 'fontTools/pens/ttGlyphPen.py'
+adding 'fontTools/pens/wxPen.py'
+adding 'fontTools/qu2cu/__init__.py'
+adding 'fontTools/qu2cu/__main__.py'
+adding 'fontTools/qu2cu/benchmark.py'
+adding 'fontTools/qu2cu/cli.py'
+adding 'fontTools/qu2cu/qu2cu.c'
+adding 'fontTools/qu2cu/qu2cu.cpython-313-x86_64-linux-gnu.so'
+adding 'fontTools/qu2cu/qu2cu.py'
+adding 'fontTools/subset/__init__.py'
+adding 'fontTools/subset/__main__.py'
+adding 'fontTools/subset/cff.py'
+adding 'fontTools/subset/svg.py'
+adding 'fontTools/subset/util.py'
+adding 'fontTools/svgLib/__init__.py'
+adding 'fontTools/svgLib/path/__init__.py'
+adding 'fontTools/svgLib/path/arc.py'
+adding 'fontTools/svgLib/path/parser.py'
+adding 'fontTools/svgLib/path/shapes.py'
+adding 'fontTools/t1Lib/__init__.py'
+adding 'fontTools/ttLib/__init__.py'
+adding 'fontTools/ttLib/__main__.py'
+adding 'fontTools/ttLib/beyond64k.py'
+adding 'fontTools/ttLib/macUtils.py'
+adding 'fontTools/ttLib/removeOverlaps.py'
+adding 'fontTools/ttLib/reorderGlyphs.py'
+adding 'fontTools/ttLib/scaleUpem.py'
+adding 'fontTools/ttLib/sfnt.py'
+adding 'fontTools/ttLib/standardGlyphOrder.py'
+adding 'fontTools/ttLib/ttCollection.py'
+adding 'fontTools/ttLib/ttFont.py'
+adding 'fontTools/ttLib/ttGlyphSet.py'
+adding 'fontTools/ttLib/ttVisitor.py'
+adding 'fontTools/ttLib/woff2.py'
+adding 'fontTools/ttLib/tables/B_A_S_E_.py'
+adding 'fontTools/ttLib/tables/BitmapGlyphMetrics.py'
+adding 'fontTools/ttLib/tables/C_B_D_T_.py'
+adding 'fontTools/ttLib/tables/C_B_L_C_.py'
+adding 'fontTools/ttLib/tables/C_F_F_.py'
+adding 'fontTools/ttLib/tables/C_F_F__2.py'
+adding 'fontTools/ttLib/tables/C_O_L_R_.py'
+adding 'fontTools/ttLib/tables/C_P_A_L_.py'
+adding 'fontTools/ttLib/tables/D_M_A_P_.py'
+adding 'fontTools/ttLib/tables/D_S_I_G_.py'
+adding 'fontTools/ttLib/tables/D__e_b_g.py'
+adding 'fontTools/ttLib/tables/DefaultTable.py'
+adding 'fontTools/ttLib/tables/E_B_D_T_.py'
+adding 'fontTools/ttLib/tables/E_B_L_C_.py'
+adding 'fontTools/ttLib/tables/E_B_S_C_.py'
+adding 'fontTools/ttLib/tables/F_F_T_M_.py'
+adding 'fontTools/ttLib/tables/F__e_a_t.py'
+adding 'fontTools/ttLib/tables/G_D_E_F_.py'
+adding 'fontTools/ttLib/tables/G_L_Y_F_.py'
+adding 'fontTools/ttLib/tables/G_P_O_S_.py'
+adding 'fontTools/ttLib/tables/G_S_U_B_.py'
+adding 'fontTools/ttLib/tables/G_V_A_R_.py'
+adding 'fontTools/ttLib/tables/G__l_a_t.py'
+adding 'fontTools/ttLib/tables/G__l_o_c.py'
+adding 'fontTools/ttLib/tables/H_H_E_A_.py'
+adding 'fontTools/ttLib/tables/H_M_T_X_.py'
+adding 'fontTools/ttLib/tables/H_V_A_R_.py'
+adding 'fontTools/ttLib/tables/I_F_T_.py'
+adding 'fontTools/ttLib/tables/I_F_T_X_.py'
+adding 'fontTools/ttLib/tables/J_S_T_F_.py'
+adding 'fontTools/ttLib/tables/L_O_C_A_.py'
+adding 'fontTools/ttLib/tables/L_T_S_H_.py'
+adding 'fontTools/ttLib/tables/M_A_T_H_.py'
+adding 'fontTools/ttLib/tables/M_A_X_P_.py'
+adding 'fontTools/ttLib/tables/M_V_A_R_.py'
+adding 'fontTools/ttLib/tables/O_S_2f_2.py'
+adding 'fontTools/ttLib/tables/S_T_A_T_.py'
+adding 'fontTools/ttLib/tables/S_V_G_.py'
+adding 'fontTools/ttLib/tables/S__i_l_f.py'
+adding 'fontTools/ttLib/tables/S__i_l_l.py'
+adding 'fontTools/ttLib/tables/T_S_I_B_.py'
+adding 'fontTools/ttLib/tables/T_S_I_C_.py'
+adding 'fontTools/ttLib/tables/T_S_I_D_.py'
+adding 'fontTools/ttLib/tables/T_S_I_J_.py'
+adding 'fontTools/ttLib/tables/T_S_I_P_.py'
+adding 'fontTools/ttLib/tables/T_S_I_S_.py'
+adding 'fontTools/ttLib/tables/T_S_I_V_.py'
+adding 'fontTools/ttLib/tables/T_S_I__0.py'
+adding 'fontTools/ttLib/tables/T_S_I__1.py'
+adding 'fontTools/ttLib/tables/T_S_I__2.py'
+adding 'fontTools/ttLib/tables/T_S_I__3.py'
+adding 'fontTools/ttLib/tables/T_S_I__5.py'
+adding 'fontTools/ttLib/tables/T_T_F_A_.py'
+adding 'fontTools/ttLib/tables/TupleVariation.py'
+adding 'fontTools/ttLib/tables/V_A_R_C_.py'
+adding 'fontTools/ttLib/tables/V_D_M_X_.py'
+adding 'fontTools/ttLib/tables/V_H_E_A_.py'
+adding 'fontTools/ttLib/tables/V_M_T_X_.py'
+adding 'fontTools/ttLib/tables/V_O_R_G_.py'
+adding 'fontTools/ttLib/tables/V_V_A_R_.py'
+adding 'fontTools/ttLib/tables/__init__.py'
+adding 'fontTools/ttLib/tables/_a_n_k_r.py'
+adding 'fontTools/ttLib/tables/_a_v_a_r.py'
+adding 'fontTools/ttLib/tables/_b_d_a_t.py'
+adding 'fontTools/ttLib/tables/_b_g_c_l.py'
+adding 'fontTools/ttLib/tables/_b_h_e_d.py'
+adding 'fontTools/ttLib/tables/_b_l_o_c.py'
+adding 'fontTools/ttLib/tables/_b_s_l_n.py'
+adding 'fontTools/ttLib/tables/_c_i_d_g.py'
+adding 'fontTools/ttLib/tables/_c_m_a_p.py'
+adding 'fontTools/ttLib/tables/_c_v_a_r.py'
+adding 'fontTools/ttLib/tables/_c_v_t.py'
+adding 'fontTools/ttLib/tables/_f_e_a_t.py'
+adding 'fontTools/ttLib/tables/_f_p_g_m.py'
+adding 'fontTools/ttLib/tables/_f_v_a_r.py'
+adding 'fontTools/ttLib/tables/_g_a_s_p.py'
+adding 'fontTools/ttLib/tables/_g_c_i_d.py'
+adding 'fontTools/ttLib/tables/_g_l_y_f.py'
+adding 'fontTools/ttLib/tables/_g_v_a_r.py'
+adding 'fontTools/ttLib/tables/_h_d_m_x.py'
+adding 'fontTools/ttLib/tables/_h_e_a_d.py'
+adding 'fontTools/ttLib/tables/_h_h_e_a.py'
+adding 'fontTools/ttLib/tables/_h_m_t_x.py'
+adding 'fontTools/ttLib/tables/_k_e_r_n.py'
+adding 'fontTools/ttLib/tables/_l_c_a_r.py'
+adding 'fontTools/ttLib/tables/_l_o_c_a.py'
+adding 'fontTools/ttLib/tables/_l_t_a_g.py'
+adding 'fontTools/ttLib/tables/_m_a_x_p.py'
+adding 'fontTools/ttLib/tables/_m_e_t_a.py'
+adding 'fontTools/ttLib/tables/_m_o_r_t.py'
+adding 'fontTools/ttLib/tables/_m_o_r_x.py'
+adding 'fontTools/ttLib/tables/_n_a_m_e.py'
+adding 'fontTools/ttLib/tables/_o_p_b_d.py'
+adding 'fontTools/ttLib/tables/_p_o_s_t.py'
+adding 'fontTools/ttLib/tables/_p_r_e_p.py'
+adding 'fontTools/ttLib/tables/_p_r_o_p.py'
+adding 'fontTools/ttLib/tables/_s_b_i_x.py'
+adding 'fontTools/ttLib/tables/_t_r_a_k.py'
+adding 'fontTools/ttLib/tables/_v_h_e_a.py'
+adding 'fontTools/ttLib/tables/_v_m_t_x.py'
+adding 'fontTools/ttLib/tables/asciiTable.py'
+adding 'fontTools/ttLib/tables/grUtils.py'
+adding 'fontTools/ttLib/tables/otBase.py'
+adding 'fontTools/ttLib/tables/otConverters.py'
+adding 'fontTools/ttLib/tables/otData.py'
+adding 'fontTools/ttLib/tables/otDataSchema.py'
+adding 'fontTools/ttLib/tables/otTables.py'
+adding 'fontTools/ttLib/tables/otTraverse.py'
+adding 'fontTools/ttLib/tables/sbixGlyph.py'
+adding 'fontTools/ttLib/tables/sbixStrike.py'
+adding 'fontTools/ttLib/tables/table_API_readme.txt'
+adding 'fontTools/ttLib/tables/ttProgram.py'
+adding 'fontTools/ufoLib/__init__.py'
+adding 'fontTools/ufoLib/converters.py'
+adding 'fontTools/ufoLib/errors.py'
+adding 'fontTools/ufoLib/etree.py'
+adding 'fontTools/ufoLib/filenames.py'
+adding 'fontTools/ufoLib/glifLib.py'
+adding 'fontTools/ufoLib/kerning.py'
+adding 'fontTools/ufoLib/plistlib.py'
+adding 'fontTools/ufoLib/pointPen.py'
+adding 'fontTools/ufoLib/utils.py'
+adding 'fontTools/ufoLib/validators.py'
+adding 'fontTools/unicodedata/Blocks.py'
+adding 'fontTools/unicodedata/Mirrored.py'
+adding 'fontTools/unicodedata/OTTags.py'
+adding 'fontTools/unicodedata/ScriptExtensions.py'
+adding 'fontTools/unicodedata/Scripts.py'
+adding 'fontTools/unicodedata/__init__.py'
+adding 'fontTools/varLib/__init__.py'
+adding 'fontTools/varLib/__main__.py'
+adding 'fontTools/varLib/avarPlanner.py'
+adding 'fontTools/varLib/builder.py'
+adding 'fontTools/varLib/cff.py'
+adding 'fontTools/varLib/errors.py'
+adding 'fontTools/varLib/featureVars.py'
+adding 'fontTools/varLib/hvar.py'
+adding 'fontTools/varLib/interpolatable.py'
+adding 'fontTools/varLib/interpolatableHelpers.py'
+adding 'fontTools/varLib/interpolatablePlot.py'
+adding 'fontTools/varLib/interpolatableTestContourOrder.py'
+adding 'fontTools/varLib/interpolatableTestStartingPoint.py'
+adding 'fontTools/varLib/interpolate_layout.py'
+adding 'fontTools/varLib/iup.c'
+adding 'fontTools/varLib/iup.cpython-313-x86_64-linux-gnu.so'
+adding 'fontTools/varLib/iup.py'
+adding 'fontTools/varLib/merger.py'
+adding 'fontTools/varLib/models.py'
+adding 'fontTools/varLib/multiVarStore.py'
+adding 'fontTools/varLib/mutator.py'
+adding 'fontTools/varLib/mvar.py'
+adding 'fontTools/varLib/plot.py'
+adding 'fontTools/varLib/stat.py'
+adding 'fontTools/varLib/varStore.py'
+adding 'fontTools/varLib/avar/__init__.py'
+adding 'fontTools/varLib/avar/__main__.py'
+adding 'fontTools/varLib/avar/_mapping.c'
+adding 'fontTools/varLib/avar/_mapping.cpython-313-x86_64-linux-gnu.so'
+adding 'fontTools/varLib/avar/_mapping.py'
+adding 'fontTools/varLib/avar/_scorer.py'
+adding 'fontTools/varLib/avar/analyze.py'
+adding 'fontTools/varLib/avar/build.py'
+adding 'fontTools/varLib/avar/map.py'
+adding 'fontTools/varLib/avar/plan.py'
+adding 'fontTools/varLib/avar/plot.py'
+adding 'fontTools/varLib/avar/reachability.py'
+adding 'fontTools/varLib/avar/reverse.py'
+adding 'fontTools/varLib/avar/roundtrip.py'
+adding 'fontTools/varLib/avar/unbuild.py'
+adding 'fontTools/varLib/instancer/__init__.py'
+adding 'fontTools/varLib/instancer/__main__.py'
+adding 'fontTools/varLib/instancer/cff.py'
+adding 'fontTools/varLib/instancer/colr.py'
+adding 'fontTools/varLib/instancer/featureVars.py'
+adding 'fontTools/varLib/instancer/names.py'
+adding 'fontTools/varLib/instancer/solver.py'
+adding 'fontTools/voltLib/__init__.py'
+adding 'fontTools/voltLib/__main__.py'
+adding 'fontTools/voltLib/ast.py'
+adding 'fontTools/voltLib/error.py'
+adding 'fontTools/voltLib/lexer.py'
+adding 'fontTools/voltLib/parser.py'
+adding 'fontTools/voltLib/voltToFea.py'
+adding 'fonttools-4.69.1.data/data/share/man/man1/ttx.1'
+adding 'fonttools-4.69.1.dist-info/licenses/LICENSE'
+adding 'fonttools-4.69.1.dist-info/licenses/LICENSE.external'
+adding 'fonttools-4.69.1.dist-info/METADATA'
+adding 'fonttools-4.69.1.dist-info/WHEEL'
+adding 'fonttools-4.69.1.dist-info/entry_points.txt'
+adding 'fonttools-4.69.1.dist-info/top_level.txt'
+adding 'fonttools-4.69.1.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built fonttools-4.69.1-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-f59ce939-5bcd-49d0-901b-e4d1ea1fc480:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/fonttools.2slo93zt/stock/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                      ✓ 48.72s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/fonttools-4.69.1-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing fonttools-4.69.1-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_17_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_17_x86_64, manylinux2014_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_17_x86_64, cp313-cp313-manylinux2014_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-f59ce939-5bcd-49d0-901b-e4d1ea1fc480:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/fonttools.2slo93zt/stock/repaired_wheel
+
+                                                                       ✓ 1.83s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + pip install virtualenv -c /constraints.txt
+Collecting virtualenv
+  Downloading virtualenv-21.17.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting distlib<1,>=0.4.3 (from virtualenv)
+  Downloading distlib-0.4.4-py2.py3-none-any.whl.metadata (5.3 kB)
+Collecting filelock<5,>=3.24.2 (from virtualenv)
+  Downloading filelock-4.4.1-py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: packaging>=26.3 in /opt/_internal/cpython-3.13.18/lib/python3.13/site-packages (from virtualenv) (26.4)
+Collecting platformdirs<5,>=4.4 (from virtualenv)
+  Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+Collecting python-discovery>=1.6.1 (from virtualenv)
+  Downloading python_discovery-1.9.11-py3-none-any.whl.metadata (4.2 kB)
+Downloading virtualenv-21.17.0-py3-none-any.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 48.1 MB/s  0:00:00
+Downloading distlib-0.4.4-py2.py3-none-any.whl (472 kB)
+Downloading filelock-4.4.1-py3-none-any.whl (245 kB)
+Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+Downloading python_discovery-1.9.11-py3-none-any.whl (100 kB)
+Installing collected packages: distlib, platformdirs, filelock, python-discovery, virtualenv
+
+Successfully installed distlib-0.4.4 filelock-4.4.1 platformdirs-4.14.10 python-discovery-1.9.11 virtualenv-21.17.0
+    + mktemp -d
+    + python -m virtualenv --no-periodic-update --pip=embed --no-setuptools /tmp/tmp.DQ20KxQ5iR/venv
+created virtual environment CPython3.13.18.final.0-64-x86_64 in 247ms
+  creator CPython3Posix(dest=/tmp/tmp.DQ20KxQ5iR/venv, clear=False, no_vcs_ignore=False, venv_redirect=None, global=False)
+  seeder FromAppData(download=False, pip=embed, via=copy, app_data_dir=/root/.cache/virtualenv)
+    added seed packages: pip==26.3
+  activators BashActivator,CShellActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator,XonshActivator
+    + pip install /tmp/cibuildwheel/repaired_wheel/fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /tmp/cibuildwheel/repaired_wheel/fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: fonttools
+Successfully installed fonttools-4.69.1
+    + pip install tox
+Collecting tox
+  Downloading tox-4.69.1-py3-none-any.whl.metadata (4.0 kB)
+Collecting cachetools>=7.0.3 (from tox)
+  Downloading cachetools-8.0.5-py3-none-any.whl.metadata (5.6 kB)
+Collecting colorama>=0.4.6 (from tox)
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting filelock>=3.25 (from tox)
+  Downloading filelock-4.6.1-py3-none-any.whl.metadata (2.3 kB)
+Collecting packaging>=26 (from tox)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting platformdirs>=4.9.4 (from tox)
+  Downloading platformdirs-4.15.1-py3-none-any.whl.metadata (5.7 kB)
+Collecting pluggy>=1.6 (from tox)
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pyproject-api>=1.12 (from tox)
+  Downloading pyproject_api-1.14.1-py3-none-any.whl.metadata (2.3 kB)
+Collecting python-discovery>=1.9 (from tox)
+  Downloading python_discovery-1.9.14-py3-none-any.whl.metadata (4.2 kB)
+Collecting tomli-w>=1.2 (from tox)
+  Downloading tomli_w-1.2.0-py3-none-any.whl.metadata (5.7 kB)
+Collecting virtualenv>=21.1 (from tox)
+  Downloading virtualenv-21.18.1-py3-none-any.whl.metadata (3.9 kB)
+Collecting distlib<1,>=0.4.3 (from virtualenv>=21.1->tox)
+  Downloading distlib-0.4.5-py2.py3-none-any.whl.metadata (5.3 kB)
+Downloading tox-4.69.1-py3-none-any.whl (426 kB)
+Downloading cachetools-8.0.5-py3-none-any.whl (19 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading filelock-4.6.1-py3-none-any.whl (250 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading platformdirs-4.15.1-py3-none-any.whl (95 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading pyproject_api-1.14.1-py3-none-any.whl (69 kB)
+Downloading python_discovery-1.9.14-py3-none-any.whl (101 kB)
+Downloading tomli_w-1.2.0-py3-none-any.whl (6.7 kB)
+Downloading virtualenv-21.18.1-py3-none-any.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 45.6 MB/s  0:00:00
+Downloading distlib-0.4.5-py2.py3-none-any.whl (474 kB)
+Installing collected packages: distlib, tomli-w, pluggy, platformdirs, packaging, filelock, colorama, cachetools, python-discovery, pyproject-api, virtualenv, tox
+
+Successfully installed cachetools-8.0.5 colorama-0.4.6 distlib-0.4.5 filelock-4.6.1 packaging-26.4 platformdirs-4.15.1 pluggy-1.7.0 pyproject-api-1.14.1 python-discovery-1.9.14 tomli-w-1.2.0 tox-4.69.1 virtualenv-21.18.1
+    + mkdir -p /tmp/tmp.DQ20KxQ5iR/test_cwd
+    + mkdir -p /tmp/tmp.DQ20KxQ5iR/test_cwd
+    + sh -c 'tox -c /project/tox.ini -e py-cy-noextra --installpkg /tmp/cibuildwheel/repaired_wheel/fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl'
+py-cy-noextra: install_deps /project> python -m pip install --only-binary=lxml 'pytest!=8.0.1,!=8.0.2,>=7.0.0' pytest-randomly
+py-cy-noextra: install_package /project> python -m pip install --only-binary=lxml --force-reinstall --no-deps /tmp/cibuildwheel/repaired_wheel/fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+py-cy-noextra: commands[0] /project> python -c 'from fontTools.cu2qu.cu2qu import COMPILED; assert COMPILED'
+py-cy-noextra: commands[1] /project> pytest Tests fontTools
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0
+cachedir: .tox/py-cy-noextra/.pytest_cache
+Using --randomly-seed=3771787719
+rootdir: /project
+configfile: setup.cfg
+plugins: randomly-5.1.0
+collected 7680 items / 26 skipped
+
+Tests/ufoLib/UFO3_test.py .............................................. [  0%]
+................................                                         [  1%]
+Tests/ufoLib/UFOConversion_test.py .....                                 [  1%]
+Tests/pens/recordingPen_test.py .....                                    [  1%]
+Tests/ttLib/ttVisitor_test.py .                                          [  1%]
+Tests/pens/qu2cuPen_test.py .............                                [  1%]
+Tests/ttLib/tables/_l_c_a_r_test.py ....                                 [  1%]
+Tests/ttLib/woff2_test.py ssssssssssssssssssssssssssssssssssssssssssssss [  1%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [  2%]
+sssssssssssssss                                                          [  3%]
+Tests/ttLib/tables/O_S_2f_2_test.py ........                             [  3%]
+Tests/otlLib/mock_builder_test.py ..                                     [  3%]
+Tests/misc/arrayTools_test.py ...............                            [  3%]
+Tests/ttLib/tables/C_F_F_test.py ..                                      [  3%]
+Tests/varLib/reversed_axis_test.py ..................                    [  3%]
+Tests/pens/freetypePen_test.py sssssssssss                               [  3%]
+Tests/misc/macRes_test.py ..s                                            [  3%]
+Tests/ttLib/tables/_v_h_e_a_test.py ...................                  [  4%]
+Tests/misc/classifyTools_test.py .                                       [  4%]
+Tests/voltLib/lexer_test.py ....                                         [  4%]
+Tests/pens/filterPen_test.py ...............................             [  4%]
+Tests/ttLib/tables/_f_p_g_m_test.py ...                                  [  4%]
+Tests/ttLib/tables/_f_v_a_r_test.py ................                     [  4%]
+Tests/misc/eexec_test.py ..                                              [  4%]
+Tests/designspaceLib/designspace_test.py ............................... [  5%]
+.........................                                                [  5%]
+Tests/ttLib/main_test.py ...........                                     [  5%]
+Tests/feaLib/variableScalar_test.py ......                               [  5%]
+Tests/misc/filesystem_zipfs_test.py .....................                [  6%]
+Tests/varLib/instancer/instancer_test.py ............................... [  6%]
+........................................................................ [  7%]
+........................................................................ [  8%]
+........................................................................ [  9%]
+........................................................................ [ 10%]
+........................................................................ [ 11%]
+........................................................................ [ 12%]
+........................................................................ [ 13%]
+........................................................................ [ 13%]
+........................................................................ [ 14%]
+........................................................................ [ 15%]
+...............................................................s..s.s.   [ 16%]
+Tests/ttLib/tables/_b_s_l_n_test.py ....                                 [ 16%]
+Tests/ttLib/tables/_c_m_a_p_test.py .................................... [ 17%]
+........                                                                 [ 17%]
+Tests/misc/plistlib_test.py ............................................ [ 17%]
+..........x..................x..                                         [ 18%]
+Tests/varLib/mvar_test.py ..                                             [ 18%]
+Tests/ufoLib/UFOZ_test.py .......ss                                      [ 18%]
+Tests/ttLib/tables/_m_e_t_a_test.py .........                            [ 18%]
+Tests/ttLib/sfnt_test.py ........................                        [ 18%]
+Tests/pens/quartzPen_test.py ss                                          [ 18%]
+Tests/misc/psLib_test.py .........                                       [ 19%]
+Tests/ttLib/beyond64k_test.py .......................................... [ 19%]
+........................................                                 [ 20%]
+Tests/ttLib/tables/T_S_I__1_test.py ........                             [ 20%]
+Tests/svgLib/path/path_test.py .....                                     [ 20%]
+Tests/voltLib/parser_test.py ........................................... [ 20%]
+..........................                                               [ 21%]
+Tests/ttLib/reorderGlyphs_test.py .........................              [ 21%]
+Tests/varLib/avar_reachability_test.py ss..sss.s                         [ 21%]
+Tests/ttx/ttx_test.py .............................................s.... [ 22%]
+..........s.s..........s.s.........                                      [ 22%]
+Tests/diff/diff_test.py .......                                          [ 22%]
+Tests/ttLib/tables/tables_test.py ...................................... [ 23%]
+........................................................................ [ 24%]
+........................................................................ [ 25%]
+........................................................................ [ 26%]
+........................................................................ [ 27%]
+........................................................................ [ 28%]
+........................................................................ [ 29%]
+........................................................................ [ 29%]
+........................................................................ [ 30%]
+........................................................................ [ 31%]
+................................................                         [ 32%]
+Tests/colorLib/builder_test.py ......................................... [ 32%]
+..............................................                           [ 33%]
+Tests/misc/py23_test.py .........................                        [ 33%]
+Tests/colorLib/unbuilder_test.py ..                                      [ 33%]
+Tests/ufoLib/GLIF2_test.py ............................................. [ 34%]
+.................................................                        [ 35%]
+Tests/ttLib/tables/H_M_T_X__test.py ...                                  [ 35%]
+Tests/ufoLib/UFO1_test.py ......                                         [ 35%]
+Tests/varLib/interpolatable_component_test.py ............               [ 35%]
+Tests/varLib/mutator_test.py .......                                     [ 35%]
+Tests/ufoLib/ufoLib_test.py .........                                    [ 35%]
+Tests/afmLib/afmLib_test.py ..                                           [ 35%]
+Tests/varLib/varLib_test.py ............................................ [ 36%]
+...................................                                      [ 36%]
+Tests/ttLib/tables/_a_v_a_r_test.py .........                            [ 36%]
+Tests/svgLib/path/shapes_test.py ..................                      [ 37%]
+Tests/colorLib/table_builder_test.py .                                   [ 37%]
+Tests/misc/visitor_test.py ..                                            [ 37%]
+Tests/varLib/featureVars_test.py ....................................... [ 37%]
+.............................                                            [ 37%]
+Tests/pens/reverseContourPen_test.py ................................... [ 38%]
+..............................                                           [ 38%]
+Tests/ttLib/tables/S_T_A_T_test.py ........                              [ 38%]
+Tests/pens/ttGlyphPen_test.py .......................................... [ 39%]
+.                                                                        [ 39%]
+Tests/varLib/hvar_test.py ..                                             [ 39%]
+Tests/varLib/models_test.py ............................................ [ 40%]
+                                                                         [ 40%]
+Tests/ttLib/ttGlyphSet_test.py ......................................... [ 40%]
+........................................................................ [ 41%]
+.....................                                                    [ 41%]
+Tests/ttLib/tables/_v_m_t_x_test.py ..................                   [ 42%]
+Tests/misc/psCharStrings_test.py ....................................... [ 42%]
+..............................................................           [ 43%]
+Tests/otlLib/optimize_test.py .......................                    [ 43%]
+Tests/cffLib/width_test.py ..                                            [ 43%]
+Tests/ttLib/tables/G_L_Y_F__test.py ....                                 [ 43%]
+Tests/ttLib/tables/M_V_A_R_test.py ...                                   [ 43%]
+Tests/pens/cocoaPen_test.py ss                                           [ 43%]
+Tests/varLib/instancer/cff2_test.py ...................                  [ 44%]
+Tests/misc/filesystem_test.py ..........                                 [ 44%]
+Tests/misc/dictTools_test.py ....                                        [ 44%]
+Tests/varLib/instancer/cff2_private_test.py ............................ [ 44%]
+.....................                                                    [ 44%]
+Tests/ttLib/tables/_c_i_d_g_test.py ..                                   [ 44%]
+Tests/ttLib/tables/_g_c_i_d_test.py ..                                   [ 44%]
+Tests/ttLib/tables/V_D_M_X__test.py .....                                [ 45%]
+Tests/misc/iftSparseBitSet_test.py .................                     [ 45%]
+Tests/cu2qu/cu2qu_test.py ..................................             [ 45%]
+Tests/ttLib/tables/C_F_F__2_test.py ..                                   [ 45%]
+Tests/fontBuilder/fontBuilder_test.py .................................. [ 46%]
+.....                                                                    [ 46%]
+Tests/misc/testTools_test.py .....                                       [ 46%]
+Tests/otlLib/optimize_test.py .                                          [ 46%]
+Tests/pens/utils.py .                                                    [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/arrayTools.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ufoLib/filenames.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/eexec.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/agl.py .       [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/unicodedata/__init__.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/O_S_2f_2.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/roundingPen.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/timeTools.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/fixedTools.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/transform.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/svgPathPen.py . [ 46%]
+.                                                                        [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/varLib/featureVars.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/filterPen.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/transform.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/svgPathPen.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/cffLib/specializer.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/fixedTools.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/filterPen.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ufoLib/utils.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/fixedTools.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/classifyTools.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/filenames.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/_g_l_y_f.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/woff2.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ufoLib/__init__.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/loggingTools.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/transformPen.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/textTools.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/_g_l_y_f.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ufoLib/kerning.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/transform.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/loggingTools.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/_g_l_y_f.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/plistlib/__init__.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/svgPathPen.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/_g_l_y_f.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/recordingPen.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/varLib/models.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/transform.py . [ 46%]
+.                                                                        [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/_f_p_g_m.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ufoLib/validators.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/filenames.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/transform.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/_g_l_y_f.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/svgPathPen.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/unicodedata/__init__.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/_g_l_y_f.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/svgPathPen.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/_g_l_y_f.py . [ 46%]
+                                                                         [ 46%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/transform.py . [ 46%]
+...                                                                      [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/loggingTools.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/fixedTools.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ufoLib/validators.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/svgPathPen.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ufoLib/validators.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/_a_v_a_r.py s [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/__init__.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/ttProgram.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ufoLib/filenames.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/transform.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/recordingPen.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/roundingPen.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/varLib/models.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/_g_l_y_f.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/varLib/models.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/roundTools.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/explicitClosingLinePen.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ufoLib/validators.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ufoLib/glifLib.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ufoLib/converters.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/_g_l_y_f.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ufoLib/kerning.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/intTools.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/_g_l_y_f.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/tfmLib.py .    [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ufoLib/converters.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/woff2.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/afmLib.py .    [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/sfnt.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/loggingTools.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/ttProgram.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/eexec.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ufoLib/filenames.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/transform.py . [ 47%]
+.                                                                        [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/woff2.py . [ 47%]
+.                                                                        [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/varLib/models.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/unicodedata/__init__.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/filterPen.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/transform.py . [ 47%]
+.                                                                        [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/filenames.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/dictTools.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/svgPathPen.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/fixedTools.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/transform.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/woff2.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/_g_l_y_f.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/varLib/featureVars.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ufoLib/validators.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/transform.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ufoLib/validators.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/fixedTools.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/arrayTools.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/transform.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/arrayTools.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/transform.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/tables/_g_l_y_f.py . [ 47%]
+                                                                         [ 47%]
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/fixedTools.py . [ 47%]
+                                                                         [ 47%]
+Tests/ttLib/tables/_h_m_t_x_test.py ..................                   [ 48%]
+Tests/feaLib/builder_test.py ........................................... [ 48%]
+........................................................................ [ 49%]
+........................................................................ [ 50%]
+........................................................................ [ 51%]
+........................................................................ [ 52%]
+...............................                                          [ 52%]
+Tests/pens/boundsPen_test.py ..........                                  [ 52%]
+Tests/ttLib/scaleUpem_test.py ............................               [ 53%]
+Tests/otlLib/gsub_test.py ...................                            [ 53%]
+Tests/cffLib/cffLib_test.py ......................                       [ 53%]
+Tests/otlLib/builder_test.py ........................................... [ 54%]
+........................................................................ [ 55%]
+............................................                             [ 55%]
+Tests/pens/pointPen_test.py .............................                [ 56%]
+Tests/ufoLib/filenames_test.py ....                                      [ 56%]
+Tests/ttLib/tables/M_A_X_P__test.py .                                    [ 56%]
+Tests/tfmLib/tfmLib_test.py .......                                      [ 56%]
+Tests/designspaceLib/statNames_test.py .....                             [ 56%]
+Tests/ttLib/tables/_b_g_c_l_test.py .                                    [ 56%]
+Tests/misc/timeTools_test.py s..                                         [ 56%]
+Tests/ttLib/tables/_p_r_o_p_test.py ....                                 [ 56%]
+Tests/pens/t2CharStringPen_test.py ..........                            [ 56%]
+Tests/varLib/instancer/jstf_test.py ..............                       [ 56%]
+Tests/varLib/avar_analyze_test.py ...s....ss............                 [ 57%]
+Tests/mtiLib/mti_test.py ...............................                 [ 57%]
+Tests/pens/svgPathPen_test.py .....                                      [ 57%]
+Tests/ttLib/tables/E_B_S_C__test.py ....                                 [ 57%]
+Tests/feaLib/ast_test.py .........                                       [ 57%]
+Tests/ttLib/tables/_l_t_a_g_test.py ....                                 [ 57%]
+Tests/varLib/instancer/solver_test.py ................................   [ 58%]
+Tests/varLib/varStore_test.py ..............................             [ 58%]
+Tests/ttLib/tables/otTables_test.py .................................... [ 59%]
+........................................................................ [ 60%]
+........................................................................ [ 60%]
+.................................................                        [ 61%]
+Tests/misc/bezierTools_test.py ..............................            [ 62%]
+Tests/varLib/interpolate_layout_test.py ...........................      [ 62%]
+Tests/varLib/interpolatable_midpoint_test.py ..................          [ 62%]
+Tests/ufoLib/glifLib_test.py ......................                      [ 62%]
+Tests/ttLib/tables/T_S_I__5_test.py ......                               [ 62%]
+Tests/pens/roundingPen_test.py .......                                   [ 63%]
+Tests/ttLib/tables/_n_a_m_e_test.py .................................... [ 63%]
+........                                                                 [ 63%]
+Tests/pens/perimeterPen_test.py ........                                 [ 63%]
+Tests/misc/xmlReader_test.py ..........                                  [ 63%]
+Tests/voltLib/volttofea_test.py ........................................ [ 64%]
+...............................                                          [ 64%]
+Tests/qu2cu/qu2cu_test.py .................                              [ 65%]
+Tests/ttLib/tables/_m_o_r_t_test.py ..............                       [ 65%]
+Tests/misc/encodingTools_test.py ....                                    [ 65%]
+Tests/feaLib/parser_test.py ............................................ [ 65%]
+........................................................................ [ 66%]
+........................................................................ [ 67%]
+........................................                                 [ 68%]
+Tests/varLib/instancer/names_test.py .....................               [ 68%]
+Tests/varLib/merger_test.py ............................................ [ 69%]
+.........ss                                                              [ 69%]
+Tests/ttLib/tables/C_P_A_L_test.py ............                          [ 69%]
+Tests/varLib/interpolatable_locations_test.py ssss.ssss..s..ss..         [ 69%]
+Tests/ttLib/tables/_c_v_a_r_test.py ......                               [ 69%]
+Tests/otlLib/contextual_overflow_test.py ..                              [ 69%]
+Tests/ttLib/tables/_g_v_a_r_test.py ..............                       [ 69%]
+Tests/pens/pointInsidePen_test.py ............                           [ 70%]
+Tests/ttLib/tables/_g_l_y_f_test.py .................................... [ 70%]
+........................................................................ [ 71%]
+........................................................................ [ 72%]
+....................................................................     [ 73%]
+Tests/ttLib/tables/V_O_R_G__test.py .                                    [ 73%]
+Tests/misc/vector_test.py ..                                             [ 73%]
+Tests/ttLib/tables/C_O_L_R_test.py ...............                       [ 73%]
+Tests/ttLib/tables/otBase_test.py ..................                     [ 73%]
+Tests/designspaceLib/designspace_v5_test.py ...........................  [ 74%]
+Tests/varLib/avar_map_test.py .s.s.....s.......ss..........s....s....... [ 74%]
+.......................s...........s..s.....s..s..........s......        [ 75%]
+Tests/agl_test.py ......                                                 [ 75%]
+Tests/ttLib/tables/_c_v_t_test.py ..                                     [ 75%]
+Tests/misc/treeTools_test.py .................................           [ 76%]
+Tests/cffLib/specializer_test.py ....................................... [ 76%]
+........................................................................ [ 77%]
+........................................................................ [ 78%]
+.........................                                                [ 78%]
+Tests/metaTools/check_table_coverage_test.py .....                       [ 78%]
+Tests/ufoLib/UFO2_test.py ..................                             [ 79%]
+Tests/t1Lib/t1Lib_test.py .............                                  [ 79%]
+Tests/ttLib/ttFont_test.py ......................................        [ 79%]
+Tests/pens/areaPen_test.py .........                                     [ 79%]
+Tests/designspaceLib/split_test.py .............................         [ 80%]
+Tests/varLib/avar_test.py ..............                                 [ 80%]
+Tests/ufoLib/GLIF1_test.py ............................................. [ 80%]
+................                                                         [ 81%]
+Tests/ttLib/tables/S_V_G__test.py ......                                 [ 81%]
+Tests/encodings/codecs_test.py ....                                      [ 81%]
+Tests/ttLib/tables/_h_e_a_d_test.py ....                                 [ 81%]
+Tests/varLib/instancer/varc_test.py .................................... [ 81%]
+...................................                                      [ 82%]
+Tests/cffLib/privateDict_test.py .....                                   [ 82%]
+Tests/varLib/builder_test.py .............................               [ 82%]
+Tests/ttLib/ttCollection_test.py ............................            [ 83%]
+Tests/ttLib/tables/_m_o_r_x_test.py .............                        [ 83%]
+Tests/misc/symfont_test.py ss                                            [ 83%]
+Tests/varLib/interpolatable_test.py ssssssssssssssss.................... [ 83%]
+.........................................................                [ 84%]
+Tests/ttLib/tables/otConverters_test.py ................................ [ 84%]
+...................................                                      [ 85%]
+Tests/varLib/stat_test.py ....                                           [ 85%]
+Tests/ttLib/tables/E_B_D_T_test.py ..................................    [ 85%]
+Tests/misc/etree_test.py ......                                          [ 85%]
+Tests/varLib/instancer/colr_test.py .................................... [ 86%]
+............................................                             [ 86%]
+Tests/misc/xmlWriter_test.py .................                           [ 87%]
+Tests/unicodedata_test.py ........................                       [ 87%]
+Tests/svgLib/path/parser_test.py ....................................... [ 87%]
+......................                                                   [ 88%]
+Tests/misc/loggingTools_test.py .........                                [ 88%]
+Tests/merge/merge_test.py .............................................. [ 88%]
+........................................................................ [ 89%]
+................................................................         [ 90%]
+Tests/varLib/iup_test.py .............................                   [ 91%]
+Tests/ttLib/tables/TupleVariation_test.py .............................. [ 91%]
+..................................                                       [ 91%]
+Tests/ttLib/tables/S__i_l_f_test.py ..                                   [ 92%]
+Tests/qu2cu/qu2cu_cli_test.py ........                                   [ 92%]
+Tests/misc/configTools_test.py ...                                       [ 92%]
+Tests/feaLib/error_test.py ..                                            [ 92%]
+Tests/ttLib/tables/V_A_R_C_test.py ..........                            [ 92%]
+Tests/feaLib/lexer_test.py ......................                        [ 92%]
+Tests/misc/transform_test.py ........................................... [ 93%]
+.................................                                        [ 93%]
+Tests/ttLib/tables/_o_p_b_d_test.py .....                                [ 93%]
+Tests/ttLib/tables/D__e_b_g_test.py .                                    [ 93%]
+Tests/misc/filenames_test.py ......                                      [ 93%]
+Tests/ttLib/tables/_t_r_a_k_test.py ................                     [ 93%]
+Tests/pens/hashPointPen_test.py ........                                 [ 94%]
+Tests/otlLib/maxContextCalc_test.py ..........                           [ 94%]
+Tests/ttLib/tables/otData_test.py ....                                   [ 94%]
+Tests/ttLib/tables/_p_o_s_t_test.py ..                                   [ 94%]
+Tests/misc/textTools_test.py ..............                              [ 94%]
+Tests/ttLib/tables/_a_n_k_r_test.py ...                                  [ 94%]
+Tests/ttLib/tables/_h_h_e_a_test.py ...........                          [ 94%]
+Tests/varLib/instancer/math_test.py .........                            [ 94%]
+Tests/ttLib/tables/_k_e_r_n_test.py ....................                 [ 95%]
+Tests/config_test.py ......................                              [ 95%]
+Tests/subset/subset_test.py ............................................ [ 95%]
+........................................................................ [ 96%]
+............s..........................s......s...s....s................ [ 97%]
+..s..s.........s...s....s............................................... [ 98%]
+..............................s.....                                     [ 99%]
+Tests/ttLib/tables/T_S_I__0_test.py ........                             [ 99%]
+Tests/ttLib/tables/ttProgram_test.py .....                               [ 99%]
+Tests/pens/cu2quPen_test.py ..........................                   [ 99%]
+Tests/pens/basePen_test.py ................                              [ 99%]
+Tests/misc/fixedTools_test.py ..........                                 [ 99%]
+Tests/ttLib/tables/C_B_L_C_test.py .                                     [100%]
+
+=============================== warnings summary ===============================
+.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/py23.py:13
+  /project/.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/py23.py:13: DeprecationWarning: The py23 module has been deprecated and will be removed in a future release. Please update your code.
+    warnings.warn(
+
+Tests/misc/visitor_test.py:31
+  /project/Tests/misc/visitor_test.py:31: PytestCollectionWarning: cannot collect test class 'TestVisitor' because it has a __init__ constructor (from: Tests/misc/visitor_test.py)
+    class TestVisitor(Visitor):
+
+Tests/ttLib/ttVisitor_test.py:7
+  /project/Tests/ttLib/ttVisitor_test.py:7: PytestCollectionWarning: cannot collect test class 'TestVisitor' because it has a __init__ constructor (from: Tests/ttLib/ttVisitor_test.py)
+    class TestVisitor(TTVisitor):
+
+Tests/misc/plistlib_test.py: 18 warnings
+  /project/.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/plistlib/__init__.py:194: DeprecationWarning: Setting use_builtin_types to False is deprecated and will be removed soon.
+    warnings.warn(
+
+Tests/ufoLib/UFOZ_test.py::TestUFOZ::test_read
+  /project/Tests/ufoLib/UFOZ_test.py:37: DeprecationWarning: The 'formatVersion' attribute is deprecated; use the 'formatVersionTuple'
+    assert reader.formatVersion == 3
+
+Tests/varLib/mutator_test.py::MutatorTest::test_varlib_mutator_iup_ttf
+Tests/varLib/mutator_test.py::MutatorTest::test_varlib_mutator_getvar_ttf
+Tests/varLib/mutator_test.py::MutatorTest::test_varlib_mutator_ttf
+  /project/.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/varLib/mutator.py:529: UserWarning: 'instantiateVariableFont' is deprecated; use fontTools.varLib.instancer.instantiateVariableFont instead for either full or partial instancing
+    instantiateVariableFont(varfont, loc, inplace=True, overlap=options.overlap)
+
+Tests/varLib/mutator_test.py::MutatorTest::test_varlib_mutator_CFF2
+  /project/Tests/varLib/mutator_test.py:206: UserWarning: 'instantiateVariableFont' is deprecated; use fontTools.varLib.instancer.instantiateVariableFont instead for either full or partial instancing
+    new_font = make_instance(varfont, loc)
+
+Tests/varLib/mutator_test.py::MutatorTest::test_requires_fvar_table
+  /project/Tests/varLib/mutator_test.py:83: UserWarning: 'instantiateVariableFont' is deprecated; use fontTools.varLib.instancer.instantiateVariableFont instead for either full or partial instancing
+    make_instance(TTFont(), {}, inplace=True)
+
+Tests/varLib/mutator_test.py::test_mutator_null_condition_set
+  /project/Tests/varLib/mutator_test.py:30: UserWarning: 'instantiateVariableFont' is deprecated; use fontTools.varLib.instancer.instantiateVariableFont instead for either full or partial instancing
+    instance = make_instance(font, {"wght": 700}, inplace=True)
+
+Tests/varLib/mutator_test.py::test_mutator_null_substitution_first_match
+  /project/Tests/varLib/mutator_test.py:241: UserWarning: 'instantiateVariableFont' is deprecated; use fontTools.varLib.instancer.instantiateVariableFont instead for either full or partial instancing
+    instance = make_instance(font, {"wght": 700}, inplace=True)
+
+Tests/varLib/varLib_test.py::BuildTest::test_kerning_merging
+  /project/Tests/varLib/varLib_test.py:1101: UserWarning: 'instantiateVariableFont' is deprecated; use fontTools.varLib.instancer.instantiateVariableFont instead for either full or partial instancing
+    instance_thin = instantiateVariableFont(varfont, {"wght": 100})
+
+Tests/varLib/varLib_test.py::BuildTest::test_kerning_merging
+  /project/Tests/varLib/varLib_test.py:1118: UserWarning: 'instantiateVariableFont' is deprecated; use fontTools.varLib.instancer.instantiateVariableFont instead for either full or partial instancing
+    instance_black = instantiateVariableFont(varfont, {"wght": 900})
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [2] Tests/cu2qu/cli_test.py:6: could not import 'ufoLib2': No module named 'ufoLib2'
+SKIPPED [2] Tests/cu2qu/ufo_test.py:20: could not import 'ufoLib2': No module named 'ufoLib2'
+SKIPPED [2] Tests/subset/svg_test.py:13: could not import 'lxml.etree': No module named 'lxml'
+SKIPPED [2] Tests/ttLib/removeOverlaps_test.py:5: could not import 'pathops': No module named 'pathops'
+SKIPPED [2] Tests/varLib/avar_plot_test.py:3: could not import 'matplotlib': No module named 'matplotlib'
+SKIPPED [2] Tests/varLib/avar_reverse_test.py:6: could not import 'numpy': No module named 'numpy'
+SKIPPED [1] .tox/py-cy-noextra/lib/python3.13/site-packages/_pytest/doctest.py:568: unable to import module PosixPath('/project/.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/cu2qu/cu2qu.py')
+SKIPPED [1] .tox/py-cy-noextra/lib/python3.13/site-packages/_pytest/doctest.py:568: unable to import module PosixPath('/project/.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/feaLib/lexer.py')
+SKIPPED [1] .tox/py-cy-noextra/lib/python3.13/site-packages/_pytest/doctest.py:568: unable to import module PosixPath('/project/.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/bezierTools.py')
+SKIPPED [1] .tox/py-cy-noextra/lib/python3.13/site-packages/_pytest/doctest.py:568: unable to import module PosixPath('/project/.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/misc/symfont.py')
+SKIPPED [1] .tox/py-cy-noextra/lib/python3.13/site-packages/_pytest/doctest.py:568: unable to import module PosixPath('/project/.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/freetypePen.py')
+SKIPPED [1] .tox/py-cy-noextra/lib/python3.13/site-packages/_pytest/doctest.py:568: unable to import module PosixPath('/project/.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/momentsPen.py')
+SKIPPED [1] .tox/py-cy-noextra/lib/python3.13/site-packages/_pytest/doctest.py:568: unable to import module PosixPath('/project/.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/quartzPen.py')
+SKIPPED [1] .tox/py-cy-noextra/lib/python3.13/site-packages/_pytest/doctest.py:568: unable to import module PosixPath('/project/.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/pens/reportLabPen.py')
+SKIPPED [1] .tox/py-cy-noextra/lib/python3.13/site-packages/_pytest/doctest.py:568: unable to import module PosixPath('/project/.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/qu2cu/qu2cu.py')
+SKIPPED [1] .tox/py-cy-noextra/lib/python3.13/site-packages/_pytest/doctest.py:568: unable to import module PosixPath('/project/.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/ttLib/removeOverlaps.py')
+SKIPPED [1] .tox/py-cy-noextra/lib/python3.13/site-packages/_pytest/doctest.py:568: unable to import module PosixPath('/project/.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/varLib/avar/_mapping.py')
+SKIPPED [1] .tox/py-cy-noextra/lib/python3.13/site-packages/_pytest/doctest.py:568: unable to import module PosixPath('/project/.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/varLib/interpolatablePlot.py')
+SKIPPED [1] .tox/py-cy-noextra/lib/python3.13/site-packages/_pytest/doctest.py:568: unable to import module PosixPath('/project/.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/varLib/iup.py')
+SKIPPED [1] .tox/py-cy-noextra/lib/python3.13/site-packages/_pytest/doctest.py:568: unable to import module PosixPath('/project/.tox/py-cy-noextra/lib/python3.13/site-packages/fontTools/varLib/plot.py')
+SKIPPED [133] .tox/py-cy-noextra/lib/python3.13/site-packages/_pytest/unittest.py:521: No module named brotli
+SKIPPED [1] Tests/pens/freetypePen_test.py:151: freetype-py not installed
+SKIPPED [1] Tests/pens/freetypePen_test.py:173: freetype-py not installed
+SKIPPED [1] Tests/pens/freetypePen_test.py:140: freetype-py not installed
+SKIPPED [1] Tests/pens/freetypePen_test.py:86: freetype-py not installed
+SKIPPED [1] Tests/pens/freetypePen_test.py:100: freetype-py not installed
+SKIPPED [1] Tests/pens/freetypePen_test.py:118: freetype-py not installed
+SKIPPED [1] Tests/pens/freetypePen_test.py:130: freetype-py not installed
+SKIPPED [1] Tests/pens/freetypePen_test.py:198: freetype-py not installed
+SKIPPED [1] Tests/pens/freetypePen_test.py:106: freetype-py not installed
+SKIPPED [1] Tests/pens/freetypePen_test.py:94: freetype-py not installed
+SKIPPED [1] Tests/pens/freetypePen_test.py:162: freetype-py not installed
+SKIPPED [1] Tests/misc/macRes_test.py:65: Not supported on "linux"
+SKIPPED [3] Tests/varLib/instancer/instancer_test.py:2965: could not import 'pathops': No module named 'pathops'
+SKIPPED [1] Tests/ufoLib/UFOZ_test.py:106: requires fs
+SKIPPED [1] Tests/ufoLib/UFOZ_test.py:100: requires fs
+SKIPPED [1] Tests/pens/quartzPen_test.py:71: pyobjc not installed
+SKIPPED [1] Tests/pens/quartzPen_test.py:63: pyobjc not installed
+SKIPPED [1] Tests/varLib/avar_reachability_test.py:67: could not import 'scipy': No module named 'scipy'
+SKIPPED [1] Tests/varLib/avar_reachability_test.py:43: could not import 'scipy': No module named 'scipy'
+SKIPPED [1] Tests/varLib/avar_reachability_test.py:57: could not import 'scipy': No module named 'scipy'
+SKIPPED [1] Tests/varLib/avar_reachability_test.py:97: could not import 'scipy': No module named 'scipy'
+SKIPPED [1] Tests/varLib/avar_reachability_test.py:83: could not import 'scipy': No module named 'scipy'
+SKIPPED [1] Tests/varLib/avar_reachability_test.py:36: could not import 'scipy': No module named 'scipy'
+SKIPPED [1] Tests/ttx/ttx_test.py:921: brotli not installed
+SKIPPED [1] Tests/ttx/ttx_test.py:607: zopfli not installed
+SKIPPED [1] Tests/ttx/ttx_test.py:635: brotli not installed
+SKIPPED [1] Tests/ttx/ttx_test.py:724: zopfli not installed
+SKIPPED [1] Tests/ttx/ttx_test.py:757: brotli not installed
+SKIPPED [1] Tests/pens/cocoaPen_test.py:51: pyobjc not installed
+SKIPPED [1] Tests/pens/cocoaPen_test.py:43: pyobjc not installed
+SKIPPED [1] .tox/py-cy-noextra/lib/python3.13/site-packages/_pytest/doctest.py:464: all tests skipped by +SKIP option
+SKIPPED [1] Tests/misc/timeTools_test.py:38: Locale de_DE not available
+SKIPPED [1] Tests/varLib/avar_analyze_test.py:188: could not import 'contourpy': No module named 'contourpy'
+SKIPPED [1] Tests/varLib/avar_analyze_test.py:166: could not import 'scipy': No module named 'scipy'
+SKIPPED [1] Tests/varLib/avar_analyze_test.py:177: could not import 'contourpy': No module named 'contourpy'
+SKIPPED [1] Tests/varLib/merger_test.py:1970: could not import 'ufo2ft': No module named 'ufo2ft'
+SKIPPED [1] Tests/varLib/merger_test.py:1934: could not import 'ufo2ft': No module named 'ufo2ft'
+SKIPPED [2] Tests/varLib/interpolatable_locations_test.py:59: could not import 'scipy': No module named 'scipy'
+SKIPPED [4] Tests/varLib/interpolatable_locations_test.py:236: could not import 'cairo': No module named 'cairo'
+SKIPPED [1] Tests/varLib/interpolatable_locations_test.py:98: could not import 'scipy': No module named 'scipy'
+SKIPPED [1] Tests/varLib/interpolatable_locations_test.py:49: could not import 'scipy': No module named 'scipy'
+SKIPPED [1] Tests/varLib/interpolatable_locations_test.py:182: could not import 'scipy': No module named 'scipy'
+SKIPPED [1] Tests/varLib/interpolatable_locations_test.py:71: could not import 'scipy': No module named 'scipy'
+SKIPPED [1] Tests/varLib/interpolatable_locations_test.py:163: could not import 'scipy': No module named 'scipy'
+SKIPPED [3] Tests/varLib/avar_map_test.py:252: could not import 'numpy': No module named 'numpy'
+SKIPPED [6] Tests/varLib/avar_map_test.py:273: could not import 'numpy': No module named 'numpy'
+SKIPPED [4] Tests/varLib/avar_map_test.py:292: could not import 'numpy': No module named 'numpy'
+SKIPPED [1] Tests/misc/symfont_test.py:22: sympy not installed
+SKIPPED [1] Tests/misc/symfont_test.py:28: sympy not installed
+SKIPPED [1] Tests/varLib/interpolatable_test.py:301: scipy or munkres not installed
+SKIPPED [1] Tests/varLib/interpolatable_test.py:125: scipy or munkres not installed
+SKIPPED [1] Tests/varLib/interpolatable_test.py:293: scipy or munkres not installed
+SKIPPED [1] Tests/varLib/interpolatable_test.py:172: scipy or munkres not installed
+SKIPPED [1] Tests/varLib/interpolatable_test.py:158: scipy or munkres not installed
+SKIPPED [1] Tests/varLib/interpolatable_test.py:326: scipy or munkres not installed
+SKIPPED [1] Tests/varLib/interpolatable_test.py:367: scipy or munkres not installed
+SKIPPED [1] Tests/varLib/interpolatable_test.py:113: scipy or munkres not installed
+SKIPPED [1] Tests/varLib/interpolatable_test.py:255: scipy or munkres not installed
+SKIPPED [1] Tests/varLib/interpolatable_test.py:102: scipy or munkres not installed
+SKIPPED [1] Tests/varLib/interpolatable_test.py:90: scipy or munkres not installed
+SKIPPED [1] Tests/varLib/interpolatable_test.py:153: scipy or munkres not installed
+SKIPPED [1] Tests/varLib/interpolatable_test.py:210: scipy or munkres not installed
+SKIPPED [1] Tests/varLib/interpolatable_test.py:191: scipy or munkres not installed
+SKIPPED [1] Tests/varLib/interpolatable_test.py:176: scipy or munkres not installed
+SKIPPED [1] Tests/varLib/interpolatable_test.py:196: scipy or munkres not installed
+SKIPPED [5] Tests/subset/subset_test.py:1838: uharfbuzz is not installed
+SKIPPED [4] Tests/subset/subset_test.py:1394: could not import 'brotli': No module named 'brotli'
+SKIPPED [1] Tests/subset/subset_test.py:1342: could not import 'brotli': No module named 'brotli'
+SKIPPED [1] Tests/subset/subset_test.py:1377: could not import 'brotli': No module named 'brotli'
+XFAIL Tests/misc/plistlib_test.py::test_apple_formatting[builtin=False] - we use two spaces, Apple uses tabs
+XFAIL Tests/misc/plistlib_test.py::test_apple_formatting[builtin=True] - we use two spaces, Apple uses tabs
+===== 7453 passed, 251 skipped, 2 xfailed, 31 warnings in 87.97s (0:01:27) =====
+  py-cy-noextra: OK (94.68=setup[5.54]+cmd[0.03,89.11] seconds)
+  congratulations :) (94.71 seconds)
+    + rm -rf /tmp/tmp.DQ20KxQ5iR
+    + mkdir -p /output
+    + mv /tmp/cibuildwheel/repaired_wheel/fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl /output
+
+                                                                     ✓ 100.63s
+
+✓ cp313-manylinux_x86_64 finished in 3 minutes
+Copying wheels back to host...
+
++ docker cp cibuildwheel-f59ce939-5bcd-49d0-901b-e4d1ea1fc480:/output/. /srv/manylinux-trial/tmp/fonttools.2slo93zt/stock/wheelhouse
+
+                                                                       ✓ 0.03s
+
+1 wheel produced in 3 minutes
+
+  cp313-manylinux_x86_64: fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 6.9 MB in 3 minutes, SHA256=5852ca2717c1a2337f5dda290d2676919329e399b91568a41be5379cfd7a15a9
+

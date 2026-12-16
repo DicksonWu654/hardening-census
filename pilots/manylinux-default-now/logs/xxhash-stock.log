@@ -1,0 +1,428 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/xxhash.9um38dci/stock/wheelhouse"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/xxhash.9um38dci/src/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: 
+    requires_python: >=3.9
+    enable: ['graalpy', 'pyodide-eol', 'pyodide-prerelease', 'pypy', 'pypy-eol']
+  output_dir: /srv/manylinux-trial/tmp/xxhash.9um38dci/stock/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/xxhash.9um38dci/src
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: 
+  before_build: 
+  before_test: 
+  build_frontend: build[uv]
+  build_verbosity: 0
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=8,9,10,11', '--label=org.hardening-census.trial=xxhash')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+  manylinux_images: 
+    x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: python -m unittest discover -vv {project}/tests
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+    pytest
+    pyright
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/xxhash.9um38dci/cache
+
+cibuildwheel: warning: 'pyodide-prerelease' enable is deprecated and will be removed in a future version. Pyodide builds for a beta version of CPython are enabled by 'cpython-prerelease' instead. It should be removed from tool.cibuildwheel.enable in pyproject.toml or CIBW_ENABLE environment variable.
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e --format '{{.Os}}/{{.Architecture}}'
+c2f720a6639b973d7afdf15e3d34f1f9b2c1cfb42e1329f73ac40a842102c804
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.72s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.10s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which uv
+
+                                                                       ✓ 0.12s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel --installer=uv
+* Creating isolated environment: venv+uv...
+  Using external uv from /usr/local/bin/uv
+* Installing packages in isolated environment:
+  - setuptools>=45
+* Getting build dependencies for wheel...
+running egg_info
+creating xxhash.egg-info
+writing xxhash.egg-info/PKG-INFO
+writing dependency_links to xxhash.egg-info/dependency_links.txt
+writing top-level names to xxhash.egg-info/top_level.txt
+writing manifest file 'xxhash.egg-info/SOURCES.txt'
+reading manifest file 'xxhash.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '__pycache__' found anywhere in distribution
+warning: no previously-included files matching '*.py[co]' found anywhere in distribution
+no previously-included directories found matching '.github'
+warning: no previously-included files found matching '.gitignore'
+warning: no previously-included files found matching '.gitmodules'
+adding license file 'LICENSE'
+writing manifest file 'xxhash.egg-info/SOURCES.txt'
+* Installed build dependency versions:
+  - setuptools==84.2.1
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-313/xxhash
+copying xxhash/version.py -> build/lib.linux-x86_64-cpython-313/xxhash
+copying xxhash/__init__.py -> build/lib.linux-x86_64-cpython-313/xxhash
+copying xxhash/__init__.pyi -> build/lib.linux-x86_64-cpython-313/xxhash
+copying xxhash/py.typed -> build/lib.linux-x86_64-cpython-313/xxhash
+running build_ext
+building '_xxhash' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -DXXHASH_X86_DISPATCH=1 -Ideps/xxhash -I/tmp/build-env-2fmmey9c/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c deps/xxhash/xxh_x86dispatch.c -o build/temp.linux-x86_64-cpython-313/deps/xxhash/xxh_x86dispatch.o
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -DXXHASH_X86_DISPATCH=1 -Ideps/xxhash -I/tmp/build-env-2fmmey9c/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c deps/xxhash/xxhash.c -o build/temp.linux-x86_64-cpython-313/deps/xxhash/xxhash.o
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -DXXHASH_X86_DISPATCH=1 -Ideps/xxhash -I/tmp/build-env-2fmmey9c/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c src/_xxhash.c -o build/temp.linux-x86_64-cpython-313/src/_xxhash.o
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/deps/xxhash/xxh_x86dispatch.o build/temp.linux-x86_64-cpython-313/deps/xxhash/xxhash.o build/temp.linux-x86_64-cpython-313/src/_xxhash.o -o build/lib.linux-x86_64-cpython-313/xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/xxhash
+copying build/lib.linux-x86_64-cpython-313/xxhash/version.py -> build/bdist.linux-x86_64/wheel/./xxhash
+copying build/lib.linux-x86_64-cpython-313/xxhash/__init__.py -> build/bdist.linux-x86_64/wheel/./xxhash
+copying build/lib.linux-x86_64-cpython-313/xxhash/py.typed -> build/bdist.linux-x86_64/wheel/./xxhash
+copying build/lib.linux-x86_64-cpython-313/xxhash/__init__.pyi -> build/bdist.linux-x86_64/wheel/./xxhash
+copying build/lib.linux-x86_64-cpython-313/xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./xxhash
+running install_egg_info
+running egg_info
+writing xxhash.egg-info/PKG-INFO
+writing dependency_links to xxhash.egg-info/dependency_links.txt
+writing top-level names to xxhash.egg-info/top_level.txt
+reading manifest file 'xxhash.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '__pycache__' found anywhere in distribution
+warning: no previously-included files matching '*.py[co]' found anywhere in distribution
+no previously-included directories found matching '.github'
+warning: no previously-included files found matching '.gitignore'
+warning: no previously-included files found matching '.gitmodules'
+adding license file 'LICENSE'
+writing manifest file 'xxhash.egg-info/SOURCES.txt'
+Copying xxhash.egg-info to build/bdist.linux-x86_64/wheel/./xxhash-4.1.0-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/xxhash-4.1.0.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-dhdg9e0a/xxhash-4.1.0-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'xxhash/__init__.py'
+adding 'xxhash/__init__.pyi'
+adding 'xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so'
+adding 'xxhash/py.typed'
+adding 'xxhash/version.py'
+adding 'xxhash-4.1.0.dist-info/licenses/LICENSE'
+adding 'xxhash-4.1.0.dist-info/METADATA'
+adding 'xxhash-4.1.0.dist-info/WHEEL'
+adding 'xxhash-4.1.0.dist-info/top_level.txt'
+adding 'xxhash-4.1.0.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built xxhash-4.1.0-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-503bb22e-3fd2-4b61-b888-13749ad7ec7e:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/xxhash.9um38dci/stock/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                       ✓ 5.08s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/xxhash-4.1.0-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing xxhash-4.1.0-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_17_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_17_x86_64, manylinux2014_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_17_x86_64, cp313-cp313-manylinux2014_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/xxhash-4.1.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-503bb22e-3fd2-4b61-b888-13749ad7ec7e:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/xxhash.9um38dci/stock/repaired_wheel
+
+                                                                       ✓ 0.61s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + mktemp -d
+    + uv venv /tmp/tmp.2dfnbUTQpb/venv --python /opt/python/cp313-cp313/bin/python
+Using CPython 3.13.18 interpreter at: /opt/python/cp313-cp313/bin/python
+Creating virtual environment at: /tmp/tmp.2dfnbUTQpb/venv
+Activate with: source /tmp/tmp.2dfnbUTQpb/venv/bin/activate
+    + uv pip install /tmp/cibuildwheel/repaired_wheel/xxhash-4.1.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Using Python 3.13.18 environment at: /tmp/tmp.2dfnbUTQpb/venv
+Resolved 1 package in 0.88ms
+Prepared 1 package in 4ms
+Installed 1 package in 0.44ms
+ + xxhash==4.1.0 (from file:///tmp/cibuildwheel/repaired_wheel/xxhash-4.1.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl)
+    + uv pip install pytest pyright
+Using Python 3.13.18 environment at: /tmp/tmp.2dfnbUTQpb/venv
+Resolved 8 packages in 225ms
+Downloading pygments (1.2MiB)
+Downloading pyright (5.9MiB)
+ Downloaded pygments
+ Downloaded pyright
+Prepared 8 packages in 253ms
+Installed 8 packages in 70ms
+ + iniconfig==2.3.1
+ + nodeenv==1.12.0
+ + packaging==26.4
+ + pluggy==1.7.0
+ + pygments==2.21.0
+ + pyright==1.1.414
+ + pytest==9.2.0
+ + typing-extensions==4.16.0
+    + mkdir -p /tmp/tmp.2dfnbUTQpb/test_cwd
+    + mkdir -p /tmp/tmp.2dfnbUTQpb/test_cwd
+    + sh -c 'python -m unittest discover -vv /project/tests'
+test_buffer_types (test.TestXXH.test_buffer_types) ... ok
+test_version (test.TestXXH.test_version) ... ok
+test_xxh128 (test_algorithms_available.TestAlgorithmExists.test_xxh128) ... ok
+test_xxh32 (test_algorithms_available.TestAlgorithmExists.test_xxh32) ... ok
+test_xxh3_128 (test_algorithms_available.TestAlgorithmExists.test_xxh3_128) ... ok
+test_xxh3_64 (test_algorithms_available.TestAlgorithmExists.test_xxh3_64) ... ok
+test_xxh64 (test_algorithms_available.TestAlgorithmExists.test_xxh64) ... ok
+test_duplicate_input (test_fastcall.TestFastcallErrors.test_duplicate_input) ... ok
+test_duplicate_seed (test_fastcall.TestFastcallErrors.test_duplicate_seed) ... ok
+test_input_not_bytes_or_str (test_fastcall.TestFastcallErrors.test_input_not_bytes_or_str) ... ok
+test_input_not_bytes_or_str_kw (test_fastcall.TestFastcallErrors.test_input_not_bytes_or_str_kw) ... ok
+test_invalid_seed_keyword (test_fastcall.TestFastcallErrors.test_invalid_seed_keyword) ... ok
+test_invalid_seed_positional (test_fastcall.TestFastcallErrors.test_invalid_seed_positional) ... ok
+test_invalid_seed_with_input_kw (test_fastcall.TestFastcallErrors.test_invalid_seed_with_input_kw) ... ok
+test_missing_input_no_args (test_fastcall.TestFastcallErrors.test_missing_input_no_args) ... ok
+test_missing_input_seed_only_kw (test_fastcall.TestFastcallErrors.test_missing_input_seed_only_kw) ... ok
+test_too_many_positional (test_fastcall.TestFastcallErrors.test_too_many_positional) ... ok
+test_unknown_keyword_data_kw (test_fastcall.TestFastcallErrors.test_unknown_keyword_data_kw) ... ok
+test_unknown_keyword_input (test_fastcall.TestFastcallErrors.test_unknown_keyword_input)
+Old 'input' keyword is now unknown — was renamed to 'data'. ... ok
+test_input_array (test_fastcall.TestFastcallNormal.test_input_array) ... ok
+test_input_bytearray (test_fastcall.TestFastcallNormal.test_input_bytearray) ... ok
+test_input_bytes (test_fastcall.TestFastcallNormal.test_input_bytes) ... ok
+test_input_ctypes (test_fastcall.TestFastcallNormal.test_input_ctypes) ... ok
+test_input_empty (test_fastcall.TestFastcallNormal.test_input_empty) ... ok
+test_input_memoryview (test_fastcall.TestFastcallNormal.test_input_memoryview) ... ok
+test_input_mmap (test_fastcall.TestFastcallNormal.test_input_mmap) ... ok
+test_input_pickle_buffer (test_fastcall.TestFastcallNormal.test_input_pickle_buffer) ... ok
+test_input_str (test_fastcall.TestFastcallNormal.test_input_str)
+hashlib compatibility: str raises TypeError. ... ok
+test_keyword_data (test_fastcall.TestFastcallNormal.test_keyword_data) ... ok
+test_keyword_data_and_seed (test_fastcall.TestFastcallNormal.test_keyword_data_and_seed) ... ok
+test_keyword_seed_xxh32 (test_fastcall.TestFastcallNormal.test_keyword_seed_xxh32) ... ok
+test_keyword_seed_xxh3_128 (test_fastcall.TestFastcallNormal.test_keyword_seed_xxh3_128) ... ok
+test_keyword_seed_xxh3_64 (test_fastcall.TestFastcallNormal.test_keyword_seed_xxh3_64) ... ok
+test_keyword_seed_xxh64 (test_fastcall.TestFastcallNormal.test_keyword_seed_xxh64) ... ok
+test_positional_seed_xxh32 (test_fastcall.TestFastcallNormal.test_positional_seed_xxh32) ... ok
+test_positional_seed_xxh3_128 (test_fastcall.TestFastcallNormal.test_positional_seed_xxh3_128) ... ok
+test_positional_seed_xxh3_64 (test_fastcall.TestFastcallNormal.test_positional_seed_xxh3_64) ... ok
+test_positional_seed_xxh64 (test_fastcall.TestFastcallNormal.test_positional_seed_xxh64) ... ok
+test_xxh32_wrap (test_fastcall.TestFastcallSeedOverflow.test_xxh32_wrap)
+2**32 wraps to 0, 2**32+1 wraps to 1, etc. ... ok
+test_xxh3_128_wrap (test_fastcall.TestFastcallSeedOverflow.test_xxh3_128_wrap) ... ok
+test_xxh3_64_wrap (test_fastcall.TestFastcallSeedOverflow.test_xxh3_64_wrap) ... ok
+test_xxh64_wrap (test_fastcall.TestFastcallSeedOverflow.test_xxh64_wrap) ... ok
+test_algorithms_available (test_hashlib_compat.TestHashlibCompat.test_algorithms_available) ... ok
+test_algorithms_guaranteed (test_hashlib_compat.TestHashlibCompat.test_algorithms_guaranteed) ... ok
+test_block_size (test_hashlib_compat.TestHashlibCompat.test_block_size) ... ok
+test_copy (test_hashlib_compat.TestHashlibCompat.test_copy) ... ok
+test_data_keyword (test_hashlib_compat.TestHashlibCompat.test_data_keyword) ... ok
+test_data_keyword_constructor (test_hashlib_compat.TestHashlibCompat.test_data_keyword_constructor) ... ok
+test_digest (test_hashlib_compat.TestHashlibCompat.test_digest) ... ok
+test_digest_size (test_hashlib_compat.TestHashlibCompat.test_digest_size) ... ok
+test_hexdigest (test_hashlib_compat.TestHashlibCompat.test_hexdigest) ... ok
+test_name (test_hashlib_compat.TestHashlibCompat.test_name) ... ok
+test_str_rejected (test_hashlib_compat.TestHashlibCompat.test_str_rejected) ... ok
+test_str_rejected_constructor (test_hashlib_compat.TestHashlibCompat.test_str_rejected_constructor) ... ok
+test_str_rejected_update (test_hashlib_compat.TestHashlibCompat.test_str_rejected_update) ... ok
+test_unknown_keyword (test_hashlib_compat.TestHashlibCompat.test_unknown_keyword) ... ok
+test_update (test_hashlib_compat.TestHashlibCompat.test_update) ... ok
+test_close_after_use (test_interpreters.TestConcurrentInterpreters.test_close_after_use)
+Verify interpreter can be closed cleanly after using xxhash. ... skipped 'concurrent.interpreters not available (requires Python 3.14+)'
+test_exec_stream (test_interpreters.TestConcurrentInterpreters.test_exec_stream) ... skipped 'concurrent.interpreters not available (requires Python 3.14+)'
+test_exec_xxh64 (test_interpreters.TestConcurrentInterpreters.test_exec_xxh64) ... skipped 'concurrent.interpreters not available (requires Python 3.14+)'
+test_immutable_type (test_interpreters.TestConcurrentInterpreters.test_immutable_type) ... skipped 'concurrent.interpreters not available (requires Python 3.14+)'
+test_queue_cross_interpreter (test_interpreters.TestConcurrentInterpreters.test_queue_cross_interpreter)
+Hash in interpreter A, pass digest via Queue, ... skipped 'concurrent.interpreters not available (requires Python 3.14+)'
+test_xxh32_in_eight (test_interpreters.TestManyInterpreters.test_xxh32_in_eight) ... ok
+test_xxh3_128_in_eight (test_interpreters.TestManyInterpreters.test_xxh3_128_in_eight) ... ok
+test_xxh3_64_in_eight (test_interpreters.TestManyInterpreters.test_xxh3_64_in_eight) ... ok
+test_xxh64_in_eight (test_interpreters.TestManyInterpreters.test_xxh64_in_eight) ... ok
+test_copy (test_interpreters.TestSubinterpreterBasic.test_copy) ... ok
+test_import (test_interpreters.TestSubinterpreterBasic.test_import) ... ok
+test_reset (test_interpreters.TestSubinterpreterBasic.test_reset) ... ok
+test_version_exists (test_interpreters.TestSubinterpreterBasic.test_version_exists) ... ok
+test_xxh128_alias (test_interpreters.TestSubinterpreterBasic.test_xxh128_alias) ... ok
+test_xxh32_oneshot (test_interpreters.TestSubinterpreterBasic.test_xxh32_oneshot) ... ok
+test_xxh32_stream (test_interpreters.TestSubinterpreterBasic.test_xxh32_stream) ... ok
+test_xxh3_128_oneshot (test_interpreters.TestSubinterpreterBasic.test_xxh3_128_oneshot) ... ok
+test_xxh3_128_stream (test_interpreters.TestSubinterpreterBasic.test_xxh3_128_stream) ... ok
+test_xxh3_64_oneshot (test_interpreters.TestSubinterpreterBasic.test_xxh3_64_oneshot) ... ok
+test_xxh3_64_stream (test_interpreters.TestSubinterpreterBasic.test_xxh3_64_stream) ... ok
+test_xxh64_oneshot (test_interpreters.TestSubinterpreterBasic.test_xxh64_oneshot) ... ok
+test_xxh64_stream (test_interpreters.TestSubinterpreterBasic.test_xxh64_stream) ... ok
+test_algorithms_available (test_interpreters.TestSubinterpreterIsolation.test_algorithms_available) ... ok
+test_immutable_type (test_interpreters.TestSubinterpreterIsolation.test_immutable_type)
+Hash types are immutable inside subinterpreters (3.12+). ... ok
+test_independent_hashers (test_interpreters.TestSubinterpreterIsolation.test_independent_hashers)
+Two interpreters each create their own hasher with independent state. ... ok
+test_module_dict_not_shared (test_interpreters.TestSubinterpreterIsolation.test_module_dict_not_shared)
+Modifying a module attribute in one interpreter is invisible ... ok
+test_destroy_after_use (test_interpreters.TestSubinterpreterTeardown.test_destroy_after_use) ... ok
+test_rapid_create_destroy (test_interpreters.TestSubinterpreterTeardown.test_rapid_create_destroy) ... ok
+test_xxh128 (test_name.TestName.test_xxh128) ... ok
+test_xxh32 (test_name.TestName.test_xxh32) ... ok
+test_xxh3_128 (test_name.TestName.test_xxh3_128) ... ok
+test_xxh3_64 (test_name.TestName.test_xxh3_64) ... ok
+test_xxh64 (test_name.TestName.test_xxh64) ... ok
+test_int_is_rejected (test_stubs_pyright.TestStubsPyright.test_int_is_rejected)
+int should be rejected (not a buffer type). ... ok
+test_str_is_rejected (test_stubs_pyright.TestStubsPyright.test_str_is_rejected)
+str should be rejected (not a buffer type). ... ok
+test_valid_buffer_types (test_stubs_pyright.TestStubsPyright.test_valid_buffer_types)
+Valid buffer types should type-check without errors. ... ok
+test_concurrent_update_is_deterministic (test_thread_safety.TestNonDeterminism.test_concurrent_update_is_deterministic)
+Concurrent update() should be deterministic (FIXED: per-object ... ok
+test_concurrent_digest (test_thread_safety.TestThreadSafety.test_concurrent_digest)
+update() + concurrent digest() – read races with write. ... ok
+test_concurrent_reset (test_thread_safety.TestThreadSafety.test_concurrent_reset)
+update() + concurrent reset() – write races with write. ... ok
+test_concurrent_update (test_thread_safety.TestThreadSafety.test_concurrent_update)
+All threads call update() concurrently – write-write race. ... ok
+test_xxh128_all_methods_fuzz (test_thread_safety.TestThreadSafety.test_xxh128_all_methods_fuzz)
+xxh128: all methods (update/reset/copy/digest) racing together. ... ok
+test_xxh128_update_copy_race (test_thread_safety.TestThreadSafety.test_xxh128_update_copy_race)
+xxh128: concurrent update() + copy() – memcpy races with write. ... ok
+test_xxh128_update_reset_race (test_thread_safety.TestThreadSafety.test_xxh128_update_reset_race)
+xxh128: concurrent update() + reset() – races on XXH3_state_t ... ok
+test_xxh64_update_reset_race_aggressive (test_thread_safety.TestThreadSafety.test_xxh64_update_reset_race_aggressive)
+xxh64: aggressive update + reset race with many threads. ... ok
+test_xxh32 (test_xxh32.TestXXH.test_xxh32) ... ok
+test_xxh32_copy (test_xxh32.TestXXH.test_xxh32_copy) ... ok
+test_xxh32_intdigest (test_xxh32.TestXXH.test_xxh32_intdigest) ... ok
+test_xxh32_overflow (test_xxh32.TestXXH.test_xxh32_overflow) ... ok
+test_xxh32_reset (test_xxh32.TestXXH.test_xxh32_reset) ... ok
+test_xxh32_update (test_xxh32.TestXXH.test_xxh32_update) ... ok
+test_xxh3_128 (test_xxh3_128.TestXXH.test_xxh3_128) ... ok
+test_xxh3_128_copy (test_xxh3_128.TestXXH.test_xxh3_128_copy) ... ok
+test_xxh3_128_intdigest (test_xxh3_128.TestXXH.test_xxh3_128_intdigest) ... ok
+test_xxh3_128_long (test_xxh3_128.TestXXH.test_xxh3_128_long) ... ok
+test_xxh3_128_overflow (test_xxh3_128.TestXXH.test_xxh3_128_overflow) ... ok
+test_xxh3_128_reset (test_xxh3_128.TestXXH.test_xxh3_128_reset) ... ok
+test_xxh3_128_reset_more (test_xxh3_128.TestXXH.test_xxh3_128_reset_more) ... ok
+test_xxh3_128_seed_reset (test_xxh3_128.TestXXH.test_xxh3_128_seed_reset) ... ok
+test_xxh3_128_seed_reset_more (test_xxh3_128.TestXXH.test_xxh3_128_seed_reset_more) ... ok
+test_xxh3_128_update (test_xxh3_128.TestXXH.test_xxh3_128_update) ... ok
+test_xxh3_64 (test_xxh3_64.TestXXH.test_xxh3_64) ... ok
+test_xxh3_64_copy (test_xxh3_64.TestXXH.test_xxh3_64_copy) ... ok
+test_xxh3_64_intdigest (test_xxh3_64.TestXXH.test_xxh3_64_intdigest) ... ok
+test_xxh3_64_long (test_xxh3_64.TestXXH.test_xxh3_64_long) ... ok
+test_xxh3_64_overflow (test_xxh3_64.TestXXH.test_xxh3_64_overflow) ... ok
+test_xxh3_64_reset (test_xxh3_64.TestXXH.test_xxh3_64_reset) ... ok
+test_xxh3_64_reset_more (test_xxh3_64.TestXXH.test_xxh3_64_reset_more) ... ok
+test_xxh3_64_seed_reset (test_xxh3_64.TestXXH.test_xxh3_64_seed_reset) ... ok
+test_xxh3_64_seed_reset_more (test_xxh3_64.TestXXH.test_xxh3_64_seed_reset_more) ... ok
+test_xxh3_64_update (test_xxh3_64.TestXXH.test_xxh3_64_update) ... ok
+test_xxh64 (test_xxh64.TestXXH.test_xxh64) ... ok
+test_xxh64_copy (test_xxh64.TestXXH.test_xxh64_copy) ... ok
+test_xxh64_intdigest (test_xxh64.TestXXH.test_xxh64_intdigest) ... ok
+test_xxh64_overflow (test_xxh64.TestXXH.test_xxh64_overflow) ... ok
+test_xxh64_reset (test_xxh64.TestXXH.test_xxh64_reset) ... ok
+test_xxh64_update (test_xxh64.TestXXH.test_xxh64_update) ... ok
+
+----------------------------------------------------------------------
+Ran 133 tests in 18.266s
+
+OK (skipped=5)
+    + rm -rf /tmp/tmp.2dfnbUTQpb
+    + mkdir -p /output
+    + mv /tmp/cibuildwheel/repaired_wheel/xxhash-4.1.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl /output
+
+                                                                      ✓ 19.48s
+
+✓ cp313-manylinux_x86_64 finished in 25 seconds
+Copying wheels back to host...
+
++ docker cp cibuildwheel-503bb22e-3fd2-4b61-b888-13749ad7ec7e:/output/. /srv/manylinux-trial/tmp/xxhash.9um38dci/stock/wheelhouse
+
+                                                                       ✓ 0.01s
+
+1 wheel produced in 26 seconds
+
+  cp313-manylinux_x86_64: xxhash-4.1.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 478.4 kB in 25 seconds, SHA256=76355b4b47d3b370d83087fc80e8d3c6f86913b05ccb74e43b114ea994b1fbe5
+

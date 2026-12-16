@@ -1,0 +1,360 @@
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/msgpack/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: cp38-* cp39-* cp310-win_arm64
+    requires_python: >=3.10
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/msgpack-stock/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/msgpack
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: 
+  before_build: python -m pip install -r {project}/requirements.txt && make -C {project} cython
+  before_test: 
+  build_frontend: build
+  build_verbosity: 0
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--label=org.hardening-census.trial=manylinux-relro')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+    CMAKE_BUILD_PARALLEL_LEVEL=4
+    CARGO_BUILD_JOBS=4
+    MAKEFLAGS=-j4
+    OPENBLAS_NUM_THREADS=1
+    OMP_NUM_THREADS=1
+  manylinux_images: 
+    x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: pytest {package}/test
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+    pytest
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/cibw-cache
+
+cibuildwheel: warning: Invalid skip selector: 'cp38-*'. cibuildwheel 4.x no longer supports Python < 3.9. Please use the 3.x series or update `skip`. This selector will have no effect. 
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e --format '{{.Os}}/{{.Architecture}}'
+77a3ed56d3ac5b8f33c815c4715bc7d62ca1cedf23510719202f15c6667076c7
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.68s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.10s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.12s
+Running before_build...
+
+    + sh -c 'python -m pip install -r /project/requirements.txt && make -C /project cython'
+Collecting cython==3.3.0 (from -r /project/requirements.txt (line 1))
+  Downloading cython-3.3.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (28 kB)
+Collecting setuptools==78.1.1 (from -r /project/requirements.txt (line 2))
+  Downloading setuptools-78.1.1-py3-none-any.whl.metadata (6.5 kB)
+Collecting pytest (from -r /project/requirements.txt (line 3))
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Requirement already satisfied: build in /opt/python/cp313-cp313/lib/python3.13/site-packages (from -r /project/requirements.txt (line 4)) (1.6.1)
+Collecting iniconfig>=2 (from pytest->-r /project/requirements.txt (line 3))
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Requirement already satisfied: packaging>=24 in /opt/python/cp313-cp313/lib/python3.13/site-packages (from pytest->-r /project/requirements.txt (line 3)) (26.4)
+Collecting pluggy<2,>=1.6 (from pytest->-r /project/requirements.txt (line 3))
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest->-r /project/requirements.txt (line 3))
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Requirement already satisfied: pyproject_hooks in /opt/python/cp313-cp313/lib/python3.13/site-packages (from build->-r /project/requirements.txt (line 4)) (1.3.3)
+Downloading cython-3.3.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 51.5 MB/s  0:00:00
+Downloading setuptools-78.1.1-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 52.8 MB/s  0:00:00
+Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 24.8 MB/s  0:00:00
+Installing collected packages: setuptools, pygments, pluggy, iniconfig, cython, pytest
+
+Successfully installed cython-3.3.0 iniconfig-2.3.1 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 setuptools-78.1.1
+make: Entering directory '/project'
+cython msgpack/_cmsgpack.pyx
+warning: msgpack/_unpacker.pyx:365:43: Python attribute access is not usefully protected by critical_section
+warning: msgpack/_unpacker.pyx:542:33: Python attribute access is not usefully protected by critical_section
+make: Leaving directory '/project'
+
+                                                                       ✓ 5.10s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools >= 78.1.1
+* Getting build dependencies for wheel...
+running egg_info
+creating msgpack.egg-info
+writing msgpack.egg-info/PKG-INFO
+writing dependency_links to msgpack.egg-info/dependency_links.txt
+writing top-level names to msgpack.egg-info/top_level.txt
+writing manifest file 'msgpack.egg-info/SOURCES.txt'
+reading manifest file 'msgpack.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'COPYING'
+writing manifest file 'msgpack.egg-info/SOURCES.txt'
+* Installed build dependency versions:
+  - setuptools==84.2.1
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-313/msgpack
+copying msgpack/fallback.py -> build/lib.linux-x86_64-cpython-313/msgpack
+copying msgpack/__init__.py -> build/lib.linux-x86_64-cpython-313/msgpack
+copying msgpack/exceptions.py -> build/lib.linux-x86_64-cpython-313/msgpack
+copying msgpack/ext.py -> build/lib.linux-x86_64-cpython-313/msgpack
+running build_ext
+building 'msgpack._cmsgpack' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -I/tmp/build-env-_ezqcdnl/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c msgpack/_cmsgpack.c -o build/temp.linux-x86_64-cpython-313/msgpack/_cmsgpack.o
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/msgpack/_cmsgpack.o -o build/lib.linux-x86_64-cpython-313/msgpack/_cmsgpack.cpython-313-x86_64-linux-gnu.so
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/msgpack
+copying build/lib.linux-x86_64-cpython-313/msgpack/fallback.py -> build/bdist.linux-x86_64/wheel/./msgpack
+copying build/lib.linux-x86_64-cpython-313/msgpack/_cmsgpack.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./msgpack
+copying build/lib.linux-x86_64-cpython-313/msgpack/__init__.py -> build/bdist.linux-x86_64/wheel/./msgpack
+copying build/lib.linux-x86_64-cpython-313/msgpack/exceptions.py -> build/bdist.linux-x86_64/wheel/./msgpack
+copying build/lib.linux-x86_64-cpython-313/msgpack/ext.py -> build/bdist.linux-x86_64/wheel/./msgpack
+running install_egg_info
+running egg_info
+writing msgpack.egg-info/PKG-INFO
+writing dependency_links to msgpack.egg-info/dependency_links.txt
+writing top-level names to msgpack.egg-info/top_level.txt
+reading manifest file 'msgpack.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'COPYING'
+writing manifest file 'msgpack.egg-info/SOURCES.txt'
+Copying msgpack.egg-info to build/bdist.linux-x86_64/wheel/./msgpack-1.2.4-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/msgpack-1.2.4.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-ywp3cwj_/msgpack-1.2.4-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'msgpack/__init__.py'
+adding 'msgpack/_cmsgpack.cpython-313-x86_64-linux-gnu.so'
+adding 'msgpack/exceptions.py'
+adding 'msgpack/ext.py'
+adding 'msgpack/fallback.py'
+adding 'msgpack-1.2.4.dist-info/licenses/COPYING'
+adding 'msgpack-1.2.4.dist-info/METADATA'
+adding 'msgpack-1.2.4.dist-info/WHEEL'
+adding 'msgpack-1.2.4.dist-info/top_level.txt'
+adding 'msgpack-1.2.4.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built msgpack-1.2.4-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-0b9e7351-1ff2-4b99-a367-d469b3467def:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/msgpack-stock/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                       ✓ 5.09s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/msgpack-1.2.4-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing msgpack-1.2.4-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_17_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_17_x86_64, manylinux2014_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_17_x86_64, cp313-cp313-manylinux2014_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-0b9e7351-1ff2-4b99-a367-d469b3467def:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/msgpack-stock/repaired_wheel
+
+                                                                       ✓ 0.63s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + pip install virtualenv -c /constraints.txt
+Collecting virtualenv
+  Downloading virtualenv-21.17.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting distlib<1,>=0.4.3 (from virtualenv)
+  Downloading distlib-0.4.4-py2.py3-none-any.whl.metadata (5.3 kB)
+Collecting filelock<5,>=3.24.2 (from virtualenv)
+  Downloading filelock-4.4.1-py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: packaging>=26.3 in /opt/_internal/cpython-3.13.18/lib/python3.13/site-packages (from virtualenv) (26.4)
+Collecting platformdirs<5,>=4.4 (from virtualenv)
+  Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+Collecting python-discovery>=1.6.1 (from virtualenv)
+  Downloading python_discovery-1.9.11-py3-none-any.whl.metadata (4.2 kB)
+Downloading virtualenv-21.17.0-py3-none-any.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 50.5 MB/s  0:00:00
+Downloading distlib-0.4.4-py2.py3-none-any.whl (472 kB)
+Downloading filelock-4.4.1-py3-none-any.whl (245 kB)
+Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+Downloading python_discovery-1.9.11-py3-none-any.whl (100 kB)
+Installing collected packages: distlib, platformdirs, filelock, python-discovery, virtualenv
+
+Successfully installed distlib-0.4.4 filelock-4.4.1 platformdirs-4.14.10 python-discovery-1.9.11 virtualenv-21.17.0
+    + mktemp -d
+    + python -m virtualenv --no-periodic-update --pip=embed --no-setuptools /tmp/tmp.jycbuapJfy/venv
+created virtual environment CPython3.13.18.final.0-64-x86_64 in 241ms
+  creator CPython3Posix(dest=/tmp/tmp.jycbuapJfy/venv, clear=False, no_vcs_ignore=False, venv_redirect=None, global=False)
+  seeder FromAppData(download=False, pip=embed, via=copy, app_data_dir=/root/.cache/virtualenv)
+    added seed packages: pip==26.3
+  activators BashActivator,CShellActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator,XonshActivator
+    + pip install /tmp/cibuildwheel/repaired_wheel/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /tmp/cibuildwheel/repaired_wheel/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: msgpack
+Successfully installed msgpack-1.2.4
+    + pip install pytest
+Collecting pytest
+  Using cached pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting iniconfig>=2 (from pytest)
+  Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest)
+  Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest)
+  Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Using cached pytest-9.2.0-py3-none-any.whl (411 kB)
+Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+
+Successfully installed iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0
+    + mkdir -p /tmp/tmp.jycbuapJfy/test_cwd
+    + mkdir -p /tmp/tmp.jycbuapJfy/test_cwd
+    + sh -c 'pytest /project/test'
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: /project
+configfile: pyproject.toml
+collected 161 items
+
+../../../project/test/test_buffer.py ....                                [  2%]
+../../../project/test/test_case.py .............                         [ 10%]
+../../../project/test/test_except.py .........                           [ 16%]
+../../../project/test/test_extension.py .....                            [ 19%]
+../../../project/test/test_format.py ..........                          [ 25%]
+../../../project/test/test_limits.py ...............................     [ 44%]
+../../../project/test/test_memoryview.py ...............                 [ 54%]
+../../../project/test/test_newspec.py .....                              [ 57%]
+../../../project/test/test_obj.py .........                              [ 62%]
+../../../project/test/test_pack.py .............s...                     [ 73%]
+../../../project/test/test_read_size.py .......                          [ 77%]
+../../../project/test/test_seq.py .                                      [ 78%]
+../../../project/test/test_sequnpack.py .........                        [ 83%]
+../../../project/test/test_stricttype.py ...                             [ 85%]
+../../../project/test/test_subtype.py .                                  [ 86%]
+../../../project/test/test_timestamp.py .............                    [ 94%]
+../../../project/test/test_unpack.py .........                           [100%]
+
+=============================== warnings summary ===============================
+../../../project/test/test_except.py:106
+  /project/test/test_except.py:106: PytestUnknownMarkWarning: Unknown pytest.mark.thread_unsafe - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @mark.thread_unsafe(reason="tracemalloc changes process-wide state and measures all threads")
+
+../../../project/test/test_limits.py:156
+  /project/test/test_limits.py:156: PytestUnknownMarkWarning: Unknown pytest.mark.thread_unsafe - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.thread_unsafe(reason="tracemalloc changes process-wide state and measures all threads")
+
+../../../project/test/test_limits.py:243
+  /project/test/test_limits.py:243: PytestUnknownMarkWarning: Unknown pytest.mark.thread_unsafe - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.thread_unsafe
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================== 160 passed, 1 skipped, 3 warnings in 0.49s ==================
+    + rm -rf /tmp/tmp.jycbuapJfy
+    + mkdir -p /output
+    + mv /tmp/cibuildwheel/repaired_wheel/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl /output
+
+                                                                       ✓ 5.27s
+
+✓ cp313-manylinux_x86_64 finished in 16 seconds
+Copying wheels back to host...
+
++ docker cp cibuildwheel-0b9e7351-1ff2-4b99-a367-d469b3467def:/output/. /srv/manylinux-trial/tmp/msgpack-stock/wheelhouse
+
+                                                                       ✓ 0.02s
+
+1 wheel produced in 23 seconds
+
+  cp313-manylinux_x86_64: msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 469.3 kB in 16 seconds, SHA256=5442afdace9e7e9ede51aa2d44f02d326e99f99d618ef15b39a79e8ee5578bdd
+

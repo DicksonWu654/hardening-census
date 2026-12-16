@@ -1,0 +1,1040 @@
+{
+  "name": "numpy",
+  "paired_import_timings": {
+    "error": "Import benchmark exited 127",
+    "log": "logs/numpy-benchmark.log"
+  },
+  "regression_classification": "same_errors_in_both_variants",
+  "specs_default_now": {
+    "auditwheel_repair": {
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}",
+        "+ sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/numpy-2.5.5-cp313-cp313-linux_x86_64.whl'",
+        "Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl"
+      ],
+      "status": "ok"
+    },
+    "build": {
+      "status": "ok"
+    },
+    "cibuildwheel": "fail",
+    "errors": [
+      "ERROR: Could not open requirements file: [Errno 2] No such file or directory: '/project/requirements/wheel_test_requirements.txt'",
+      "cibuildwheel: error: Command ['sh', '-c', 'pip install -r /project/requirements/wheel_test_requirements.txt'] failed with code 1."
+    ],
+    "exit_code": 1,
+    "log": "logs/numpy-now.log",
+    "repaired_wheel": {
+      "bytes": 15700004,
+      "elf": [
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "37dfc8c031bab345bb8a6459fd5bdf3313c07c35"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/_core/_multiarray_tests.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "f10d9eab83b8889d766ea98ae4a75996abacabdd05afb5ec463f179f98c55eab",
+          "size": 145376,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "9c6fc3b6c71990812e727080a95a18b4ca7f05d1"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libscipy_openblas64_-4b78795a.so",
+            "libstdc++.so.6",
+            "libm.so.6",
+            "libgcc_s.so.1",
+            "libc.so.6",
+            "ld-linux-x86-64.so.2"
+          ],
+          "parse_error": null,
+          "path": "numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "8622cb78472a02723c31eb3aa4f54160f413caf636ec18b8c67ef961a8dac471",
+          "size": 10612953,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "82c61da11f01bad6611092cf3a9898cac199f39d"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [],
+          "parse_error": null,
+          "path": "numpy/_core/_operand_flag_tests.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "3dfeeee7a7886e7d57281476af3863c4bdb54050cb34f72c4a082919bccc861b",
+          "size": 16600,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "8a428569b4a5ea5793069b595b379c4e8ffd68e1"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/_core/_rational_tests.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "8bf990b7c9ab60bf849ba1b34860ba30e9540a97070ad8814c42800249f7546a",
+          "size": 69616,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "f09a1caf3658bd6a4837a0d219664e80d620fc98"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/_core/_simd.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "186417396dc5b24d0f6acec9fc911f19bc50b05482db96e2f0264da311c3156d",
+          "size": 1505664,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "095a3f1dd1c0230a91475e7e2d7953edd9ce1d82"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [],
+          "parse_error": null,
+          "path": "numpy/_core/_struct_ufunc_tests.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "37be766c01c8135ea543b5b0aa7a30921b4a815f108d4d95bc9c2c73268ab600",
+          "size": 16728,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "7d62a8e37ed7bb06ec85d12101b652090ee801a6"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/_core/_umath_tests.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "a98108822fb5c8db4aa30716d92592ff62b87ed659612aa4ecac7b4f79a46da5",
+          "size": 49952,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "338af3a12bc80656d46f0098e6db8841c4b19419"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libstdc++.so.6",
+            "libm.so.6",
+            "libgcc_s.so.1",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/fft/_pocketfft_umath.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "a746eaae039984ee4f876c8cf70f9ab3174bfe17835212da388b19b32399fb86",
+          "size": 538912,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "1fa4d81284185d538123921bcd203c67182f8b2e"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libscipy_openblas64_-4b78795a.so",
+            "libm.so.6",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/linalg/_umath_linalg.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "cd7a9df380987e1d74dc6201d72578e22d2bb5c6e4d820546d92be839b9be6e1",
+          "size": 233073,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "ad9a3d10a1db3723df678e965dce24b8d022c124"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libscipy_openblas64_-4b78795a.so"
+          ],
+          "parse_error": null,
+          "path": "numpy/linalg/lapack_lite.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "644c702b7dd4f610a80a884e2afa66dc581b1bf9b9add455502be5aa7f81ec3f",
+          "size": 28161,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "9ff30b4993ac04bb7f9a4a0578c50cc058eb526d"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/_bounded_integers.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "b832f889e429b2eca699ecfbc3823335f4f1aa79805ef87f7bb85df1c37ea272",
+          "size": 315704,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "480355f275262cf9839a760ca96d27546da86b2e"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/_common.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "2a6adf8497e0e37f6d211727688db7afaa0a6f74119b0e3c6a6e0c81c888992e",
+          "size": 265992,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "a87f0433f502a614e7c23e33616b12c2d62b9e58"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/_generator.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "bb66a7d1ddd12a1b81098ae9e1cfcd866aafdb7a929659048ff53ada720bdb33",
+          "size": 848176,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "8a451c0f56137f3e84c2b5edee284a8609cc0d53"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/_mt19937.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "3a58dde3483d4e618762fc0e886a5bf622465a96fd6060f6b17892515d156b3a",
+          "size": 146424,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "018fc1958894d0de8854979a7dbd02ed2a861975"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/_pcg64.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "dbc8eb984ee5c8a27e814af507536bb53056420adc3e5e4629d58e9008e00211",
+          "size": 154072,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "79b831f1a5bdd89acf78125e09eb0a0adaf74ea1"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/_philox.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "8a81edebba3b2b03fa664d0ce637bf8db86cb33eeededf8adc53cfa8f5156915",
+          "size": 134408,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "424127e211a9cc92458edb16037047de49650842"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/_sfc64.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "4b5ba148999a439c8f440fb1c6ed097b70159c9194d501bb7a8a1af1927851d9",
+          "size": 95200,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "6e5676da884b26230735bb611a4fffdb5c658e8a"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/bit_generator.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "451a3b9f5f2814bc3144217047186f104adcc58308370010bcb3dc22deda1a04",
+          "size": 243904,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "b5fc640b42e3a6c8d36b8b0c2b33b48142d2a627"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/mtrand.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "5ae341b8a2662a7b0a46029bddfd3451c1620d650748875d6942c2904db925ca",
+          "size": 665136,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)",
+            "GCC: (GNU) 8.5.0 20210514 (Red Hat 8.5.0-28)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "35bfe3faf208da944fbb5880c8172cbf70208488"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "version_string",
+              "lib": "openblas",
+              "lib_version": "0.3.34.237.2"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libpthread.so.0",
+            "libc.so.6",
+            "ld-linux-x86-64.so.2"
+          ],
+          "parse_error": null,
+          "path": "numpy.libs/libscipy_openblas64_-4b78795a.so",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "ad494a874a8241624183202c0313c67605d648c3b3d6807d899bd6b350347472",
+          "size": 23848649,
+          "soname": "libscipy_openblas64_-4b78795a.so"
+        }
+      ],
+      "filename": "numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "c2dc021e89d3d2802fa31f1616c0779620ac6a72a8cd21de4f04dea5bfbf8e9d"
+    },
+    "tests": {
+      "status": "fail",
+      "summaries": []
+    },
+    "wheel_size_bytes": 15700004
+  },
+  "stock": {
+    "auditwheel_repair": {
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}",
+        "+ sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/numpy-2.5.5-cp313-cp313-linux_x86_64.whl'",
+        "Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl"
+      ],
+      "status": "ok"
+    },
+    "build": {
+      "status": "ok"
+    },
+    "cibuildwheel": "fail",
+    "errors": [
+      "ERROR: Could not open requirements file: [Errno 2] No such file or directory: '/project/requirements/wheel_test_requirements.txt'",
+      "cibuildwheel: error: Command ['sh', '-c', 'pip install -r /project/requirements/wheel_test_requirements.txt'] failed with code 1."
+    ],
+    "exit_code": 1,
+    "log": "logs/numpy-stock.log",
+    "repaired_wheel": {
+      "bytes": 15700128,
+      "elf": [
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "b9c88be5540cec96dbb652a086632f7fad81dade"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/_core/_multiarray_tests.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "3b9851d29c9b500a3eb3739979f1ca5527a3ac370e326fad71735a07202fd093",
+          "size": 146928,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "e438c7e59545ae57343f1c8c15980bbbe7dcced3"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libscipy_openblas64_-4b78795a.so",
+            "libstdc++.so.6",
+            "libm.so.6",
+            "libgcc_s.so.1",
+            "libc.so.6",
+            "ld-linux-x86-64.so.2"
+          ],
+          "parse_error": null,
+          "path": "numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "46d343e3186e56112eb1ac0ada766c9f84e133f4a47a18bcb44969accf5c202b",
+          "size": 10613017,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "394174679e0c54846faa5f67c78a5fd22514f693"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [],
+          "parse_error": null,
+          "path": "numpy/_core/_operand_flag_tests.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "4e2d3b29ee6d7920ebda8f4facf18c4c240c0dafb618d9921a388d37d58df31d",
+          "size": 16800,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "4a5a65f2aadfa0d59d22c135d0d7672750bcbbbc"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/_core/_rational_tests.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "e47d9ec683d4ef02549244eddb688740c73d191981930ed439ecee63bfd65990",
+          "size": 65848,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "9be17bd164539fb59583fd7808ad323e85161f73"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/_core/_simd.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "e64b6191bb182af06f03e3e7102b4165aa3c35c0e9ef3d94b79ba28bd378765b",
+          "size": 1506088,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "b6ef1572e2f8ea29497c109191c35dc196f9ea7d"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [],
+          "parse_error": null,
+          "path": "numpy/_core/_struct_ufunc_tests.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "9db6dd6dd5c3ef59ed0428e8195e05edb792ba9c2dea64b683c6511c9839c775",
+          "size": 16928,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "745c95efad4ef07d9b91c6e6c82c6c82d26ae884"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/_core/_umath_tests.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "fed2c94267e9dea0c7364733314a75c1a8b12b7cd9d6ec68ffeed98de2346c3a",
+          "size": 50344,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "5ddffc6dfae92d6e110f8d298d3b2e3506da78f3"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libstdc++.so.6",
+            "libm.so.6",
+            "libgcc_s.so.1",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/fft/_pocketfft_umath.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "37eea6cf4de15ba3cc9487e704bbd306de65bf804310b1067f1b11d1e50a9de8",
+          "size": 539312,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "be30d18fdea3427141866dbf66d7b588a8cf2bde"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libscipy_openblas64_-4b78795a.so",
+            "libm.so.6",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/linalg/_umath_linalg.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "bcf6580a85b7b7adc398752fa3b3eef04ff76c5b486815af05fb0747aa73e94c",
+          "size": 233137,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "d88d5b09849984ecac269e8d8d87f5705a443abd"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libscipy_openblas64_-4b78795a.so"
+          ],
+          "parse_error": null,
+          "path": "numpy/linalg/lapack_lite.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "734419ff9be747e4120090269dbc3fefa91e48df58fdb1a4f16a7fea19601d2f",
+          "size": 28225,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "05fe2346b5e1d1d5320f8e684504438be8540658"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/_bounded_integers.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "e15ac21692d29f447b8351f50d4c43964da47c81453abdcf8ea026cdd73e0621",
+          "size": 316800,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "96bd7599a8c81f2f14598da3f0b6d93209875d80"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/_common.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "90fab903246ddfd2f8132e41936089a6567f62a6a68f0f3c6cabcf34b5d3c0e0",
+          "size": 263056,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "d0b5715ed059499e9a9b95026501d3f6a745c000"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/_generator.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "9e0142d43b51387fd6f18d5eb0c47ab8ab8dcd8e08c3f1466c8f408858543d34",
+          "size": 845944,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "9427ad19fb27e82cb1eaebb5085d60818b0a868a"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/_mt19937.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "2404e3507927dbedd5abb4a25fd1d3bffc2f3f8e2904ad96f0a0a1d4fcf5875a",
+          "size": 143432,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "c1d6df09a577ad756f75fda4aaac18d33c1a3f5c"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/_pcg64.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "455d037f062c9dbed12f29bc1ac53cf3d4b41f224890b6fba6d304b0b4189204",
+          "size": 155200,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "e156726eb6bb49ccb7c60dc30a128f1b56be1f77"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/_philox.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "64140fd1df60cb39bbdb81ba409b3e7acf5633074a52fee2839a014fba804e41",
+          "size": 131448,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "0abfe6fb5b486ef3908033cb66a1af9efa11d2a6"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/_sfc64.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "b96cc2f01f862e06773b129553d1c07907a3f3d5e9df89b71afeb61e32008592",
+          "size": 96200,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "6f6b9d996e0328de2210d8b5684db9676400e842"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/bit_generator.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "dc3e4d052b571e15c7705c1c9ef2296862aea1d54aeb41f021d89a2d533b0418",
+          "size": 245224,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "f8dc07d6ccd035c0818c47fa7ffa86cd8f5cad1e"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "numpy/random/mtrand.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "a45380a507e6226e1e3da02f68895910fd13fb9ab19f2f75d08f5fe96c7469a3",
+          "size": 666520,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)",
+            "GCC: (GNU) 8.5.0 20210514 (Red Hat 8.5.0-28)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "35bfe3faf208da944fbb5880c8172cbf70208488"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "version_string",
+              "lib": "openblas",
+              "lib_version": "0.3.34.237.2"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libpthread.so.0",
+            "libc.so.6",
+            "ld-linux-x86-64.so.2"
+          ],
+          "parse_error": null,
+          "path": "numpy.libs/libscipy_openblas64_-4b78795a.so",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "ad494a874a8241624183202c0313c67605d648c3b3d6807d899bd6b350347472",
+          "size": 23848649,
+          "soname": "libscipy_openblas64_-4b78795a.so"
+        }
+      ],
+      "filename": "numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "6e4201d04e926725791c2441a89c166c1687987dffa19fdc0280a5accf627541"
+    },
+    "tests": {
+      "status": "fail",
+      "summaries": []
+    },
+    "wheel_size_bytes": 15700128
+  },
+  "wheel_size_delta_bytes": -124,
+  "wheel_size_delta_percent": -0.0007898024780406132
+}

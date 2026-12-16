@@ -1,0 +1,1264 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/pyyaml.n7dikv0k/now/wheelhouse"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/pyyaml.n7dikv0k/src/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: 
+    requires_python: >=3.10
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/pyyaml.n7dikv0k/now/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/pyyaml.n7dikv0k/src
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: cd {project} && LIBYAML_REPO=https://github.com/yaml/libyaml LIBYAML_REF=0.2.6 bash packaging/build/libyaml.sh
+  before_build: 
+  before_test: 
+  build_frontend: build
+  build_verbosity: 0
+  config_settings: 
+    pyyaml_build_config: {"force":1,"library_dirs":["/project/libyaml/src/.libs"],"include_dirs":["/project/libyaml/include"]}
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=4,5,6,7', '--label=org.hardening-census.trial=pyyaml')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+    LD_LIBRARY_PATH=/project/libyaml/src/.libs
+    PYYAML_FORCE_CYTHON=1
+    PYYAML_FORCE_LIBYAML=1
+  manylinux_images: 
+    x86_64: manylinux-relro-trial:20261216-a68affc83eb8
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: cd {project}; pytest
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+    pytest
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/pyyaml.n7dikv0k/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image manylinux-relro-trial:20261216-a68affc83eb8...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect manylinux-relro-trial:20261216-a68affc83eb8 --format '{{.Os}}/{{.Architecture}}'
+590de0b013a20912c6dc4ff63abe761368c3ac87db7a2aa0c067e9c1bf0409ea
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.69s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.09s
+Running before_all...
+
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + sh -c 'cd /project && LIBYAML_REPO=https://github.com/yaml/libyaml LIBYAML_REF=0.2.6 bash packaging/build/libyaml.sh'
++ echo '::group::fetch libyaml 0.2.6'
++ git config --global advice.detachedHead false
+::group::fetch libyaml 0.2.6
++ git clone --branch 0.2.6 https://github.com/yaml/libyaml libyaml
+Cloning into 'libyaml'...
++ pushd libyaml
++ git reset --hard 0.2.6
+/project/libyaml /project
+HEAD is now at fc96aa6 New release 0.2.6 (#366)
++ echo ::endgroup::
++ echo '::group::ensure build/test prerequisites'
++ command -v prove
+::endgroup::
+::group::ensure build/test prerequisites
++ grep -m 1 alpine /etc/os-release
++ grep -m 1 AlmaLinux /etc/os-release
++ dnf install perl-Test-Harness -y
+NAME="AlmaLinux"
+AlmaLinux 8 - BaseOS                             72 MB/s | 127 MB     00:01    
+AlmaLinux 8 - AppStream                          35 MB/s |  37 MB     00:01    
+AlmaLinux 8 - Extras                             97 kB/s |  24 kB     00:00    
+AlmaLinux 8 - PowerTools                         12 MB/s | 7.5 MB     00:00    
+Extra Packages for Enterprise Linux 8 - x86_64   16 MB/s |  14 MB     00:00    
+Dependencies resolved.
+================================================================================
+ Package                 Architecture Version             Repository       Size
+================================================================================
+Installing:
+ perl-Test-Harness       noarch       1:3.42-1.el8        appstream       279 k
+
+Transaction Summary
+================================================================================
+Install  1 Package
+
+Total download size: 279 k
+Installed size: 567 k
+Downloading Packages:
+perl-Test-Harness-3.42-1.el8.noarch.rpm         1.9 MB/s | 279 kB     00:00    
+--------------------------------------------------------------------------------
+Total                                           1.2 MB/s | 279 kB     00:00     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Installing       : perl-Test-Harness-1:3.42-1.el8.noarch                  1/1 
+  Verifying        : perl-Test-Harness-1:3.42-1.el8.noarch                  1/1 
+
+Installed:
+  perl-Test-Harness-1:3.42-1.el8.noarch                                         
+
+Complete!
++ grep -m 1 alpine /etc/os-release
++ echo ::endgroup::
++ echo '::group::autoconf libyaml w/ static only'
++ ./bootstrap
+::endgroup::
+::group::autoconf libyaml w/ static only
+autoreconf: export WARNINGS=
+autoreconf: Entering directory '.'
+autoreconf: configure.ac: no obvious need to run autopoint
+autoreconf: running: aclocal --force 
+autoreconf: configure.ac: tracing
+autoreconf: configure.ac: creating directory config
+autoreconf: running: libtoolize --copy --force
+libtoolize: putting auxiliary files in AC_CONFIG_AUX_DIR, 'config'.
+libtoolize: copying file 'config/ltmain.sh'
+libtoolize: Consider adding 'AC_CONFIG_MACRO_DIRS([m4])' to configure.ac,
+libtoolize: and rerunning libtoolize and aclocal.
+libtoolize: Consider adding '-I m4' to ACLOCAL_AMFLAGS in Makefile.am.
+autoreconf: configure.ac: not using Intltool
+autoreconf: configure.ac: not using Gtkdoc
+autoreconf: configure.ac: no need to run autopoint (confirmed)
+autoreconf: running: aclocal --force 
+autoreconf: running: /usr/local/bin/autoconf --force
+autoreconf: running: /usr/local/bin/autoheader --force
+autoreconf: running: automake --add-missing --copy --force-missing
+configure.ac:51: installing 'config/compile'
+configure.ac:56: installing 'config/config.guess'
+configure.ac:56: installing 'config/config.sub'
+configure.ac:30: installing 'config/install-sh'
+configure.ac:30: installing 'config/missing'
+src/Makefile.am: installing 'config/depcomp'
+parallel-tests: installing 'config/test-driver'
+autoreconf: configure.ac: not running make: --make not given
+autoreconf: Leaving directory '.'
++ ./configure --disable-dependency-tracking --with-pic --enable-shared=no
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '0' is supported by ustar format... yes
+checking whether GID '0' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C23 features... -std=gnu23
+checking whether gcc -std=gnu23 understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc -std=gnu23... none
+checking how to run the C preprocessor... gcc -std=gnu23 -E
+checking whether ln -s works... yes
+checking whether make sets $(MAKE)... (cached) yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking how to print strings... printf
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc -std=gnu23... /opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld
+checking if the linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /opt/rh/gcc-toolset-14/root/usr/bin/nm -B
+checking the name lister (/opt/rh/gcc-toolset-14/root/usr/bin/nm -B) interface... BSD nm
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ranlib... ranlib
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking command to parse /opt/rh/gcc-toolset-14/root/usr/bin/nm -B output from gcc -std=gnu23 object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking which variant of shared library versioning to provide... (default) aix
+checking for objdir... .libs
+checking if gcc -std=gnu23 supports -fno-rtti -fno-exceptions... no
+checking for gcc -std=gnu23 option to produce PIC... -fPIC -DPIC
+checking if gcc -std=gnu23 PIC flag -fPIC -DPIC works... yes
+checking if gcc -std=gnu23 static flag -static works... no
+checking if gcc -std=gnu23 supports -c -o file.o... yes
+checking if gcc -std=gnu23 supports -c -o file.o... (cached) yes
+checking whether the gcc -std=gnu23 linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld -m elf_x86_64) supports shared libraries... yes
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... no
+checking whether to build static libraries... yes
+checking for doxygen... false
+checking for stdlib.h... (cached) yes
+checking for an ANSI C-conforming const... yes
+checking for size_t... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating yaml-0.1.pc
+config.status: creating include/Makefile
+config.status: creating src/Makefile
+config.status: creating Makefile
+config.status: creating tests/Makefile
+config.status: creating include/config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
++ echo ::endgroup::
++ echo '::group::build libyaml'
++ make
+::endgroup::
+::group::build libyaml
+Making all in include
+make[1]: Entering directory '/project/libyaml/include'
+make  all-am
+make[2]: Entering directory '/project/libyaml/include'
+make[2]: Leaving directory '/project/libyaml/include'
+make[1]: Leaving directory '/project/libyaml/include'
+Making all in src
+make[1]: Entering directory '/project/libyaml/src'
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o api.lo api.c
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include -I../include -Wall -g -O2 -c api.c  -fPIC -DPIC -o api.o
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o reader.lo reader.c
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include -I../include -Wall -g -O2 -c reader.c  -fPIC -DPIC -o reader.o
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o scanner.lo scanner.c
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include -I../include -Wall -g -O2 -c scanner.c  -fPIC -DPIC -o scanner.o
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o parser.lo parser.c
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include -I../include -Wall -g -O2 -c parser.c  -fPIC -DPIC -o parser.o
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o loader.lo loader.c
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include -I../include -Wall -g -O2 -c loader.c  -fPIC -DPIC -o loader.o
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o writer.lo writer.c
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include -I../include -Wall -g -O2 -c writer.c  -fPIC -DPIC -o writer.o
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o emitter.lo emitter.c
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include -I../include -Wall -g -O2 -c emitter.c  -fPIC -DPIC -o emitter.o
+emitter.c: In function ‘yaml_emitter_write_plain_scalar’:
+emitter.c:28:6: warning: value computed is not used [-Wunused-value]
+   28 |      && ((emitter->line_break == YAML_CR_BREAK ?                                \
+      |      ^~
+emitter.c:56:11: note: in expansion of macro ‘PUT_BREAK’
+   56 |          (PUT_BREAK(emitter),                                                   \
+      |           ^~~~~~~~~
+emitter.c:1962:18: note: in expansion of macro ‘WRITE_BREAK’
+ 1962 |             if (!WRITE_BREAK(emitter, string)) return 0;
+      |                  ^~~~~~~~~~~
+emitter.c: In function ‘yaml_emitter_write_single_quoted_scalar’:
+emitter.c:28:6: warning: value computed is not used [-Wunused-value]
+   28 |      && ((emitter->line_break == YAML_CR_BREAK ?                                \
+      |      ^~
+emitter.c:56:11: note: in expansion of macro ‘PUT_BREAK’
+   56 |          (PUT_BREAK(emitter),                                                   \
+      |           ^~~~~~~~~
+emitter.c:2019:18: note: in expansion of macro ‘WRITE_BREAK’
+ 2019 |             if (!WRITE_BREAK(emitter, string)) return 0;
+      |                  ^~~~~~~~~~~
+emitter.c: In function ‘yaml_emitter_write_literal_scalar’:
+emitter.c:28:6: warning: value computed is not used [-Wunused-value]
+   28 |      && ((emitter->line_break == YAML_CR_BREAK ?                                \
+      |      ^~
+emitter.c:56:11: note: in expansion of macro ‘PUT_BREAK’
+   56 |          (PUT_BREAK(emitter),                                                   \
+      |           ^~~~~~~~~
+emitter.c:2285:18: note: in expansion of macro ‘WRITE_BREAK’
+ 2285 |             if (!WRITE_BREAK(emitter, string)) return 0;
+      |                  ^~~~~~~~~~~
+emitter.c: In function ‘yaml_emitter_write_folded_scalar’:
+emitter.c:28:6: warning: value computed is not used [-Wunused-value]
+   28 |      && ((emitter->line_break == YAML_CR_BREAK ?                                \
+      |      ^~
+emitter.c:56:11: note: in expansion of macro ‘PUT_BREAK’
+   56 |          (PUT_BREAK(emitter),                                                   \
+      |           ^~~~~~~~~
+emitter.c:2334:18: note: in expansion of macro ‘WRITE_BREAK’
+ 2334 |             if (!WRITE_BREAK(emitter, string)) return 0;
+      |                  ^~~~~~~~~~~
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o dumper.lo dumper.c
+libtool: compile:  gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include -I../include -Wall -g -O2 -c dumper.c  -fPIC -DPIC -o dumper.o
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -std=gnu23  -g -O2 -no-undefined -release 0 -version-info 2:10:1  -o libyaml.la -rpath /usr/local/lib api.lo reader.lo scanner.lo parser.lo loader.lo writer.lo emitter.lo dumper.lo  
+libtool: link: ar cr .libs/libyaml.a api.o reader.o scanner.o parser.o loader.o writer.o emitter.o dumper.o
+libtool: link: ranlib .libs/libyaml.a
+libtool: link: ( cd ".libs" && rm -f "libyaml.la" && ln -s "../libyaml.la" "libyaml.la" )
+make[1]: Leaving directory '/project/libyaml/src'
+Making all in .
+make[1]: Entering directory '/project/libyaml'
+make[1]: Nothing to be done for 'all-am'.
+make[1]: Leaving directory '/project/libyaml'
+Making all in tests
+make[1]: Entering directory '/project/libyaml/tests'
+gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o run-scanner.o run-scanner.c
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -std=gnu23  -g -O2   -o run-scanner run-scanner.o ../src/libyaml.la 
+libtool: link: gcc -std=gnu23 -g -O2 -o run-scanner run-scanner.o  ../src/.libs/libyaml.a
+gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o run-parser.o run-parser.c
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -std=gnu23  -g -O2   -o run-parser run-parser.o ../src/libyaml.la 
+libtool: link: gcc -std=gnu23 -g -O2 -o run-parser run-parser.o  ../src/.libs/libyaml.a
+gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o run-loader.o run-loader.c
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -std=gnu23  -g -O2   -o run-loader run-loader.o ../src/libyaml.la 
+libtool: link: gcc -std=gnu23 -g -O2 -o run-loader run-loader.o  ../src/.libs/libyaml.a
+gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o run-emitter.o run-emitter.c
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -std=gnu23  -g -O2   -o run-emitter run-emitter.o ../src/libyaml.la 
+libtool: link: gcc -std=gnu23 -g -O2 -o run-emitter run-emitter.o  ../src/.libs/libyaml.a
+gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o run-dumper.o run-dumper.c
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -std=gnu23  -g -O2   -o run-dumper run-dumper.o ../src/libyaml.la 
+libtool: link: gcc -std=gnu23 -g -O2 -o run-dumper run-dumper.o  ../src/.libs/libyaml.a
+gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o example-reformatter.o example-reformatter.c
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -std=gnu23  -g -O2   -o example-reformatter example-reformatter.o ../src/libyaml.la 
+libtool: link: gcc -std=gnu23 -g -O2 -o example-reformatter example-reformatter.o  ../src/.libs/libyaml.a
+gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o example-reformatter-alt.o example-reformatter-alt.c
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -std=gnu23  -g -O2   -o example-reformatter-alt example-reformatter-alt.o ../src/libyaml.la 
+libtool: link: gcc -std=gnu23 -g -O2 -o example-reformatter-alt example-reformatter-alt.o  ../src/.libs/libyaml.a
+gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o example-deconstructor.o example-deconstructor.c
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -std=gnu23  -g -O2   -o example-deconstructor example-deconstructor.o ../src/libyaml.la 
+libtool: link: gcc -std=gnu23 -g -O2 -o example-deconstructor example-deconstructor.o  ../src/.libs/libyaml.a
+gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o example-deconstructor-alt.o example-deconstructor-alt.c
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -std=gnu23  -g -O2   -o example-deconstructor-alt example-deconstructor-alt.o ../src/libyaml.la 
+libtool: link: gcc -std=gnu23 -g -O2 -o example-deconstructor-alt example-deconstructor-alt.o  ../src/.libs/libyaml.a
+gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o run-parser-test-suite.o run-parser-test-suite.c
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -std=gnu23  -g -O2   -o run-parser-test-suite run-parser-test-suite.o ../src/libyaml.la 
+libtool: link: gcc -std=gnu23 -g -O2 -o run-parser-test-suite run-parser-test-suite.o  ../src/.libs/libyaml.a
+gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o run-emitter-test-suite.o run-emitter-test-suite.c
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -std=gnu23  -g -O2   -o run-emitter-test-suite run-emitter-test-suite.o ../src/libyaml.la 
+libtool: link: gcc -std=gnu23 -g -O2 -o run-emitter-test-suite run-emitter-test-suite.o  ../src/.libs/libyaml.a
+make[1]: Leaving directory '/project/libyaml/tests'
++ echo ::endgroup::
++ echo '::group::test built libyaml'
++ make test-all
+::endgroup::
+::group::test built libyaml
+Making all in include
+make[1]: Entering directory '/project/libyaml/include'
+make  all-am
+make[2]: Entering directory '/project/libyaml/include'
+make[2]: Leaving directory '/project/libyaml/include'
+make[1]: Leaving directory '/project/libyaml/include'
+Making all in src
+make[1]: Entering directory '/project/libyaml/src'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/project/libyaml/src'
+Making all in .
+make[1]: Entering directory '/project/libyaml'
+make[1]: Nothing to be done for 'all-am'.
+make[1]: Leaving directory '/project/libyaml'
+Making all in tests
+make[1]: Entering directory '/project/libyaml/tests'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/project/libyaml/tests'
+make -C tests check-TESTS
+make[1]: Entering directory '/project/libyaml/tests'
+gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o test-version.o test-version.c
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -std=gnu23  -g -O2   -o test-version test-version.o ../src/libyaml.la 
+libtool: link: gcc -std=gnu23 -g -O2 -o test-version test-version.o  ../src/.libs/libyaml.a
+gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o test-reader.o test-reader.c
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -std=gnu23  -g -O2   -o test-reader test-reader.o ../src/libyaml.la 
+libtool: link: gcc -std=gnu23 -g -O2 -o test-reader test-reader.o  ../src/.libs/libyaml.a
+gcc -std=gnu23 -DHAVE_CONFIG_H -I. -I../include  -I../include -Wall   -g -O2 -c -o test-nesting.o test-nesting.c
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -std=gnu23  -g -O2   -o test-nesting test-nesting.o ../src/libyaml.la 
+libtool: link: gcc -std=gnu23 -g -O2 -o test-nesting test-nesting.o  ../src/.libs/libyaml.a
+make[2]: Entering directory '/project/libyaml/tests'
+PASS: test-version
+PASS: test-reader
+PASS: test-nesting
+============================================================================
+Testsuite summary for yaml 0.2.6
+============================================================================
+# TOTAL: 3
+# PASS:  3
+# SKIP:  0
+# XFAIL: 0
+# FAIL:  0
+# XPASS: 0
+# ERROR: 0
+============================================================================
+make[2]: Leaving directory '/project/libyaml/tests'
+make[1]: Leaving directory '/project/libyaml/tests'
+git branch --track run-test-suite origin/run-test-suite
+branch 'run-test-suite' set up to track 'origin/run-test-suite'.
+git worktree prune
+git worktree add tests/run-test-suite run-test-suite
+Preparing worktree (checking out 'run-test-suite')
+HEAD is now at cc9cb7b More bin/pin debug messages
+make -C tests/run-test-suite test
+make[1]: Entering directory '/project/libyaml/tests/run-test-suite'
+git clone https://github.com/yaml/yaml-test-suite data --branch=data
+Cloning into 'data'...
+(cd data && git reset --hard data-2020-02-11)
+HEAD is now at a12ee724 Regenerated data from master v2020-02-11
+git branch --track run-test-suite-code origin/run-test-suite-code
+branch 'run-test-suite-code' set up to track 'origin/run-test-suite-code'.
+git worktree prune
+[[ -d test ]] || \
+    git worktree add test run-test-suite-code
+Preparing worktree (checking out 'run-test-suite-code')
+HEAD is now at 67365dd Remove tests for PR#162
+(cd test && git reset --hard 67365dd2af265f17ba6ee0832c1411e4fd80ac0b)
+HEAD is now at 67365dd Remove tests for PR#162
+prove -lv test
+test/libyaml-emitter.t ....... 
+ok 1 229Q: Spec Example 2.4. Sequence of Mappings
+ok 2 27NA: Spec Example 5.9. Directive Indicator
+ok 3 2AUY: Tags in Block Sequence
+ok 4 33X3: Three explicit integers in a block sequence
+ok 5 35KP: Tags for Root Objects
+ok 6 36F6: Multiline plain scalar with empty line
+ok 7 3ALJ: Block Sequence in Block Sequence
+ok 8 3GZX: Spec Example 7.1. Alias Nodes
+ok 9 3R3P: Single block sequence with anchor
+ok 10 3UYS: Escaped slash in double quotes
+ok 11 4CQQ: Spec Example 2.18. Multi-line Flow Scalars
+ok 12 4FJ6: Nested implicit complex keys
+ok 13 4GC6: Spec Example 7.7. Single Quoted Characters
+ok 14 4Q9F: Folded Block Scalar [1.3]
+ok 15 4UYU: Colon in Double Quoted String
+ok 16 4V8U: Plain scalar with backslashes
+ok 17 4ZYM: Spec Example 6.4. Line Prefixes
+ok 18 54T7: Flow Mapping
+ok 19 57H4: Spec Example 8.22. Block Collection Nodes
+ok 20 5BVJ: Spec Example 5.7. Block Scalar Indicators
+ok 21 5C5M: Spec Example 7.15. Flow Mappings
+ok 22 5GBF: Spec Example 6.5. Empty Lines
+ok 23 5KJE: Spec Example 7.13. Flow Sequence
+ok 24 5MUD: Colon and adjacent value on next line
+ok 25 5NYZ: Spec Example 6.9. Separated Comment
+ok 26 65WH: Single Entry Block Sequence
+ok 27 6BCT: Spec Example 6.3. Separation Spaces
+ok 28 6BFJ: Mapping, key and flow sequence item anchors
+ok 29 6H3V: Backslashes in singlequotes
+ok 30 6HB6: Spec Example 6.1. Indentation Spaces
+ok 31 6JQW: Spec Example 2.13. In literals, newlines are preserved
+ok 32 6JWB: Tags for Block Objects
+ok 33 6LVF: Spec Example 6.13. Reserved Directives
+ok 34 6VJK: Spec Example 2.15. Folded newlines are preserved for "more indented" and blank lines
+ok 35 735Y: Spec Example 8.20. Block Node Types
+ok 36 74H7: Tags in Implicit Mapping
+ok 37 753E: Block Scalar Strip [1.3]
+ok 38 77H8: Spec Example 2.23. Various Explicit Tags
+ok 39 7A4E: Spec Example 7.6. Double Quoted Lines
+ok 40 7BMT: Node and Mapping Key Anchors [1.3]
+ok 41 7BUB: Spec Example 2.10. Node for “Sammy Sosa” appears twice in this document
+ok 42 7FWL: Spec Example 6.24. Verbatim Tags
+ok 43 7TMG: Comment in flow sequence before comma
+ok 44 7ZZ5: Empty flow collections
+ok 45 82AN: Three dashes and content without space
+ok 46 87E4: Spec Example 7.8. Single Quoted Implicit Keys
+ok 47 8CWC: Plain mapping key ending with colon
+ok 48 8G76: Spec Example 6.10. Comment Lines
+ok 49 8QBE: Block Sequence in Block Mapping
+ok 50 8UDB: Spec Example 7.14. Flow Sequence Entries
+ok 51 93JH: Block Mappings in Block Sequence
+ok 52 93WF: Spec Example 6.6. Line Folding [1.3]
+ok 53 96L6: Spec Example 2.14. In the folded scalars, newlines become spaces
+ok 54 98YD: Spec Example 5.5. Comment Indicator
+ok 55 9FMG: Multi-level Mapping Indent
+ok 56 9J7A: Simple Mapping Indent
+ok 57 9KAX: Various combinations of tags and anchors
+ok 58 9SA2: Multiline double quoted flow mapping key
+ok 59 9SHH: Spec Example 5.8. Quoted Scalar Indicators
+ok 60 9U5K: Spec Example 2.12. Compact Nested Mapping
+ok 61 9WXW: Spec Example 6.18. Primary Tag Handle
+ok 62 9YRD: Multiline Scalar at Top Level
+ok 63 A2M4: Spec Example 6.2. Indentation Indicators
+ok 64 A6F9: Spec Example 8.4. Chomping Final Line Break
+ok 65 A984: Multiline Scalar in Mapping
+ok 66 AB8U: Sequence entry that looks like two with wrong indentation
+ok 67 AVM7: Empty Stream
+ok 68 AZ63: Sequence With Same Indentation as Parent Mapping
+ok 69 AZW3: Lookahead test cases
+ok 70 BEC7: Spec Example 6.14. “YAML” directive
+ok 71 BU8L: Node Anchor and Tag on Seperate Lines
+ok 72 C4HZ: Spec Example 2.24. Global Tags
+ok 73 CC74: Spec Example 6.20. Tag Handles
+ok 74 CN3R: Various location of anchors in flow sequence
+ok 75 CPZ3: Doublequoted scalar starting with a tab
+ok 76 CT4Q: Spec Example 7.20. Single Pair Explicit Entry
+ok 77 CUP7: Spec Example 5.6. Node Property Indicators
+ok 78 D83L: Block scalar indicator order
+ok 79 D88J: Flow Sequence in Block Mapping
+ok 80 D9TU: Single Pair Block Mapping
+ok 81 DBG4: Spec Example 7.10. Plain Characters
+ok 82 DC7X: Various trailing tabs
+ok 83 DHP8: Flow Sequence
+ok 84 DK3J: Zero indented block scalar with line that looks like a comment
+ok 85 DWX9: Spec Example 8.8. Literal Content
+ok 86 EHF6: Tags for Flow Objects
+ok 87 F2C7: Anchors and Tags
+ok 88 F3CP: Nested flow collections on one line
+ok 89 F6MC: More indented lines at the beginning of folded block scalars
+ok 90 F8F9: Spec Example 8.5. Chomping Trailing Lines
+ok 91 FP8R: Zero indented block scalar
+ok 92 FQ7F: Spec Example 2.1. Sequence of Scalars
+ok 93 FTA2: Single block sequence with anchor and explicit document start
+ok 94 FUP4: Flow Sequence in Flow Sequence
+ok 95 G4RS: Spec Example 2.17. Quoted Scalars
+ok 96 G5U8: Plain dashes in flow sequence
+ok 97 G992: Spec Example 8.9. Folded Scalar
+ok 98 GH63: Mixed Block Mapping (explicit to implicit)
+ok 99 H2RW: Blank lines
+ok 100 H3Z8: Literal unicode
+ok 101 HMK4: Spec Example 2.16. Indentation determines scope
+ok 102 HMQ5: Spec Example 6.23. Node Properties
+ok 103 HS5T: Spec Example 7.12. Plain Lines
+ok 104 HWV9: Document-end marker
+ok 105 J5UC: Multiple Pair Block Mapping
+ok 106 J7PZ: Spec Example 2.26. Ordered Mappings
+ok 107 J7VC: Empty Lines Between Mapping Elements
+ok 108 J9HZ: Spec Example 2.9. Single Document with Two Comments
+ok 109 JHB9: Spec Example 2.7. Two Documents in a Stream
+ok 110 JQ4R: Spec Example 8.14. Block Sequence
+ok 111 JS2J: Spec Example 6.29. Node Anchors
+ok 112 K3WX: Colon and adjacent value after comment on next line
+ok 113 K4SU: Multiple Entry Block Sequence
+ok 114 K527: Spec Example 6.6. Line Folding
+ok 115 K858: Spec Example 8.6. Empty Scalar Chomping
+ok 116 KMK3: Block Submapping
+ok 117 L94M: Tags in Explicit Mapping
+ok 118 L9U5: Spec Example 7.11. Plain Implicit Keys
+ok 119 LP6E: Whitespace After Scalars in Flow
+ok 120 LQZ7: Spec Example 7.4. Double Quoted Implicit Keys
+ok 121 LX3P: Implicit Flow Mapping Key on one line
+ok 122 M29M: Literal Block Scalar
+ok 123 M5C3: Spec Example 8.21. Block Scalar Nodes
+ok 124 M5DY: Spec Example 2.11. Mapping between Sequences
+ok 125 M7NX: Nested flow collections
+ok 126 MJS9: Spec Example 6.7. Block Folding
+ok 127 MXS3: Flow Mapping in Block Sequence
+ok 128 MYW6: Block Scalar Strip
+ok 129 MZX3: Non-Specific Tags on Scalars
+ok 130 NB6Z: Multiline plain value with tabs on empty lines
+ok 131 NJ66: Multiline plain flow mapping key
+ok 132 NP9H: Spec Example 7.5. Double Quoted Line Breaks
+ok 133 P2AD: Spec Example 8.1. Block Scalar Header
+ok 134 P76L: Spec Example 6.19. Secondary Tag Handle
+ok 135 P94K: Spec Example 6.11. Multi-Line Comments
+ok 136 PBJ2: Spec Example 2.3. Mapping Scalars to Sequences
+ok 137 PRH3: Spec Example 7.9. Single Quoted Lines
+ok 138 Q5MG: Tab at beginning of line followed by a flow mapping
+ok 139 Q88A: Spec Example 7.23. Flow Content
+ok 140 Q9WF: Spec Example 6.12. Separation Spaces
+ok 141 QF4Y: Spec Example 7.19. Single Pair Flow Mappings
+ok 142 QT73: Comment and document-end marker
+ok 143 R4YG: Spec Example 8.2. Block Indentation Indicator
+ok 144 R52L: Nested flow mapping sequence and mappings
+ok 145 RLU9: Sequence Indent
+ok 146 RR7F: Mixed Block Mapping (implicit to explicit)
+ok 147 RTP8: Spec Example 9.2. Document Markers
+ok 148 RZP5: Various Trailing Comments [1.3]
+ok 149 RZT7: Spec Example 2.28. Log File
+ok 150 S4T7: Document with footer
+ok 151 S7BG: Colon followed by comma
+ok 152 S9E8: Spec Example 5.3. Block Structure Indicators
+ok 153 SBG9: Flow Sequence in Flow Mapping
+ok 154 SKE5: Anchor before zero indented sequence
+ok 155 SSW6: Spec Example 7.7. Single Quoted Characters [1.3]
+ok 156 SYW4: Spec Example 2.2. Mapping Scalars to Scalars
+ok 157 TE2A: Spec Example 8.16. Block Mappings
+ok 158 TL85: Spec Example 6.8. Flow Folding
+ok 159 TS54: Folded Block Scalar
+ok 160 U3C3: Spec Example 6.16. “TAG” directive
+ok 161 U3XV: Node and Mapping Key Anchors
+ok 162 U9NS: Spec Example 2.8. Play by Play Feed from a Game
+ok 163 UDM2: Plain URL in flow mapping
+ok 164 UDR7: Spec Example 5.4. Flow Collection Indicators
+ok 165 UGM3: Spec Example 2.27. Invoice
+ok 166 V55R: Aliases in Block Sequence
+ok 167 V9D5: Spec Example 8.19. Compact Block Mappings
+ok 168 X8DW: Explicit key and value seperated by comment
+ok 169 XV9V: Spec Example 6.5. Empty Lines [1.3]
+ok 170 XW4D: Various Trailing Comments
+ok 171 YD5X: Spec Example 2.5. Sequence of Sequences
+ok 172 Z67P: Spec Example 8.21. Block Scalar Nodes [1.3]
+ok 173 Z9M4: Spec Example 6.22. Global Tag Prefix
+ok 174 ZF4X: Spec Example 2.6. Mapping of Mappings
+ok 175 ZH7C: Anchors in Mapping
+ok 176 ZK9H: Nested top level flow mapping
+1..176
+ok
+test/libyaml-parser-error.t .. 
+ok 1 236B: Invalid value after mapping
+ok 2 2CMS: Invalid mapping in plain multiline
+ok 3 3HFZ: Invalid content after document end marker
+ok 4 4EJS: Invalid tabs as indendation in a mapping
+ok 5 4H7K: Flow sequence with invalid extra closing bracket
+ok 6 4HVU: Wrong indendation in Sequence
+ok 7 4JVG: Scalar value with two anchors
+ok 8 55WF: Invalid escape in double quoted string
+ok 9 5LLU: Block scalar with wrong indented line after spaces only
+ok 10 5TRB: Invalid document-start marker in doublequoted tring
+ok 11 5U3A: Sequence on same Line as Mapping Key
+ok 12 62EZ: Invalid block mapping key on same line as previous key
+ok 13 6JTT: Flow sequence without closing bracket
+ok 14 6S55: Invalid scalar at the end of sequence
+ok 15 7LBH: Multiline double quoted implicit keys
+ok 16 7MNF: Missing colon
+ok 17 8XDJ: Comment in plain multiline value
+ok 18 9CWY: Invalid scalar at the end of mapping
+ok 19 9KBC: Mapping starting at --- line
+ok 20 9MAG: Flow sequence with invalid comma at the beginning
+ok 21 B63P: Directive without document
+ok 22 BD7L: Invalid mapping after sequence
+ok 23 BF9H: Trailing comment in multiline plain scalar
+ok 24 BS4K: Comment between plain scalar lines
+ok 25 C2SP: Flow Mapping Key on two lines
+ok 26 CML9: Missing comma in flow
+ok 27 CQ3W: Double quoted string without closing quote
+ok 28 CTN5: Flow sequence with invalid extra comma
+ok 29 CXX2: Mapping with anchor on document start line
+ok 30 D49Q: Multiline single quoted implicit keys
+ok 31 DK4H: Implicit key followed by newline
+ok 32 DMG6: Wrong indendation in Map
+ok 33 EW3V: Wrong indendation in mapping
+ok 34 G7JE: Multiline implicit keys
+ok 35 G9HC: Invalid anchor in zero indented sequence
+ok 36 GDY7: Comment that looks like a mapping key
+ok 37 GT5M: Node anchor in sequence
+ok 38 H7J7: Node anchor not indented
+ok 39 HRE5: Double quoted scalar with escaped single quote
+ok 40 HU3P: Invalid Mapping in plain scalar
+ok 41 JY7Z: Trailing content that looks like a mapping
+ok 42 KS4U: Invalid item after end of flow sequence
+ok 43 LHL4: Invalid tag
+ok 44 N4JP: Bad indentation in mapping
+ok 45 N782: Invalid document markers in flow style
+ok 46 P2EQ: Invalid sequene item on same line as previous item
+ok 47 Q4CL: Trailing content after quoted value
+ok 48 QLJ7: Tag shorthand used in documents but only defined in the first
+ok 49 RXY3: Invalid document-end marker in single quoted string
+ok 50 S4GJ: Invalid text after block scalar indicator
+ok 51 SF5V: Duplicate YAML directive
+ok 52 SR86: Anchor plus Alias
+ok 53 SU74: Anchor and alias as mapping key
+ok 54 SY6V: Anchor before sequence entry on same line
+ok 55 T833: Flow mapping missing a separating comma
+ok 56 TD5N: Invalid scalar after sequence
+ok 57 U44R: Bad indentation in mapping (2)
+ok 58 W9L4: Literal block scalar with more spaces in first line
+ok 59 ZCZ6: Invalid mapping in plain single line value
+ok 60 ZL4Z: Invalid nested mapping
+ok 61 ZVH3: Wrong indented sequence item
+ok 62 ZXT5: Implicit key followed by newline and adjacent value
+1..62
+ok
+test/libyaml-parser.t ........ 
+ok 1 229Q: Spec Example 2.4. Sequence of Mappings
+ok 2 26DV: Whitespace around colon in mappings
+ok 3 27NA: Spec Example 5.9. Directive Indicator
+ok 4 2AUY: Tags in Block Sequence
+ok 5 2EBW: Allowed characters in keys
+ok 6 2XXW: Spec Example 2.25. Unordered Sets
+ok 7 33X3: Three explicit integers in a block sequence
+ok 8 35KP: Tags for Root Objects
+ok 9 36F6: Multiline plain scalar with empty line
+ok 10 3ALJ: Block Sequence in Block Sequence
+ok 11 3GZX: Spec Example 7.1. Alias Nodes
+ok 12 3MYT: Plain Scalar looking like key, comment, anchor and tag
+ok 13 3R3P: Single block sequence with anchor
+ok 14 3UYS: Escaped slash in double quotes
+ok 15 4CQQ: Spec Example 2.18. Multi-line Flow Scalars
+ok 16 4FJ6: Nested implicit complex keys
+ok 17 4GC6: Spec Example 7.7. Single Quoted Characters
+ok 18 4Q9F: Folded Block Scalar [1.3]
+ok 19 4QFQ: Spec Example 8.2. Block Indentation Indicator [1.3]
+ok 20 4UYU: Colon in Double Quoted String
+ok 21 4V8U: Plain scalar with backslashes
+ok 22 4ZYM: Spec Example 6.4. Line Prefixes
+ok 23 52DL: Explicit Non-Specific Tag [1.3]
+ok 24 54T7: Flow Mapping
+ok 25 565N: Construct Binary
+ok 26 57H4: Spec Example 8.22. Block Collection Nodes
+ok 27 5BVJ: Spec Example 5.7. Block Scalar Indicators
+ok 28 5C5M: Spec Example 7.15. Flow Mappings
+ok 29 5GBF: Spec Example 6.5. Empty Lines
+ok 30 5KJE: Spec Example 7.13. Flow Sequence
+ok 31 5NYZ: Spec Example 6.9. Separated Comment
+ok 32 5TYM: Spec Example 6.21. Local Tag Prefix
+ok 33 5WE3: Spec Example 8.17. Explicit Block Mapping Entries
+ok 34 65WH: Single Entry Block Sequence
+ok 35 6BFJ: Mapping, key and flow sequence item anchors
+ok 36 6CK3: Spec Example 6.26. Tag Shorthands
+ok 37 6FWR: Block Scalar Keep
+ok 38 6H3V: Backslashes in singlequotes
+ok 39 6HB6: Spec Example 6.1. Indentation Spaces
+ok 40 6JQW: Spec Example 2.13. In literals, newlines are preserved
+ok 41 6JWB: Tags for Block Objects
+ok 42 6KGN: Anchor for empty node
+ok 43 6PBE: Zero-indented sequences in explicit mapping keys
+ok 44 6SLA: Allowed characters in quoted mapping key
+ok 45 6VJK: Spec Example 2.15. Folded newlines are preserved for "more indented" and blank lines
+ok 46 6WLZ: Spec Example 6.18. Primary Tag Handle [1.3]
+ok 47 6WPF: Spec Example 6.8. Flow Folding [1.3]
+ok 48 6XDY: Two document start markers
+ok 49 6ZKB: Spec Example 9.6. Stream
+ok 50 735Y: Spec Example 8.20. Block Node Types
+ok 51 74H7: Tags in Implicit Mapping
+ok 52 753E: Block Scalar Strip [1.3]
+ok 53 77H8: Spec Example 2.23. Various Explicit Tags
+ok 54 7A4E: Spec Example 7.6. Double Quoted Lines
+ok 55 7BMT: Node and Mapping Key Anchors [1.3]
+ok 56 7BUB: Spec Example 2.10. Node for “Sammy Sosa” appears twice in this document
+ok 57 7FWL: Spec Example 6.24. Verbatim Tags
+ok 58 7T8X: Spec Example 8.10. Folded Lines - 8.13. Final Empty Lines
+ok 59 7TMG: Comment in flow sequence before comma
+ok 60 7W2P: Block Mapping with Missing Values
+ok 61 7ZZ5: Empty flow collections
+ok 62 82AN: Three dashes and content without space
+ok 63 87E4: Spec Example 7.8. Single Quoted Implicit Keys
+ok 64 8CWC: Plain mapping key ending with colon
+ok 65 8G76: Spec Example 6.10. Comment Lines
+ok 66 8KB6: Multiline plain flow mapping key without value
+ok 67 8MK2: Explicit Non-Specific Tag
+ok 68 8QBE: Block Sequence in Block Mapping
+ok 69 8UDB: Spec Example 7.14. Flow Sequence Entries
+ok 70 93JH: Block Mappings in Block Sequence
+ok 71 93WF: Spec Example 6.6. Line Folding [1.3]
+ok 72 96L6: Spec Example 2.14. In the folded scalars, newlines become spaces
+ok 73 98YD: Spec Example 5.5. Comment Indicator
+ok 74 9BXH: Multiline doublequoted flow mapping key without value
+ok 75 9DXL: Spec Example 9.6. Stream [1.3]
+ok 76 9FMG: Multi-level Mapping Indent
+ok 77 9J7A: Simple Mapping Indent
+ok 78 9KAX: Various combinations of tags and anchors
+ok 79 9SHH: Spec Example 5.8. Quoted Scalar Indicators
+ok 80 9TFX: Spec Example 7.6. Double Quoted Lines [1.3]
+ok 81 9U5K: Spec Example 2.12. Compact Nested Mapping
+ok 82 9WXW: Spec Example 6.18. Primary Tag Handle
+ok 83 9YRD: Multiline Scalar at Top Level
+ok 84 A6F9: Spec Example 8.4. Chomping Final Line Break
+ok 85 A984: Multiline Scalar in Mapping
+ok 86 AB8U: Sequence entry that looks like two with wrong indentation
+ok 87 AVM7: Empty Stream
+ok 88 AZ63: Sequence With Same Indentation as Parent Mapping
+ok 89 AZW3: Lookahead test cases
+ok 90 B3HG: Spec Example 8.9. Folded Scalar [1.3]
+ok 91 BU8L: Node Anchor and Tag on Seperate Lines
+ok 92 C2DT: Spec Example 7.18. Flow Mapping Adjacent Values
+ok 93 C4HZ: Spec Example 2.24. Global Tags
+ok 94 CC74: Spec Example 6.20. Tag Handles
+ok 95 CN3R: Various location of anchors in flow sequence
+ok 96 CPZ3: Doublequoted scalar starting with a tab
+ok 97 CT4Q: Spec Example 7.20. Single Pair Explicit Entry
+ok 98 CUP7: Spec Example 5.6. Node Property Indicators
+ok 99 D83L: Block scalar indicator order
+ok 100 D88J: Flow Sequence in Block Mapping
+ok 101 D9TU: Single Pair Block Mapping
+ok 102 DC7X: Various trailing tabs
+ok 103 DFF7: Spec Example 7.16. Flow Mapping Entries
+ok 104 DHP8: Flow Sequence
+ok 105 DWX9: Spec Example 8.8. Literal Content
+ok 106 E76Z: Aliases in Implicit Block Mapping
+ok 107 EHF6: Tags for Flow Objects
+ok 108 EX5H: Multiline Scalar at Top Level [1.3]
+ok 109 EXG3: Three dashes and content without space [1.3]
+ok 110 F2C7: Anchors and Tags
+ok 111 F3CP: Nested flow collections on one line
+ok 112 F6MC: More indented lines at the beginning of folded block scalars
+ok 113 F8F9: Spec Example 8.5. Chomping Trailing Lines
+ok 114 FBC9: Allowed characters in plain scalars
+ok 115 FH7J: Tags on Empty Scalars
+ok 116 FQ7F: Spec Example 2.1. Sequence of Scalars
+ok 117 FTA2: Single block sequence with anchor and explicit document start
+ok 118 FUP4: Flow Sequence in Flow Sequence
+ok 119 G4RS: Spec Example 2.17. Quoted Scalars
+ok 120 G5U8: Plain dashes in flow sequence
+ok 121 G992: Spec Example 8.9. Folded Scalar
+ok 122 GH63: Mixed Block Mapping (explicit to implicit)
+ok 123 H2RW: Blank lines
+ok 124 H3Z8: Literal unicode
+ok 125 HMK4: Spec Example 2.16. Indentation determines scope
+ok 126 HMQ5: Spec Example 6.23. Node Properties
+ok 127 HS5T: Spec Example 7.12. Plain Lines
+ok 128 J3BT: Spec Example 5.12. Tabs and Spaces
+ok 129 J5UC: Multiple Pair Block Mapping
+ok 130 J7PZ: Spec Example 2.26. Ordered Mappings
+ok 131 J7VC: Empty Lines Between Mapping Elements
+ok 132 J9HZ: Spec Example 2.9. Single Document with Two Comments
+ok 133 JDH8: Plain Scalar looking like key, comment, anchor and tag [1.3]
+ok 134 JHB9: Spec Example 2.7. Two Documents in a Stream
+ok 135 JQ4R: Spec Example 8.14. Block Sequence
+ok 136 JS2J: Spec Example 6.29. Node Anchors
+ok 137 JTV5: Block Mapping with Multiline Scalars
+ok 138 K4SU: Multiple Entry Block Sequence
+ok 139 K527: Spec Example 6.6. Line Folding
+ok 140 K54U: Tab after document header
+ok 141 K858: Spec Example 8.6. Empty Scalar Chomping
+ok 142 KK5P: Various combinations of explicit block mappings
+ok 143 KMK3: Block Submapping
+ok 144 KSS4: Scalars on --- line
+ok 145 L94M: Tags in Explicit Mapping
+ok 146 L9U5: Spec Example 7.11. Plain Implicit Keys
+ok 147 LE5A: Spec Example 7.24. Flow Nodes
+ok 148 LP6E: Whitespace After Scalars in Flow
+ok 149 LQZ7: Spec Example 7.4. Double Quoted Implicit Keys
+ok 150 LX3P: Implicit Flow Mapping Key on one line
+ok 151 M29M: Literal Block Scalar
+ok 152 M5C3: Spec Example 8.21. Block Scalar Nodes
+ok 153 M5DY: Spec Example 2.11. Mapping between Sequences
+ok 154 M7NX: Nested flow collections
+ok 155 M9B4: Spec Example 8.7. Literal Scalar
+ok 156 MJS9: Spec Example 6.7. Block Folding
+ok 157 MXS3: Flow Mapping in Block Sequence
+ok 158 MYW6: Block Scalar Strip
+ok 159 MZX3: Non-Specific Tags on Scalars
+ok 160 NAT4: Various empty or newline only quoted strings
+ok 161 NB6Z: Multiline plain value with tabs on empty lines
+ok 162 NP9H: Spec Example 7.5. Double Quoted Line Breaks
+ok 163 P2AD: Spec Example 8.1. Block Scalar Header
+ok 164 P76L: Spec Example 6.19. Secondary Tag Handle
+ok 165 P94K: Spec Example 6.11. Multi-Line Comments
+ok 166 PBJ2: Spec Example 2.3. Mapping Scalars to Sequences
+ok 167 PRH3: Spec Example 7.9. Single Quoted Lines
+ok 168 PUW8: Document start on last line
+ok 169 PW8X: Anchors on Empty Scalars
+ok 170 Q88A: Spec Example 7.23. Flow Content
+ok 171 Q8AD: Spec Example 7.5. Double Quoted Line Breaks [1.3]
+ok 172 Q9WF: Spec Example 6.12. Separation Spaces
+ok 173 QF4Y: Spec Example 7.19. Single Pair Flow Mappings
+ok 174 R52L: Nested flow mapping sequence and mappings
+ok 175 RLU9: Sequence Indent
+ok 176 RR7F: Mixed Block Mapping (implicit to explicit)
+ok 177 RTP8: Spec Example 9.2. Document Markers
+ok 178 RZP5: Various Trailing Comments [1.3]
+ok 179 RZT7: Spec Example 2.28. Log File
+ok 180 S4JQ: Spec Example 6.28. Non-Specific Tags
+ok 181 S4T7: Document with footer
+ok 182 S7BG: Colon followed by comma
+ok 183 S9E8: Spec Example 5.3. Block Structure Indicators
+ok 184 SBG9: Flow Sequence in Flow Mapping
+ok 185 SKE5: Anchor before zero indented sequence
+ok 186 SSW6: Spec Example 7.7. Single Quoted Characters [1.3]
+ok 187 SYW4: Spec Example 2.2. Mapping Scalars to Scalars
+ok 188 T26H: Spec Example 8.8. Literal Content [1.3]
+ok 189 T4YY: Spec Example 7.9. Single Quoted Lines [1.3]
+ok 190 T5N4: Spec Example 8.7. Literal Scalar [1.3]
+ok 191 TE2A: Spec Example 8.16. Block Mappings
+ok 192 TL85: Spec Example 6.8. Flow Folding
+ok 193 TS54: Folded Block Scalar
+ok 194 U3C3: Spec Example 6.16. “TAG” directive
+ok 195 U3XV: Node and Mapping Key Anchors
+ok 196 U9NS: Spec Example 2.8. Play by Play Feed from a Game
+ok 197 UDM2: Plain URL in flow mapping
+ok 198 UDR7: Spec Example 5.4. Flow Collection Indicators
+ok 199 UGM3: Spec Example 2.27. Invoice
+ok 200 V55R: Aliases in Block Sequence
+ok 201 V9D5: Spec Example 8.19. Compact Block Mappings
+ok 202 W42U: Spec Example 8.15. Block Sequence Entry Types
+ok 203 X38W: Aliases in Flow Objects
+ok 204 X8DW: Explicit key and value seperated by comment
+ok 205 XLQ9: Multiline scalar that looks like a YAML directive
+ok 206 XV9V: Spec Example 6.5. Empty Lines [1.3]
+ok 207 XW4D: Various Trailing Comments
+ok 208 YD5X: Spec Example 2.5. Sequence of Sequences
+ok 209 Z67P: Spec Example 8.21. Block Scalar Nodes [1.3]
+ok 210 Z9M4: Spec Example 6.22. Global Tag Prefix
+ok 211 ZF4X: Spec Example 2.6. Mapping of Mappings
+ok 212 ZH7C: Anchors in Mapping
+ok 213 ZK9H: Nested top level flow mapping
+ok 214 ZWK4: Key with anchor after missing explicit mapping value
+1..214
+ok
+All tests successful.
+Files=3, Tests=452,  1 wallclock secs ( 0.07 usr  0.01 sys +  0.70 cusr  0.55 csys =  1.33 CPU)
+Result: PASS
+make[1]: Leaving directory '/project/libyaml/tests/run-test-suite'
++ echo ::endgroup::
++ popd
+::endgroup::
+/project
+
+                                                                      ✓ 39.48s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.07s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel '-Cpyyaml_build_config={"force":1,"library_dirs":["/project/libyaml/src/.libs"],"include_dirs":["/project/libyaml/include"]}'
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - Cython; python_version < '3.13'
+  - Cython>=3.0; python_version >= '3.13'
+  - setuptools
+* Getting build dependencies for wheel...
+running egg_info
+creating lib/PyYAML.egg-info
+writing lib/PyYAML.egg-info/PKG-INFO
+writing dependency_links to lib/PyYAML.egg-info/dependency_links.txt
+writing top-level names to lib/PyYAML.egg-info/top_level.txt
+writing manifest file 'lib/PyYAML.egg-info/SOURCES.txt'
+`pyyaml_build_config`: {'force': 1, 'library_dirs': ['/project/libyaml/src/.libs'], 'include_dirs': ['/project/libyaml/include']}
+combining 'include_dirs' ['/tmp/build-env-6vabnvnx/include', '/opt/_internal/cpython-3.13.18/include/python3.13'] and ['/project/libyaml/include']
+cythoning yaml/_yaml.pyx to yaml/_yaml.c
+reading manifest file 'lib/PyYAML.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching 'README'
+adding license file 'LICENSE'
+writing manifest file 'lib/PyYAML.egg-info/SOURCES.txt'
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+* Installed build dependency versions:
+  - cython==3.3.2
+  - setuptools==84.2.1
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-313/yaml
+copying lib/yaml/reader.py -> build/lib.linux-x86_64-cpython-313/yaml
+copying lib/yaml/cyaml.py -> build/lib.linux-x86_64-cpython-313/yaml
+copying lib/yaml/events.py -> build/lib.linux-x86_64-cpython-313/yaml
+copying lib/yaml/nodes.py -> build/lib.linux-x86_64-cpython-313/yaml
+copying lib/yaml/error.py -> build/lib.linux-x86_64-cpython-313/yaml
+copying lib/yaml/constructor.py -> build/lib.linux-x86_64-cpython-313/yaml
+copying lib/yaml/emitter.py -> build/lib.linux-x86_64-cpython-313/yaml
+copying lib/yaml/tokens.py -> build/lib.linux-x86_64-cpython-313/yaml
+copying lib/yaml/__init__.py -> build/lib.linux-x86_64-cpython-313/yaml
+copying lib/yaml/representer.py -> build/lib.linux-x86_64-cpython-313/yaml
+copying lib/yaml/loader.py -> build/lib.linux-x86_64-cpython-313/yaml
+copying lib/yaml/dumper.py -> build/lib.linux-x86_64-cpython-313/yaml
+copying lib/yaml/composer.py -> build/lib.linux-x86_64-cpython-313/yaml
+copying lib/yaml/scanner.py -> build/lib.linux-x86_64-cpython-313/yaml
+copying lib/yaml/parser.py -> build/lib.linux-x86_64-cpython-313/yaml
+copying lib/yaml/resolver.py -> build/lib.linux-x86_64-cpython-313/yaml
+copying lib/yaml/serializer.py -> build/lib.linux-x86_64-cpython-313/yaml
+creating build/lib.linux-x86_64-cpython-313/_yaml
+copying lib/_yaml/__init__.py -> build/lib.linux-x86_64-cpython-313/_yaml
+running build_ext
+`pyyaml_build_config`: {'force': 1, 'library_dirs': ['/project/libyaml/src/.libs'], 'include_dirs': ['/project/libyaml/include']}
+combining 'include_dirs' ['/tmp/build-env-6vabnvnx/include', '/opt/_internal/cpython-3.13.18/include/python3.13'] and ['/project/libyaml/include']
+cythoning yaml/_yaml.pyx to yaml/_yaml.c
+BUILDING CYTHON EXT; self.include_dirs=['/tmp/build-env-6vabnvnx/include', '/opt/_internal/cpython-3.13.18/include/python3.13', '/project/libyaml/include'] self.library_dirs=['/project/libyaml/src/.libs'] self.define=None
+building 'yaml._yaml' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-6vabnvnx/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -I/project/libyaml/include -c yaml/_yaml.c -o build/temp.linux-x86_64-cpython-313/yaml/_yaml.o
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/yaml/_yaml.o -L/project/libyaml/src/.libs -lyaml -o build/lib.linux-x86_64-cpython-313/yaml/_yaml.cpython-313-x86_64-linux-gnu.so
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/reader.py -> build/bdist.linux-x86_64/wheel/./yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/cyaml.py -> build/bdist.linux-x86_64/wheel/./yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/events.py -> build/bdist.linux-x86_64/wheel/./yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/_yaml.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/nodes.py -> build/bdist.linux-x86_64/wheel/./yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/error.py -> build/bdist.linux-x86_64/wheel/./yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/constructor.py -> build/bdist.linux-x86_64/wheel/./yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/emitter.py -> build/bdist.linux-x86_64/wheel/./yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/tokens.py -> build/bdist.linux-x86_64/wheel/./yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/__init__.py -> build/bdist.linux-x86_64/wheel/./yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/representer.py -> build/bdist.linux-x86_64/wheel/./yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/loader.py -> build/bdist.linux-x86_64/wheel/./yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/dumper.py -> build/bdist.linux-x86_64/wheel/./yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/composer.py -> build/bdist.linux-x86_64/wheel/./yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/scanner.py -> build/bdist.linux-x86_64/wheel/./yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/parser.py -> build/bdist.linux-x86_64/wheel/./yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/resolver.py -> build/bdist.linux-x86_64/wheel/./yaml
+copying build/lib.linux-x86_64-cpython-313/yaml/serializer.py -> build/bdist.linux-x86_64/wheel/./yaml
+creating build/bdist.linux-x86_64/wheel/_yaml
+copying build/lib.linux-x86_64-cpython-313/_yaml/__init__.py -> build/bdist.linux-x86_64/wheel/./_yaml
+running install_egg_info
+running egg_info
+writing lib/PyYAML.egg-info/PKG-INFO
+writing dependency_links to lib/PyYAML.egg-info/dependency_links.txt
+writing top-level names to lib/PyYAML.egg-info/top_level.txt
+reading manifest file 'lib/PyYAML.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching 'README'
+adding license file 'LICENSE'
+writing manifest file 'lib/PyYAML.egg-info/SOURCES.txt'
+Copying lib/PyYAML.egg-info to build/bdist.linux-x86_64/wheel/./PyYAML-6.0.5-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/pyyaml-6.0.5.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-taqlwqc0/pyyaml-6.0.5-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding '_yaml/__init__.py'
+adding 'pyyaml-6.0.5.dist-info/licenses/LICENSE'
+adding 'yaml/__init__.py'
+adding 'yaml/_yaml.cpython-313-x86_64-linux-gnu.so'
+adding 'yaml/composer.py'
+adding 'yaml/constructor.py'
+adding 'yaml/cyaml.py'
+adding 'yaml/dumper.py'
+adding 'yaml/emitter.py'
+adding 'yaml/error.py'
+adding 'yaml/events.py'
+adding 'yaml/loader.py'
+adding 'yaml/nodes.py'
+adding 'yaml/parser.py'
+adding 'yaml/reader.py'
+adding 'yaml/representer.py'
+adding 'yaml/resolver.py'
+adding 'yaml/scanner.py'
+adding 'yaml/serializer.py'
+adding 'yaml/tokens.py'
+adding 'pyyaml-6.0.5.dist-info/METADATA'
+adding 'pyyaml-6.0.5.dist-info/WHEEL'
+adding 'pyyaml-6.0.5.dist-info/top_level.txt'
+adding 'pyyaml-6.0.5.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+Successfully built pyyaml-6.0.5-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-94fb7ec1-3b6d-4fb8-817d-d55214772a8d:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/pyyaml.n7dikv0k/now/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                      ✓ 10.59s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/pyyaml-6.0.5-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing pyyaml-6.0.5-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_17_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_17_x86_64, manylinux2014_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_17_x86_64, cp313-cp313-manylinux2014_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/pyyaml-6.0.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-94fb7ec1-3b6d-4fb8-817d-d55214772a8d:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/pyyaml.n7dikv0k/now/repaired_wheel
+
+                                                                       ✓ 0.68s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + pip install virtualenv -c /constraints.txt
+Collecting virtualenv
+  Downloading virtualenv-21.17.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting distlib<1,>=0.4.3 (from virtualenv)
+  Downloading distlib-0.4.4-py2.py3-none-any.whl.metadata (5.3 kB)
+Collecting filelock<5,>=3.24.2 (from virtualenv)
+  Downloading filelock-4.4.1-py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: packaging>=26.3 in /opt/_internal/cpython-3.13.18/lib/python3.13/site-packages (from virtualenv) (26.4)
+Collecting platformdirs<5,>=4.4 (from virtualenv)
+  Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+Collecting python-discovery>=1.6.1 (from virtualenv)
+  Downloading python_discovery-1.9.11-py3-none-any.whl.metadata (4.2 kB)
+Downloading virtualenv-21.17.0-py3-none-any.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 48.0 MB/s  0:00:00
+Downloading distlib-0.4.4-py2.py3-none-any.whl (472 kB)
+Downloading filelock-4.4.1-py3-none-any.whl (245 kB)
+Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+Downloading python_discovery-1.9.11-py3-none-any.whl (100 kB)
+Installing collected packages: distlib, platformdirs, filelock, python-discovery, virtualenv
+
+Successfully installed distlib-0.4.4 filelock-4.4.1 platformdirs-4.14.10 python-discovery-1.9.11 virtualenv-21.17.0
+    + mktemp -d
+    + python -m virtualenv --no-periodic-update --pip=embed --no-setuptools /tmp/tmp.HPWwPjaiQ0/venv
+created virtual environment CPython3.13.18.final.0-64-x86_64 in 244ms
+  creator CPython3Posix(dest=/tmp/tmp.HPWwPjaiQ0/venv, clear=False, no_vcs_ignore=False, venv_redirect=None, global=False)
+  seeder FromAppData(download=False, pip=embed, via=copy, app_data_dir=/root/.cache/virtualenv)
+    added seed packages: pip==26.3
+  activators BashActivator,CShellActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator,XonshActivator
+    + pip install /tmp/cibuildwheel/repaired_wheel/pyyaml-6.0.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /tmp/cibuildwheel/repaired_wheel/pyyaml-6.0.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: pyyaml
+Successfully installed pyyaml-6.0.5
+    + pip install pytest
+Collecting pytest
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting iniconfig>=2 (from pytest)
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest)
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest)
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 33.9 MB/s  0:00:00
+Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+
+Successfully installed iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0
+    + mkdir -p /tmp/tmp.HPWwPjaiQ0/test_cwd
+    + mkdir -p /tmp/tmp.HPWwPjaiQ0/test_cwd
+    + sh -c 'cd /project; pytest'
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: /project
+configfile: pyproject.toml
+collected 2647 items
+
+tests/legacy_tests/test_yaml.py ........................................ [  1%]
+........................................................................ [  4%]
+........................................................................ [  6%]
+........................................................................ [  9%]
+........................................................................ [ 12%]
+........................................................................ [ 15%]
+........................................................................ [ 17%]
+........................................................................ [ 20%]
+........................................................................ [ 23%]
+........................................................................ [ 25%]
+........................................................................ [ 28%]
+........................................................................ [ 31%]
+........................................................................ [ 34%]
+........................................................................ [ 36%]
+........................................................................ [ 39%]
+........................................................................ [ 42%]
+........................................................................ [ 44%]
+........................................................................ [ 47%]
+...................                                                      [ 48%]
+tests/legacy_tests/test_yaml_ext.py .................................... [ 49%]
+........................................................................ [ 52%]
+........................................................................ [ 55%]
+........................................................................ [ 57%]
+........................................................................ [ 60%]
+........................................................................ [ 63%]
+........................................................................ [ 66%]
+........................................................................ [ 68%]
+........................................................................ [ 71%]
+........................................................................ [ 74%]
+........................................................................ [ 76%]
+........................................................................ [ 79%]
+........................................................................ [ 82%]
+........................................................................ [ 85%]
+........................................................................ [ 87%]
+........................................................................ [ 90%]
+........................................................................ [ 93%]
+........................................................................ [ 95%]
+.................................................................        [ 98%]
+tests/test_libyaml_recursion_control.py ...........                      [ 98%]
+tests/test_merge.py ...........................                          [ 99%]
+tests/test_type_quirks.py .                                              [ 99%]
+
+=============================== warnings summary ===============================
+tests/legacy_tests/test_dump_load.py:12
+  /project/tests/legacy_tests/test_dump_load.py:12: PytestAssertRewriteWarning: assertion is always true, perhaps remove parentheses?
+    assert(False, "load() require Loader=...")
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 2647 passed, 1 warning in 4.26s ========================
+    + rm -rf /tmp/tmp.HPWwPjaiQ0
+    + mkdir -p /output
+    + mv /tmp/cibuildwheel/repaired_wheel/pyyaml-6.0.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl /output
+
+                                                                       ✓ 9.00s
+
+✓ cp313-manylinux_x86_64 finished in 20 seconds
+Copying wheels back to host...
+
++ docker cp cibuildwheel-94fb7ec1-3b6d-4fb8-817d-d55214772a8d:/output/. /srv/manylinux-trial/tmp/pyyaml.n7dikv0k/now/wheelhouse
+
+                                                                       ✓ 0.02s
+
+1 wheel produced in a minute
+
+  cp313-manylinux_x86_64: pyyaml-6.0.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 834.7 kB in 20 seconds, SHA256=4de4434380a1080f297f606d79468fc04f61253c190c0e710b68617da7615bbe
+

@@ -1,0 +1,1801 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/numpy.r03b0okp/now/wheelhouse", "--config-file", "/srv/manylinux-trial/tmp/numpy.r03b0okp/cibuildwheel.toml"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/numpy.r03b0okp/cibuildwheel.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: *_i686 *_ppc64le *_s390x *_universal2
+    requires_python: >=3.12
+    enable: ['cpython-prerelease']
+  output_dir: /srv/manylinux-trial/tmp/numpy.r03b0okp/now/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/numpy.r03b0okp/src
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: 
+  before_build: bash {project}/tools/wheels/cibw_before_build.sh {project}
+  before_test: pip install -r {project}/requirements/wheel_test_requirements.txt
+  build_frontend: build
+  build_verbosity: 0
+  config_settings: 
+    setup-args: ['-Duse-ilp64=true', '-Dallow-noblas=false']
+    build-dir: build
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=4,5,6,7', '--label=org.hardening-census.trial=numpy')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+    RUNNER_OS="Linux"
+    PKG_CONFIG_PATH="/project/.openblas"
+  manylinux_images: 
+    x86_64: manylinux-relro-trial:20261216-a68affc83eb8
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: bash {project}/tools/wheels/cibw_test_command.sh {project}
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/numpy.r03b0okp/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image manylinux-relro-trial:20261216-a68affc83eb8...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect manylinux-relro-trial:20261216-a68affc83eb8 --format '{{.Os}}/{{.Architecture}}'
+67214a9ce04ba0ecb7a569c3940a242c0c4381cb9fe2f6e805eb39e2b514abff
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.67s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.37s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.12s
+Running before_build...
+
+    + sh -c 'bash /project/tools/wheels/cibw_before_build.sh /project'
++ PROJECT_DIR=/project
++ rm -rf build
+++ python '-cimport sys; print(sys.maxsize)'
+++ python '-cimport sys; print(2**33)'
++ [[ 9223372036854775807 < 8589934592 ]]
++ '[' -z ']'
++ export INSTALL_OPENBLAS=true
++ INSTALL_OPENBLAS=true
++ [[ true = \t\r\u\e ]]
++ OPENBLAS=openblas64
++ [[ '' == \X\8\6 ]]
++ [[ '' == \A\R\M ]]
++ [[ '' == \A\R\M\6\4 ]]
++ pkgconf_path=/project/.openblas
++ echo pkgconf_path is /project/.openblas, OPENBLAS is openblas64
++ rm -rf /project/.openblas
+pkgconf_path is /project/.openblas, OPENBLAS is openblas64
++ mkdir -p /project/.openblas
++ python -m pip install -r /project/requirements/ci_requirements.txt
+Collecting spin (from -r /project/requirements/ci_requirements.txt (line 1))
+  Downloading spin-0.19-py3-none-any.whl.metadata (10 kB)
+Collecting scipy-openblas32==0.3.34.237.2 (from -r /project/requirements/ci_requirements.txt (line 3))
+  Downloading scipy_openblas32-0.3.34.237.2-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (56 kB)
+Collecting scipy-openblas64==0.3.34.237.2 (from -r /project/requirements/ci_requirements.txt (line 4))
+  Downloading scipy_openblas64-0.3.34.237.2-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (56 kB)
+Collecting click!=8.3.0,<8.6,>=8 (from spin->-r /project/requirements/ci_requirements.txt (line 1))
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting importlib_metadata>=7 (from spin->-r /project/requirements/ci_requirements.txt (line 1))
+  Downloading importlib_metadata-10.2.0-py3-none-any.whl.metadata (4.6 kB)
+Collecting zipp>=3.20 (from importlib_metadata>=7->spin->-r /project/requirements/ci_requirements.txt (line 1))
+  Downloading zipp-4.1.2-py3-none-any.whl.metadata (3.6 kB)
+Collecting lazy-importer>=0.1 (from importlib_metadata>=7->spin->-r /project/requirements/ci_requirements.txt (line 1))
+  Downloading lazy_importer-0.1.0-py3-none-any.whl.metadata (7.3 kB)
+Downloading scipy_openblas32-0.3.34.237.2-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.8/7.8 MB 63.1 MB/s  0:00:00
+Downloading scipy_openblas64-0.3.34.237.2-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.6/7.6 MB 46.1 MB/s  0:00:00
+Downloading spin-0.19-py3-none-any.whl (32 kB)
+Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Downloading importlib_metadata-10.2.0-py3-none-any.whl (34 kB)
+Downloading lazy_importer-0.1.0-py3-none-any.whl (12 kB)
+Downloading zipp-4.1.2-py3-none-any.whl (10 kB)
+Installing collected packages: zipp, scipy-openblas64, scipy-openblas32, lazy-importer, click, importlib_metadata, spin
+
+Successfully installed click-8.5.1 importlib_metadata-10.2.0 lazy-importer-0.1.0 scipy-openblas32-0.3.34.237.2 scipy-openblas64-0.3.34.237.2 spin-0.19 zipp-4.1.2
++ python -c 'import scipy_openblas64; print(scipy_openblas64.get_pkg_config())'
++ [[ Linux == \W\i\n\d\o\w\s ]]
++ [[ Linux == \W\i\n\d\o\w\s ]]
+
+                                                                       ✓ 2.70s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel -Csetup-args=-Duse-ilp64=true -Csetup-args=-Dallow-noblas=false -Cbuild-dir=build
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - Cython>=3.1.0
+  - meson-python>=0.18.0
+* Getting build dependencies for wheel...
+* Installing packages in isolated environment:
+  - ninja >= 1.8.2
+* Installed build dependency versions:
+  - cython==3.3.2
+  - meson-python==0.22.1
+  - ninja==1.13.2
+* Building wheel...
++ /tmp/build-env-y2w3xics/bin/python /project/vendored-meson/meson/meson.py setup /project /project/build -Dbuildtype=release -Db_ndebug=if-release -Db_vscrt=md -Duse-ilp64=true -Dallow-noblas=false --native-file=/project/build/meson-python-native-file.ini
+The Meson build system
+Version: 1.12.1
+Source dir: /project
+Build dir: /project/build
+Build type: native build
+Project name: NumPy
+Project version: 2.5.5
+C compiler for the host machine: cc (gcc 14.2.1 "cc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)")
+C linker for the host machine: cc ld.bfd 10.1
+C++ compiler for the host machine: c++ (gcc 14.2.1 "c++ (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)")
+C++ linker for the host machine: c++ ld.bfd 10.1
+Cython compiler for the host machine: cython (cython 3.3.2)
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Program python found: YES (/tmp/build-env-y2w3xics/bin/python)
+Found pkg-config: YES (/usr/bin/pkg-config) 1.4.2
+Run-time dependency python found: YES 3.13
+Has header "Python.h" with dependency python-3.13: YES 
+Compiler for C supports arguments -fno-strict-aliasing: YES 
+Test features "X86_V2" : Supported 
+Test features "X86_V3" : Supported 
+Test features "X86_V4" : Supported 
+Test features "AVX512_ICL" : Supported 
+Test features "AVX512_SPR" : Supported 
+Configuring npy_cpu_dispatch_config.h using configuration
+Message: 
+CPU Optimization Options
+  baseline:
+    Requested : min
+    Enabled   : X86_V2
+  dispatch:
+    Requested : max
+    Enabled   : X86_V3 X86_V4 AVX512_ICL AVX512_SPR
+
+Library m found: YES
+Run-time dependency scipy-openblas found: YES 0.3.34.237.2
+Run-time dependency scipy-openblas found: YES 0.3.34.237.2
+Message: BLAS symbol suffix: 64_
+Checking if "Check atomic builtins without -latomic" links: YES 
+Program _build_utils/process_src_template.py found: YES (/tmp/build-env-y2w3xics/bin/python /project/numpy/_build_utils/process_src_template.py)
+Program _build_utils/tempita.py found: YES (/tmp/build-env-y2w3xics/bin/python /project/numpy/_build_utils/tempita.py)
+Configuring __config__.py using configuration
+Checking for size of "short" : 2 
+Checking for size of "int" : 4 
+Checking for size of "long" : 8 
+Checking for size of "long long" : 8 
+Checking for size of "float" : 4 
+Checking for size of "double" : 8 
+Checking for size of "long double" : 16 
+Checking for size of "size_t" : 8 
+Checking for size of "size_t" : 8 (cached)
+Checking for size of "wchar_t" : 4 
+Checking for size of "off_t" : 8 
+Checking for size of "Py_intptr_t" with dependency python-3.13: 8 
+Checking for size of "PY_LONG_LONG" with dependency python-3.13: 8 
+Has header "complex.h" : YES 
+Checking for type "complex float" : YES 
+Checking for size of "complex float" : 8 
+Checking for type "complex double" : YES 
+Checking for size of "complex double" : 16 
+Checking for type "complex long double" : YES 
+Checking for size of "complex long double" : 32 
+Checking if "mandatory libm functions (batched)" with dependency -lm links: YES 
+Checking if "C99 complex funcs (batched)" with dependency -lm links: YES 
+Checking for function "isfinite" with dependency -lm: YES 
+Header "Python.h" has symbol "isfinite" with dependency python-3.13: YES 
+Checking for function "isinf" with dependency -lm: YES 
+Header "Python.h" has symbol "isinf" with dependency python-3.13: YES 
+Checking for function "isnan" with dependency -lm: YES 
+Header "Python.h" has symbol "isnan" with dependency python-3.13: YES 
+Checking for function "signbit" with dependency -lm: YES 
+Header "Python.h" has symbol "signbit" with dependency python-3.13: YES 
+Checking if "thread_local" compiles: NO 
+Checking if "_Thread_local" compiles: YES 
+Checking if "__thread" compiles: YES 
+Checking if "__declspec(thread)" compiles: NO 
+Checking for function "fallocate" : YES 
+Header "Python.h" has symbol "HAVE_FTELLO" with dependency python-3.13: YES 
+Header "Python.h" has symbol "HAVE_FSEEKO" with dependency python-3.13: YES 
+Checking for function "backtrace" : YES 
+Checking for function "madvise" : YES 
+Has header "features.h" : YES 
+Has header "xlocale.h" : NO 
+Has header "dlfcn.h" : YES 
+Has header "execinfo.h" : YES 
+Has header "libunwind.h" : NO 
+Has header "sys/mman.h" : YES 
+Checking for function "strtold_l" : YES 
+Checking if "__attribute__((optimize("unroll-loops")))" compiles: YES 
+Checking if "__attribute__((optimize("O3")))" compiles: YES 
+Checking if "__attribute__((nonnull(1)))" compiles: YES 
+Compiler for C supports arguments -O3: YES 
+Message: Long double format: INTEL_EXTENDED_16_BYTES_LE
+Has header "endian.h" : YES 
+Has header "sys/endian.h" : NO 
+Compiler for C supports function attribute visibility:hidden: YES 
+Configuring config.h using configuration
+Configuring _numpyconfig.h using configuration
+Configuring numpy.pc using configuration
+Run-time dependency python found: YES 3.13
+Generating multi-targets for "_umath_tests.dispatch.h" 
+  Enabled targets: X86_V3, baseline
+Generating multi-targets for "argfunc.dispatch.h" 
+  Enabled targets: X86_V4, X86_V3, baseline
+Generating multi-targets for "x86_simd_argsort.dispatch.h" 
+  Enabled targets: X86_V4, X86_V3
+Generating multi-targets for "x86_simd_qsort.dispatch.h" 
+  Enabled targets: X86_V4, X86_V3
+Generating multi-targets for "x86_simd_qsort_16bit.dispatch.h" 
+  Enabled targets: AVX512_SPR, AVX512_ICL
+Generating multi-targets for "highway_qsort.dispatch.h" 
+  Enabled targets: 
+Generating multi-targets for "highway_qsort_16bit.dispatch.h" 
+  Enabled targets: 
+Generating multi-targets for "loops_arithm_fp.dispatch.h" 
+  Enabled targets: X86_V3, baseline
+Generating multi-targets for "loops_arithmetic.dispatch.h" 
+  Enabled targets: X86_V4, X86_V3, baseline
+Generating multi-targets for "loops_comparison.dispatch.h" 
+  Enabled targets: X86_V4, X86_V3, baseline
+Generating multi-targets for "loops_exponent_log.dispatch.h" 
+  Enabled targets: X86_V4, X86_V3, baseline
+Generating multi-targets for "loops_hyperbolic.dispatch.h" 
+  Enabled targets: X86_V4, X86_V3, baseline
+Generating multi-targets for "loops_logical.dispatch.h" 
+  Enabled targets: X86_V4, X86_V3, baseline
+Generating multi-targets for "loops_minmax.dispatch.h" 
+  Enabled targets: X86_V4, X86_V3, baseline
+Generating multi-targets for "loops_modulo.dispatch.h" 
+  Enabled targets: baseline
+Generating multi-targets for "loops_trigonometric.dispatch.h" 
+  Enabled targets: X86_V4, X86_V3, baseline
+Generating multi-targets for "loops_umath_fp.dispatch.h" 
+  Enabled targets: X86_V4, baseline
+Generating multi-targets for "loops_unary.dispatch.h" 
+  Enabled targets: X86_V4, X86_V3, baseline
+Generating multi-targets for "loops_unary_fp.dispatch.h" 
+  Enabled targets: baseline
+Generating multi-targets for "loops_unary_fp_le.dispatch.h" 
+  Enabled targets: baseline
+Generating multi-targets for "loops_unary_complex.dispatch.h" 
+  Enabled targets: X86_V4, X86_V3, baseline
+Generating multi-targets for "loops_autovec.dispatch.h" 
+  Enabled targets: X86_V3, baseline
+Generating multi-targets for "loops_half.dispatch.h" 
+  Enabled targets: AVX512_SPR, X86_V4, baseline
+WARNING: Project targets '>= 1.8.3' but uses feature deprecated since '1.3.0': Source file numpy/_core/src/umath/svml/linux/avx512/svml_z0_acos_d_la.s in the 'objects' kwarg is not an object..
+Generating multi-targets for "_simd.dispatch.h" 
+  Enabled targets: X86_V3, X86_V4, baseline
+Build targets in project: 97
+NOTICE: Future-deprecated features used:
+ * 1.12.0: {'"static_library" keyword argument "name_prefix" of type list', '"static_library" keyword argument "name_suffix" of type list'}
+WARNING: Deprecated features used:
+ * 1.3.0: {'Source file numpy/_core/src/umath/svml/linux/avx512/svml_z0_acos_d_la.s in the 'objects' kwarg is not an object.'}
+
+NumPy 2.5.5
+
+  User defined options
+    Native files: /project/build/meson-python-native-file.ini
+    allow-noblas: false
+    b_ndebug    : if-release
+    b_vscrt     : md
+    buildtype   : release
+    use-ilp64   : true
+
+Found ninja-1.13.2.git.kitware.jobserver-pipe-1 at /tmp/build-env-y2w3xics/bin/ninja
++ /tmp/build-env-y2w3xics/bin/ninja
+[1/477] Copying file numpy/__init__.py
+[2/477] Copying file numpy/__init__.pxd
+[3/477] Generating numpy/_core/__umath_generated with a custom command (wrapped by meson to set env)
+[4/477] Generating numpy/_core/npy_math_internal.h with a custom command
+[5/477] Generating 'numpy/_core/libnpymath.a.p/ieee754.c'
+[6/477] Generating 'numpy/_core/libnpymath.a.p/npy_math_complex.c'
+[7/477] Copying file numpy/__init__.cython-30.pxd
+[8/477] Generating 'numpy/_core/libargfunc.dispatch.h_baseline.a.p/arraytypes.h'
+[9/477] Generating 'numpy/_core/libargfunc.dispatch.h_baseline.a.p/npy_sort.h'
+[10/477] Generating 'numpy/_core/libargfunc.dispatch.h_X86_V4.a.p/arraytypes.h'
+[11/477] Generating 'numpy/_core/libargfunc.dispatch.h_baseline.a.p/argfunc.dispatch.c'
+[12/477] Generating 'numpy/_core/libargfunc.dispatch.h_X86_V4.a.p/argfunc.dispatch.c'
+[13/477] Generating 'numpy/_core/libargfunc.dispatch.h_X86_V3.a.p/arraytypes.h'
+[14/477] Generating 'numpy/_core/libargfunc.dispatch.h_X86_V4.a.p/npy_sort.h'
+[15/477] Generating 'numpy/_core/libargfunc.dispatch.h_X86_V3.a.p/npy_sort.h'
+[16/477] Generating numpy/_core/__ufunc_api with a custom command (wrapped by meson to set env)
+[17/477] Generating 'numpy/_core/libx86_simd_argsort.dispatch.h_X86_V3.a.p/npy_sort.h'
+[18/477] Generating numpy/_core/__multiarray_api with a custom command (wrapped by meson to set env)
+[19/477] Generating 'numpy/_core/libx86_simd_argsort.dispatch.h_X86_V4.a.p/arraytypes.h'
+[20/477] Generating 'numpy/_core/libargfunc.dispatch.h_X86_V3.a.p/argfunc.dispatch.c'
+[21/477] Generating 'numpy/_core/libx86_simd_argsort.dispatch.h_X86_V4.a.p/npy_sort.h'
+[22/477] Generating 'numpy/_core/libx86_simd_argsort.dispatch.h_X86_V3.a.p/arraytypes.h'
+[23/477] Generating 'numpy/_core/libx86_simd_qsort.dispatch.h_X86_V4.a.p/arraytypes.h'
+[24/477] Generating 'numpy/_core/libx86_simd_qsort_16bit.dispatch.h_AVX512_SPR.a.p/npy_sort.h'
+[25/477] Generating 'numpy/_core/libx86_simd_qsort.dispatch.h_X86_V4.a.p/npy_sort.h'
+[26/477] Generating 'numpy/_core/libx86_simd_qsort_16bit.dispatch.h_AVX512_ICL.a.p/arraytypes.h'
+[27/477] Generating 'numpy/_core/libx86_simd_qsort.dispatch.h_X86_V3.a.p/arraytypes.h'
+[28/477] Generating 'numpy/_core/libx86_simd_qsort.dispatch.h_X86_V3.a.p/npy_sort.h'
+[29/477] Generating 'numpy/_core/libx86_simd_qsort_16bit.dispatch.h_AVX512_SPR.a.p/arraytypes.h'
+[30/477] Generating 'numpy/_core/libloops_arithm_fp.dispatch.h_baseline.a.p/loops_arithm_fp.dispatch.c'
+[31/477] Generating 'numpy/_core/libloops_arithm_fp.dispatch.h_X86_V3.a.p/loops_utils.h'
+[32/477] Generating 'numpy/_core/libx86_simd_qsort_16bit.dispatch.h_AVX512_ICL.a.p/npy_sort.h'
+[33/477] Generating 'numpy/_core/libloops_arithm_fp.dispatch.h_baseline.a.p/loops_utils.h'
+[34/477] Generating 'numpy/_core/libloops_arithm_fp.dispatch.h_X86_V3.a.p/loops.h'
+[35/477] Generating 'numpy/_core/libloops_arithm_fp.dispatch.h_X86_V3.a.p/loops_arithm_fp.dispatch.c'
+[36/477] Generating 'numpy/_core/libloops_arithm_fp.dispatch.h_baseline.a.p/loops.h'
+[37/477] Generating 'numpy/_core/libloops_arithmetic.dispatch.h_baseline.a.p/loops_arithmetic.dispatch.c'
+[38/477] Generating 'numpy/_core/libloops_arithmetic.dispatch.h_baseline.a.p/loops_utils.h'
+[39/477] Generating 'numpy/_core/libloops_arithmetic.dispatch.h_X86_V4.a.p/loops.h'
+[40/477] Generating 'numpy/_core/libloops_arithmetic.dispatch.h_baseline.a.p/loops.h'
+[41/477] Generating 'numpy/_core/libloops_arithmetic.dispatch.h_X86_V4.a.p/loops_utils.h'
+[42/477] Generating 'numpy/_core/libloops_arithmetic.dispatch.h_X86_V4.a.p/loops_arithmetic.dispatch.c'
+[43/477] Generating 'numpy/_core/libloops_arithmetic.dispatch.h_X86_V3.a.p/loops_arithmetic.dispatch.c'
+[44/477] Generating 'numpy/_core/libloops_arithmetic.dispatch.h_X86_V3.a.p/loops_utils.h'
+[45/477] Generating 'numpy/_core/libloops_arithmetic.dispatch.h_X86_V3.a.p/loops.h'
+[46/477] Generating 'numpy/_core/libloops_comparison.dispatch.h_baseline.a.p/loops.h'
+[47/477] Generating 'numpy/_core/libloops_comparison.dispatch.h_baseline.a.p/loops_comparison.dispatch.c'
+[48/477] Generating 'numpy/_core/libloops_comparison.dispatch.h_baseline.a.p/loops_utils.h'
+[49/477] Generating 'numpy/_core/libloops_comparison.dispatch.h_X86_V4.a.p/loops.h'
+[50/477] Generating 'numpy/_core/libloops_comparison.dispatch.h_X86_V4.a.p/loops_utils.h'
+[51/477] Generating 'numpy/_core/libloops_exponent_log.dispatch.h_baseline.a.p/loops.h'
+[52/477] Generating 'numpy/_core/libloops_exponent_log.dispatch.h_baseline.a.p/loops_utils.h'
+[53/477] Generating 'numpy/_core/libloops_comparison.dispatch.h_X86_V3.a.p/loops_utils.h'
+[54/477] Generating 'numpy/_core/libloops_comparison.dispatch.h_X86_V4.a.p/loops_comparison.dispatch.c'
+[55/477] Generating 'numpy/_core/libloops_comparison.dispatch.h_X86_V3.a.p/loops.h'
+[56/477] Generating 'numpy/_core/libloops_comparison.dispatch.h_X86_V3.a.p/loops_comparison.dispatch.c'
+[57/477] Generating 'numpy/_core/libloops_exponent_log.dispatch.h_baseline.a.p/loops_exponent_log.dispatch.c'
+[58/477] Generating 'numpy/_core/libloops_exponent_log.dispatch.h_X86_V4.a.p/loops_utils.h'
+[59/477] Generating 'numpy/_core/libloops_exponent_log.dispatch.h_X86_V4.a.p/loops_exponent_log.dispatch.c'
+[60/477] Generating 'numpy/_core/libloops_exponent_log.dispatch.h_X86_V4.a.p/loops.h'
+[61/477] Generating 'numpy/_core/libloops_exponent_log.dispatch.h_X86_V3.a.p/loops_utils.h'
+[62/477] Generating 'numpy/_core/libloops_exponent_log.dispatch.h_X86_V3.a.p/loops_exponent_log.dispatch.c'
+[63/477] Generating 'numpy/_core/libloops_exponent_log.dispatch.h_X86_V3.a.p/loops.h'
+[64/477] Generating 'numpy/_core/libloops_hyperbolic.dispatch.h_baseline.a.p/loops.h'
+[65/477] Generating 'numpy/_core/libloops_hyperbolic.dispatch.h_baseline.a.p/loops_utils.h'
+[66/477] Generating 'numpy/_core/libloops_hyperbolic.dispatch.h_baseline.a.p/loops_hyperbolic.dispatch.cpp'
+[67/477] Generating 'numpy/_core/libloops_hyperbolic.dispatch.h_X86_V4.a.p/loops_utils.h'
+[68/477] Generating 'numpy/_core/libloops_hyperbolic.dispatch.h_X86_V4.a.p/loops.h'
+[69/477] Generating 'numpy/_core/libloops_hyperbolic.dispatch.h_X86_V3.a.p/loops_utils.h'
+[70/477] Generating 'numpy/_core/libloops_hyperbolic.dispatch.h_X86_V4.a.p/loops_hyperbolic.dispatch.cpp'
+[71/477] Generating 'numpy/_core/libloops_logical.dispatch.h_baseline.a.p/loops_utils.h'
+[72/477] Generating 'numpy/_core/libloops_hyperbolic.dispatch.h_X86_V3.a.p/loops.h'
+[73/477] Generating 'numpy/_core/libloops_hyperbolic.dispatch.h_X86_V3.a.p/loops_hyperbolic.dispatch.cpp'
+[74/477] Generating 'numpy/_core/libloops_logical.dispatch.h_X86_V4.a.p/loops_utils.h'
+[75/477] Generating 'numpy/_core/libloops_logical.dispatch.h_X86_V4.a.p/loops.h'
+[76/477] Generating 'numpy/_core/libloops_logical.dispatch.h_baseline.a.p/loops.h'
+[77/477] Generating 'numpy/_core/libloops_minmax.dispatch.h_baseline.a.p/loops_utils.h'
+[78/477] Generating 'numpy/_core/libloops_logical.dispatch.h_X86_V3.a.p/loops_utils.h'
+[79/477] Generating 'numpy/_core/libloops_logical.dispatch.h_X86_V3.a.p/loops.h'
+[80/477] Generating 'numpy/_core/libloops_minmax.dispatch.h_baseline.a.p/loops.h'
+[81/477] Generating 'numpy/_core/libloops_minmax.dispatch.h_X86_V4.a.p/loops.h'
+[82/477] Generating 'numpy/_core/libloops_minmax.dispatch.h_X86_V4.a.p/loops_utils.h'
+[83/477] Generating 'numpy/_core/libloops_minmax.dispatch.h_X86_V3.a.p/loops.h'
+[84/477] Generating 'numpy/_core/libloops_minmax.dispatch.h_X86_V3.a.p/loops_utils.h'
+[85/477] Generating 'numpy/_core/libloops_minmax.dispatch.h_baseline.a.p/loops_minmax.dispatch.c'
+[86/477] Generating 'numpy/_core/libloops_minmax.dispatch.h_X86_V4.a.p/loops_minmax.dispatch.c'
+[87/477] Generating 'numpy/_core/libloops_modulo.dispatch.h_baseline.a.p/loops_modulo.dispatch.c'
+[88/477] Generating 'numpy/_core/libloops_modulo.dispatch.h_baseline.a.p/loops.h'
+[89/477] Generating 'numpy/_core/libloops_modulo.dispatch.h_baseline.a.p/loops_utils.h'
+[90/477] Generating 'numpy/_core/libloops_trigonometric.dispatch.h_baseline.a.p/loops.h'
+[91/477] Generating 'numpy/_core/libloops_trigonometric.dispatch.h_baseline.a.p/loops_utils.h'
+[92/477] Generating 'numpy/_core/libloops_minmax.dispatch.h_X86_V3.a.p/loops_minmax.dispatch.c'
+[93/477] Generating 'numpy/_core/libloops_trigonometric.dispatch.h_X86_V4.a.p/loops.h'
+[94/477] Generating 'numpy/_core/libloops_trigonometric.dispatch.h_X86_V4.a.p/loops_utils.h'
+[95/477] Generating 'numpy/_core/libloops_umath_fp.dispatch.h_baseline.a.p/loops.h'
+[96/477] Generating 'numpy/_core/libloops_umath_fp.dispatch.h_baseline.a.p/loops_utils.h'
+[97/477] Generating 'numpy/_core/libloops_trigonometric.dispatch.h_X86_V3.a.p/loops.h'
+[98/477] Generating 'numpy/_core/libloops_trigonometric.dispatch.h_X86_V3.a.p/loops_utils.h'
+[99/477] Generating 'numpy/_core/libloops_umath_fp.dispatch.h_baseline.a.p/loops_umath_fp.dispatch.c'
+[100/477] Generating 'numpy/_core/libloops_umath_fp.dispatch.h_X86_V4.a.p/loops.h'
+[101/477] Generating 'numpy/_core/libloops_umath_fp.dispatch.h_X86_V4.a.p/loops_utils.h'
+[102/477] Generating 'numpy/_core/libloops_umath_fp.dispatch.h_X86_V4.a.p/loops_umath_fp.dispatch.c'
+[103/477] Generating 'numpy/_core/libloops_unary.dispatch.h_baseline.a.p/loops_utils.h'
+[104/477] Generating 'numpy/_core/libloops_unary.dispatch.h_baseline.a.p/loops_unary.dispatch.c'
+[105/477] Generating 'numpy/_core/libloops_unary.dispatch.h_X86_V4.a.p/loops.h'
+[106/477] Generating 'numpy/_core/libloops_unary.dispatch.h_baseline.a.p/loops.h'
+[107/477] Generating 'numpy/_core/libloops_unary.dispatch.h_X86_V3.a.p/loops_utils.h'
+[108/477] Generating 'numpy/_core/libloops_unary.dispatch.h_X86_V4.a.p/loops_utils.h'
+[109/477] Generating 'numpy/_core/libloops_unary.dispatch.h_X86_V3.a.p/loops.h'
+[110/477] Generating 'numpy/_core/libloops_unary.dispatch.h_X86_V4.a.p/loops_unary.dispatch.c'
+[111/477] Generating 'numpy/_core/libloops_unary_fp_le.dispatch.h_baseline.a.p/loops.h'
+[112/477] Generating 'numpy/_core/libloops_unary_fp_le.dispatch.h_baseline.a.p/loops_utils.h'
+[113/477] Generating 'numpy/_core/libloops_unary_fp.dispatch.h_baseline.a.p/loops_utils.h'
+[114/477] Generating 'numpy/_core/libloops_unary_fp.dispatch.h_baseline.a.p/loops.h'
+[115/477] Generating 'numpy/_core/libloops_unary.dispatch.h_X86_V3.a.p/loops_unary.dispatch.c'
+[116/477] Generating 'numpy/_core/libloops_unary_fp.dispatch.h_baseline.a.p/loops_unary_fp.dispatch.c'
+[117/477] Generating 'numpy/_core/libloops_unary_complex.dispatch.h_baseline.a.p/loops_unary_complex.dispatch.c'
+[118/477] Generating 'numpy/_core/libloops_unary_complex.dispatch.h_X86_V4.a.p/loops_utils.h'
+[119/477] Generating 'numpy/_core/libloops_unary_fp_le.dispatch.h_baseline.a.p/loops_unary_fp_le.dispatch.c'
+[120/477] Generating 'numpy/_core/libloops_unary_complex.dispatch.h_baseline.a.p/loops_utils.h'
+[121/477] Generating 'numpy/_core/libloops_unary_complex.dispatch.h_X86_V4.a.p/loops.h'
+[122/477] Generating 'numpy/_core/libloops_unary_complex.dispatch.h_baseline.a.p/loops.h'
+[123/477] Generating 'numpy/_core/libloops_unary_complex.dispatch.h_X86_V4.a.p/loops_unary_complex.dispatch.c'
+[124/477] Generating 'numpy/_core/libloops_autovec.dispatch.h_baseline.a.p/loops_utils.h'
+[125/477] Generating 'numpy/_core/libloops_autovec.dispatch.h_baseline.a.p/loops_autovec.dispatch.c'
+[126/477] Generating 'numpy/_core/libloops_unary_complex.dispatch.h_X86_V3.a.p/loops_unary_complex.dispatch.c'
+[127/477] Generating 'numpy/_core/libloops_unary_complex.dispatch.h_X86_V3.a.p/loops_utils.h'
+[128/477] Generating 'numpy/_core/libloops_unary_complex.dispatch.h_X86_V3.a.p/loops.h'
+[129/477] Generating 'numpy/_core/libloops_autovec.dispatch.h_baseline.a.p/loops.h'
+[130/477] Generating 'numpy/_core/libloops_autovec.dispatch.h_X86_V3.a.p/loops.h'
+[131/477] Generating 'numpy/_core/libloops_autovec.dispatch.h_X86_V3.a.p/loops_utils.h'
+[132/477] Generating 'numpy/_core/libloops_half.dispatch.h_AVX512_SPR.a.p/loops_utils.h'
+[133/477] Generating 'numpy/_core/libloops_half.dispatch.h_AVX512_SPR.a.p/loops.h'
+[134/477] Generating 'numpy/_core/libloops_autovec.dispatch.h_X86_V3.a.p/loops_autovec.dispatch.c'
+[135/477] Generating 'numpy/_core/libloops_half.dispatch.h_baseline.a.p/loops_utils.h'
+[136/477] Generating 'numpy/_core/libloops_half.dispatch.h_baseline.a.p/loops_half.dispatch.c'
+[137/477] Generating 'numpy/_core/libloops_half.dispatch.h_baseline.a.p/loops.h'
+[138/477] Generating 'numpy/_core/libloops_half.dispatch.h_X86_V4.a.p/loops_utils.h'
+[139/477] Generating 'numpy/_core/lib_simd.dispatch.h_baseline.a.p/_simd_data.inc'
+[140/477] Generating 'numpy/_core/libloops_half.dispatch.h_AVX512_SPR.a.p/loops_half.dispatch.c'
+[141/477] Generating 'numpy/_core/libloops_half.dispatch.h_X86_V4.a.p/loops.h'
+[142/477] Generating 'numpy/_core/libloops_half.dispatch.h_X86_V4.a.p/loops_half.dispatch.c'
+[143/477] Generating 'numpy/_core/lib_simd.dispatch.h_baseline.a.p/_simd_inc.h'
+[144/477] Generating 'numpy/_core/lib_simd.dispatch.h_baseline.a.p/_simd.dispatch.c'
+[145/477] Generating 'numpy/_core/lib_simd.dispatch.h_X86_V3.a.p/_simd_inc.h'
+[146/477] Generating 'numpy/_core/lib_simd.dispatch.h_X86_V3.a.p/_simd_data.inc'
+[147/477] Generating 'numpy/_core/lib_simd.dispatch.h_X86_V4.a.p/_simd_inc.h'
+[148/477] Generating 'numpy/_core/lib_simd.dispatch.h_X86_V4.a.p/_simd_data.inc'
+[149/477] Generating 'numpy/_core/lib_simd.dispatch.h_X86_V3.a.p/_simd.dispatch.c'
+[150/477] Copying file numpy/random/_common.pxd
+[151/477] Copying file numpy/random/__init__.pxd
+[152/477] Copying file numpy/random/bit_generator.pxd
+[153/477] Generating 'numpy/_core/lib_simd.dispatch.h_X86_V4.a.p/_simd.dispatch.c'
+[154/477] Copying file numpy/random/__init__.py
+[155/477] Copying file numpy/random/c_distributions.pxd
+[156/477] Generating numpy/random/_bounded_integer_pxd with a custom command
+[157/477] Generating numpy/random/_bounded_integer_pyx with a custom command
+[158/477] Copying file numpy/random/_generator.pyx
+[159/477] Copying file numpy/random/mtrand.pyx
+[160/477] Generating numpy/_core/_umath_doc_generated with a custom command (wrapped by meson to set env)
+[161/477] Generating 'numpy/_core/_multiarray_tests.cpython-313-x86_64-linux-gnu.so.p/_multiarray_tests.c'
+[162/477] Generating 'numpy/_core/_multiarray_tests.cpython-313-x86_64-linux-gnu.so.p/templ_common.h'
+[163/477] Compiling C object numpy/_core/libnpymath.a.p/meson-generated_ieee754.c.o
+[164/477] Compiling C object numpy/_core/lib_umath_tests.dispatch.h_baseline.a.p/src_umath__umath_tests.dispatch.c.o
+[165/477] Compiling C object numpy/_core/libnpymath.a.p/meson-generated_npy_math_complex.c.o
+[166/477] Generating 'numpy/_core/_umath_tests.cpython-313-x86_64-linux-gnu.so.p/_umath_tests.c'
+[167/477] Compiling C++ object numpy/_core/libhighway.a.p/src_highway_hwy_abort.cc.o
+[168/477] Compiling C object numpy/_core/libnpymath.a.p/src_npymath_npy_math.c.o
+[169/477] Compiling C++ object numpy/_core/libnpymath.a.p/src_npymath_halffloat.cpp.o
+[170/477] Compiling C object numpy/_core/lib_umath_tests.dispatch.h_X86_V3.a.p/src_umath__umath_tests.dispatch.c.o
+[171/477] Compiling C object numpy/_core/libargfunc.dispatch.h_baseline.a.p/meson-generated_argfunc.dispatch.c.o
+[172/477] Compiling C object numpy/_core/libargfunc.dispatch.h_X86_V4.a.p/meson-generated_argfunc.dispatch.c.o
+[173/477] Compiling C object numpy/_core/libargfunc.dispatch.h_X86_V3.a.p/meson-generated_argfunc.dispatch.c.o
+[174/477] Compiling C++ object numpy/_core/libx86_simd_qsort_16bit.dispatch.h_AVX512_SPR.a.p/src_npysort_x86_simd_qsort_16bit.dispatch.cpp.o
+[175/477] Compiling C object numpy/_core/libloops_arithm_fp.dispatch.h_baseline.a.p/meson-generated_loops_arithm_fp.dispatch.c.o
+[176/477] Compiling C object numpy/_core/libloops_arithm_fp.dispatch.h_X86_V3.a.p/meson-generated_loops_arithm_fp.dispatch.c.o
+[177/477] Compiling C object numpy/_core/libloops_arithmetic.dispatch.h_baseline.a.p/meson-generated_loops_arithmetic.dispatch.c.o
+[178/477] Compiling C object numpy/_core/libloops_arithmetic.dispatch.h_X86_V4.a.p/meson-generated_loops_arithmetic.dispatch.c.o
+[179/477] Compiling C++ object numpy/_core/libx86_simd_qsort_16bit.dispatch.h_AVX512_ICL.a.p/src_npysort_x86_simd_qsort_16bit.dispatch.cpp.o
+[180/477] Compiling C object numpy/_core/libloops_arithmetic.dispatch.h_X86_V3.a.p/meson-generated_loops_arithmetic.dispatch.c.o
+[181/477] Compiling C++ object numpy/_core/libx86_simd_argsort.dispatch.h_X86_V4.a.p/src_npysort_x86_simd_argsort.dispatch.cpp.o
+[182/477] Compiling C++ object numpy/_core/libx86_simd_qsort.dispatch.h_X86_V3.a.p/src_npysort_x86_simd_qsort.dispatch.cpp.o
+[183/477] Compiling C object numpy/_core/libloops_exponent_log.dispatch.h_baseline.a.p/meson-generated_loops_exponent_log.dispatch.c.o
+[184/477] Compiling C object numpy/_core/libloops_exponent_log.dispatch.h_X86_V4.a.p/meson-generated_loops_exponent_log.dispatch.c.o
+[185/477] Compiling C object numpy/_core/libloops_exponent_log.dispatch.h_X86_V3.a.p/meson-generated_loops_exponent_log.dispatch.c.o
+[186/477] Compiling C++ object numpy/_core/libloops_hyperbolic.dispatch.h_baseline.a.p/meson-generated_loops_hyperbolic.dispatch.cpp.o
+[187/477] Compiling C object numpy/_core/libloops_comparison.dispatch.h_baseline.a.p/meson-generated_loops_comparison.dispatch.c.o
+[188/477] Compiling C++ object numpy/_core/libloops_hyperbolic.dispatch.h_X86_V4.a.p/meson-generated_loops_hyperbolic.dispatch.cpp.o
+[189/477] Compiling C object numpy/_core/libloops_comparison.dispatch.h_X86_V4.a.p/meson-generated_loops_comparison.dispatch.c.o
+[190/477] Compiling C++ object numpy/_core/libx86_simd_qsort.dispatch.h_X86_V4.a.p/src_npysort_x86_simd_qsort.dispatch.cpp.o
+[191/477] Compiling C++ object numpy/_core/libloops_hyperbolic.dispatch.h_X86_V3.a.p/meson-generated_loops_hyperbolic.dispatch.cpp.o
+[192/477] Compiling C object numpy/_core/libloops_comparison.dispatch.h_X86_V3.a.p/meson-generated_loops_comparison.dispatch.c.o
+[193/477] Compiling C++ object numpy/_core/libloops_logical.dispatch.h_baseline.a.p/src_umath_loops_logical.dispatch.cpp.o
+[194/477] Compiling C++ object numpy/_core/libloops_logical.dispatch.h_X86_V3.a.p/src_umath_loops_logical.dispatch.cpp.o
+[195/477] Compiling C++ object numpy/_core/libloops_logical.dispatch.h_X86_V4.a.p/src_umath_loops_logical.dispatch.cpp.o
+[196/477] Compiling C object numpy/_core/libloops_modulo.dispatch.h_baseline.a.p/meson-generated_loops_modulo.dispatch.c.o
+[197/477] Compiling C++ object numpy/_core/libloops_trigonometric.dispatch.h_baseline.a.p/src_umath_loops_trigonometric.dispatch.cpp.o
+[198/477] Compiling C++ object numpy/_core/libloops_trigonometric.dispatch.h_X86_V4.a.p/src_umath_loops_trigonometric.dispatch.cpp.o
+[199/477] Compiling C object numpy/_core/libloops_minmax.dispatch.h_baseline.a.p/meson-generated_loops_minmax.dispatch.c.o
+[200/477] Compiling C object numpy/_core/libloops_umath_fp.dispatch.h_baseline.a.p/meson-generated_loops_umath_fp.dispatch.c.o
+[201/477] Compiling C++ object numpy/_core/libloops_trigonometric.dispatch.h_X86_V3.a.p/src_umath_loops_trigonometric.dispatch.cpp.o
+[202/477] Compiling C object numpy/_core/libloops_minmax.dispatch.h_X86_V4.a.p/meson-generated_loops_minmax.dispatch.c.o
+[203/477] Compiling C object numpy/_core/libloops_unary.dispatch.h_baseline.a.p/meson-generated_loops_unary.dispatch.c.o
+[204/477] Compiling C object numpy/_core/libloops_minmax.dispatch.h_X86_V3.a.p/meson-generated_loops_minmax.dispatch.c.o
+[205/477] Compiling C object numpy/_core/libloops_umath_fp.dispatch.h_X86_V4.a.p/meson-generated_loops_umath_fp.dispatch.c.o
+[206/477] Compiling C object numpy/_core/libloops_unary_complex.dispatch.h_baseline.a.p/meson-generated_loops_unary_complex.dispatch.c.o
+[207/477] Compiling C object numpy/_core/libloops_unary.dispatch.h_X86_V4.a.p/meson-generated_loops_unary.dispatch.c.o
+[208/477] Compiling C object numpy/_core/libloops_unary_fp_le.dispatch.h_baseline.a.p/meson-generated_loops_unary_fp_le.dispatch.c.o
+[209/477] Compiling C object numpy/_core/libloops_unary_fp.dispatch.h_baseline.a.p/meson-generated_loops_unary_fp.dispatch.c.o
+[210/477] Compiling C object numpy/_core/libloops_unary.dispatch.h_X86_V3.a.p/meson-generated_loops_unary.dispatch.c.o
+[211/477] Compiling C object numpy/_core/libloops_unary_complex.dispatch.h_X86_V4.a.p/meson-generated_loops_unary_complex.dispatch.c.o
+[212/477] Compiling C object numpy/_core/libloops_half.dispatch.h_baseline.a.p/meson-generated_loops_half.dispatch.c.o
+[213/477] Compiling C object numpy/_core/libloops_unary_complex.dispatch.h_X86_V3.a.p/meson-generated_loops_unary_complex.dispatch.c.o
+[214/477] Compiling C object numpy/_core/libloops_half.dispatch.h_AVX512_SPR.a.p/meson-generated_loops_half.dispatch.c.o
+[215/477] Generating 'numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/arraytypes.h'
+[216/477] Generating 'numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/npy_sort.h'
+[217/477] Generating 'numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/arraytypes.c'
+[218/477] Compiling C object numpy/_core/libloops_half.dispatch.h_X86_V4.a.p/meson-generated_loops_half.dispatch.c.o
+[219/477] Generating 'numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/einsum_sumprod.c'
+[220/477] Generating 'numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/nditer_templ.c'
+[221/477] Generating 'numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/scalartypes.c'
+[222/477] Generating 'numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/templ_common.h'
+[223/477] Generating 'numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/loops.h'
+[224/477] Generating 'numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/loops_utils.h'
+[225/477] Generating 'numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/funcs.inc'
+[226/477] Generating 'numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/loops.c'
+[227/477] Generating 'numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/matmul.c'
+[228/477] Generating 'numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/matmul.h'
+[229/477] Generating 'numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/scalarmath.c'
+[230/477] Generating 'numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/lowlevel_strided_loops.c'
+[231/477] Compiling C++ object numpy/_core/libunique_hash.a.p/src_multiarray_unique.cpp.o
+[232/477] Compiling C++ object numpy/_core/libx86_simd_argsort.dispatch.h_X86_V3.a.p/src_npysort_x86_simd_argsort.dispatch.cpp.o
+[233/477] Compiling C object numpy/random/libnpyrandom.a.p/src_distributions_logfactorial.c.o
+[234/477] Compiling C object numpy/random/libnpyrandom.a.p/src_distributions_distributions.c.o
+[235/477] Compiling C object numpy/random/libnpyrandom.a.p/src_distributions_random_mvhg_count.c.o
+[236/477] Compiling C object numpy/random/libnpyrandom.a.p/src_distributions_random_mvhg_marginals.c.o
+[237/477] Compiling C object numpy/random/libnpyrandom.a.p/src_distributions_random_hypergeometric.c.o
+[238/477] Compiling Cython source numpy/random/_bounded_integers.pyx
+[239/477] Compiling Cython source /project/numpy/random/_common.pyx
+[240/477] Compiling C object numpy/_core/lib_simd.dispatch.h_baseline.a.p/meson-generated__simd.dispatch.c.o
+[241/477] Compiling C object numpy/_core/lib_simd.dispatch.h_X86_V3.a.p/meson-generated__simd.dispatch.c.o
+[242/477] Compiling Cython source /project/numpy/random/_mt19937.pyx
+[243/477] Compiling Cython source /project/numpy/random/_philox.pyx
+[244/477] Compiling C object numpy/_core/libloops_autovec.dispatch.h_baseline.a.p/meson-generated_loops_autovec.dispatch.c.o
+[245/477] Compiling Cython source /project/numpy/random/_sfc64.pyx
+[246/477] Compiling Cython source /project/numpy/random/_pcg64.pyx
+[247/477] Linking static target numpy/_core/libhighway.a
+[248/477] Linking static target numpy/_core/libnpymath.a
+[249/477] Compiling Cython source /project/numpy/random/bit_generator.pyx
+[250/477] Compiling C object numpy/_core/_multiarray_tests.cpython-313-x86_64-linux-gnu.so.p/src_common_mem_overlap.c.o
+[251/477] Compiling C object numpy/_core/_multiarray_tests.cpython-313-x86_64-linux-gnu.so.p/src_common_npy_argparse.c.o
+[252/477] Compiling C object numpy/_core/_multiarray_tests.cpython-313-x86_64-linux-gnu.so.p/src_common_npy_hashtable.c.o
+[253/477] Compiling C object numpy/_core/_multiarray_tests.cpython-313-x86_64-linux-gnu.so.p/src_common_npy_import.c.o
+[254/477] Linking static target numpy/_core/lib_umath_tests_mtargets.a
+[255/477] Compiling C object numpy/_core/lib_simd.dispatch.h_X86_V4.a.p/meson-generated__simd.dispatch.c.o
+[256/477] Compiling C object numpy/_core/_multiarray_tests.cpython-313-x86_64-linux-gnu.so.p/meson-generated__multiarray_tests.c.o
+[257/477] Compiling C object numpy/_core/_umath_tests.cpython-313-x86_64-linux-gnu.so.p/src_common_npy_cpu_features.c.o
+[258/477] Compiling C object numpy/_core/_struct_ufunc_tests.cpython-313-x86_64-linux-gnu.so.p/src_umath__struct_ufunc_tests.c.o
+[259/477] Compiling C object numpy/_core/_umath_tests.cpython-313-x86_64-linux-gnu.so.p/meson-generated__umath_tests.c.o
+[260/477] Linking static target numpy/_core/libunique_hash.a
+[261/477] Compiling C object numpy/_core/_operand_flag_tests.cpython-313-x86_64-linux-gnu.so.p/src_umath__operand_flag_tests.c.o
+[262/477] Compiling Cython source numpy/random/mtrand.pyx
+[263/477] Compiling C object numpy/_core/_rational_tests.cpython-313-x86_64-linux-gnu.so.p/src_umath__rational_tests.c.o
+[264/477] Compiling Cython source numpy/random/_generator.pyx
+[265/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/meson-generated_nditer_templ.c.o
+[266/477] Compiling C object numpy/_core/libloops_autovec.dispatch.h_X86_V3.a.p/meson-generated_loops_autovec.dispatch.c.o
+[267/477] Linking static target numpy/_core/lib_multiarray_umath_mtargets.a
+[268/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/meson-generated_scalartypes.c.o
+[269/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/meson-generated_einsum_sumprod.c.o
+[270/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_abstractdtypes.c.o
+[271/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_alloc.c.o
+[272/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_arrayobject.c.o
+[273/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/meson-generated_matmul.c.o
+[274/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_array_converter.c.o
+[275/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/meson-generated_loops.c.o
+[276/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_array_coercion.c.o
+[277/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_array_api_standard.c.o
+[278/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_array_assign_scalar.c.o
+[279/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/meson-generated_arraytypes.c.o
+[280/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_array_method.c.o
+[281/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_array_assign_array.c.o
+[282/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_arraywrap.c.o
+[283/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_arrayfunction_override.c.o
+[284/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_buffer.c.o
+[285/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_calculation.c.o
+[286/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_common_dtype.c.o
+[287/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_common.c.o
+[288/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_convert.c.o
+[289/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_conversion_utils.c.o
+[290/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_compiled_base.c.o
+[291/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_convert_datatype.c.o
+[292/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_datetime_strings.c.o
+[293/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_datetime_busday.c.o
+[294/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_ctors.c.o
+[295/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_datetime_busdaycal.c.o
+[296/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_dlpack.c.o
+[297/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_datetime.c.o
+../numpy/_core/src/multiarray/datetime.c: In function ‘days_to_month_number’:
+../numpy/_core/src/multiarray/datetime.c:212:15: warning: ‘dts.month’ may be used uninitialized [-Wmaybe-uninitialized]
+  212 |     return dts.month;
+      |            ~~~^~~~~~
+../numpy/_core/src/multiarray/datetime.c:210:24: note: ‘dts.month’ was declared here
+  210 |     npy_datetimestruct dts;
+      |                        ^~~
+[298/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_dtypemeta.c.o
+[299/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_dtype_traversal.c.o
+[300/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_descriptor.c.o
+[301/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_public_dtype_api.c.o
+[302/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_dragon4.c.o
+[303/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_flagsobject.c.o
+[304/477] Compiling C++ object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_einsum.cpp.o
+[305/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_dtype_transfer.c.o
+[306/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_hashdescr.c.o
+[307/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_getset.c.o
+[308/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_legacy_dtype_implementation.c.o
+[309/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/meson-generated_scalarmath.c.o
+[310/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_iterators.c.o
+[311/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_methods.c.o
+[312/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_mapping.c.o
+[313/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_nditer_api.c.o
+[314/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_item_selection.c.o
+[315/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_npy_static_data.c.o
+[316/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_nditer_pywrap.c.o
+[317/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_refcount.c.o
+[318/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_sequence.c.o
+[319/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_number.c.o
+[320/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_strfuncs.c.o
+[321/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_scalarapi.c.o
+[322/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_multiarraymodule.c.o
+[323/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_shape.c.o
+[324/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_nditer_constr.c.o
+[325/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_stringdtype_dtype.c.o
+[326/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_stringdtype_utf8_utils.c.o
+[327/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_temp_elide.c.o
+[328/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_vdot.c.o
+[329/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_stringdtype_static_string.c.o
+[330/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_usertypes.c.o
+[331/477] Compiling C++ object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_npysort_mergesort.cpp.o
+[332/477] Compiling C++ object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_npysort_heapsort.cpp.o
+[333/477] Compiling C++ object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_npysort_timsort_generic.cpp.o
+[334/477] Compiling C++ object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_npysort_quicksort_generic.cpp.o
+[335/477] Compiling C++ object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_stringdtype_casts.cpp.o
+[336/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_textreading_field_types.c.o
+[337/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_textreading_conversions.c.o
+[338/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_textreading_growth.c.o
+[339/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_textreading_readtext.c.o
+[340/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_textreading_rows.c.o
+[341/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_textreading_stream_pyobject.c.o
+[342/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_textreading_str_to_int.c.o
+[343/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_npymath_arm64_exports.c.o
+[344/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_fnv.c.o
+[345/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_common_array_assign.c.o
+[346/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_common_blas_utils.c.o
+[347/477] Compiling C++ object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_multiarray_textreading_tokenize.cpp.o
+[348/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_common_gil_utils.c.o
+[349/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_common_npy_argparse.c.o
+[350/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_common_npy_hashtable.c.o
+[351/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_common_mem_overlap.c.o
+[352/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_common_npy_import.c.o
+[353/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_common_npy_longdouble.c.o
+[354/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_common_ufunc_override.c.o
+[355/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_common_npy_cpu_features.c.o
+[356/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_common_numpyos.c.o
+[357/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_common_npy_cpu_dispatch.c.o
+[358/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_common_npy_sort.c.o
+[359/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_common_python_xerbla.c.o
+[360/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_common_cblasfuncs.c.o
+[361/477] Compiling C++ object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_npysort_binsearch.cpp.o
+[362/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_umath_ufunc_type_resolution.c.o
+[363/477] Compiling C++ object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_umath_dispatching.cpp.o
+[364/477] Compiling C++ object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_umath_clip.cpp.o
+[365/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_umath_extobj.c.o
+[366/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_umath_legacy_array_method.c.o
+[367/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_umath_override.c.o
+[368/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_umath_reduction.c.o
+[369/477] Compiling C++ object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_umath_real_imag_ufuncs.cpp.o
+[370/477] Compiling C++ object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_umath_special_integer_comparisons.cpp.o
+[371/477] Compiling C++ object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_npysort_selection.cpp.o
+[372/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_umath_ufunc_object.c.o
+[373/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_umath_wrapping_array_method.c.o
+[374/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_umath__scaled_float_dtype.c.o
+[375/477] Linking static target numpy/_core/lib_simd_mtargets.a
+[376/477] Compiling C object numpy/_core/_simd.cpython-313-x86_64-linux-gnu.so.p/src_common_npy_cpu_features.c.o
+[377/477] Compiling C object numpy/_core/_simd.cpython-313-x86_64-linux-gnu.so.p/src__simd__simd.c.o
+[378/477] Compiling C++ object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_umath_stringdtype_ufuncs.cpp.o
+[379/477] Compiling C object numpy/linalg/lapack_lite.cpython-313-x86_64-linux-gnu.so.p/lapack_litemodule.c.o
+[380/477] Compiling C object numpy/linalg/lapack_lite.cpython-313-x86_64-linux-gnu.so.p/lapack_lite_python_xerbla.c.o
+[381/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_umath_umathmodule.c.o
+[382/477] Compiling C object numpy/linalg/_umath_linalg.cpython-313-x86_64-linux-gnu.so.p/lapack_lite_python_xerbla.c.o
+[383/477] Linking static target numpy/random/libnpyrandom.a
+[384/477] Compiling C++ object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_umath_string_ufuncs.cpp.o
+[385/477] Compiling C object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/meson-generated_lowlevel_strided_loops.c.o
+[386/477] Compiling C++ object numpy/linalg/_umath_linalg.cpython-313-x86_64-linux-gnu.so.p/umath_linalg.cpp.o
+[387/477] Compiling C object numpy/random/_mt19937.cpython-313-x86_64-linux-gnu.so.p/src_mt19937_mt19937.c.o
+[388/477] Compiling C object numpy/random/_mt19937.cpython-313-x86_64-linux-gnu.so.p/src_mt19937_mt19937-jump.c.o
+[389/477] Compiling C object numpy/random/_mt19937.cpython-313-x86_64-linux-gnu.so.p/meson-generated__mt19937.pyx.c.o
+[390/477] Compiling C object numpy/random/_philox.cpython-313-x86_64-linux-gnu.so.p/src_philox_philox.c.o
+[391/477] Compiling C object numpy/random/_philox.cpython-313-x86_64-linux-gnu.so.p/meson-generated__philox.pyx.c.o
+[392/477] Compiling C object numpy/random/_pcg64.cpython-313-x86_64-linux-gnu.so.p/src_pcg64_pcg64.c.o
+[393/477] Compiling C object numpy/random/_bounded_integers.cpython-313-x86_64-linux-gnu.so.p/meson-generated__bounded_integers.pyx.c.o
+[394/477] Compiling C object numpy/random/_sfc64.cpython-313-x86_64-linux-gnu.so.p/src_sfc64_sfc64.c.o
+[395/477] Compiling C object numpy/random/_common.cpython-313-x86_64-linux-gnu.so.p/meson-generated__common.pyx.c.o
+[396/477] Compiling C object numpy/random/_pcg64.cpython-313-x86_64-linux-gnu.so.p/meson-generated__pcg64.pyx.c.o
+[397/477] Compiling C object numpy/random/_sfc64.cpython-313-x86_64-linux-gnu.so.p/meson-generated__sfc64.pyx.c.o
+[398/477] Compiling C object numpy/random/mtrand.cpython-313-x86_64-linux-gnu.so.p/src_distributions_distributions.c.o
+[399/477] Compiling C object numpy/random/mtrand.cpython-313-x86_64-linux-gnu.so.p/src_legacy_legacy-distributions.c.o
+[400/477] Generating numpy/generate-version with a custom command
+Saving version to numpy/version.py
+[401/477] Linking target numpy/_core/_multiarray_tests.cpython-313-x86_64-linux-gnu.so
+[402/477] Linking static target numpy/_core/lib_umath_tests.dispatch.h_baseline.a
+[403/477] Linking static target numpy/_core/lib_umath_tests.dispatch.h_X86_V3.a
+[404/477] Linking target numpy/_core/_umath_tests.cpython-313-x86_64-linux-gnu.so
+[405/477] Linking target numpy/_core/_rational_tests.cpython-313-x86_64-linux-gnu.so
+[406/477] Linking target numpy/_core/_struct_ufunc_tests.cpython-313-x86_64-linux-gnu.so
+[407/477] Linking target numpy/_core/_operand_flag_tests.cpython-313-x86_64-linux-gnu.so
+[408/477] Linking static target numpy/_core/libargfunc.dispatch.h_baseline.a
+[409/477] Linking static target numpy/_core/libargfunc.dispatch.h_X86_V4.a
+[410/477] Linking static target numpy/_core/libargfunc.dispatch.h_X86_V3.a
+[411/477] Linking static target numpy/_core/libx86_simd_argsort.dispatch.h_X86_V4.a
+[412/477] Linking static target numpy/_core/libx86_simd_argsort.dispatch.h_X86_V3.a
+[413/477] Linking static target numpy/_core/libx86_simd_qsort.dispatch.h_X86_V4.a
+[414/477] Linking static target numpy/_core/libx86_simd_qsort.dispatch.h_X86_V3.a
+[415/477] Linking static target numpy/_core/libx86_simd_qsort_16bit.dispatch.h_AVX512_SPR.a
+[416/477] Linking static target numpy/_core/libx86_simd_qsort_16bit.dispatch.h_AVX512_ICL.a
+[417/477] Linking static target numpy/_core/libloops_arithm_fp.dispatch.h_baseline.a
+[418/477] Linking static target numpy/_core/libloops_arithm_fp.dispatch.h_X86_V3.a
+[419/477] Linking static target numpy/_core/libloops_arithmetic.dispatch.h_baseline.a
+[420/477] Linking static target numpy/_core/libloops_arithmetic.dispatch.h_X86_V4.a
+[421/477] Linking static target numpy/_core/libloops_arithmetic.dispatch.h_X86_V3.a
+[422/477] Linking static target numpy/_core/libloops_comparison.dispatch.h_baseline.a
+[423/477] Linking static target numpy/_core/libloops_comparison.dispatch.h_X86_V4.a
+[424/477] Linking static target numpy/_core/libloops_comparison.dispatch.h_X86_V3.a
+[425/477] Linking static target numpy/_core/libloops_exponent_log.dispatch.h_baseline.a
+[426/477] Linking static target numpy/_core/libloops_exponent_log.dispatch.h_X86_V4.a
+[427/477] Linking static target numpy/_core/libloops_exponent_log.dispatch.h_X86_V3.a
+[428/477] Linking static target numpy/_core/libloops_hyperbolic.dispatch.h_baseline.a
+[429/477] Linking static target numpy/_core/libloops_hyperbolic.dispatch.h_X86_V4.a
+[430/477] Linking static target numpy/_core/libloops_hyperbolic.dispatch.h_X86_V3.a
+[431/477] Linking static target numpy/_core/libloops_logical.dispatch.h_baseline.a
+[432/477] Linking static target numpy/_core/libloops_logical.dispatch.h_X86_V4.a
+[433/477] Linking static target numpy/_core/libloops_logical.dispatch.h_X86_V3.a
+[434/477] Linking static target numpy/_core/libloops_minmax.dispatch.h_baseline.a
+[435/477] Linking static target numpy/_core/libloops_minmax.dispatch.h_X86_V4.a
+[436/477] Linking static target numpy/_core/libloops_minmax.dispatch.h_X86_V3.a
+[437/477] Linking static target numpy/_core/libloops_modulo.dispatch.h_baseline.a
+[438/477] Linking static target numpy/_core/libloops_trigonometric.dispatch.h_baseline.a
+[439/477] Linking static target numpy/_core/libloops_trigonometric.dispatch.h_X86_V4.a
+[440/477] Linking static target numpy/_core/libloops_trigonometric.dispatch.h_X86_V3.a
+[441/477] Linking static target numpy/_core/libloops_umath_fp.dispatch.h_baseline.a
+[442/477] Linking static target numpy/_core/libloops_umath_fp.dispatch.h_X86_V4.a
+[443/477] Linking static target numpy/_core/libloops_unary.dispatch.h_baseline.a
+[444/477] Linking static target numpy/_core/libloops_unary.dispatch.h_X86_V4.a
+[445/477] Linking static target numpy/_core/libloops_unary.dispatch.h_X86_V3.a
+[446/477] Linking static target numpy/_core/libloops_unary_fp.dispatch.h_baseline.a
+[447/477] Linking static target numpy/_core/libloops_unary_fp_le.dispatch.h_baseline.a
+[448/477] Linking static target numpy/_core/libloops_unary_complex.dispatch.h_baseline.a
+[449/477] Linking static target numpy/_core/libloops_unary_complex.dispatch.h_X86_V4.a
+[450/477] Linking static target numpy/_core/libloops_unary_complex.dispatch.h_X86_V3.a
+[451/477] Linking static target numpy/_core/libloops_autovec.dispatch.h_baseline.a
+[452/477] Linking static target numpy/_core/libloops_autovec.dispatch.h_X86_V3.a
+[453/477] Linking static target numpy/_core/libloops_half.dispatch.h_baseline.a
+[454/477] Linking static target numpy/_core/libloops_half.dispatch.h_AVX512_SPR.a
+[455/477] Linking static target numpy/_core/libloops_half.dispatch.h_X86_V4.a
+[456/477] Linking static target numpy/_core/lib_simd.dispatch.h_baseline.a
+[457/477] Linking static target numpy/_core/lib_simd.dispatch.h_X86_V3.a
+[458/477] Linking static target numpy/_core/lib_simd.dispatch.h_X86_V4.a
+[459/477] Linking target numpy/_core/_simd.cpython-313-x86_64-linux-gnu.so
+[460/477] Linking target numpy/linalg/lapack_lite.cpython-313-x86_64-linux-gnu.so
+[461/477] Linking target numpy/linalg/_umath_linalg.cpython-313-x86_64-linux-gnu.so
+[462/477] Linking target numpy/random/_bounded_integers.cpython-313-x86_64-linux-gnu.so
+[463/477] Linking target numpy/random/_common.cpython-313-x86_64-linux-gnu.so
+[464/477] Linking target numpy/random/_mt19937.cpython-313-x86_64-linux-gnu.so
+[465/477] Linking target numpy/random/_philox.cpython-313-x86_64-linux-gnu.so
+[466/477] Linking target numpy/random/_pcg64.cpython-313-x86_64-linux-gnu.so
+[467/477] Linking target numpy/random/_sfc64.cpython-313-x86_64-linux-gnu.so
+[468/477] Compiling C++ object numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so.p/src_npysort_npysort_methods.cpp.o
+[469/477] Linking target numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so
+[470/477] Compiling C object numpy/random/bit_generator.cpython-313-x86_64-linux-gnu.so.p/meson-generated_bit_generator.pyx.c.o
+[471/477] Linking target numpy/random/bit_generator.cpython-313-x86_64-linux-gnu.so
+[472/477] Compiling C++ object numpy/fft/_pocketfft_umath.cpython-313-x86_64-linux-gnu.so.p/_pocketfft_umath.cpp.o
+[473/477] Linking target numpy/fft/_pocketfft_umath.cpython-313-x86_64-linux-gnu.so
+[474/477] Compiling C object numpy/random/mtrand.cpython-313-x86_64-linux-gnu.so.p/meson-generated_mtrand.pyx.c.o
+[475/477] Linking target numpy/random/mtrand.cpython-313-x86_64-linux-gnu.so
+[476/477] Compiling C object numpy/random/_generator.cpython-313-x86_64-linux-gnu.so.p/meson-generated__generator.pyx.c.o
+[477/477] Linking target numpy/random/_generator.cpython-313-x86_64-linux-gnu.so
+[1/902] /project/build/numpy/version.py
+[2/902] /project/build/numpy/_core/libnpymath.a
+[3/902] /project/build/numpy/_core/__multiarray_api.c
+[4/902] /project/build/numpy/_core/__multiarray_api.h
+[5/902] /project/build/numpy/_core/__ufunc_api.c
+[6/902] /project/build/numpy/_core/__ufunc_api.h
+[7/902] /project/build/numpy/_core/_multiarray_tests.cpython-313-x86_64-linux-gnu.so
+[8/902] /project/build/numpy/_core/_umath_tests.cpython-313-x86_64-linux-gnu.so
+[9/902] /project/build/numpy/_core/_rational_tests.cpython-313-x86_64-linux-gnu.so
+[10/902] /project/build/numpy/_core/_struct_ufunc_tests.cpython-313-x86_64-linux-gnu.so
+[11/902] /project/build/numpy/_core/_operand_flag_tests.cpython-313-x86_64-linux-gnu.so
+[12/902] /project/build/numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so
+[13/902] /project/build/numpy/_core/_simd.cpython-313-x86_64-linux-gnu.so
+[14/902] /project/build/numpy/fft/_pocketfft_umath.cpython-313-x86_64-linux-gnu.so
+[15/902] /project/build/numpy/linalg/lapack_lite.cpython-313-x86_64-linux-gnu.so
+[16/902] /project/build/numpy/linalg/_umath_linalg.cpython-313-x86_64-linux-gnu.so
+[17/902] /project/build/numpy/random/libnpyrandom.a
+[18/902] /project/build/numpy/random/_bounded_integers.pxd
+[19/902] /project/build/numpy/random/_bounded_integers.cpython-313-x86_64-linux-gnu.so
+[20/902] /project/build/numpy/random/_common.cpython-313-x86_64-linux-gnu.so
+[21/902] /project/build/numpy/random/_mt19937.cpython-313-x86_64-linux-gnu.so
+[22/902] /project/build/numpy/random/_philox.cpython-313-x86_64-linux-gnu.so
+[23/902] /project/build/numpy/random/_pcg64.cpython-313-x86_64-linux-gnu.so
+[24/902] /project/build/numpy/random/_sfc64.cpython-313-x86_64-linux-gnu.so
+[25/902] /project/build/numpy/random/bit_generator.cpython-313-x86_64-linux-gnu.so
+[26/902] /project/build/numpy/random/_generator.cpython-313-x86_64-linux-gnu.so
+[27/902] /project/build/numpy/random/mtrand.cpython-313-x86_64-linux-gnu.so
+[28/902] /project/numpy/__init__.cython-30.pxd
+[29/902] /project/numpy/__init__.pxd
+[30/902] /project/numpy/__init__.py
+[31/902] /project/numpy/__init__.pyi
+[32/902] /project/numpy/__config__.pyi
+[33/902] /project/numpy/_array_api_info.py
+[34/902] /project/numpy/_array_api_info.pyi
+[35/902] /project/numpy/_configtool.py
+[36/902] /project/numpy/_configtool.pyi
+[37/902] /project/numpy/_distributor_init.py
+[38/902] /project/numpy/_distributor_init.pyi
+[39/902] /project/numpy/_globals.py
+[40/902] /project/numpy/_globals.pyi
+[41/902] /project/numpy/_pytesttester.py
+[42/902] /project/numpy/_pytesttester.pyi
+[43/902] /project/numpy/_expired_attrs_2_0.py
+[44/902] /project/numpy/_expired_attrs_2_0.pyi
+[45/902] /project/numpy/conftest.py
+[46/902] /project/numpy/exceptions.py
+[47/902] /project/numpy/exceptions.pyi
+[48/902] /project/numpy/dtypes.py
+[49/902] /project/numpy/dtypes.pyi
+[50/902] /project/numpy/matlib.py
+[51/902] /project/numpy/matlib.pyi
+[52/902] /project/numpy/py.typed
+[53/902] /project/numpy/version.pyi
+[54/902] /project/numpy/_core/__init__.py
+[55/902] /project/numpy/_core/__init__.pyi
+[56/902] /project/numpy/_core/_add_newdocs.py
+[57/902] /project/numpy/_core/_add_newdocs.pyi
+[58/902] /project/numpy/_core/_add_newdocs_scalars.py
+[59/902] /project/numpy/_core/_add_newdocs_scalars.pyi
+[60/902] /project/numpy/_core/_asarray.py
+[61/902] /project/numpy/_core/_asarray.pyi
+[62/902] /project/numpy/_core/_dtype.py
+[63/902] /project/numpy/_core/_dtype.pyi
+[64/902] /project/numpy/_core/_dtype_ctypes.py
+[65/902] /project/numpy/_core/_dtype_ctypes.pyi
+[66/902] /project/numpy/_core/_exceptions.py
+[67/902] /project/numpy/_core/_exceptions.pyi
+[68/902] /project/numpy/_core/_internal.py
+[69/902] /project/numpy/_core/_internal.pyi
+[70/902] /project/numpy/_core/_methods.py
+[71/902] /project/numpy/_core/_methods.pyi
+[72/902] /project/numpy/_core/_simd.pyi
+[73/902] /project/numpy/_core/_string_helpers.py
+[74/902] /project/numpy/_core/_string_helpers.pyi
+[75/902] /project/numpy/_core/_type_aliases.py
+[76/902] /project/numpy/_core/_type_aliases.pyi
+[77/902] /project/numpy/_core/_ufunc_config.py
+[78/902] /project/numpy/_core/_ufunc_config.pyi
+[79/902] /project/numpy/_core/_umath_tests.pyi
+[80/902] /project/numpy/_core/arrayprint.py
+[81/902] /project/numpy/_core/arrayprint.pyi
+[82/902] /project/numpy/_core/cversions.py
+[83/902] /project/numpy/_core/defchararray.py
+[84/902] /project/numpy/_core/defchararray.pyi
+[85/902] /project/numpy/_core/einsumfunc.py
+[86/902] /project/numpy/_core/einsumfunc.pyi
+[87/902] /project/numpy/_core/fromnumeric.py
+[88/902] /project/numpy/_core/fromnumeric.pyi
+[89/902] /project/numpy/_core/function_base.py
+[90/902] /project/numpy/_core/function_base.pyi
+[91/902] /project/numpy/_core/getlimits.py
+[92/902] /project/numpy/_core/getlimits.pyi
+[93/902] /project/numpy/_core/memmap.py
+[94/902] /project/numpy/_core/memmap.pyi
+[95/902] /project/numpy/_core/multiarray.py
+[96/902] /project/numpy/_core/multiarray.pyi
+[97/902] /project/numpy/_core/numeric.py
+[98/902] /project/numpy/_core/numeric.pyi
+[99/902] /project/numpy/_core/numerictypes.py
+[100/902] /project/numpy/_core/numerictypes.pyi
+[101/902] /project/numpy/_core/overrides.py
+[102/902] /project/numpy/_core/overrides.pyi
+[103/902] /project/numpy/_core/printoptions.py
+[104/902] /project/numpy/_core/printoptions.pyi
+[105/902] /project/numpy/_core/records.py
+[106/902] /project/numpy/_core/records.pyi
+[107/902] /project/numpy/_core/shape_base.py
+[108/902] /project/numpy/_core/shape_base.pyi
+[109/902] /project/numpy/_core/strings.py
+[110/902] /project/numpy/_core/strings.pyi
+[111/902] /project/numpy/_core/umath.py
+[112/902] /project/numpy/_core/umath.pyi
+[113/902] /project/numpy/_core/include/numpy/_neighborhood_iterator_imp.h
+[114/902] /project/numpy/_core/include/numpy/_public_dtype_api_table.h
+[115/902] /project/numpy/_core/include/numpy/arrayobject.h
+[116/902] /project/numpy/_core/include/numpy/arrayscalars.h
+[117/902] /project/numpy/_core/include/numpy/dtype_api.h
+[118/902] /project/numpy/_core/include/numpy/halffloat.h
+[119/902] /project/numpy/_core/include/numpy/ndarrayobject.h
+[120/902] /project/numpy/_core/include/numpy/ndarraytypes.h
+[121/902] /project/numpy/_core/include/numpy/npy_2_compat.h
+[122/902] /project/numpy/_core/include/numpy/npy_2_complexcompat.h
+[123/902] /project/numpy/_core/include/numpy/npy_3kcompat.h
+[124/902] /project/numpy/_core/include/numpy/npy_common.h
+[125/902] /project/numpy/_core/include/numpy/npy_cpu.h
+[126/902] /project/numpy/_core/include/numpy/npy_endian.h
+[127/902] /project/numpy/_core/include/numpy/npy_math.h
+[128/902] /project/numpy/_core/include/numpy/npy_no_deprecated_api.h
+[129/902] /project/numpy/_core/include/numpy/npy_os.h
+[130/902] /project/numpy/_core/include/numpy/numpyconfig.h
+[131/902] /project/numpy/_core/include/numpy/ufuncobject.h
+[132/902] /project/numpy/_core/include/numpy/utils.h
+[133/902] /project/numpy/_core/include/numpy/random/bitgen.h
+[134/902] /project/numpy/_core/include/numpy/random/distributions.h
+[135/902] /project/numpy/_core/include/numpy/libdivide/libdivide.h
+[136/902] /project/numpy/_core/include/numpy/libdivide/LICENSE.txt
+[137/902] /project/numpy/fft/__init__.py
+[138/902] /project/numpy/fft/__init__.pyi
+[139/902] /project/numpy/fft/_pocketfft.py
+[140/902] /project/numpy/fft/_pocketfft.pyi
+[141/902] /project/numpy/fft/_helper.py
+[142/902] /project/numpy/fft/_helper.pyi
+[143/902] /project/numpy/fft/tests/__init__.py
+[144/902] /project/numpy/fft/tests/test_helper.py
+[145/902] /project/numpy/fft/tests/test_pocketfft.py
+[146/902] /project/numpy/linalg/__init__.py
+[147/902] /project/numpy/linalg/__init__.pyi
+[148/902] /project/numpy/linalg/_linalg.py
+[149/902] /project/numpy/linalg/_linalg.pyi
+[150/902] /project/numpy/linalg/_umath_linalg.pyi
+[151/902] /project/numpy/linalg/lapack_lite.pyi
+[152/902] /project/numpy/linalg/tests/__init__.py
+[153/902] /project/numpy/linalg/tests/test_deprecations.py
+[154/902] /project/numpy/linalg/tests/test_linalg.py
+[155/902] /project/numpy/linalg/tests/test_regression.py
+[156/902] /project/numpy/random/__init__.pxd
+[157/902] /project/numpy/random/__init__.py
+[158/902] /project/numpy/random/__init__.pyi
+[159/902] /project/numpy/random/_bounded_integers.pyi
+[160/902] /project/numpy/random/_common.pxd
+[161/902] /project/numpy/random/_common.pyi
+[162/902] /project/numpy/random/_generator.pyi
+[163/902] /project/numpy/random/_mt19937.pyi
+[164/902] /project/numpy/random/_pcg64.pyi
+[165/902] /project/numpy/random/_pickle.py
+[166/902] /project/numpy/random/_pickle.pyi
+[167/902] /project/numpy/random/_philox.pyi
+[168/902] /project/numpy/random/_sfc64.pyi
+[169/902] /project/numpy/random/bit_generator.pxd
+[170/902] /project/numpy/random/bit_generator.pyi
+[171/902] /project/numpy/random/c_distributions.pxd
+[172/902] /project/numpy/random/LICENSE.md
+[173/902] /project/numpy/random/mtrand.pyi
+[174/902] /project/numpy/random/tests/__init__.py
+[175/902] /project/numpy/random/tests/test_direct.py
+[176/902] /project/numpy/random/tests/test_extending.py
+[177/902] /project/numpy/random/tests/test_generator_mt19937.py
+[178/902] /project/numpy/random/tests/test_generator_mt19937_regressions.py
+[179/902] /project/numpy/random/tests/test_random.py
+[180/902] /project/numpy/random/tests/test_randomstate.py
+[181/902] /project/numpy/random/tests/test_randomstate_regression.py
+[182/902] /project/numpy/random/tests/test_regression.py
+[183/902] /project/numpy/random/tests/test_seed_sequence.py
+[184/902] /project/numpy/random/tests/test_smoke.py
+[185/902] /project/numpy/random/tests/data/__init__.py
+[186/902] /project/numpy/random/tests/data/mt19937-testset-1.csv
+[187/902] /project/numpy/random/tests/data/mt19937-testset-2.csv
+[188/902] /project/numpy/random/tests/data/pcg64-testset-1.csv
+[189/902] /project/numpy/random/tests/data/pcg64-testset-2.csv
+[190/902] /project/numpy/random/tests/data/pcg64dxsm-testset-1.csv
+[191/902] /project/numpy/random/tests/data/pcg64dxsm-testset-2.csv
+[192/902] /project/numpy/random/tests/data/philox-testset-1.csv
+[193/902] /project/numpy/random/tests/data/philox-testset-2.csv
+[194/902] /project/numpy/random/tests/data/sfc64-testset-1.csv
+[195/902] /project/numpy/random/tests/data/sfc64-testset-2.csv
+[196/902] /project/numpy/random/tests/data/sfc64_np126.pkl.gz
+[197/902] /project/numpy/random/tests/data/generator_pcg64_np126.pkl.gz
+[198/902] /project/numpy/random/tests/data/generator_pcg64_np121.pkl.gz
+[199/902] /project/numpy/random/_examples/cffi/extending.py
+[200/902] /project/numpy/random/_examples/cffi/parse.py
+[201/902] /project/numpy/random/_examples/cython/extending.pyx
+[202/902] /project/numpy/random/_examples/cython/extending_distributions.pyx
+[203/902] /project/numpy/random/_examples/cython/meson.build
+[204/902] /project/numpy/random/_examples/numba/extending.py
+[205/902] /project/numpy/random/_examples/numba/extending_distributions.py
+[206/902] /project/build/numpy/__config__.py
+[207/902] /project/build/numpy/_core/_numpyconfig.h
+[208/902] /project/build/numpy/_core/numpy.pc
+[209/902] /project/numpy/_pyinstaller/__init__.py
+[210/902] /project/numpy/_pyinstaller/__init__.pyi
+[211/902] /project/numpy/_pyinstaller/hook-numpy.py
+[212/902] /project/numpy/_pyinstaller/hook-numpy.pyi
+[213/902] /project/numpy/_pyinstaller/tests/__init__.py
+[214/902] /project/numpy/_pyinstaller/tests/pyinstaller-smoke.py
+[215/902] /project/numpy/_pyinstaller/tests/test_pyinstaller.py
+[216/902] /project/numpy/_typing/__init__.py
+[217/902] /project/numpy/_typing/_add_docstring.py
+[218/902] /project/numpy/_typing/_array_like.py
+[219/902] /project/numpy/_typing/_char_codes.py
+[220/902] /project/numpy/_typing/_dtype_like.py
+[221/902] /project/numpy/_typing/_extended_precision.py
+[222/902] /project/numpy/_typing/_nbit.py
+[223/902] /project/numpy/_typing/_nbit_base.py
+[224/902] /project/numpy/_typing/_nbit_base.pyi
+[225/902] /project/numpy/_typing/_nested_sequence.py
+[226/902] /project/numpy/_typing/_scalars.py
+[227/902] /project/numpy/_typing/_shape.py
+[228/902] /project/numpy/_typing/_ufunc.py
+[229/902] /project/numpy/_typing/_ufunc.pyi
+[230/902] /project/numpy/_utils/__init__.py
+[231/902] /project/numpy/_utils/__init__.pyi
+[232/902] /project/numpy/_utils/_conversions.py
+[233/902] /project/numpy/_utils/_conversions.pyi
+[234/902] /project/numpy/_utils/_inspect.py
+[235/902] /project/numpy/_utils/_inspect.pyi
+[236/902] /project/numpy/_utils/_pep440.py
+[237/902] /project/numpy/_utils/_pep440.pyi
+[238/902] /project/numpy/ctypeslib/__init__.py
+[239/902] /project/numpy/ctypeslib/__init__.pyi
+[240/902] /project/numpy/ctypeslib/_ctypeslib.py
+[241/902] /project/numpy/ctypeslib/_ctypeslib.pyi
+[242/902] /project/numpy/doc/ufuncs.py
+[243/902] /project/numpy/f2py/__init__.py
+[244/902] /project/numpy/f2py/__init__.pyi
+[245/902] /project/numpy/f2py/__main__.py
+[246/902] /project/numpy/f2py/__version__.py
+[247/902] /project/numpy/f2py/__version__.pyi
+[248/902] /project/numpy/f2py/_isocbind.py
+[249/902] /project/numpy/f2py/_isocbind.pyi
+[250/902] /project/numpy/f2py/_src_pyf.py
+[251/902] /project/numpy/f2py/_src_pyf.pyi
+[252/902] /project/numpy/f2py/auxfuncs.py
+[253/902] /project/numpy/f2py/auxfuncs.pyi
+[254/902] /project/numpy/f2py/capi_maps.py
+[255/902] /project/numpy/f2py/capi_maps.pyi
+[256/902] /project/numpy/f2py/cb_rules.py
+[257/902] /project/numpy/f2py/cb_rules.pyi
+[258/902] /project/numpy/f2py/cfuncs.py
+[259/902] /project/numpy/f2py/cfuncs.pyi
+[260/902] /project/numpy/f2py/common_rules.py
+[261/902] /project/numpy/f2py/common_rules.pyi
+[262/902] /project/numpy/f2py/crackfortran.py
+[263/902] /project/numpy/f2py/crackfortran.pyi
+[264/902] /project/numpy/f2py/diagnose.py
+[265/902] /project/numpy/f2py/diagnose.pyi
+[266/902] /project/numpy/f2py/f2py2e.py
+[267/902] /project/numpy/f2py/f2py2e.pyi
+[268/902] /project/numpy/f2py/f90mod_rules.py
+[269/902] /project/numpy/f2py/f90mod_rules.pyi
+[270/902] /project/numpy/f2py/func2subr.py
+[271/902] /project/numpy/f2py/func2subr.pyi
+[272/902] /project/numpy/f2py/rules.py
+[273/902] /project/numpy/f2py/rules.pyi
+[274/902] /project/numpy/f2py/setup.cfg
+[275/902] /project/numpy/f2py/symbolic.py
+[276/902] /project/numpy/f2py/symbolic.pyi
+[277/902] /project/numpy/f2py/use_rules.py
+[278/902] /project/numpy/f2py/use_rules.pyi
+[279/902] /project/numpy/f2py/_backends/__init__.py
+[280/902] /project/numpy/f2py/_backends/__init__.pyi
+[281/902] /project/numpy/f2py/_backends/_backend.py
+[282/902] /project/numpy/f2py/_backends/_backend.pyi
+[283/902] /project/numpy/f2py/_backends/_meson.py
+[284/902] /project/numpy/f2py/_backends/_meson.pyi
+[285/902] /project/numpy/f2py/_backends/meson.build.template
+[286/902] /project/numpy/f2py/src/fortranobject.c
+[287/902] /project/numpy/f2py/src/fortranobject.h
+[288/902] /project/numpy/f2py/tests/__init__.py
+[289/902] /project/numpy/f2py/tests/test_abstract_interface.py
+[290/902] /project/numpy/f2py/tests/test_array_from_pyobj.py
+[291/902] /project/numpy/f2py/tests/test_assumed_shape.py
+[292/902] /project/numpy/f2py/tests/test_block_docstring.py
+[293/902] /project/numpy/f2py/tests/test_callback.py
+[294/902] /project/numpy/f2py/tests/test_capi_maps.py
+[295/902] /project/numpy/f2py/tests/test_character.py
+[296/902] /project/numpy/f2py/tests/test_common.py
+[297/902] /project/numpy/f2py/tests/test_crackfortran.py
+[298/902] /project/numpy/f2py/tests/test_data.py
+[299/902] /project/numpy/f2py/tests/test_docs.py
+[300/902] /project/numpy/f2py/tests/test_f2cmap.py
+[301/902] /project/numpy/f2py/tests/test_f2py2e.py
+[302/902] /project/numpy/f2py/tests/test_inplace.py
+[303/902] /project/numpy/f2py/tests/test_isoc.py
+[304/902] /project/numpy/f2py/tests/test_kind.py
+[305/902] /project/numpy/f2py/tests/test_mixed.py
+[306/902] /project/numpy/f2py/tests/test_modules.py
+[307/902] /project/numpy/f2py/tests/test_parameter.py
+[308/902] /project/numpy/f2py/tests/test_pyf_src.py
+[309/902] /project/numpy/f2py/tests/test_quoted_character.py
+[310/902] /project/numpy/f2py/tests/test_regression.py
+[311/902] /project/numpy/f2py/tests/test_return_character.py
+[312/902] /project/numpy/f2py/tests/test_return_complex.py
+[313/902] /project/numpy/f2py/tests/test_return_integer.py
+[314/902] /project/numpy/f2py/tests/test_return_logical.py
+[315/902] /project/numpy/f2py/tests/test_return_real.py
+[316/902] /project/numpy/f2py/tests/test_routines.py
+[317/902] /project/numpy/f2py/tests/test_semicolon_split.py
+[318/902] /project/numpy/f2py/tests/test_size.py
+[319/902] /project/numpy/f2py/tests/test_string.py
+[320/902] /project/numpy/f2py/tests/test_symbolic.py
+[321/902] /project/numpy/f2py/tests/test_value_attrspec.py
+[322/902] /project/numpy/f2py/tests/util.py
+[323/902] /project/numpy/f2py/tests/src/abstract_interface/foo.f90
+[324/902] /project/numpy/f2py/tests/src/abstract_interface/gh18403_mod.f90
+[325/902] /project/numpy/f2py/tests/src/array_from_pyobj/wrapmodule.c
+[326/902] /project/numpy/f2py/tests/src/assumed_shape/.f2py_f2cmap
+[327/902] /project/numpy/f2py/tests/src/assumed_shape/foo_free.f90
+[328/902] /project/numpy/f2py/tests/src/assumed_shape/foo_mod.f90
+[329/902] /project/numpy/f2py/tests/src/assumed_shape/foo_use.f90
+[330/902] /project/numpy/f2py/tests/src/assumed_shape/precision.f90
+[331/902] /project/numpy/f2py/tests/src/block_docstring/foo.f
+[332/902] /project/numpy/f2py/tests/src/callback/foo.f
+[333/902] /project/numpy/f2py/tests/src/callback/gh17797.f90
+[334/902] /project/numpy/f2py/tests/src/callback/gh18335.f90
+[335/902] /project/numpy/f2py/tests/src/callback/gh25211.f
+[336/902] /project/numpy/f2py/tests/src/callback/gh25211.pyf
+[337/902] /project/numpy/f2py/tests/src/callback/gh26681.f90
+[338/902] /project/numpy/f2py/tests/src/cli/gh_22819.pyf
+[339/902] /project/numpy/f2py/tests/src/cli/hi77.f
+[340/902] /project/numpy/f2py/tests/src/cli/hiworld.f90
+[341/902] /project/numpy/f2py/tests/src/common/block.f
+[342/902] /project/numpy/f2py/tests/src/common/gh19161.f90
+[343/902] /project/numpy/f2py/tests/src/crackfortran/accesstype.f90
+[344/902] /project/numpy/f2py/tests/src/crackfortran/common_with_division.f
+[345/902] /project/numpy/f2py/tests/src/crackfortran/data_common.f
+[346/902] /project/numpy/f2py/tests/src/crackfortran/data_multiplier.f
+[347/902] /project/numpy/f2py/tests/src/crackfortran/data_stmts.f90
+[348/902] /project/numpy/f2py/tests/src/crackfortran/data_with_comments.f
+[349/902] /project/numpy/f2py/tests/src/crackfortran/foo_deps.f90
+[350/902] /project/numpy/f2py/tests/src/crackfortran/gh15035.f
+[351/902] /project/numpy/f2py/tests/src/crackfortran/gh17859.f
+[352/902] /project/numpy/f2py/tests/src/crackfortran/gh22648.pyf
+[353/902] /project/numpy/f2py/tests/src/crackfortran/gh23533.f
+[354/902] /project/numpy/f2py/tests/src/crackfortran/gh23598.f90
+[355/902] /project/numpy/f2py/tests/src/crackfortran/gh23598Warn.f90
+[356/902] /project/numpy/f2py/tests/src/crackfortran/gh23879.f90
+[357/902] /project/numpy/f2py/tests/src/crackfortran/gh27697.f90
+[358/902] /project/numpy/f2py/tests/src/crackfortran/gh2848.f90
+[359/902] /project/numpy/f2py/tests/src/crackfortran/operators.f90
+[360/902] /project/numpy/f2py/tests/src/crackfortran/privatemod.f90
+[361/902] /project/numpy/f2py/tests/src/crackfortran/publicmod.f90
+[362/902] /project/numpy/f2py/tests/src/crackfortran/pubprivmod.f90
+[363/902] /project/numpy/f2py/tests/src/crackfortran/unicode_comment.f90
+[364/902] /project/numpy/f2py/tests/src/f2cmap/.f2py_f2cmap
+[365/902] /project/numpy/f2py/tests/src/f2cmap/isoFortranEnvMap.f90
+[366/902] /project/numpy/f2py/tests/src/inplace/foo.f
+[367/902] /project/numpy/f2py/tests/src/isocintrin/isoCtests.f90
+[368/902] /project/numpy/f2py/tests/src/kind/foo.f90
+[369/902] /project/numpy/f2py/tests/src/mixed/foo.f
+[370/902] /project/numpy/f2py/tests/src/mixed/foo_fixed.f90
+[371/902] /project/numpy/f2py/tests/src/mixed/foo_free.f90
+[372/902] /project/numpy/f2py/tests/src/modules/module_data_docstring.f90
+[373/902] /project/numpy/f2py/tests/src/modules/use_modules.f90
+[374/902] /project/numpy/f2py/tests/src/modules/gh25337/data.f90
+[375/902] /project/numpy/f2py/tests/src/modules/gh25337/use_data.f90
+[376/902] /project/numpy/f2py/tests/src/modules/gh26920/two_mods_with_no_public_entities.f90
+[377/902] /project/numpy/f2py/tests/src/modules/gh26920/two_mods_with_one_public_routine.f90
+[378/902] /project/numpy/f2py/tests/src/negative_bounds/issue_20853.f90
+[379/902] /project/numpy/f2py/tests/src/parameter/constant_array.f90
+[380/902] /project/numpy/f2py/tests/src/parameter/constant_both.f90
+[381/902] /project/numpy/f2py/tests/src/parameter/constant_compound.f90
+[382/902] /project/numpy/f2py/tests/src/parameter/constant_integer.f90
+[383/902] /project/numpy/f2py/tests/src/parameter/constant_non_compound.f90
+[384/902] /project/numpy/f2py/tests/src/parameter/constant_real.f90
+[385/902] /project/numpy/f2py/tests/src/quoted_character/foo.f
+[386/902] /project/numpy/f2py/tests/src/regression/AB.inc
+[387/902] /project/numpy/f2py/tests/src/regression/assignOnlyModule.f90
+[388/902] /project/numpy/f2py/tests/src/regression/complex_struct_compat.f90
+[389/902] /project/numpy/f2py/tests/src/regression/complex_struct_compat.pyf
+[390/902] /project/numpy/f2py/tests/src/regression/datonly.f90
+[391/902] /project/numpy/f2py/tests/src/regression/f77comments.f
+[392/902] /project/numpy/f2py/tests/src/regression/f77fixedform.f95
+[393/902] /project/numpy/f2py/tests/src/regression/f90continuation.f90
+[394/902] /project/numpy/f2py/tests/src/regression/incfile.f90
+[395/902] /project/numpy/f2py/tests/src/regression/inout.f90
+[396/902] /project/numpy/f2py/tests/src/regression/lower_f2py_fortran.f90
+[397/902] /project/numpy/f2py/tests/src/regression/mod_derived_types.f90
+[398/902] /project/numpy/f2py/tests/src/return_character/foo77.f
+[399/902] /project/numpy/f2py/tests/src/return_character/foo90.f90
+[400/902] /project/numpy/f2py/tests/src/return_complex/foo77.f
+[401/902] /project/numpy/f2py/tests/src/return_complex/foo90.f90
+[402/902] /project/numpy/f2py/tests/src/return_integer/foo77.f
+[403/902] /project/numpy/f2py/tests/src/return_integer/foo90.f90
+[404/902] /project/numpy/f2py/tests/src/return_logical/foo77.f
+[405/902] /project/numpy/f2py/tests/src/return_logical/foo90.f90
+[406/902] /project/numpy/f2py/tests/src/return_real/foo77.f
+[407/902] /project/numpy/f2py/tests/src/return_real/foo90.f90
+[408/902] /project/numpy/f2py/tests/src/routines/funcfortranname.f
+[409/902] /project/numpy/f2py/tests/src/routines/funcfortranname.pyf
+[410/902] /project/numpy/f2py/tests/src/routines/subrout.f
+[411/902] /project/numpy/f2py/tests/src/routines/subrout.pyf
+[412/902] /project/numpy/f2py/tests/src/size/foo.f90
+[413/902] /project/numpy/f2py/tests/src/string/char.f90
+[414/902] /project/numpy/f2py/tests/src/string/fixed_string.f90
+[415/902] /project/numpy/f2py/tests/src/string/gh24008.f
+[416/902] /project/numpy/f2py/tests/src/string/gh24662.f90
+[417/902] /project/numpy/f2py/tests/src/string/gh25286.f90
+[418/902] /project/numpy/f2py/tests/src/string/gh25286.pyf
+[419/902] /project/numpy/f2py/tests/src/string/gh25286_bc.pyf
+[420/902] /project/numpy/f2py/tests/src/string/scalar_string.f90
+[421/902] /project/numpy/f2py/tests/src/string/string.f
+[422/902] /project/numpy/f2py/tests/src/value_attrspec/gh21665.f90
+[423/902] /project/numpy/lib/__init__.py
+[424/902] /project/numpy/lib/__init__.pyi
+[425/902] /project/numpy/lib/_array_utils_impl.py
+[426/902] /project/numpy/lib/_array_utils_impl.pyi
+[427/902] /project/numpy/lib/_arraypad_impl.py
+[428/902] /project/numpy/lib/_arraypad_impl.pyi
+[429/902] /project/numpy/lib/_arraysetops_impl.py
+[430/902] /project/numpy/lib/_arraysetops_impl.pyi
+[431/902] /project/numpy/lib/_arrayterator_impl.py
+[432/902] /project/numpy/lib/_arrayterator_impl.pyi
+[433/902] /project/numpy/lib/_datasource.py
+[434/902] /project/numpy/lib/_datasource.pyi
+[435/902] /project/numpy/lib/_format_impl.py
+[436/902] /project/numpy/lib/_format_impl.pyi
+[437/902] /project/numpy/lib/_function_base_impl.py
+[438/902] /project/numpy/lib/_function_base_impl.pyi
+[439/902] /project/numpy/lib/_histograms_impl.py
+[440/902] /project/numpy/lib/_histograms_impl.pyi
+[441/902] /project/numpy/lib/_index_tricks_impl.py
+[442/902] /project/numpy/lib/_index_tricks_impl.pyi
+[443/902] /project/numpy/lib/_iotools.py
+[444/902] /project/numpy/lib/_iotools.pyi
+[445/902] /project/numpy/lib/_nanfunctions_impl.py
+[446/902] /project/numpy/lib/_nanfunctions_impl.pyi
+[447/902] /project/numpy/lib/_npyio_impl.py
+[448/902] /project/numpy/lib/_npyio_impl.pyi
+[449/902] /project/numpy/lib/_polynomial_impl.py
+[450/902] /project/numpy/lib/_polynomial_impl.pyi
+[451/902] /project/numpy/lib/_scimath_impl.py
+[452/902] /project/numpy/lib/_scimath_impl.pyi
+[453/902] /project/numpy/lib/_shape_base_impl.py
+[454/902] /project/numpy/lib/_shape_base_impl.pyi
+[455/902] /project/numpy/lib/_stride_tricks_impl.py
+[456/902] /project/numpy/lib/_stride_tricks_impl.pyi
+[457/902] /project/numpy/lib/_twodim_base_impl.py
+[458/902] /project/numpy/lib/_twodim_base_impl.pyi
+[459/902] /project/numpy/lib/_type_check_impl.py
+[460/902] /project/numpy/lib/_type_check_impl.pyi
+[461/902] /project/numpy/lib/_ufunclike_impl.py
+[462/902] /project/numpy/lib/_ufunclike_impl.pyi
+[463/902] /project/numpy/lib/_user_array_impl.py
+[464/902] /project/numpy/lib/_user_array_impl.pyi
+[465/902] /project/numpy/lib/_utils_impl.py
+[466/902] /project/numpy/lib/_utils_impl.pyi
+[467/902] /project/numpy/lib/_version.py
+[468/902] /project/numpy/lib/_version.pyi
+[469/902] /project/numpy/lib/array_utils.py
+[470/902] /project/numpy/lib/array_utils.pyi
+[471/902] /project/numpy/lib/format.py
+[472/902] /project/numpy/lib/format.pyi
+[473/902] /project/numpy/lib/introspect.py
+[474/902] /project/numpy/lib/introspect.pyi
+[475/902] /project/numpy/lib/mixins.py
+[476/902] /project/numpy/lib/mixins.pyi
+[477/902] /project/numpy/lib/npyio.py
+[478/902] /project/numpy/lib/npyio.pyi
+[479/902] /project/numpy/lib/recfunctions.py
+[480/902] /project/numpy/lib/recfunctions.pyi
+[481/902] /project/numpy/lib/scimath.py
+[482/902] /project/numpy/lib/scimath.pyi
+[483/902] /project/numpy/lib/stride_tricks.py
+[484/902] /project/numpy/lib/stride_tricks.pyi
+[485/902] /project/numpy/lib/user_array.py
+[486/902] /project/numpy/lib/user_array.pyi
+[487/902] /project/numpy/lib/tests/__init__.py
+[488/902] /project/numpy/lib/tests/test__datasource.py
+[489/902] /project/numpy/lib/tests/test__iotools.py
+[490/902] /project/numpy/lib/tests/test__version.py
+[491/902] /project/numpy/lib/tests/test_array_utils.py
+[492/902] /project/numpy/lib/tests/test_arraypad.py
+[493/902] /project/numpy/lib/tests/test_arraysetops.py
+[494/902] /project/numpy/lib/tests/test_arrayterator.py
+[495/902] /project/numpy/lib/tests/test_format.py
+[496/902] /project/numpy/lib/tests/test_function_base.py
+[497/902] /project/numpy/lib/tests/test_histograms.py
+[498/902] /project/numpy/lib/tests/test_index_tricks.py
+[499/902] /project/numpy/lib/tests/test_io.py
+[500/902] /project/numpy/lib/tests/test_loadtxt.py
+[501/902] /project/numpy/lib/tests/test_mixins.py
+[502/902] /project/numpy/lib/tests/test_nanfunctions.py
+[503/902] /project/numpy/lib/tests/test_packbits.py
+[504/902] /project/numpy/lib/tests/test_polynomial.py
+[505/902] /project/numpy/lib/tests/test_recfunctions.py
+[506/902] /project/numpy/lib/tests/test_regression.py
+[507/902] /project/numpy/lib/tests/test_shape_base.py
+[508/902] /project/numpy/lib/tests/test_stride_tricks.py
+[509/902] /project/numpy/lib/tests/test_twodim_base.py
+[510/902] /project/numpy/lib/tests/test_type_check.py
+[511/902] /project/numpy/lib/tests/test_ufunclike.py
+[512/902] /project/numpy/lib/tests/test_utils.py
+[513/902] /project/numpy/lib/tests/data/py2-np0-objarr.npy
+[514/902] /project/numpy/lib/tests/data/py2-objarr.npy
+[515/902] /project/numpy/lib/tests/data/py2-objarr.npz
+[516/902] /project/numpy/lib/tests/data/py3-objarr.npy
+[517/902] /project/numpy/lib/tests/data/py3-objarr.npz
+[518/902] /project/numpy/lib/tests/data/python3.npy
+[519/902] /project/numpy/lib/tests/data/win64python2.npy
+[520/902] /project/numpy/ma/API_CHANGES.txt
+[521/902] /project/numpy/ma/LICENSE
+[522/902] /project/numpy/ma/README.rst
+[523/902] /project/numpy/ma/__init__.py
+[524/902] /project/numpy/ma/__init__.pyi
+[525/902] /project/numpy/ma/core.py
+[526/902] /project/numpy/ma/core.pyi
+[527/902] /project/numpy/ma/extras.py
+[528/902] /project/numpy/ma/extras.pyi
+[529/902] /project/numpy/ma/mrecords.py
+[530/902] /project/numpy/ma/mrecords.pyi
+[531/902] /project/numpy/ma/testutils.py
+[532/902] /project/numpy/ma/testutils.pyi
+[533/902] /project/numpy/ma/tests/__init__.py
+[534/902] /project/numpy/ma/tests/test_arrayobject.py
+[535/902] /project/numpy/ma/tests/test_core.py
+[536/902] /project/numpy/ma/tests/test_deprecations.py
+[537/902] /project/numpy/ma/tests/test_extras.py
+[538/902] /project/numpy/ma/tests/test_mrecords.py
+[539/902] /project/numpy/ma/tests/test_old_ma.py
+[540/902] /project/numpy/ma/tests/test_regression.py
+[541/902] /project/numpy/ma/tests/test_subclassing.py
+[542/902] /project/numpy/matrixlib/__init__.py
+[543/902] /project/numpy/matrixlib/__init__.pyi
+[544/902] /project/numpy/matrixlib/defmatrix.py
+[545/902] /project/numpy/matrixlib/defmatrix.pyi
+[546/902] /project/numpy/matrixlib/tests/__init__.py
+[547/902] /project/numpy/matrixlib/tests/test_defmatrix.py
+[548/902] /project/numpy/matrixlib/tests/test_interaction.py
+[549/902] /project/numpy/matrixlib/tests/test_masked_matrix.py
+[550/902] /project/numpy/matrixlib/tests/test_matrix_linalg.py
+[551/902] /project/numpy/matrixlib/tests/test_multiarray.py
+[552/902] /project/numpy/matrixlib/tests/test_numeric.py
+[553/902] /project/numpy/matrixlib/tests/test_regression.py
+[554/902] /project/numpy/polynomial/__init__.py
+[555/902] /project/numpy/polynomial/__init__.pyi
+[556/902] /project/numpy/polynomial/_polybase.py
+[557/902] /project/numpy/polynomial/_polybase.pyi
+[558/902] /project/numpy/polynomial/_polytypes.pyi
+[559/902] /project/numpy/polynomial/chebyshev.py
+[560/902] /project/numpy/polynomial/chebyshev.pyi
+[561/902] /project/numpy/polynomial/hermite.py
+[562/902] /project/numpy/polynomial/hermite.pyi
+[563/902] /project/numpy/polynomial/hermite_e.py
+[564/902] /project/numpy/polynomial/hermite_e.pyi
+[565/902] /project/numpy/polynomial/laguerre.py
+[566/902] /project/numpy/polynomial/laguerre.pyi
+[567/902] /project/numpy/polynomial/legendre.py
+[568/902] /project/numpy/polynomial/legendre.pyi
+[569/902] /project/numpy/polynomial/polynomial.py
+[570/902] /project/numpy/polynomial/polynomial.pyi
+[571/902] /project/numpy/polynomial/polyutils.py
+[572/902] /project/numpy/polynomial/polyutils.pyi
+[573/902] /project/numpy/polynomial/tests/__init__.py
+[574/902] /project/numpy/polynomial/tests/test_chebyshev.py
+[575/902] /project/numpy/polynomial/tests/test_classes.py
+[576/902] /project/numpy/polynomial/tests/test_hermite.py
+[577/902] /project/numpy/polynomial/tests/test_hermite_e.py
+[578/902] /project/numpy/polynomial/tests/test_laguerre.py
+[579/902] /project/numpy/polynomial/tests/test_legendre.py
+[580/902] /project/numpy/polynomial/tests/test_polynomial.py
+[581/902] /project/numpy/polynomial/tests/test_polyutils.py
+[582/902] /project/numpy/polynomial/tests/test_printing.py
+[583/902] /project/numpy/polynomial/tests/test_symbol.py
+[584/902] /project/numpy/testing/__init__.py
+[585/902] /project/numpy/testing/__init__.pyi
+[586/902] /project/numpy/testing/overrides.py
+[587/902] /project/numpy/testing/overrides.pyi
+[588/902] /project/numpy/testing/print_coercion_tables.py
+[589/902] /project/numpy/testing/print_coercion_tables.pyi
+[590/902] /project/numpy/testing/_private/__init__.py
+[591/902] /project/numpy/testing/_private/__init__.pyi
+[592/902] /project/numpy/testing/_private/extbuild.py
+[593/902] /project/numpy/testing/_private/extbuild.pyi
+[594/902] /project/numpy/testing/_private/utils.py
+[595/902] /project/numpy/testing/_private/utils.pyi
+[596/902] /project/numpy/testing/tests/__init__.py
+[597/902] /project/numpy/testing/tests/test_utils.py
+[598/902] /project/numpy/typing/__init__.py
+[599/902] /project/numpy/typing/__init__.pyi
+[600/902] /project/numpy/typing/mypy_plugin.py
+[601/902] /project/numpy/typing/tests/__init__.py
+[602/902] /project/numpy/typing/tests/test_isfile.py
+[603/902] /project/numpy/typing/tests/test_runtime.py
+[604/902] /project/numpy/typing/tests/test_typing.py
+[605/902] /project/numpy/typing/tests/data/mypy.ini
+[606/902] /project/numpy/typing/tests/data/fail/arithmetic.pyi
+[607/902] /project/numpy/typing/tests/data/fail/array_constructors.pyi
+[608/902] /project/numpy/typing/tests/data/fail/array_like.pyi
+[609/902] /project/numpy/typing/tests/data/fail/array_pad.pyi
+[610/902] /project/numpy/typing/tests/data/fail/arrayprint.pyi
+[611/902] /project/numpy/typing/tests/data/fail/arrayterator.pyi
+[612/902] /project/numpy/typing/tests/data/fail/bitwise_ops.pyi
+[613/902] /project/numpy/typing/tests/data/fail/char.pyi
+[614/902] /project/numpy/typing/tests/data/fail/chararray.pyi
+[615/902] /project/numpy/typing/tests/data/fail/comparisons.pyi
+[616/902] /project/numpy/typing/tests/data/fail/constants.pyi
+[617/902] /project/numpy/typing/tests/data/fail/datasource.pyi
+[618/902] /project/numpy/typing/tests/data/fail/dtype.pyi
+[619/902] /project/numpy/typing/tests/data/fail/einsumfunc.pyi
+[620/902] /project/numpy/typing/tests/data/fail/flatiter.pyi
+[621/902] /project/numpy/typing/tests/data/fail/fromnumeric.pyi
+[622/902] /project/numpy/typing/tests/data/fail/histograms.pyi
+[623/902] /project/numpy/typing/tests/data/fail/index_tricks.pyi
+[624/902] /project/numpy/typing/tests/data/fail/lib_function_base.pyi
+[625/902] /project/numpy/typing/tests/data/fail/lib_polynomial.pyi
+[626/902] /project/numpy/typing/tests/data/fail/lib_utils.pyi
+[627/902] /project/numpy/typing/tests/data/fail/lib_version.pyi
+[628/902] /project/numpy/typing/tests/data/fail/linalg.pyi
+[629/902] /project/numpy/typing/tests/data/fail/ma.pyi
+[630/902] /project/numpy/typing/tests/data/fail/memmap.pyi
+[631/902] /project/numpy/typing/tests/data/fail/modules.pyi
+[632/902] /project/numpy/typing/tests/data/fail/multiarray.pyi
+[633/902] /project/numpy/typing/tests/data/fail/ndarray.pyi
+[634/902] /project/numpy/typing/tests/data/fail/ndarray_misc.pyi
+[635/902] /project/numpy/typing/tests/data/fail/nditer.pyi
+[636/902] /project/numpy/typing/tests/data/fail/nested_sequence.pyi
+[637/902] /project/numpy/typing/tests/data/fail/npyio.pyi
+[638/902] /project/numpy/typing/tests/data/fail/numerictypes.pyi
+[639/902] /project/numpy/typing/tests/data/fail/random.pyi
+[640/902] /project/numpy/typing/tests/data/fail/rec.pyi
+[641/902] /project/numpy/typing/tests/data/fail/scalars.pyi
+[642/902] /project/numpy/typing/tests/data/fail/shape.pyi
+[643/902] /project/numpy/typing/tests/data/fail/shape_base.pyi
+[644/902] /project/numpy/typing/tests/data/fail/stride_tricks.pyi
+[645/902] /project/numpy/typing/tests/data/fail/strings.pyi
+[646/902] /project/numpy/typing/tests/data/fail/testing.pyi
+[647/902] /project/numpy/typing/tests/data/fail/twodim_base.pyi
+[648/902] /project/numpy/typing/tests/data/fail/type_check.pyi
+[649/902] /project/numpy/typing/tests/data/fail/ufunc_config.pyi
+[650/902] /project/numpy/typing/tests/data/fail/ufunclike.pyi
+[651/902] /project/numpy/typing/tests/data/fail/ufuncs.pyi
+[652/902] /project/numpy/typing/tests/data/fail/warnings_and_errors.pyi
+[653/902] /project/numpy/typing/tests/data/misc/extended_precision.pyi
+[654/902] /project/numpy/typing/tests/data/pass/arithmetic.py
+[655/902] /project/numpy/typing/tests/data/pass/array_constructors.py
+[656/902] /project/numpy/typing/tests/data/pass/array_like.py
+[657/902] /project/numpy/typing/tests/data/pass/arrayprint.py
+[658/902] /project/numpy/typing/tests/data/pass/arrayterator.py
+[659/902] /project/numpy/typing/tests/data/pass/bitwise_ops.py
+[660/902] /project/numpy/typing/tests/data/pass/comparisons.py
+[661/902] /project/numpy/typing/tests/data/pass/dtype.py
+[662/902] /project/numpy/typing/tests/data/pass/einsumfunc.py
+[663/902] /project/numpy/typing/tests/data/pass/flatiter.py
+[664/902] /project/numpy/typing/tests/data/pass/fromnumeric.py
+[665/902] /project/numpy/typing/tests/data/pass/index_tricks.py
+[666/902] /project/numpy/typing/tests/data/pass/lib_user_array.py
+[667/902] /project/numpy/typing/tests/data/pass/lib_utils.py
+[668/902] /project/numpy/typing/tests/data/pass/lib_version.py
+[669/902] /project/numpy/typing/tests/data/pass/literal.py
+[670/902] /project/numpy/typing/tests/data/pass/ma.py
+[671/902] /project/numpy/typing/tests/data/pass/mod.py
+[672/902] /project/numpy/typing/tests/data/pass/modules.py
+[673/902] /project/numpy/typing/tests/data/pass/multiarray.py
+[674/902] /project/numpy/typing/tests/data/pass/ndarray_conversion.py
+[675/902] /project/numpy/typing/tests/data/pass/ndarray_misc.py
+[676/902] /project/numpy/typing/tests/data/pass/ndarray_shape_manipulation.py
+[677/902] /project/numpy/typing/tests/data/pass/nditer.py
+[678/902] /project/numpy/typing/tests/data/pass/numeric.py
+[679/902] /project/numpy/typing/tests/data/pass/numerictypes.py
+[680/902] /project/numpy/typing/tests/data/pass/random.py
+[681/902] /project/numpy/typing/tests/data/pass/recfunctions.py
+[682/902] /project/numpy/typing/tests/data/pass/scalars.py
+[683/902] /project/numpy/typing/tests/data/pass/shape.py
+[684/902] /project/numpy/typing/tests/data/pass/simple.py
+[685/902] /project/numpy/typing/tests/data/pass/ufunc_config.py
+[686/902] /project/numpy/typing/tests/data/pass/ufunclike.py
+[687/902] /project/numpy/typing/tests/data/pass/ufuncs.py
+[688/902] /project/numpy/typing/tests/data/pass/warnings_and_errors.py
+[689/902] /project/numpy/typing/tests/data/reveal/arithmetic.pyi
+[690/902] /project/numpy/typing/tests/data/reveal/array_api_info.pyi
+[691/902] /project/numpy/typing/tests/data/reveal/array_constructors.pyi
+[692/902] /project/numpy/typing/tests/data/reveal/arraypad.pyi
+[693/902] /project/numpy/typing/tests/data/reveal/arrayprint.pyi
+[694/902] /project/numpy/typing/tests/data/reveal/arraysetops.pyi
+[695/902] /project/numpy/typing/tests/data/reveal/arrayterator.pyi
+[696/902] /project/numpy/typing/tests/data/reveal/bitwise_ops.pyi
+[697/902] /project/numpy/typing/tests/data/reveal/char.pyi
+[698/902] /project/numpy/typing/tests/data/reveal/chararray.pyi
+[699/902] /project/numpy/typing/tests/data/reveal/comparisons.pyi
+[700/902] /project/numpy/typing/tests/data/reveal/constants.pyi
+[701/902] /project/numpy/typing/tests/data/reveal/ctypeslib.pyi
+[702/902] /project/numpy/typing/tests/data/reveal/datasource.pyi
+[703/902] /project/numpy/typing/tests/data/reveal/dtype.pyi
+[704/902] /project/numpy/typing/tests/data/reveal/einsumfunc.pyi
+[705/902] /project/numpy/typing/tests/data/reveal/emath.pyi
+[706/902] /project/numpy/typing/tests/data/reveal/fft.pyi
+[707/902] /project/numpy/typing/tests/data/reveal/flatiter.pyi
+[708/902] /project/numpy/typing/tests/data/reveal/fromnumeric.pyi
+[709/902] /project/numpy/typing/tests/data/reveal/getlimits.pyi
+[710/902] /project/numpy/typing/tests/data/reveal/histograms.pyi
+[711/902] /project/numpy/typing/tests/data/reveal/index_tricks.pyi
+[712/902] /project/numpy/typing/tests/data/reveal/lib_function_base.pyi
+[713/902] /project/numpy/typing/tests/data/reveal/lib_polynomial.pyi
+[714/902] /project/numpy/typing/tests/data/reveal/lib_utils.pyi
+[715/902] /project/numpy/typing/tests/data/reveal/lib_version.pyi
+[716/902] /project/numpy/typing/tests/data/reveal/linalg.pyi
+[717/902] /project/numpy/typing/tests/data/reveal/ma.pyi
+[718/902] /project/numpy/typing/tests/data/reveal/matrix.pyi
+[719/902] /project/numpy/typing/tests/data/reveal/memmap.pyi
+[720/902] /project/numpy/typing/tests/data/reveal/mod.pyi
+[721/902] /project/numpy/typing/tests/data/reveal/modules.pyi
+[722/902] /project/numpy/typing/tests/data/reveal/multiarray.pyi
+[723/902] /project/numpy/typing/tests/data/reveal/nbit_base_example.pyi
+[724/902] /project/numpy/typing/tests/data/reveal/ndarray_assignability.pyi
+[725/902] /project/numpy/typing/tests/data/reveal/ndarray_conversion.pyi
+[726/902] /project/numpy/typing/tests/data/reveal/ndarray_misc.pyi
+[727/902] /project/numpy/typing/tests/data/reveal/ndarray_shape_manipulation.pyi
+[728/902] /project/numpy/typing/tests/data/reveal/nditer.pyi
+[729/902] /project/numpy/typing/tests/data/reveal/nested_sequence.pyi
+[730/902] /project/numpy/typing/tests/data/reveal/npyio.pyi
+[731/902] /project/numpy/typing/tests/data/reveal/numeric.pyi
+[732/902] /project/numpy/typing/tests/data/reveal/numerictypes.pyi
+[733/902] /project/numpy/typing/tests/data/reveal/polynomial_polybase.pyi
+[734/902] /project/numpy/typing/tests/data/reveal/polynomial_polyutils.pyi
+[735/902] /project/numpy/typing/tests/data/reveal/polynomial_series.pyi
+[736/902] /project/numpy/typing/tests/data/reveal/random.pyi
+[737/902] /project/numpy/typing/tests/data/reveal/rec.pyi
+[738/902] /project/numpy/typing/tests/data/reveal/scalars.pyi
+[739/902] /project/numpy/typing/tests/data/reveal/shape.pyi
+[740/902] /project/numpy/typing/tests/data/reveal/shape_base.pyi
+[741/902] /project/numpy/typing/tests/data/reveal/stride_tricks.pyi
+[742/902] /project/numpy/typing/tests/data/reveal/strings.pyi
+[743/902] /project/numpy/typing/tests/data/reveal/testing.pyi
+[744/902] /project/numpy/typing/tests/data/reveal/twodim_base.pyi
+[745/902] /project/numpy/typing/tests/data/reveal/type_check.pyi
+[746/902] /project/numpy/typing/tests/data/reveal/ufunc_config.pyi
+[747/902] /project/numpy/typing/tests/data/reveal/ufunclike.pyi
+[748/902] /project/numpy/typing/tests/data/reveal/ufuncs.pyi
+[749/902] /project/numpy/typing/tests/data/reveal/warnings_and_errors.pyi
+[750/902] /project/numpy/rec/__init__.py
+[751/902] /project/numpy/rec/__init__.pyi
+[752/902] /project/numpy/char/__init__.py
+[753/902] /project/numpy/char/__init__.pyi
+[754/902] /project/numpy/core/__init__.py
+[755/902] /project/numpy/core/__init__.pyi
+[756/902] /project/numpy/core/_dtype.py
+[757/902] /project/numpy/core/_dtype.pyi
+[758/902] /project/numpy/core/_dtype_ctypes.py
+[759/902] /project/numpy/core/_dtype_ctypes.pyi
+[760/902] /project/numpy/core/_internal.py
+[761/902] /project/numpy/core/_internal.pyi
+[762/902] /project/numpy/core/_multiarray_umath.py
+[763/902] /project/numpy/core/_utils.py
+[764/902] /project/numpy/core/arrayprint.py
+[765/902] /project/numpy/core/arrayprint.pyi
+[766/902] /project/numpy/core/defchararray.py
+[767/902] /project/numpy/core/defchararray.pyi
+[768/902] /project/numpy/core/einsumfunc.py
+[769/902] /project/numpy/core/einsumfunc.pyi
+[770/902] /project/numpy/core/fromnumeric.py
+[771/902] /project/numpy/core/fromnumeric.pyi
+[772/902] /project/numpy/core/function_base.py
+[773/902] /project/numpy/core/function_base.pyi
+[774/902] /project/numpy/core/getlimits.py
+[775/902] /project/numpy/core/getlimits.pyi
+[776/902] /project/numpy/core/multiarray.py
+[777/902] /project/numpy/core/multiarray.pyi
+[778/902] /project/numpy/core/numeric.py
+[779/902] /project/numpy/core/numeric.pyi
+[780/902] /project/numpy/core/numerictypes.py
+[781/902] /project/numpy/core/numerictypes.pyi
+[782/902] /project/numpy/core/overrides.py
+[783/902] /project/numpy/core/overrides.pyi
+[784/902] /project/numpy/core/records.py
+[785/902] /project/numpy/core/records.pyi
+[786/902] /project/numpy/core/shape_base.py
+[787/902] /project/numpy/core/shape_base.pyi
+[788/902] /project/numpy/core/umath.py
+[789/902] /project/numpy/core/umath.pyi
+[790/902] /project/numpy/strings/__init__.py
+[791/902] /project/numpy/strings/__init__.pyi
+[792/902] /project/numpy/tests/__init__.py
+[793/902] /project/numpy/tests/test__all__.py
+[794/902] /project/numpy/tests/test_configtool.py
+[795/902] /project/numpy/tests/test_ctypeslib.py
+[796/902] /project/numpy/tests/test_lazyloading.py
+[797/902] /project/numpy/tests/test_matlib.py
+[798/902] /project/numpy/tests/test_numpy_config.py
+[799/902] /project/numpy/tests/test_numpy_version.py
+[800/902] /project/numpy/tests/test_public_api.py
+[801/902] /project/numpy/tests/test_reloading.py
+[802/902] /project/numpy/tests/test_scripts.py
+[803/902] /project/numpy/tests/test_warnings.py
+[804/902] /project/numpy/_core/tests/_locales.py
+[805/902] /project/numpy/_core/tests/_natype.py
+[806/902] /project/numpy/_core/tests/test__exceptions.py
+[807/902] /project/numpy/_core/tests/test_abc.py
+[808/902] /project/numpy/_core/tests/test_api.py
+[809/902] /project/numpy/_core/tests/test_argparse.py
+[810/902] /project/numpy/_core/tests/test_array_api_info.py
+[811/902] /project/numpy/_core/tests/test_array_coercion.py
+[812/902] /project/numpy/_core/tests/test_array_interface.py
+[813/902] /project/numpy/_core/tests/test_arraymethod.py
+[814/902] /project/numpy/_core/tests/test_arrayobject.py
+[815/902] /project/numpy/_core/tests/test_arrayprint.py
+[816/902] /project/numpy/_core/tests/test_casting_floatingpoint_errors.py
+[817/902] /project/numpy/_core/tests/test_casting_unittests.py
+[818/902] /project/numpy/_core/tests/test_conversion_utils.py
+[819/902] /project/numpy/_core/tests/test_cpu_dispatcher.py
+[820/902] /project/numpy/_core/tests/test_cpu_features.py
+[821/902] /project/numpy/_core/tests/test_custom_dtypes.py
+[822/902] /project/numpy/_core/tests/test_cython.py
+[823/902] /project/numpy/_core/tests/test_datetime.py
+[824/902] /project/numpy/_core/tests/test_defchararray.py
+[825/902] /project/numpy/_core/tests/test_deprecations.py
+[826/902] /project/numpy/_core/tests/test_dlpack.py
+[827/902] /project/numpy/_core/tests/test_dtype.py
+[828/902] /project/numpy/_core/tests/test_einsum.py
+[829/902] /project/numpy/_core/tests/test_errstate.py
+[830/902] /project/numpy/_core/tests/test_extint128.py
+[831/902] /project/numpy/_core/tests/test_finfo.py
+[832/902] /project/numpy/_core/tests/test_function_base.py
+[833/902] /project/numpy/_core/tests/test_getlimits.py
+[834/902] /project/numpy/_core/tests/test_half.py
+[835/902] /project/numpy/_core/tests/test_hashtable.py
+[836/902] /project/numpy/_core/tests/test_indexerrors.py
+[837/902] /project/numpy/_core/tests/test_indexing.py
+[838/902] /project/numpy/_core/tests/test_item_selection.py
+[839/902] /project/numpy/_core/tests/test_limited_api.py
+[840/902] /project/numpy/_core/tests/test_longdouble.py
+[841/902] /project/numpy/_core/tests/test_mem_overlap.py
+[842/902] /project/numpy/_core/tests/test_mem_policy.py
+[843/902] /project/numpy/_core/tests/test_memmap.py
+[844/902] /project/numpy/_core/tests/test_multiarray.py
+[845/902] /project/numpy/_core/tests/test_multiprocessing.py
+[846/902] /project/numpy/_core/tests/test_multithreading.py
+[847/902] /project/numpy/_core/tests/test_nditer.py
+[848/902] /project/numpy/_core/tests/test_nep50_promotions.py
+[849/902] /project/numpy/_core/tests/test_numeric.py
+[850/902] /project/numpy/_core/tests/test_numerictypes.py
+[851/902] /project/numpy/_core/tests/test_overrides.py
+[852/902] /project/numpy/_core/tests/test_print.py
+[853/902] /project/numpy/_core/tests/test_protocols.py
+[854/902] /project/numpy/_core/tests/test_records.py
+[855/902] /project/numpy/_core/tests/test_regression.py
+[856/902] /project/numpy/_core/tests/test_scalar_ctors.py
+[857/902] /project/numpy/_core/tests/test_scalar_methods.py
+[858/902] /project/numpy/_core/tests/test_scalarbuffer.py
+[859/902] /project/numpy/_core/tests/test_scalarinherit.py
+[860/902] /project/numpy/_core/tests/test_scalarmath.py
+[861/902] /project/numpy/_core/tests/test_scalarprint.py
+[862/902] /project/numpy/_core/tests/test_shape_base.py
+[863/902] /project/numpy/_core/tests/test_simd.py
+[864/902] /project/numpy/_core/tests/test_simd_module.py
+[865/902] /project/numpy/_core/tests/test_stringdtype.py
+[866/902] /project/numpy/_core/tests/test_strings.py
+[867/902] /project/numpy/_core/tests/test_ufunc.py
+[868/902] /project/numpy/_core/tests/test_umath.py
+[869/902] /project/numpy/_core/tests/test_umath_accuracy.py
+[870/902] /project/numpy/_core/tests/test_umath_complex.py
+[871/902] /project/numpy/_core/tests/test_unicode.py
+[872/902] /project/numpy/_core/tests/data/astype_copy.pkl
+[873/902] /project/numpy/_core/tests/data/generate_umath_validation_data.cpp
+[874/902] /project/numpy/_core/tests/data/recarray_from_file.fits
+[875/902] /project/numpy/_core/tests/data/umath-validation-set-README.txt
+[876/902] /project/numpy/_core/tests/data/umath-validation-set-arccos.csv
+[877/902] /project/numpy/_core/tests/data/umath-validation-set-arccosh.csv
+[878/902] /project/numpy/_core/tests/data/umath-validation-set-arcsin.csv
+[879/902] /project/numpy/_core/tests/data/umath-validation-set-arcsinh.csv
+[880/902] /project/numpy/_core/tests/data/umath-validation-set-arctan.csv
+[881/902] /project/numpy/_core/tests/data/umath-validation-set-arctanh.csv
+[882/902] /project/numpy/_core/tests/data/umath-validation-set-cbrt.csv
+[883/902] /project/numpy/_core/tests/data/umath-validation-set-cos.csv
+[884/902] /project/numpy/_core/tests/data/umath-validation-set-cosh.csv
+[885/902] /project/numpy/_core/tests/data/umath-validation-set-exp.csv
+[886/902] /project/numpy/_core/tests/data/umath-validation-set-exp2.csv
+[887/902] /project/numpy/_core/tests/data/umath-validation-set-expm1.csv
+[888/902] /project/numpy/_core/tests/data/umath-validation-set-log.csv
+[889/902] /project/numpy/_core/tests/data/umath-validation-set-log10.csv
+[890/902] /project/numpy/_core/tests/data/umath-validation-set-log1p.csv
+[891/902] /project/numpy/_core/tests/data/umath-validation-set-log2.csv
+[892/902] /project/numpy/_core/tests/data/umath-validation-set-sin.csv
+[893/902] /project/numpy/_core/tests/data/umath-validation-set-sinh.csv
+[894/902] /project/numpy/_core/tests/data/umath-validation-set-tan.csv
+[895/902] /project/numpy/_core/tests/data/umath-validation-set-tanh.csv
+[896/902] /project/numpy/_core/tests/examples/cython/checks.pyx
+[897/902] /project/numpy/_core/tests/examples/cython/meson.build
+[898/902] /project/numpy/_core/tests/examples/cython/setup.py
+[899/902] /project/numpy/_core/tests/examples/limited_api/limited_api.c
+[900/902] /project/numpy/_core/tests/examples/limited_api/limited_api_cython.pyx
+[901/902] /project/numpy/_core/tests/examples/limited_api/meson.build
+[902/902] /project/numpy/_core/tests/examples/limited_api/setup.py
+Successfully built numpy-2.5.5-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-08385fbe-cf48-4715-b632-32cb632c5b21:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/numpy.r03b0okp/now/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                     ✓ 129.74s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/numpy-2.5.5-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing numpy-2.5.5-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_27_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_27_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_27_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-08385fbe-cf48-4715-b632-32cb632c5b21:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/numpy.r03b0okp/now/repaired_wheel
+
+                                                                       ✓ 3.50s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + pip install virtualenv -c /constraints.txt
+Collecting virtualenv
+  Downloading virtualenv-21.17.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting distlib<1,>=0.4.3 (from virtualenv)
+  Downloading distlib-0.4.4-py2.py3-none-any.whl.metadata (5.3 kB)
+Collecting filelock<5,>=3.24.2 (from virtualenv)
+  Downloading filelock-4.4.1-py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: packaging>=26.3 in /opt/_internal/cpython-3.13.18/lib/python3.13/site-packages (from virtualenv) (26.4)
+Collecting platformdirs<5,>=4.4 (from virtualenv)
+  Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+Collecting python-discovery>=1.6.1 (from virtualenv)
+  Downloading python_discovery-1.9.11-py3-none-any.whl.metadata (4.2 kB)
+Downloading virtualenv-21.17.0-py3-none-any.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 49.4 MB/s  0:00:00
+Downloading distlib-0.4.4-py2.py3-none-any.whl (472 kB)
+Downloading filelock-4.4.1-py3-none-any.whl (245 kB)
+Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+Downloading python_discovery-1.9.11-py3-none-any.whl (100 kB)
+Installing collected packages: distlib, platformdirs, filelock, python-discovery, virtualenv
+
+Successfully installed distlib-0.4.4 filelock-4.4.1 platformdirs-4.14.10 python-discovery-1.9.11 virtualenv-21.17.0
+    + mktemp -d
+    + python -m virtualenv --no-periodic-update --pip=embed --no-setuptools /tmp/tmp.gR2uUW0zKT/venv
+created virtual environment CPython3.13.18.final.0-64-x86_64 in 242ms
+  creator CPython3Posix(dest=/tmp/tmp.gR2uUW0zKT/venv, clear=False, no_vcs_ignore=False, venv_redirect=None, global=False)
+  seeder FromAppData(download=False, pip=embed, via=copy, app_data_dir=/root/.cache/virtualenv)
+    added seed packages: pip==26.3
+  activators BashActivator,CShellActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator,XonshActivator
+    + sh -c 'pip install -r /project/requirements/wheel_test_requirements.txt'
+ERROR: Could not open requirements file: [Errno 2] No such file or directory: '/project/requirements/wheel_test_requirements.txt'
+
+                                                                       ✕ 2.98s
+cibuildwheel: error: Command ['sh', '-c', 'pip install -r /project/requirements/wheel_test_requirements.txt'] failed with code 1. 
+

@@ -1,0 +1,1301 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/pyzmq.5evzwoqu/stock/wheelhouse"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/pyzmq.5evzwoqu/src/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: 
+    requires_python: >=3.9
+    enable: ['pypy', 'pypy-eol']
+  output_dir: /srv/manylinux-trial/tmp/pyzmq.5evzwoqu/stock/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/pyzmq.5evzwoqu/src
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: bash tools/install_libzmq.sh
+  before_build: 
+  before_test: 
+  build_frontend: build
+  build_verbosity: 1
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=8,9,10,11', '--label=org.hardening-census.trial=pyzmq')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+    ZMQ_PREFIX="/usr/local"
+    CFLAGS="-O3 -Wl,-strip-all"
+    CXXFLAGS="-O3 -Wl,-strip-all"
+  manylinux_images: 
+    x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: python -m pytest -vsx tools/test_wheel.py
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+    pytest>=6
+    importlib_metadata
+  test_runtime: 
+    args: ()
+  test_sources: 
+    tools/test_wheel.py
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/pyzmq.5evzwoqu/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e --format '{{.Os}}/{{.Architecture}}'
+47e781cc3bbf3bcbd9e0d7efe9e52f615b6b8c8294d5049367762fed6ab156b8
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.71s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.10s
+Running before_all...
+
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + sh -c 'bash tools/install_libzmq.sh'
++ CPU_COUNT=4
+++ python buildutils/bundle.py libsodium
++ LIBSODIUM_VERSION=1.0.22
+++ python buildutils/bundle.py
++ LIBZMQ_VERSION=4.3.5
++ PYZMQ_DIR=/project
++ LICENSE_DIR=/project/licenses
++ test -d /project/licenses
++ SHLIB_EXT=.so
++ python3 buildutils/bundle.py licenses
+Downloading https://raw.githubusercontent.com/zeromq/libzmq/v4.3.5/LICENSE -> /project/licenses/LICENSE.zeromq.txt
+Downloading https://raw.githubusercontent.com/jedisct1/libsodium/1.0.22-RELEASE/LICENSE -> /project/licenses/LICENSE.libsodium.txt
++ export 'CFLAGS=-O3 -Wl,-strip-all'
++ CFLAGS='-O3 -Wl,-strip-all'
++ export 'CXXFLAGS=-O3 -Wl,-strip-all'
++ CXXFLAGS='-O3 -Wl,-strip-all'
+++ uname
++ [[ Linux == \D\a\r\w\i\n ]]
++ PREFIX=/usr/local
++ '[' -f /usr/local/lib/libzmq.so ']'
++ export 'LDFLAGS= -Wl,-rpath,/usr/local/lib'
++ LDFLAGS=' -Wl,-rpath,/usr/local/lib'
++ curl -L -O https://download.libsodium.org/libsodium/releases/libsodium-1.0.22-stable.tar.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+ 59 2059k   59 1231k    0     0   715k      0  0:00:02  0:00:01  0:00:01  714k
+100 2059k  100 2059k    0     0  1081k      0  0:00:01  0:00:01 --:--:-- 1080k
++ curl -L -O https://github.com/zeromq/libzmq/releases/download/v4.3.5/zeromq-4.3.5.tar.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+100 2470k  100 2470k    0     0  11.0M      0 --:--:-- --:--:-- --:--:-- 11.0M
++ tar -xzf libsodium-1.0.22-stable.tar.gz
++ cd libsodium-stable/
++ ./configure --prefix=/usr/local
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking target system type... x86_64-pc-linux-gnu
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '0' is supported by ustar format... yes
+checking whether GID '0' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C23 features... -std=gnu23
+checking whether gcc -std=gnu23 understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc -std=gnu23... gcc3
+checking dependency style of gcc -std=gnu23... gcc3
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for wchar.h... yes
+checking for minix/config.h... no
+checking whether it is safe to define __EXTENSIONS__... yes
+checking whether _XOPEN_SOURCE should be defined... no
+checking if we are using FilC... no
+checking for a sed that does not truncate output... /usr/bin/sed
+checking how to run the C preprocessor... gcc -std=gnu23 -E
+checking for egrep -e... /usr/bin/grep -E
+checking whether gcc -std=gnu23 is Clang... no
+checking whether pthreads work with "-pthread" and "-lpthread"... yes
+checking for joinable pthread attribute... PTHREAD_CREATE_JOINABLE
+checking whether more special flags are required for pthreads... no
+checking for PTHREAD_PRIO_INHERIT... yes
+checking for variable-length arrays... yes
+checking for __wasi__ defined... no
+checking whether C compiler accepts -Werror... yes
+checking whether to add -D_FORTIFY_SOURCE=3 to CPPFLAGS... yes
+checking whether C compiler accepts -fvisibility=hidden... yes
+checking whether C compiler accepts -fPIC... yes
+checking whether C compiler accepts -fPIE... yes
+checking whether the linker accepts -pie... yes
+checking whether C compiler accepts -fno-strict-aliasing... yes
+checking whether C compiler accepts -fno-strict-overflow... yes
+checking whether C compiler accepts -fstack-protector... yes
+checking whether the linker accepts -fstack-protector... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wno-deprecated-declarations... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wno-deprecated-declarations -Wno-unknown-pragmas... yes
+checking for clang... no
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations -Wmissing-prototypes... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations -Wmissing-prototypes -Wnested-externs... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-type-limits... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-type-limits -Wno-unknown-pragmas... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-type-limits -Wno-unknown-pragmas -Wnormalized=id... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-type-limits -Wno-unknown-pragmas -Wnormalized=id -Wnull-dereference... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-type-limits -Wno-unknown-pragmas -Wnormalized=id -Wnull-dereference -Wold-style-declaration... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-type-limits -Wno-unknown-pragmas -Wnormalized=id -Wnull-dereference -Wold-style-declaration -Wpointer-arith... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-type-limits -Wno-unknown-pragmas -Wnormalized=id -Wnull-dereference -Wold-style-declaration -Wpointer-arith -Wredundant-decls... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-type-limits -Wno-unknown-pragmas -Wnormalized=id -Wnull-dereference -Wold-style-declaration -Wpointer-arith -Wredundant-decls -Wrestrict... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-type-limits -Wno-unknown-pragmas -Wnormalized=id -Wnull-dereference -Wold-style-declaration -Wpointer-arith -Wredundant-decls -Wrestrict -Wshorten-64-to-32... no
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-type-limits -Wno-unknown-pragmas -Wnormalized=id -Wnull-dereference -Wold-style-declaration -Wpointer-arith -Wredundant-decls -Wrestrict -Wsometimes-uninitialized... no
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-type-limits -Wno-unknown-pragmas -Wnormalized=id -Wnull-dereference -Wold-style-declaration -Wpointer-arith -Wredundant-decls -Wrestrict -Wstrict-prototypes... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-type-limits -Wno-unknown-pragmas -Wnormalized=id -Wnull-dereference -Wold-style-declaration -Wpointer-arith -Wredundant-decls -Wrestrict -Wstrict-prototypes -Wswitch-enum... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-type-limits -Wno-unknown-pragmas -Wnormalized=id -Wnull-dereference -Wold-style-declaration -Wpointer-arith -Wredundant-decls -Wrestrict -Wstrict-prototypes -Wswitch-enum -Wvariable-decl... no
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-type-limits -Wno-unknown-pragmas -Wnormalized=id -Wnull-dereference -Wold-style-declaration -Wpointer-arith -Wredundant-decls -Wrestrict -Wstrict-prototypes -Wswitch-enum -Wvla... yes
+checking whether C compiler accepts -O3 -Wl,-strip-all -pthread -fvisibility=hidden -fPIC -fPIE -fno-strict-aliasing -fno-strict-overflow -fstack-protector -Wall -Wextra -Warray-bounds -Wbad-function-cast -Wcast-qual -Wdiv-by-zero -Wduplicated-branches -Wduplicated-cond -Wfloat-equal -Wformat=2 -Wlogical-op -Wmaybe-uninitialized -Wmisleading-indentation -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-type-limits -Wno-unknown-pragmas -Wnormalized=id -Wnull-dereference -Wold-style-declaration -Wpointer-arith -Wredundant-decls -Wrestrict -Wstrict-prototypes -Wswitch-enum -Wvla -Wwrite-strings... yes
+checking whether the linker accepts -Wl,-z,relro... yes
+checking whether the linker accepts -Wl,-z,now... yes
+checking whether the linker accepts -Wl,-z,noexecstack... yes
+checking whether segmentation violations can be caught... yes
+checking whether SIGABRT can be caught... yes
+checking for thread local storage (TLS) class... thread_local
+thread local storage is supported
+checking whether C compiler accepts -ftls-model=global-dynamic... yes
+checking how to print strings... printf
+checking for a sed that does not truncate output... (cached) /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc -std=gnu23... /opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld
+checking if the linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /opt/rh/gcc-toolset-14/root/usr/bin/nm -B
+checking the name lister (/opt/rh/gcc-toolset-14/root/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ranlib... ranlib
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking command to parse /opt/rh/gcc-toolset-14/root/usr/bin/nm -B output from gcc -std=gnu23 object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for dlfcn.h... yes
+checking which variant of shared library versioning to provide... (default) aix
+checking for objdir... .libs
+checking if gcc -std=gnu23 supports -fno-rtti -fno-exceptions... no
+checking for gcc -std=gnu23 option to produce PIC... -fPIC -DPIC
+checking if gcc -std=gnu23 PIC flag -fPIC -DPIC works... yes
+checking if gcc -std=gnu23 static flag -static works... no
+checking if gcc -std=gnu23 supports -c -o file.o... yes
+checking if gcc -std=gnu23 supports -c -o file.o... (cached) yes
+checking whether the gcc -std=gnu23 linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... yes
+checking if we are using CompCert... no
+checking for ar... (cached) ar
+checking for ARM64 target... no
+checking whether C compiler accepts -mmmx... yes
+checking for MMX instructions set... yes
+checking whether C compiler accepts -mmmx... (cached) yes
+checking whether C compiler accepts -msse2... yes
+checking for SSE2 instructions set... yes
+checking whether C compiler accepts -msse2... (cached) yes
+checking whether C compiler accepts -msse3... yes
+checking for SSE3 instructions set... yes
+checking whether C compiler accepts -msse3... (cached) yes
+checking whether C compiler accepts -mssse3... yes
+checking for SSSE3 instructions set... yes
+checking whether C compiler accepts -mssse3... (cached) yes
+checking whether C compiler accepts -msse4.1... yes
+checking for SSE4.1 instructions set... yes
+checking whether C compiler accepts -msse4.1... (cached) yes
+checking whether C compiler accepts -mavx... yes
+checking for AVX instructions set... yes
+checking whether C compiler accepts -mavx... (cached) yes
+checking whether C compiler accepts -mavx2... yes
+checking for AVX2 instructions set... yes
+checking whether C compiler accepts -mavx2... (cached) yes
+checking if _mm256_broadcastsi128_si256 is correctly defined... yes
+checking whether C compiler accepts -mavx512f... yes
+checking for AVX512F instructions set... yes
+checking whether C compiler accepts -mavx512f... (cached) yes
+checking whether C compiler accepts -maes... yes
+checking whether C compiler accepts -mpclmul... yes
+checking for AESNI instructions set and PCLMULQDQ... yes
+checking whether C compiler accepts -maes... (cached) yes
+checking whether C compiler accepts -mpclmul... (cached) yes
+checking whether C compiler accepts -mrdrnd... yes
+checking for RDRAND... yes
+checking whether C compiler accepts -mrdrnd... (cached) yes
+checking for sys/mman.h... yes
+checking for sys/param.h... yes
+checking for sys/random.h... yes
+checking for intrin.h... no
+checking for sys/auxv.h... yes
+checking for CommonCrypto/CommonRandom.h... no
+checking for cet.h... yes
+checking for threads.h... yes
+checking if _xgetbv() is available... no
+checking for inline... inline
+checking whether byte ordering is bigendian... (cached) no
+checking whether __STDC_LIMIT_MACROS is required... no
+checking whether we can use inline asm code... yes
+no
+checking whether we can use x86_64 asm code... yes
+checking whether we can assemble AVX opcodes... yes
+checking for 128-bit arithmetic... yes
+checking for cpuid instruction... yes
+checking whether XGETBV can be used with inline assembly... yes
+checking if the .private_extern asm directive is supported... no
+checking if the .hidden asm directive is supported... yes
+checking if weak symbols are supported... yes
+checking if atomic operations are supported... yes
+checking if C11 memory fences are supported... yes
+checking if gcc memory fences are supported... yes
+checking for size_t... yes
+checking for working alloca.h... yes
+checking for alloca... yes
+checking for arc4random... no
+checking for arc4random_buf... no
+checking for mmap... yes
+checking for mlock... yes
+checking for madvise... yes
+checking for mprotect... yes
+checking for raise... yes
+checking for sysconf... yes
+checking for getrandom with a standard API... yes
+checking for getrandom... yes
+checking for getentropy with a standard API... yes
+checking for getentropy... yes
+checking for getpid... yes
+checking for getauxval... yes
+checking for elf_aux_info... no
+checking for posix_memalign... yes
+checking for nanosleep... yes
+checking for clock_gettime... yes
+checking for memset_s... no
+checking for explicit_bzero... yes
+checking for memset_explicit... no
+checking for explicit_memset... no
+checking if gcc/ld supports -Wl,--output-def... no
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating builds/Makefile
+config.status: creating contrib/Makefile
+config.status: creating dist-build/Makefile
+config.status: creating libsodium.pc
+config.status: creating libsodium-uninstalled.pc
+config.status: creating src/Makefile
+config.status: creating src/libsodium/Makefile
+config.status: creating src/libsodium/include/Makefile
+config.status: creating src/libsodium/include/sodium/version.h
+config.status: creating test/default/Makefile
+config.status: creating test/Makefile
+config.status: executing depfiles commands
+config.status: executing libtool commands
++ make -j4
+Making all in builds
+make[1]: Entering directory '/project/libsodium-stable/builds'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/project/libsodium-stable/builds'
+Making all in contrib
+make[1]: Entering directory '/project/libsodium-stable/contrib'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/project/libsodium-stable/contrib'
+Making all in dist-build
+make[1]: Entering directory '/project/libsodium-stable/dist-build'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/project/libsodium-stable/dist-build'
+Making all in src
+make[1]: Entering directory '/project/libsodium-stable/src'
+Making all in libsodium
+make[2]: Entering directory '/project/libsodium-stable/src/libsodium'
+Making all in include
+make[3]: Entering directory '/project/libsodium-stable/src/libsodium/include'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/project/libsodium-stable/src/libsodium/include'
+make[3]: Entering directory '/project/libsodium-stable/src/libsodium'
+  CC       crypto_shorthash/siphash24/libsodium_la-shorthash_siphashx24.lo
+  CC       crypto_shorthash/siphash24/ref/libsodium_la-shorthash_siphashx24_ref.lo
+  CC       crypto_sign/ed25519/ref10/libsodium_la-obsolete.lo
+  CC       crypto_aead/aegis128l/libaesni_la-aegis128l_aesni.lo
+  CC       crypto_aead/aegis256/libaesni_la-aegis256_aesni.lo
+  CC       crypto_ipcrypt/libaesni_la-ipcrypt_aesni.lo
+  CC       crypto_aead/aegis128l/libarmcrypto_la-aegis128l_armcrypto.lo
+  CC       crypto_aead/aegis256/libarmcrypto_la-aegis256_armcrypto.lo
+  CC       crypto_ipcrypt/libarmcrypto_la-ipcrypt_armcrypto.lo
+  CC       crypto_pwhash/argon2/libarmcrypto_la-argon2-fill-block-neon.lo
+  CC       crypto_generichash/blake2b/ref/libssse3_la-blake2b-compress-ssse3.lo
+  CC       crypto_pwhash/argon2/libssse3_la-argon2-fill-block-ssse3.lo
+  CC       crypto_generichash/blake2b/ref/libsse41_la-blake2b-compress-sse41.lo
+  CC       crypto_generichash/blake2b/ref/libavx2_la-blake2b-compress-avx2.lo
+  CC       crypto_pwhash/argon2/libavx2_la-argon2-fill-block-avx2.lo
+  CC       crypto_stream/chacha20/dolbeau/libavx2_la-chacha20_dolbeau-avx2.lo
+  CC       crypto_pwhash/argon2/libavx512f_la-argon2-fill-block-avx512f.lo
+  CC       crypto_stream/chacha20/dolbeau/libavx512f_la-chacha20_dolbeau-avx512.lo
+  CC       crypto_stream/salsa20/xmm6int/libavx512f_la-salsa20_xmm6int-avx512.lo
+  CC       crypto_aead/aegis128l/libsodium_la-aead_aegis128l.lo
+  CC       crypto_aead/aegis128l/libsodium_la-aegis128l_soft.lo
+  CC       crypto_aead/aegis256/libsodium_la-aead_aegis256.lo
+  CC       crypto_aead/aegis256/libsodium_la-aegis256_soft.lo
+  CC       crypto_aead/aes256gcm/libsodium_la-aead_aes256gcm.lo
+  CC       crypto_aead/chacha20poly1305/libsodium_la-aead_chacha20poly1305.lo
+  CC       crypto_aead/xchacha20poly1305/libsodium_la-aead_xchacha20poly1305.lo
+  CC       crypto_auth/libsodium_la-crypto_auth.lo
+  CC       crypto_auth/hmacsha256/libsodium_la-auth_hmacsha256.lo
+  CC       crypto_auth/hmacsha512/libsodium_la-auth_hmacsha512.lo
+  CC       crypto_auth/hmacsha512256/libsodium_la-auth_hmacsha512256.lo
+  CC       crypto_box/libsodium_la-crypto_box.lo
+  CC       crypto_box/libsodium_la-crypto_box_easy.lo
+  CC       crypto_box/libsodium_la-crypto_box_seal.lo
+  CC       crypto_box/curve25519xsalsa20poly1305/libsodium_la-box_curve25519xsalsa20poly1305.lo
+  CC       crypto_core/ed25519/ref10/libsodium_la-ed25519_ref10.lo
+  CC       crypto_core/hchacha20/libsodium_la-core_hchacha20.lo
+  CC       crypto_core/hsalsa20/ref2/libsodium_la-core_hsalsa20_ref2.lo
+  CC       crypto_core/hsalsa20/libsodium_la-core_hsalsa20.lo
+  CC       crypto_core/keccak1600/libsodium_la-keccak1600.lo
+  CC       crypto_core/keccak1600/ref/libsodium_la-keccak1600_ref.lo
+  CC       crypto_core/keccak1600/armsha3/libsodium_la-keccak1600_armsha3.lo
+  CC       crypto_core/salsa/ref/libsodium_la-core_salsa_ref.lo
+  CC       crypto_core/softaes/libsodium_la-softaes.lo
+  CC       crypto_generichash/libsodium_la-crypto_generichash.lo
+  CC       crypto_generichash/blake2b/libsodium_la-generichash_blake2.lo
+  CC       crypto_generichash/blake2b/ref/libsodium_la-blake2b-compress-ref.lo
+  CC       crypto_generichash/blake2b/ref/libsodium_la-blake2b-ref.lo
+  CC       crypto_generichash/blake2b/ref/libsodium_la-generichash_blake2b.lo
+  CC       crypto_hash/libsodium_la-crypto_hash.lo
+  CC       crypto_hash/sha256/libsodium_la-hash_sha256.lo
+  CC       crypto_hash/sha256/cp/libsodium_la-hash_sha256_cp.lo
+  CC       crypto_hash/sha512/libsodium_la-hash_sha512.lo
+  CC       crypto_hash/sha512/cp/libsodium_la-hash_sha512_cp.lo
+  CC       crypto_hash/sha3/libsodium_la-hash_sha3.lo
+  CC       crypto_ipcrypt/libsodium_la-crypto_ipcrypt.lo
+  CC       crypto_ipcrypt/libsodium_la-ipcrypt_soft.lo
+  CC       crypto_kdf/blake2b/libsodium_la-kdf_blake2b.lo
+  CC       crypto_kdf/libsodium_la-crypto_kdf.lo
+  CC       crypto_kdf/hkdf/libsodium_la-kdf_hkdf_sha256.lo
+  CC       crypto_kdf/hkdf/libsodium_la-kdf_hkdf_sha512.lo
+  CC       crypto_kem/libsodium_la-crypto_kem.lo
+  CC       crypto_kem/mlkem768/libsodium_la-kem_mlkem768.lo
+  CC       crypto_kem/mlkem768/ref/libsodium_la-kem_mlkem768_ref.lo
+  CC       crypto_kem/xwing/libsodium_la-kem_xwing.lo
+  CC       crypto_kx/libsodium_la-crypto_kx.lo
+  CC       crypto_onetimeauth/libsodium_la-crypto_onetimeauth.lo
+  CC       crypto_onetimeauth/poly1305/libsodium_la-onetimeauth_poly1305.lo
+  CC       crypto_onetimeauth/poly1305/donna/libsodium_la-poly1305_donna.lo
+  CC       crypto_pwhash/argon2/libsodium_la-argon2-core.lo
+  CC       crypto_pwhash/argon2/libsodium_la-argon2-encoding.lo
+  CC       crypto_pwhash/argon2/libsodium_la-argon2-fill-block-ref.lo
+  CC       crypto_pwhash/argon2/libsodium_la-argon2-fill-block-wasm32.lo
+  CC       crypto_pwhash/argon2/libsodium_la-argon2.lo
+  CC       crypto_pwhash/argon2/libsodium_la-blake2b-long.lo
+  CC       crypto_pwhash/argon2/libsodium_la-pwhash_argon2i.lo
+  CC       crypto_pwhash/argon2/libsodium_la-pwhash_argon2id.lo
+  CC       crypto_pwhash/libsodium_la-crypto_pwhash.lo
+  CC       crypto_scalarmult/libsodium_la-crypto_scalarmult.lo
+  CC       crypto_scalarmult/curve25519/ref10/libsodium_la-x25519_ref10.lo
+  CC       crypto_scalarmult/curve25519/libsodium_la-scalarmult_curve25519.lo
+  CC       crypto_secretbox/libsodium_la-crypto_secretbox.lo
+  CC       crypto_secretbox/libsodium_la-crypto_secretbox_easy.lo
+  CC       crypto_secretbox/xsalsa20poly1305/libsodium_la-secretbox_xsalsa20poly1305.lo
+  CC       crypto_secretstream/xchacha20poly1305/libsodium_la-secretstream_xchacha20poly1305.lo
+  CC       crypto_shorthash/libsodium_la-crypto_shorthash.lo
+  CC       crypto_shorthash/siphash24/libsodium_la-shorthash_siphash24.lo
+  CC       crypto_shorthash/siphash24/ref/libsodium_la-shorthash_siphash24_ref.lo
+  CC       crypto_sign/libsodium_la-crypto_sign.lo
+  CC       crypto_sign/ed25519/libsodium_la-sign_ed25519.lo
+  CC       crypto_sign/ed25519/ref10/libsodium_la-keypair.lo
+  CC       crypto_sign/ed25519/ref10/libsodium_la-open.lo
+  CC       crypto_sign/ed25519/ref10/libsodium_la-sign.lo
+  CC       crypto_stream/chacha20/libsodium_la-stream_chacha20.lo
+  CC       crypto_stream/chacha20/ref/libsodium_la-chacha20_ref.lo
+  CC       crypto_stream/libsodium_la-crypto_stream.lo
+  CC       crypto_stream/salsa20/libsodium_la-stream_salsa20.lo
+  CC       crypto_stream/xsalsa20/libsodium_la-stream_xsalsa20.lo
+  CC       crypto_verify/libsodium_la-verify.lo
+  CC       crypto_xof/shake128/libsodium_la-xof_shake128.lo
+  CC       crypto_xof/shake128/ref/libsodium_la-shake128_ref.lo
+  CC       crypto_xof/shake256/libsodium_la-xof_shake256.lo
+  CC       crypto_xof/shake256/ref/libsodium_la-shake256_ref.lo
+  CC       crypto_xof/turboshake128/libsodium_la-xof_turboshake128.lo
+  CC       crypto_xof/turboshake128/ref/libsodium_la-turboshake128_ref.lo
+  CC       crypto_xof/turboshake256/libsodium_la-xof_turboshake256.lo
+  CC       crypto_xof/turboshake256/ref/libsodium_la-turboshake256_ref.lo
+  CC       randombytes/libsodium_la-randombytes.lo
+  CC       sodium/libsodium_la-codecs.lo
+  CC       sodium/libsodium_la-core.lo
+  CC       sodium/libsodium_la-runtime.lo
+  CC       sodium/libsodium_la-utils.lo
+  CC       sodium/libsodium_la-version.lo
+  CPPAS    crypto_stream/salsa20/xmm6/libsodium_la-salsa20_xmm6-asm.lo
+  CC       crypto_stream/salsa20/xmm6/libsodium_la-salsa20_xmm6.lo
+  CC       crypto_scalarmult/curve25519/sandy2x/libsodium_la-curve25519_sandy2x.lo
+  CC       crypto_scalarmult/curve25519/sandy2x/libsodium_la-fe51_invert.lo
+  CC       crypto_scalarmult/curve25519/sandy2x/libsodium_la-fe_frombytes_sandy2x.lo
+  CPPAS    crypto_scalarmult/curve25519/sandy2x/libsodium_la-sandy2x.lo
+  CC       crypto_box/curve25519xchacha20poly1305/libsodium_la-box_curve25519xchacha20poly1305.lo
+  CC       crypto_box/curve25519xchacha20poly1305/libsodium_la-box_seal_curve25519xchacha20poly1305.lo
+  CC       crypto_core/ed25519/libsodium_la-core_ed25519.lo
+  CC       crypto_core/ed25519/libsodium_la-core_ristretto255.lo
+  CC       crypto_pwhash/scryptsalsa208sha256/libsodium_la-crypto_scrypt-common.lo
+  CC       crypto_pwhash/scryptsalsa208sha256/libsodium_la-scrypt_platform.lo
+  CC       crypto_pwhash/scryptsalsa208sha256/libsodium_la-pbkdf2-sha256.lo
+  CC       crypto_pwhash/scryptsalsa208sha256/libsodium_la-pwhash_scryptsalsa208sha256.lo
+  CC       crypto_pwhash/scryptsalsa208sha256/nosse/libsodium_la-pwhash_scryptsalsa208sha256_nosse.lo
+  CC       crypto_scalarmult/ed25519/ref10/libsodium_la-scalarmult_ed25519_ref10.lo
+  CC       crypto_scalarmult/ristretto255/ref10/libsodium_la-scalarmult_ristretto255_ref10.lo
+  CC       crypto_secretbox/xchacha20poly1305/libsodium_la-secretbox_xchacha20poly1305.lo
+  CC       crypto_stream/salsa2012/ref/libsodium_la-stream_salsa2012_ref.lo
+  CC       crypto_stream/salsa2012/libsodium_la-stream_salsa2012.lo
+  CC       crypto_stream/salsa208/ref/libsodium_la-stream_salsa208_ref.lo
+  CC       crypto_stream/salsa208/libsodium_la-stream_salsa208.lo
+  CC       crypto_stream/xchacha20/libsodium_la-stream_xchacha20.lo
+  CC       randombytes/sysrandom/libsodium_la-randombytes_sysrandom.lo
+  CC       crypto_aead/aes256gcm/aesni/libaesni_la-aead_aes256gcm_aesni.lo
+  CC       crypto_aead/aes256gcm/armcrypto/libarmcrypto_la-aead_aes256gcm_armcrypto.lo
+  CC       crypto_onetimeauth/poly1305/sse2/libsse2_la-poly1305_sse2.lo
+  CC       crypto_pwhash/scryptsalsa208sha256/sse/libsse2_la-pwhash_scryptsalsa208sha256_sse.lo
+  CC       crypto_stream/chacha20/dolbeau/libssse3_la-chacha20_dolbeau-ssse3.lo
+  CCLD     libsse41.la
+  CC       crypto_stream/salsa20/xmm6int/libavx2_la-salsa20_xmm6int-avx2.lo
+libtool: warning: '-version-info/-version-number' is ignored for convenience libraries
+  CCLD     libavx512f.la
+libtool: warning: '-version-info/-version-number' is ignored for convenience libraries
+  CC       randombytes/internal/librdrand_la-randombytes_internal_random.lo
+  CCLD     libarmcrypto.la
+libtool: warning: '-version-info/-version-number' is ignored for convenience libraries
+  CCLD     libsse2.la
+libtool: warning: '-version-info/-version-number' is ignored for convenience libraries
+  CCLD     libssse3.la
+libtool: warning: '-version-info/-version-number' is ignored for convenience libraries
+  CCLD     librdrand.la
+libtool: warning: '-version-info/-version-number' is ignored for convenience libraries
+  CCLD     libavx2.la
+libtool: warning: '-version-info/-version-number' is ignored for convenience libraries
+  CCLD     libaesni.la
+libtool: warning: '-version-info/-version-number' is ignored for convenience libraries
+  CCLD     libsodium.la
+make[3]: Leaving directory '/project/libsodium-stable/src/libsodium'
+make[2]: Leaving directory '/project/libsodium-stable/src/libsodium'
+make[2]: Entering directory '/project/libsodium-stable/src'
+make[2]: Nothing to be done for 'all-am'.
+make[2]: Leaving directory '/project/libsodium-stable/src'
+make[1]: Leaving directory '/project/libsodium-stable/src'
+Making all in test
+make[1]: Entering directory '/project/libsodium-stable/test'
+Making all in default
+make[2]: Entering directory '/project/libsodium-stable/test/default'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/project/libsodium-stable/test/default'
+make[2]: Entering directory '/project/libsodium-stable/test'
+make[2]: Nothing to be done for 'all-am'.
+make[2]: Leaving directory '/project/libsodium-stable/test'
+make[1]: Leaving directory '/project/libsodium-stable/test'
+make[1]: Entering directory '/project/libsodium-stable'
+make[1]: Nothing to be done for 'all-am'.
+make[1]: Leaving directory '/project/libsodium-stable'
++ make install
+Making install in builds
+make[1]: Entering directory '/project/libsodium-stable/builds'
+make[2]: Entering directory '/project/libsodium-stable/builds'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/project/libsodium-stable/builds'
+make[1]: Leaving directory '/project/libsodium-stable/builds'
+Making install in contrib
+make[1]: Entering directory '/project/libsodium-stable/contrib'
+make[2]: Entering directory '/project/libsodium-stable/contrib'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/project/libsodium-stable/contrib'
+make[1]: Leaving directory '/project/libsodium-stable/contrib'
+Making install in dist-build
+make[1]: Entering directory '/project/libsodium-stable/dist-build'
+make[2]: Entering directory '/project/libsodium-stable/dist-build'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/project/libsodium-stable/dist-build'
+make[1]: Leaving directory '/project/libsodium-stable/dist-build'
+Making install in src
+make[1]: Entering directory '/project/libsodium-stable/src'
+Making install in libsodium
+make[2]: Entering directory '/project/libsodium-stable/src/libsodium'
+Making install in include
+make[3]: Entering directory '/project/libsodium-stable/src/libsodium/include'
+make[4]: Entering directory '/project/libsodium-stable/src/libsodium/include'
+make[4]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/local/include'
+ /usr/bin/mkdir -p '/usr/local/include/sodium'
+ /usr/bin/install -c -m 644  sodium/core.h sodium/crypto_aead_aes256gcm.h sodium/crypto_aead_aegis128l.h sodium/crypto_aead_aegis256.h sodium/crypto_aead_chacha20poly1305.h sodium/crypto_aead_xchacha20poly1305.h sodium/crypto_auth.h sodium/crypto_auth_hmacsha256.h sodium/crypto_auth_hmacsha512.h sodium/crypto_auth_hmacsha512256.h sodium/crypto_box.h sodium/crypto_box_curve25519xchacha20poly1305.h sodium/crypto_box_curve25519xsalsa20poly1305.h sodium/crypto_core_ed25519.h sodium/crypto_core_ristretto255.h sodium/crypto_core_hchacha20.h sodium/crypto_core_hsalsa20.h sodium/crypto_core_keccak1600.h sodium/crypto_core_salsa20.h sodium/crypto_core_salsa2012.h sodium/crypto_core_salsa208.h sodium/crypto_generichash.h sodium/crypto_generichash_blake2b.h sodium/crypto_hash.h sodium/crypto_hash_sha256.h sodium/crypto_hash_sha3.h sodium/crypto_hash_sha512.h sodium/crypto_ipcrypt.h sodium/crypto_kdf.h sodium/crypto_kdf_hkdf_sha256.h sodium/crypto_kdf_hkdf_sha512.h sodium/crypto_kdf_blake2b.h sodium/crypto_kem.h sodium/crypto_kem_mlkem768.h sodium/crypto_kem_xwing.h sodium/crypto_kx.h sodium/crypto_onetimeauth.h sodium/crypto_onetimeauth_poly1305.h sodium/crypto_pwhash.h sodium/crypto_pwhash_argon2i.h '/usr/local/include/sodium'
+ /usr/bin/mkdir -p '/usr/local/include/sodium'
+ /usr/bin/install -c -m 644  sodium/crypto_pwhash_argon2id.h sodium/crypto_pwhash_scryptsalsa208sha256.h sodium/crypto_scalarmult.h sodium/crypto_scalarmult_curve25519.h sodium/crypto_scalarmult_ed25519.h sodium/crypto_scalarmult_ristretto255.h sodium/crypto_secretbox.h sodium/crypto_secretbox_xchacha20poly1305.h sodium/crypto_secretbox_xsalsa20poly1305.h sodium/crypto_secretstream_xchacha20poly1305.h sodium/crypto_shorthash.h sodium/crypto_shorthash_siphash24.h sodium/crypto_sign.h sodium/crypto_sign_ed25519.h sodium/crypto_sign_edwards25519sha512batch.h sodium/crypto_stream.h sodium/crypto_stream_chacha20.h sodium/crypto_stream_salsa20.h sodium/crypto_stream_salsa2012.h sodium/crypto_stream_salsa208.h sodium/crypto_stream_xchacha20.h sodium/crypto_stream_xsalsa20.h sodium/crypto_verify_16.h sodium/crypto_verify_32.h sodium/crypto_verify_64.h sodium/crypto_xof_shake128.h sodium/crypto_xof_shake256.h sodium/crypto_xof_turboshake128.h sodium/crypto_xof_turboshake256.h sodium/export.h sodium/randombytes.h sodium/randombytes_internal_random.h sodium/randombytes_sysrandom.h sodium/runtime.h sodium/utils.h '/usr/local/include/sodium'
+ /usr/bin/install -c -m 644  sodium.h '/usr/local/include/.'
+ /usr/bin/mkdir -p '/usr/local/include'
+ /usr/bin/mkdir -p '/usr/local/include/sodium'
+ /usr/bin/install -c -m 644  sodium/version.h '/usr/local/include/sodium'
+make[4]: Leaving directory '/project/libsodium-stable/src/libsodium/include'
+make[3]: Leaving directory '/project/libsodium-stable/src/libsodium/include'
+make[3]: Entering directory '/project/libsodium-stable/src/libsodium'
+make[4]: Entering directory '/project/libsodium-stable/src/libsodium'
+ /usr/bin/mkdir -p '/usr/local/lib'
+ /bin/sh ../../libtool   --mode=install /usr/bin/install -c   libsodium.la '/usr/local/lib'
+libtool: install: /usr/bin/install -c .libs/libsodium.so.26.4.0 /usr/local/lib/libsodium.so.26.4.0
+libtool: install: (cd /usr/local/lib && { ln -s -f libsodium.so.26.4.0 libsodium.so.26 || { rm -f libsodium.so.26 && ln -s libsodium.so.26.4.0 libsodium.so.26; }; })
+libtool: install: (cd /usr/local/lib && { ln -s -f libsodium.so.26.4.0 libsodium.so || { rm -f libsodium.so && ln -s libsodium.so.26.4.0 libsodium.so; }; })
+libtool: install: /usr/bin/install -c .libs/libsodium.lai /usr/local/lib/libsodium.la
+libtool: install: /usr/bin/install -c .libs/libsodium.a /usr/local/lib/libsodium.a
+libtool: install: chmod 644 /usr/local/lib/libsodium.a
+libtool: install: ranlib /usr/local/lib/libsodium.a
+libtool: finish: PATH="/opt/python/cp39-cp39/bin:/opt/clang/bin:/opt/rh/gcc-toolset-14/root/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/sbin" ldconfig -n /usr/local/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /usr/local/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+After a 'make install' for many GNU/Linux systems, 'ldconfig LIBDIR'
+may need to be executed to help locate newly installed libraries,
+but you should consult with a system administrator before updating
+the shared library cache as this should be done with great care
+and consideration. (See the 'Platform-specific configuration notes'
+section of the documentation for more information.)
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/project/libsodium-stable/src/libsodium'
+make[3]: Leaving directory '/project/libsodium-stable/src/libsodium'
+make[2]: Leaving directory '/project/libsodium-stable/src/libsodium'
+make[2]: Entering directory '/project/libsodium-stable/src'
+make[3]: Entering directory '/project/libsodium-stable/src'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/project/libsodium-stable/src'
+make[2]: Leaving directory '/project/libsodium-stable/src'
+make[1]: Leaving directory '/project/libsodium-stable/src'
+Making install in test
+make[1]: Entering directory '/project/libsodium-stable/test'
+Making install in default
+make[2]: Entering directory '/project/libsodium-stable/test/default'
+make[3]: Entering directory '/project/libsodium-stable/test/default'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/project/libsodium-stable/test/default'
+make[2]: Leaving directory '/project/libsodium-stable/test/default'
+make[2]: Entering directory '/project/libsodium-stable/test'
+make[3]: Entering directory '/project/libsodium-stable/test'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/project/libsodium-stable/test'
+make[2]: Leaving directory '/project/libsodium-stable/test'
+make[1]: Leaving directory '/project/libsodium-stable/test'
+make[1]: Entering directory '/project/libsodium-stable'
+make[2]: Entering directory '/project/libsodium-stable'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/local/lib/pkgconfig'
+ /usr/bin/install -c -m 644 libsodium.pc '/usr/local/lib/pkgconfig'
+make[2]: Leaving directory '/project/libsodium-stable'
+make[1]: Leaving directory '/project/libsodium-stable'
++ cd ..
++ which ldconfig
+/usr/sbin/ldconfig
++ ldconfig
++ export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
++ PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
++ tar -xzf zeromq-4.3.5.tar.gz
++ cd zeromq-4.3.5
++ export 'CXXFLAGS=-Wno-error -O3 -Wl,-strip-all'
++ CXXFLAGS='-Wno-error -O3 -Wl,-strip-all'
++ ./configure --prefix=/usr/local --disable-perf --without-docs --enable-curve --with-libsodium --disable-drafts --disable-libsodium_randombytes_close
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking whether UID '0' is supported by ustar format... yes
+checking whether GID '0' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking whether to enable maintainer-specific portions of Makefiles... yes
+checking whether make supports nested variables... (cached) yes
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking whether C compiler accepts -std=c11... yes
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking for g++ option to enable C++11 features... none needed
+checking dependency style of g++... gcc3
+checking for a sed that does not truncate output... /usr/bin/sed
+checking whether to build with code coverage support... no
+checking for a sed that does not truncate output... (cached) /usr/bin/sed
+checking for gawk... (cached) gawk
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for xmlto... no
+checking for asciidoc... no
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking how to print strings... printf
+checking for a sed that does not truncate output... (cached) /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc... /opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld
+checking if the linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /opt/rh/gcc-toolset-14/root/usr/bin/nm -B
+checking the name lister (/opt/rh/gcc-toolset-14/root/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld option to reload object files... -r
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... dlltool
+checking how to associate runtime and link libraries... printf %s\n
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking for ranlib... ranlib
+checking command to parse /opt/rh/gcc-toolset-14/root/usr/bin/nm -B output from gcc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... no
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... yes
+checking how to run the C++ preprocessor... g++ -E
+checking for ld used by g++... /opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld -m elf_x86_64
+checking if the linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld -m elf_x86_64) is GNU ld... yes
+checking whether the g++ linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld -m elf_x86_64) supports shared libraries... yes
+checking for g++ option to produce PIC... -fPIC -DPIC
+checking if g++ PIC flag -fPIC -DPIC works... yes
+checking if g++ static flag -static works... no
+checking if g++ supports -c -o file.o... yes
+checking if g++ supports -c -o file.o... (cached) yes
+checking whether the g++ linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld -m elf_x86_64) supports shared libraries... yes
+checking dynamic linker characteristics... (cached) GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking for valgrind... valgrind
+checking for Valgrind tool memcheck... memcheck
+checking for Valgrind tool helgrind... helgrind
+checking for Valgrind tool drd... drd
+checking for Valgrind tool exp-sgcheck... 
+checking linker version script flag... --version-script
+checking if version scripts can use complex wildcards... yes
+checking for working posix_memalign... no
+checking whether g++ supports C++11 features by default... yes
+checking whether the C compiler works... yes
+checking whether we are using Intel C compiler... no
+checking whether we are using Sun Studio C compiler... no
+checking whether we are using clang C compiler... no
+checking whether we are using gcc >= 4 C compiler... yes
+checking whether the C++ compiler works... yes
+checking whether we are using Intel C++ compiler... no
+checking whether we are using Sun Studio C++ compiler... no
+checking whether we are using clang C++ compiler... no
+checking whether we are using gcc >= 4 C++ compiler... yes
+checking whether to enable debugging information... no
+checking whether to enable code coverage... no
+checking if TIPC is available and supports nonblocking connect... yes
+checking whether to enable TSan... no
+checking whether to enable ASan... no
+checking for pthread_create in -lpthread... yes
+checking for clock_gettime in -lrt... yes
+checking whether C++ compiler supports -fvisibility=hidden... yes
+checking whether C++ compiler supports dso visibility... yes
+checking whether to build documentation... no
+checking whether to install manpages... no
+configure: Choosing I/O thread polling system from 'kqueue epoll devpoll pollset poll select'...
+configure: Using 'epoll' I/O thread polling system with CLOEXEC
+configure: Using 'poll' zmq_poll(er)_* API polling system
+configure: Building with zmq_ppoll
+checking for getconf... getconf
+configure: Using "64" bytes alignment for lock-free data structures
+checking for condition_variable... yes
+configure: Using "auto" condition variable implementation.
+checking for egrep... (cached) /usr/bin/grep -E
+checking for errno.h... yes
+checking for time.h... yes
+checking for unistd.h... (cached) yes
+checking for limits.h... yes
+checking for stddef.h... yes
+checking for stdlib.h... (cached) yes
+checking for string.h... (cached) yes
+checking for arpa/inet.h... yes
+checking for netinet/tcp.h... yes
+checking for netinet/in.h... yes
+checking for sys/socket.h... yes
+checking for sys/time.h... yes
+checking for ifaddrs.h... yes
+checking for sys/uio.h... yes
+checking for sys/eventfd.h... yes
+checking whether EFD_CLOEXEC is supported... yes
+checking for g++ options needed to detect all undeclared functions... none needed
+checking whether SO_PEERCRED is declared... yes
+checking whether LOCAL_PEERCRED is declared... no
+checking for _Bool... no
+checking for stdbool.h that conforms to C99... yes
+checking for an ANSI C-conforming const... yes
+checking for inline... inline
+checking for size_t... yes
+checking for ssize_t... yes
+checking for sys/time.h... (cached) yes
+checking for uint32_t... yes
+checking for working volatile... yes
+checking for libsodium... yes
+configure: Using libsodium for CURVE security
+configure: Disabling libsodium randombytes_close(). randombytes_close() may need to be called in application code.
+checking "with_norm_ext = no"... no
+checking how to enable additional warnings for C++ compiler... -Wall
+checking how to turn warnings to errors in C++ compiler... -Werror
+checking how to enable strict standards compliance in C++ compiler... -pedantic
+checking whether C++ compiler accepts -Watomic-alignment... no
+checking whether compiler supports __atomic_Xxx intrinsics... yes
+checking return type of signal handlers... void
+checking for perror... yes
+checking for gettimeofday... yes
+checking for clock_gettime... yes
+checking for memset... yes
+checking for socket... yes
+checking for getifaddrs... yes
+checking for freeifaddrs... yes
+checking for mkdtemp... yes
+checking for accept4... yes
+checking for alloca.h... yes
+checking whether fork is available... yes
+checking whether strnlen is available... yes
+checking whether if_nametoindex is available... yes
+checking for libbsd... no
+configure: WARNING: Cannot find libbsd
+checking whether strlcpy is available... no
+checking whether signature of pthread_setname_np() has 1 argument... no
+checking whether signature of pthread_setname_np() has 2 arguments... yes
+checking whether signature of pthread_setname_np() has 3 arguments... no
+checking whether pthread_set_name_np() exists... no
+checking whether pthread_setaffinity_np() exists... yes
+checking whether SOCK_CLOEXEC is supported... yes
+checking whether O_CLOEXEC is supported... yes
+checking whether SO_BINDTODEVICE is supported... yes
+checking whether SO_KEEPALIVE is supported... yes
+checking whether TCP_KEEPCNT is supported... yes
+checking whether TCP_KEEPIDLE is supported... yes
+checking whether TCP_KEEPINTVL is supported... yes
+checking whether TCP_KEEPALIVE is supported... no
+checking whether SO_PRIORITY is supported... yes
+checking whether getrandom is supported... yes
+checking for ./.git... no
+configure: Building stable and legacy API (no draft API)
+checking for libunwind... no
+configure: WARNING: Cannot find libunwind
+configure: Using mtree implementation to manage subscriptions
+checking for clang-format... no
+checking whether C compiler accepts -Wtautological-constant-compare... no
+checking whether C++ compiler accepts -Wtautological-constant-compare... no
+checking whether C compiler accepts -ffat-lto-objects... yes
+checking whether C++ compiler accepts -ffat-lto-objects... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating src/libzmq.pc
+config.status: creating doc/Makefile
+config.status: creating builds/Makefile
+config.status: creating builds/deprecated-msvc/Makefile
+config.status: creating src/platform.hpp
+config.status: executing depfiles commands
+config.status: executing libtool commands
++ make -j4 src/libzmq.la
+  CXX      src/libzmq_la-address.lo
+  CXX      src/libzmq_la-channel.lo
+  CXX      src/libzmq_la-client.lo
+  CXX      src/libzmq_la-clock.lo
+  CXX      src/libzmq_la-ctx.lo
+  CXX      src/libzmq_la-curve_client.lo
+  CXX      src/libzmq_la-curve_mechanism_base.lo
+  CXX      src/libzmq_la-curve_server.lo
+  CXX      src/libzmq_la-dealer.lo
+  CXX      src/libzmq_la-devpoll.lo
+  CXX      src/libzmq_la-dgram.lo
+  CXX      src/libzmq_la-dish.lo
+  CXX      src/libzmq_la-dist.lo
+  CXX      src/libzmq_la-endpoint.lo
+  CXX      src/libzmq_la-epoll.lo
+  CXX      src/libzmq_la-err.lo
+  CXX      src/libzmq_la-fq.lo
+  CXX      src/libzmq_la-gather.lo
+  CXX      src/libzmq_la-gssapi_mechanism_base.lo
+  CXX      src/libzmq_la-gssapi_client.lo
+  CXX      src/libzmq_la-gssapi_server.lo
+  CXX      src/libzmq_la-io_object.lo
+  CXX      src/libzmq_la-io_thread.lo
+  CXX      src/libzmq_la-ip.lo
+  CXX      src/libzmq_la-ip_resolver.lo
+  CXX      src/libzmq_la-ipc_address.lo
+  CXX      src/libzmq_la-ipc_connecter.lo
+  CXX      src/libzmq_la-ipc_listener.lo
+  CXX      src/libzmq_la-kqueue.lo
+  CXX      src/libzmq_la-lb.lo
+  CXX      src/libzmq_la-mailbox.lo
+  CXX      src/libzmq_la-mailbox_safe.lo
+  CXX      src/libzmq_la-mechanism.lo
+  CXX      src/libzmq_la-mechanism_base.lo
+  CXX      src/libzmq_la-metadata.lo
+  CXX      src/libzmq_la-msg.lo
+  CXX      src/libzmq_la-mtrie.lo
+  CXX      src/libzmq_la-norm_engine.lo
+  CXX      src/libzmq_la-null_mechanism.lo
+  CXX      src/libzmq_la-object.lo
+  CXX      src/libzmq_la-options.lo
+  CXX      src/libzmq_la-own.lo
+  CXX      src/libzmq_la-pair.lo
+  CXX      src/libzmq_la-peer.lo
+  CXX      src/libzmq_la-pgm_receiver.lo
+  CXX      src/libzmq_la-pgm_sender.lo
+  CXX      src/libzmq_la-pgm_socket.lo
+  CXX      src/libzmq_la-pipe.lo
+  CXX      src/libzmq_la-plain_client.lo
+  CXX      src/libzmq_la-plain_server.lo
+  CXX      src/libzmq_la-poll.lo
+  CXX      src/libzmq_la-poller_base.lo
+  CXX      src/libzmq_la-polling_util.lo
+  CXX      src/libzmq_la-pollset.lo
+  CXX      src/libzmq_la-precompiled.lo
+  CXX      src/libzmq_la-proxy.lo
+  CXX      src/libzmq_la-pub.lo
+  CXX      src/libzmq_la-pull.lo
+  CXX      src/libzmq_la-push.lo
+  CXX      src/libzmq_la-radio.lo
+  CXX      src/libzmq_la-radix_tree.lo
+  CXX      src/libzmq_la-random.lo
+  CXX      src/libzmq_la-raw_decoder.lo
+  CXX      src/libzmq_la-raw_encoder.lo
+  CXX      src/libzmq_la-raw_engine.lo
+  CXX      src/libzmq_la-reaper.lo
+  CXX      src/libzmq_la-rep.lo
+  CXX      src/libzmq_la-req.lo
+  CXX      src/libzmq_la-router.lo
+  CXX      src/libzmq_la-scatter.lo
+  CXX      src/libzmq_la-select.lo
+  CXX      src/libzmq_la-server.lo
+  CXX      src/libzmq_la-session_base.lo
+  CXX      src/libzmq_la-signaler.lo
+  CXX      src/libzmq_la-socket_base.lo
+  CXX      src/libzmq_la-socks.lo
+  CXX      src/libzmq_la-socks_connecter.lo
+  CXX      src/libzmq_la-stream.lo
+  CXX      src/libzmq_la-stream_connecter_base.lo
+  CXX      src/libzmq_la-stream_listener_base.lo
+  CXX      src/libzmq_la-stream_engine_base.lo
+  CXX      src/libzmq_la-sub.lo
+  CXX      src/libzmq_la-tcp.lo
+  CXX      src/libzmq_la-tcp_address.lo
+  CXX      src/libzmq_la-tcp_connecter.lo
+  CXX      src/libzmq_la-tcp_listener.lo
+  CXX      src/libzmq_la-thread.lo
+  CXX      src/libzmq_la-timers.lo
+  CXX      src/libzmq_la-tipc_address.lo
+  CXX      src/libzmq_la-tipc_connecter.lo
+  CXX      src/libzmq_la-tipc_listener.lo
+  CXX      src/libzmq_la-trie.lo
+  CXX      src/libzmq_la-udp_address.lo
+  CXX      src/libzmq_la-udp_engine.lo
+  CXX      src/libzmq_la-v1_decoder.lo
+  CXX      src/libzmq_la-v2_decoder.lo
+  CXX      src/libzmq_la-v1_encoder.lo
+  CXX      src/libzmq_la-v2_encoder.lo
+  CXX      src/libzmq_la-v3_1_encoder.lo
+  CXX      src/libzmq_la-vmci.lo
+  CXX      src/libzmq_la-vmci_address.lo
+  CXX      src/libzmq_la-vmci_connecter.lo
+  CXX      src/libzmq_la-vmci_listener.lo
+  CXX      src/libzmq_la-xpub.lo
+  CXX      src/libzmq_la-xsub.lo
+  CXX      src/libzmq_la-zmq.lo
+  CXX      src/libzmq_la-zmq_utils.lo
+  CXX      src/libzmq_la-decoder_allocators.lo
+  CXX      src/libzmq_la-socket_poller.lo
+  CXX      src/libzmq_la-zap_client.lo
+  CXX      src/libzmq_la-zmtp_engine.lo
+  CXXLD    src/libzmq.la
++ make install-libLTLIBRARIES install-includeHEADERS
+ /usr/bin/mkdir -p '/usr/local/lib'
+ /bin/sh ./libtool   --mode=install /usr/bin/install -c   src/libzmq.la '/usr/local/lib'
+libtool: install: /usr/bin/install -c src/.libs/libzmq.so.5.2.5 /usr/local/lib/libzmq.so.5.2.5
+libtool: install: (cd /usr/local/lib && { ln -s -f libzmq.so.5.2.5 libzmq.so.5 || { rm -f libzmq.so.5 && ln -s libzmq.so.5.2.5 libzmq.so.5; }; })
+libtool: install: (cd /usr/local/lib && { ln -s -f libzmq.so.5.2.5 libzmq.so || { rm -f libzmq.so && ln -s libzmq.so.5.2.5 libzmq.so; }; })
+libtool: install: /usr/bin/install -c src/.libs/libzmq.lai /usr/local/lib/libzmq.la
+libtool: install: /usr/bin/install -c src/.libs/libzmq.a /usr/local/lib/libzmq.a
+libtool: install: chmod 644 /usr/local/lib/libzmq.a
+libtool: install: ranlib /usr/local/lib/libzmq.a
+libtool: finish: PATH="/opt/python/cp39-cp39/bin:/opt/clang/bin:/opt/rh/gcc-toolset-14/root/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/sbin" ldconfig -n /usr/local/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /usr/local/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+ /usr/bin/mkdir -p '/usr/local/include'
+ /usr/bin/install -c -m 644 include/zmq.h include/zmq_utils.h '/usr/local/include'
++ which ldconfig
++ ldconfig
+/usr/sbin/ldconfig
+
+                                                                      ✓ 64.05s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.10s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - cffi; implementation_name == 'pypy'
+  - cython>=3.0.0; implementation_name != 'pypy'
+  - packaging
+  - scikit-build-core>=0.10
+* Getting build dependencies for wheel...
+* Installing packages in isolated environment:
+  - ninja>=1.5
+* Installed build dependency versions:
+  - cython==3.3.2
+  - ninja==1.13.2
+  - packaging==26.4
+  - scikit-build-core==1.2.0
+* Building wheel...
+*** scikit-build-core 1.2.0 using CMake 4.5.1 (wheel)
+*** Configuring CMake...
+loading initial cache file /tmp/tmpn2k8ambu/build/CMakeInit.txt
+-- The C compiler identification is GNU 14.2.1
+-- The CXX compiler identification is GNU 14.2.1
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /opt/rh/gcc-toolset-14/root/usr/bin/gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /opt/rh/gcc-toolset-14/root/usr/bin/g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Building pyzmq for Linux 6.8.0-151-generic
+-- Found Python: /tmp/build-env-vgpcbsp8/bin/python (found version "3.13.18") found components: Interpreter Development.Module
+-- Looking for libzmq in /usr/local
+-- Looking for libzmq in /usr/local - /usr/local/lib/libzmq.so
+--   Adding /usr/local/lib to RPATH, set PYZMQ_LIBZMQ_RPATH=OFF if this is not what you want.
+-- Using Python Python /tmp/build-env-vgpcbsp8/bin/python
+-- Building Cython backend
+-- Linking libzmq target libzmq
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/tmpn2k8ambu/build
+*** Building project with Ninja...
+[1/3] Generating _src/_zmq.c
+[2/3] Building C object CMakeFiles/_zmq.dir/_src/_zmq.c.o
+[3/3] Linking C shared module _zmq.cpython-313-x86_64-linux-gnu.so
+*** Installing project into wheel...
+-- Install configuration: "Release"
+-- Installing: /tmp/tmpn2k8ambu/wheel/platlib/zmq/backend/cython/_zmq.cpython-313-x86_64-linux-gnu.so
+-- Set non-toolchain portion of runtime path of "/tmp/tmpn2k8ambu/wheel/platlib/zmq/backend/cython/_zmq.cpython-313-x86_64-linux-gnu.so" to "/usr/local/lib"
+*** Making wheel...
+*** Created pyzmq-27.3.0-cp313-cp313-linux_x86_64.whl
+Successfully built pyzmq-27.3.0-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-c4c585ae-8061-4e2c-99a6-dbf5d2027d09:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/pyzmq.5evzwoqu/stock/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                      ✓ 10.68s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/pyzmq-27.3.0-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing pyzmq-27.3.0-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_26_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_26_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_26_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/pyzmq-27.3.0-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-c4c585ae-8061-4e2c-99a6-dbf5d2027d09:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/pyzmq.5evzwoqu/stock/repaired_wheel
+
+                                                                       ✓ 0.77s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + pip install virtualenv -c /constraints.txt
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -2] Name or service not known)")': /simple/virtualenv/
+Collecting virtualenv
+  Downloading virtualenv-21.17.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting distlib<1,>=0.4.3 (from virtualenv)
+  Downloading distlib-0.4.4-py2.py3-none-any.whl.metadata (5.3 kB)
+Collecting filelock<5,>=3.24.2 (from virtualenv)
+  Downloading filelock-4.4.1-py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: packaging>=26.3 in /opt/_internal/cpython-3.13.18/lib/python3.13/site-packages (from virtualenv) (26.4)
+Collecting platformdirs<5,>=4.4 (from virtualenv)
+  Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+Collecting python-discovery>=1.6.1 (from virtualenv)
+  Downloading python_discovery-1.9.11-py3-none-any.whl.metadata (4.2 kB)
+Downloading virtualenv-21.17.0-py3-none-any.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 38.1 MB/s  0:00:00
+Downloading distlib-0.4.4-py2.py3-none-any.whl (472 kB)
+Downloading filelock-4.4.1-py3-none-any.whl (245 kB)
+Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+Downloading python_discovery-1.9.11-py3-none-any.whl (100 kB)
+Installing collected packages: distlib, platformdirs, filelock, python-discovery, virtualenv
+
+Successfully installed distlib-0.4.4 filelock-4.4.1 platformdirs-4.14.10 python-discovery-1.9.11 virtualenv-21.17.0
+    + mktemp -d
+    + python -m virtualenv --no-periodic-update --pip=embed --no-setuptools /tmp/tmp.gFvj90ViQk/venv
+created virtual environment CPython3.13.18.final.0-64-x86_64 in 244ms
+  creator CPython3Posix(dest=/tmp/tmp.gFvj90ViQk/venv, clear=False, no_vcs_ignore=False, venv_redirect=None, global=False)
+  seeder FromAppData(download=False, pip=embed, via=copy, app_data_dir=/root/.cache/virtualenv)
+    added seed packages: pip==26.3
+  activators BashActivator,CShellActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator,XonshActivator
+    + pip install /tmp/cibuildwheel/repaired_wheel/pyzmq-27.3.0-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl
+Processing /tmp/cibuildwheel/repaired_wheel/pyzmq-27.3.0-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: pyzmq
+Successfully installed pyzmq-27.3.0
+    + pip install 'pytest>=6' importlib_metadata
+Collecting pytest>=6
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting importlib_metadata
+  Downloading importlib_metadata-10.2.0-py3-none-any.whl.metadata (4.6 kB)
+Collecting iniconfig>=2 (from pytest>=6)
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest>=6)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest>=6)
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest>=6)
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting zipp>=3.20 (from importlib_metadata)
+  Downloading zipp-4.1.2-py3-none-any.whl.metadata (3.6 kB)
+Collecting lazy-importer>=0.1 (from importlib_metadata)
+  Downloading lazy_importer-0.1.0-py3-none-any.whl.metadata (7.3 kB)
+Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading importlib_metadata-10.2.0-py3-none-any.whl (34 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading lazy_importer-0.1.0-py3-none-any.whl (12 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 25.1 MB/s  0:00:00
+Downloading zipp-4.1.2-py3-none-any.whl (10 kB)
+Installing collected packages: zipp, pygments, pluggy, packaging, lazy-importer, iniconfig, pytest, importlib_metadata
+
+Successfully installed importlib_metadata-10.2.0 iniconfig-2.3.1 lazy-importer-0.1.0 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 zipp-4.1.2
+    + mkdir -p /tmp/tmp.gFvj90ViQk/test_cwd
+    + mkdir -p /tmp/tmp.gFvj90ViQk/test_cwd/tools
+    + sh -c 'python -m pytest -vsx tools/test_wheel.py'
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /tmp/tmp.gFvj90ViQk/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/tmp.gFvj90ViQk/test_cwd
+collecting ... collected 7 items
+
+tools/test_wheel.py::test_has[curve] PASSED
+tools/test_wheel.py::test_has[ipc] PASSED
+tools/test_wheel.py::test_simple_socket PASSED
+tools/test_wheel.py::test_bundle_msvcp SKIPPED (only on CPython + Wi...)
+tools/test_wheel.py::test_license_files[LICENSE.md] PASSED
+tools/test_wheel.py::test_license_files[LICENSE.zeromq.txt] PASSED
+tools/test_wheel.py::test_license_files[LICENSE.libsodium.txt] PASSED
+
+========================= 6 passed, 1 skipped in 0.04s =========================
+    + rm -rf /tmp/tmp.gFvj90ViQk
+    + mkdir -p /output
+    + mv /tmp/cibuildwheel/repaired_wheel/pyzmq-27.3.0-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl /output
+
+                                                                      ✓ 45.59s
+
+✓ cp313-manylinux_x86_64 finished in 57 seconds
+Copying wheels back to host...
+
++ docker cp cibuildwheel-c4c585ae-8061-4e2c-99a6-dbf5d2027d09:/output/. /srv/manylinux-trial/tmp/pyzmq.5evzwoqu/stock/wheelhouse
+
+                                                                       ✓ 0.02s
+
+1 wheel produced in 2 minutes
+
+  cp313-manylinux_x86_64: pyzmq-27.3.0-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl 864.6 kB in 57 seconds, SHA256=79d66e78b6edcf32ee3c4b097d66a9e16bb041c0f2d51bdb5a6f1155457d7d9d
+

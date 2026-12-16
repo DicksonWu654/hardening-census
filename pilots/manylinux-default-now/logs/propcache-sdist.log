@@ -1,0 +1,132 @@
+["docker", "run", "--rm", "--platform=linux/amd64", "--pull=never", "--cpus=4", "--cpuset-cpus=8,9,10,11", "--label=org.hardening-census.trial=propcache", "--mount", "type=bind,source=/srv/manylinux-trial/tmp/propcache.bhpugzwq/src,target=/input,readonly", "--mount", "type=bind,source=/srv/manylinux-trial/tmp/propcache.bhpugzwq/sdist,target=/sdist", "-e", "TMPDIR=/var/tmp", "quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e", "bash", "-euc", "mkdir /var/tmp/source; cp -a /input/. /var/tmp/source/; cd /var/tmp/source; git -c safe.directory=/var/tmp/source status --short; export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=safe.directory GIT_CONFIG_VALUE_0=/var/tmp/source; true; /opt/python/cp313-cp313/bin/python -Im pip install build; /opt/python/cp313-cp313/bin/python -Im build --sdist --outdir /sdist"]
+Requirement already satisfied: build in /opt/python/cp313-cp313/lib/python3.13/site-packages (1.6.1)
+Requirement already satisfied: packaging>=24.0 in /opt/python/cp313-cp313/lib/python3.13/site-packages (from build) (26.4)
+Requirement already satisfied: pyproject_hooks in /opt/python/cp313-cp313/lib/python3.13/site-packages (from build) (1.3.3)
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - expandvars
+  - setuptools >= 47
+  - tomli; python_version < '3.11'
+* Getting build dependencies for sdist...
+running egg_info
+creating src/propcache.egg-info
+writing src/propcache.egg-info/PKG-INFO
+writing dependency_links to src/propcache.egg-info/dependency_links.txt
+writing top-level names to src/propcache.egg-info/top_level.txt
+writing manifest file 'src/propcache.egg-info/SOURCES.txt'
+reading manifest file 'src/propcache.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no directories found matching 'propcache'
+warning: no previously-included files matching '*.cache' found anywhere in distribution
+warning: no previously-included files found matching 'src/propcache/*.c'
+warning: no previously-included files found matching 'src/propcache/*.html'
+warning: no previously-included files found matching 'src/propcache/*.so'
+warning: no previously-included files found matching 'src/propcache/*.pyd'
+no previously-included directories found matching 'docs/_build'
+adding license file 'LICENSE'
+adding license file 'NOTICE'
+writing manifest file 'src/propcache.egg-info/SOURCES.txt'
+* Installed build dependency versions:
+  - expandvars==1.1.2
+  - setuptools==84.2.1
+* Building sdist...
+running sdist
+running egg_info
+writing src/propcache.egg-info/PKG-INFO
+writing dependency_links to src/propcache.egg-info/dependency_links.txt
+writing top-level names to src/propcache.egg-info/top_level.txt
+reading manifest file 'src/propcache.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no directories found matching 'propcache'
+warning: no previously-included files matching '*.cache' found anywhere in distribution
+warning: no previously-included files found matching 'src/propcache/*.c'
+warning: no previously-included files found matching 'src/propcache/*.html'
+warning: no previously-included files found matching 'src/propcache/*.so'
+warning: no previously-included files found matching 'src/propcache/*.pyd'
+no previously-included directories found matching 'docs/_build'
+adding license file 'LICENSE'
+adding license file 'NOTICE'
+writing manifest file 'src/propcache.egg-info/SOURCES.txt'
+running check
+creating propcache-0.5.4
+creating propcache-0.5.4/.github/reusables/tox-dev/workflow/reusable-tox/hooks/post-src-checkout
+creating propcache-0.5.4/.github/reusables/tox-dev/workflow/reusable-tox/hooks/post-tox-job
+creating propcache-0.5.4/.github/reusables/tox-dev/workflow/reusable-tox/hooks/post-tox-run
+creating propcache-0.5.4/CHANGES
+creating propcache-0.5.4/docs
+creating propcache-0.5.4/docs/_static
+creating propcache-0.5.4/docs/contributing
+creating propcache-0.5.4/packaging
+creating propcache-0.5.4/packaging/pep517_backend
+creating propcache-0.5.4/requirements
+creating propcache-0.5.4/src/propcache
+creating propcache-0.5.4/src/propcache.egg-info
+creating propcache-0.5.4/tests
+copying files to propcache-0.5.4...
+copying .coveragerc -> propcache-0.5.4
+copying CHANGES.rst -> propcache-0.5.4
+copying LICENSE -> propcache-0.5.4
+copying MANIFEST.in -> propcache-0.5.4
+copying NOTICE -> propcache-0.5.4
+copying README.rst -> propcache-0.5.4
+copying pyproject.toml -> propcache-0.5.4
+copying pytest.ini -> propcache-0.5.4
+copying setup.cfg -> propcache-0.5.4
+copying towncrier.toml -> propcache-0.5.4
+copying tox.ini -> propcache-0.5.4
+copying .github/reusables/tox-dev/workflow/reusable-tox/hooks/post-src-checkout/action.yml -> propcache-0.5.4/.github/reusables/tox-dev/workflow/reusable-tox/hooks/post-src-checkout
+copying .github/reusables/tox-dev/workflow/reusable-tox/hooks/post-tox-job/action.yml -> propcache-0.5.4/.github/reusables/tox-dev/workflow/reusable-tox/hooks/post-tox-job
+copying .github/reusables/tox-dev/workflow/reusable-tox/hooks/post-tox-run/action.yml -> propcache-0.5.4/.github/reusables/tox-dev/workflow/reusable-tox/hooks/post-tox-run
+copying CHANGES/.TEMPLATE.rst -> propcache-0.5.4/CHANGES
+copying CHANGES/.gitignore -> propcache-0.5.4/CHANGES
+copying CHANGES/README.rst -> propcache-0.5.4/CHANGES
+copying docs/Makefile -> propcache-0.5.4/docs
+copying docs/api.rst -> propcache-0.5.4/docs
+copying docs/changes.rst -> propcache-0.5.4/docs
+copying docs/conf.py -> propcache-0.5.4/docs
+copying docs/index.rst -> propcache-0.5.4/docs
+copying docs/make.bat -> propcache-0.5.4/docs
+copying docs/spelling_wordlist.txt -> propcache-0.5.4/docs
+copying docs/_static/README.txt -> propcache-0.5.4/docs/_static
+copying docs/contributing/guidelines.rst -> propcache-0.5.4/docs/contributing
+copying docs/contributing/release_guide.rst -> propcache-0.5.4/docs/contributing
+copying packaging/README.md -> propcache-0.5.4/packaging
+copying packaging/pep517_backend/__init__.py -> propcache-0.5.4/packaging/pep517_backend
+copying packaging/pep517_backend/__main__.py -> propcache-0.5.4/packaging/pep517_backend
+copying packaging/pep517_backend/_backend.py -> propcache-0.5.4/packaging/pep517_backend
+copying packaging/pep517_backend/_compat.py -> propcache-0.5.4/packaging/pep517_backend
+copying packaging/pep517_backend/_cython_configuration.py -> propcache-0.5.4/packaging/pep517_backend
+copying packaging/pep517_backend/_transformers.py -> propcache-0.5.4/packaging/pep517_backend
+copying packaging/pep517_backend/cli.py -> propcache-0.5.4/packaging/pep517_backend
+copying packaging/pep517_backend/hooks.py -> propcache-0.5.4/packaging/pep517_backend
+copying requirements/codspeed.txt -> propcache-0.5.4/requirements
+copying requirements/cython.txt -> propcache-0.5.4/requirements
+copying requirements/dev.txt -> propcache-0.5.4/requirements
+copying requirements/doc-spelling.txt -> propcache-0.5.4/requirements
+copying requirements/doc.txt -> propcache-0.5.4/requirements
+copying requirements/lint.txt -> propcache-0.5.4/requirements
+copying requirements/test.txt -> propcache-0.5.4/requirements
+copying requirements/towncrier.txt -> propcache-0.5.4/requirements
+copying src/propcache/__init__.py -> propcache-0.5.4/src/propcache
+copying src/propcache/_helpers.py -> propcache-0.5.4/src/propcache
+copying src/propcache/_helpers_c.pyx -> propcache-0.5.4/src/propcache
+copying src/propcache/_helpers_py.py -> propcache-0.5.4/src/propcache
+copying src/propcache/api.py -> propcache-0.5.4/src/propcache
+copying src/propcache/py.typed -> propcache-0.5.4/src/propcache
+copying src/propcache.egg-info/PKG-INFO -> propcache-0.5.4/src/propcache.egg-info
+copying src/propcache.egg-info/SOURCES.txt -> propcache-0.5.4/src/propcache.egg-info
+copying src/propcache.egg-info/dependency_links.txt -> propcache-0.5.4/src/propcache.egg-info
+copying src/propcache.egg-info/not-zip-safe -> propcache-0.5.4/src/propcache.egg-info
+copying src/propcache.egg-info/top_level.txt -> propcache-0.5.4/src/propcache.egg-info
+copying tests/conftest.py -> propcache-0.5.4/tests
+copying tests/test_api.py -> propcache-0.5.4/tests
+copying tests/test_benchmarks.py -> propcache-0.5.4/tests
+copying tests/test_cached_property.py -> propcache-0.5.4/tests
+copying tests/test_init.py -> propcache-0.5.4/tests
+copying tests/test_pep517_backend.py -> propcache-0.5.4/tests
+copying tests/test_under_cached_property.py -> propcache-0.5.4/tests
+Writing propcache-0.5.4/setup.cfg
+Creating tar archive
+removing 'propcache-0.5.4' (and everything under it)
+Successfully built propcache-0.5.4.tar.gz

@@ -1,0 +1,6 @@
+["docker", "run", "--rm", "--platform=linux/amd64", "--pull=never", "--cpus=4", "--cpuset-cpus=0,1,2,3", "--label=org.hardening-census.trial=tomli", "--user", "1001:1001", "--mount", "type=bind,source=/srv/manylinux-trial/tmp/tomli.eskan1q1/src,target=/source", "--workdir", "/source", "quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e", "bash", "-euc", "export HOME=/var/tmp; /opt/python/cp313-cp313/bin/python -Im venv /var/tmp/tomli-prep; /var/tmp/tomli-prep/bin/python -Im pip install -r scripts/requirements.txt; /var/tmp/tomli-prep/bin/python -IB scripts/use_setuptools.py"]
+Collecting tomli-w (from -r scripts/requirements.txt (line 1))
+  Downloading tomli_w-1.2.0-py3-none-any.whl.metadata (5.7 kB)
+Downloading tomli_w-1.2.0-py3-none-any.whl (6.7 kB)
+Installing collected packages: tomli-w
+Successfully installed tomli-w-1.2.0

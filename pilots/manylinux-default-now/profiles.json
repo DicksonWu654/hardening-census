@@ -1,0 +1,224 @@
+{
+  "aiohttp": {
+    "environment": {
+      "CIBW_BEFORE_TEST": "uv pip install -r {project}/requirements/test.in -c {project}/requirements/test.txt",
+      "CIBW_ENVIRONMENT_PASS_LINUX": "PYTEST_XDIST_AUTO_NUM_WORKERS",
+      "CIBW_TEST_COMMAND": "pytest --junitxml=junit.xml -m 'not dev_mode and not autobahn'",
+      "CIBW_TEST_SOURCES": "pytest.ini .coveragerc.toml tests README.rst",
+      "PYTEST_XDIST_AUTO_NUM_WORKERS": "4"
+    },
+    "prepare_sdist": "dnf -y module install nodejs:18/common; export npm_config_maxsockets=2; make generate-llhttp; export PATH=/opt/python/cp313-cp313/bin:$PATH; python -Im pip install -r requirements/cython.in -c requirements/cython.txt; make cythonize; export AIOHTTP_NO_EXTENSIONS=1",
+    "sdist": true,
+    "submodules": true
+  },
+  "asyncpg": {
+    "submodules": true
+  },
+  "cffi": {
+    "environment": {
+      "CIBW_BEFORE_BUILD": "set -eux; curl -fL -O https://github.com/libffi/libffi/archive/v3.4.6.tar.gz; tar zxf v3.4.6.tar.gz; cd libffi-3.4.6; ./autogen.sh; ./configure --without-gcc-arch --disable-docs --with-pic --enable-shared=no; make install; cd .. && rm -rf libffi-3.4.6 v3.4.6.tar.gz",
+      "CIBW_ENVIRONMENT": "CFLAGS=-Dffi_call=cffistatic_ffi_call",
+      "CIBW_TEST_COMMAND": "PYTHONUNBUFFERED=1 python -m pytest {project}",
+      "CIBW_TEST_REQUIRES": "pytest setuptools meson-python ninja"
+    },
+    "sdist": true
+  },
+  "chardet": {
+    "environment": {
+      "CIBW_ENVIRONMENT_PASS_LINUX": "HATCH_BUILD_HOOK_ENABLE_MYPYC HATCH_BUILD_HOOK_ENABLE_CUSTOM",
+      "HATCH_BUILD_HOOK_ENABLE_CUSTOM": "true",
+      "HATCH_BUILD_HOOK_ENABLE_MYPYC": "true"
+    }
+  },
+  "charset-normalizer": {
+    "environment": {
+      "CIBW_BUILD_FRONTEND": "build",
+      "CIBW_ENVIRONMENT": "CHARSET_NORMALIZER_USE_CYTHON=1 CHARSET_NORMALIZER_CYTHON_ABI3=0 CHARSET_NORMALIZER_USE_PGO=1",
+      "CIBW_TEST_COMMAND": "pytest -c \"{package}/pyproject.toml\" \"{package}/tests\"",
+      "CIBW_TEST_REQUIRES": "pytest"
+    }
+  },
+  "fonttools": {
+    "environment": {
+      "CIBW_ENVIRONMENT": "FONTTOOLS_WITH_CYTHON=1",
+      "CIBW_SKIP": "pp* cp*linux_i686",
+      "CIBW_TEST_COMMAND": "tox -c {package}/tox.ini -e py-cy-noextra --installpkg {wheel}",
+      "CIBW_TEST_REQUIRES": "tox"
+    }
+  },
+  "frozenlist": {
+    "cibuildwheel": "3.2.0",
+    "environment": {
+      "CIBW_TEST_COMMAND": "python -Im pytest -v {project}/tests --cov-report xml --junitxml=.test-results/pytest/test.xml",
+      "CIBW_TEST_REQUIRES": "-r requirements/test.txt"
+    },
+    "sdist": true
+  },
+  "httptools": {
+    "submodules": true
+  },
+  "librt": {
+    "import_module": "librt.base64",
+    "prepare_tree": "cp -r lib-rt/* ."
+  },
+  "lxml": {
+    "environment": {
+      "CIBW_TEST_COMMAND": "python -IB /trial-lxml-tests.py {package} '!lxml/tests/test_external_document.py' && LXML_TEST_EXTERNAL_DOCUMENT_SUBPROCESS=1 python -IB /trial-lxml-tests.py {package} lxml/tests/test_external_document.py"
+    },
+    "test_driver": "lxml_wheel_tests.py"
+  },
+  "markupsafe": {
+    "environment": {
+      "CIBW_TEST_COMMAND": "tox -c {project}/pyproject.toml run -e py3.13 --installpkg {wheel}",
+      "CIBW_TEST_REQUIRES": "tox tox-uv"
+    }
+  },
+  "matplotlib": {
+    "sdist": true
+  },
+  "msgpack": {
+    "environment": {
+      "CIBW_BEFORE_BUILD": "python -m pip install -r {project}/requirements.txt && make -C {project} cython",
+      "CIBW_SKIP": "cp38-* cp39-* cp310-win_arm64",
+      "CIBW_TEST_COMMAND": "pytest {package}/test",
+      "CIBW_TEST_REQUIRES": "pytest"
+    },
+    "import_module": "msgpack._cmsgpack"
+  },
+  "multidict": {
+    "sdist": true
+  },
+  "numpy": {
+    "config": "https://raw.githubusercontent.com/numpy/numpy-release/ef53c697b0dc7898c38b077844ed30ee69dedf5c/cibuildwheel.toml",
+    "environment": {
+      "CIBW_BEFORE_TEST": "pip install -r {project}/requirements/test_requirements.txt"
+    },
+    "submodules": true
+  },
+  "pandas": {
+    "sdist": true
+  },
+  "pillow": {
+    "environment": {
+      "CIBW_ENVIRONMENT_PASS_LINUX": "GIT_CONFIG_COUNT GIT_CONFIG_KEY_0 GIT_CONFIG_VALUE_0",
+      "GIT_CONFIG_COUNT": "1",
+      "GIT_CONFIG_KEY_0": "url.https://github.com/videolan/dav1d.git.insteadOf",
+      "GIT_CONFIG_VALUE_0": "https://code.videolan.org/videolan/dav1d.git"
+    },
+    "submodules": true
+  },
+  "propcache": {
+    "import_module": "propcache.api",
+    "sdist": true
+  },
+  "psutil": {
+    "environment": {
+      "CIBW_TEST_ENVIRONMENT": "PIP_CONSTRAINT=/trial-psutil-constraints.txt"
+    },
+    "test_input": "psutil-test-constraints.txt"
+  },
+  "psycopg-binary": {
+    "benchmark_dependencies": [
+      "psycopg==3.3.10"
+    ],
+    "benchmark_environment": {
+      "PSYCOPG_IMPL": "binary"
+    },
+    "environment": {
+      "CIBW_BEFORE_ALL_LINUX": "./tools/ci/wheel_linux_before_all.sh",
+      "CIBW_ENVIRONMENT": "PSYCOPG_IMPL=binary PSYCOPG_TEST_DSN=\"host=postgres user=postgres\" PGPASSWORD=password LIBPQ_BUILD_PREFIX=/host/tmp/libpq.build PATH=\"$LIBPQ_BUILD_PREFIX/bin:$PATH\" LD_LIBRARY_PATH=\"$LIBPQ_BUILD_PREFIX/lib:$LIBPQ_BUILD_PREFIX/lib64\" PSYCOPG_TEST_WANT_LIBPQ_BUILD=18.7 PSYCOPG_TEST_WANT_LIBPQ_IMPORT=18.7 PYTEST_ADDOPTS=\"-m 'not slow and not flakey' --color yes\"",
+      "CIBW_ENVIRONMENT_PASS_LINUX": "LIBPQ_VERSION OPENSSL_VERSION",
+      "CIBW_REPAIR_WHEEL_COMMAND": "./tools/ci/strip_wheel.sh {wheel} && auditwheel repair -w {dest_dir} {wheel}",
+      "CIBW_TEST_COMMAND": "pytest {project}/tests",
+      "CIBW_TEST_REQUIRES": "./psycopg[test] ./psycopg_pool",
+      "LIBPQ_VERSION": "18.7",
+      "OPENSSL_VERSION": "3.5.10"
+    },
+    "import_module": "psycopg",
+    "libpq_cache": "tools/ci/build_libpq.sh",
+    "package_dir": "psycopg_binary",
+    "postgres": "14",
+    "prepare_tree": "/opt/python/cp313-cp313/bin/python -IB ./tools/ci/copy_to_binary.py"
+  },
+  "psycopg2-binary": {
+    "environment": {
+      "CIBW_BEFORE_ALL_LINUX": "./scripts/build/wheel_linux_before_all.sh",
+      "CIBW_ENVIRONMENT": "PACKAGE_NAME=psycopg2-binary LIBPQ_BUILD_PREFIX=/host/tmp/libpq.build PATH=\"$LIBPQ_BUILD_PREFIX/bin:$PATH\" LD_LIBRARY_PATH=\"$LIBPQ_BUILD_PREFIX/lib:$LIBPQ_BUILD_PREFIX/lib64\" PSYCOPG2_TESTDB=postgres PSYCOPG2_TESTDB_HOST=postgres PSYCOPG2_TESTDB_USER=postgres PSYCOPG2_TESTDB_PASSWORD=password",
+      "CIBW_ENVIRONMENT_PASS_LINUX": "LIBPQ_VERSION OPENSSL_VERSION",
+      "CIBW_REPAIR_WHEEL_COMMAND": "./scripts/build/strip_wheel.sh {wheel} && auditwheel repair -w {dest_dir} {wheel}",
+      "CIBW_TEST_COMMAND": "export PYTHONPATH={project} && python -c \"import tests; tests.unittest.main(defaultTest='tests.test_suite')\"",
+      "LIBPQ_VERSION": "17.11",
+      "OPENSSL_VERSION": "3.5.8"
+    },
+    "libpq_cache": "scripts/build/build_libpq.sh",
+    "postgres": "16"
+  },
+  "pyyaml": {
+    "environment": {
+      "CIBW_BEFORE_ALL": "cd {project} && LIBYAML_REPO=https://github.com/yaml/libyaml LIBYAML_REF=0.2.6 bash packaging/build/libyaml.sh",
+      "CIBW_CONFIG_SETTINGS": "pyyaml_build_config='{\"force\":1,\"library_dirs\":[\"/project/libyaml/src/.libs\"],\"include_dirs\":[\"/project/libyaml/include\"]}'",
+      "CIBW_ENVIRONMENT": "LD_LIBRARY_PATH=/project/libyaml/src/.libs PYYAML_FORCE_CYTHON=1 PYYAML_FORCE_LIBYAML=1",
+      "CIBW_TEST_COMMAND": "cd {project}; pytest",
+      "CIBW_TEST_REQUIRES": "pytest"
+    },
+    "import_module": "yaml._yaml"
+  },
+  "pyzmq": {},
+  "rapidfuzz": {
+    "submodules": true
+  },
+  "regex": {
+    "environment": {
+      "CIBW_TEST_COMMAND": "python -m unittest regex.tests.test_regex"
+    }
+  },
+  "scikit-learn": {
+    "config": "cibuildwheel.toml",
+    "environment": {
+      "CIBW_ENVIRONMENT_PASS_LINUX": "RUNNER_OS PYTHONHASHSEED",
+      "CIBW_TEST_REQUIRES": "pytest pytest-xdist pytest-timeout pandas polars pyarrow",
+      "PYTHONHASHSEED": "0",
+      "RUNNER_OS": "Linux"
+    },
+    "source_date_epoch": true
+  },
+  "scipy": {
+    "config": "https://raw.githubusercontent.com/scipy/scipy-release/f2dbbd50e96f2e0b78024ef271dd072a4a0636c6/cibuildwheel.toml",
+    "submodules": true
+  },
+  "tomli": {
+    "environment": {
+      "CIBW_ENVIRONMENT": "TOMLI_USE_MYPYC=1",
+      "CIBW_SKIP": "cp39-* cp310-*",
+      "CIBW_TEST_COMMAND": "python -m unittest discover --start-directory {project}"
+    },
+    "prepare_tree": "export HOME=/var/tmp; /opt/python/cp313-cp313/bin/python -Im venv /var/tmp/tomli-prep; /var/tmp/tomli-prep/bin/python -Im pip install -r scripts/requirements.txt; /var/tmp/tomli-prep/bin/python -IB scripts/use_setuptools.py"
+  },
+  "uvloop": {
+    "submodules": true
+  },
+  "websockets": {
+    "environment": {
+      "CIBW_TEST_COMMAND": "tox -c {project}/tox.ini -e py --installpkg {wheel}",
+      "CIBW_TEST_REQUIRES": "tox"
+    }
+  },
+  "wrapt": {
+    "environment": {
+      "CIBW_BUILD_VERBOSITY": "1",
+      "CIBW_PROJECT_REQUIRES_PYTHON": ">=3.9",
+      "CIBW_TEST_COMMAND": "tox -c {project}/tox.ini -e py313 --installpkg {wheel}",
+      "CIBW_TEST_REQUIRES": "tox"
+    }
+  },
+  "xxhash": {
+    "environment": {
+      "CIBW_TEST_COMMAND": "python -m unittest discover -vv {project}/tests",
+      "CIBW_TEST_REQUIRES": "pytest pyright"
+    },
+    "submodules": true
+  },
+  "yarl": {
+    "sdist": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "xxhash",
+  "paired_import_timings": null,
+  "regression_classification": "both_variants_failed_needs_review",
+  "specs_default_now": {
+    "auditwheel_repair": {
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}"
+      ],
+      "status": "not_run"
+    },
+    "build": {
+      "status": "fail"
+    },
+    "cibuildwheel": "fail",
+    "errors": [
+      "cc1: fatal error: deps/xxhash/xxh_x86dispatch.c: No such file or directory",
+      "error: Command '['gcc', '-pthread', '-fno-strict-overflow', '-Wsign-compare', '-DNDEBUG', '-g', '-O3', '-Wall', '-fPIC', '-DXXHASH_X86_DISPATCH=1', '-Ideps/xxhash', '-I/tmp/build-env-a9xn1wni/include', '-I/opt/_internal/cpython-3.13.18/include/python3.13', '-c', 'deps/xxhash/xxh_x86dispatch.c', '-o', 'build/temp.linux-x86_64-cpython-313/deps/xxhash/xxh_x86dispatch.o']' returned non-zero exit status 1.",
+      "TIP pass --env-dir and --sdist-extract-dir to keep the build environment and sources, then see https://build.pypa.io/en/stable/how-to/troubleshooting.html#debug-a-failed-build for help debugging a failed build",
+      "cibuildwheel: error: Command ['python', '-m', 'build', PurePosixPath('/project'), '--wheel', '--outdir=/tmp/cibuildwheel/built_wheel', '--installer=uv'] failed with code 1."
+    ],
+    "exit_code": 1,
+    "log": "logs/xxhash-now.log",
+    "repaired_wheel": null,
+    "tests": {
+      "status": "not_run",
+      "summaries": []
+    },
+    "wheel_size_bytes": null
+  },
+  "stock": {
+    "auditwheel_repair": {
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}"
+      ],
+      "status": "not_run"
+    },
+    "build": {
+      "status": "fail"
+    },
+    "cibuildwheel": "fail",
+    "errors": [
+      "cc1: fatal error: deps/xxhash/xxh_x86dispatch.c: No such file or directory",
+      "error: Command '['gcc', '-pthread', '-fno-strict-overflow', '-Wsign-compare', '-DNDEBUG', '-g', '-O3', '-Wall', '-fPIC', '-DXXHASH_X86_DISPATCH=1', '-Ideps/xxhash', '-I/tmp/build-env-oi97vi68/include', '-I/opt/_internal/cpython-3.13.18/include/python3.13', '-c', 'deps/xxhash/xxh_x86dispatch.c', '-o', 'build/temp.linux-x86_64-cpython-313/deps/xxhash/xxh_x86dispatch.o']' returned non-zero exit status 1.",
+      "TIP pass --env-dir and --sdist-extract-dir to keep the build environment and sources, then see https://build.pypa.io/en/stable/how-to/troubleshooting.html#debug-a-failed-build for help debugging a failed build",
+      "cibuildwheel: error: Command ['python', '-m', 'build', PurePosixPath('/project'), '--wheel', '--outdir=/tmp/cibuildwheel/built_wheel', '--installer=uv'] failed with code 1."
+    ],
+    "exit_code": 1,
+    "log": "logs/xxhash-stock.log",
+    "repaired_wheel": null,
+    "tests": {
+      "status": "not_run",
+      "summaries": []
+    },
+    "wheel_size_bytes": null
+  },
+  "wheel_size_delta_bytes": null,
+  "wheel_size_delta_percent": null
+}

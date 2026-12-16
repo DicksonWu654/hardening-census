@@ -1,0 +1,1364 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/uvloop.h13_293z/now/wheelhouse"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/uvloop.h13_293z/src/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: 
+    requires_python: >=3.9
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/uvloop.h13_293z/now/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/uvloop.h13_293z/src
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: 
+  before_build: 
+  before_test: 
+  build_frontend: build
+  build_verbosity: 0
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=8,9,10,11', '--label=org.hardening-census.trial=uvloop')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+  manylinux_images: 
+    x86_64: manylinux-relro-trial:20261216-a68affc83eb8
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: python -m unittest discover -v {project}/tests
+  test_environment: 
+  test_extras: [test]
+  test_groups: 
+  test_requires: 
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/uvloop.h13_293z/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image manylinux-relro-trial:20261216-a68affc83eb8...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect manylinux-relro-trial:20261216-a68affc83eb8 --format '{{.Os}}/{{.Architecture}}'
+9868f36c11be4147335b3212928e9f1e02d88e0620e4254637d333d1747ccc58
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.71s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.11s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.12s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - Cython~=3.1
+  - packaging>=20
+  - setuptools>=60
+* Getting build dependencies for wheel...
+* Installing packages in isolated environment:
+  - Cython~=3.1
+* Installed build dependency versions:
+  - cython==3.3.2
+  - packaging==26.4
+  - setuptools==84.2.1
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/_testbase.py -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/_noop.py -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/__init__.py -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/_version.py -> build/lib.linux-x86_64-cpython-313/uvloop
+running egg_info
+creating uvloop.egg-info
+writing uvloop.egg-info/PKG-INFO
+writing dependency_links to uvloop.egg-info/dependency_links.txt
+writing requirements to uvloop.egg-info/requires.txt
+writing top-level names to uvloop.egg-info/top_level.txt
+writing manifest file 'uvloop.egg-info/SOURCES.txt'
+warning: uvloop/handles/pipe.pyx:159:4: Overriding a c(p)def method with a def method. This can lead to different methods being called depending on the call context. Consider using a cpdef method for both.
+Compiling uvloop/loop.pyx because it changed.
+[1/1] Cythonizing uvloop/loop.pyx
+reading manifest file 'uvloop.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '*' found under directory 'vendor/libuv/.git'
+adding license file 'LICENSE-APACHE'
+adding license file 'LICENSE-MIT'
+writing manifest file 'uvloop.egg-info/SOURCES.txt'
+copying uvloop/cbhandles.pxd -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/cbhandles.pyx -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/dns.pyx -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/errors.pyx -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/loop.pxd -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/loop.pyi -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/loop.pyx -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/lru.pyx -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/pseudosock.pyx -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/py.typed -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/request.pxd -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/request.pyx -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/server.pxd -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/server.pyx -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/sslproto.pxd -> build/lib.linux-x86_64-cpython-313/uvloop
+copying uvloop/sslproto.pyx -> build/lib.linux-x86_64-cpython-313/uvloop
+creating build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/async_.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/async_.pyx -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/basetransport.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/basetransport.pyx -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/check.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/check.pyx -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/fsevent.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/fsevent.pyx -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/handle.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/handle.pyx -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/idle.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/idle.pyx -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/pipe.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/pipe.pyx -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/poll.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/poll.pyx -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/process.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/process.pyx -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/stream.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/stream.pyx -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/streamserver.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/streamserver.pyx -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/tcp.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/tcp.pyx -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/timer.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/timer.pyx -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/udp.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+copying uvloop/handles/udp.pyx -> build/lib.linux-x86_64-cpython-313/uvloop/handles
+creating build/lib.linux-x86_64-cpython-313/uvloop/includes
+copying uvloop/includes/__init__.py -> build/lib.linux-x86_64-cpython-313/uvloop/includes
+copying uvloop/includes/consts.pxi -> build/lib.linux-x86_64-cpython-313/uvloop/includes
+copying uvloop/includes/debug.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/includes
+copying uvloop/includes/flowcontrol.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/includes
+copying uvloop/includes/python.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/includes
+copying uvloop/includes/stdlib.pxi -> build/lib.linux-x86_64-cpython-313/uvloop/includes
+copying uvloop/includes/system.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/includes
+copying uvloop/includes/uv.pxd -> build/lib.linux-x86_64-cpython-313/uvloop/includes
+running build_ext
++ libtoolize --copy --force
+libtoolize: putting auxiliary files in '.'.
+libtoolize: copying file './ltmain.sh'
+libtoolize: putting macros in AC_CONFIG_MACRO_DIRS, 'm4'.
+libtoolize: copying file 'm4/libtool.m4'
+libtoolize: copying file 'm4/ltoptions.m4'
+libtoolize: copying file 'm4/ltsugar.m4'
+libtoolize: copying file 'm4/ltversion.m4'
+libtoolize: copying file 'm4/lt~obsolete.m4'
++ aclocal -I m4
++ autoconf
+configure.ac:45: warning: The macro 'AC_PROG_LIBTOOL' is obsolete.
+configure.ac:45: You should run autoupdate.
+m4/libtool.m4:100: AC_PROG_LIBTOOL is expanded from...
+configure.ac:45: the top level
+configure.ac:48: warning: $as_echo is obsolete; use AS_ECHO(["message"]) instead
+lib/m4sugar/m4sh.m4:961: _as_echo_var_prepare is expanded from...
+lib/m4sugar/m4sh.m4:951: as_echo is expanded from...
+lib/m4sugar/m4sh.m4:689: _AS_IF_ELSE is expanded from...
+lib/m4sugar/m4sh.m4:696: AS_IF is expanded from...
+./lib/autoconf/general.m4:2305: AC_CACHE_VAL is expanded from...
+./lib/autoconf/general.m4:2326: AC_CACHE_CHECK is expanded from...
+m4/ax_pthread.m4:88: AX_PTHREAD is expanded from...
+configure.ac:48: the top level
++ automake --add-missing --copy
+configure.ac:43: installing './ar-lib'
+configure.ac:26: installing './compile'
+configure.ac:23: installing './config.guess'
+configure.ac:23: installing './config.sub'
+configure.ac:21: installing './install-sh'
+configure.ac:21: installing './missing'
+Makefile.am: installing './depcomp'
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '0' is supported by ustar format... yes
+checking whether GID '0' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking whether to enable maintainer-specific portions of Makefiles... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C23 features... -std=gnu23
+checking whether gcc -std=gnu23 understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc -std=gnu23... gcc3
+checking for gcc -std=gnu23 way to treat warnings as errors... -Werror
+checking if gcc -std=gnu23 supports __attribute__(( visibility("default") ))... yes
+checking if gcc -std=gnu23 supports -fvisibility=hidden flag... yes
+checking if gcc -std=gnu23 supports -fno-strict-aliasing flag... yes
+checking if gcc -std=gnu23 supports -fno-strict-aliasing flag... yes
+checking if gcc -std=gnu23 supports -g flag... yes
+checking if gcc -std=gnu23 supports -std=gnu11 flag... yes
+checking if gcc -std=gnu23 supports -Wall flag... yes
+checking if gcc -std=gnu23 supports -Wextra flag... yes
+checking if gcc -std=gnu23 supports -Wno-long-long flag... yes
+checking if gcc -std=gnu23 supports -Wno-unused-parameter flag... yes
+checking if gcc -std=gnu23 supports -Wstrict-prototypes flag... yes
+checking for ar... ar
+checking the archiver (ar) interface... ar
+checking how to print strings... printf
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc -std=gnu23... /opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld
+checking if the linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /opt/rh/gcc-toolset-14/root/usr/bin/nm -B
+checking the name lister (/opt/rh/gcc-toolset-14/root/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ranlib... ranlib
+checking for archiver @FILE support... @
+checking for strip... strip
+checking command to parse /opt/rh/gcc-toolset-14/root/usr/bin/nm -B output from gcc -std=gnu23 object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking which variant of shared library versioning to provide... (default) aix
+checking for objdir... .libs
+checking if gcc -std=gnu23 supports -fno-rtti -fno-exceptions... no
+checking for gcc -std=gnu23 option to produce PIC... -fPIC -DPIC
+checking if gcc -std=gnu23 PIC flag -fPIC -DPIC works... yes
+checking if gcc -std=gnu23 static flag -static works... no
+checking if gcc -std=gnu23 supports -c -o file.o... yes
+checking if gcc -std=gnu23 supports -c -o file.o... (cached) yes
+checking whether the gcc -std=gnu23 linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... yes
+checking how to run the C preprocessor... gcc -std=gnu23 -E
+checking for egrep -e... (cached) /usr/bin/grep -E
+checking whether gcc -std=gnu23 is Clang... no
+checking whether pthreads work with -pthread... yes
+checking for joinable pthread attribute... PTHREAD_CREATE_JOINABLE
+checking whether more special flags are required for pthreads... no
+checking for PTHREAD_PRIO_INHERIT... yes
+checking for library containing dlopen... -ldl
+checking for library containing kstat_lookup... no
+checking for library containing gethostbyname... none required
+checking for library containing perfstat_cpu... no
+checking for library containing clock_gettime... none required
+checking for library containing sendfile... none required
+checking for library containing socket... none required
+checking for gcc -std=gnu23 option to support large files... none needed
+checking for sys/ahafs_evProds.h... no
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating libuv.pc
+config.status: executing depfiles commands
+config.status: executing libtool commands
+  CC       src/libuv_la-idna.lo
+  CC       src/libuv_la-fs-poll.lo
+  CC       src/libuv_la-inet.lo
+  CC       src/libuv_la-random.lo
+  CC       src/libuv_la-strscpy.lo
+  CC       src/libuv_la-thread-common.lo
+  CC       src/libuv_la-threadpool.lo
+  CC       src/libuv_la-timer.lo
+  CC       src/libuv_la-uv-data-getter-setters.lo
+  CC       src/libuv_la-uv-common.lo
+  CC       src/libuv_la-version.lo
+  CC       src/libuv_la-strtok.lo
+  CC       src/unix/libuv_la-async.lo
+  CC       src/unix/libuv_la-core.lo
+  CC       src/unix/libuv_la-dl.lo
+  CC       src/unix/libuv_la-fs.lo
+  CC       src/unix/libuv_la-getaddrinfo.lo
+  CC       src/unix/libuv_la-getnameinfo.lo
+  CC       src/unix/libuv_la-loop-watcher.lo
+  CC       src/unix/libuv_la-loop.lo
+  CC       src/unix/libuv_la-pipe.lo
+  CC       src/unix/libuv_la-poll.lo
+  CC       src/unix/libuv_la-process.lo
+  CC       src/unix/libuv_la-random-devurandom.lo
+  CC       src/unix/libuv_la-signal.lo
+  CC       src/unix/libuv_la-stream.lo
+  CC       src/unix/libuv_la-tcp.lo
+  CC       src/unix/libuv_la-thread.lo
+  CC       src/unix/libuv_la-tty.lo
+  CC       src/unix/libuv_la-udp.lo
+  CC       src/unix/libuv_la-linux.lo
+  CC       src/unix/libuv_la-procfs-exepath.lo
+  CC       src/unix/libuv_la-proctitle.lo
+  CC       src/unix/libuv_la-random-getrandom.lo
+  CC       src/unix/libuv_la-random-sysctl-linux.lo
+  CCLD     libuv.la
+building 'uvloop.loop' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-fu6ij2d5/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -I/project/vendor/libuv/include -c uvloop/loop.c -o build/temp.linux-x86_64-cpython-313/uvloop/loop.o -O2
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/uvloop/loop.o /project/build/libuv-x86_64/.libs/libuv.a -lrt -lpthread -o build/lib.linux-x86_64-cpython-313/uvloop/loop.cpython-313-x86_64-linux-gnu.so
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/dns.pyx -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/server.pyx -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/cbhandles.pxd -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/loop.pxd -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/_testbase.py -> build/bdist.linux-x86_64/wheel/./uvloop
+creating build/bdist.linux-x86_64/wheel/uvloop/includes
+copying build/lib.linux-x86_64-cpython-313/uvloop/includes/uv.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/includes
+copying build/lib.linux-x86_64-cpython-313/uvloop/includes/flowcontrol.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/includes
+copying build/lib.linux-x86_64-cpython-313/uvloop/includes/python.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/includes
+copying build/lib.linux-x86_64-cpython-313/uvloop/includes/__init__.py -> build/bdist.linux-x86_64/wheel/./uvloop/includes
+copying build/lib.linux-x86_64-cpython-313/uvloop/includes/system.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/includes
+copying build/lib.linux-x86_64-cpython-313/uvloop/includes/stdlib.pxi -> build/bdist.linux-x86_64/wheel/./uvloop/includes
+copying build/lib.linux-x86_64-cpython-313/uvloop/includes/debug.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/includes
+copying build/lib.linux-x86_64-cpython-313/uvloop/includes/consts.pxi -> build/bdist.linux-x86_64/wheel/./uvloop/includes
+copying build/lib.linux-x86_64-cpython-313/uvloop/sslproto.pyx -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/pseudosock.pyx -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/_noop.py -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/loop.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/loop.pyx -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/lru.pyx -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/server.pxd -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/__init__.py -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/_version.py -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/request.pxd -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/errors.pyx -> build/bdist.linux-x86_64/wheel/./uvloop
+creating build/bdist.linux-x86_64/wheel/uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/tcp.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/idle.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/timer.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/process.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/basetransport.pyx -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/streamserver.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/stream.pyx -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/streamserver.pyx -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/timer.pyx -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/async_.pyx -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/stream.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/poll.pyx -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/process.pyx -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/poll.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/fsevent.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/handle.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/pipe.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/check.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/basetransport.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/check.pyx -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/handle.pyx -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/idle.pyx -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/udp.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/pipe.pyx -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/fsevent.pyx -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/udp.pyx -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/tcp.pyx -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/handles/async_.pxd -> build/bdist.linux-x86_64/wheel/./uvloop/handles
+copying build/lib.linux-x86_64-cpython-313/uvloop/request.pyx -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/cbhandles.pyx -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/py.typed -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/sslproto.pxd -> build/bdist.linux-x86_64/wheel/./uvloop
+copying build/lib.linux-x86_64-cpython-313/uvloop/loop.pyi -> build/bdist.linux-x86_64/wheel/./uvloop
+running install_egg_info
+Copying uvloop.egg-info to build/bdist.linux-x86_64/wheel/./uvloop-0.24.0-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/uvloop-0.24.0.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-nyk6s47o/uvloop-0.24.0-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'uvloop/__init__.py'
+adding 'uvloop/_noop.py'
+adding 'uvloop/_testbase.py'
+adding 'uvloop/_version.py'
+adding 'uvloop/cbhandles.pxd'
+adding 'uvloop/cbhandles.pyx'
+adding 'uvloop/dns.pyx'
+adding 'uvloop/errors.pyx'
+adding 'uvloop/loop.cpython-313-x86_64-linux-gnu.so'
+adding 'uvloop/loop.pxd'
+adding 'uvloop/loop.pyi'
+adding 'uvloop/loop.pyx'
+adding 'uvloop/lru.pyx'
+adding 'uvloop/pseudosock.pyx'
+adding 'uvloop/py.typed'
+adding 'uvloop/request.pxd'
+adding 'uvloop/request.pyx'
+adding 'uvloop/server.pxd'
+adding 'uvloop/server.pyx'
+adding 'uvloop/sslproto.pxd'
+adding 'uvloop/sslproto.pyx'
+adding 'uvloop/handles/async_.pxd'
+adding 'uvloop/handles/async_.pyx'
+adding 'uvloop/handles/basetransport.pxd'
+adding 'uvloop/handles/basetransport.pyx'
+adding 'uvloop/handles/check.pxd'
+adding 'uvloop/handles/check.pyx'
+adding 'uvloop/handles/fsevent.pxd'
+adding 'uvloop/handles/fsevent.pyx'
+adding 'uvloop/handles/handle.pxd'
+adding 'uvloop/handles/handle.pyx'
+adding 'uvloop/handles/idle.pxd'
+adding 'uvloop/handles/idle.pyx'
+adding 'uvloop/handles/pipe.pxd'
+adding 'uvloop/handles/pipe.pyx'
+adding 'uvloop/handles/poll.pxd'
+adding 'uvloop/handles/poll.pyx'
+adding 'uvloop/handles/process.pxd'
+adding 'uvloop/handles/process.pyx'
+adding 'uvloop/handles/stream.pxd'
+adding 'uvloop/handles/stream.pyx'
+adding 'uvloop/handles/streamserver.pxd'
+adding 'uvloop/handles/streamserver.pyx'
+adding 'uvloop/handles/tcp.pxd'
+adding 'uvloop/handles/tcp.pyx'
+adding 'uvloop/handles/timer.pxd'
+adding 'uvloop/handles/timer.pyx'
+adding 'uvloop/handles/udp.pxd'
+adding 'uvloop/handles/udp.pyx'
+adding 'uvloop/includes/__init__.py'
+adding 'uvloop/includes/consts.pxi'
+adding 'uvloop/includes/debug.pxd'
+adding 'uvloop/includes/flowcontrol.pxd'
+adding 'uvloop/includes/python.pxd'
+adding 'uvloop/includes/stdlib.pxi'
+adding 'uvloop/includes/system.pxd'
+adding 'uvloop/includes/uv.pxd'
+adding 'uvloop-0.24.0.dist-info/licenses/LICENSE-APACHE'
+adding 'uvloop-0.24.0.dist-info/licenses/LICENSE-MIT'
+adding 'uvloop-0.24.0.dist-info/METADATA'
+adding 'uvloop-0.24.0.dist-info/WHEEL'
+adding 'uvloop-0.24.0.dist-info/top_level.txt'
+adding 'uvloop-0.24.0.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: Apache Software License
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: Apache Software License
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING Package 'uvloop.handles' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'uvloop.handles' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'uvloop.handles' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'uvloop.handles' to be distributed and are
+        already explicitly excluding 'uvloop.handles' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+WARNING Package 'uvloop.includes' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'uvloop.includes' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'uvloop.includes' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'uvloop.includes' to be distributed and are
+        already explicitly excluding 'uvloop.includes' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+Successfully built uvloop-0.24.0-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-c24b19fd-29bd-4932-ad8d-ea31c606e8f2:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/uvloop.h13_293z/now/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                      ✓ 60.79s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/uvloop-0.24.0-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing uvloop-0.24.0-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_17_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_17_x86_64, manylinux2014_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_17_x86_64, cp313-cp313-manylinux2014_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/uvloop-0.24.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-c24b19fd-29bd-4932-ad8d-ea31c606e8f2:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/uvloop.h13_293z/now/repaired_wheel
+
+                                                                       ✓ 1.13s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + pip install virtualenv -c /constraints.txt
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -2] Name or service not known)")': /simple/virtualenv/
+Collecting virtualenv
+  Downloading virtualenv-21.17.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting distlib<1,>=0.4.3 (from virtualenv)
+  Downloading distlib-0.4.4-py2.py3-none-any.whl.metadata (5.3 kB)
+Collecting filelock<5,>=3.24.2 (from virtualenv)
+  Downloading filelock-4.4.1-py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: packaging>=26.3 in /opt/_internal/cpython-3.13.18/lib/python3.13/site-packages (from virtualenv) (26.4)
+Collecting platformdirs<5,>=4.4 (from virtualenv)
+  Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+Collecting python-discovery>=1.6.1 (from virtualenv)
+  Downloading python_discovery-1.9.11-py3-none-any.whl.metadata (4.2 kB)
+Downloading virtualenv-21.17.0-py3-none-any.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 48.6 MB/s  0:00:00
+Downloading distlib-0.4.4-py2.py3-none-any.whl (472 kB)
+Downloading filelock-4.4.1-py3-none-any.whl (245 kB)
+Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+Downloading python_discovery-1.9.11-py3-none-any.whl (100 kB)
+Installing collected packages: distlib, platformdirs, filelock, python-discovery, virtualenv
+
+Successfully installed distlib-0.4.4 filelock-4.4.1 platformdirs-4.14.10 python-discovery-1.9.11 virtualenv-21.17.0
+    + mktemp -d
+    + python -m virtualenv --no-periodic-update --pip=embed --no-setuptools /tmp/tmp.BzZOJIMQP2/venv
+created virtual environment CPython3.13.18.final.0-64-x86_64 in 238ms
+  creator CPython3Posix(dest=/tmp/tmp.BzZOJIMQP2/venv, clear=False, no_vcs_ignore=False, venv_redirect=None, global=False)
+  seeder FromAppData(download=False, pip=embed, via=copy, app_data_dir=/root/.cache/virtualenv)
+    added seed packages: pip==26.3
+  activators BashActivator,CShellActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator,XonshActivator
+    + pip install '/tmp/cibuildwheel/repaired_wheel/uvloop-0.24.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl[test]'
+Processing /tmp/cibuildwheel/repaired_wheel/uvloop-0.24.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (from uvloop==0.24.0)
+Collecting aiohttp>=3.10.5 (from uvloop==0.24.0->uvloop==0.24.0)
+  Downloading aiohttp-3.14.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (8.3 kB)
+Collecting flake8~=6.1 (from uvloop==0.24.0->uvloop==0.24.0)
+  Downloading flake8-6.1.0-py2.py3-none-any.whl.metadata (3.8 kB)
+Collecting psutil (from uvloop==0.24.0->uvloop==0.24.0)
+  Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+Collecting pycodestyle~=2.11.0 (from uvloop==0.24.0->uvloop==0.24.0)
+  Downloading pycodestyle-2.11.1-py2.py3-none-any.whl.metadata (4.5 kB)
+Collecting pyOpenSSL~=26.4.0 (from uvloop==0.24.0->uvloop==0.24.0)
+  Downloading pyopenssl-26.4.0-py3-none-any.whl.metadata (22 kB)
+Collecting mypy>=0.800 (from uvloop==0.24.0->uvloop==0.24.0)
+  Downloading mypy-2.5.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+Collecting mccabe<0.8.0,>=0.7.0 (from flake8~=6.1->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading mccabe-0.7.0-py2.py3-none-any.whl.metadata (5.0 kB)
+Collecting pyflakes<3.2.0,>=3.1.0 (from flake8~=6.1->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading pyflakes-3.1.0-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting cryptography<51,>=49.0.0 (from pyOpenSSL~=26.4.0->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_28_x86_64.whl.metadata (4.4 kB)
+Collecting cffi>=2.0.0 (from cryptography<51,>=49.0.0->pyOpenSSL~=26.4.0->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+Collecting aiohappyeyeballs>=2.5.0 (from aiohttp>=3.10.5->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl.metadata (5.9 kB)
+Collecting aiosignal>=1.4.0 (from aiohttp>=3.10.5->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)
+Collecting attrs>=17.3.0 (from aiohttp>=3.10.5->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting frozenlist>=1.1.1 (from aiohttp>=3.10.5->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading frozenlist-1.8.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (20 kB)
+Collecting multidict<8.0,>=4.5 (from aiohttp>=3.10.5->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading multidict-7.3.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (6.1 kB)
+Collecting propcache>=0.2.0 (from aiohttp>=3.10.5->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading propcache-0.5.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (25 kB)
+Collecting yarl<2.0,>=1.25.1 (from aiohttp>=3.10.5->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading yarl-1.25.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (111 kB)
+Collecting idna>=2.0 (from yarl<2.0,>=1.25.1->aiohttp>=3.10.5->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography<51,>=49.0.0->pyOpenSSL~=26.4.0->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+Collecting typing_extensions>=4.6.0 (from mypy>=0.800->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting mypy_extensions>=1.2.0 (from mypy>=0.800->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+Collecting pathspec>=1.0.0 (from mypy>=0.800->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+Collecting librt>=0.17.0 (from mypy>=0.800->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading librt-0.17.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (1.3 kB)
+Collecting ast-serialize<1.0.0,>=0.13.1 (from mypy>=0.800->uvloop==0.24.0->uvloop==0.24.0)
+  Downloading ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.4 kB)
+Downloading flake8-6.1.0-py2.py3-none-any.whl (58 kB)
+Downloading mccabe-0.7.0-py2.py3-none-any.whl (7.3 kB)
+Downloading pycodestyle-2.11.1-py2.py3-none-any.whl (31 kB)
+Downloading pyflakes-3.1.0-py2.py3-none-any.whl (62 kB)
+Downloading pyopenssl-26.4.0-py3-none-any.whl (56 kB)
+Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_28_x86_64.whl (4.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.8/4.8 MB 55.0 MB/s  0:00:00
+Downloading aiohttp-3.14.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 47.3 MB/s  0:00:00
+Downloading multidict-7.3.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (542 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 542.0/542.0 kB 20.8 MB/s  0:00:00
+Downloading yarl-1.25.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (117 kB)
+Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
+Downloading aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+Downloading cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+Downloading frozenlist-1.8.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (234 kB)
+Downloading idna-3.22-py3-none-any.whl (70 kB)
+Downloading mypy-2.5.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (15.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.3/15.3 MB 94.2 MB/s  0:00:00
+Downloading ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 39.6 MB/s  0:00:00
+Downloading librt-0.17.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (622 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 622.8/622.8 kB 28.9 MB/s  0:00:00
+Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+Downloading propcache-0.5.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (234 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+Installing collected packages: uvloop, typing_extensions, pyflakes, pycparser, pycodestyle, psutil, propcache, pathspec, mypy_extensions, multidict, mccabe, idna, frozenlist, attrs, ast-serialize, aiohappyeyeballs, yarl, librt, flake8, cffi, aiosignal, mypy, cryptography, aiohttp, pyOpenSSL
+
+Successfully installed aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 ast-serialize-0.13.1 attrs-26.1.0 cffi-2.1.1 cryptography-50.0.2 flake8-6.1.0 frozenlist-1.8.0 idna-3.22 librt-0.17.0 mccabe-0.7.0 multidict-7.3.0 mypy-2.5.0 mypy_extensions-1.2.0 pathspec-1.1.1 propcache-0.5.4 psutil-7.2.2 pyOpenSSL-26.4.0 pycodestyle-2.11.1 pycparser-3.12 pyflakes-3.1.0 typing_extensions-4.16.0 uvloop-0.24.0 yarl-1.25.1
+    + mkdir -p /tmp/tmp.BzZOJIMQP2/test_cwd
+    + mkdir -p /tmp/tmp.BzZOJIMQP2/test_cwd
+    + sh -c 'python -m unittest discover -v /project/tests'
+test_aiohttp_basic_1 (test_aiohttp.Test_AIO_AioHTTP.test_aiohttp_basic_1) ... ok
+test_aiohttp_graceful_shutdown (test_aiohttp.Test_AIO_AioHTTP.test_aiohttp_graceful_shutdown) ... skipped 'bug in aiohttp: #7675'
+test_aiohttp_basic_1 (test_aiohttp.Test_UV_AioHTTP.test_aiohttp_basic_1) ... ok
+test_aiohttp_graceful_shutdown (test_aiohttp.Test_UV_AioHTTP.test_aiohttp_graceful_shutdown) ... /project/tests/test_aiohttp.py:81: NotAppKeyWarning: It is recommended to use web.AppKey instances for keys.
+https://docs.aiohttp.org/en/stable/web_advanced.html#application-s-config
+  app['websockets'] = weakref.WeakSet()
+/tmp/tmp.BzZOJIMQP2/venv/lib/python3.13/site-packages/aiohttp/web_runner.py:99: DeprecationWarning: shutdown_timeout should be set on BaseRunner
+  super().__init__(
+ok
+test_asyncio_create_task_eager_start (test_base.TestBaseAIO.test_asyncio_create_task_eager_start) ... skipped 'asyncio.create_task with eager_start requires Python 3.14+'
+test_call_at (test_base.TestBaseAIO.test_call_at) ... ok
+test_call_later_1 (test_base.TestBaseAIO.test_call_later_1) ... ok
+test_call_later_2 (test_base.TestBaseAIO.test_call_later_2) ... ok
+test_call_later_3 (test_base.TestBaseAIO.test_call_later_3) ... ok
+test_call_later_4 (test_base.TestBaseAIO.test_call_later_4) ... ok
+test_call_later_negative (test_base.TestBaseAIO.test_call_later_negative) ... ok
+test_call_later_rounding (test_base.TestBaseAIO.test_call_later_rounding) ... ok
+test_call_soon_1 (test_base.TestBaseAIO.test_call_soon_1) ... ok
+test_call_soon_2 (test_base.TestBaseAIO.test_call_soon_2) ... ok
+test_call_soon_3 (test_base.TestBaseAIO.test_call_soon_3) ... ok
+test_call_soon_base_exc (test_base.TestBaseAIO.test_call_soon_base_exc) ... ok
+test_call_soon_threadsafe_safety (test_base.TestBaseAIO.test_call_soon_threadsafe_safety) ... ok
+test_calls_debug_reporting (test_base.TestBaseAIO.test_calls_debug_reporting) ... ok
+test_check_thread (test_base.TestBaseAIO.test_check_thread) ... ok
+test_close (test_base.TestBaseAIO.test_close) ... ok
+test_debug_slow_callbacks (test_base.TestBaseAIO.test_debug_slow_callbacks) ... ok
+test_debug_slow_task_callbacks (test_base.TestBaseAIO.test_debug_slow_task_callbacks) ... ok
+test_debug_slow_timer_callbacks (test_base.TestBaseAIO.test_debug_slow_timer_callbacks) ... ok
+test_default_exc_handler_callback (test_base.TestBaseAIO.test_default_exc_handler_callback) ... ok
+test_freethreading (test_base.TestBaseAIO.test_freethreading) ... skipped 'Not running with GIL disabled'
+test_handle_weakref (test_base.TestBaseAIO.test_handle_weakref) ... ok
+test_inf_wait_for (test_base.TestBaseAIO.test_inf_wait_for) ... ok
+test_loop_create_task_eager_start (test_base.TestBaseAIO.test_loop_create_task_eager_start) ... ok
+test_now_update (test_base.TestBaseAIO.test_now_update) ... ok
+test_run_once_in_executor_plain (test_base.TestBaseAIO.test_run_once_in_executor_plain) ... ok
+test_run_until_complete_error (test_base.TestBaseAIO.test_run_until_complete_error) ... ok
+test_run_until_complete_keyboard_interrupt (test_base.TestBaseAIO.test_run_until_complete_keyboard_interrupt) ... ok
+test_run_until_complete_loop (test_base.TestBaseAIO.test_run_until_complete_loop) ... ok
+test_run_until_complete_loop_orphan_future_close_loop (test_base.TestBaseAIO.test_run_until_complete_loop_orphan_future_close_loop) ... ok
+test_run_until_complete_type_error (test_base.TestBaseAIO.test_run_until_complete_type_error) ... ok
+test_set_debug (test_base.TestBaseAIO.test_set_debug) ... ok
+test_set_exc_handler_broken (test_base.TestBaseAIO.test_set_exc_handler_broken) ... ok
+test_set_exc_handler_custom (test_base.TestBaseAIO.test_set_exc_handler_custom) ... ok
+test_set_task_factory (test_base.TestBaseAIO.test_set_task_factory) ... ok
+test_set_task_factory_invalid (test_base.TestBaseAIO.test_set_task_factory_invalid) ... ok
+test_set_task_name (test_base.TestBaseAIO.test_set_task_name) ... ok
+test_shutdown_asyncgens_01 (test_base.TestBaseAIO.test_shutdown_asyncgens_01) ... ok
+test_shutdown_asyncgens_02 (test_base.TestBaseAIO.test_shutdown_asyncgens_02) ... ok
+test_shutdown_asyncgens_03 (test_base.TestBaseAIO.test_shutdown_asyncgens_03) ... ok
+test_shutdown_default_executor (test_base.TestBaseAIO.test_shutdown_default_executor) ... ok
+test_thread_name_prefix_in_default_executor (test_base.TestBaseAIO.test_thread_name_prefix_in_default_executor) ... ok
+test_asyncio_create_task_eager_start (test_base.TestBaseUV.test_asyncio_create_task_eager_start) ... skipped 'asyncio.create_task with eager_start requires Python 3.14+'
+test_big_call_later_timeout (test_base.TestBaseUV.test_big_call_later_timeout) ... ok
+test_call_at (test_base.TestBaseUV.test_call_at) ... ok
+test_call_later_1 (test_base.TestBaseUV.test_call_later_1) ... ok
+test_call_later_2 (test_base.TestBaseUV.test_call_later_2) ... ok
+test_call_later_3 (test_base.TestBaseUV.test_call_later_3) ... ok
+test_call_later_4 (test_base.TestBaseUV.test_call_later_4) ... ok
+test_call_later_negative (test_base.TestBaseUV.test_call_later_negative) ... ok
+test_call_later_rounding (test_base.TestBaseUV.test_call_later_rounding) ... ok
+test_call_soon_1 (test_base.TestBaseUV.test_call_soon_1) ... ok
+test_call_soon_2 (test_base.TestBaseUV.test_call_soon_2) ... ok
+test_call_soon_3 (test_base.TestBaseUV.test_call_soon_3) ... ok
+test_call_soon_base_exc (test_base.TestBaseUV.test_call_soon_base_exc) ... ok
+test_call_soon_threadsafe_safety (test_base.TestBaseUV.test_call_soon_threadsafe_safety) ... ok
+test_calls_debug_reporting (test_base.TestBaseUV.test_calls_debug_reporting) ... ok
+test_check_thread (test_base.TestBaseUV.test_check_thread) ... ok
+test_close (test_base.TestBaseUV.test_close) ... ok
+test_debug_slow_callbacks (test_base.TestBaseUV.test_debug_slow_callbacks) ... ok
+test_debug_slow_task_callbacks (test_base.TestBaseUV.test_debug_slow_task_callbacks) ... ok
+test_debug_slow_timer_callbacks (test_base.TestBaseUV.test_debug_slow_timer_callbacks) ... ok
+test_default_exc_handler_broken (test_base.TestBaseUV.test_default_exc_handler_broken) ... ok
+test_default_exc_handler_callback (test_base.TestBaseUV.test_default_exc_handler_callback) ... ok
+test_freethreading (test_base.TestBaseUV.test_freethreading) ... skipped 'Not running with GIL disabled'
+test_handle_weakref (test_base.TestBaseUV.test_handle_weakref) ... ok
+test_inf_wait_for (test_base.TestBaseUV.test_inf_wait_for) ... ok
+test_loop_call_later_handle_cancelled (test_base.TestBaseUV.test_loop_call_later_handle_cancelled) ... ok
+test_loop_call_later_handle_when (test_base.TestBaseUV.test_loop_call_later_handle_when) ... ok
+test_loop_call_later_handle_when_after_fired (test_base.TestBaseUV.test_loop_call_later_handle_when_after_fired) ... ok
+test_loop_call_soon_handle_cancelled (test_base.TestBaseUV.test_loop_call_soon_handle_cancelled) ... ok
+test_loop_create_future (test_base.TestBaseUV.test_loop_create_future) ... ok
+test_loop_create_task_eager_start (test_base.TestBaseUV.test_loop_create_task_eager_start) ... ok
+test_loop_std_files_cloexec (test_base.TestBaseUV.test_loop_std_files_cloexec) ... ok
+test_now_update (test_base.TestBaseUV.test_now_update) ... ok
+test_run_once_in_executor_plain (test_base.TestBaseUV.test_run_once_in_executor_plain) ... ok
+test_run_until_complete_error (test_base.TestBaseUV.test_run_until_complete_error) ... ok
+test_run_until_complete_keyboard_interrupt (test_base.TestBaseUV.test_run_until_complete_keyboard_interrupt) ... ok
+test_run_until_complete_loop (test_base.TestBaseUV.test_run_until_complete_loop) ... ok
+test_run_until_complete_loop_orphan_future_close_loop (test_base.TestBaseUV.test_run_until_complete_loop_orphan_future_close_loop) ... ok
+test_run_until_complete_type_error (test_base.TestBaseUV.test_run_until_complete_type_error) ... ok
+test_set_debug (test_base.TestBaseUV.test_set_debug) ... ok
+test_set_exc_handler_broken (test_base.TestBaseUV.test_set_exc_handler_broken) ... ok
+test_set_exc_handler_custom (test_base.TestBaseUV.test_set_exc_handler_custom) ... ok
+test_set_task_factory (test_base.TestBaseUV.test_set_task_factory) ... ok
+test_set_task_factory_invalid (test_base.TestBaseUV.test_set_task_factory_invalid) ... ok
+test_set_task_name (test_base.TestBaseUV.test_set_task_name) ... ok
+test_shutdown_asyncgens_01 (test_base.TestBaseUV.test_shutdown_asyncgens_01) ... ok
+test_shutdown_asyncgens_02 (test_base.TestBaseUV.test_shutdown_asyncgens_02) ... ok
+test_shutdown_asyncgens_03 (test_base.TestBaseUV.test_shutdown_asyncgens_03) ... ok
+test_shutdown_default_executor (test_base.TestBaseUV.test_shutdown_default_executor) ... ok
+test_thread_name_prefix_in_default_executor (test_base.TestBaseUV.test_thread_name_prefix_in_default_executor) ... ok
+test_get_event_loop_returns_running_loop (test_base.TestPolicy.test_get_event_loop_returns_running_loop) ... ok
+test_running_loop_within_a_loop (test_base.TestPolicy.test_running_loop_within_a_loop) ... ok
+test_uvloop_policy (test_base.TestPolicy.test_uvloop_policy) ... ok
+test_connect_accepted_socket (test_context.Test_AIO_Context.test_connect_accepted_socket) ... ok
+test_create_connection_protocol (test_context.Test_AIO_Context.test_create_connection_protocol) ... ok
+test_create_server_connection_protocol (test_context.Test_AIO_Context.test_create_server_connection_protocol) ... ok
+test_create_server_manual_connection_lost (test_context.Test_AIO_Context.test_create_server_manual_connection_lost) ... skipped 'this seems to be a bug in asyncio'
+test_create_server_protocol_factory_context (test_context.Test_AIO_Context.test_create_server_protocol_factory_context) ... ok
+test_create_ssl_server_connection_protocol (test_context.Test_AIO_Context.test_create_ssl_server_connection_protocol) ... ok
+test_create_ssl_server_manual_connection_lost (test_context.Test_AIO_Context.test_create_ssl_server_manual_connection_lost) ... skipped 'should pass on 3.11'
+test_datagram_protocol (test_context.Test_AIO_Context.test_datagram_protocol) ... ok
+test_start_tls (test_context.Test_AIO_Context.test_start_tls) ... skipped 'this seems to be a bug in asyncio'
+test_subprocess_protocol (test_context.Test_AIO_Context.test_subprocess_protocol) ... ok
+test_task_context_1 (test_context.Test_AIO_Context.test_task_context_1) ... ok
+test_task_context_2 (test_context.Test_AIO_Context.test_task_context_2) ... ok
+test_task_context_3 (test_context.Test_AIO_Context.test_task_context_3) ... ok
+test_task_context_4 (test_context.Test_AIO_Context.test_task_context_4) ... ok
+test_task_decimal_context (test_context.Test_AIO_Context.test_task_decimal_context) ... ok
+test_connect_accepted_socket (test_context.Test_UV_Context.test_connect_accepted_socket) ... ok
+test_create_connection_protocol (test_context.Test_UV_Context.test_create_connection_protocol) ... ok
+test_create_server_connection_protocol (test_context.Test_UV_Context.test_create_server_connection_protocol) ... ok
+test_create_server_manual_connection_lost (test_context.Test_UV_Context.test_create_server_manual_connection_lost) ... ok
+test_create_server_protocol_factory_context (test_context.Test_UV_Context.test_create_server_protocol_factory_context) ... ok
+test_create_ssl_server_connection_protocol (test_context.Test_UV_Context.test_create_ssl_server_connection_protocol) ... ok
+test_create_ssl_server_manual_connection_lost (test_context.Test_UV_Context.test_create_ssl_server_manual_connection_lost) ... ok
+test_datagram_protocol (test_context.Test_UV_Context.test_datagram_protocol) ... ok
+test_start_tls (test_context.Test_UV_Context.test_start_tls) ... ok
+test_subprocess_protocol (test_context.Test_UV_Context.test_subprocess_protocol) ... ok
+test_task_context_1 (test_context.Test_UV_Context.test_task_context_1) ... ok
+test_task_context_2 (test_context.Test_UV_Context.test_task_context_2) ... ok
+test_task_context_3 (test_context.Test_UV_Context.test_task_context_3) ... ok
+test_task_context_4 (test_context.Test_UV_Context.test_task_context_4) ... ok
+test_task_decimal_context (test_context.Test_UV_Context.test_task_decimal_context) ... ok
+test_cython_coro_is_coroutine (test_cython.TestCythonIntegration.test_cython_coro_is_coroutine) ... ok
+test_dealloc_1 (test_dealloc.TestDealloc.test_dealloc_1) ... ok
+test_getaddrinfo_1 (test_dns.Test_AIO_DNS.test_getaddrinfo_1) ... ERROR
+test_getaddrinfo_10 (test_dns.Test_AIO_DNS.test_getaddrinfo_10) ... ok
+test_getaddrinfo_11 (test_dns.Test_AIO_DNS.test_getaddrinfo_11) ... ok
+test_getaddrinfo_12 (test_dns.Test_AIO_DNS.test_getaddrinfo_12) ... ok
+test_getaddrinfo_13 (test_dns.Test_AIO_DNS.test_getaddrinfo_13) ... ok
+test_getaddrinfo_14 (test_dns.Test_AIO_DNS.test_getaddrinfo_14) ... ok
+test_getaddrinfo_15 (test_dns.Test_AIO_DNS.test_getaddrinfo_15) ... ok
+test_getaddrinfo_16 (test_dns.Test_AIO_DNS.test_getaddrinfo_16) ... ok
+test_getaddrinfo_17 (test_dns.Test_AIO_DNS.test_getaddrinfo_17) ... ok
+test_getaddrinfo_18 (test_dns.Test_AIO_DNS.test_getaddrinfo_18) ... ok
+test_getaddrinfo_19 (test_dns.Test_AIO_DNS.test_getaddrinfo_19) ... ok
+test_getaddrinfo_2 (test_dns.Test_AIO_DNS.test_getaddrinfo_2) ... ok
+test_getaddrinfo_20 (test_dns.Test_AIO_DNS.test_getaddrinfo_20) ... ok
+test_getaddrinfo_21 (test_dns.Test_AIO_DNS.test_getaddrinfo_21) ... ok
+test_getaddrinfo_22 (test_dns.Test_AIO_DNS.test_getaddrinfo_22) ... ok
+test_getaddrinfo_3 (test_dns.Test_AIO_DNS.test_getaddrinfo_3) ... ok
+test_getaddrinfo_4 (test_dns.Test_AIO_DNS.test_getaddrinfo_4) ... ok
+test_getaddrinfo_5 (test_dns.Test_AIO_DNS.test_getaddrinfo_5) ... ok
+test_getaddrinfo_6 (test_dns.Test_AIO_DNS.test_getaddrinfo_6) ... ok
+test_getaddrinfo_7 (test_dns.Test_AIO_DNS.test_getaddrinfo_7) ... ok
+test_getaddrinfo_8 (test_dns.Test_AIO_DNS.test_getaddrinfo_8) ... ok
+test_getaddrinfo_9 (test_dns.Test_AIO_DNS.test_getaddrinfo_9) ... ok
+test_getaddrinfo_broadcast (test_dns.Test_AIO_DNS.test_getaddrinfo_broadcast) ... ok
+test_getnameinfo_1 (test_dns.Test_AIO_DNS.test_getnameinfo_1) ... ok
+test_getnameinfo_2 (test_dns.Test_AIO_DNS.test_getnameinfo_2) ... ok
+test_getnameinfo_3 (test_dns.Test_AIO_DNS.test_getnameinfo_3) ... ok
+test_getnameinfo_4 (test_dns.Test_AIO_DNS.test_getnameinfo_4) ... ok
+test_getnameinfo_5 (test_dns.Test_AIO_DNS.test_getnameinfo_5) ... ok
+test_getaddrinfo_1 (test_dns.Test_UV_DNS.test_getaddrinfo_1) ... ok
+test_getaddrinfo_10 (test_dns.Test_UV_DNS.test_getaddrinfo_10) ... ok
+test_getaddrinfo_11 (test_dns.Test_UV_DNS.test_getaddrinfo_11) ... ok
+test_getaddrinfo_12 (test_dns.Test_UV_DNS.test_getaddrinfo_12) ... ok
+test_getaddrinfo_13 (test_dns.Test_UV_DNS.test_getaddrinfo_13) ... ok
+test_getaddrinfo_14 (test_dns.Test_UV_DNS.test_getaddrinfo_14) ... ok
+test_getaddrinfo_15 (test_dns.Test_UV_DNS.test_getaddrinfo_15) ... ok
+test_getaddrinfo_16 (test_dns.Test_UV_DNS.test_getaddrinfo_16) ... ok
+test_getaddrinfo_17 (test_dns.Test_UV_DNS.test_getaddrinfo_17) ... ok
+test_getaddrinfo_18 (test_dns.Test_UV_DNS.test_getaddrinfo_18) ... ok
+test_getaddrinfo_19 (test_dns.Test_UV_DNS.test_getaddrinfo_19) ... ok
+test_getaddrinfo_2 (test_dns.Test_UV_DNS.test_getaddrinfo_2) ... ok
+test_getaddrinfo_20 (test_dns.Test_UV_DNS.test_getaddrinfo_20) ... ok
+test_getaddrinfo_21 (test_dns.Test_UV_DNS.test_getaddrinfo_21) ... ok
+test_getaddrinfo_22 (test_dns.Test_UV_DNS.test_getaddrinfo_22) ... ok
+test_getaddrinfo_3 (test_dns.Test_UV_DNS.test_getaddrinfo_3) ... ok
+test_getaddrinfo_4 (test_dns.Test_UV_DNS.test_getaddrinfo_4) ... ok
+test_getaddrinfo_5 (test_dns.Test_UV_DNS.test_getaddrinfo_5) ... ok
+test_getaddrinfo_6 (test_dns.Test_UV_DNS.test_getaddrinfo_6) ... ok
+test_getaddrinfo_7 (test_dns.Test_UV_DNS.test_getaddrinfo_7) ... ok
+test_getaddrinfo_8 (test_dns.Test_UV_DNS.test_getaddrinfo_8) ... ok
+test_getaddrinfo_9 (test_dns.Test_UV_DNS.test_getaddrinfo_9) ... ok
+test_getaddrinfo_broadcast (test_dns.Test_UV_DNS.test_getaddrinfo_broadcast) ... ok
+test_getaddrinfo_close_loop (test_dns.Test_UV_DNS.test_getaddrinfo_close_loop) ... ok
+test_getnameinfo_1 (test_dns.Test_UV_DNS.test_getnameinfo_1) ... ok
+test_getnameinfo_2 (test_dns.Test_UV_DNS.test_getnameinfo_2) ... ok
+test_getnameinfo_3 (test_dns.Test_UV_DNS.test_getnameinfo_3) ... ok
+test_getnameinfo_4 (test_dns.Test_UV_DNS.test_getnameinfo_4) ... ok
+test_getnameinfo_5 (test_dns.Test_UV_DNS.test_getnameinfo_5) ... ok
+test_executors_process_pool_01 (test_executors.TestAIOExecutors.test_executors_process_pool_01) ... /opt/python/cp313-cp313/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=4479) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+ok
+test_executors_process_pool_02 (test_executors.TestAIOExecutors.test_executors_process_pool_02) ... ok
+test_executors_process_pool_01 (test_executors.TestUVExecutors.test_executors_process_pool_01) ... ok
+test_executors_process_pool_02 (test_executors.TestUVExecutors.test_executors_process_pool_02) ... ok
+test_fs_event_change (test_fs_event.Test_UV_FS_Event.test_fs_event_change) ... ok
+test_fs_event_rename (test_fs_event.Test_UV_FS_Event.test_fs_event_rename) ... ok
+test_libuv_get_loop_t_ptr (test_libuv_api.Test_UV_libuv.test_libuv_get_loop_t_ptr) ... ok
+test_libuv_get_version (test_libuv_api.Test_UV_libuv.test_libuv_get_version) ... ok
+test_read_pipe (test_pipes.Test_AIO_Pipes.test_read_pipe) ... ok
+test_read_pty_output (test_pipes.Test_AIO_Pipes.test_read_pty_output) ... ok
+test_write_buffer_full (test_pipes.Test_AIO_Pipes.test_write_buffer_full) ... ok
+test_write_pipe (test_pipes.Test_AIO_Pipes.test_write_pipe) ... ok
+test_write_pipe_disconnect_on_close (test_pipes.Test_AIO_Pipes.test_write_pipe_disconnect_on_close) ... ok
+test_write_pty (test_pipes.Test_AIO_Pipes.test_write_pty) ... ok
+test_read_pipe (test_pipes.Test_UV_Pipes.test_read_pipe) ... ok
+test_read_pty_output (test_pipes.Test_UV_Pipes.test_read_pty_output) ... ok
+test_write_buffer_full (test_pipes.Test_UV_Pipes.test_write_buffer_full) ... ok
+test_write_pipe (test_pipes.Test_UV_Pipes.test_write_pipe) ... ok
+test_write_pipe_disconnect_on_close (test_pipes.Test_UV_Pipes.test_write_pipe_disconnect_on_close) ... ok
+test_write_pty (test_pipes.Test_UV_Pipes.test_write_pty) ... ok
+test_cancel_make_subprocess_transport_exec (test_process.TestAsyncio_AIO_Process.test_cancel_make_subprocess_transport_exec) ... ok
+test_cancel_post_init (test_process.TestAsyncio_AIO_Process.test_cancel_post_init) ... skipped 'flaky test on CPython 3.13+'
+test_cancel_process_wait (test_process.TestAsyncio_AIO_Process.test_cancel_process_wait) ... ok
+test_close_gets_process_closed (test_process.TestAsyncio_AIO_Process.test_close_gets_process_closed) ... ok
+test_communicate (test_process.TestAsyncio_AIO_Process.test_communicate) ... ok
+test_communicate_large_stdout_1000000 (test_process.TestAsyncio_AIO_Process.test_communicate_large_stdout_1000000) ... ok
+test_communicate_large_stdout_65536 (test_process.TestAsyncio_AIO_Process.test_communicate_large_stdout_65536) ... ok
+test_communicate_large_stdout_65537 (test_process.TestAsyncio_AIO_Process.test_communicate_large_stdout_65537) ... ok
+test_kill (test_process.TestAsyncio_AIO_Process.test_kill) ... ok
+test_send_signal (test_process.TestAsyncio_AIO_Process.test_send_signal) ... ok
+test_shell (test_process.TestAsyncio_AIO_Process.test_shell) ... ok
+test_start_new_session (test_process.TestAsyncio_AIO_Process.test_start_new_session) ... ok
+test_stdin_not_inheritable (test_process.TestAsyncio_AIO_Process.test_stdin_not_inheritable) ... ok
+test_stdin_stderr_file (test_process.TestAsyncio_AIO_Process.test_stdin_stderr_file) ... ok
+test_stdin_stdout_file (test_process.TestAsyncio_AIO_Process.test_stdin_stdout_file) ... ok
+test_stdin_stdout_pipe (test_process.TestAsyncio_AIO_Process.test_stdin_stdout_pipe) ... ok
+test_terminate (test_process.TestAsyncio_AIO_Process.test_terminate) ... ok
+test_write_huge_stdin_219263 (test_process.TestAsyncio_AIO_Process.test_write_huge_stdin_219263) ... ok
+test_write_huge_stdin_219264 (test_process.TestAsyncio_AIO_Process.test_write_huge_stdin_219264) ... ok
+test_write_huge_stdin_8192 (test_process.TestAsyncio_AIO_Process.test_write_huge_stdin_8192) ... ok
+test_write_huge_stdin_8193 (test_process.TestAsyncio_AIO_Process.test_write_huge_stdin_8193) ... ok
+test_cancel_make_subprocess_transport_exec (test_process.TestAsyncio_UV_Process.test_cancel_make_subprocess_transport_exec) ... ok
+test_cancel_post_init (test_process.TestAsyncio_UV_Process.test_cancel_post_init) ... ok
+test_cancel_process_wait (test_process.TestAsyncio_UV_Process.test_cancel_process_wait) ... ok
+test_close_gets_process_closed (test_process.TestAsyncio_UV_Process.test_close_gets_process_closed) ... ok
+test_communicate (test_process.TestAsyncio_UV_Process.test_communicate) ... ok
+test_communicate_large_stdout_1000000 (test_process.TestAsyncio_UV_Process.test_communicate_large_stdout_1000000) ... ok
+test_communicate_large_stdout_65536 (test_process.TestAsyncio_UV_Process.test_communicate_large_stdout_65536) ... ok
+test_communicate_large_stdout_65537 (test_process.TestAsyncio_UV_Process.test_communicate_large_stdout_65537) ... ok
+test_kill (test_process.TestAsyncio_UV_Process.test_kill) ... ok
+test_send_signal (test_process.TestAsyncio_UV_Process.test_send_signal) ... ok
+test_shell (test_process.TestAsyncio_UV_Process.test_shell) ... ok
+test_start_new_session (test_process.TestAsyncio_UV_Process.test_start_new_session) ... ok
+test_stdin_not_inheritable (test_process.TestAsyncio_UV_Process.test_stdin_not_inheritable) ... ok
+test_stdin_stderr_file (test_process.TestAsyncio_UV_Process.test_stdin_stderr_file) ... ok
+test_stdin_stdout_file (test_process.TestAsyncio_UV_Process.test_stdin_stdout_file) ... ok
+test_stdin_stdout_pipe (test_process.TestAsyncio_UV_Process.test_stdin_stdout_pipe) ... ok
+test_terminate (test_process.TestAsyncio_UV_Process.test_terminate) ... ok
+test_write_huge_stdin_219263 (test_process.TestAsyncio_UV_Process.test_write_huge_stdin_219263) ... ok
+test_write_huge_stdin_219264 (test_process.TestAsyncio_UV_Process.test_write_huge_stdin_219264) ... ok
+test_write_huge_stdin_8192 (test_process.TestAsyncio_UV_Process.test_write_huge_stdin_8192) ... ok
+test_write_huge_stdin_8193 (test_process.TestAsyncio_UV_Process.test_write_huge_stdin_8193) ... ok
+test_process_cwd_1 (test_process.Test_AIO_Process.test_process_cwd_1) ... ok
+test_process_cwd_2 (test_process.Test_AIO_Process.test_process_cwd_2) ... ok
+test_process_env_1 (test_process.Test_AIO_Process.test_process_env_1) ... ok
+test_process_env_2 (test_process.Test_AIO_Process.test_process_env_2) ... ok
+test_process_executable_1 (test_process.Test_AIO_Process.test_process_executable_1) ... ok
+test_process_executable_2 (test_process.Test_AIO_Process.test_process_executable_2) ... ok
+test_process_pid_1 (test_process.Test_AIO_Process.test_process_pid_1) ... ok
+test_process_preexec_fn_1 (test_process.Test_AIO_Process.test_process_preexec_fn_1) ... ok
+test_process_preexec_fn_2 (test_process.Test_AIO_Process.test_process_preexec_fn_2) ... ok
+test_process_send_signal_1 (test_process.Test_AIO_Process.test_process_send_signal_1) ... ok
+test_process_streams_basic_1 (test_process.Test_AIO_Process.test_process_streams_basic_1) ... ok
+test_process_streams_devnull (test_process.Test_AIO_Process.test_process_streams_devnull) ... ok
+test_process_streams_pass_fds (test_process.Test_AIO_Process.test_process_streams_pass_fds) ... ok
+test_process_streams_redirect (test_process.Test_AIO_Process.test_process_streams_redirect) ... ok
+test_process_streams_stderr_to_stdout (test_process.Test_AIO_Process.test_process_streams_stderr_to_stdout) ... ok
+test_subprocess_fd_leak_1 (test_process.Test_AIO_Process.test_subprocess_fd_leak_1) ... ok
+test_subprocess_fd_leak_2 (test_process.Test_AIO_Process.test_subprocess_fd_leak_2) ... ok
+test_subprocess_invalid_stdin (test_process.Test_AIO_Process.test_subprocess_invalid_stdin) ... ok
+test_process_cwd_1 (test_process.Test_UV_Process.test_process_cwd_1) ... ok
+test_process_cwd_2 (test_process.Test_UV_Process.test_process_cwd_2) ... ok
+test_process_double_close (test_process.Test_UV_Process.test_process_double_close) ... ok
+test_process_env_1 (test_process.Test_UV_Process.test_process_env_1) ... ok
+test_process_env_2 (test_process.Test_UV_Process.test_process_env_2) ... ok
+test_process_executable_1 (test_process.Test_UV_Process.test_process_executable_1) ... ok
+test_process_executable_2 (test_process.Test_UV_Process.test_process_executable_2) ... ok
+test_process_pid_1 (test_process.Test_UV_Process.test_process_pid_1) ... ok
+test_process_preexec_fn_1 (test_process.Test_UV_Process.test_process_preexec_fn_1) ... ok
+test_process_preexec_fn_2 (test_process.Test_UV_Process.test_process_preexec_fn_2) ... ok
+test_process_send_signal_1 (test_process.Test_UV_Process.test_process_send_signal_1) ... ok
+test_process_streams_basic_1 (test_process.Test_UV_Process.test_process_streams_basic_1) ... ok
+test_process_streams_devnull (test_process.Test_UV_Process.test_process_streams_devnull) ... ok
+test_process_streams_pass_fds (test_process.Test_UV_Process.test_process_streams_pass_fds) ... ok
+test_process_streams_redirect (test_process.Test_UV_Process.test_process_streams_redirect) ... ok
+test_process_streams_stderr_to_stdout (test_process.Test_UV_Process.test_process_streams_stderr_to_stdout) ... ok
+test_subprocess_fd_leak_1 (test_process.Test_UV_Process.test_subprocess_fd_leak_1) ... ok
+test_subprocess_fd_leak_2 (test_process.Test_UV_Process.test_subprocess_fd_leak_2) ... ok
+test_subprocess_invalid_stdin (test_process.Test_UV_Process.test_subprocess_invalid_stdin) ... ok
+test_process_delayed_stdio__not_paused__no_stdin (test_process.Test_UV_Process_Delayed.test_process_delayed_stdio__not_paused__no_stdin) ... ok
+test_process_delayed_stdio__paused__no_stdin (test_process.Test_UV_Process_Delayed.test_process_delayed_stdio__paused__no_stdin) ... ok
+test_process_delayed_stdio__paused__stdin_pipe (test_process.Test_UV_Process_Delayed.test_process_delayed_stdio__paused__stdin_pipe) ... ok
+test_spawning_external_process (test_process_spawning.ProcessSpawningTestCollection.test_spawning_external_process)
+Test spawning external process (using `popen` system call) that ... ok
+test_issue39_regression (test_regr1.TestIssue39Regr.test_issue39_regression) ... /opt/python/cp313-cp313/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=4479) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+ok
+test_uvloop_run_1 (test_runner.TestSourceCode.test_uvloop_run_1) ... ok
+test_uvloop_run_2 (test_runner.TestSourceCode.test_uvloop_run_2) ... ok
+test_signals_and_custom_handler_1 (test_signals.Test_AIO_Signals.test_signals_and_custom_handler_1) ... ok
+test_signals_coro_callback (test_signals.Test_AIO_Signals.test_signals_coro_callback) ... ok
+test_signals_fork_in_thread (test_signals.Test_AIO_Signals.test_signals_fork_in_thread) ... ok
+test_signals_invalid_signal (test_signals.Test_AIO_Signals.test_signals_invalid_signal) ... ok
+test_signals_sigint_and_custom_handler (test_signals.Test_AIO_Signals.test_signals_sigint_and_custom_handler) ... ok
+test_signals_sigint_pycode_continue (test_signals.Test_AIO_Signals.test_signals_sigint_pycode_continue) ... ok
+test_signals_sigint_pycode_stop (test_signals.Test_AIO_Signals.test_signals_sigint_pycode_stop) ... ok
+test_signals_sigint_uvcode (test_signals.Test_AIO_Signals.test_signals_sigint_uvcode) ... ok
+test_signals_sigint_uvcode_two_loop_runs (test_signals.Test_AIO_Signals.test_signals_sigint_uvcode_two_loop_runs) ... ok
+test_signals_wakeup_fd_unchanged (test_signals.Test_AIO_Signals.test_signals_wakeup_fd_unchanged) ... ok
+test_signals_and_custom_handler_1 (test_signals.Test_UV_Signals.test_signals_and_custom_handler_1) ... ok
+test_signals_coro_callback (test_signals.Test_UV_Signals.test_signals_coro_callback) ... ok
+test_signals_fork_in_thread (test_signals.Test_UV_Signals.test_signals_fork_in_thread) ... ok
+test_signals_invalid_signal (test_signals.Test_UV_Signals.test_signals_invalid_signal) ... ok
+test_signals_no_SIGCHLD (test_signals.Test_UV_Signals.test_signals_no_SIGCHLD) ... ok
+test_signals_sigint_and_custom_handler (test_signals.Test_UV_Signals.test_signals_sigint_and_custom_handler) ... ok
+test_signals_sigint_pycode_continue (test_signals.Test_UV_Signals.test_signals_sigint_pycode_continue) ... ok
+test_signals_sigint_pycode_stop (test_signals.Test_UV_Signals.test_signals_sigint_pycode_stop) ... ok
+test_signals_sigint_uvcode (test_signals.Test_UV_Signals.test_signals_sigint_uvcode) ... ok
+test_signals_sigint_uvcode_two_loop_runs (test_signals.Test_UV_Signals.test_signals_sigint_uvcode_two_loop_runs) ... ok
+test_signals_wakeup_fd_unchanged (test_signals.Test_UV_Signals.test_signals_wakeup_fd_unchanged) ... ok
+test_sock_cancel_add_reader_race (test_sockets.TestAIOSockets.test_sock_cancel_add_reader_race) ... ok
+test_sock_send_before_cancel (test_sockets.TestAIOSockets.test_sock_send_before_cancel) ... ok
+test_socket_accept_recv_send (test_sockets.TestAIOSockets.test_socket_accept_recv_send) ... ok
+test_socket_blocking_error (test_sockets.TestAIOSockets.test_socket_blocking_error) ... ok
+test_socket_failed_connect (test_sockets.TestAIOSockets.test_socket_failed_connect) ... ok
+test_socket_fileno (test_sockets.TestAIOSockets.test_socket_fileno) ... ok
+test_socket_ipv4_nameaddr (test_sockets.TestAIOSockets.test_socket_ipv4_nameaddr) ... ok
+test_socket_ipv6_addr (test_sockets.TestAIOSockets.test_socket_ipv6_addr) ... ok
+test_socket_sync_remove_and_immediately_close (test_sockets.TestAIOSockets.test_socket_sync_remove_and_immediately_close) ... ok
+test_add_reader_or_writer_transport_fd (test_sockets.TestUVSockets.test_add_reader_or_writer_transport_fd) ... ok
+test_pseudosocket (test_sockets.TestUVSockets.test_pseudosocket) ... ok
+test_sock_cancel_add_reader_race (test_sockets.TestUVSockets.test_sock_cancel_add_reader_race) ... ok
+test_sock_send_before_cancel (test_sockets.TestUVSockets.test_sock_send_before_cancel) ... ok
+test_socket_accept_recv_send (test_sockets.TestUVSockets.test_socket_accept_recv_send) ... ok
+test_socket_blocking_error (test_sockets.TestUVSockets.test_socket_blocking_error) ... ok
+test_socket_cancel_sock_recv_1 (test_sockets.TestUVSockets.test_socket_cancel_sock_recv_1) ... ok
+test_socket_cancel_sock_recv_2 (test_sockets.TestUVSockets.test_socket_cancel_sock_recv_2) ... ok
+test_socket_cancel_sock_sendall (test_sockets.TestUVSockets.test_socket_cancel_sock_sendall) ... ok
+test_socket_close_loop_and_close (test_sockets.TestUVSockets.test_socket_close_loop_and_close) ... Task was destroyed but it is pending!
+task: <Task pending name='Task-1017' coro=<<iterable_coroutine without __name__>()> wait_for=<_SyncSocketReaderFuture pending cb=[Task.task_wakeup()]>>
+ok
+test_socket_close_many_add_readers (test_sockets.TestUVSockets.test_socket_close_many_add_readers) ... ok
+test_socket_close_many_remove_writers (test_sockets.TestUVSockets.test_socket_close_many_remove_writers) ... ok
+test_socket_close_remove_reader (test_sockets.TestUVSockets.test_socket_close_remove_reader) ... ok
+test_socket_close_remove_writer (test_sockets.TestUVSockets.test_socket_close_remove_writer) ... ok
+test_socket_connect_and_close (test_sockets.TestUVSockets.test_socket_connect_and_close) ... ok
+test_socket_failed_connect (test_sockets.TestUVSockets.test_socket_failed_connect) ... ok
+test_socket_fileno (test_sockets.TestUVSockets.test_socket_fileno) ... ok
+test_socket_ipv4_nameaddr (test_sockets.TestUVSockets.test_socket_ipv4_nameaddr) ... ok
+test_socket_ipv6_addr (test_sockets.TestUVSockets.test_socket_ipv6_addr) ... ok
+test_socket_recv_and_close (test_sockets.TestUVSockets.test_socket_recv_and_close) ... ok
+test_socket_recv_into_and_close (test_sockets.TestUVSockets.test_socket_recv_into_and_close) ... ok
+test_socket_send_and_close (test_sockets.TestUVSockets.test_socket_send_and_close) ... ok
+test_socket_sync_remove (test_sockets.TestUVSockets.test_socket_sync_remove) ... ok
+test_socket_sync_remove_and_immediately_close (test_sockets.TestUVSockets.test_socket_sync_remove_and_immediately_close) ... ok
+test_flake8 (test_sourcecode.TestSourceCode.test_flake8) ... ok
+test_mypy (test_sourcecode.TestSourceCode.test_mypy) ... ok
+test_create_connection_2 (test_tcp.Test_AIO_TCP.test_create_connection_2) ... ok
+test_create_connection_3 (test_tcp.Test_AIO_TCP.test_create_connection_3) ... ok
+test_create_connection_4 (test_tcp.Test_AIO_TCP.test_create_connection_4) ... ok
+test_create_connection_5 (test_tcp.Test_AIO_TCP.test_create_connection_5) ... ok
+test_create_connection_6 (test_tcp.Test_AIO_TCP.test_create_connection_6) ... ok
+test_create_connection_open_con_addr (test_tcp.Test_AIO_TCP.test_create_connection_open_con_addr) ... ok
+test_create_connection_open_con_sock (test_tcp.Test_AIO_TCP.test_create_connection_open_con_sock) ... ok
+test_create_connection_sock_abort_detaches (test_tcp.Test_AIO_TCP.test_create_connection_sock_abort_detaches) ... ok
+test_create_connection_sock_cancel_detaches (test_tcp.Test_AIO_TCP.test_create_connection_sock_cancel_detaches) ... ok
+test_create_connection_sock_cancel_fd_leak (test_tcp.Test_AIO_TCP.test_create_connection_sock_cancel_fd_leak) ... ok
+test_create_server_1 (test_tcp.Test_AIO_TCP.test_create_server_1) ... ok
+test_create_server_10 (test_tcp.Test_AIO_TCP.test_create_server_10) ... ok
+test_create_server_2 (test_tcp.Test_AIO_TCP.test_create_server_2) ... ok
+test_create_server_3 (test_tcp.Test_AIO_TCP.test_create_server_3)
+check ephemeral port can be used ... ok
+test_create_server_4 (test_tcp.Test_AIO_TCP.test_create_server_4) ... ok
+test_create_server_5 (test_tcp.Test_AIO_TCP.test_create_server_5) ... ok
+test_create_server_6 (test_tcp.Test_AIO_TCP.test_create_server_6) ... ok
+test_create_server_7 (test_tcp.Test_AIO_TCP.test_create_server_7) ... ok
+test_create_server_8 (test_tcp.Test_AIO_TCP.test_create_server_8) ... ok
+test_create_server_9 (test_tcp.Test_AIO_TCP.test_create_server_9) ... ok
+test_resume_writing_write_different_transport (test_tcp.Test_AIO_TCP.test_resume_writing_write_different_transport) ... ok
+test_tcp_handle_exception_in_connection_made (test_tcp.Test_AIO_TCP.test_tcp_handle_exception_in_connection_made) ... ok
+test_transport_shutdown (test_tcp.Test_AIO_TCP.test_transport_shutdown) ... ok
+test_bpo_39951_discard_trailing_data (test_tcp.Test_AIO_TCPSSL.test_bpo_39951_discard_trailing_data) ... skipped 'bpo-39951'
+test_connect_timeout_warning (test_tcp.Test_AIO_TCPSSL.test_connect_timeout_warning) ... ok
+test_create_connection_memory_leak (test_tcp.Test_AIO_TCPSSL.test_create_connection_memory_leak) ... skipped ''
+test_create_connection_ssl_1 (test_tcp.Test_AIO_TCPSSL.test_create_connection_ssl_1) ... ok
+test_create_connection_ssl_failed_certificate (test_tcp.Test_AIO_TCPSSL.test_create_connection_ssl_failed_certificate) ... skipped ''
+test_create_connection_ssl_slow_handshake (test_tcp.Test_AIO_TCPSSL.test_create_connection_ssl_slow_handshake) ... skipped ''
+test_create_connection_ssl_sock_reset_detaches (test_tcp.Test_AIO_TCPSSL.test_create_connection_ssl_sock_reset_detaches) ... ok
+test_create_server_ssl_1 (test_tcp.Test_AIO_TCPSSL.test_create_server_ssl_1) ... ok
+test_create_server_ssl_over_ssl (test_tcp.Test_AIO_TCPSSL.test_create_server_ssl_over_ssl) ... skipped 'asyncio does not support SSL over SSL'
+test_first_data_after_wakeup (test_tcp.Test_AIO_TCPSSL.test_first_data_after_wakeup) ... skipped ''
+test_flush_before_shutdown (test_tcp.Test_AIO_TCPSSL.test_flush_before_shutdown) ... skipped ''
+test_handshake_timeout_handler_leak (test_tcp.Test_AIO_TCPSSL.test_handshake_timeout_handler_leak) ... skipped ''
+test_remote_shutdown_receives_trailing_data (test_tcp.Test_AIO_TCPSSL.test_remote_shutdown_receives_trailing_data) ... ok
+test_renegotiation (test_tcp.Test_AIO_TCPSSL.test_renegotiation) ... skipped 'asyncio does not support renegotiation'
+test_shutdown_cleanly (test_tcp.Test_AIO_TCPSSL.test_shutdown_cleanly) ... skipped ''
+test_shutdown_timeout (test_tcp.Test_AIO_TCPSSL.test_shutdown_timeout) ... skipped ''
+test_shutdown_timeout_handler_leak (test_tcp.Test_AIO_TCPSSL.test_shutdown_timeout_handler_leak) ... ok
+test_shutdown_timeout_handler_not_set (test_tcp.Test_AIO_TCPSSL.test_shutdown_timeout_handler_not_set) ... skipped ''
+test_shutdown_while_pause_reading (test_tcp.Test_AIO_TCPSSL.test_shutdown_while_pause_reading) ... skipped ''
+test_ssl_connect_accepted_socket (test_tcp.Test_AIO_TCPSSL.test_ssl_connect_accepted_socket) ... ok
+test_ssl_handshake_connection_lost (test_tcp.Test_AIO_TCPSSL.test_ssl_handshake_connection_lost) ... ok
+test_ssl_handshake_timeout (test_tcp.Test_AIO_TCPSSL.test_ssl_handshake_timeout) ... skipped ''
+test_start_tls_client_buf_proto_1 (test_tcp.Test_AIO_TCPSSL.test_start_tls_client_buf_proto_1) ... skipped ''
+test_start_tls_client_corrupted_ssl (test_tcp.Test_AIO_TCPSSL.test_start_tls_client_corrupted_ssl) ... skipped ''
+test_start_tls_client_reg_proto_1 (test_tcp.Test_AIO_TCPSSL.test_start_tls_client_reg_proto_1) ... skipped ''
+test_start_tls_server_1 (test_tcp.Test_AIO_TCPSSL.test_start_tls_server_1) ... skipped ''
+test_start_tls_slow_client_cancel (test_tcp.Test_AIO_TCPSSL.test_start_tls_slow_client_cancel) ... skipped ''
+test_start_tls_wrong_args (test_tcp.Test_AIO_TCPSSL.test_start_tls_wrong_args) ... skipped ''
+test_write_to_closed_transport (test_tcp.Test_AIO_TCPSSL.test_write_to_closed_transport) ... skipped ''
+test_connect_accepted_socket (test_tcp.Test_UV_TCP.test_connect_accepted_socket) ... ok
+test_connect_accepted_socket_ssl_args (test_tcp.Test_UV_TCP.test_connect_accepted_socket_ssl_args) ... ok
+test_create_connection_2 (test_tcp.Test_UV_TCP.test_create_connection_2) ... ok
+test_create_connection_3 (test_tcp.Test_UV_TCP.test_create_connection_3) ... ok
+test_create_connection_4 (test_tcp.Test_UV_TCP.test_create_connection_4) ... ok
+test_create_connection_5 (test_tcp.Test_UV_TCP.test_create_connection_5) ... ok
+test_create_connection_6 (test_tcp.Test_UV_TCP.test_create_connection_6) ... ok
+test_create_connection_open_con_addr (test_tcp.Test_UV_TCP.test_create_connection_open_con_addr) ... ok
+test_create_connection_open_con_sock (test_tcp.Test_UV_TCP.test_create_connection_open_con_sock) ... ok
+test_create_connection_sock_abort_detaches (test_tcp.Test_UV_TCP.test_create_connection_sock_abort_detaches) ... ok
+test_create_connection_sock_cancel_detaches (test_tcp.Test_UV_TCP.test_create_connection_sock_cancel_detaches) ... ok
+test_create_connection_sock_cancel_fd_leak (test_tcp.Test_UV_TCP.test_create_connection_sock_cancel_fd_leak) ... ok
+test_create_connection_wrong_sock (test_tcp.Test_UV_TCP.test_create_connection_wrong_sock) ... ok
+test_create_server_1 (test_tcp.Test_UV_TCP.test_create_server_1) ... ok
+test_create_server_10 (test_tcp.Test_UV_TCP.test_create_server_10) ... ok
+test_create_server_2 (test_tcp.Test_UV_TCP.test_create_server_2) ... ok
+test_create_server_3 (test_tcp.Test_UV_TCP.test_create_server_3)
+check ephemeral port can be used ... ok
+test_create_server_4 (test_tcp.Test_UV_TCP.test_create_server_4) ... ok
+test_create_server_5 (test_tcp.Test_UV_TCP.test_create_server_5) ... ok
+test_create_server_6 (test_tcp.Test_UV_TCP.test_create_server_6) ... ok
+test_create_server_7 (test_tcp.Test_UV_TCP.test_create_server_7) ... ok
+test_create_server_8 (test_tcp.Test_UV_TCP.test_create_server_8) ... ok
+test_create_server_9 (test_tcp.Test_UV_TCP.test_create_server_9) ... ok
+test_create_server_buffered_1 (test_tcp.Test_UV_TCP.test_create_server_buffered_1) ... ok
+test_create_server_buffered_2 (test_tcp.Test_UV_TCP.test_create_server_buffered_2) ... ok
+test_create_server_float_backlog (test_tcp.Test_UV_TCP.test_create_server_float_backlog) ... ok
+test_create_server_stream_bittype (test_tcp.Test_UV_TCP.test_create_server_stream_bittype) ... ok
+test_create_server_wrong_sock (test_tcp.Test_UV_TCP.test_create_server_wrong_sock) ... ok
+test_flowcontrol_mixin_set_write_limits (test_tcp.Test_UV_TCP.test_flowcontrol_mixin_set_write_limits) ... ok
+test_many_small_writes (test_tcp.Test_UV_TCP.test_many_small_writes) ... ok
+test_resume_writing_write_different_transport (test_tcp.Test_UV_TCP.test_resume_writing_write_different_transport) ... ok
+test_tcp_handle_abort_in_connection_made (test_tcp.Test_UV_TCP.test_tcp_handle_abort_in_connection_made) ... ok
+test_tcp_handle_exception_in_connection_made (test_tcp.Test_UV_TCP.test_tcp_handle_exception_in_connection_made) ... ok
+test_transport_get_extra_info (test_tcp.Test_UV_TCP.test_transport_get_extra_info) ... ok
+test_transport_shutdown (test_tcp.Test_UV_TCP.test_transport_shutdown) ... ok
+test_bpo_39951_discard_trailing_data (test_tcp.Test_UV_TCPSSL.test_bpo_39951_discard_trailing_data) ... ok
+test_connect_timeout_warning (test_tcp.Test_UV_TCPSSL.test_connect_timeout_warning) ... ok
+test_create_connection_memory_leak (test_tcp.Test_UV_TCPSSL.test_create_connection_memory_leak) ... ok
+test_create_connection_ssl_1 (test_tcp.Test_UV_TCPSSL.test_create_connection_ssl_1) ... ok
+test_create_connection_ssl_failed_certificate (test_tcp.Test_UV_TCPSSL.test_create_connection_ssl_failed_certificate) ... ok
+test_create_connection_ssl_slow_handshake (test_tcp.Test_UV_TCPSSL.test_create_connection_ssl_slow_handshake) ... ok
+test_create_connection_ssl_sock_reset_detaches (test_tcp.Test_UV_TCPSSL.test_create_connection_ssl_sock_reset_detaches) ... ok
+test_create_server_ssl_1 (test_tcp.Test_UV_TCPSSL.test_create_server_ssl_1) ... ok
+test_create_server_ssl_over_ssl (test_tcp.Test_UV_TCPSSL.test_create_server_ssl_over_ssl) ... ok
+test_first_data_after_wakeup (test_tcp.Test_UV_TCPSSL.test_first_data_after_wakeup) ... ok
+test_flush_before_shutdown (test_tcp.Test_UV_TCPSSL.test_flush_before_shutdown) ... ok
+test_handshake_timeout_handler_leak (test_tcp.Test_UV_TCPSSL.test_handshake_timeout_handler_leak) ... ok
+test_remote_shutdown_receives_trailing_data (test_tcp.Test_UV_TCPSSL.test_remote_shutdown_receives_trailing_data) ... ok
+test_renegotiation (test_tcp.Test_UV_TCPSSL.test_renegotiation) ... ok
+test_shutdown_cleanly (test_tcp.Test_UV_TCPSSL.test_shutdown_cleanly) ... ok
+test_shutdown_timeout (test_tcp.Test_UV_TCPSSL.test_shutdown_timeout) ... ok
+test_shutdown_timeout_handler_leak (test_tcp.Test_UV_TCPSSL.test_shutdown_timeout_handler_leak) ... ok
+test_shutdown_timeout_handler_not_set (test_tcp.Test_UV_TCPSSL.test_shutdown_timeout_handler_not_set) ... ok
+test_shutdown_while_pause_reading (test_tcp.Test_UV_TCPSSL.test_shutdown_while_pause_reading) ... ok
+test_ssl_connect_accepted_socket (test_tcp.Test_UV_TCPSSL.test_ssl_connect_accepted_socket) ... ok
+test_ssl_handshake_connection_lost (test_tcp.Test_UV_TCPSSL.test_ssl_handshake_connection_lost) ... ok
+test_ssl_handshake_timeout (test_tcp.Test_UV_TCPSSL.test_ssl_handshake_timeout) ... ok
+test_start_tls_client_buf_proto_1 (test_tcp.Test_UV_TCPSSL.test_start_tls_client_buf_proto_1) ... ok
+test_start_tls_client_corrupted_ssl (test_tcp.Test_UV_TCPSSL.test_start_tls_client_corrupted_ssl) ... ok
+test_start_tls_client_reg_proto_1 (test_tcp.Test_UV_TCPSSL.test_start_tls_client_reg_proto_1) ... ok
+test_start_tls_server_1 (test_tcp.Test_UV_TCPSSL.test_start_tls_server_1) ... ok
+test_start_tls_slow_client_cancel (test_tcp.Test_UV_TCPSSL.test_start_tls_slow_client_cancel) ... ok
+test_start_tls_wrong_args (test_tcp.Test_UV_TCPSSL.test_start_tls_wrong_args) ... ok
+test_write_to_closed_transport (test_tcp.Test_UV_TCPSSL.test_write_to_closed_transport) ... ok
+test_duplicate_methods (test_testbase.TestBaseTest.test_duplicate_methods) ... ok
+test_duplicate_methods_parent_1 (test_testbase.TestBaseTest.test_duplicate_methods_parent_1) ... ok
+test_duplicate_methods_parent_2 (test_testbase.TestBaseTest.test_duplicate_methods_parent_2) ... ok
+test_create_datagram_1 (test_udp.Test_AIO_UDP.test_create_datagram_1) ... ok
+test_create_datagram_endpoint_addrs_ipv4 (test_udp.Test_AIO_UDP.test_create_datagram_endpoint_addrs_ipv4) ... ok
+test_create_datagram_endpoint_addrs_ipv4_nameaddr (test_udp.Test_AIO_UDP.test_create_datagram_endpoint_addrs_ipv4_nameaddr) ... ok
+test_create_datagram_endpoint_addrs_ipv6 (test_udp.Test_AIO_UDP.test_create_datagram_endpoint_addrs_ipv6) ... ok
+test_create_datagram_endpoint_ipv6_family (test_udp.Test_AIO_UDP.test_create_datagram_endpoint_ipv6_family) ... ok
+test_create_datagram_endpoint_reuse_address_error (test_udp.Test_AIO_UDP.test_create_datagram_endpoint_reuse_address_error) ... skipped ''
+test_create_datagram_endpoint_reuse_address_warning (test_udp.Test_AIO_UDP.test_create_datagram_endpoint_reuse_address_warning) ... skipped ''
+test_create_datagram_endpoint_sock (test_udp.Test_AIO_UDP.test_create_datagram_endpoint_sock) ... ok
+test_create_datagram_endpoint_sock_unix_domain (test_udp.Test_AIO_UDP.test_create_datagram_endpoint_sock_unix_domain) ... ok
+test_socketpair (test_udp.Test_AIO_UDP.test_socketpair) ... ok
+test_create_datagram_1 (test_udp.Test_UV_UDP.test_create_datagram_1) ... ok
+test_create_datagram_endpoint_addrs_ipv4 (test_udp.Test_UV_UDP.test_create_datagram_endpoint_addrs_ipv4) ... ok
+test_create_datagram_endpoint_addrs_ipv4_nameaddr (test_udp.Test_UV_UDP.test_create_datagram_endpoint_addrs_ipv4_nameaddr) ... ok
+test_create_datagram_endpoint_addrs_ipv6 (test_udp.Test_UV_UDP.test_create_datagram_endpoint_addrs_ipv6) ... ok
+test_create_datagram_endpoint_ipv6_family (test_udp.Test_UV_UDP.test_create_datagram_endpoint_ipv6_family) ... ok
+test_create_datagram_endpoint_reuse_address_error (test_udp.Test_UV_UDP.test_create_datagram_endpoint_reuse_address_error) ... ok
+test_create_datagram_endpoint_reuse_address_warning (test_udp.Test_UV_UDP.test_create_datagram_endpoint_reuse_address_warning) ... ok
+test_create_datagram_endpoint_sock (test_udp.Test_UV_UDP.test_create_datagram_endpoint_sock) ... ok
+test_create_datagram_endpoint_sock_unix_domain (test_udp.Test_UV_UDP.test_create_datagram_endpoint_sock_unix_domain) ... ok
+test_create_datagram_endpoint_wrong_sock (test_udp.Test_UV_UDP.test_create_datagram_endpoint_wrong_sock) ... ok
+test_send_after_close (test_udp.Test_UV_UDP.test_send_after_close) ... ok
+test_socketpair (test_udp.Test_UV_UDP.test_socketpair) ... ok
+test_udp_sendto_broadcast (test_udp.Test_UV_UDP.test_udp_sendto_broadcast) ... ok
+test_udp_sendto_dns (test_udp.Test_UV_UDP.test_udp_sendto_dns) ... ok
+test_create_unix_connection_2 (test_unix.Test_AIO_Unix.test_create_unix_connection_2) ... ok
+test_create_unix_connection_3 (test_unix.Test_AIO_Unix.test_create_unix_connection_3) ... ok
+test_create_unix_connection_4 (test_unix.Test_AIO_Unix.test_create_unix_connection_4) ... ok
+test_create_unix_connection_5 (test_unix.Test_AIO_Unix.test_create_unix_connection_5) ... ok
+test_create_unix_connection_6 (test_unix.Test_AIO_Unix.test_create_unix_connection_6) ... ok
+test_create_unix_connection_open_con_sock (test_unix.Test_AIO_Unix.test_create_unix_connection_open_con_sock) ... ok
+test_create_unix_connection_open_unix_con_addr (test_unix.Test_AIO_Unix.test_create_unix_connection_open_unix_con_addr) ... ok
+test_create_unix_connection_open_unix_con_sock (test_unix.Test_AIO_Unix.test_create_unix_connection_open_unix_con_sock) ... ok
+test_create_unix_connection_sock_abort_detaches (test_unix.Test_AIO_Unix.test_create_unix_connection_sock_abort_detaches) ... ok
+test_create_unix_connection_sock_cancel_detaches (test_unix.Test_AIO_Unix.test_create_unix_connection_sock_cancel_detaches) ... ok
+test_create_unix_connection_sock_cancel_fd_leak (test_unix.Test_AIO_Unix.test_create_unix_connection_sock_cancel_fd_leak) ... ok
+test_create_unix_server_1 (test_unix.Test_AIO_Unix.test_create_unix_server_1) ... ok
+test_create_unix_server_2 (test_unix.Test_AIO_Unix.test_create_unix_server_2) ... ok
+test_create_unix_server_3 (test_unix.Test_AIO_Unix.test_create_unix_server_3) ... ok
+test_create_unix_server_existing_path_sock (test_unix.Test_AIO_Unix.test_create_unix_server_existing_path_sock) ... ok
+test_create_unix_connection_ssl_1 (test_unix.Test_AIO_UnixSSL.test_create_unix_connection_ssl_1) ... ok
+test_create_unix_connection_ssl_sock_closed_detaches (test_unix.Test_AIO_UnixSSL.test_create_unix_connection_ssl_sock_closed_detaches) ... ok
+test_create_unix_server_ssl_1 (test_unix.Test_AIO_UnixSSL.test_create_unix_server_ssl_1) ... ok
+test_create_unix_connection_2 (test_unix.Test_UV_Unix.test_create_unix_connection_2) ... ok
+test_create_unix_connection_3 (test_unix.Test_UV_Unix.test_create_unix_connection_3) ... ok
+test_create_unix_connection_4 (test_unix.Test_UV_Unix.test_create_unix_connection_4) ... ok
+test_create_unix_connection_5 (test_unix.Test_UV_Unix.test_create_unix_connection_5) ... ok
+test_create_unix_connection_6 (test_unix.Test_UV_Unix.test_create_unix_connection_6) ... ok
+test_create_unix_connection_open_con_sock (test_unix.Test_UV_Unix.test_create_unix_connection_open_con_sock) ... ok
+test_create_unix_connection_open_unix_con_addr (test_unix.Test_UV_Unix.test_create_unix_connection_open_unix_con_addr) ... ok
+test_create_unix_connection_open_unix_con_sock (test_unix.Test_UV_Unix.test_create_unix_connection_open_unix_con_sock) ... ok
+test_create_unix_connection_pathlib (test_unix.Test_UV_Unix.test_create_unix_connection_pathlib) ... ok
+test_create_unix_connection_sock_abort_detaches (test_unix.Test_UV_Unix.test_create_unix_connection_sock_abort_detaches) ... ok
+test_create_unix_connection_sock_cancel_detaches (test_unix.Test_UV_Unix.test_create_unix_connection_sock_cancel_detaches) ... ok
+test_create_unix_connection_sock_cancel_fd_leak (test_unix.Test_UV_Unix.test_create_unix_connection_sock_cancel_fd_leak) ... ok
+test_create_unix_server_1 (test_unix.Test_UV_Unix.test_create_unix_server_1) ... ok
+test_create_unix_server_2 (test_unix.Test_UV_Unix.test_create_unix_server_2) ... ok
+test_create_unix_server_3 (test_unix.Test_UV_Unix.test_create_unix_server_3) ... ok
+test_create_unix_server_existing_path_sock (test_unix.Test_UV_Unix.test_create_unix_server_existing_path_sock) ... ok
+test_create_unix_server_path_dgram (test_unix.Test_UV_Unix.test_create_unix_server_path_dgram) ... ok
+test_create_unix_server_path_stream_bittype (test_unix.Test_UV_Unix.test_create_unix_server_path_stream_bittype) ... ok
+test_create_unix_server_pathlib (test_unix.Test_UV_Unix.test_create_unix_server_pathlib) ... ok
+test_epollhup (test_unix.Test_UV_Unix.test_epollhup) ... ok
+test_transport_fromsock_get_extra_info (test_unix.Test_UV_Unix.test_transport_fromsock_get_extra_info) ... ok
+test_create_unix_connection_ssl_1 (test_unix.Test_UV_UnixSSL.test_create_unix_connection_ssl_1) ... ok
+test_create_unix_connection_ssl_sock_closed_detaches (test_unix.Test_UV_UnixSSL.test_create_unix_connection_ssl_sock_closed_detaches) ... ok
+test_create_unix_server_ssl_1 (test_unix.Test_UV_UnixSSL.test_create_unix_server_ssl_1) ... ok
+
+======================================================================
+ERROR: test_getaddrinfo_1 (test_dns.Test_AIO_DNS.test_getaddrinfo_1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/project/tests/test_dns.py", line 93, in test_getaddrinfo_1
+    self._test_getaddrinfo('example.com', 80, _sorted=True)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/project/tests/test_dns.py", line 53, in _test_getaddrinfo
+    raise err
+  File "/project/tests/test_dns.py", line 35, in _test_getaddrinfo
+    a1 = socket.getaddrinfo(*args, **kwargs)
+  File "/opt/python/cp313-cp313/lib/python3.13/socket.py", line 983, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -2] Name or service not known
+
+----------------------------------------------------------------------
+Ran 535 tests in 120.049s
+
+FAILED (errors=1, skipped=32)
+
+                                                                     ✕ 169.07s
+cibuildwheel: error: Command ['sh', '-c', 'python -m unittest discover -v /project/tests'] failed with code 1. 
+

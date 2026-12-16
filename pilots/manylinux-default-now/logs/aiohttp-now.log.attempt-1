@@ -1,0 +1,485 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/aiohttp.6p_o04w5/now/wheelhouse", "/srv/manylinux-trial/tmp/aiohttp.6p_o04w5/sdist/aiohttp-3.14.5.tar.gz"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/cibw-sdist-gthbo71v/aiohttp-3.14.5/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: 
+    requires_python: >=3.10
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/aiohttp.6p_o04w5/now/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/cibw-sdist-gthbo71v/aiohttp-3.14.5
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: 
+  before_build: 
+  before_test: python -m pip install -r {project}/requirements/test.in -c {project}/requirements/test.txt
+  build_frontend: build[uv]
+  build_verbosity: 0
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=8,9,10,11', '--label=org.hardening-census.trial=aiohttp')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+    PYTEST_XDIST_AUTO_NUM_WORKERS=4
+    PIP_BUILD_CONSTRAINT="requirements/cython.txt"
+    PIP_CONSTRAINT="requirements/cython.txt"
+    UV_BUILD_CONSTRAINT="requirements/cython.txt"
+    UV_CONSTRAINT="requirements/cython.txt"
+  manylinux_images: 
+    x86_64: manylinux-relro-trial:20261216-a68affc83eb8
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: pytest --junitxml=junit.xml -m 'not dev_mode and not autobahn'
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+  test_runtime: 
+    args: ()
+  test_sources: 
+    pytest.ini
+    .coveragerc.toml
+    tests
+    README.rst
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/aiohttp.6p_o04w5/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image manylinux-relro-trial:20261216-a68affc83eb8...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect manylinux-relro-trial:20261216-a68affc83eb8 --format '{{.Os}}/{{.Architecture}}'
+1cfa15808052308c06691b330e55a34d81773fd75ef87445b44242223890c243
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.85s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.29s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which uv
+
+                                                                       ✓ 0.15s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel --installer=uv
+* Creating isolated environment: venv+uv...
+  Using external uv from /usr/local/bin/uv
+* Installing packages in isolated environment:
+  - pkgconfig
+  - setuptools >= 77.0
+* Getting build dependencies for wheel...
+*********************
+* Accelerated build *
+*********************
+running egg_info
+writing aiohttp.egg-info/PKG-INFO
+writing dependency_links to aiohttp.egg-info/dependency_links.txt
+writing requirements to aiohttp.egg-info/requires.txt
+writing top-level names to aiohttp.egg-info/top_level.txt
+reading manifest file 'aiohttp.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '*.pyc' found anywhere in distribution
+warning: no previously-included files matching '*.pyd' found anywhere in distribution
+warning: no previously-included files matching '*.so' found anywhere in distribution
+warning: no previously-included files matching '*.lib' found anywhere in distribution
+warning: no previously-included files matching '*.dll' found anywhere in distribution
+warning: no previously-included files matching '*.a' found anywhere in distribution
+warning: no previously-included files matching '*.obj' found anywhere in distribution
+warning: no previously-included files matching '*.hash' found anywhere in distribution
+warning: no previously-included files found matching 'aiohttp/*.html'
+no previously-included directories found matching 'docs/_build'
+adding license file 'LICENSE.txt'
+adding license file 'vendor/llhttp/LICENSE'
+writing manifest file 'aiohttp.egg-info/SOURCES.txt'
+* Installed build dependency versions:
+  - pkgconfig==1.6.0
+  - setuptools==84.2.1
+* Building wheel...
+*********************
+* Accelerated build *
+*********************
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/web_fileresponse.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/typedefs.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/web_request.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/formdata.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/payload.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/test_utils.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/helpers.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/client_exceptions.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/client_proto.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/web_log.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/web_server.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/web_runner.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/cookiejar.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/client_ws.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/web.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/abc.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/log.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/base_protocol.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/web_routedef.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/client.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/multipart.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/tracing.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/__init__.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/web_middlewares.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/web_exceptions.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/web_protocol.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/client_middleware_digest_auth.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/web_app.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/http_writer.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/streams.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/hdrs.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/web_urldispatcher.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/http.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/pytest_plugin.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/_cookie_helpers.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/web_response.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/payload_streamer.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/http_exceptions.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/resolver.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/web_ws.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/http_parser.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/tcp_helpers.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/http_websocket.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/compression_utils.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/client_reqrep.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/client_middlewares.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/connector.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/worker.py -> build/lib.linux-x86_64-cpython-313/aiohttp
+creating build/lib.linux-x86_64-cpython-313/aiohttp/_websocket
+copying aiohttp/_websocket/reader.py -> build/lib.linux-x86_64-cpython-313/aiohttp/_websocket
+copying aiohttp/_websocket/helpers.py -> build/lib.linux-x86_64-cpython-313/aiohttp/_websocket
+copying aiohttp/_websocket/reader_py.py -> build/lib.linux-x86_64-cpython-313/aiohttp/_websocket
+copying aiohttp/_websocket/__init__.py -> build/lib.linux-x86_64-cpython-313/aiohttp/_websocket
+copying aiohttp/_websocket/writer.py -> build/lib.linux-x86_64-cpython-313/aiohttp/_websocket
+copying aiohttp/_websocket/models.py -> build/lib.linux-x86_64-cpython-313/aiohttp/_websocket
+running egg_info
+writing aiohttp.egg-info/PKG-INFO
+writing dependency_links to aiohttp.egg-info/dependency_links.txt
+writing requirements to aiohttp.egg-info/requires.txt
+writing top-level names to aiohttp.egg-info/top_level.txt
+reading manifest file 'aiohttp.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '*.pyc' found anywhere in distribution
+warning: no previously-included files matching '*.pyd' found anywhere in distribution
+warning: no previously-included files matching '*.so' found anywhere in distribution
+warning: no previously-included files matching '*.lib' found anywhere in distribution
+warning: no previously-included files matching '*.dll' found anywhere in distribution
+warning: no previously-included files matching '*.a' found anywhere in distribution
+warning: no previously-included files matching '*.obj' found anywhere in distribution
+warning: no previously-included files matching '*.hash' found anywhere in distribution
+warning: no previously-included files found matching 'aiohttp/*.html'
+no previously-included directories found matching 'docs/_build'
+adding license file 'LICENSE.txt'
+adding license file 'vendor/llhttp/LICENSE'
+writing manifest file 'aiohttp.egg-info/SOURCES.txt'
+copying aiohttp/_cparser.pxd -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/_find_header.pxd -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/_headers.pxi -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/_http_parser.pyx -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/_http_writer.pyx -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/py.typed -> build/lib.linux-x86_64-cpython-313/aiohttp
+copying aiohttp/_websocket/mask.pxd -> build/lib.linux-x86_64-cpython-313/aiohttp/_websocket
+copying aiohttp/_websocket/mask.pyx -> build/lib.linux-x86_64-cpython-313/aiohttp/_websocket
+copying aiohttp/_websocket/reader_c.pxd -> build/lib.linux-x86_64-cpython-313/aiohttp/_websocket
+running build_ext
+building 'aiohttp._websocket.mask' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-tc31k7kg/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c aiohttp/_websocket/mask.c -o build/temp.linux-x86_64-cpython-313/aiohttp/_websocket/mask.o
+building 'aiohttp._http_parser' extension
+building 'aiohttp._http_writer' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-tc31k7kg/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c aiohttp/_http_writer.c -o build/temp.linux-x86_64-cpython-313/aiohttp/_http_writer.o
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -DLLHTTP_STRICT_MODE=0 -Ivendor/llhttp/build -I/tmp/build-env-tc31k7kg/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c aiohttp/_find_header.c -o build/temp.linux-x86_64-cpython-313/aiohttp/_find_header.o
+building 'aiohttp._websocket.reader_c' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-tc31k7kg/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c aiohttp/_websocket/reader_c.c -o build/temp.linux-x86_64-cpython-313/aiohttp/_websocket/reader_c.o
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/aiohttp/_websocket/mask.o -o build/lib.linux-x86_64-cpython-313/aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/aiohttp/_http_writer.o -o build/lib.linux-x86_64-cpython-313/aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -DLLHTTP_STRICT_MODE=0 -Ivendor/llhttp/build -I/tmp/build-env-tc31k7kg/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c aiohttp/_http_parser.c -o build/temp.linux-x86_64-cpython-313/aiohttp/_http_parser.o
+aiohttp/_http_parser.c: In function ‘__pyx_f_7aiohttp_12_http_parser_10HttpParser__process_header’:
+aiohttp/_http_parser.c:10006:29: warning: comparison of integer expressions of different signedness: ‘Py_ssize_t’ {aka ‘long int’} and ‘size_t’ {aka ‘long unsigned int’} [-Wsign-compare]
+10006 |     __pyx_t_1 = (__pyx_t_11 > __pyx_v_self->_max_headers);
+      |                             ^
+aiohttp/_http_parser.c: In function ‘__pyx_f_7aiohttp_12_http_parser_cb_on_header_field’:
+aiohttp/_http_parser.c:17111:33: warning: comparison of integer expressions of different signedness: ‘Py_ssize_t’ {aka ‘long int’} and ‘size_t’ {aka ‘long unsigned int’} [-Wsign-compare]
+17111 |       __pyx_t_6 = (__pyx_v_size > __pyx_v_pyparser->_max_field_size);
+      |                                 ^
+aiohttp/_http_parser.c:17197:148: warning: passing argument 2 of ‘__pyx_v_pyparser->__pyx_vtab->_on_header_field’ discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+17197 |       __pyx_t_7 = ((struct __pyx_vtabstruct_7aiohttp_12_http_parser_HttpParser *)__pyx_v_pyparser->__pyx_vtab)->_on_header_field(__pyx_v_pyparser, __pyx_v_at, __pyx_v_length); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 909, __pyx_L3_error)
+      |                                                                                                                                                    ^~~~~~~~~~
+aiohttp/_http_parser.c:17197:148: note: expected ‘char *’ but argument is of type ‘const char *’
+aiohttp/_http_parser.c: In function ‘__pyx_f_7aiohttp_12_http_parser_cb_on_header_value’:
+aiohttp/_http_parser.c:17421:73: warning: comparison of integer expressions of different signedness: ‘Py_ssize_t’ {aka ‘long int’} and ‘size_t’ {aka ‘long unsigned int’} [-Wsign-compare]
+17421 |       __pyx_t_6 = ((__pyx_v_pyparser->_header_name_size + __pyx_v_size) > __pyx_v_pyparser->_max_field_size);
+      |                                                                         ^
+aiohttp/_http_parser.c:17498:148: warning: passing argument 2 of ‘__pyx_v_pyparser->__pyx_vtab->_on_header_value’ discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+17498 |       __pyx_t_7 = ((struct __pyx_vtabstruct_7aiohttp_12_http_parser_HttpParser *)__pyx_v_pyparser->__pyx_vtab)->_on_header_value(__pyx_v_pyparser, __pyx_v_at, __pyx_v_length); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 926, __pyx_L3_error)
+      |                                                                                                                                                    ^~~~~~~~~~
+aiohttp/_http_parser.c:17498:148: note: expected ‘char *’ but argument is of type ‘const char *’
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/aiohttp/_websocket/reader_c.o -o build/lib.linux-x86_64-cpython-313/aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so
+In function ‘__pyx_pf_7aiohttp_12_http_parser_10HttpParser_10feed_data’,
+    inlined from ‘__pyx_pw_7aiohttp_12_http_parser_10HttpParser_11feed_data’ at aiohttp/_http_parser.c:12655:13:
+aiohttp/_http_parser.c:13473:17: warning: ‘__pyx_v_nb’ may be used uninitialized [-Wmaybe-uninitialized]
+13473 |     __pyx_t_2 = PySequence_GetSlice(__pyx_v_data, __pyx_v_nb, PY_SSIZE_T_MAX); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 732, __pyx_L1_error)
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+aiohttp/_http_parser.c: In function ‘__pyx_pw_7aiohttp_12_http_parser_10HttpParser_11feed_data’:
+aiohttp/_http_parser.c:12667:10: note: ‘__pyx_v_nb’ was declared here
+12667 |   size_t __pyx_v_nb;
+      |          ^~~~~~~~~~
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -DLLHTTP_STRICT_MODE=0 -Ivendor/llhttp/build -I/tmp/build-env-tc31k7kg/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c vendor/llhttp/build/c/llhttp.c -o build/temp.linux-x86_64-cpython-313/vendor/llhttp/build/c/llhttp.o
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -DLLHTTP_STRICT_MODE=0 -Ivendor/llhttp/build -I/tmp/build-env-tc31k7kg/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c vendor/llhttp/src/native/api.c -o build/temp.linux-x86_64-cpython-313/vendor/llhttp/src/native/api.o
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -DLLHTTP_STRICT_MODE=0 -Ivendor/llhttp/build -I/tmp/build-env-tc31k7kg/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c vendor/llhttp/src/native/http.c -o build/temp.linux-x86_64-cpython-313/vendor/llhttp/src/native/http.o
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/aiohttp/_find_header.o build/temp.linux-x86_64-cpython-313/aiohttp/_http_parser.o build/temp.linux-x86_64-cpython-313/vendor/llhttp/build/c/llhttp.o build/temp.linux-x86_64-cpython-313/vendor/llhttp/src/native/api.o build/temp.linux-x86_64-cpython-313/vendor/llhttp/src/native/http.o -o build/lib.linux-x86_64-cpython-313/aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/web_fileresponse.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/typedefs.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/web_request.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/formdata.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/payload.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/test_utils.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/helpers.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/client_exceptions.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/client_proto.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/web_log.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/web_server.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/web_runner.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_cparser.pxd -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/cookiejar.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/client_ws.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_find_header.pxd -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/web.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/abc.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/log.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/base_protocol.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/web_routedef.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/client.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/multipart.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/tracing.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/__init__.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+creating build/bdist.linux-x86_64/wheel/aiohttp/_websocket
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./aiohttp/_websocket
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_websocket/mask.pyx -> build/bdist.linux-x86_64/wheel/./aiohttp/_websocket
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_websocket/reader.py -> build/bdist.linux-x86_64/wheel/./aiohttp/_websocket
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_websocket/helpers.py -> build/bdist.linux-x86_64/wheel/./aiohttp/_websocket
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_websocket/reader_py.py -> build/bdist.linux-x86_64/wheel/./aiohttp/_websocket
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./aiohttp/_websocket
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_websocket/__init__.py -> build/bdist.linux-x86_64/wheel/./aiohttp/_websocket
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_websocket/writer.py -> build/bdist.linux-x86_64/wheel/./aiohttp/_websocket
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_websocket/reader_c.pxd -> build/bdist.linux-x86_64/wheel/./aiohttp/_websocket
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_websocket/mask.pxd -> build/bdist.linux-x86_64/wheel/./aiohttp/_websocket
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_websocket/models.py -> build/bdist.linux-x86_64/wheel/./aiohttp/_websocket
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_http_parser.pyx -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_http_writer.pyx -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/web_middlewares.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/web_exceptions.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/web_protocol.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/client_middleware_digest_auth.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/web_app.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/http_writer.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/streams.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/hdrs.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/web_urldispatcher.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/http.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/pytest_plugin.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_cookie_helpers.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/py.typed -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/web_response.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/payload_streamer.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/http_exceptions.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/resolver.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/web_ws.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/http_parser.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/tcp_helpers.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/http_websocket.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/compression_utils.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/client_reqrep.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/client_middlewares.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/_headers.pxi -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/connector.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+copying build/lib.linux-x86_64-cpython-313/aiohttp/worker.py -> build/bdist.linux-x86_64/wheel/./aiohttp
+running install_egg_info
+Copying aiohttp.egg-info to build/bdist.linux-x86_64/wheel/./aiohttp-3.14.5-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/aiohttp-3.14.5.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-r422nb3r/aiohttp-3.14.5-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'aiohttp/__init__.py'
+adding 'aiohttp/_cookie_helpers.py'
+adding 'aiohttp/_cparser.pxd'
+adding 'aiohttp/_find_header.pxd'
+adding 'aiohttp/_headers.pxi'
+adding 'aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so'
+adding 'aiohttp/_http_parser.pyx'
+adding 'aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so'
+adding 'aiohttp/_http_writer.pyx'
+adding 'aiohttp/abc.py'
+adding 'aiohttp/base_protocol.py'
+adding 'aiohttp/client.py'
+adding 'aiohttp/client_exceptions.py'
+adding 'aiohttp/client_middleware_digest_auth.py'
+adding 'aiohttp/client_middlewares.py'
+adding 'aiohttp/client_proto.py'
+adding 'aiohttp/client_reqrep.py'
+adding 'aiohttp/client_ws.py'
+adding 'aiohttp/compression_utils.py'
+adding 'aiohttp/connector.py'
+adding 'aiohttp/cookiejar.py'
+adding 'aiohttp/formdata.py'
+adding 'aiohttp/hdrs.py'
+adding 'aiohttp/helpers.py'
+adding 'aiohttp/http.py'
+adding 'aiohttp/http_exceptions.py'
+adding 'aiohttp/http_parser.py'
+adding 'aiohttp/http_websocket.py'
+adding 'aiohttp/http_writer.py'
+adding 'aiohttp/log.py'
+adding 'aiohttp/multipart.py'
+adding 'aiohttp/payload.py'
+adding 'aiohttp/payload_streamer.py'
+adding 'aiohttp/py.typed'
+adding 'aiohttp/pytest_plugin.py'
+adding 'aiohttp/resolver.py'
+adding 'aiohttp/streams.py'
+adding 'aiohttp/tcp_helpers.py'
+adding 'aiohttp/test_utils.py'
+adding 'aiohttp/tracing.py'
+adding 'aiohttp/typedefs.py'
+adding 'aiohttp/web.py'
+adding 'aiohttp/web_app.py'
+adding 'aiohttp/web_exceptions.py'
+adding 'aiohttp/web_fileresponse.py'
+adding 'aiohttp/web_log.py'
+adding 'aiohttp/web_middlewares.py'
+adding 'aiohttp/web_protocol.py'
+adding 'aiohttp/web_request.py'
+adding 'aiohttp/web_response.py'
+adding 'aiohttp/web_routedef.py'
+adding 'aiohttp/web_runner.py'
+adding 'aiohttp/web_server.py'
+adding 'aiohttp/web_urldispatcher.py'
+adding 'aiohttp/web_ws.py'
+adding 'aiohttp/worker.py'
+adding 'aiohttp/_websocket/__init__.py'
+adding 'aiohttp/_websocket/helpers.py'
+adding 'aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so'
+adding 'aiohttp/_websocket/mask.pxd'
+adding 'aiohttp/_websocket/mask.pyx'
+adding 'aiohttp/_websocket/models.py'
+adding 'aiohttp/_websocket/reader.py'
+adding 'aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so'
+adding 'aiohttp/_websocket/reader_c.pxd'
+adding 'aiohttp/_websocket/reader_py.py'
+adding 'aiohttp/_websocket/writer.py'
+adding 'aiohttp-3.14.5.dist-info/licenses/LICENSE.txt'
+adding 'aiohttp-3.14.5.dist-info/licenses/vendor/llhttp/LICENSE'
+adding 'aiohttp-3.14.5.dist-info/METADATA'
+adding 'aiohttp-3.14.5.dist-info/WHEEL'
+adding 'aiohttp-3.14.5.dist-info/top_level.txt'
+adding 'aiohttp-3.14.5.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built aiohttp-3.14.5-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-79b75325-b79d-4ebc-89eb-8dfdc5f17428:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/aiohttp.6p_o04w5/now/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                      ✓ 14.62s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/aiohttp-3.14.5-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing aiohttp-3.14.5-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_17_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_17_x86_64, manylinux2014_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_17_x86_64, cp313-cp313-manylinux2014_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/aiohttp-3.14.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-79b75325-b79d-4ebc-89eb-8dfdc5f17428:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/aiohttp.6p_o04w5/now/repaired_wheel
+
+                                                                       ✓ 1.00s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + mktemp -d
+    + uv venv /tmp/tmp.gEkpyrooeG/venv --python /opt/python/cp313-cp313/bin/python
+Using CPython 3.13.18 interpreter at: /opt/python/cp313-cp313/bin/python
+Creating virtual environment at: /tmp/tmp.gEkpyrooeG/venv
+Activate with: source /tmp/tmp.gEkpyrooeG/venv/bin/activate
+    + sh -c 'python -m pip install -r /project/requirements/test.in -c /project/requirements/test.txt'
+/tmp/tmp.gEkpyrooeG/venv/bin/python: No module named pip
+
+                                                                       ✕ 0.49s
+cibuildwheel: error: Command ['sh', '-c', 'python -m pip install -r /project/requirements/test.in -c /project/requirements/test.txt'] failed with code 1. 
+

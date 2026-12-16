@@ -1,0 +1,818 @@
+{
+  "name": "xxhash",
+  "paired_import_timings": {
+    "cpu": 8,
+    "module": "xxhash",
+    "now_median_ns": 1565889,
+    "paired_median_delta_ns": 8026,
+    "paired_median_delta_percent": 0.5063610582731526,
+    "pairs": [
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1570741,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1583790,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1596296,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1568244,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 2368713,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 2344729,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1594457,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1492083,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1528682,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1492819,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1655309,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1553913,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1603846,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1586682,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1560795,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1571200,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1523349,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1541221,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1552087,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1568117,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1627796,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1514415,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1544658,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1693298,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1646053,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1536599,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1565458,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1514179,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1561702,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1551624,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1542253,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1548970,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1503186,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1535484,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1616574,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1517590,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1536181,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1527981,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1565889,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1659172,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1647090,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1604629,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1605653,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1554322,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1549689,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1650808,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 2102959,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 2108696,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 2191148,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 2388010,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1523864,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1563316,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1593061,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1585035,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1527793,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1572389,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1574482,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1562246,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1548304,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1838068,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1558955,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/now/lib/python3.13/site-packages/xxhash/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 1833744,
+          "loaded_native_members": [
+            "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.eqRbLg5O63/stock/lib/python3.13/site-packages/xxhash/__init__.py"
+        }
+      }
+    ],
+    "stock_median_ns": 1568117
+  },
+  "regression_classification": "no_cibuildwheel_failure",
+  "specs_default_now": {
+    "abi3_audit": "not_run",
+    "auditwheel_repair": {
+      "cibuildwheel_repair_step": "ok",
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}",
+        "+ sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/xxhash-4.1.0-cp313-cp313-linux_x86_64.whl'",
+        "Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/xxhash-4.1.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+      ],
+      "status": "ok"
+    },
+    "build": {
+      "status": "ok"
+    },
+    "cibuildwheel": "ok",
+    "errors": [],
+    "exit_code": 0,
+    "log": "logs/xxhash-now.log",
+    "repaired_wheel": {
+      "built_wheel_sha256": "8d93702419de10f38836e1c4b755cfeca7d57b153cde683c3f2198f4bfa5c4a4",
+      "bytes": 478349,
+      "elf": [
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "427e1b771deb0c79b99ded5095eeebb6cdd3a832"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "28880757ea0a066bb5b7579225aaf96d56deef046c827482db69d9a1798ea37d",
+          "size": 2133208,
+          "soname": null
+        }
+      ],
+      "filename": "xxhash-4.1.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "0f1b9b2284e9ef010f8a7a33d5b907e1caee6f946544d3518b889d38fc7cbfd2"
+    },
+    "tests": {
+      "command": "python -m unittest discover -vv {project}/tests",
+      "status": "ok",
+      "summaries": [
+        "Ran 133 tests in 18.751s",
+        "OK (skipped=5)"
+      ]
+    },
+    "wheel_size_bytes": 478349
+  },
+  "stock": {
+    "abi3_audit": "not_run",
+    "auditwheel_repair": {
+      "cibuildwheel_repair_step": "ok",
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}",
+        "+ sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/xxhash-4.1.0-cp313-cp313-linux_x86_64.whl'",
+        "Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/xxhash-4.1.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+      ],
+      "status": "ok"
+    },
+    "build": {
+      "status": "ok"
+    },
+    "cibuildwheel": "ok",
+    "errors": [],
+    "exit_code": 0,
+    "log": "logs/xxhash-stock.log",
+    "repaired_wheel": {
+      "built_wheel_sha256": "09f2bb0fe80921edfa1a1a5f91c5791e8feb5eebce28d1b058bb99a25ee2dc93",
+      "bytes": 478360,
+      "elf": [
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "ea533d10e78d5d218d4cdd5d37a07c420a404a83"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "xxhash/_xxhash.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "1b23dc00111ca9acad1614023a802170e154081bb9e27318c399cd956fd3dd79",
+          "size": 2133856,
+          "soname": null
+        }
+      ],
+      "filename": "xxhash-4.1.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "76355b4b47d3b370d83087fc80e8d3c6f86913b05ccb74e43b114ea994b1fbe5"
+    },
+    "tests": {
+      "command": "python -m unittest discover -vv {project}/tests",
+      "status": "ok",
+      "summaries": [
+        "Ran 133 tests in 18.266s",
+        "OK (skipped=5)"
+      ]
+    },
+    "wheel_size_bytes": 478360
+  },
+  "wheel_size_delta_bytes": -11,
+  "wheel_size_delta_percent": -0.002299523371518397
+}

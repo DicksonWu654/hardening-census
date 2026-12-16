@@ -1,0 +1,442 @@
+["/srv/manylinux-trial/tmp/cibw-3.2.0/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/frozenlist.09g49rn8/now/wheelhouse", "/srv/manylinux-trial/tmp/frozenlist.09g49rn8/sdist/frozenlist-1.8.0.tar.gz"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 3.2.0
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: pp*
+    requires_python: >=3.9
+    enable: ['cpython-freethreading']
+  output_dir: /srv/manylinux-trial/tmp/frozenlist.09g49rn8/now/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/cibw-sdist-828_wzep/frozenlist-1.8.0
+  test_selector: 
+    skip_config:
+  before_all: 
+  before_build: 
+  before_test: PIP_CONSTRAINT= pip install PyYAML
+  build_frontend: build
+  build_verbosity: 0
+  config_settings: pure-python=false
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=0,1,2,3', '--label=org.hardening-census.trial=frozenlist')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+    COLOR="yes"
+    FORCE_COLOR="1"
+    MYPY_FORCE_COLOR="1"
+    PIP_CONSTRAINT="requirements/cython.txt"
+    PRE_COMMIT_COLOR="always"
+    PY_COLORS="1"
+  manylinux_images: 
+    x86_64: manylinux-relro-trial:20261216-a68affc83eb8
+    i686: quay.io/pypa/manylinux_2_28_i686:2025.09.19-1
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64:2025.09.19-1
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64:2025.09.19-1
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le:2025.09.19-1
+    s390x: quay.io/pypa/manylinux_2_28_s390x:2025.09.19-1
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l:2025.09.19-1
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64:2025.09.19-1
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64:2025.09.19-1
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686:2025.09.19-1
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64:2025.09.19-1
+    i686: quay.io/pypa/musllinux_1_2_i686:2025.09.19-1
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64:2025.09.19-1
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le:2025.09.19-1
+    s390x: quay.io/pypa/musllinux_1_2_s390x:2025.09.19-1
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l:2025.09.19-1
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64:2025.09.19-1
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: python -Im pytest -v {project}/tests --cov-report xml --junitxml=.test-results/pytest/test.xml
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+    -r
+    requirements/test.txt
+  test_sources: 
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/frozenlist.09g49rn8/cache
+
+cibuildwheel: warning: Invalid skip selector: 'pp*'. This selector matches a group that wasn't enabled. Enable it using the `enable` option or remove this selector. This selector will have no effect. 
+
+Here we go!
+
+Starting container image manylinux-relro-trial:20261216-a68affc83eb8...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect manylinux-relro-trial:20261216-a68affc83eb8 --format '{{.Os}}/{{.Architecture}}'
+32841c9c56c96425c784d30d004820094da86de7e0a1a01dbe7dfdea1fdcdca7
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.76s
+Copying project into container...
+
+    + mkdir -p /project
+
+                                                                       ✓ 0.05s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + which pip
+
+                                                                       ✓ 0.10s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel -Cpure-python=false
+[1m* Creating isolated environment: venv+pip...[0m
+[1m* Installing packages in isolated environment:[0m
+  - expandvars
+  - setuptools >= 47
+  - tomli; python_version < '3.11'
+[1m* Getting build dependencies for wheel...[0m
+running egg_info
+writing frozenlist.egg-info/PKG-INFO
+writing dependency_links to frozenlist.egg-info/dependency_links.txt
+writing top-level names to frozenlist.egg-info/top_level.txt
+reading manifest file 'frozenlist.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '*.pyd' found anywhere in distribution
+warning: no previously-included files matching '*.so' found anywhere in distribution
+warning: no previously-included files matching '*.lib' found anywhere in distribution
+warning: no previously-included files matching '*.dll' found anywhere in distribution
+warning: no previously-included files matching '*.a' found anywhere in distribution
+warning: no previously-included files matching '*.obj' found anywhere in distribution
+warning: no previously-included files found matching 'frozenlist/*.c'
+warning: no previously-included files found matching 'frozenlist/*.html'
+no previously-included directories found matching 'docs/_build'
+adding license file 'LICENSE'
+writing manifest file 'frozenlist.egg-info/SOURCES.txt'
+[1m* Installing packages in isolated environment:[0m
+  - Cython >= 3.1.1
+[1m* Installed build dependency versions:[0m
+  - cython==3.1.4
+  - expandvars==1.1.2
+  - setuptools==84.2.1
+[1m* Building wheel...[0m
+**********************
+* Accelerated build *
+**********************
+[1/1] Cythonizing /tmp/.tmp-frozenlist-pep517-hdwvpdjh/src/frozenlist/_frozenlist.pyx
+running bdist_wheel
+running build
+running build_py
+copying frozenlist/__init__.py -> build/lib.linux-x86_64-cpython-313/frozenlist
+running egg_info
+writing frozenlist.egg-info/PKG-INFO
+writing dependency_links to frozenlist.egg-info/dependency_links.txt
+writing top-level names to frozenlist.egg-info/top_level.txt
+reading manifest file 'frozenlist.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '*.pyd' found anywhere in distribution
+warning: no previously-included files matching '*.lib' found anywhere in distribution
+warning: no previously-included files matching '*.dll' found anywhere in distribution
+warning: no previously-included files matching '*.a' found anywhere in distribution
+warning: no previously-included files matching '*.obj' found anywhere in distribution
+warning: no previously-included files found matching 'frozenlist/*.c'
+warning: no previously-included files found matching 'frozenlist/*.html'
+no previously-included directories found matching 'docs/_build'
+adding license file 'LICENSE'
+writing manifest file 'frozenlist.egg-info/SOURCES.txt'
+copying frozenlist/__init__.pyi -> build/lib.linux-x86_64-cpython-313/frozenlist
+copying frozenlist/_frozenlist.pyx -> build/lib.linux-x86_64-cpython-313/frozenlist
+copying frozenlist/py.typed -> build/lib.linux-x86_64-cpython-313/frozenlist
+running build_ext
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/frozenlist
+copying build/lib.linux-x86_64-cpython-313/frozenlist/_frozenlist.pyx -> build/bdist.linux-x86_64/wheel/./frozenlist
+copying build/lib.linux-x86_64-cpython-313/frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./frozenlist
+copying build/lib.linux-x86_64-cpython-313/frozenlist/__init__.py -> build/bdist.linux-x86_64/wheel/./frozenlist
+copying build/lib.linux-x86_64-cpython-313/frozenlist/py.typed -> build/bdist.linux-x86_64/wheel/./frozenlist
+copying build/lib.linux-x86_64-cpython-313/frozenlist/__init__.pyi -> build/bdist.linux-x86_64/wheel/./frozenlist
+running install_egg_info
+Copying frozenlist.egg-info to build/bdist.linux-x86_64/wheel/./frozenlist-1.8.0-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/frozenlist-1.8.0.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-lcyha0xu/frozenlist-1.8.0-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'frozenlist/__init__.py'
+adding 'frozenlist/__init__.pyi'
+adding 'frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so'
+adding 'frozenlist/_frozenlist.pyx'
+adding 'frozenlist/py.typed'
+adding 'frozenlist-1.8.0.dist-info/licenses/LICENSE'
+adding 'frozenlist-1.8.0.dist-info/METADATA'
+adding 'frozenlist-1.8.0.dist-info/WHEEL'
+adding 'frozenlist-1.8.0.dist-info/top_level.txt'
+adding 'frozenlist-1.8.0.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+[1m[92mSuccessfully built [4mfrozenlist-1.8.0-cp313-cp313-linux_x86_64.whl[0m[1m[92m[0m
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, glob; json.dump(glob.glob('"'"'/tmp/cibuildwheel/built_wheel/*.whl'"'"'), sys.stdout)'
++ docker cp cibuildwheel-9ae61f62-27ec-4d74-a6cc-8259c99a2ed3:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/frozenlist.09g49rn8/now/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                       ✓ 5.42s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/frozenlist-1.8.0-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing frozenlist-1.8.0-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_5_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_5_x86_64, manylinux1_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_5_x86_64, cp313-cp313-manylinux1_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/frozenlist-1.8.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, glob; json.dump(glob.glob('"'"'/tmp/cibuildwheel/repaired_wheel/*.whl'"'"'), sys.stdout)'
++ docker cp cibuildwheel-9ae61f62-27ec-4d74-a6cc-8259c99a2ed3:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/frozenlist.09g49rn8/now/repaired_wheel
+
+                                                                       ✓ 0.53s
+Testing wheel...
+
+    + pip install virtualenv -c /constraints.txt
+Collecting virtualenv
+  Downloading virtualenv-20.34.0-py3-none-any.whl.metadata (4.6 kB)
+Collecting distlib<1,>=0.3.7 (from virtualenv)
+  Downloading distlib-0.4.0-py2.py3-none-any.whl.metadata (5.2 kB)
+Collecting filelock<4,>=3.12.2 (from virtualenv)
+  Downloading filelock-3.19.1-py3-none-any.whl.metadata (2.1 kB)
+Collecting platformdirs<5,>=3.9.1 (from virtualenv)
+  Downloading platformdirs-4.4.0-py3-none-any.whl.metadata (12 kB)
+Downloading virtualenv-20.34.0-py3-none-any.whl (6.0 MB)
+[?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/6.0 MB[0m [31m?[0m eta [36m-:--:--[0m
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m6.0/6.0 MB[0m [31m56.4 MB/s[0m  [33m0:00:00[0m
+[?25hDownloading distlib-0.4.0-py2.py3-none-any.whl (469 kB)
+Downloading filelock-3.19.1-py3-none-any.whl (15 kB)
+Downloading platformdirs-4.4.0-py3-none-any.whl (18 kB)
+Installing collected packages: distlib, platformdirs, filelock, virtualenv
+[?25l
+[2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━[0m [32m3/4[0m [virtualenv]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m4/4[0m [virtualenv]
+[?25h
+[1A[2KSuccessfully installed distlib-0.4.0 filelock-3.19.1 platformdirs-4.4.0 virtualenv-20.34.0
+    + mktemp -d
+    + python -m virtualenv --no-periodic-update --pip=embed --no-setuptools /tmp/tmp.qZuarwOint/venv
+created virtual environment CPython3.13.18.final.0-64 in 96ms
+  creator CPython3Posix(dest=/tmp/tmp.qZuarwOint/venv, clear=False, no_vcs_ignore=False, global=False)
+  seeder FromAppData(download=False, pip=embed, via=copy, app_data_dir=/root/.local/share/virtualenv)
+    added seed packages: pip==25.2
+  activators BashActivator,CShellActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator
+    + sh -c 'PIP_CONSTRAINT= pip install PyYAML'
+Collecting PyYAML
+  Downloading pyyaml-6.0.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+Downloading pyyaml-6.0.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (839 kB)
+[?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/839.5 kB[0m [31m?[0m eta [36m-:--:--[0m
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m839.5/839.5 kB[0m [31m19.9 MB/s[0m  [33m0:00:00[0m
+[?25hInstalling collected packages: PyYAML
+Successfully installed PyYAML-6.0.5
+    + pip install /tmp/cibuildwheel/repaired_wheel/frozenlist-1.8.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl
+Processing /tmp/cibuildwheel/repaired_wheel/frozenlist-1.8.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl
+Installing collected packages: frozenlist
+Successfully installed frozenlist-1.8.0
+    + pip install -r requirements/test.txt
+Collecting cython==3.1.4 (from -r /project/requirements/cython.txt (line 1))
+  Using cached cython-3.1.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.0 kB)
+Collecting coverage==7.6.1 (from -r requirements/test.txt (line 2))
+  Downloading coverage-7.6.1-cp313-cp313-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (8.3 kB)
+Collecting pytest==8.4.2 (from -r requirements/test.txt (line 3))
+  Downloading pytest-8.4.2-py3-none-any.whl.metadata (7.7 kB)
+Collecting pytest-cov==4.1.0 (from -r requirements/test.txt (line 4))
+  Downloading pytest_cov-4.1.0-py3-none-any.whl.metadata (26 kB)
+Collecting iniconfig>=1 (from pytest==8.4.2->-r requirements/test.txt (line 3))
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=20 (from pytest==8.4.2->-r requirements/test.txt (line 3))
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.5 (from pytest==8.4.2->-r requirements/test.txt (line 3))
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.7.2 (from pytest==8.4.2->-r requirements/test.txt (line 3))
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Using cached cython-3.1.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.3 MB)
+Downloading coverage-7.6.1-cp313-cp313-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (239 kB)
+Downloading pytest-8.4.2-py3-none-any.whl (365 kB)
+Downloading pytest_cov-4.1.0-py3-none-any.whl (21 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+[?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/1.3 MB[0m [31m?[0m eta [36m-:--:--[0m
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1.3/1.3 MB[0m [31m37.6 MB/s[0m  [33m0:00:00[0m
+[?25hInstalling collected packages: pygments, pluggy, packaging, iniconfig, cython, coverage, pytest, pytest-cov
+[?25l
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/8[0m [pygments]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/8[0m [pygments]
+[2K   [91m━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m2/8[0m [packaging]
+[2K   [91m━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━[0m [32m4/8[0m [cython]
+[2K   [91m━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━[0m [32m4/8[0m [cython]
+[2K   [91m━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━[0m [32m4/8[0m [cython]
+[2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━[0m [32m6/8[0m [pytest]
+[2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━[0m [32m6/8[0m [pytest]
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m8/8[0m [pytest-cov]
+[?25h
+[1A[2KSuccessfully installed coverage-7.6.1 cython-3.1.4 iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-8.4.2 pytest-cov-4.1.0
+    + mkdir -p /tmp/tmp.qZuarwOint/test_cwd
+    + mkdir -p /tmp/tmp.qZuarwOint/test_cwd
+    + sh -c 'python -Im pytest -v /project/tests --cov-report xml --junitxml=.test-results/pytest/test.xml'
+[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.13.18, pytest-8.4.2, pluggy-1.7.0 -- /tmp/tmp.qZuarwOint/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /project
+configfile: pytest.ini
+plugins: cov-4.1.0
+[1mcollecting ... [0mcollected 104 items
+
+../../../project/tests/test_frozenlist.py::TestFrozenList::test___class_getitem__ [32mPASSED[0m[32m [  0%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_subclass [32mPASSED[0m[32m [  1%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_iface [32mPASSED[0m[32m [  2%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_ctor_default [32mPASSED[0m[32m [  3%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_ctor [32mPASSED[0m[32m [  4%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_ctor_copy_list [32mPASSED[0m[32m [  5%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_freeze [32mPASSED[0m[32m [  6%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_repr [32mPASSED[0m[32m [  7%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_getitem [32mPASSED[0m[32m [  8%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_setitem [32mPASSED[0m[32m [  9%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_delitem [32mPASSED[0m[32m [ 10%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_len [32mPASSED[0m[32m [ 11%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_iter [32mPASSED[0m[32m [ 12%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_reversed [32mPASSED[0m[32m [ 13%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_eq [32mPASSED[0m[32m [ 14%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_ne [32mPASSED[0m[32m [ 15%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_le [32mPASSED[0m[32m [ 16%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_lt [32mPASSED[0m[32m [ 17%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_ge [32mPASSED[0m[32m [ 18%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_gt [32mPASSED[0m[32m [ 19%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_insert [32mPASSED[0m[32m [ 20%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_frozen_setitem [32mPASSED[0m[32m [ 21%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_frozen_delitem [32mPASSED[0m[32m [ 22%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_frozen_insert [32mPASSED[0m[32m [ 23%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_contains [32mPASSED[0m[32m [ 24%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_iadd [32mPASSED[0m[32m [ 25%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_iadd_frozen [32mPASSED[0m[32m [ 25%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_index [32mPASSED[0m[32m [ 26%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_remove [32mPASSED[0m[32m [ 27%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_remove_frozen [32mPASSED[0m[32m [ 28%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_clear [32mPASSED[0m[32m [ 29%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_clear_frozen [32mPASSED[0m[32m [ 30%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_extend [32mPASSED[0m[32m [ 31%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_extend_frozen [32mPASSED[0m[32m [ 32%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_reverse [32mPASSED[0m[32m [ 33%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_reverse_frozen [32mPASSED[0m[32m [ 34%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_pop [32mPASSED[0m[32m [ 35%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_pop_default [32mPASSED[0m[32m [ 36%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_pop_frozen [32mPASSED[0m[32m [ 37%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_append [32mPASSED[0m[32m [ 38%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_append_frozen [32mPASSED[0m[32m [ 39%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_hash [32mPASSED[0m[32m [ 40%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_hash_frozen [32mPASSED[0m[32m [ 41%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_dict_key [32mPASSED[0m[32m [ 42%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_count [32mPASSED[0m[32m [ 43%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_deepcopy_unfrozen [32mPASSED[0m[32m [ 44%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_deepcopy_frozen [32mPASSED[0m[32m [ 45%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_deepcopy_nested [32mPASSED[0m[32m [ 46%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_deepcopy_circular [32mPASSED[0m[32m [ 47%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_deepcopy_circular_frozen [32mPASSED[0m[32m [ 48%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_deepcopy_nested_circular [32mPASSED[0m[32m [ 49%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenList::test_deepcopy_multiple_references [32mPASSED[0m[32m [ 50%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test___class_getitem__ [32mPASSED[0m[32m [ 50%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_subclass [32mPASSED[0m[32m [ 51%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_iface [32mPASSED[0m[32m [ 52%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_ctor_default [32mPASSED[0m[32m [ 53%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_ctor [32mPASSED[0m[32m [ 54%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_ctor_copy_list [32mPASSED[0m[32m [ 55%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_freeze [32mPASSED[0m[32m [ 56%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_repr [32mPASSED[0m[32m [ 57%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_getitem [32mPASSED[0m[32m [ 58%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_setitem [32mPASSED[0m[32m [ 59%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_delitem [32mPASSED[0m[32m [ 60%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_len [32mPASSED[0m[32m [ 61%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_iter [32mPASSED[0m[32m [ 62%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_reversed [32mPASSED[0m[32m [ 63%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_eq [32mPASSED[0m[32m [ 64%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_ne [32mPASSED[0m[32m [ 65%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_le [32mPASSED[0m[32m [ 66%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_lt [32mPASSED[0m[32m [ 67%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_ge [32mPASSED[0m[32m [ 68%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_gt [32mPASSED[0m[32m [ 69%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_insert [32mPASSED[0m[32m [ 70%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_frozen_setitem [32mPASSED[0m[32m [ 71%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_frozen_delitem [32mPASSED[0m[32m [ 72%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_frozen_insert [32mPASSED[0m[32m [ 73%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_contains [32mPASSED[0m[32m [ 74%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_iadd [32mPASSED[0m[32m [ 75%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_iadd_frozen [32mPASSED[0m[32m [ 75%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_index [32mPASSED[0m[32m [ 76%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_remove [32mPASSED[0m[32m [ 77%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_remove_frozen [32mPASSED[0m[32m [ 78%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_clear [32mPASSED[0m[32m [ 79%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_clear_frozen [32mPASSED[0m[32m [ 80%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_extend [32mPASSED[0m[32m [ 81%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_extend_frozen [32mPASSED[0m[32m [ 82%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_reverse [32mPASSED[0m[32m [ 83%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_reverse_frozen [32mPASSED[0m[32m [ 84%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_pop [32mPASSED[0m[32m [ 85%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_pop_default [32mPASSED[0m[32m [ 86%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_pop_frozen [32mPASSED[0m[32m [ 87%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_append [32mPASSED[0m[32m [ 88%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_append_frozen [32mPASSED[0m[32m [ 89%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_hash [32mPASSED[0m[32m [ 90%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_hash_frozen [32mPASSED[0m[32m [ 91%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_dict_key [32mPASSED[0m[32m [ 92%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_count [32mPASSED[0m[32m [ 93%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_deepcopy_unfrozen [32mPASSED[0m[32m [ 94%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_deepcopy_frozen [32mPASSED[0m[32m [ 95%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_deepcopy_nested [32mPASSED[0m[32m [ 96%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_deepcopy_circular [32mPASSED[0m[32m [ 97%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_deepcopy_circular_frozen [32mPASSED[0m[32m [ 98%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_deepcopy_nested_circular [32mPASSED[0m[32m [ 99%][0m
+../../../project/tests/test_frozenlist.py::TestFrozenListPy::test_deepcopy_multiple_references [32mPASSED[0m[32m [100%][0m
+
+- generated xml file: /tmp/tmp.qZuarwOint/test_cwd/.test-results/pytest/test.xml -
+
+---------- coverage: platform linux, python 3.13.18-final-0 ----------
+Coverage XML written to file coverage.xml
+
+============================= slowest 10 durations =============================
+
+(10 durations < 0.005s hidden.  Use -vv to show these durations.)
+[32m============================= [32m[1m104 passed[0m[32m in 0.29s[0m[32m ==============================[0m
+    + rm -rf /tmp/tmp.qZuarwOint
+    + mkdir -p /output
+    + mv /tmp/cibuildwheel/repaired_wheel/frozenlist-1.8.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl /output
+
+                                                                       ✓ 6.03s
+
+✓ cp313-manylinux_x86_64 finished in 12 seconds
+Copying wheels back to host...
+
++ docker cp cibuildwheel-9ae61f62-27ec-4d74-a6cc-8259c99a2ed3:/output/. /srv/manylinux-trial/tmp/frozenlist.09g49rn8/now/wheelhouse
+
+                                                                       ✓ 0.01s
+
+1 wheel produced in 13 seconds
+
+  cp313-manylinux_x86_64: frozenlist-1.8.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl 234.4 kB in 12 seconds, SHA256=dbb0f90de7db5e129abf63e52b59df73cce155231d73ca3703c6e611bdd358d8
+

@@ -1,0 +1,553 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/librt.jdxha3wl/now/wheelhouse"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/librt.jdxha3wl/src/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: 
+    requires_python: >=3.10
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/librt.jdxha3wl/now/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/librt.jdxha3wl/src
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: yum install -y llvm-toolset || yum -v install -y llvm-toolset
+  before_build: 
+  before_test: pip install pytest mypy_extensions
+  build_frontend: build
+  build_verbosity: 1
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=8,9,10,11', '--label=org.hardening-census.trial=librt')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+    CC="clang"
+  manylinux_images: 
+    x86_64: manylinux-relro-trial:20261216-a68affc83eb8
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: pytest smoke_tests.py
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+  test_runtime: 
+    args: ()
+  test_sources: 
+    smoke_tests.py
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/librt.jdxha3wl/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image manylinux-relro-trial:20261216-a68affc83eb8...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect manylinux-relro-trial:20261216-a68affc83eb8 --format '{{.Os}}/{{.Architecture}}'
+7bec1b370f419dbb35e26561de069085ebb3b635eb250afed105812a59cadd61
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.93s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.09s
+Running before_all...
+
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + sh -c 'yum install -y llvm-toolset || yum -v install -y llvm-toolset'
+AlmaLinux 8 - BaseOS                             41 MB/s | 127 MB     00:03    
+AlmaLinux 8 - AppStream                          15 MB/s |  37 MB     00:02    
+AlmaLinux 8 - Extras                             95 kB/s |  24 kB     00:00    
+AlmaLinux 8 - PowerTools                         16 MB/s | 7.5 MB     00:00    
+Extra Packages for Enterprise Linux 8 - x86_64   11 MB/s |  14 MB     00:01    
+Dependencies resolved.
+=================================================================================================
+ Package                          Arch    Version                                Repo        Size
+=================================================================================================
+Installing:
+ llvm-toolset                     x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream   42 k
+Installing dependencies:
+ clang                            x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream  178 k
+ clang-libs                       x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream   30 M
+ clang-resource-filesystem        x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream   43 k
+ gcc-c++                          x86_64  8.5.0-31.el8_10.alma.1                 appstream   12 M
+ gcc-toolset-15-binutils          x86_64  2.44-3.el8_10                          appstream  7.0 M
+ gcc-toolset-15-gcc               x86_64  15.2.1-7.3.el8_10                      appstream   55 M
+ gcc-toolset-15-gcc-c++           x86_64  15.2.1-7.3.el8_10                      appstream   17 M
+ gcc-toolset-15-libstdc++-devel   x86_64  15.2.1-7.3.el8_10                      appstream  4.3 M
+ gcc-toolset-15-runtime           x86_64  15.0-9.el8_10                          appstream   26 k
+ lld                              x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream   63 k
+ lld-libs                         x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream  2.0 M
+ llvm                             x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream   27 M
+ llvm-filesystem                  x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream   37 k
+ llvm-libs                        x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream   35 M
+Installing weak dependencies:
+ compiler-rt                      x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream  4.2 M
+ gcc-toolset-15-libatomic-devel   x86_64  15.2.1-7.3.el8_10                      appstream   30 k
+ libomp                           x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream  1.0 M
+ libomp-devel                     x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream  541 k
+Enabling module streams:
+ llvm-toolset                             rhel8                                                  
+
+Transaction Summary
+=================================================================================================
+Install  19 Packages
+
+Total download size: 196 M
+Installed size: 679 M
+Downloading Packages:
+(1/19): clang-resource-filesystem-22.1.8-2.modu 434 kB/s |  43 kB     00:00    
+(2/19): clang-22.1.8-2.module_el8.10.0+4359+f07 1.5 MB/s | 178 kB     00:00    
+(3/19): compiler-rt-22.1.8-2.module_el8.10.0+43  22 MB/s | 4.2 MB     00:00    
+(4/19): gcc-toolset-15-binutils-2.44-3.el8_10.x  25 MB/s | 7.0 MB     00:00    
+(5/19): gcc-c++-8.5.0-31.el8_10.alma.1.x86_64.r  12 MB/s |  12 MB     00:01    
+(6/19): clang-libs-22.1.8-2.module_el8.10.0+435  21 MB/s |  30 MB     00:01    
+(7/19): gcc-toolset-15-libatomic-devel-15.2.1-7 1.4 MB/s |  30 kB     00:00    
+(8/19): gcc-toolset-15-libstdc++-devel-15.2.1-7  21 MB/s | 4.3 MB     00:00    
+(9/19): gcc-toolset-15-runtime-15.0-9.el8_10.x8 1.2 MB/s |  26 kB     00:00    
+(10/19): libomp-22.1.8-2.module_el8.10.0+4359+f  13 MB/s | 1.0 MB     00:00    
+(11/19): libomp-devel-22.1.8-2.module_el8.10.0+  12 MB/s | 541 kB     00:00    
+(12/19): lld-22.1.8-2.module_el8.10.0+4359+f074 2.6 MB/s |  63 kB     00:00    
+(13/19): lld-libs-22.1.8-2.module_el8.10.0+4359  16 MB/s | 2.0 MB     00:00    
+(14/19): gcc-toolset-15-gcc-c++-15.2.1-7.3.el8_  12 MB/s |  17 MB     00:01    
+(15/19): llvm-filesystem-22.1.8-2.module_el8.10 1.3 MB/s |  37 kB     00:00    
+(16/19): gcc-toolset-15-gcc-15.2.1-7.3.el8_10.x  23 MB/s |  55 MB     00:02    
+(17/19): llvm-toolset-22.1.8-2.module_el8.10.0+ 1.9 MB/s |  42 kB     00:00    
+(18/19): llvm-22.1.8-2.module_el8.10.0+4359+f07  17 MB/s |  27 MB     00:01    
+(19/19): llvm-libs-22.1.8-2.module_el8.10.0+435  15 MB/s |  35 MB     00:02    
+--------------------------------------------------------------------------------
+Total                                            40 MB/s | 196 MB     00:04     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Installing       : gcc-toolset-15-runtime-15.0-9.el8_10.x86_64           1/19 
+  Running scriptlet: gcc-toolset-15-runtime-15.0-9.el8_10.x86_64           1/19 
+ValueError: SELinux policy is not managed or store cannot be accessed.
+
+  Installing       : clang-resource-filesystem-22.1.8-2.module_el8.10.0    2/19 
+  Installing       : compiler-rt-22.1.8-2.module_el8.10.0+4359+f07421b9    3/19 
+  Installing       : gcc-toolset-15-binutils-2.44-3.el8_10.x86_64          4/19 
+  Running scriptlet: gcc-toolset-15-binutils-2.44-3.el8_10.x86_64          4/19 
+  Installing       : gcc-toolset-15-libatomic-devel-15.2.1-7.3.el8_10.x    5/19 
+  Installing       : gcc-toolset-15-libstdc++-devel-15.2.1-7.3.el8_10.x    6/19 
+  Installing       : llvm-filesystem-22.1.8-2.module_el8.10.0+4359+f074    7/19 
+  Installing       : llvm-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.x    8/19 
+  Installing       : libomp-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_    9/19 
+  Installing       : libomp-devel-22.1.8-2.module_el8.10.0+4359+f07421b   10/19 
+  Installing       : lld-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.x8   11/19 
+  Installing       : lld-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64    12/19 
+  Running scriptlet: lld-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64    12/19 
+  Installing       : llvm-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64   13/19 
+  Installing       : gcc-c++-8.5.0-31.el8_10.alma.1.x86_64                14/19 
+  Installing       : gcc-toolset-15-gcc-15.2.1-7.3.el8_10.x86_64          15/19 
+  Installing       : gcc-toolset-15-gcc-c++-15.2.1-7.3.el8_10.x86_64      16/19 
+  Installing       : clang-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.   17/19 
+  Installing       : clang-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_6   18/19 
+  Installing       : llvm-toolset-22.1.8-2.module_el8.10.0+4359+f07421b   19/19 
+  Running scriptlet: llvm-toolset-22.1.8-2.module_el8.10.0+4359+f07421b   19/19 
+  Verifying        : clang-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_6    1/19 
+  Verifying        : clang-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.    2/19 
+  Verifying        : clang-resource-filesystem-22.1.8-2.module_el8.10.0    3/19 
+  Verifying        : compiler-rt-22.1.8-2.module_el8.10.0+4359+f07421b9    4/19 
+  Verifying        : gcc-c++-8.5.0-31.el8_10.alma.1.x86_64                 5/19 
+  Verifying        : gcc-toolset-15-binutils-2.44-3.el8_10.x86_64          6/19 
+  Verifying        : gcc-toolset-15-gcc-15.2.1-7.3.el8_10.x86_64           7/19 
+  Verifying        : gcc-toolset-15-gcc-c++-15.2.1-7.3.el8_10.x86_64       8/19 
+  Verifying        : gcc-toolset-15-libatomic-devel-15.2.1-7.3.el8_10.x    9/19 
+  Verifying        : gcc-toolset-15-libstdc++-devel-15.2.1-7.3.el8_10.x   10/19 
+  Verifying        : gcc-toolset-15-runtime-15.0-9.el8_10.x86_64          11/19 
+  Verifying        : libomp-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_   12/19 
+  Verifying        : libomp-devel-22.1.8-2.module_el8.10.0+4359+f07421b   13/19 
+  Verifying        : lld-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64    14/19 
+  Verifying        : lld-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.x8   15/19 
+  Verifying        : llvm-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64   16/19 
+  Verifying        : llvm-filesystem-22.1.8-2.module_el8.10.0+4359+f074   17/19 
+  Verifying        : llvm-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.x   18/19 
+  Verifying        : llvm-toolset-22.1.8-2.module_el8.10.0+4359+f07421b   19/19 
+
+Installed:
+  clang-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                           
+  clang-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                      
+  clang-resource-filesystem-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64       
+  compiler-rt-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                     
+  gcc-c++-8.5.0-31.el8_10.alma.1.x86_64                                         
+  gcc-toolset-15-binutils-2.44-3.el8_10.x86_64                                  
+  gcc-toolset-15-gcc-15.2.1-7.3.el8_10.x86_64                                   
+  gcc-toolset-15-gcc-c++-15.2.1-7.3.el8_10.x86_64                               
+  gcc-toolset-15-libatomic-devel-15.2.1-7.3.el8_10.x86_64                       
+  gcc-toolset-15-libstdc++-devel-15.2.1-7.3.el8_10.x86_64                       
+  gcc-toolset-15-runtime-15.0-9.el8_10.x86_64                                   
+  libomp-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                          
+  libomp-devel-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                    
+  lld-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                             
+  lld-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                        
+  llvm-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                            
+  llvm-filesystem-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                 
+  llvm-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                       
+  llvm-toolset-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                    
+
+Complete!
+
+                                                                      ✓ 51.10s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.09s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools >= 77.0.3
+* Getting build dependencies for wheel...
+running egg_info
+creating librt.egg-info
+writing librt.egg-info/PKG-INFO
+writing dependency_links to librt.egg-info/dependency_links.txt
+writing requirements to librt.egg-info/requires.txt
+writing top-level names to librt.egg-info/top_level.txt
+writing manifest file 'librt.egg-info/SOURCES.txt'
+reading manifest file 'librt.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+writing manifest file 'librt.egg-info/SOURCES.txt'
+* Installed build dependency versions:
+  - setuptools==84.2.1
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+running egg_info
+writing librt.egg-info/PKG-INFO
+writing dependency_links to librt.egg-info/dependency_links.txt
+writing requirements to librt.egg-info/requires.txt
+writing top-level names to librt.egg-info/top_level.txt
+reading manifest file 'librt.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+writing manifest file 'librt.egg-info/SOURCES.txt'
+creating build/lib.linux-x86_64-cpython-313/librt
+copying librt/__init__.pyi -> build/lib.linux-x86_64-cpython-313/librt
+copying librt/base64.pyi -> build/lib.linux-x86_64-cpython-313/librt
+copying librt/internal.pyi -> build/lib.linux-x86_64-cpython-313/librt
+copying librt/py.typed -> build/lib.linux-x86_64-cpython-313/librt
+copying librt/random.pyi -> build/lib.linux-x86_64-cpython-313/librt
+copying librt/strings.pyi -> build/lib.linux-x86_64-cpython-313/librt
+copying librt/threading.pyi -> build/lib.linux-x86_64-cpython-313/librt
+copying librt/time.pyi -> build/lib.linux-x86_64-cpython-313/librt
+copying librt/vecs.pyi -> build/lib.linux-x86_64-cpython-313/librt
+running build_ext
+building 'librt.internal' extension
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Iinternal -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c exc_ops.c -o build/temp.linux-x86_64-cpython-313/exc_ops.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Iinternal -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c getargsfast.c -o build/temp.linux-x86_64-cpython-313/getargsfast.o -O3 -Wno-unused-function
+getargsfast.c:618:10: warning: unused variable 'c' [-Wunused-variable]
+  618 |     char c = *format++;
+      |          ^
+1 warning generated.
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Iinternal -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c init.c -o build/temp.linux-x86_64-cpython-313/init.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Iinternal -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c int_ops.c -o build/temp.linux-x86_64-cpython-313/int_ops.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Iinternal -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c internal/librt_internal.c -o build/temp.linux-x86_64-cpython-313/internal/librt_internal.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Iinternal -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c pythonsupport.c -o build/temp.linux-x86_64-cpython-313/pythonsupport.o -O3 -Wno-unused-function
+clang -shared build/temp.linux-x86_64-cpython-313/exc_ops.o build/temp.linux-x86_64-cpython-313/getargsfast.o build/temp.linux-x86_64-cpython-313/init.o build/temp.linux-x86_64-cpython-313/int_ops.o build/temp.linux-x86_64-cpython-313/internal/librt_internal.o build/temp.linux-x86_64-cpython-313/pythonsupport.o -o build/lib.linux-x86_64-cpython-313/librt/internal.cpython-313-x86_64-linux-gnu.so
+building 'librt.strings' extension
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Istrings -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c exc_ops.c -o build/temp.linux-x86_64-cpython-313/exc_ops.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Istrings -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c getargsfast.c -o build/temp.linux-x86_64-cpython-313/getargsfast.o -O3 -Wno-unused-function
+getargsfast.c:618:10: warning: unused variable 'c' [-Wunused-variable]
+  618 |     char c = *format++;
+      |          ^
+1 warning generated.
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Istrings -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c init.c -o build/temp.linux-x86_64-cpython-313/init.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Istrings -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c int_ops.c -o build/temp.linux-x86_64-cpython-313/int_ops.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Istrings -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c pythonsupport.c -o build/temp.linux-x86_64-cpython-313/pythonsupport.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Istrings -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c strings/librt_strings.c -o build/temp.linux-x86_64-cpython-313/strings/librt_strings.o -O3 -Wno-unused-function
+clang -shared build/temp.linux-x86_64-cpython-313/exc_ops.o build/temp.linux-x86_64-cpython-313/getargsfast.o build/temp.linux-x86_64-cpython-313/init.o build/temp.linux-x86_64-cpython-313/int_ops.o build/temp.linux-x86_64-cpython-313/pythonsupport.o build/temp.linux-x86_64-cpython-313/strings/librt_strings.o -o build/lib.linux-x86_64-cpython-313/librt/strings.cpython-313-x86_64-linux-gnu.so
+building 'librt.base64' extension
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ibase64 -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c base64/arch/avx/codec.c -o build/temp.linux-x86_64-cpython-313/base64/arch/avx/codec.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ibase64 -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c base64/arch/avx2/codec.c -o build/temp.linux-x86_64-cpython-313/base64/arch/avx2/codec.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ibase64 -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c base64/arch/avx512/codec.c -o build/temp.linux-x86_64-cpython-313/base64/arch/avx512/codec.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ibase64 -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c base64/arch/generic/codec.c -o build/temp.linux-x86_64-cpython-313/base64/arch/generic/codec.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ibase64 -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c base64/arch/neon32/codec.c -o build/temp.linux-x86_64-cpython-313/base64/arch/neon32/codec.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ibase64 -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c base64/arch/neon64/codec.c -o build/temp.linux-x86_64-cpython-313/base64/arch/neon64/codec.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ibase64 -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c base64/arch/sse41/codec.c -o build/temp.linux-x86_64-cpython-313/base64/arch/sse41/codec.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ibase64 -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c base64/arch/sse42/codec.c -o build/temp.linux-x86_64-cpython-313/base64/arch/sse42/codec.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ibase64 -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c base64/arch/ssse3/codec.c -o build/temp.linux-x86_64-cpython-313/base64/arch/ssse3/codec.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ibase64 -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c base64/codec_choose.c -o build/temp.linux-x86_64-cpython-313/base64/codec_choose.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ibase64 -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c base64/lib.c -o build/temp.linux-x86_64-cpython-313/base64/lib.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ibase64 -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c base64/librt_base64.c -o build/temp.linux-x86_64-cpython-313/base64/librt_base64.o -O3 -Wno-unused-function
+base64/librt_base64.c:49:20: warning: unused variable 'ascii_data' [-Wunused-variable]
+   49 |     unsigned char *ascii_data;
+      |                    ^~~~~~~~~~
+base64/librt_base64.c:51:9: warning: unused variable 'leftbits' [-Wunused-variable]
+   51 |     int leftbits = 0;
+      |         ^~~~~~~~
+base64/librt_base64.c:52:19: warning: unused variable 'this_ch' [-Wunused-variable]
+   52 |     unsigned char this_ch;
+      |                   ^~~~~~~
+base64/librt_base64.c:53:18: warning: unused variable 'leftchar' [-Wunused-variable]
+   53 |     unsigned int leftchar = 0;
+      |                  ^~~~~~~~
+base64/librt_base64.c:54:25: warning: unused variable 'out_len' [-Wunused-variable]
+   54 |     Py_ssize_t bin_len, out_len;
+      |                         ^~~~~~~
+base64/librt_base64.c:55:20: warning: unused variable 'writer' [-Wunused-variable]
+   55 |     PyBytesWriter *writer;
+      |                    ^~~~~~
+base64/librt_base64.c:56:9: warning: unused variable 'newline' [-Wunused-variable]
+   56 |     int newline = 0; // TODO
+      |         ^~~~~~~
+7 warnings generated.
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ibase64 -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c base64/tables/tables.c -o build/temp.linux-x86_64-cpython-313/base64/tables/tables.o -O3 -Wno-unused-function
+clang -shared build/temp.linux-x86_64-cpython-313/base64/arch/avx/codec.o build/temp.linux-x86_64-cpython-313/base64/arch/avx2/codec.o build/temp.linux-x86_64-cpython-313/base64/arch/avx512/codec.o build/temp.linux-x86_64-cpython-313/base64/arch/generic/codec.o build/temp.linux-x86_64-cpython-313/base64/arch/neon32/codec.o build/temp.linux-x86_64-cpython-313/base64/arch/neon64/codec.o build/temp.linux-x86_64-cpython-313/base64/arch/sse41/codec.o build/temp.linux-x86_64-cpython-313/base64/arch/sse42/codec.o build/temp.linux-x86_64-cpython-313/base64/arch/ssse3/codec.o build/temp.linux-x86_64-cpython-313/base64/codec_choose.o build/temp.linux-x86_64-cpython-313/base64/lib.o build/temp.linux-x86_64-cpython-313/base64/librt_base64.o build/temp.linux-x86_64-cpython-313/base64/tables/tables.o -o build/lib.linux-x86_64-cpython-313/librt/base64.cpython-313-x86_64-linux-gnu.so
+building 'librt.vecs' extension
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ivecs -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c vecs/librt_vecs.c -o build/temp.linux-x86_64-cpython-313/vecs/librt_vecs.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ivecs -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c vecs/vec_bool.c -o build/temp.linux-x86_64-cpython-313/vecs/vec_bool.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ivecs -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c vecs/vec_float.c -o build/temp.linux-x86_64-cpython-313/vecs/vec_float.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ivecs -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c vecs/vec_i16.c -o build/temp.linux-x86_64-cpython-313/vecs/vec_i16.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ivecs -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c vecs/vec_i32.c -o build/temp.linux-x86_64-cpython-313/vecs/vec_i32.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ivecs -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c vecs/vec_i64.c -o build/temp.linux-x86_64-cpython-313/vecs/vec_i64.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ivecs -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c vecs/vec_i8.c -o build/temp.linux-x86_64-cpython-313/vecs/vec_i8.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ivecs -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c vecs/vec_nested.c -o build/temp.linux-x86_64-cpython-313/vecs/vec_nested.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ivecs -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c vecs/vec_t.c -o build/temp.linux-x86_64-cpython-313/vecs/vec_t.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ivecs -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c vecs/vec_u16.c -o build/temp.linux-x86_64-cpython-313/vecs/vec_u16.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ivecs -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c vecs/vec_u32.c -o build/temp.linux-x86_64-cpython-313/vecs/vec_u32.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ivecs -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c vecs/vec_u64.c -o build/temp.linux-x86_64-cpython-313/vecs/vec_u64.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ivecs -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c vecs/vec_u8.c -o build/temp.linux-x86_64-cpython-313/vecs/vec_u8.o -O3 -Wno-unused-function
+clang -shared build/temp.linux-x86_64-cpython-313/vecs/librt_vecs.o build/temp.linux-x86_64-cpython-313/vecs/vec_bool.o build/temp.linux-x86_64-cpython-313/vecs/vec_float.o build/temp.linux-x86_64-cpython-313/vecs/vec_i16.o build/temp.linux-x86_64-cpython-313/vecs/vec_i32.o build/temp.linux-x86_64-cpython-313/vecs/vec_i64.o build/temp.linux-x86_64-cpython-313/vecs/vec_i8.o build/temp.linux-x86_64-cpython-313/vecs/vec_nested.o build/temp.linux-x86_64-cpython-313/vecs/vec_t.o build/temp.linux-x86_64-cpython-313/vecs/vec_u16.o build/temp.linux-x86_64-cpython-313/vecs/vec_u32.o build/temp.linux-x86_64-cpython-313/vecs/vec_u64.o build/temp.linux-x86_64-cpython-313/vecs/vec_u8.o -o build/lib.linux-x86_64-cpython-313/librt/vecs.cpython-313-x86_64-linux-gnu.so
+building 'librt.time' extension
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c time/librt_time.c -o build/temp.linux-x86_64-cpython-313/time/librt_time.o -O3 -Wno-unused-function
+clang -shared build/temp.linux-x86_64-cpython-313/time/librt_time.o -o build/lib.linux-x86_64-cpython-313/librt/time.cpython-313-x86_64-linux-gnu.so
+building 'librt.random' extension
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c exc_ops.c -o build/temp.linux-x86_64-cpython-313/exc_ops.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c getargsfast.c -o build/temp.linux-x86_64-cpython-313/getargsfast.o -O3 -Wno-unused-function
+getargsfast.c:618:10: warning: unused variable 'c' [-Wunused-variable]
+  618 |     char c = *format++;
+      |          ^
+1 warning generated.
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c init.c -o build/temp.linux-x86_64-cpython-313/init.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c int_ops.c -o build/temp.linux-x86_64-cpython-313/int_ops.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c pythonsupport.c -o build/temp.linux-x86_64-cpython-313/pythonsupport.o -O3 -Wno-unused-function
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c random/librt_random.c -o build/temp.linux-x86_64-cpython-313/random/librt_random.o -O3 -Wno-unused-function
+clang -shared build/temp.linux-x86_64-cpython-313/exc_ops.o build/temp.linux-x86_64-cpython-313/getargsfast.o build/temp.linux-x86_64-cpython-313/init.o build/temp.linux-x86_64-cpython-313/int_ops.o build/temp.linux-x86_64-cpython-313/pythonsupport.o build/temp.linux-x86_64-cpython-313/random/librt_random.o -o build/lib.linux-x86_64-cpython-313/librt/random.cpython-313-x86_64-linux-gnu.so
+building 'librt.threading' extension
+clang -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I. -Ithreading -I/tmp/build-env-7r4k_hbu/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c threading/librt_threading.c -o build/temp.linux-x86_64-cpython-313/threading/librt_threading.o -O3 -Wno-unused-function
+clang -shared build/temp.linux-x86_64-cpython-313/threading/librt_threading.o -o build/lib.linux-x86_64-cpython-313/librt/threading.cpython-313-x86_64-linux-gnu.so
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/librt
+copying build/lib.linux-x86_64-cpython-313/librt/base64.pyi -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib.linux-x86_64-cpython-313/librt/internal.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib.linux-x86_64-cpython-313/librt/vecs.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib.linux-x86_64-cpython-313/librt/time.pyi -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib.linux-x86_64-cpython-313/librt/threading.pyi -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib.linux-x86_64-cpython-313/librt/threading.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib.linux-x86_64-cpython-313/librt/random.pyi -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib.linux-x86_64-cpython-313/librt/base64.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib.linux-x86_64-cpython-313/librt/time.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib.linux-x86_64-cpython-313/librt/vecs.pyi -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib.linux-x86_64-cpython-313/librt/strings.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib.linux-x86_64-cpython-313/librt/strings.pyi -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib.linux-x86_64-cpython-313/librt/py.typed -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib.linux-x86_64-cpython-313/librt/internal.pyi -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib.linux-x86_64-cpython-313/librt/__init__.pyi -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib.linux-x86_64-cpython-313/librt/random.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./librt
+running install_egg_info
+Copying librt.egg-info to build/bdist.linux-x86_64/wheel/./librt-0.17.0-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/librt-0.17.0.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-ma2a_9ns/librt-0.17.0-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'librt/__init__.pyi'
+adding 'librt/base64.cpython-313-x86_64-linux-gnu.so'
+adding 'librt/base64.pyi'
+adding 'librt/internal.cpython-313-x86_64-linux-gnu.so'
+adding 'librt/internal.pyi'
+adding 'librt/py.typed'
+adding 'librt/random.cpython-313-x86_64-linux-gnu.so'
+adding 'librt/random.pyi'
+adding 'librt/strings.cpython-313-x86_64-linux-gnu.so'
+adding 'librt/strings.pyi'
+adding 'librt/threading.cpython-313-x86_64-linux-gnu.so'
+adding 'librt/threading.pyi'
+adding 'librt/time.cpython-313-x86_64-linux-gnu.so'
+adding 'librt/time.pyi'
+adding 'librt/vecs.cpython-313-x86_64-linux-gnu.so'
+adding 'librt/vecs.pyi'
+adding 'librt-0.17.0.dist-info/licenses/LICENSE'
+adding 'librt-0.17.0.dist-info/METADATA'
+adding 'librt-0.17.0.dist-info/WHEEL'
+adding 'librt-0.17.0.dist-info/top_level.txt'
+adding 'librt-0.17.0.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built librt-0.17.0-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-97471f98-a616-4100-824e-163529ee44f5:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/librt.jdxha3wl/now/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                      ✓ 10.45s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/librt-0.17.0-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing librt-0.17.0-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_17_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_17_x86_64, manylinux2014_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_17_x86_64, cp313-cp313-manylinux2014_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/librt-0.17.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-97471f98-a616-4100-824e-163529ee44f5:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/librt.jdxha3wl/now/repaired_wheel
+
+                                                                       ✓ 0.83s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + pip install virtualenv -c /constraints.txt
+Collecting virtualenv
+  Downloading virtualenv-21.17.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting distlib<1,>=0.4.3 (from virtualenv)
+  Downloading distlib-0.4.4-py2.py3-none-any.whl.metadata (5.3 kB)
+Collecting filelock<5,>=3.24.2 (from virtualenv)
+  Downloading filelock-4.4.1-py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: packaging>=26.3 in /opt/_internal/cpython-3.13.18/lib/python3.13/site-packages (from virtualenv) (26.4)
+Collecting platformdirs<5,>=4.4 (from virtualenv)
+  Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+Collecting python-discovery>=1.6.1 (from virtualenv)
+  Downloading python_discovery-1.9.11-py3-none-any.whl.metadata (4.2 kB)
+Downloading virtualenv-21.17.0-py3-none-any.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 9.0 MB/s  0:00:00
+Downloading distlib-0.4.4-py2.py3-none-any.whl (472 kB)
+Downloading filelock-4.4.1-py3-none-any.whl (245 kB)
+Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+Downloading python_discovery-1.9.11-py3-none-any.whl (100 kB)
+Installing collected packages: distlib, platformdirs, filelock, python-discovery, virtualenv
+
+Successfully installed distlib-0.4.4 filelock-4.4.1 platformdirs-4.14.10 python-discovery-1.9.11 virtualenv-21.17.0
+    + mktemp -d
+    + python -m virtualenv --no-periodic-update --pip=embed --no-setuptools /tmp/tmp.W64soU98mg/venv
+created virtual environment CPython3.13.18.final.0-64-x86_64 in 246ms
+  creator CPython3Posix(dest=/tmp/tmp.W64soU98mg/venv, clear=False, no_vcs_ignore=False, venv_redirect=None, global=False)
+  seeder FromAppData(download=False, pip=embed, via=copy, app_data_dir=/root/.cache/virtualenv)
+    added seed packages: pip==26.3
+  activators BashActivator,CShellActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator,XonshActivator
+    + sh -c 'pip install pytest mypy_extensions'
+Collecting pytest
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting mypy_extensions
+  Downloading mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+Collecting iniconfig>=2 (from pytest)
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest)
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest)
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 36.2 MB/s  0:00:00
+Installing collected packages: pygments, pluggy, packaging, mypy_extensions, iniconfig, pytest
+
+Successfully installed iniconfig-2.3.1 mypy_extensions-1.2.0 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0
+    + pip install /tmp/cibuildwheel/repaired_wheel/librt-0.17.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /tmp/cibuildwheel/repaired_wheel/librt-0.17.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Requirement already satisfied: mypy_extensions>=1.2.0 in /tmp/tmp.W64soU98mg/venv/lib/python3.13/site-packages (from librt==0.17.0) (1.2.0)
+Installing collected packages: librt
+Successfully installed librt-0.17.0
+    + mkdir -p /tmp/tmp.W64soU98mg/test_cwd
+    + mkdir -p /tmp/tmp.W64soU98mg/test_cwd
+    + sh -c 'pytest smoke_tests.py'
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: /tmp/tmp.W64soU98mg/test_cwd
+collected 23 items
+
+smoke_tests.py .......................                                   [100%]
+
+============================== 23 passed in 0.06s ==============================
+    + rm -rf /tmp/tmp.W64soU98mg
+    + mkdir -p /output
+    + mv /tmp/cibuildwheel/repaired_wheel/librt-0.17.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl /output
+
+                                                                       ✓ 5.29s
+
+✓ cp313-manylinux_x86_64 finished in 16 seconds
+Copying wheels back to host...
+
++ docker cp cibuildwheel-97471f98-a616-4100-824e-163529ee44f5:/output/. /srv/manylinux-trial/tmp/librt.jdxha3wl/now/wheelhouse
+
+                                                                       ✓ 0.02s
+
+1 wheel produced in a minute
+
+  cp313-manylinux_x86_64: librt-0.17.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 622.8 kB in 16 seconds, SHA256=5569eabecc1520a9fc93bdc5669f850a10206921ed6645e610490d0216ee1f18
+

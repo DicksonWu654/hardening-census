@@ -1,0 +1,435 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/kiwisolver.m514qyan/now/wheelhouse"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/kiwisolver.m514qyan/src/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: 
+    requires_python: >=3.10
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/kiwisolver.m514qyan/now/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/kiwisolver.m514qyan/src
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: 
+  before_build: 
+  before_test: 
+  build_frontend: build
+  build_verbosity: 0
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=0,1,2,3', '--label=org.hardening-census.trial=kiwisolver')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+  manylinux_images: 
+    x86_64: manylinux-relro-trial:20261216-a68affc83eb8
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: python -m pytest {package}/py/tests -v
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+    pytest
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/kiwisolver.m514qyan/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image manylinux-relro-trial:20261216-a68affc83eb8...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect manylinux-relro-trial:20261216-a68affc83eb8 --format '{{.Os}}/{{.Architecture}}'
+35ba825c8ebad29c1d622e5681f36c1570097e82adf4efd7a5d80f057a83dbe9
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.72s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.09s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.12s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - cppy>=1.3.0
+  - setuptools>=61.2,<=72.1.0; implementation_name != 'cpython'
+  - setuptools>=61.2; implementation_name == 'cpython'
+  - setuptools_scm[toml]>=3.4.3
+* Getting build dependencies for wheel...
+running egg_info
+creating py/kiwisolver.egg-info
+writing py/kiwisolver.egg-info/PKG-INFO
+writing dependency_links to py/kiwisolver.egg-info/dependency_links.txt
+writing top-level names to py/kiwisolver.egg-info/top_level.txt
+writing manifest file 'py/kiwisolver.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching 'README.rst'
+warning: no files found matching '*.png' under directory 'docs/source'
+no previously-included directories found matching '.git'
+no previously-included directories found matching 'dist'
+no previously-included directories found matching 'build'
+adding license file 'LICENSE'
+no previously-included directories found matching 'docs/build'
+writing manifest file 'py/kiwisolver.egg-info/SOURCES.txt'
+WARNING File '/project/README.rst' cannot be found
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: BSD License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: BSD License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+* Installed build dependency versions:
+  - cppy==1.3.1
+  - setuptools==84.2.1
+  - setuptools-scm==10.3.4
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-313/kiwisolver
+copying py/kiwisolver/__init__.py -> build/lib.linux-x86_64-cpython-313/kiwisolver
+copying py/kiwisolver/exceptions.py -> build/lib.linux-x86_64-cpython-313/kiwisolver
+copying py/kiwisolver/_cext.pyi -> build/lib.linux-x86_64-cpython-313/kiwisolver
+copying py/kiwisolver/py.typed -> build/lib.linux-x86_64-cpython-313/kiwisolver
+running build_ext
+building 'kiwisolver._cext' extension
+g++ -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-yxm43uur/lib/python3.13/site-packages/cppy/include -I. -I/tmp/build-env-yxm43uur/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c py/src/constraint.cpp -o build/temp.linux-x86_64-cpython-313/py/src/constraint.o -std=c++11
+g++ -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-yxm43uur/lib/python3.13/site-packages/cppy/include -I. -I/tmp/build-env-yxm43uur/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c py/src/expression.cpp -o build/temp.linux-x86_64-cpython-313/py/src/expression.o -std=c++11
+g++ -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-yxm43uur/lib/python3.13/site-packages/cppy/include -I. -I/tmp/build-env-yxm43uur/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c py/src/kiwisolver.cpp -o build/temp.linux-x86_64-cpython-313/py/src/kiwisolver.o -std=c++11
+g++ -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-yxm43uur/lib/python3.13/site-packages/cppy/include -I. -I/tmp/build-env-yxm43uur/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c py/src/solver.cpp -o build/temp.linux-x86_64-cpython-313/py/src/solver.o -std=c++11
+g++ -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-yxm43uur/lib/python3.13/site-packages/cppy/include -I. -I/tmp/build-env-yxm43uur/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c py/src/strength.cpp -o build/temp.linux-x86_64-cpython-313/py/src/strength.o -std=c++11
+g++ -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-yxm43uur/lib/python3.13/site-packages/cppy/include -I. -I/tmp/build-env-yxm43uur/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c py/src/term.cpp -o build/temp.linux-x86_64-cpython-313/py/src/term.o -std=c++11
+g++ -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-yxm43uur/lib/python3.13/site-packages/cppy/include -I. -I/tmp/build-env-yxm43uur/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c py/src/variable.cpp -o build/temp.linux-x86_64-cpython-313/py/src/variable.o -std=c++11
+g++ -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -shared build/temp.linux-x86_64-cpython-313/py/src/constraint.o build/temp.linux-x86_64-cpython-313/py/src/expression.o build/temp.linux-x86_64-cpython-313/py/src/kiwisolver.o build/temp.linux-x86_64-cpython-313/py/src/solver.o build/temp.linux-x86_64-cpython-313/py/src/strength.o build/temp.linux-x86_64-cpython-313/py/src/term.o build/temp.linux-x86_64-cpython-313/py/src/variable.o -o build/lib.linux-x86_64-cpython-313/kiwisolver/_cext.cpython-313-x86_64-linux-gnu.so
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/kiwisolver
+copying build/lib.linux-x86_64-cpython-313/kiwisolver/_cext.pyi -> build/bdist.linux-x86_64/wheel/./kiwisolver
+copying build/lib.linux-x86_64-cpython-313/kiwisolver/__init__.py -> build/bdist.linux-x86_64/wheel/./kiwisolver
+copying build/lib.linux-x86_64-cpython-313/kiwisolver/exceptions.py -> build/bdist.linux-x86_64/wheel/./kiwisolver
+copying build/lib.linux-x86_64-cpython-313/kiwisolver/py.typed -> build/bdist.linux-x86_64/wheel/./kiwisolver
+copying build/lib.linux-x86_64-cpython-313/kiwisolver/_cext.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./kiwisolver
+running install_egg_info
+running egg_info
+writing py/kiwisolver.egg-info/PKG-INFO
+writing dependency_links to py/kiwisolver.egg-info/dependency_links.txt
+writing top-level names to py/kiwisolver.egg-info/top_level.txt
+reading manifest template 'MANIFEST.in'
+warning: no files found matching 'README.rst'
+warning: no files found matching '*.png' under directory 'docs/source'
+no previously-included directories found matching '.git'
+no previously-included directories found matching 'dist'
+no previously-included directories found matching 'build'
+no previously-included directories found matching 'docs/build'
+adding license file 'LICENSE'
+writing manifest file 'py/kiwisolver.egg-info/SOURCES.txt'
+Copying py/kiwisolver.egg-info to build/bdist.linux-x86_64/wheel/./kiwisolver-1.5.1-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/kiwisolver-1.5.1.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-jux6oeuw/kiwisolver-1.5.1-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'kiwisolver/__init__.py'
+adding 'kiwisolver/_cext.cpython-313-x86_64-linux-gnu.so'
+adding 'kiwisolver/_cext.pyi'
+adding 'kiwisolver/exceptions.py'
+adding 'kiwisolver/py.typed'
+adding 'kiwisolver-1.5.1.dist-info/licenses/LICENSE'
+adding 'kiwisolver-1.5.1.dist-info/METADATA'
+adding 'kiwisolver-1.5.1.dist-info/WHEEL'
+adding 'kiwisolver-1.5.1.dist-info/top_level.txt'
+adding 'kiwisolver-1.5.1.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+WARNING File '/project/README.rst' cannot be found
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: BSD License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: BSD License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+Successfully built kiwisolver-1.5.1-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-d1021113-4c08-43d7-845e-23627cc71721:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/kiwisolver.m514qyan/now/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                      ✓ 11.49s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/kiwisolver-1.5.1-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing kiwisolver-1.5.1-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_24_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_24_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_24_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/kiwisolver-1.5.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-d1021113-4c08-43d7-845e-23627cc71721:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/kiwisolver.m514qyan/now/repaired_wheel
+
+                                                                       ✓ 0.74s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + pip install virtualenv -c /constraints.txt
+Collecting virtualenv
+  Downloading virtualenv-21.17.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting distlib<1,>=0.4.3 (from virtualenv)
+  Downloading distlib-0.4.4-py2.py3-none-any.whl.metadata (5.3 kB)
+Collecting filelock<5,>=3.24.2 (from virtualenv)
+  Downloading filelock-4.4.1-py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: packaging>=26.3 in /opt/_internal/cpython-3.13.18/lib/python3.13/site-packages (from virtualenv) (26.4)
+Collecting platformdirs<5,>=4.4 (from virtualenv)
+  Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+Collecting python-discovery>=1.6.1 (from virtualenv)
+  Downloading python_discovery-1.9.11-py3-none-any.whl.metadata (4.2 kB)
+Downloading virtualenv-21.17.0-py3-none-any.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 47.3 MB/s  0:00:00
+Downloading distlib-0.4.4-py2.py3-none-any.whl (472 kB)
+Downloading filelock-4.4.1-py3-none-any.whl (245 kB)
+Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+Downloading python_discovery-1.9.11-py3-none-any.whl (100 kB)
+Installing collected packages: distlib, platformdirs, filelock, python-discovery, virtualenv
+
+Successfully installed distlib-0.4.4 filelock-4.4.1 platformdirs-4.14.10 python-discovery-1.9.11 virtualenv-21.17.0
+    + mktemp -d
+    + python -m virtualenv --no-periodic-update --pip=embed --no-setuptools /tmp/tmp.3tCqPwQowa/venv
+created virtual environment CPython3.13.18.final.0-64-x86_64 in 251ms
+  creator CPython3Posix(dest=/tmp/tmp.3tCqPwQowa/venv, clear=False, no_vcs_ignore=False, venv_redirect=None, global=False)
+  seeder FromAppData(download=False, pip=embed, via=copy, app_data_dir=/root/.cache/virtualenv)
+    added seed packages: pip==26.3
+  activators BashActivator,CShellActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator,XonshActivator
+    + pip install /tmp/cibuildwheel/repaired_wheel/kiwisolver-1.5.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
+Processing /tmp/cibuildwheel/repaired_wheel/kiwisolver-1.5.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: kiwisolver
+Successfully installed kiwisolver-1.5.1
+    + pip install pytest
+Collecting pytest
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting iniconfig>=2 (from pytest)
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest)
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest)
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 3.2 MB/s  0:00:00
+Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+
+Successfully installed iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0
+    + mkdir -p /tmp/tmp.3tCqPwQowa/test_cwd
+    + mkdir -p /tmp/tmp.3tCqPwQowa/test_cwd
+    + sh -c 'python -m pytest /project/py/tests -v'
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /tmp/tmp.3tCqPwQowa/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /project
+configfile: pyproject.toml
+collecting ... collected 50 items
+
+../../../project/py/tests/test_constraint.py::test_constraint_creation[==] PASSED [  2%]
+../../../project/py/tests/test_constraint.py::test_constraint_creation[<=] PASSED [  4%]
+../../../project/py/tests/test_constraint.py::test_constraint_creation[>=] PASSED [  6%]
+../../../project/py/tests/test_constraint.py::test_constraint_creation2 PASSED [  8%]
+../../../project/py/tests/test_constraint.py::test_constraint_repr[==] PASSED [ 10%]
+../../../project/py/tests/test_constraint.py::test_constraint_repr[<=] PASSED [ 12%]
+../../../project/py/tests/test_constraint.py::test_constraint_repr[>=] PASSED [ 14%]
+../../../project/py/tests/test_constraint.py::test_constraint_or_operator PASSED [ 16%]
+../../../project/py/tests/test_expression.py::test_expression_creation PASSED [ 18%]
+../../../project/py/tests/test_expression.py::test_expression_neg PASSED [ 20%]
+../../../project/py/tests/test_expression.py::test_expression_mul PASSED [ 22%]
+../../../project/py/tests/test_expression.py::test_expression_div PASSED [ 24%]
+../../../project/py/tests/test_expression.py::test_expression_addition PASSED [ 26%]
+../../../project/py/tests/test_expression.py::test_expressions_substraction PASSED [ 28%]
+../../../project/py/tests/test_expression.py::test_expression_rich_compare_operations[le-<=] PASSED [ 30%]
+../../../project/py/tests/test_expression.py::test_expression_rich_compare_operations[eq-==] PASSED [ 32%]
+../../../project/py/tests/test_expression.py::test_expression_rich_compare_operations[ge->=] PASSED [ 34%]
+../../../project/py/tests/test_expression.py::test_expression_rich_compare_operations[lt-None] PASSED [ 36%]
+../../../project/py/tests/test_expression.py::test_expression_rich_compare_operations[ne-None] PASSED [ 38%]
+../../../project/py/tests/test_expression.py::test_expression_rich_compare_operations[gt-None] PASSED [ 40%]
+../../../project/py/tests/test_solver.py::test_solver_creation PASSED    [ 42%]
+../../../project/py/tests/test_solver.py::test_managing_edit_variable PASSED [ 44%]
+../../../project/py/tests/test_solver.py::test_suggesting_values_for_edit_variables PASSED [ 46%]
+../../../project/py/tests/test_solver.py::test_managing_constraints PASSED [ 48%]
+../../../project/py/tests/test_solver.py::test_solving_under_constrained_system PASSED [ 50%]
+../../../project/py/tests/test_solver.py::test_solving_with_strength PASSED [ 52%]
+../../../project/py/tests/test_solver.py::test_dumping_solver PASSED     [ 54%]
+../../../project/py/tests/test_solver.py::test_handling_infeasible_constraints PASSED [ 56%]
+../../../project/py/tests/test_solver.py::test_constraint_violated PASSED [ 58%]
+../../../project/py/tests/test_strength.py::test_accessing_predefined_strength PASSED [ 60%]
+../../../project/py/tests/test_strength.py::test_creating_strength PASSED [ 62%]
+../../../project/py/tests/test_term.py::test_term_creation PASSED        [ 64%]
+../../../project/py/tests/test_term.py::test_term_neg PASSED             [ 66%]
+../../../project/py/tests/test_term.py::test_term_mul PASSED             [ 68%]
+../../../project/py/tests/test_term.py::test_term_div PASSED             [ 70%]
+../../../project/py/tests/test_term.py::test_term_add PASSED             [ 72%]
+../../../project/py/tests/test_term.py::test_term_sub PASSED             [ 74%]
+../../../project/py/tests/test_term.py::test_term_rich_compare_operations[le-<=] PASSED [ 76%]
+../../../project/py/tests/test_term.py::test_term_rich_compare_operations[eq-==] PASSED [ 78%]
+../../../project/py/tests/test_term.py::test_term_rich_compare_operations[ge->=] PASSED [ 80%]
+../../../project/py/tests/test_term.py::test_term_rich_compare_operations[lt-None] PASSED [ 82%]
+../../../project/py/tests/test_term.py::test_term_rich_compare_operations[ne-None] PASSED [ 84%]
+../../../project/py/tests/test_term.py::test_term_rich_compare_operations[gt-None] PASSED [ 86%]
+../../../project/py/tests/test_variable.py::test_variable_methods PASSED [ 88%]
+../../../project/py/tests/test_variable.py::test_variable_neg PASSED     [ 90%]
+../../../project/py/tests/test_variable.py::test_variable_mul PASSED     [ 92%]
+../../../project/py/tests/test_variable.py::test_variable_division PASSED [ 94%]
+../../../project/py/tests/test_variable.py::test_variable_addition PASSED [ 96%]
+../../../project/py/tests/test_variable.py::test_variable_sub PASSED     [ 98%]
+../../../project/py/tests/test_variable.py::test_variable_rich_compare_operations PASSED [100%]
+
+============================== 50 passed in 0.17s ==============================
+'Objective\n---------\n + 2 * e2 + 1 * s8 + -2 * s10\n\nTableau\n-------\nv1 |  + 1 * s10\ne3 |  + 1 * e2 + -1 * s10\nv4 |  + -1 * d5 + -1 * s10\ns6 |  + -1 * s10\ne9 |  + 1 * s8 + -1 * s10\n\nInfeasible\n----------\ne3\ne9\n\nVariables\n---------\nbar = v1\nfoo = v4\n\nEdit Variables\n--------------\nbar\n\nConstraints\n-----------\n1 * bar + 1 * foo + 0 == 0  | strength = 1.001e+09\n1 * bar + 0 == 0  | strength = 1\n1 * bar + 1 <= 0  | strength = 1.001e+09\n1 * bar + -0 >= 0  | strength = 1\n\n\n'    + rm -rf /tmp/tmp.3tCqPwQowa
+    + mkdir -p /output
+    + mv /tmp/cibuildwheel/repaired_wheel/kiwisolver-1.5.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl /output
+
+                                                                       ✓ 5.27s
+
+✓ cp313-manylinux_x86_64 finished in 17 seconds
+Copying wheels back to host...
+
++ docker cp cibuildwheel-d1021113-4c08-43d7-845e-23627cc71721:/output/. /srv/manylinux-trial/tmp/kiwisolver.m514qyan/now/wheelhouse
+
+                                                                       ✓ 0.02s
+
+1 wheel produced in 18 seconds
+
+  cp313-manylinux_x86_64: kiwisolver-1.5.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl 1.3 MB in 17 seconds, SHA256=58d22662f7009d50c31f86b48ba3e96844adc346de2881b12a77f857d2459474
+

@@ -1,0 +1,832 @@
+{
+  "name": "pillow",
+  "paired_import_timings": null,
+  "regression_classification": "test_image_failure_needs_root_cause",
+  "specs_default_now": {
+    "auditwheel_repair": {
+      "cibuildwheel_repair_step": "not_run",
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}"
+      ],
+      "status": "not_run"
+    },
+    "build": {
+      "status": "not_run"
+    },
+    "cibuildwheel": "fail",
+    "errors": [
+      "fatal: unable to access 'https://code.videolan.org/videolan/dav1d.git/': The requested URL returned error: 502",
+      "fatal: unable to access 'https://code.videolan.org/videolan/dav1d.git/': The requested URL returned error: 502",
+      "fatal: unable to access 'https://code.videolan.org/videolan/dav1d.git/': The requested URL returned error: 502",
+      "Failed to clone repository:",
+      "cibuildwheel: error: Command ['sh', '-c', '.github/workflows/wheels-dependencies.sh'] failed with code 2."
+    ],
+    "exit_code": 1,
+    "log": "logs/pillow-now.log",
+    "repaired_wheel": null,
+    "tests": {
+      "status": "not_run",
+      "summaries": []
+    },
+    "wheel_size_bytes": null
+  },
+  "stock": {
+    "auditwheel_repair": {
+      "cibuildwheel_repair_step": "ok",
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}",
+        "+ sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/pillow-13.0.0-cp313-cp313-linux_x86_64.whl'",
+        "Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl"
+      ],
+      "status": "ok"
+    },
+    "build": {
+      "status": "ok"
+    },
+    "cibuildwheel": "ok",
+    "errors": [],
+    "exit_code": 0,
+    "log": "logs/pillow-stock.log",
+    "repaired_wheel": {
+      "bytes": 7325287,
+      "elf": [
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "940200bf6e5a35cc945222f922b2e49f99e95bd4"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libavif-c6062d5f.so.16.4.2",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "PIL/_avif.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "16921e04d5f93be93998979caa1a756824eea6e323fa633f851e06106de3f652",
+          "size": 97873,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "7f8d5d001e4b2f23c4dc91538af4768d2774b757"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libtiff-20b7e810.so.6.3.0",
+            "libjpeg-48b1c5d5.so.62.4.0",
+            "libopenjp2-e530e1bf.so.2.5.4",
+            "libz.so.1",
+            "libxcb-9065bb12.so.1.1.0",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "PIL/_imaging.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "f98b9fd0c974909c11b04e4583ce4a3d1d14ee2d0d8238db71c536fbce3535af",
+          "size": 3481969,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "efacf7ce25a742d3cb7d1410330d9a934359880b"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "liblcms2-88eaba2f.so.2.0.19",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "PIL/_imagingcms.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "deb1919ada4e58cecdcebcf60e2b325ac84ac8941af424659a8e0f713a536d25",
+          "size": 163721,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "82b773bf84b9c2be8447c371a5ec54c1e09f91ab"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libfreetype-57f805ba.so.6.20.6",
+            "libharfbuzz-7546a22d.so.0.61450.0",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "PIL/_imagingft.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "b999a77eb999ae0ebd49fa2d885a8c147382a74b0ed3ce9be78657dce03e627d",
+          "size": 345257,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "45a5b40f8c32808b817477dba524df24e2c4ad96"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "PIL/_imagingmath.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "085c9089213f2e0c36cdfce356efee566a318dc24fa6aeab07ae50c620ed7fdc",
+          "size": 142344,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "809f559045a3b63552dc15832cf1857070682c10"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "PIL/_imagingmorph.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "86d16e6114737d1d3e6a7441d8badc43873ce925f2df640abe4117284fef880a",
+          "size": 39424,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "1b3d39f362f6f2d1688d15cd7c76f3055e6e81e9"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "PIL/_imagingtk.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "37231f1ebcad509944af9364b08e3026ca560031df72d6c501d776bed191b87b",
+          "size": 47296,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "89b9bdff570ff75b98496622686129ccc9a8ff00"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libwebp-51b0b3f7.so.7.2.0",
+            "libwebpmux-8fb1c9f6.so.3.1.2",
+            "libwebpdemux-9fe2abcc.so.2.0.17",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "PIL/_webp.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "cd9c5d7f942e2c8d2cd7d74195acb1ca28654d190f336a719979132d3439b36d",
+          "size": 106505,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "824cf8abc4a687b96d9fb3e6011229dc0c22e172"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/libXau-154567c4.so.6.0.0",
+          "provenance": "grafted",
+          "relro": "full",
+          "sha256": "8b5a93469805d3550471766696d4755f05bc6ca0587f22c03037ca7d12545c8b",
+          "size": 2100545,
+          "soname": "libXau-154567c4.so.6.0.0"
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "d12183e4a715d7c9907f4f2414bf2e0c830eaec3"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "libsharpyuv",
+              "lib_version": "0.4.2"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libdl.so.2",
+            "libstdc++.so.6",
+            "libm.so.6",
+            "libgcc_s.so.1",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/libavif-c6062d5f.so.16.4.2",
+          "provenance": "grafted",
+          "relro": "full",
+          "sha256": "d12ec0b696860b292114b130ecac6082fc75c198c1b4fa57b26089e9b0a7eb6a",
+          "size": 4918457,
+          "soname": "libavif-c6062d5f.so.16.4.2"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "28b9db78047fbab7b172724f1ef61db38841ecb9"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "soname",
+              "lib": "brotli",
+              "lib_version": "1.2.0"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/libbrotlicommon-53534446.so.1.2.0",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "72c1ab487e4bd44c906336747bf1926cbf5f164f9d05e0b4fd18b7d8d113b7fe",
+          "size": 146089,
+          "soname": "libbrotlicommon-53534446.so.1.2.0"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "81e37d986200bf0e4d61bbc6ac80d67c3badde3e"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "soname",
+              "lib": "brotli",
+              "lib_version": "1.2.0"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libbrotlicommon-53534446.so.1.2.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/libbrotlidec-7e5462ba.so.1.2.0",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "1b497acc3d8d8e1fc286088f0c288be7c0c54bf5a8fa94b12b23e54de205d48c",
+          "size": 68105,
+          "soname": "libbrotlidec-7e5462ba.so.1.2.0"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "105365caedd6210e25e3abdccd56ee787875fdc2"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "version_string",
+              "lib": "bzip2",
+              "lib_version": "1.0.8"
+            },
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "freetype",
+              "lib_version": "2.14.3"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpng16-1d1ba958.so.16.58.0",
+            "libz.so.1",
+            "libm.so.6",
+            "libharfbuzz-7546a22d.so.0.61450.0",
+            "libbrotlidec-7e5462ba.so.1.2.0",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/libfreetype-57f805ba.so.6.20.6",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "22597f630f84108dfc09cfc961c6fa739d51f64d5f17ade81b5a60d68071a13c",
+          "size": 1179825,
+          "soname": "libfreetype-57f805ba.so.6.20.6"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)",
+            "GCC: (GNU) 8.5.0 20210514 (Red Hat 8.5.0-31)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "6035c45ecbbbd1f68ac8b21cf4f811d2f4c11969"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "harfbuzz",
+              "lib_version": "14.5.0"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libfreetype-57f805ba.so.6.20.6",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/libharfbuzz-7546a22d.so.0.61450.0",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "ae0598f74f3d83d7ee52f0747bd77fb25dd49568c60a788f2e7fadead50ecd01",
+          "size": 1529553,
+          "soname": "libharfbuzz-7546a22d.so.0.61450.0"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "a034f56abf0d19bd9e361f06097d730259570b71"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "version_string",
+              "lib": "libjpeg-turbo",
+              "lib_version": "3.2.0"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/libjpeg-48b1c5d5.so.62.4.0",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "97f20b4083df02a5f6fd153547508fd49c72f8e4a9c9cab7d7d83d2af7456cd2",
+          "size": 859489,
+          "soname": "libjpeg-48b1c5d5.so.62.4.0"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "5a162b567be9aeaf71403466facb4f86288cdadf"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/liblcms2-88eaba2f.so.2.0.19",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "4cf9f69016c7804bcb4fa56f5bbc55640cb1b7196ac7b93ba29ed9df9bd9ff4d",
+          "size": 422689,
+          "soname": "liblcms2-88eaba2f.so.2.0.19"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "20ecb1e8f68351e9e067a080f4d309a88db67155"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "xz",
+              "lib_version": "5.8.4"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/liblzma-de26b416.so.5.8.4",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "ab4d2f260d6777088cc4bd96ce4997a5199d20b94e146a764b02c37d42477ce9",
+          "size": 202625,
+          "soname": "liblzma-de26b416.so.5.8.4"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "c7a549b46ff5b3f7295f78d3f29f1d996b669bbc"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/libopenjp2-e530e1bf.so.2.5.4",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "eea7a2058e0f2084d41ba88c561bddc866bd38e74f76b5ca4fccb965e2fb1c24",
+          "size": 476905,
+          "soname": "libopenjp2-e530e1bf.so.2.5.4"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "aa497af2ef973f8228adf603bfdcd4b41d40f997"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "version_string",
+              "lib": "libpng",
+              "lib_version": "1.6.58"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libz.so.1",
+            "libm.so.6",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/libpng16-1d1ba958.so.16.58.0",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "38d5a01026f61afba1bb94698846722840067fc87b2ee9003fe8dcccf1bc155f",
+          "size": 226481,
+          "soname": "libpng16-1d1ba958.so.16.58.0"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "e92f807b5ed519046a911891baaabc1fe397a3d3"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "libsharpyuv",
+              "lib_version": "0.4.2"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/libsharpyuv-0066295b.so.0.1.2",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "8abd5c39ee3b26330288b2e833d4d9b5d4b5ed4c881649057354df17326b6996",
+          "size": 47841,
+          "soname": "libsharpyuv-0066295b.so.0.1.2"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "fdc37240bd7d295fcf2a03e55b9c55d30c0d2459"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "version_string",
+              "lib": "libtiff",
+              "lib_version": "4.7.2"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libzstd-40ad5e7e.so.1.5.7",
+            "liblzma-de26b416.so.5.8.4",
+            "libjpeg-48b1c5d5.so.62.4.0",
+            "libz.so.1",
+            "libm.so.6",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/libtiff-20b7e810.so.6.3.0",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "57903a4414d44815231a406366ff5a3236ec68c84e429db124497a2f32e0eb9f",
+          "size": 617449,
+          "soname": "libtiff-20b7e810.so.6.3.0"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "812ad47830c677fd204f24ae94e384892ca3302e"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "libwebp",
+              "lib_version": "1.6.0"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libsharpyuv-0066295b.so.0.1.2",
+            "libm.so.6",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/libwebp-51b0b3f7.so.7.2.0",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "6a97159a7c36acacb112618eb74720c97bbab4ecc499a8bfeb495dd726285259",
+          "size": 745233,
+          "soname": "libwebp-51b0b3f7.so.7.2.0"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "734d3ae9354b8d7622381fb29db3c9bef5a5b8c5"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "libwebp",
+              "lib_version": "1.6.0"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libwebp-51b0b3f7.so.7.2.0",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/libwebpdemux-9fe2abcc.so.2.0.17",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "5d728787db553c48c74dccd93d2763ec88234850a5f2f821df11483c8d28d2a7",
+          "size": 35985,
+          "soname": "libwebpdemux-9fe2abcc.so.2.0.17"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "0ad57da1d2a8917bd895a1e20c777304e2a2ff79"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "libwebp",
+              "lib_version": "1.6.0"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libm.so.6",
+            "libwebp-51b0b3f7.so.7.2.0",
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/libwebpmux-8fb1c9f6.so.3.1.2",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "6bdb41f738f088e7420374d67a4a6523cc4786f340d355d2bf4f124dcf3d5820",
+          "size": 65921,
+          "soname": "libwebpmux-8fb1c9f6.so.3.1.2"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "8edb2add1611afb976165519137491b13b2e5ea8"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libXau-154567c4.so.6.0.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/libxcb-9065bb12.so.1.1.0",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "f3707868b0b2e78dbdac0994d2977b0ec4303c9c6250f03576b1bd93c42cad63",
+          "size": 228569,
+          "soname": "libxcb-9065bb12.so.1.1.0"
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "fdc19477700591334b5583650da7a5e35f81b0f5"
+          ],
+          "identified_libraries": [
+            {
+              "confidence": "high",
+              "evidence": "symbol",
+              "lib": "zstd",
+              "lib_version": "1.5.7"
+            }
+          ],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "pillow.libs/libzstd-40ad5e7e.so.1.5.7",
+          "provenance": "grafted",
+          "relro": "partial",
+          "sha256": "95a5af7845018639470635243c36b428f90af32b728804af6d951e7fcb08bbea",
+          "size": 815025,
+          "soname": "libzstd-40ad5e7e.so.1.5.7"
+        }
+      ],
+      "filename": "pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "ea09808bb02ae7101c15b53f2bca390c9bdf8574a60747eb8877156cb8880107"
+    },
+    "tests": {
+      "status": "ok",
+      "summaries": [
+        "============================== 3 passed in 0.03s ===============================",
+        "========== 5723 passed, 105 skipped, 3 xfailed, 84 warnings in 24.57s =========="
+      ]
+    },
+    "wheel_size_bytes": 7325287
+  },
+  "wheel_size_delta_bytes": null,
+  "wheel_size_delta_percent": null
+}

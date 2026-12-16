@@ -1,0 +1,1562 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/zstandard.yrrpwlax/stock/wheelhouse"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/zstandard.yrrpwlax/src/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: 
+    requires_python: >=3.11
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/zstandard.yrrpwlax/stock/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/zstandard.yrrpwlax/src
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: if [ -x /usr/bin/yum ]; then yum install -y libffi-devel; fi
+  before_build: 
+  before_test: 
+  build_frontend: build[uv]
+  build_verbosity: 0
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=4,5,6,7', '--label=org.hardening-census.trial=zstandard')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+    ZSTD_WARNINGS_AS_ERRORS=1
+  manylinux_images: 
+    x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: pytest -v --numprocesses=auto && PYTHON_ZSTANDARD_IMPORT_POLICY=cffi pytest -v --numprocesses=auto
+  test_environment: 
+  test_extras: 
+  test_groups: 
+    dev
+  test_requires: 
+    cffi>=2.1.0; platform_python_implementation != "PyPy"
+    hypothesis==6.111.0
+    mypy>=1.17.1
+    pytest>=8.4.1
+    pytest-xdist>=3.8.0
+  test_runtime: 
+    args: ()
+  test_sources: 
+    tests
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/zstandard.yrrpwlax/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e --format '{{.Os}}/{{.Architecture}}'
+4d325a521dab80467e45b23d5dd8882618582de29469181e65a2bbabf532688a
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.72s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.10s
+Running before_all...
+
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + sh -c 'if [ -x /usr/bin/yum ]; then yum install -y libffi-devel; fi'
+AlmaLinux 8 - BaseOS                             69 MB/s | 127 MB     00:01    
+AlmaLinux 8 - AppStream                          53 MB/s |  37 MB     00:00    
+AlmaLinux 8 - Extras                             98 kB/s |  24 kB     00:00    
+AlmaLinux 8 - PowerTools                         16 MB/s | 7.5 MB     00:00    
+Extra Packages for Enterprise Linux 8 - x86_64   25 MB/s |  14 MB     00:00    
+Dependencies resolved.
+================================================================================
+ Package              Architecture   Version               Repository      Size
+================================================================================
+Installing:
+ libffi-devel         x86_64         3.1-24.el8            baseos          28 k
+
+Transaction Summary
+================================================================================
+Install  1 Package
+
+Total download size: 28 k
+Installed size: 27 k
+Downloading Packages:
+libffi-devel-3.1-24.el8.x86_64.rpm              388 kB/s |  28 kB     00:00    
+--------------------------------------------------------------------------------
+Total                                           186 kB/s |  28 kB     00:00     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Installing       : libffi-devel-3.1-24.el8.x86_64                         1/1 
+  Running scriptlet: libffi-devel-3.1-24.el8.x86_64                         1/1 
+install-info: No such file or directory for /usr/share/info/libffi.info.gz
+
+  Verifying        : libffi-devel-3.1-24.el8.x86_64                         1/1 
+
+Installed:
+  libffi-devel-3.1-24.el8.x86_64                                                
+
+Complete!
+
+                                                                      ✓ 27.33s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which uv
+
+                                                                       ✓ 0.07s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel --installer=uv
+* Creating isolated environment: venv+uv...
+  Using external uv from /usr/local/bin/uv
+* Installing packages in isolated environment:
+  - cffi>=2.1.0; platform_python_implementation != 'PyPy'
+  - packaging
+  - setuptools>=77.0.0
+* Getting build dependencies for wheel...
+regenerated: 'build/zstandard/_cffi.c'
+generating build/zstandard/_cffi.c
+running egg_info
+creating zstandard.egg-info
+writing zstandard.egg-info/PKG-INFO
+writing dependency_links to zstandard.egg-info/dependency_links.txt
+writing requirements to zstandard.egg-info/requires.txt
+writing top-level names to zstandard.egg-info/top_level.txt
+writing manifest file 'zstandard.egg-info/SOURCES.txt'
+reading manifest file 'zstandard.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+writing manifest file 'zstandard.egg-info/SOURCES.txt'
+WARNING Unknown distribution option: 'test_suite'
+WARNING Unknown distribution option: 'tests_require'
+* Installed build dependency versions:
+  - cffi==2.1.1
+  - packaging==26.4
+  - setuptools==84.2.1
+* Building wheel...
+not modified: 'build/zstandard/_cffi.c'
+generating build/zstandard/_cffi.c
+(already up-to-date)
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-313/zstandard
+copying zstandard/__init__.py -> build/lib.linux-x86_64-cpython-313/zstandard
+copying zstandard/backend_cffi.py -> build/lib.linux-x86_64-cpython-313/zstandard
+running egg_info
+writing zstandard.egg-info/PKG-INFO
+writing dependency_links to zstandard.egg-info/dependency_links.txt
+writing requirements to zstandard.egg-info/requires.txt
+writing top-level names to zstandard.egg-info/top_level.txt
+reading manifest file 'zstandard.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+writing manifest file 'zstandard.egg-info/SOURCES.txt'
+copying zstandard/__init__.pyi -> build/lib.linux-x86_64-cpython-313/zstandard
+copying zstandard/py.typed -> build/lib.linux-x86_64-cpython-313/zstandard
+running build_ext
+building 'zstandard.backend_c' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -Ic-ext -Izstd -I/tmp/build-env-iq8mwbls/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c c-ext/backend_c.c -o build/temp.linux-x86_64-cpython-313/c-ext/backend_c.o -DZSTD_SINGLE_FILE -DZSTDLIB_VISIBLE= -DZDICTLIB_VISIBLE= -DZSTDERRORLIB_VISIBLE= -fvisibility=hidden -Werror
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/c-ext/backend_c.o -o build/lib.linux-x86_64-cpython-313/zstandard/backend_c.cpython-313-x86_64-linux-gnu.so
+building 'zstandard._cffi' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/project/zstd -I/tmp/build-env-iq8mwbls/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c build/zstandard/_cffi.c -o build/temp.linux-x86_64-cpython-313/build/zstandard/_cffi.o
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/project/zstd -I/tmp/build-env-iq8mwbls/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c zstd/zstd.c -o build/temp.linux-x86_64-cpython-313/zstd/zstd.o
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/build/zstandard/_cffi.o build/temp.linux-x86_64-cpython-313/zstd/zstd.o -o build/lib.linux-x86_64-cpython-313/zstandard/_cffi.cpython-313-x86_64-linux-gnu.so
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/zstandard
+copying build/lib.linux-x86_64-cpython-313/zstandard/_cffi.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./zstandard
+copying build/lib.linux-x86_64-cpython-313/zstandard/__init__.py -> build/bdist.linux-x86_64/wheel/./zstandard
+copying build/lib.linux-x86_64-cpython-313/zstandard/backend_c.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./zstandard
+copying build/lib.linux-x86_64-cpython-313/zstandard/py.typed -> build/bdist.linux-x86_64/wheel/./zstandard
+copying build/lib.linux-x86_64-cpython-313/zstandard/backend_cffi.py -> build/bdist.linux-x86_64/wheel/./zstandard
+copying build/lib.linux-x86_64-cpython-313/zstandard/__init__.pyi -> build/bdist.linux-x86_64/wheel/./zstandard
+running install_egg_info
+Copying zstandard.egg-info to build/bdist.linux-x86_64/wheel/./zstandard-0.26.0-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/zstandard-0.26.0.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-4ijzc7q0/zstandard-0.26.0-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'zstandard/__init__.py'
+adding 'zstandard/__init__.pyi'
+adding 'zstandard/_cffi.cpython-313-x86_64-linux-gnu.so'
+adding 'zstandard/backend_c.cpython-313-x86_64-linux-gnu.so'
+adding 'zstandard/backend_cffi.py'
+adding 'zstandard/py.typed'
+adding 'zstandard-0.26.0.dist-info/licenses/LICENSE'
+adding 'zstandard-0.26.0.dist-info/METADATA'
+adding 'zstandard-0.26.0.dist-info/WHEEL'
+adding 'zstandard-0.26.0.dist-info/top_level.txt'
+adding 'zstandard-0.26.0.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+WARNING Unknown distribution option: 'test_suite'
+WARNING Unknown distribution option: 'tests_require'
+Successfully built zstandard-0.26.0-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-ee0d13b0-50b9-4112-8827-63eb6327becf:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/zstandard.yrrpwlax/stock/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                      ✓ 58.49s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/zstandard-0.26.0-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing zstandard-0.26.0-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_17_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_17_x86_64, manylinux2014_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_17_x86_64, cp313-cp313-manylinux2014_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/zstandard-0.26.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-ee0d13b0-50b9-4112-8827-63eb6327becf:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/zstandard.yrrpwlax/stock/repaired_wheel
+
+                                                                       ✓ 1.37s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + mktemp -d
+    + uv venv /tmp/tmp.WnkHTuXvq6/venv --python /opt/python/cp313-cp313/bin/python
+Using CPython 3.13.18 interpreter at: /opt/python/cp313-cp313/bin/python
+Creating virtual environment at: /tmp/tmp.WnkHTuXvq6/venv
+Activate with: source /tmp/tmp.WnkHTuXvq6/venv/bin/activate
+    + uv pip install /tmp/cibuildwheel/repaired_wheel/zstandard-0.26.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Using Python 3.13.18 environment at: /tmp/tmp.WnkHTuXvq6/venv
+Resolved 1 package in 0.90ms
+Prepared 1 package in 24ms
+Installed 1 package in 0.46ms
+ + zstandard==0.26.0 (from file:///tmp/cibuildwheel/repaired_wheel/zstandard-0.26.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl)
+    + uv pip install 'cffi>=2.1.0; platform_python_implementation != "PyPy"' hypothesis==6.111.0 'mypy>=1.17.1' 'pytest>=8.4.1' 'pytest-xdist>=3.8.0'
+Using Python 3.13.18 environment at: /tmp/tmp.WnkHTuXvq6/venv
+Resolved 18 packages in 386ms
+Downloading ast-serialize (1.3MiB)
+Downloading mypy (14.6MiB)
+ Downloaded ast-serialize
+Downloading pygments (1.2MiB)
+ Downloaded pygments
+ Downloaded mypy
+Prepared 15 packages in 310ms
+Installed 18 packages in 18ms
+ + ast-serialize==0.13.1
+ + attrs==26.1.0
+ + cffi==2.1.1
+ + execnet==2.1.2
+ + hypothesis==6.111.0
+ + iniconfig==2.3.1
+ + librt==0.17.0
+ + mypy==2.5.0
+ + mypy-extensions==1.2.0
+ + packaging==26.4
+ + pathspec==1.1.1
+ + pluggy==1.7.0
+ + pycparser==3.12
+ + pygments==2.21.0
+ + pytest==9.2.0
+ + pytest-xdist==3.9.0
+ + sortedcontainers==2.4.0
+ + typing-extensions==4.16.0
+    + mkdir -p /tmp/tmp.WnkHTuXvq6/test_cwd
+    + mkdir -p /tmp/tmp.WnkHTuXvq6/test_cwd/tests
+    + sh -c 'pytest -v --numprocesses=auto && PYTHON_ZSTANDARD_IMPORT_POLICY=cffi pytest -v --numprocesses=auto'
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /tmp/tmp.WnkHTuXvq6/venv/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default' -> deadline=timedelta(milliseconds=10000), database=DirectoryBasedExampleDatabase(PosixPath('/tmp/tmp.WnkHTuXvq6/test_cwd/.hypothesis/examples'))
+rootdir: /tmp/tmp.WnkHTuXvq6/test_cwd
+plugins: hypothesis-6.111.0, xdist-3.9.0
+created: 4/4 workers
+4 workers [295 items]
+
+scheduling tests via LoadScheduling
+
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_write_checksum 
+[gw3] [  0%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_write_checksum 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_write_content_size 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_simple_input 
+[gw1] [  0%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_simple_input 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_small_chunk_size 
+[gw1] [  1%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_small_chunk_size 
+[gw3] [  1%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_write_content_size 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_write_exception 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_compress_after_finished 
+[gw2] [  1%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_compress_after_finished 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_compressobj_empty 
+[gw2] [  2%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_compressobj_empty 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_compressobj_large 
+tests/test_compressor_compress.py::TestCompressor_compress::test_compress_dict_multiple 
+[gw3] [  2%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_write_exception 
+tests/test_buffer_util.py::TestBufferWithSegments::test_arguments 
+[gw0] [  2%] PASSED tests/test_buffer_util.py::TestBufferWithSegments::test_arguments 
+tests/test_buffer_util.py::TestBufferWithSegments::test_invalid_getitem 
+[gw0] [  3%] PASSED tests/test_buffer_util.py::TestBufferWithSegments::test_invalid_getitem 
+tests/test_buffer_util.py::TestBufferWithSegments::test_invalid_offset 
+[gw0] [  3%] PASSED tests/test_buffer_util.py::TestBufferWithSegments::test_invalid_offset 
+tests/test_buffer_util.py::TestBufferWithSegments::test_multiple 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_read 
+[gw3] [  3%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_read 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_read1 
+[gw3] [  4%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_read1 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_read1_variance 
+[gw0] [  4%] PASSED tests/test_buffer_util.py::TestBufferWithSegments::test_multiple 
+[gw3] [  4%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_read1_variance 
+tests/test_buffer_util.py::TestBufferWithSegments::test_single 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_read_variance 
+[gw0] [  5%] PASSED tests/test_buffer_util.py::TestBufferWithSegments::test_single 
+tests/test_buffer_util.py::TestBufferWithSegmentsCollection::test_argument_validation 
+[gw3] [  5%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_read_variance 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_readinto 
+[gw3] [  5%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_readinto 
+[gw0] [  6%] PASSED tests/test_buffer_util.py::TestBufferWithSegmentsCollection::test_argument_validation 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_readinto1 
+[gw2] [  6%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_compressobj_large 
+tests/test_buffer_util.py::TestBufferWithSegmentsCollection::test_empty_constructor 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_flush_block_repeated 
+[gw2] [  6%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_flush_block_repeated 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_flush_empty_block 
+[gw3] [  7%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_readinto1 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_readinto1_variance 
+[gw2] [  7%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_flush_empty_block 
+[gw0] [  7%] PASSED tests/test_buffer_util.py::TestBufferWithSegmentsCollection::test_empty_constructor 
+tests/test_buffer_util.py::TestBufferWithSegmentsCollection::test_getitem 
+[gw3] [  8%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_readinto1_variance 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_readinto_variance 
+[gw3] [  8%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_readinto_variance 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_read 
+[gw0] [  8%] PASSED tests/test_buffer_util.py::TestBufferWithSegmentsCollection::test_getitem 
+tests/test_buffer_util.py::TestBufferWithSegmentsCollection::test_length 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_frame_progression 
+[gw2] [  9%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_frame_progression 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_input_types 
+[gw3] [  9%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_read 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_read1 
+[gw3] [  9%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_read1 
+[gw1] [ 10%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_compress_dict_multiple 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_read1_variance 
+tests/test_compressor_compress.py::TestCompressor_compress::test_compress_empty 
+[gw3] [ 10%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_read1_variance 
+[gw1] [ 10%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_compress_empty 
+tests/test_compressor_compress.py::TestCompressor_compress::test_compress_large 
+[gw2] [ 11%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_input_types 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_multithreaded 
+[gw0] [ 11%] PASSED tests/test_buffer_util.py::TestBufferWithSegmentsCollection::test_length 
+tests/test_compressor.py::TestCompressor::test_level_bounds 
+[gw0] [ 11%] PASSED tests/test_compressor.py::TestCompressor::test_level_bounds 
+tests/test_compressor.py::TestCompressor::test_memory_size 
+[gw0] [ 12%] PASSED tests/test_compressor.py::TestCompressor::test_memory_size 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_read_variance 
+[gw3] [ 12%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_read_variance 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_readinto 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_compress_after_finish 
+[gw0] [ 12%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_compress_after_finish 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_empty 
+[gw3] [ 13%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_readinto 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_readinto1 
+[gw3] [ 13%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_readinto1 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_readinto1_variance 
+[gw0] [ 13%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_empty 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_finish_after_finish 
+[gw0] [ 14%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_finish_after_finish 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_flush 
+[gw0] [ 14%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_flush 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_flush_after_finish 
+[gw0] [ 14%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_flush_after_finish 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_input_size 
+[gw3] [ 15%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_readinto1_variance 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_readinto_variance 
+[gw3] [ 15%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_readinto_variance 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_writer_fuzzing::test_write_size_variance 
+[gw3] [ 15%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_writer_fuzzing::test_write_size_variance 
+tests/test_compressor_fuzzing.py::TestCompressor_copy_stream_fuzzing::test_read_write_size_variance 
+[gw2] [ 16%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_multithreaded 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_write_checksum 
+[gw2] [ 16%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_write_checksum 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_write_content_size 
+[gw2] [ 16%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_write_content_size 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_bad_size 
+[gw3] [ 17%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_copy_stream_fuzzing::test_read_write_size_variance 
+tests/test_compressor_fuzzing.py::TestCompressor_compressobj_fuzzing::test_flush_block 
+[gw2] [ 17%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_bad_size 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_empty 
+[gw2] [ 17%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_empty 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_large_data 
+[gw0] [ 18%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_input_size 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_input_types 
+[gw0] [ 18%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_input_types 
+tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_bad_size 
+[gw0] [ 18%] PASSED tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_bad_size 
+tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_multithreaded 
+[gw1] [ 19%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_compress_large 
+tests/test_compressor_compress.py::TestCompressor_compress::test_compression_params_with_other_params 
+[gw1] [ 19%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_compression_params_with_other_params 
+tests/test_compressor_compress.py::TestCompressor_compress::test_dict_precompute 
+[gw3] [ 20%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_compressobj_fuzzing::test_flush_block 
+tests/test_compressor_fuzzing.py::TestCompressor_compressobj_fuzzing::test_random_input_sizes 
+[gw3] [ 20%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_compressobj_fuzzing::test_random_input_sizes 
+tests/test_compressor_fuzzing.py::TestCompressor_read_to_iter_fuzzing::test_read_write_size_variance 
+[gw3] [ 20%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_read_to_iter_fuzzing::test_read_write_size_variance 
+tests/test_compressor_fuzzing.py::TestCompressor_multi_compress_to_buffer_fuzzing::test_data_equivalence 
+[gw3] [ 21%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_multi_compress_to_buffer_fuzzing::test_data_equivalence 
+tests/test_compressor_fuzzing.py::TestCompressor_chunker_fuzzing::test_flush_block 
+[gw2] [ 21%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_large_data 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_multithreaded 
+[gw0] [ 21%] PASSED tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_multithreaded 
+tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_read_empty 
+[gw0] [ 22%] PASSED tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_read_empty 
+[gw3] [ 22%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_chunker_fuzzing::test_flush_block 
+tests/test_compressor_fuzzing.py::TestCompressor_chunker_fuzzing::test_random_input_sizes 
+[gw3] [ 22%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_chunker_fuzzing::test_random_input_sizes 
+tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_read_exception 
+tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_buffer_with_segments_collection_input 
+[gw0] [ 23%] PASSED tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_read_exception 
+tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_read_large 
+[gw0] [ 23%] PASSED tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_read_large 
+tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_read_write_size 
+[gw0] [ 23%] PASSED tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_read_write_size 
+[gw3] [ 24%] PASSED tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_buffer_with_segments_collection_input 
+tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_buffer_with_segments_input 
+[gw3] [ 24%] PASSED tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_buffer_with_segments_input 
+tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_empty_input 
+[gw3] [ 24%] PASSED tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_empty_input 
+tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_invalid_inputs 
+tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_type_validation 
+[gw0] [ 25%] PASSED tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_type_validation 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size 
+[gw3] [ 25%] PASSED tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_invalid_inputs 
+tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_list_input 
+[gw3] [ 25%] PASSED tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_list_input 
+[gw0] [ 26%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw0] [ 26%] SUBPASSED(size='2', method="'read'") tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw0] [ 26%] SUBPASSED(size='2', method="'readinto'") tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw0] [ 26%] SUBPASSED(size='2', method="'read1'") tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw0] [ 26%] SUBPASSED(size='2', method="'readinto1'") tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw0] [ 26%] SUBPASSED(size='42', method="'read'") tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw0] [ 26%] SUBPASSED(size='42', method="'readinto'") tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw0] [ 26%] SUBPASSED(size='42', method="'read1'") tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw0] [ 26%] SUBPASSED(size='42', method="'readinto1'") tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw0] [ 26%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw2] [ 26%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_multithreaded 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_no_read 
+[gw2] [ 27%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_no_read 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_no_write 
+[gw2] [ 27%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_no_write 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_read_exception 
+[gw2] [ 27%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_read_exception 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_read_write_size 
+[gw2] [ 28%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_read_write_size 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_not_implemented 
+tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_multiple_threads 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_close 
+[gw0] [ 28%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_close 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_close_closefd_false 
+[gw0] [ 28%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_close_closefd_false 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_constant_methods 
+[gw0] [ 29%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_constant_methods 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_context_manager 
+[gw0] [ 29%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_context_manager 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_no_context_manager 
+[gw0] [ 29%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_no_context_manager 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_io_api 
+[gw0] [ 30%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_io_api 
+[gw2] [ 30%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_not_implemented 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_memory_size 
+[gw1] [ 30%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_dict_precompute 
+tests/test_compressor_compress.py::TestCompressor_compress::test_explicit_default_params 
+[gw1] [ 31%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_explicit_default_params 
+tests/test_compressor_compress.py::TestCompressor_compress::test_input_types 
+[gw1] [ 31%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_input_types 
+tests/test_compressor_compress.py::TestCompressor_compress::test_multithreaded 
+[gw1] [ 31%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_multithreaded 
+tests/test_compressor_compress.py::TestCompressor_compress::test_multithreaded_compression_params 
+[gw3] [ 32%] PASSED tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_multiple_threads 
+[gw1] [ 32%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_multithreaded_compression_params 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_bad_flush_mode 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read1 
+[gw2] [ 32%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read1 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_after_exit 
+[gw2] [ 33%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_after_exit 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_buffer 
+[gw3] [ 33%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_bad_flush_mode 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_bad_size 
+[gw2] [ 33%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_buffer 
+tests/test_compressor_compress.py::TestCompressor_compress::test_multithreaded_dict 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_buffer_small_chunks 
+[gw0] [ 34%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_memory_size 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_multiple_compress 
+[gw2] [ 34%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_buffer_small_chunks 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_closed 
+[gw0] [ 34%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_multiple_compress 
+[gw3] [ 35%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_bad_size 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_close 
+[gw3] [ 35%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_close 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_close_closefd_false 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_multithreaded 
+[gw3] [ 35%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_close_closefd_false 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_compression_params 
+[gw2] [ 36%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_closed 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_sizes 
+[gw2] [ 36%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_sizes 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_stream 
+[gw2] [ 36%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_stream 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_stream_small_chunks 
+[gw2] [ 37%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_stream_small_chunks 
+[gw3] [ 37%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_compression_params 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_dictionary 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_readall 
+[gw1] [ 37%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_multithreaded_dict 
+tests/test_compressor_compress.py::TestCompressor_compress::test_negative_level 
+[gw1] [ 38%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_negative_level 
+tests/test_compressor_compress.py::TestCompressor_compress::test_no_dict_id 
+[gw2] [ 38%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_readall 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_readinto 
+[gw2] [ 38%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_readinto 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_readinto1 
+[gw0] [ 39%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_multithreaded 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_no_dict_id 
+[gw2] [ 39%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_readinto1 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_write_exception 
+[gw2] [ 40%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_write_exception 
+tests/test_data_structures_fuzzing.py::TestCompressionParametersHypothesis::test_estimated_compression_context_size 
+[gw2] [ 40%] SKIPPED tests/test_data_structures_fuzzing.py::TestCompressionParametersHypothesis::test_estimated_compression_context_size 
+tests/test_data_structures_fuzzing.py::TestCompressionParametersHypothesis::test_valid_init 
+[gw2] [ 40%] SKIPPED tests/test_data_structures_fuzzing.py::TestCompressionParametersHypothesis::test_valid_init 
+tests/test_decompressor.py::TestFrameHeaderSize::test_basic 
+[gw2] [ 41%] PASSED tests/test_decompressor.py::TestFrameHeaderSize::test_basic 
+tests/test_decompressor.py::TestFrameHeaderSize::test_empty 
+[gw2] [ 41%] PASSED tests/test_decompressor.py::TestFrameHeaderSize::test_empty 
+tests/test_decompressor.py::TestFrameHeaderSize::test_too_small 
+[gw3] [ 41%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_dictionary 
+[gw2] [ 42%] PASSED tests/test_decompressor.py::TestFrameHeaderSize::test_too_small 
+tests/test_decompressor.py::TestFrameContentSize::test_bad_frame 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_empty 
+[gw3] [ 42%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_empty 
+[gw1] [ 42%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_no_dict_id 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_fileno_file 
+[gw2] [ 43%] PASSED tests/test_decompressor.py::TestFrameContentSize::test_bad_frame 
+tests/test_compressor_compress.py::TestCompressor_compress::test_no_magic 
+tests/test_decompressor.py::TestFrameContentSize::test_basic 
+[gw3] [ 43%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_fileno_file 
+[gw2] [ 43%] PASSED tests/test_decompressor.py::TestFrameContentSize::test_basic 
+[gw1] [ 44%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_no_magic 
+[gw0] [ 44%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_no_dict_id 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_flush_empty_block 
+tests/test_decompressor.py::TestFrameContentSize::test_empty 
+tests/test_compressor_compress.py::TestCompressor_compress::test_write_checksum 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_tarfile_compat 
+[gw1] [ 44%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_write_checksum 
+tests/test_compressor_compress.py::TestCompressor_compress::test_write_content_size 
+[gw2] [ 45%] PASSED tests/test_decompressor.py::TestFrameContentSize::test_empty 
+tests/test_decompressor.py::TestFrameContentSize::test_empty_input 
+[gw3] [ 45%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_flush_empty_block 
+[gw1] [ 45%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_write_content_size 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_flush_frame 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_bad_size 
+[gw2] [ 46%] PASSED tests/test_decompressor.py::TestFrameContentSize::test_empty_input 
+tests/test_decompressor.py::TestFrameContentSize::test_too_small 
+[gw2] [ 46%] PASSED tests/test_decompressor.py::TestFrameContentSize::test_too_small 
+[gw1] [ 46%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_bad_size 
+[gw3] [ 47%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_flush_frame 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_flush_repeated 
+[gw0] [ 47%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_tarfile_compat 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_tell 
+[gw0] [ 47%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_tell 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_write_checksum 
+tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_read_write_size 
+[gw2] [ 48%] PASSED tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_read_write_size 
+tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_write_exception 
+[gw3] [ 48%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_flush_repeated 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_input_types 
+[gw0] [ 48%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_write_checksum 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_write_content_size 
+[gw2] [ 49%] PASSED tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_write_exception 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_content_size_present 
+tests/test_data_structures.py::TestCompressionParameters::test_from_level 
+[gw1] [ 49%] PASSED tests/test_data_structures.py::TestCompressionParameters::test_from_level 
+tests/test_data_structures.py::TestCompressionParameters::test_ldm_hash_rate_log 
+[gw1] [ 49%] PASSED tests/test_data_structures.py::TestCompressionParameters::test_ldm_hash_rate_log 
+[gw0] [ 50%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_write_content_size 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_write_size 
+[gw0] [ 50%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_write_size 
+tests/test_data_structures.py::TestCompressionParameters::test_bounds 
+[gw2] [ 50%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_content_size_present 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_dictionary 
+[gw0] [ 51%] PASSED tests/test_data_structures.py::TestCompressionParameters::test_bounds 
+[gw3] [ 51%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_input_types 
+tests/test_decompressor.py::TestFrameContentSize::test_unknown 
+[gw3] [ 51%] PASSED tests/test_decompressor.py::TestFrameContentSize::test_unknown 
+tests/test_decompressor.py::TestDecompressor::test_memory_size 
+[gw3] [ 52%] PASSED tests/test_decompressor.py::TestDecompressor::test_memory_size 
+tests/test_data_structures.py::TestCompressionParameters::test_estimated_compression_context_size 
+[gw0] [ 52%] PASSED tests/test_data_structures.py::TestCompressionParameters::test_estimated_compression_context_size 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_input_types 
+[gw0] [ 52%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_input_types 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_invalid_input 
+[gw0] [ 53%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_invalid_input 
+tests/test_data_structures.py::TestCompressionParameters::test_members 
+[gw1] [ 53%] PASSED tests/test_data_structures.py::TestCompressionParameters::test_members 
+tests/test_data_structures.py::TestCompressionParameters::test_overlap_log 
+[gw1] [ 53%] PASSED tests/test_data_structures.py::TestCompressionParameters::test_overlap_log 
+tests/test_data_structures.py::TestCompressionParameters::test_strategy 
+[gw1] [ 54%] PASSED tests/test_data_structures.py::TestCompressionParameters::test_strategy 
+tests/test_data_structures.py::TestFrameParameters::test_attributes 
+[gw1] [ 54%] PASSED tests/test_data_structures.py::TestFrameParameters::test_attributes 
+tests/test_data_structures.py::TestFrameParameters::test_attributes_without_header 
+[gw1] [ 54%] PASSED tests/test_data_structures.py::TestFrameParameters::test_attributes_without_header 
+tests/test_data_structures.py::TestFrameParameters::test_input_types 
+[gw1] [ 55%] PASSED tests/test_data_structures.py::TestFrameParameters::test_input_types 
+tests/test_data_structures.py::TestFrameParameters::test_invalid_frame 
+[gw1] [ 55%] PASSED tests/test_data_structures.py::TestFrameParameters::test_invalid_frame 
+tests/test_data_structures.py::TestFrameParameters::test_invalid_input_sizes 
+tests/test_decompressor_content_dict_chain.py::TestDecompressor_content_dict_chain::test_bad_inputs_simple 
+[gw3] [ 55%] PASSED tests/test_decompressor_content_dict_chain.py::TestDecompressor_content_dict_chain::test_bad_inputs_simple 
+tests/test_decompressor_content_dict_chain.py::TestDecompressor_content_dict_chain::test_bad_subsequent_input 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_junk_after_frame 
+[gw0] [ 56%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_junk_after_frame 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_max_output_size 
+[gw0] [ 56%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_max_output_size 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_max_window_size 
+[gw3] [ 56%] PASSED tests/test_decompressor_content_dict_chain.py::TestDecompressor_content_dict_chain::test_bad_subsequent_input 
+tests/test_decompressor_content_dict_chain.py::TestDecompressor_content_dict_chain::test_simple 
+[gw3] [ 57%] PASSED tests/test_decompressor_content_dict_chain.py::TestDecompressor_content_dict_chain::test_simple 
+tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_empty 
+[gw3] [ 57%] PASSED tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_empty 
+tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_large_data 
+[gw0] [ 57%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_max_window_size 
+[gw1] [ 58%] PASSED tests/test_data_structures.py::TestFrameParameters::test_invalid_input_sizes 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_multiple_frames 
+[gw0] [ 58%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_multiple_frames 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_no_content_size_in_frame 
+[gw0] [ 58%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_no_content_size_in_frame 
+[gw2] [ 59%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_dictionary 
+[gw3] [ 59%] PASSED tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_large_data 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_dictionary_multiple 
+tests/test_data_structures.py::TestFrameParameters::test_invalid_type 
+[gw1] [ 60%] PASSED tests/test_data_structures.py::TestFrameParameters::test_invalid_type 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_bad_write_size 
+[gw1] [ 60%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_bad_write_size 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_input_types 
+[gw1] [ 60%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_input_types 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_multiple_decompress_calls 
+[gw1] [ 61%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_multiple_decompress_calls 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_multiple_frames_default 
+[gw1] [ 61%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_multiple_frames_default 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_read_across_frames_false 
+[gw1] [ 61%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_read_across_frames_false 
+tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_no_read 
+[gw3] [ 62%] PASSED tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_no_read 
+tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_no_write 
+[gw3] [ 62%] PASSED tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_no_write 
+tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_read_exception 
+[gw3] [ 62%] PASSED tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_read_exception 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_read_size 
+[gw3] [ 63%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_read_size 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_read_variance 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_read_across_frames_true 
+[gw3] [ 63%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_read_variance 
+[gw1] [ 63%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_read_across_frames_true 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_readall 
+[gw3] [ 64%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_readall 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_stupidly_large_output_buffer 
+[gw0] [ 64%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_stupidly_large_output_buffer 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_unused_data 
+[gw0] [ 64%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_unused_data 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_write_size 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_reuse 
+[gw1] [ 65%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_reuse 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_readinto1_variance 
+[gw3] [ 65%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_readinto1_variance 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_writer_fuzzing::test_write_size_variance 
+[gw0] [ 65%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_write_size 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_buffer_source_constant_read_size 
+[gw3] [ 66%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_writer_fuzzing::test_write_size_variance 
+tests/test_decompressor_fuzzing.py::TestDecompressor_copy_stream_fuzzing::test_read_write_size_variance 
+[gw3] [ 66%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_copy_stream_fuzzing::test_read_write_size_variance 
+[gw0] [ 66%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_buffer_source_constant_read_size 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_buffer_source_read_variance 
+[gw0] [ 67%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_buffer_source_read_variance 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_multiple_frames 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_simple 
+[gw1] [ 67%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_simple 
+tests/test_decompressor_fuzzing.py::TestDecompressor_decompressobj_fuzzing::test_random_output_sizes 
+[gw1] [ 67%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_decompressobj_fuzzing::test_random_output_sizes 
+tests/test_decompressor_fuzzing.py::TestDecompressor_decompressobj_fuzzing::test_read_across_frames_false 
+[gw1] [ 68%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_decompressobj_fuzzing::test_read_across_frames_false 
+tests/test_decompressor_fuzzing.py::TestDecompressor_decompressobj_fuzzing::test_read_across_frames_true 
+[gw1] [ 68%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_decompressobj_fuzzing::test_read_across_frames_true 
+[gw0] [ 68%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_multiple_frames 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_relative_seeks 
+[gw0] [ 69%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_relative_seeks 
+tests/test_decompressor_fuzzing.py::TestDecompressor_read_to_iter_fuzzing::test_read_write_size_variance 
+[gw1] [ 69%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_read_to_iter_fuzzing::test_read_write_size_variance 
+[gw2] [ 69%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_dictionary_multiple 
+tests/test_decompressor_fuzzing.py::TestDecompressor_multi_decompress_to_buffer_fuzzing::test_data_equivalence 
+[gw1] [ 70%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_multi_decompress_to_buffer_fuzzing::test_data_equivalence 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_empty_input 
+[gw2] [ 70%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_empty_input 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_empty_roundtrip 
+tests/test_decompressor_fuzzing.py::TestDecompressor_decompressobj_fuzzing::test_random_input_sizes 
+[gw3] [ 70%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_decompressobj_fuzzing::test_random_input_sizes 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_buffer_with_segments_input 
+[gw3] [ 71%] PASSED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_buffer_with_segments_input 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_buffer_with_segments_sizes 
+[gw3] [ 71%] PASSED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_buffer_with_segments_sizes 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_dict 
+[gw2] [ 71%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_empty_roundtrip 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_explicit_default_params 
+[gw2] [ 72%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_explicit_default_params 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_buffer_with_segments_collection_input 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_read1_variance 
+[gw0] [ 72%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_read1_variance 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_list_input 
+[gw0] [ 72%] PASSED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_list_input 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_list_input_frame_sizes 
+[gw0] [ 73%] PASSED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_list_input_frame_sizes 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_multiple_threads 
+[gw1] [ 73%] PASSED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_buffer_with_segments_collection_input 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_invalid_input 
+[gw1] [ 73%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_invalid_input 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_large_input 
+[gw0] [ 74%] PASSED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_multiple_threads 
+[gw1] [ 74%] SKIPPED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_large_input 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_large_output 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_empty_input 
+[gw0] [ 74%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_empty_input 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_empty_roundtrip 
+[gw0] [ 75%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_empty_roundtrip 
+[gw1] [ 75%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_large_output 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_magic_less 
+[gw1] [ 75%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_magic_less 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_headerless 
+[gw2] [ 76%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_headerless 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_skip_bytes 
+[gw2] [ 76%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_skip_bytes 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_skip_bytes_too_large 
+[gw2] [ 76%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_skip_bytes_too_large 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_type_validation 
+[gw2] [ 77%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_type_validation 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_close 
+[gw2] [ 77%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_close 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_close_closefd_false 
+[gw2] [ 77%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_close_closefd_false 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_buffer 
+[gw2] [ 78%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_buffer 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_buffer_small_chunks 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_read_write_size 
+[gw1] [ 78%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_read_write_size 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_partial_read 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_interesting 
+[gw0] [ 78%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_interesting 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_constant_methods 
+[gw0] [ 79%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_constant_methods 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_context_manager 
+[gw0] [ 79%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_context_manager 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_illegal_seeks 
+[gw0] [ 80%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_illegal_seeks 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_no_context_manager 
+[gw0] [ 80%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_no_context_manager 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_not_implemented 
+[gw1] [ 80%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_partial_read 
+[gw0] [ 81%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_not_implemented 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read1 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_multiple_frames 
+[gw2] [ 81%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_buffer_small_chunks 
+[gw0] [ 81%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_multiple_frames 
+[gw1] [ 82%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read1 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_closed 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_sizes 
+[gw2] [ 82%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_closed 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_after_error 
+[gw0] [ 82%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_sizes 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_stream 
+[gw1] [ 83%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_after_error 
+[gw0] [ 83%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_stream 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_after_exit 
+[gw1] [ 83%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_after_exit 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_close 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_lines 
+[gw2] [ 84%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_lines 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_readall 
+[gw2] [ 84%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_readall 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_readinto 
+[gw2] [ 84%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_readinto 
+[gw1] [ 85%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_close 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_readinto1 
+[gw2] [ 85%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_readinto1 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_stream_small_chunks 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_close_closefd_false 
+[gw1] [ 85%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_close_closefd_false 
+[gw0] [ 86%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_stream_small_chunks 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_empty_roundtrip 
+[gw0] [ 86%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_empty_roundtrip 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_fileno_file 
+[gw0] [ 86%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_fileno_file 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_seek 
+[gw2] [ 87%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_seek 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_memory_size 
+[gw2] [ 87%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_memory_size 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_flush 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_dictionary 
+[gw0] [ 87%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_flush 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_write_exception 
+[gw0] [ 88%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_write_exception 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_multiple_calls 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_write_size 
+[gw0] [ 88%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_write_size 
+[gw1] [ 88%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_dictionary 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_input_types 
+tests/test_module_attributes.py::TestModuleAttributes::test_features 
+[gw0] [ 89%] PASSED tests/test_module_attributes.py::TestModuleAttributes::test_features 
+[gw1] [ 89%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_input_types 
+[gw3] [ 89%] PASSED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_dict 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_empty_input 
+tests/test_module_attributes.py::TestModuleAttributes::test_hasattr 
+[gw0] [ 90%] PASSED tests/test_module_attributes.py::TestModuleAttributes::test_hasattr 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_io_api 
+[gw1] [ 90%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_io_api 
+[gw3] [ 90%] PASSED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_empty_input 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_invalid_inputs 
+[gw3] [ 91%] PASSED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_invalid_inputs 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_large_roundtrip 
+tests/test_module_attributes.py::TestModuleAttributes::test_version 
+[gw0] [ 91%] PASSED tests/test_module_attributes.py::TestModuleAttributes::test_version 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_item_failure 
+tests/test_open.py::TestOpen::test_read_binary_filename 
+[gw0] [ 91%] PASSED tests/test_open.py::TestOpen::test_read_binary_filename 
+tests/test_open.py::TestOpen::test_read_text_fileobj 
+[gw0] [ 92%] PASSED tests/test_open.py::TestOpen::test_read_text_fileobj 
+[gw3] [ 92%] PASSED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_item_failure 
+tests/test_open.py::TestOpen::test_write_binary_filename 
+tests/test_open.py::TestOpen::test_read_text_filename 
+[gw0] [ 92%] PASSED tests/test_open.py::TestOpen::test_write_binary_filename 
+[gw3] [ 93%] PASSED tests/test_open.py::TestOpen::test_read_text_filename 
+tests/test_open.py::TestOpen::test_write_binary_fileobj 
+[gw0] [ 93%] PASSED tests/test_open.py::TestOpen::test_write_binary_fileobj 
+tests/test_open.py::TestOpen::test_write_text_fileobj 
+[gw0] [ 93%] PASSED tests/test_open.py::TestOpen::test_write_text_fileobj 
+tests/test_open.py::TestOpen::test_write_text_filename 
+[gw3] [ 94%] PASSED tests/test_open.py::TestOpen::test_write_text_filename 
+[gw1] [ 94%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_large_roundtrip 
+tests/test_train_dictionary.py::TestTrainDictionary::test_bad_args 
+tests/test_open.py::TestOpen::test_read_binary_fileobj 
+[gw3] [ 94%] PASSED tests/test_train_dictionary.py::TestTrainDictionary::test_bad_args 
+[gw1] [ 95%] PASSED tests/test_open.py::TestOpen::test_read_binary_fileobj 
+tests/test_train_dictionary.py::TestTrainDictionary::test_basic 
+tests/test_train_dictionary.py::TestTrainDictionary::test_optimize 
+tests/test_train_dictionary.py::TestTrainDictionary::test_no_params 
+[gw3] [ 95%] PASSED tests/test_train_dictionary.py::TestTrainDictionary::test_no_params 
+tests/test_train_dictionary.py::TestTrainDictionary::test_set_dict_id 
+[gw1] [ 95%] PASSED tests/test_train_dictionary.py::TestTrainDictionary::test_optimize 
+tests/test_train_dictionary.py::TestTrainDictionary::test_optimize_d 
+[gw0] [ 96%] PASSED tests/test_train_dictionary.py::TestTrainDictionary::test_basic 
+tests/test_train_dictionary.py::TestTrainDictionary::test_no_args 
+[gw3] [ 96%] PASSED tests/test_train_dictionary.py::TestTrainDictionary::test_set_dict_id 
+[gw0] [ 96%] PASSED tests/test_train_dictionary.py::TestTrainDictionary::test_no_args 
+tests/test_train_dictionary.py::TestCompressionDict::test_bad_mode 
+[gw3] [ 97%] PASSED tests/test_train_dictionary.py::TestCompressionDict::test_bad_mode 
+tests/test_train_dictionary.py::TestCompressionDict::test_precompute_compress_rawcontent 
+[gw0] [ 97%] PASSED tests/test_train_dictionary.py::TestCompressionDict::test_precompute_compress_rawcontent 
+tests/test_utility.py::TestDecompress::test_simple 
+[gw0] [ 97%] PASSED tests/test_utility.py::TestDecompress::test_simple 
+tests/test_utility.py::TestCompress::test_simple 
+[gw3] [ 98%] PASSED tests/test_utility.py::TestCompress::test_simple 
+[gw2] [ 98%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_multiple_calls 
+tests/test_estimate_sizes.py::TestSizes::test_decompression_size 
+[gw2] [ 98%] PASSED tests/test_estimate_sizes.py::TestSizes::test_decompression_size 
+tests/test_module_attributes.py::TestModuleAttributes::test_constants 
+[gw2] [ 99%] PASSED tests/test_module_attributes.py::TestModuleAttributes::test_constants 
+[gw1] [ 99%] PASSED tests/test_train_dictionary.py::TestTrainDictionary::test_optimize_d 
+tests/test_train_dictionary.py::TestCompressionDict::test_bad_precompute_compress 
+[gw1] [100%] PASSED tests/test_train_dictionary.py::TestCompressionDict::test_bad_precompute_compress 
+
+============== 251 passed, 44 skipped, 8 subtests passed in 1.65s ==============
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /tmp/tmp.WnkHTuXvq6/venv/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default' -> deadline=timedelta(milliseconds=10000), database=DirectoryBasedExampleDatabase(PosixPath('/tmp/tmp.WnkHTuXvq6/test_cwd/.hypothesis/examples'))
+rootdir: /tmp/tmp.WnkHTuXvq6/test_cwd
+plugins: hypothesis-6.111.0, xdist-3.9.0
+created: 4/4 workers
+4 workers [295 items]
+
+scheduling tests via LoadScheduling
+
+tests/test_buffer_util.py::TestBufferWithSegments::test_arguments 
+[gw0] [  0%] SKIPPED tests/test_buffer_util.py::TestBufferWithSegments::test_arguments 
+tests/test_buffer_util.py::TestBufferWithSegments::test_invalid_getitem 
+[gw0] [  0%] SKIPPED tests/test_buffer_util.py::TestBufferWithSegments::test_invalid_getitem 
+tests/test_buffer_util.py::TestBufferWithSegments::test_invalid_offset 
+[gw0] [  1%] SKIPPED tests/test_buffer_util.py::TestBufferWithSegments::test_invalid_offset 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_simple_input 
+[gw1] [  1%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_simple_input 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_small_chunk_size 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_compress_after_finished 
+[gw2] [  1%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_compress_after_finished 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_compressobj_empty 
+[gw2] [  2%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_compressobj_empty 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_compressobj_large 
+tests/test_buffer_util.py::TestBufferWithSegments::test_multiple 
+[gw0] [  2%] SKIPPED tests/test_buffer_util.py::TestBufferWithSegments::test_multiple 
+tests/test_buffer_util.py::TestBufferWithSegments::test_single 
+[gw0] [  2%] SKIPPED tests/test_buffer_util.py::TestBufferWithSegments::test_single 
+tests/test_buffer_util.py::TestBufferWithSegmentsCollection::test_argument_validation 
+[gw0] [  3%] SKIPPED tests/test_buffer_util.py::TestBufferWithSegmentsCollection::test_argument_validation 
+tests/test_buffer_util.py::TestBufferWithSegmentsCollection::test_empty_constructor 
+[gw0] [  3%] SKIPPED tests/test_buffer_util.py::TestBufferWithSegmentsCollection::test_empty_constructor 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_write_checksum 
+[gw3] [  3%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_write_checksum 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_write_content_size 
+tests/test_buffer_util.py::TestBufferWithSegmentsCollection::test_getitem 
+[gw0] [  4%] SKIPPED tests/test_buffer_util.py::TestBufferWithSegmentsCollection::test_getitem 
+[gw3] [  4%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_write_content_size 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_write_exception 
+tests/test_buffer_util.py::TestBufferWithSegmentsCollection::test_length 
+[gw3] [  4%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_write_exception 
+[gw0] [  5%] SKIPPED tests/test_buffer_util.py::TestBufferWithSegmentsCollection::test_length 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_read 
+tests/test_compressor.py::TestCompressor::test_level_bounds 
+[gw3] [  5%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_read 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_read1 
+[gw0] [  5%] PASSED tests/test_compressor.py::TestCompressor::test_level_bounds 
+tests/test_compressor.py::TestCompressor::test_memory_size 
+[gw0] [  6%] PASSED tests/test_compressor.py::TestCompressor::test_memory_size 
+[gw1] [  6%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_small_chunk_size 
+[gw2] [  6%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_compressobj_large 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_compress_after_finish 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_flush_block_repeated 
+tests/test_compressor_compress.py::TestCompressor_compress::test_compress_dict_multiple 
+[gw2] [  7%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_flush_block_repeated 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_flush_empty_block 
+[gw2] [  7%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_flush_empty_block 
+[gw3] [  7%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_read1 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_read1_variance 
+[gw0] [  8%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_compress_after_finish 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_empty 
+[gw0] [  8%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_empty 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_finish_after_finish 
+[gw0] [  8%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_finish_after_finish 
+[gw3] [  9%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_read1_variance 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_read_variance 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_flush 
+[gw3] [  9%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_read_variance 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_readinto 
+[gw0] [  9%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_flush 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_frame_progression 
+[gw2] [ 10%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_frame_progression 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_flush_after_finish 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_input_types 
+[gw2] [ 10%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_input_types 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_multithreaded 
+[gw0] [ 10%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_flush_after_finish 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_input_size 
+[gw0] [ 11%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_input_size 
+tests/test_compressor_chunker.py::TestCompressor_chunker::test_input_types 
+[gw3] [ 11%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_readinto 
+[gw2] [ 11%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_multithreaded 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_readinto1 
+[gw3] [ 12%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_readinto1 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_readinto1_variance 
+[gw0] [ 12%] PASSED tests/test_compressor_chunker.py::TestCompressor_chunker::test_input_types 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_readinto_variance 
+[gw0] [ 12%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_readinto_variance 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_writer_fuzzing::test_write_size_variance 
+[gw0] [ 13%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_writer_fuzzing::test_write_size_variance 
+tests/test_compressor_fuzzing.py::TestCompressor_copy_stream_fuzzing::test_read_write_size_variance 
+[gw0] [ 13%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_copy_stream_fuzzing::test_read_write_size_variance 
+tests/test_compressor_fuzzing.py::TestCompressor_compressobj_fuzzing::test_flush_block 
+[gw0] [ 13%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_compressobj_fuzzing::test_flush_block 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_write_checksum 
+[gw2] [ 14%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_write_checksum 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_write_content_size 
+[gw2] [ 14%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_write_content_size 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_bad_size 
+[gw2] [ 14%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_bad_size 
+[gw3] [ 15%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_readinto1_variance 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_readinto_variance 
+[gw3] [ 15%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_buffer_source_readinto_variance 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_empty 
+tests/test_compressor_fuzzing.py::TestCompressor_compressobj_fuzzing::test_random_input_sizes 
+[gw0] [ 15%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_compressobj_fuzzing::test_random_input_sizes 
+tests/test_compressor_fuzzing.py::TestCompressor_read_to_iter_fuzzing::test_read_write_size_variance 
+[gw2] [ 16%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_empty 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_large_data 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_read 
+[gw3] [ 16%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_read 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_read1 
+[gw0] [ 16%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_read_to_iter_fuzzing::test_read_write_size_variance 
+tests/test_compressor_fuzzing.py::TestCompressor_multi_compress_to_buffer_fuzzing::test_data_equivalence 
+[gw0] [ 17%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_multi_compress_to_buffer_fuzzing::test_data_equivalence 
+tests/test_compressor_fuzzing.py::TestCompressor_chunker_fuzzing::test_flush_block 
+[gw0] [ 17%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_chunker_fuzzing::test_flush_block 
+tests/test_compressor_fuzzing.py::TestCompressor_chunker_fuzzing::test_random_input_sizes 
+[gw0] [ 17%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_chunker_fuzzing::test_random_input_sizes 
+tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_buffer_with_segments_collection_input 
+[gw2] [ 18%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_large_data 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_multithreaded 
+[gw3] [ 18%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_read1 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_read1_variance 
+[gw3] [ 18%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_read1_variance 
+[gw0] [ 19%] SKIPPED tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_buffer_with_segments_collection_input 
+tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_buffer_with_segments_input 
+[gw0] [ 19%] SKIPPED tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_buffer_with_segments_input 
+tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_empty_input 
+[gw0] [ 20%] SKIPPED tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_empty_input 
+tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_invalid_inputs 
+[gw0] [ 20%] SKIPPED tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_invalid_inputs 
+tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_list_input 
+[gw0] [ 20%] SKIPPED tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_list_input 
+tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_multiple_threads 
+[gw0] [ 21%] SKIPPED tests/test_compressor_multi_compress_to_buffer.py::TestCompressor_multi_compress_to_buffer::test_multiple_threads 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_bad_flush_mode 
+[gw0] [ 21%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_bad_flush_mode 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_bad_size 
+[gw0] [ 21%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_bad_size 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_read_variance 
+[gw3] [ 22%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_read_variance 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_readinto 
+[gw3] [ 22%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_readinto 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_readinto1 
+[gw3] [ 22%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_readinto1 
+tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_readinto1_variance 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_close 
+[gw0] [ 23%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_close 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_close_closefd_false 
+[gw3] [ 23%] SKIPPED tests/test_compressor_fuzzing.py::TestCompressor_stream_reader_fuzzing::test_stream_source_readinto1_variance 
+tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_bad_size 
+[gw0] [ 23%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_close_closefd_false 
+[gw1] [ 24%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_compress_dict_multiple 
+[gw3] [ 24%] PASSED tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_bad_size 
+tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_multithreaded 
+tests/test_compressor_compress.py::TestCompressor_compress::test_compress_empty 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_compression_params 
+[gw0] [ 24%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_compression_params 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_dictionary 
+[gw1] [ 25%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_compress_empty 
+tests/test_compressor_compress.py::TestCompressor_compress::test_compress_large 
+[gw2] [ 25%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_multithreaded 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_no_read 
+[gw2] [ 25%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_no_read 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_no_write 
+[gw2] [ 26%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_no_write 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_read_exception 
+[gw3] [ 26%] PASSED tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_multithreaded 
+[gw2] [ 26%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_read_exception 
+tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_read_empty 
+tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_read_write_size 
+[gw3] [ 27%] PASSED tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_read_empty 
+[gw2] [ 27%] PASSED tests/test_compressor_copy_stream.py::TestCompressor_copy_stream::test_read_write_size 
+tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_read_exception 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_not_implemented 
+[gw3] [ 27%] PASSED tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_read_exception 
+[gw2] [ 28%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_not_implemented 
+tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_read_large 
+[gw1] [ 28%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_compress_large 
+tests/test_compressor_compress.py::TestCompressor_compress::test_compression_params_with_other_params 
+[gw3] [ 28%] PASSED tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_read_large 
+[gw1] [ 29%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_compression_params_with_other_params 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read1 
+[gw2] [ 29%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read1 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_after_exit 
+[gw2] [ 29%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_after_exit 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_buffer 
+[gw2] [ 30%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_buffer 
+tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_read_write_size 
+[gw3] [ 30%] PASSED tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_read_write_size 
+tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_type_validation 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_buffer_small_chunks 
+[gw3] [ 30%] PASSED tests/test_compressor_read_to_iter.py::TestCompressor_read_to_iter::test_type_validation 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size 
+[gw3] [ 31%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size 
+tests/test_compressor_compress.py::TestCompressor_compress::test_dict_precompute 
+[gw2] [ 31%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_buffer_small_chunks 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_closed 
+[gw2] [ 31%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_closed 
+[gw3] [ 32%] SUBPASSED(size='2', method="'read'") tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_sizes 
+[gw3] [ 32%] SUBPASSED(size='2', method="'readinto'") tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw3] [ 32%] SUBPASSED(size='2', method="'read1'") tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw2] [ 32%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_sizes 
+[gw3] [ 32%] SUBPASSED(size='2', method="'readinto1'") tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw0] [ 32%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_dictionary 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_stream 
+[gw3] [ 32%] SUBPASSED(size='42', method="'read'") tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw2] [ 33%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_stream 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_empty 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_stream_small_chunks 
+[gw3] [ 33%] SUBPASSED(size='42', method="'readinto'") tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw3] [ 33%] SUBPASSED(size='42', method="'read1'") tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw3] [ 33%] SUBPASSED(size='42', method="'readinto1'") tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw3] [ 33%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_bad_size_error_message 
+[gw0] [ 33%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_empty 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_close 
+[gw2] [ 33%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_read_stream_small_chunks 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_readall 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_fileno_file 
+[gw3] [ 34%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_close 
+[gw1] [ 34%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_dict_precompute 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_close_closefd_false 
+tests/test_compressor_compress.py::TestCompressor_compress::test_explicit_default_params 
+[gw0] [ 34%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_fileno_file 
+[gw3] [ 35%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_close_closefd_false 
+[gw1] [ 35%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_explicit_default_params 
+[gw2] [ 35%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_readall 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_readinto 
+tests/test_compressor_compress.py::TestCompressor_compress::test_input_types 
+[gw2] [ 36%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_readinto 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_readinto1 
+[gw2] [ 36%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_readinto1 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_constant_methods 
+[gw3] [ 36%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_constant_methods 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_context_manager 
+[gw1] [ 37%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_input_types 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_write_exception 
+tests/test_compressor_compress.py::TestCompressor_compress::test_multithreaded 
+[gw2] [ 37%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_write_exception 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_flush_empty_block 
+[gw0] [ 37%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_flush_empty_block 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_flush_frame 
+[gw3] [ 38%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_context_manager 
+tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_no_context_manager 
+[gw3] [ 38%] PASSED tests/test_compressor_stream_reader.py::TestCompressor_stream_reader::test_no_context_manager 
+[gw0] [ 38%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_flush_frame 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_flush_repeated 
+tests/test_data_structures.py::TestCompressionParameters::test_from_level 
+tests/test_data_structures_fuzzing.py::TestCompressionParametersHypothesis::test_estimated_compression_context_size 
+[gw2] [ 39%] SKIPPED tests/test_data_structures_fuzzing.py::TestCompressionParametersHypothesis::test_estimated_compression_context_size 
+tests/test_data_structures_fuzzing.py::TestCompressionParametersHypothesis::test_valid_init 
+[gw0] [ 39%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_flush_repeated 
+[gw2] [ 40%] SKIPPED tests/test_data_structures_fuzzing.py::TestCompressionParametersHypothesis::test_valid_init 
+tests/test_decompressor.py::TestFrameHeaderSize::test_basic 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_input_types 
+[gw2] [ 40%] PASSED tests/test_decompressor.py::TestFrameHeaderSize::test_basic 
+[gw0] [ 40%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_input_types 
+tests/test_decompressor.py::TestFrameHeaderSize::test_empty 
+[gw3] [ 41%] PASSED tests/test_data_structures.py::TestCompressionParameters::test_from_level 
+tests/test_data_structures.py::TestCompressionParameters::test_ldm_hash_rate_log 
+[gw3] [ 41%] PASSED tests/test_data_structures.py::TestCompressionParameters::test_ldm_hash_rate_log 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_io_api 
+tests/test_data_structures.py::TestCompressionParameters::test_members 
+[gw3] [ 41%] PASSED tests/test_data_structures.py::TestCompressionParameters::test_members 
+tests/test_data_structures.py::TestCompressionParameters::test_overlap_log 
+[gw2] [ 42%] PASSED tests/test_decompressor.py::TestFrameHeaderSize::test_empty 
+tests/test_decompressor.py::TestFrameHeaderSize::test_too_small 
+[gw2] [ 42%] PASSED tests/test_decompressor.py::TestFrameHeaderSize::test_too_small 
+[gw0] [ 42%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_io_api 
+[gw3] [ 43%] PASSED tests/test_data_structures.py::TestCompressionParameters::test_overlap_log 
+tests/test_data_structures.py::TestCompressionParameters::test_strategy 
+[gw3] [ 43%] PASSED tests/test_data_structures.py::TestCompressionParameters::test_strategy 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_memory_size 
+[gw0] [ 43%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_memory_size 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_multiple_compress 
+tests/test_data_structures.py::TestFrameParameters::test_attributes 
+[gw3] [ 44%] PASSED tests/test_data_structures.py::TestFrameParameters::test_attributes 
+tests/test_data_structures.py::TestFrameParameters::test_attributes_without_header 
+[gw3] [ 44%] PASSED tests/test_data_structures.py::TestFrameParameters::test_attributes_without_header 
+tests/test_data_structures.py::TestFrameParameters::test_input_types 
+tests/test_decompressor.py::TestFrameContentSize::test_bad_frame 
+[gw2] [ 44%] PASSED tests/test_decompressor.py::TestFrameContentSize::test_bad_frame 
+tests/test_decompressor.py::TestFrameContentSize::test_basic 
+[gw2] [ 45%] PASSED tests/test_decompressor.py::TestFrameContentSize::test_basic 
+tests/test_decompressor.py::TestFrameContentSize::test_empty 
+[gw2] [ 45%] PASSED tests/test_decompressor.py::TestFrameContentSize::test_empty 
+tests/test_decompressor.py::TestFrameContentSize::test_empty_input 
+[gw2] [ 45%] PASSED tests/test_decompressor.py::TestFrameContentSize::test_empty_input 
+tests/test_decompressor.py::TestFrameContentSize::test_too_small 
+[gw3] [ 46%] PASSED tests/test_data_structures.py::TestFrameParameters::test_input_types 
+tests/test_data_structures.py::TestFrameParameters::test_invalid_frame 
+[gw3] [ 46%] PASSED tests/test_data_structures.py::TestFrameParameters::test_invalid_frame 
+tests/test_data_structures.py::TestFrameParameters::test_invalid_input_sizes 
+[gw1] [ 46%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_multithreaded 
+tests/test_compressor_compress.py::TestCompressor_compress::test_multithreaded_compression_params 
+[gw1] [ 47%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_multithreaded_compression_params 
+[gw0] [ 47%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_multiple_compress 
+tests/test_compressor_compress.py::TestCompressor_compress::test_multithreaded_dict 
+[gw2] [ 47%] PASSED tests/test_decompressor.py::TestFrameContentSize::test_too_small 
+tests/test_decompressor.py::TestFrameContentSize::test_unknown 
+[gw2] [ 48%] PASSED tests/test_decompressor.py::TestFrameContentSize::test_unknown 
+tests/test_decompressor.py::TestDecompressor::test_memory_size 
+[gw2] [ 48%] PASSED tests/test_decompressor.py::TestDecompressor::test_memory_size 
+tests/test_decompressor_content_dict_chain.py::TestDecompressor_content_dict_chain::test_bad_inputs_simple 
+[gw2] [ 48%] PASSED tests/test_decompressor_content_dict_chain.py::TestDecompressor_content_dict_chain::test_bad_inputs_simple 
+tests/test_decompressor_content_dict_chain.py::TestDecompressor_content_dict_chain::test_bad_subsequent_input 
+[gw2] [ 49%] PASSED tests/test_decompressor_content_dict_chain.py::TestDecompressor_content_dict_chain::test_bad_subsequent_input 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_multithreaded 
+[gw0] [ 49%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_multithreaded 
+[gw3] [ 49%] PASSED tests/test_data_structures.py::TestFrameParameters::test_invalid_input_sizes 
+tests/test_data_structures.py::TestFrameParameters::test_invalid_type 
+[gw3] [ 50%] PASSED tests/test_data_structures.py::TestFrameParameters::test_invalid_type 
+tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_read_write_size 
+[gw3] [ 50%] PASSED tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_read_write_size 
+tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_write_exception 
+[gw3] [ 50%] PASSED tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_write_exception 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_content_size_present 
+[gw3] [ 51%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_content_size_present 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_dictionary 
+tests/test_decompressor_content_dict_chain.py::TestDecompressor_content_dict_chain::test_simple 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_no_dict_id 
+[gw2] [ 51%] PASSED tests/test_decompressor_content_dict_chain.py::TestDecompressor_content_dict_chain::test_simple 
+tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_empty 
+[gw2] [ 51%] PASSED tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_empty 
+tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_large_data 
+[gw1] [ 52%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_multithreaded_dict 
+tests/test_compressor_compress.py::TestCompressor_compress::test_negative_level 
+[gw1] [ 52%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_negative_level 
+tests/test_compressor_compress.py::TestCompressor_compress::test_no_dict_id 
+[gw2] [ 52%] PASSED tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_large_data 
+[gw0] [ 53%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_no_dict_id 
+tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_no_read 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_tarfile_compat 
+[gw2] [ 53%] PASSED tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_no_read 
+tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_no_write 
+[gw0] [ 53%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_tarfile_compat 
+[gw2] [ 54%] PASSED tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_no_write 
+tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_read_exception 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_tell 
+[gw2] [ 54%] PASSED tests/test_decompressor_copy_stream.py::TestDecompressor_copy_stream::test_read_exception 
+[gw0] [ 54%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_tell 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_bad_write_size 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_write_checksum 
+[gw1] [ 55%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_no_dict_id 
+[gw0] [ 55%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_write_checksum 
+[gw2] [ 55%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_bad_write_size 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_input_types 
+tests/test_compressor_compress.py::TestCompressor_compress::test_no_magic 
+[gw2] [ 56%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_input_types 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_write_content_size 
+[gw0] [ 56%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_write_content_size 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_multiple_decompress_calls 
+[gw1] [ 56%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_no_magic 
+tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_write_size 
+tests/test_compressor_compress.py::TestCompressor_compress::test_write_checksum 
+[gw2] [ 57%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_multiple_decompress_calls 
+[gw1] [ 57%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_write_checksum 
+[gw0] [ 57%] PASSED tests/test_compressor_stream_writer.py::TestCompressor_stream_writer::test_write_size 
+tests/test_compressor_compress.py::TestCompressor_compress::test_write_content_size 
+[gw1] [ 58%] PASSED tests/test_compressor_compress.py::TestCompressor_compress::test_write_content_size 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_multiple_frames_default 
+[gw2] [ 58%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_multiple_frames_default 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_read_across_frames_false 
+[gw2] [ 58%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_read_across_frames_false 
+tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_bad_size 
+tests/test_data_structures.py::TestCompressionParameters::test_bounds 
+[gw0] [ 59%] PASSED tests/test_data_structures.py::TestCompressionParameters::test_bounds 
+tests/test_data_structures.py::TestCompressionParameters::test_estimated_compression_context_size 
+[gw0] [ 59%] PASSED tests/test_data_structures.py::TestCompressionParameters::test_estimated_compression_context_size 
+[gw1] [ 60%] PASSED tests/test_compressor_compressobj.py::TestCompressor_compressobj::test_bad_size 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_read_size 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_read_across_frames_true 
+[gw2] [ 60%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_read_across_frames_true 
+[gw0] [ 60%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_read_size 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_read_variance 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_reuse 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_unused_data 
+[gw1] [ 61%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_unused_data 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_write_size 
+[gw0] [ 61%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_read_variance 
+[gw2] [ 61%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_reuse 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_readall 
+[gw0] [ 62%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_readall 
+tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_simple 
+[gw2] [ 62%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_simple 
+[gw3] [ 62%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_dictionary 
+tests/test_decompressor_fuzzing.py::TestDecompressor_decompressobj_fuzzing::test_random_output_sizes 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_readinto1_variance 
+[gw2] [ 63%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_decompressobj_fuzzing::test_random_output_sizes 
+[gw0] [ 63%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_readinto1_variance 
+tests/test_decompressor_fuzzing.py::TestDecompressor_decompressobj_fuzzing::test_read_across_frames_false 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_dictionary_multiple 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_writer_fuzzing::test_write_size_variance 
+[gw2] [ 63%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_decompressobj_fuzzing::test_read_across_frames_false 
+[gw0] [ 64%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_writer_fuzzing::test_write_size_variance 
+tests/test_decompressor_fuzzing.py::TestDecompressor_copy_stream_fuzzing::test_read_write_size_variance 
+[gw0] [ 64%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_copy_stream_fuzzing::test_read_write_size_variance 
+tests/test_decompressor_fuzzing.py::TestDecompressor_decompressobj_fuzzing::test_read_across_frames_true 
+[gw2] [ 64%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_decompressobj_fuzzing::test_read_across_frames_true 
+tests/test_decompressor_fuzzing.py::TestDecompressor_read_to_iter_fuzzing::test_read_write_size_variance 
+[gw2] [ 65%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_read_to_iter_fuzzing::test_read_write_size_variance 
+tests/test_decompressor_fuzzing.py::TestDecompressor_decompressobj_fuzzing::test_random_input_sizes 
+[gw0] [ 65%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_decompressobj_fuzzing::test_random_input_sizes 
+[gw1] [ 65%] PASSED tests/test_decompressor_decompressobj.py::TestDecompressor_decompressobj::test_write_size 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_buffer_source_constant_read_size 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_buffer_with_segments_input 
+tests/test_decompressor_fuzzing.py::TestDecompressor_multi_decompress_to_buffer_fuzzing::test_data_equivalence 
+[gw2] [ 66%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_multi_decompress_to_buffer_fuzzing::test_data_equivalence 
+[gw1] [ 66%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_buffer_source_constant_read_size 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_buffer_source_read_variance 
+[gw1] [ 66%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_buffer_source_read_variance 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_multiple_frames 
+[gw1] [ 67%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_multiple_frames 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_relative_seeks 
+[gw1] [ 67%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_relative_seeks 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_buffer_with_segments_collection_input 
+[gw2] [ 67%] SKIPPED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_buffer_with_segments_collection_input 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_list_input 
+[gw2] [ 68%] SKIPPED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_list_input 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_list_input_frame_sizes 
+[gw2] [ 68%] SKIPPED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_list_input_frame_sizes 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_multiple_threads 
+[gw2] [ 68%] SKIPPED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_multiple_threads 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_empty_input 
+[gw2] [ 69%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_empty_input 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_empty_roundtrip 
+[gw0] [ 69%] SKIPPED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_buffer_with_segments_input 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_buffer_with_segments_sizes 
+[gw0] [ 69%] SKIPPED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_buffer_with_segments_sizes 
+[gw2] [ 70%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_empty_roundtrip 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_interesting 
+[gw2] [ 70%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_interesting 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_skip_bytes 
+[gw2] [ 70%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_skip_bytes 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_skip_bytes_too_large 
+[gw2] [ 71%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_skip_bytes_too_large 
+tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_read1_variance 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_dict 
+[gw0] [ 71%] SKIPPED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_dict 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_empty_input 
+[gw0] [ 71%] SKIPPED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_empty_input 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_invalid_inputs 
+[gw0] [ 72%] SKIPPED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_invalid_inputs 
+[gw1] [ 72%] SKIPPED tests/test_decompressor_fuzzing.py::TestDecompressor_stream_reader_fuzzing::test_stream_source_read1_variance 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_invalid_input 
+[gw1] [ 72%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_invalid_input 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_large_input 
+[gw1] [ 73%] SKIPPED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_large_input 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_large_output 
+[gw1] [ 73%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_large_output 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_magic_less 
+[gw1] [ 73%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_magic_less 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_type_validation 
+[gw2] [ 74%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_type_validation 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_close 
+[gw2] [ 74%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_close 
+[gw3] [ 74%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_dictionary_multiple 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_empty_input 
+tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_item_failure 
+[gw3] [ 75%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_empty_input 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_empty_roundtrip 
+[gw3] [ 75%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_empty_roundtrip 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_explicit_default_params 
+[gw3] [ 75%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_explicit_default_params 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_headerless 
+[gw0] [ 76%] SKIPPED tests/test_decompressor_multi_decompress_to_buffer.py::TestDecompressor_multi_decompress_to_buffer::test_item_failure 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_constant_methods 
+[gw0] [ 76%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_constant_methods 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_context_manager 
+[gw0] [ 76%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_context_manager 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_illegal_seeks 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_close_closefd_false 
+[gw2] [ 77%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_close_closefd_false 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_buffer 
+tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_read_write_size 
+[gw1] [ 77%] PASSED tests/test_decompressor_read_to_iter.py::TestDecompressor_read_to_iter::test_read_write_size 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_partial_read 
+[gw3] [ 77%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_headerless 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_input_types 
+[gw3] [ 78%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_input_types 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_invalid_input 
+[gw2] [ 78%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_buffer 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_buffer_small_chunks 
+[gw3] [ 78%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_invalid_input 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_junk_after_frame 
+[gw3] [ 79%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_junk_after_frame 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_max_output_size 
+[gw0] [ 79%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_illegal_seeks 
+[gw3] [ 80%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_max_output_size 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_no_context_manager 
+[gw0] [ 80%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_no_context_manager 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_max_window_size 
+[gw2] [ 80%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_buffer_small_chunks 
+[gw3] [ 81%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_max_window_size 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_closed 
+[gw2] [ 81%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_closed 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_lines 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_multiple_frames 
+[gw3] [ 81%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_multiple_frames 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_no_content_size_in_frame 
+[gw3] [ 82%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_no_content_size_in_frame 
+[gw2] [ 82%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_lines 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_readall 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_not_implemented 
+[gw0] [ 82%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_not_implemented 
+[gw1] [ 83%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_partial_read 
+[gw2] [ 83%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_readall 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_readinto 
+[gw2] [ 83%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_readinto 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_readinto1 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_multiple_frames 
+[gw0] [ 84%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_multiple_frames 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_sizes 
+[gw2] [ 84%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_readinto1 
+[gw0] [ 84%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_sizes 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read1 
+[gw1] [ 85%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read1 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_after_error 
+[gw1] [ 85%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_after_error 
+tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_stupidly_large_output_buffer 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_stream 
+[gw0] [ 85%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_stream 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_seek 
+[gw2] [ 86%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_seek 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_empty_roundtrip 
+[gw3] [ 86%] PASSED tests/test_decompressor_decompress.py::TestDecompressor_decompress::test_stupidly_large_output_buffer 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_close 
+[gw3] [ 86%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_close 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_close_closefd_false 
+[gw3] [ 87%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_close_closefd_false 
+[gw2] [ 87%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_empty_roundtrip 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_fileno_file 
+[gw2] [ 87%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_fileno_file 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_after_exit 
+[gw1] [ 88%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_after_exit 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_input_types 
+[gw1] [ 88%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_input_types 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_io_api 
+[gw1] [ 88%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_io_api 
+tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_stream_small_chunks 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_dictionary 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_large_roundtrip 
+[gw0] [ 89%] PASSED tests/test_decompressor_stream_reader.py::TestDecompressor_stream_reader::test_read_stream_small_chunks 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_memory_size 
+[gw0] [ 89%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_memory_size 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_flush 
+[gw2] [ 89%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_flush 
+tests/test_estimate_sizes.py::TestSizes::test_decompression_size 
+[gw1] [ 90%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_large_roundtrip 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_multiple_calls 
+[gw3] [ 90%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_dictionary 
+[gw2] [ 90%] PASSED tests/test_estimate_sizes.py::TestSizes::test_decompression_size 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_write_exception 
+[gw3] [ 91%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_write_exception 
+tests/test_module_attributes.py::TestModuleAttributes::test_features 
+tests/test_module_attributes.py::TestModuleAttributes::test_constants 
+[gw2] [ 91%] PASSED tests/test_module_attributes.py::TestModuleAttributes::test_constants 
+tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_write_size 
+[gw3] [ 91%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_write_size 
+[gw1] [ 92%] PASSED tests/test_module_attributes.py::TestModuleAttributes::test_features 
+tests/test_open.py::TestOpen::test_read_binary_filename 
+[gw2] [ 92%] PASSED tests/test_open.py::TestOpen::test_read_binary_filename 
+tests/test_open.py::TestOpen::test_read_binary_fileobj 
+[gw3] [ 92%] PASSED tests/test_open.py::TestOpen::test_read_binary_fileobj 
+tests/test_module_attributes.py::TestModuleAttributes::test_version 
+[gw1] [ 93%] PASSED tests/test_module_attributes.py::TestModuleAttributes::test_version 
+tests/test_open.py::TestOpen::test_read_text_filename 
+[gw2] [ 93%] PASSED tests/test_open.py::TestOpen::test_read_text_filename 
+tests/test_open.py::TestOpen::test_read_text_fileobj 
+tests/test_open.py::TestOpen::test_write_binary_filename 
+tests/test_open.py::TestOpen::test_write_binary_fileobj 
+[gw2] [ 93%] PASSED tests/test_open.py::TestOpen::test_write_binary_fileobj 
+[gw3] [ 94%] PASSED tests/test_open.py::TestOpen::test_read_text_fileobj 
+[gw1] [ 94%] PASSED tests/test_open.py::TestOpen::test_write_binary_filename 
+tests/test_train_dictionary.py::TestTrainDictionary::test_bad_args 
+[gw2] [ 94%] PASSED tests/test_train_dictionary.py::TestTrainDictionary::test_bad_args 
+tests/test_open.py::TestOpen::test_write_text_filename 
+tests/test_open.py::TestOpen::test_write_text_fileobj 
+[gw1] [ 95%] PASSED tests/test_open.py::TestOpen::test_write_text_fileobj 
+[gw3] [ 95%] PASSED tests/test_open.py::TestOpen::test_write_text_filename 
+tests/test_train_dictionary.py::TestTrainDictionary::test_basic 
+tests/test_train_dictionary.py::TestTrainDictionary::test_no_args 
+[gw3] [ 95%] PASSED tests/test_train_dictionary.py::TestTrainDictionary::test_no_args 
+tests/test_train_dictionary.py::TestTrainDictionary::test_no_params 
+tests/test_train_dictionary.py::TestTrainDictionary::test_optimize_d 
+[gw2] [ 96%] PASSED tests/test_train_dictionary.py::TestTrainDictionary::test_basic 
+tests/test_train_dictionary.py::TestTrainDictionary::test_optimize 
+[gw0] [ 96%] PASSED tests/test_decompressor_stream_writer.py::TestDecompressor_stream_writer::test_multiple_calls 
+tests/test_module_attributes.py::TestModuleAttributes::test_hasattr 
+[gw0] [ 96%] PASSED tests/test_module_attributes.py::TestModuleAttributes::test_hasattr 
+tests/test_train_dictionary.py::TestCompressionDict::test_precompute_compress_rawcontent 
+[gw0] [ 97%] PASSED tests/test_train_dictionary.py::TestCompressionDict::test_precompute_compress_rawcontent 
+tests/test_utility.py::TestCompress::test_simple 
+[gw0] [ 97%] PASSED tests/test_utility.py::TestCompress::test_simple 
+tests/test_utility.py::TestDecompress::test_simple 
+[gw0] [ 97%] PASSED tests/test_utility.py::TestDecompress::test_simple 
+[gw1] [ 98%] PASSED tests/test_train_dictionary.py::TestTrainDictionary::test_no_params 
+tests/test_train_dictionary.py::TestTrainDictionary::test_set_dict_id 
+[gw2] [ 98%] PASSED tests/test_train_dictionary.py::TestTrainDictionary::test_optimize 
+tests/test_train_dictionary.py::TestCompressionDict::test_bad_precompute_compress 
+[gw3] [ 98%] PASSED tests/test_train_dictionary.py::TestTrainDictionary::test_optimize_d 
+tests/test_train_dictionary.py::TestCompressionDict::test_bad_mode 
+[gw1] [ 99%] PASSED tests/test_train_dictionary.py::TestTrainDictionary::test_set_dict_id 
+[gw2] [ 99%] PASSED tests/test_train_dictionary.py::TestCompressionDict::test_bad_precompute_compress 
+[gw3] [100%] PASSED tests/test_train_dictionary.py::TestCompressionDict::test_bad_mode 
+
+============== 226 passed, 69 skipped, 8 subtests passed in 1.64s ==============
+    + rm -rf /tmp/tmp.WnkHTuXvq6
+    + mkdir -p /output
+    + mv /tmp/cibuildwheel/repaired_wheel/zstandard-0.26.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl /output
+
+                                                                       ✓ 5.58s
+
+✓ cp313-manylinux_x86_64 finished in a minute
+Copying wheels back to host...
+
++ docker cp cibuildwheel-ee0d13b0-50b9-4112-8827-63eb6327becf:/output/. /srv/manylinux-trial/tmp/zstandard.yrrpwlax/stock/wheelhouse
+
+                                                                       ✓ 0.02s
+
+1 wheel produced in 2 minutes
+
+  cp313-manylinux_x86_64: zstandard-0.26.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 5.6 MB in a minute, SHA256=4404f92c28f87f7c509431843d588981a084b6000750a14a3755ac07d5088b20
+

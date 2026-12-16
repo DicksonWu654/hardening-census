@@ -1,0 +1,632 @@
+{
+  "name": "websockets",
+  "paired_import_timings": {
+    "cpu": 0,
+    "module": "websockets.speedups",
+    "now_median_ns": 19770682,
+    "paired_median_delta_ns": 94991,
+    "paired_median_delta_percent": 0.48278355255730876,
+    "pairs": [
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 29489569,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 23815445,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 20105575,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 28747672,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 27289849,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 28942855,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 20122223,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19681124,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19905708,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19649940,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19624244,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19514070,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19512686,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19097814,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19358650,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19704707,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 24203599,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19847348,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 27866965,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19282088,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 27440533,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 28037547,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 27678088,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 27647099,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19608450,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19491664,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19465136,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19717307,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19356357,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19188863,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19193110,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19841995,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19259624,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19479902,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19222549,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18971325,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19746930,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19671006,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19676601,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19511128,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19572897,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19815096,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19961795,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19946882,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 20432580,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19583951,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19855839,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19864311,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 20218270,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19426118,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19146446,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19816516,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19770682,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19675691,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19907896,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19929589,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19477539,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19616460,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19702472,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18917667,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 19989985,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/now/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 18901652,
+          "module_file": "/var/tmp/tmp.J3S85py5C9/stock/lib/python3.13/site-packages/websockets/speedups.cpython-313-x86_64-linux-gnu.so"
+        }
+      }
+    ],
+    "stock_median_ns": 19675691
+  },
+  "regression_classification": "test_image_failure_needs_root_cause",
+  "specs_default_now": {
+    "auditwheel_repair": {
+      "cibuildwheel_repair_step": "ok",
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}",
+        "+ sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/websockets-17.4-cp313-cp313-linux_x86_64.whl'",
+        "Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/websockets-17.4-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
+      ],
+      "status": "ok"
+    },
+    "build": {
+      "status": "ok"
+    },
+    "cibuildwheel": "fail",
+    "errors": [
+      "py: commands[0] /project> python -W error::DeprecationWarning -W error::PendingDeprecationWarning -X context_aware_warnings=0 -m unittest",
+      "AssertionError: 3 != 2",
+      "FAILED (failures=1, skipped=101)",
+      "py: exit 1 (107.85 seconds) /project> python -W error::DeprecationWarning -W error::PendingDeprecationWarning -X context_aware_warnings=0 -m unittest pid=140",
+      "evaluation failed :( (111.09 seconds)",
+      "cibuildwheel: error: Command ['sh', '-c', 'tox -c /project/tox.ini -e py --installpkg /tmp/cibuildwheel/repaired_wheel/websockets-17.4-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl'] failed with code 1."
+    ],
+    "exit_code": 1,
+    "log": "logs/websockets-now.log",
+    "repaired_wheel": {
+      "bytes": 226374,
+      "elf": [
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "929eb1662f0014543441d8a12af6b996233ad73c"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "websockets/speedups.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "4c09e7a49a0e6a05091e882c7261a48214c1866a3a291a454ea0573e03003951",
+          "size": 37968,
+          "soname": null
+        }
+      ],
+      "filename": "websockets-17.4-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+      "sha256": "f1de07fa761b42ab16fadb721fb0d49f450183b2a080670f15115a08b70dc8e7"
+    },
+    "tests": {
+      "status": "fail",
+      "summaries": [
+        "Ran 3143 tests in 107.343s"
+      ]
+    },
+    "wheel_size_bytes": 226374
+  },
+  "stock": {
+    "auditwheel_repair": {
+      "cibuildwheel_repair_step": "ok",
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}",
+        "+ sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/websockets-17.4-cp313-cp313-linux_x86_64.whl'",
+        "Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/websockets-17.4-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
+      ],
+      "status": "ok"
+    },
+    "build": {
+      "status": "ok"
+    },
+    "cibuildwheel": "ok",
+    "errors": [],
+    "exit_code": 0,
+    "log": "logs/websockets-stock.log",
+    "repaired_wheel": {
+      "bytes": 226383,
+      "elf": [
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "d8fc29548e1f425e4e6fe640f04d1fc821c7289e"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "websockets/speedups.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "08e2994ada9f248f355ba6b3869ef1caee8101f9b122e00fd2c7c46ec69d91c3",
+          "size": 38136,
+          "soname": null
+        }
+      ],
+      "filename": "websockets-17.4-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+      "sha256": "c51c3813f45b0a07b7bef6ffaa48238393883fb4db7b3729341c74f11c75de5a"
+    },
+    "tests": {
+      "status": "ok",
+      "summaries": [
+        "Ran 3143 tests in 108.473s",
+        "OK (skipped=101)"
+      ]
+    },
+    "wheel_size_bytes": 226383
+  },
+  "wheel_size_delta_bytes": -9,
+  "wheel_size_delta_percent": -0.003975563536129378
+}

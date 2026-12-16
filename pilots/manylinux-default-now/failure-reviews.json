@@ -1,0 +1,22 @@
+{
+  "aiohttp": {
+    "failure_root_cause": "The project's Linux CI command ran against both repaired wheels. The root container user can access the chmod-restricted test fixtures. Three static file and directory permission cases on each image received HTTP 200 or 404 where they expected 403. Each side passed the same 5,728 other tests.",
+    "regression_classification": "matched_root_container_permissions"
+  },
+  "pillow": {
+    "failure_root_cause": "The initial specs-side dependency setup failed with `fatal: unable to access 'https://code.videolan.org/videolan/dav1d.git/': The requested URL returned error: 502` before linking Pillow. Stock fetched dav1d 1.5.3 at b546257f770768b2c88258c533da38b91a06f737. The VideoLAN endpoint also returned 502 when queried independently. The successful retry used the GitHub mirror of that tag on both sides.",
+    "regression_classification": "external_dependency_download_failed"
+  },
+  "psutil": {
+    "failure_root_cause": "Both wheels passed repair and ABI3 audit. The original runs stopped because pytest 9.2.0 rejected `verbosity_subtests = \"0\"`. A pytest 8.4.2 constraint let the unchanged suite run. Both images then failed `test_interrupts` and `test_cpu_affinity`. The interrupt discrepancy is consistent with procps-ng 3.3.15's 32-bit counter wrapping. The values from `vmstat -s` were within 150 interrupts of the full `/proc/stat` counter modulo 2^32. The affinity test requests CPU 0, outside the lane's CPUs 4–7, and raises `ValueError: CPU number 0 is not eligible; choose between [4, 5, 6, 7]` on both images.",
+    "regression_classification": "matched_host_and_cpu_affinity_failures"
+  },
+  "uvloop": {
+    "failure_root_cause": "The original specs-side run failed at `test_dns.Test_AIO_DNS.test_getaddrinfo_1` with `socket.gaierror: [Errno -2] Name or service not known` resolving example.com. The traceback is from CPython's `socket.getaddrinfo` comparator, before the uvloop call. Stock passed that run, and the unchanged retry passed on both images.",
+    "regression_classification": "external_dns_failure_in_cpython_control"
+  },
+  "websockets": {
+    "failure_root_cause": "The original specs run failed `tests.sync.test_client.ClientTests.test_reconnect` with `AssertionError: 3 != 2`. The suite sets the same duration for the intentional server delay and `open_timeout`, so scheduling can change whether the first connection completes. Stock passed the original run. Both images passed the full 3,143-test replay and every isolated replay. The failure did not reproduce.",
+    "regression_classification": "timing_sensitive_failure_not_reproduced"
+  }
+}

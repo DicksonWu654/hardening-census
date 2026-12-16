@@ -1,0 +1,2496 @@
+["docker", "run", "--rm", "--platform=linux/amd64", "--pull=never", "--cpus=4", "--cpuset-cpus=0,1,2,3", "--label=org.hardening-census.trial=psycopg2-binary", "--mount", "type=bind,source=/srv/manylinux-trial/tmp/psycopg2-binary.2bc4all4/src,target=/project,readonly", "--mount", "type=bind,source=/srv/manylinux-trial/tmp/psycopg2-binary.2bc4all4/libpq,target=/host/tmp/libpq.build", "--env", "LIBPQ_BUILD_PREFIX=/host/tmp/libpq.build", "--env", "LIBPQ_VERSION=17.11", "--env", "OPENSSL_VERSION=3.5.8", "--env", "MAKEFLAGS=-j4", "--env", "TMPDIR=/var/tmp", "--workdir", "/var/tmp", "quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e", "bash", "-euc", "trap 'chown -R 1001:1001 /host/tmp/libpq.build' EXIT; bash /project/scripts/build/build_libpq.sh"]
+AlmaLinux 8 - BaseOS                             58 MB/s | 127 MB     00:02    
+AlmaLinux 8 - AppStream                          49 MB/s |  37 MB     00:00    
+AlmaLinux 8 - Extras                            115 kB/s |  24 kB     00:00    
+AlmaLinux 8 - PowerTools                         20 MB/s | 7.5 MB     00:00    
+Extra Packages for Enterprise Linux 8 - x86_64   19 MB/s |  14 MB     00:00    
+Dependencies resolved.
+================================================================================
+ Package             Arch        Version                      Repository   Size
+================================================================================
+Upgrading:
+ dbus                x86_64      1:1.12.8-29.el8_10           baseos       42 k
+ dbus-common         noarch      1:1.12.8-29.el8_10           baseos       46 k
+ dbus-daemon         x86_64      1:1.12.8-29.el8_10           baseos      240 k
+ dbus-libs           x86_64      1:1.12.8-29.el8_10           baseos      184 k
+ dbus-tools          x86_64      1:1.12.8-29.el8_10           baseos       85 k
+ expat               x86_64      2.5.0-12.el8_10              baseos      136 k
+ expat-devel         x86_64      2.5.0-12.el8_10              baseos       65 k
+ kernel-headers      x86_64      4.18.0-553.198.1.el8_10      baseos       12 M
+ python3-rpm         x86_64      4.14.3-36.el8_10             baseos      155 k
+ rpm                 x86_64      4.14.3-36.el8_10             baseos      545 k
+ rpm-build-libs      x86_64      4.14.3-36.el8_10             baseos      157 k
+ rpm-libs            x86_64      4.14.3-36.el8_10             baseos      348 k
+
+Transaction Summary
+================================================================================
+Upgrade  12 Packages
+
+Total download size: 14 M
+Downloading Packages:
+(1/12): dbus-1.12.8-29.el8_10.x86_64.rpm        473 kB/s |  42 kB     00:00    
+(2/12): dbus-common-1.12.8-29.el8_10.noarch.rpm 418 kB/s |  46 kB     00:00    
+(3/12): dbus-daemon-1.12.8-29.el8_10.x86_64.rpm 1.8 MB/s | 240 kB     00:00    
+(4/12): dbus-libs-1.12.8-29.el8_10.x86_64.rpm   2.6 MB/s | 184 kB     00:00    
+(5/12): expat-2.5.0-12.el8_10.x86_64.rpm        4.2 MB/s | 136 kB     00:00    
+(6/12): dbus-tools-1.12.8-29.el8_10.x86_64.rpm  1.5 MB/s |  85 kB     00:00    
+(7/12): expat-devel-2.5.0-12.el8_10.x86_64.rpm  2.6 MB/s |  65 kB     00:00    
+(8/12): python3-rpm-4.14.3-36.el8_10.x86_64.rpm 5.3 MB/s | 155 kB     00:00    
+(9/12): rpm-build-libs-4.14.3-36.el8_10.x86_64. 4.7 MB/s | 157 kB     00:00    
+(10/12): rpm-4.14.3-36.el8_10.x86_64.rpm        8.9 MB/s | 545 kB     00:00    
+(11/12): rpm-libs-4.14.3-36.el8_10.x86_64.rpm   8.7 MB/s | 348 kB     00:00    
+(12/12): kernel-headers-4.18.0-553.198.1.el8_10  39 MB/s |  12 MB     00:00    
+--------------------------------------------------------------------------------
+Total                                            25 MB/s |  14 MB     00:00     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Running scriptlet: expat-2.5.0-12.el8_10.x86_64                           1/1 
+  Upgrading        : expat-2.5.0-12.el8_10.x86_64                          1/24 
+  Upgrading        : dbus-libs-1:1.12.8-29.el8_10.x86_64                   2/24 
+  Running scriptlet: dbus-libs-1:1.12.8-29.el8_10.x86_64                   2/24 
+  Upgrading        : dbus-tools-1:1.12.8-29.el8_10.x86_64                  3/24 
+  Upgrading        : rpm-libs-4.14.3-36.el8_10.x86_64                      4/24 
+  Running scriptlet: rpm-libs-4.14.3-36.el8_10.x86_64                      4/24 
+  Upgrading        : rpm-4.14.3-36.el8_10.x86_64                           5/24 
+  Upgrading        : rpm-build-libs-4.14.3-36.el8_10.x86_64                6/24 
+  Running scriptlet: rpm-build-libs-4.14.3-36.el8_10.x86_64                6/24 
+  Upgrading        : dbus-common-1:1.12.8-29.el8_10.noarch                 7/24 
+  Running scriptlet: dbus-daemon-1:1.12.8-29.el8_10.x86_64                 8/24 
+  Upgrading        : dbus-daemon-1:1.12.8-29.el8_10.x86_64                 8/24 
+  Running scriptlet: dbus-daemon-1:1.12.8-29.el8_10.x86_64                 8/24 
+  Upgrading        : dbus-1:1.12.8-29.el8_10.x86_64                        9/24 
+  Upgrading        : python3-rpm-4.14.3-36.el8_10.x86_64                  10/24 
+  Upgrading        : expat-devel-2.5.0-12.el8_10.x86_64                   11/24 
+  Upgrading        : kernel-headers-4.18.0-553.198.1.el8_10.x86_64        12/24 
+  Cleanup          : expat-devel-2.5.0-10.el8_10.x86_64                   13/24 
+  Cleanup          : dbus-1:1.12.8-28.el8_10.x86_64                       14/24 
+  Cleanup          : kernel-headers-4.18.0-553.197.1.el8_10.x86_64        15/24 
+  Running scriptlet: dbus-daemon-1:1.12.8-28.el8_10.x86_64                16/24 
+  Cleanup          : dbus-daemon-1:1.12.8-28.el8_10.x86_64                16/24 
+  Running scriptlet: dbus-daemon-1:1.12.8-28.el8_10.x86_64                16/24 
+  Cleanup          : python3-rpm-4.14.3-34.el8_10.x86_64                  17/24 
+  Cleanup          : dbus-tools-1:1.12.8-28.el8_10.x86_64                 18/24 
+  Cleanup          : dbus-common-1:1.12.8-28.el8_10.noarch                19/24 
+  Cleanup          : rpm-build-libs-4.14.3-34.el8_10.x86_64               20/24 
+  Running scriptlet: rpm-build-libs-4.14.3-34.el8_10.x86_64               20/24 
+  Cleanup          : rpm-4.14.3-34.el8_10.x86_64                          21/24 
+  Cleanup          : rpm-libs-4.14.3-34.el8_10.x86_64                     22/24 
+  Running scriptlet: rpm-libs-4.14.3-34.el8_10.x86_64                     22/24 
+  Cleanup          : dbus-libs-1:1.12.8-28.el8_10.x86_64                  23/24 
+  Running scriptlet: dbus-libs-1:1.12.8-28.el8_10.x86_64                  23/24 
+  Cleanup          : expat-2.5.0-10.el8_10.x86_64                         24/24 
+  Running scriptlet: expat-2.5.0-10.el8_10.x86_64                         24/24 
+  Verifying        : dbus-1:1.12.8-29.el8_10.x86_64                        1/24 
+  Verifying        : dbus-1:1.12.8-28.el8_10.x86_64                        2/24 
+  Verifying        : dbus-common-1:1.12.8-29.el8_10.noarch                 3/24 
+  Verifying        : dbus-common-1:1.12.8-28.el8_10.noarch                 4/24 
+  Verifying        : dbus-daemon-1:1.12.8-29.el8_10.x86_64                 5/24 
+  Verifying        : dbus-daemon-1:1.12.8-28.el8_10.x86_64                 6/24 
+  Verifying        : dbus-libs-1:1.12.8-29.el8_10.x86_64                   7/24 
+  Verifying        : dbus-libs-1:1.12.8-28.el8_10.x86_64                   8/24 
+  Verifying        : dbus-tools-1:1.12.8-29.el8_10.x86_64                  9/24 
+  Verifying        : dbus-tools-1:1.12.8-28.el8_10.x86_64                 10/24 
+  Verifying        : expat-2.5.0-12.el8_10.x86_64                         11/24 
+  Verifying        : expat-2.5.0-10.el8_10.x86_64                         12/24 
+  Verifying        : expat-devel-2.5.0-12.el8_10.x86_64                   13/24 
+  Verifying        : expat-devel-2.5.0-10.el8_10.x86_64                   14/24 
+  Verifying        : kernel-headers-4.18.0-553.198.1.el8_10.x86_64        15/24 
+  Verifying        : kernel-headers-4.18.0-553.197.1.el8_10.x86_64        16/24 
+  Verifying        : python3-rpm-4.14.3-36.el8_10.x86_64                  17/24 
+  Verifying        : python3-rpm-4.14.3-34.el8_10.x86_64                  18/24 
+  Verifying        : rpm-4.14.3-36.el8_10.x86_64                          19/24 
+  Verifying        : rpm-4.14.3-34.el8_10.x86_64                          20/24 
+  Verifying        : rpm-build-libs-4.14.3-36.el8_10.x86_64               21/24 
+  Verifying        : rpm-build-libs-4.14.3-34.el8_10.x86_64               22/24 
+  Verifying        : rpm-libs-4.14.3-36.el8_10.x86_64                     23/24 
+  Verifying        : rpm-libs-4.14.3-34.el8_10.x86_64                     24/24 
+
+Upgraded:
+  dbus-1:1.12.8-29.el8_10.x86_64                                                
+  dbus-common-1:1.12.8-29.el8_10.noarch                                         
+  dbus-daemon-1:1.12.8-29.el8_10.x86_64                                         
+  dbus-libs-1:1.12.8-29.el8_10.x86_64                                           
+  dbus-tools-1:1.12.8-29.el8_10.x86_64                                          
+  expat-2.5.0-12.el8_10.x86_64                                                  
+  expat-devel-2.5.0-12.el8_10.x86_64                                            
+  kernel-headers-4.18.0-553.198.1.el8_10.x86_64                                 
+  python3-rpm-4.14.3-36.el8_10.x86_64                                           
+  rpm-4.14.3-36.el8_10.x86_64                                                   
+  rpm-build-libs-4.14.3-36.el8_10.x86_64                                        
+  rpm-libs-4.14.3-36.el8_10.x86_64                                              
+
+Complete!
+Last metadata expiration check: 0:00:09 ago on Wed 16 Dec 2026 05:36:16 PM UTC.
+Package zlib-devel-1.2.11-25.el8.x86_64 is already installed.
+Dependencies resolved.
+=============================================================================================
+ Package                        Arch    Version                              Repo        Size
+=============================================================================================
+Installing:
+ cyrus-sasl-devel               x86_64  2.1.27-6.el8_5                       baseos     127 k
+ flex                           x86_64  2.6.1-9.el8                          appstream  319 k
+ krb5-devel                     x86_64  1.18.2-34.el8_10.1                   baseos     566 k
+ pam-devel                      x86_64  1.3.1-40.el8_10                      baseos     212 k
+ perl                           x86_64  4:5.26.3-423.el8_10.1                appstream   72 k
+ perl-IPC-Cmd                   noarch  2:1.02-1.el8                         appstream   43 k
+ perl-Time-Piece                x86_64  1.31-423.el8_10.1                    appstream   97 k
+Installing dependencies:
+ annobin                        x86_64  13.29-1.el8_10                       baseos     801 k
+ cyrus-sasl                     x86_64  2.1.27-6.el8_5                       baseos      95 k
+ dwz                            x86_64  0.12-10.el8                          appstream  108 k
+ efi-srpm-macros                noarch  3-3.el8                              appstream   21 k
+ gcc-plugin-annobin             x86_64  8.5.0-31.el8_10.alma.1               baseos      39 k
+ ghc-srpm-macros                noarch  1.4.2-7.el8                          appstream  9.2 k
+ go-srpm-macros                 noarch  2-17.el8                             appstream   12 k
+ keyutils-libs-devel            x86_64  1.5.10-9.el8                         baseos      47 k
+ libcom_err-devel               x86_64  1.45.6-7.el8_10                      baseos      38 k
+ libkadm5                       x86_64  1.18.2-34.el8_10.1                   baseos     192 k
+ libselinux-devel               x86_64  2.9-11.el8_10                        baseos     199 k
+ libsepol-devel                 x86_64  2.9-3.el8                            baseos      86 k
+ libverto-devel                 x86_64  0.3.2-2.el8                          baseos      17 k
+ ocaml-srpm-macros              noarch  5-4.el8                              appstream  9.2 k
+ openblas-srpm-macros           noarch  2-2.el8                              appstream  7.8 k
+ pcre2-devel                    x86_64  10.32-4.el8_10                       baseos     604 k
+ pcre2-utf16                    x86_64  10.32-4.el8_10                       baseos     228 k
+ pcre2-utf32                    x86_64  10.32-4.el8_10                       baseos     220 k
+ perl-Algorithm-Diff            noarch  1.1903-9.el8                         baseos      51 k
+ perl-Archive-Tar               noarch  2.30-3.el8_10                        baseos      79 k
+ perl-Archive-Zip               noarch  1.60-3.el8                           appstream  108 k
+ perl-Attribute-Handlers        noarch  0.99-423.el8_10.1                    appstream   89 k
+ perl-B-Debug                   noarch  1.26-2.el8                           appstream   26 k
+ perl-CPAN                      noarch  2.18-402.el8_10                      appstream  574 k
+ perl-CPAN-Meta                 noarch  2.150010-396.el8                     appstream  191 k
+ perl-CPAN-Meta-Requirements    noarch  2.140-396.el8                        appstream   37 k
+ perl-CPAN-Meta-YAML            noarch  0.018-397.el8                        appstream   33 k
+ perl-Compress-Bzip2            x86_64  2.26-6.el8                           appstream   72 k
+ perl-Compress-Raw-Bzip2        x86_64  2.081-1.el8                          baseos      40 k
+ perl-Compress-Raw-Zlib         x86_64  2.081-1.el8                          baseos      68 k
+ perl-Config-Perl-V             noarch  0.30-1.el8                           appstream   22 k
+ perl-DB_File                   x86_64  1.842-1.el8                          appstream   83 k
+ perl-Data-OptList              noarch  0.110-6.el8                          appstream   31 k
+ perl-Data-Section              noarch  0.200007-3.el8                       appstream   30 k
+ perl-Devel-PPPort              x86_64  3.36-5.el8                           appstream  118 k
+ perl-Devel-Peek                x86_64  1.26-423.el8_10.1                    appstream   93 k
+ perl-Devel-SelfStubber         noarch  1.06-423.el8_10.1                    appstream   75 k
+ perl-Devel-Size                x86_64  0.81-2.el8                           appstream   34 k
+ perl-Digest-SHA                x86_64  1:6.02-1.el8                         appstream   66 k
+ perl-Encode-devel              x86_64  4:2.97-3.el8                         appstream   38 k
+ perl-Env                       noarch  1.04-395.el8                         appstream   21 k
+ perl-ExtUtils-CBuilder         noarch  1:0.280230-2.el8                     appstream   48 k
+ perl-ExtUtils-Command          noarch  1:7.34-1.el8                         appstream   19 k
+ perl-ExtUtils-Embed            noarch  1.34-423.el8_10.1                    appstream   79 k
+ perl-ExtUtils-Install          noarch  2.14-4.el8                           appstream   46 k
+ perl-ExtUtils-MM-Utils         noarch  1:7.34-1.el8                         appstream   16 k
+ perl-ExtUtils-MakeMaker        noarch  1:7.34-1.el8                         appstream  300 k
+ perl-ExtUtils-Manifest         noarch  1.70-395.el8                         appstream   36 k
+ perl-ExtUtils-Miniperl         noarch  1.06-423.el8_10.1                    appstream   76 k
+ perl-ExtUtils-ParseXS          noarch  1:3.35-2.el8                         appstream   83 k
+ perl-File-Fetch                noarch  0.56-2.el8                           appstream   33 k
+ perl-File-HomeDir              noarch  1.002-4.el8                          appstream   61 k
+ perl-File-Which                noarch  1.22-2.el8                           appstream   23 k
+ perl-Filter                    x86_64  2:1.58-2.el8                         appstream   82 k
+ perl-Filter-Simple             noarch  0.94-2.el8                           appstream   29 k
+ perl-IO-Compress               noarch  2.081-2.el8_10                       baseos     257 k
+ perl-IO-Zlib                   noarch  1:1.10-423.el8_10.1                  baseos      80 k
+ perl-IPC-SysV                  x86_64  2.07-397.el8                         appstream   43 k
+ perl-IPC-System-Simple         noarch  1.25-17.el8                          appstream   43 k
+ perl-JSON-PP                   noarch  1:2.97.001-3.el8                     appstream   68 k
+ perl-Locale-Codes              noarch  3.57-1.el8                           appstream  311 k
+ perl-Locale-Maketext           noarch  1.28-396.el8                         appstream   99 k
+ perl-Locale-Maketext-Simple    noarch  1:0.21-423.el8_10.1                  appstream   78 k
+ perl-MRO-Compat                noarch  0.13-4.el8                           appstream   24 k
+ perl-Math-BigInt               noarch  1:1.9998.11-7.el8                    baseos     195 k
+ perl-Math-BigInt-FastCalc      x86_64  0.500.600-6.el8                      appstream   27 k
+ perl-Math-BigRat               noarch  0.2614-1.el8                         appstream   40 k
+ perl-Math-Complex              noarch  1.59-423.el8_10.1                    baseos     108 k
+ perl-Memoize                   noarch  1.03-423.el8_10.1                    appstream  118 k
+ perl-Module-Build              noarch  2:0.42.24-5.el8                      appstream  273 k
+ perl-Module-CoreList           noarch  1:5.20181130-1.el8                   appstream   87 k
+ perl-Module-CoreList-tools     noarch  1:5.20181130-1.el8                   appstream   22 k
+ perl-Module-Load               noarch  1:0.32-395.el8                       appstream   18 k
+ perl-Module-Load-Conditional   noarch  0.68-395.el8                         appstream   24 k
+ perl-Module-Loaded             noarch  1:0.08-423.el8_10.1                  appstream   74 k
+ perl-Module-Metadata           noarch  1.000033-395.el8                     appstream   44 k
+ perl-Net-Ping                  noarch  2.55-423.el8_10.1                    appstream  101 k
+ perl-Package-Generator         noarch  1.106-11.el8                         appstream   27 k
+ perl-Params-Check              noarch  1:0.38-395.el8                       appstream   23 k
+ perl-Params-Util               x86_64  1.07-22.el8                          appstream   44 k
+ perl-Perl-OSType               noarch  1.010-396.el8                        appstream   29 k
+ perl-PerlIO-via-QuotedPrint    noarch  0.08-395.el8                         appstream   13 k
+ perl-Pod-Checker               noarch  4:1.73-395.el8                       appstream   33 k
+ perl-Pod-Html                  noarch  1.22.02-423.el8_10.1                 appstream   87 k
+ perl-Pod-Parser                noarch  1.63-396.el8                         appstream  108 k
+ perl-SelfLoader                noarch  1.23-423.el8_10.1                    appstream   83 k
+ perl-Software-License          noarch  0.103013-2.el8                       appstream  138 k
+ perl-Sub-Exporter              noarch  0.987-15.el8                         appstream   73 k
+ perl-Sub-Install               noarch  0.928-14.el8                         appstream   27 k
+ perl-Sys-Syslog                x86_64  0.35-397.el8                         appstream   50 k
+ perl-Test                      noarch  1.30-423.el8_10.1                    appstream   90 k
+ perl-Test-Harness              noarch  1:3.42-1.el8                         appstream  279 k
+ perl-Test-Simple               noarch  1:1.302135-1.el8                     appstream  516 k
+ perl-Text-Balanced             noarch  2.03-395.el8                         appstream   58 k
+ perl-Text-Diff                 noarch  1.45-2.el8                           baseos      45 k
+ perl-Text-Glob                 noarch  0.11-4.el8                           appstream   17 k
+ perl-Text-Template             noarch  1.51-1.el8                           appstream   64 k
+ perl-Time-HiRes                x86_64  4:1.9758-2.el8                       appstream   60 k
+ perl-Unicode-Collate           x86_64  1.25-2.el8                           appstream  685 k
+ perl-autodie                   noarch  2.29-396.el8                         appstream   98 k
+ perl-bignum                    noarch  0.49-2.el8                           appstream   43 k
+ perl-devel                     x86_64  4:5.26.3-423.el8_10.1                appstream  599 k
+ perl-encoding                  x86_64  4:2.22-3.el8                         appstream   68 k
+ perl-experimental              noarch  0.019-2.el8                          appstream   23 k
+ perl-inc-latest                noarch  2:0.500-9.el8                        appstream   25 k
+ perl-libnetcfg                 noarch  4:5.26.3-423.el8_10.1                appstream   77 k
+ perl-local-lib                 noarch  2.000024-2.el8                       appstream   74 k
+ perl-open                      noarch  1.11-423.el8_10.1                    appstream   77 k
+ perl-perlfaq                   noarch  5.20180605-1.el8                     appstream  386 k
+ perl-srpm-macros               noarch  1-25.el8                             appstream   11 k
+ perl-utils                     noarch  5.26.3-423.el8_10.1                  appstream  129 k
+ perl-version                   x86_64  6:0.99.24-1.el8                      appstream   67 k
+ python-rpm-macros              noarch  3-45.el8                             appstream   15 k
+ python-srpm-macros             noarch  3-45.el8                             appstream   15 k
+ python3-pyparsing              noarch  2.1.10-7.el8                         baseos     142 k
+ python3-rpm-macros             noarch  3-45.el8                             appstream   14 k
+ qt5-srpm-macros                noarch  5.15.3-1.el8                         appstream  9.6 k
+ redhat-rpm-config              noarch  131-1.el8.alma                       appstream   90 k
+ rust-srpm-macros               noarch  5-2.el8                              appstream  9.1 k
+ systemtap-sdt-devel            x86_64  4.9-3.el8                            appstream   87 k
+ zip                            x86_64  3.0-23.el8                           baseos     270 k
+Installing weak dependencies:
+ perl-Encode-Locale             noarch  1.05-10.module_el8.5.0+2812+ed912d05 appstream   20 k
+ perl-TermReadKey               x86_64  2.37-7.el8                           appstream   40 k
+
+Transaction Summary
+=============================================================================================
+Install  130 Packages
+
+Total download size: 14 M
+Installed size: 35 M
+Downloading Packages:
+(1/130): cyrus-sasl-2.1.27-6.el8_5.x86_64.rpm   591 kB/s |  95 kB     00:00    
+(2/130): cyrus-sasl-devel-2.1.27-6.el8_5.x86_64 757 kB/s | 127 kB     00:00    
+(3/130): gcc-plugin-annobin-8.5.0-31.el8_10.alm 1.2 MB/s |  39 kB     00:00    
+(4/130): keyutils-libs-devel-1.5.10-9.el8.x86_6 1.3 MB/s |  47 kB     00:00    
+(5/130): annobin-13.29-1.el8_10.x86_64.rpm      3.7 MB/s | 801 kB     00:00    
+(6/130): libcom_err-devel-1.45.6-7.el8_10.x86_6 1.2 MB/s |  38 kB     00:00    
+(7/130): libkadm5-1.18.2-34.el8_10.1.x86_64.rpm 5.8 MB/s | 192 kB     00:00    
+(8/130): libsepol-devel-2.9-3.el8.x86_64.rpm    2.8 MB/s |  86 kB     00:00    
+(9/130): krb5-devel-1.18.2-34.el8_10.1.x86_64.r 5.7 MB/s | 566 kB     00:00    
+(10/130): libselinux-devel-2.9-11.el8_10.x86_64 3.1 MB/s | 199 kB     00:00    
+(11/130): libverto-devel-0.3.2-2.el8.x86_64.rpm 582 kB/s |  17 kB     00:00    
+(12/130): pam-devel-1.3.1-40.el8_10.x86_64.rpm  3.9 MB/s | 212 kB     00:00    
+(13/130): pcre2-utf16-10.32-4.el8_10.x86_64.rpm 4.6 MB/s | 228 kB     00:00    
+(14/130): pcre2-devel-10.32-4.el8_10.x86_64.rpm 8.1 MB/s | 604 kB     00:00    
+(15/130): pcre2-utf32-10.32-4.el8_10.x86_64.rpm 5.8 MB/s | 220 kB     00:00    
+(16/130): perl-Algorithm-Diff-1.1903-9.el8.noar 1.4 MB/s |  51 kB     00:00    
+(17/130): perl-Archive-Tar-2.30-3.el8_10.noarch 2.3 MB/s |  79 kB     00:00    
+(18/130): perl-Compress-Raw-Bzip2-2.081-1.el8.x 1.1 MB/s |  40 kB     00:00    
+(19/130): perl-Compress-Raw-Zlib-2.081-1.el8.x8 1.9 MB/s |  68 kB     00:00    
+(20/130): perl-IO-Compress-2.081-2.el8_10.noarc 7.1 MB/s | 257 kB     00:00    
+(21/130): perl-IO-Zlib-1.10-423.el8_10.1.noarch 2.8 MB/s |  80 kB     00:00    
+(22/130): perl-Math-BigInt-1.9998.11-7.el8.noar 5.8 MB/s | 195 kB     00:00    
+(23/130): perl-Math-Complex-1.59-423.el8_10.1.n 3.4 MB/s | 108 kB     00:00    
+(24/130): perl-Text-Diff-1.45-2.el8.noarch.rpm  1.5 MB/s |  45 kB     00:00    
+(25/130): python3-pyparsing-2.1.10-7.el8.noarch 4.5 MB/s | 142 kB     00:00    
+(26/130): zip-3.0-23.el8.x86_64.rpm             7.7 MB/s | 270 kB     00:00    
+(27/130): dwz-0.12-10.el8.x86_64.rpm            2.5 MB/s | 108 kB     00:00    
+(28/130): efi-srpm-macros-3-3.el8.noarch.rpm    501 kB/s |  21 kB     00:00    
+(29/130): flex-2.6.1-9.el8.x86_64.rpm           9.2 MB/s | 319 kB     00:00    
+(30/130): ghc-srpm-macros-1.4.2-7.el8.noarch.rp 337 kB/s | 9.2 kB     00:00    
+(31/130): go-srpm-macros-2-17.el8.noarch.rpm    388 kB/s |  12 kB     00:00    
+(32/130): ocaml-srpm-macros-5-4.el8.noarch.rpm  313 kB/s | 9.2 kB     00:00    
+(33/130): openblas-srpm-macros-2-2.el8.noarch.r 277 kB/s | 7.8 kB     00:00    
+(34/130): perl-5.26.3-423.el8_10.1.x86_64.rpm   2.4 MB/s |  72 kB     00:00    
+(35/130): perl-Archive-Zip-1.60-3.el8.noarch.rp 3.4 MB/s | 108 kB     00:00    
+(36/130): perl-Attribute-Handlers-0.99-423.el8_ 2.8 MB/s |  89 kB     00:00    
+(37/130): perl-B-Debug-1.26-2.el8.noarch.rpm    682 kB/s |  26 kB     00:00    
+(38/130): perl-CPAN-Meta-2.150010-396.el8.noarc 6.0 MB/s | 191 kB     00:00    
+(39/130): perl-CPAN-2.18-402.el8_10.noarch.rpm   13 MB/s | 574 kB     00:00    
+(40/130): perl-CPAN-Meta-Requirements-2.140-396 1.3 MB/s |  37 kB     00:00    
+(41/130): perl-CPAN-Meta-YAML-0.018-397.el8.noa 1.2 MB/s |  33 kB     00:00    
+(42/130): perl-Compress-Bzip2-2.26-6.el8.x86_64 2.3 MB/s |  72 kB     00:00    
+(43/130): perl-Config-Perl-V-0.30-1.el8.noarch. 797 kB/s |  22 kB     00:00    
+(44/130): perl-DB_File-1.842-1.el8.x86_64.rpm   2.8 MB/s |  83 kB     00:00    
+(45/130): perl-Data-OptList-0.110-6.el8.noarch. 1.1 MB/s |  31 kB     00:00    
+(46/130): perl-Data-Section-0.200007-3.el8.noar 1.0 MB/s |  30 kB     00:00    
+(47/130): perl-Devel-PPPort-3.36-5.el8.x86_64.r 3.9 MB/s | 118 kB     00:00    
+(48/130): perl-Devel-Peek-1.26-423.el8_10.1.x86 3.2 MB/s |  93 kB     00:00    
+(49/130): perl-Devel-SelfStubber-1.06-423.el8_1 2.6 MB/s |  75 kB     00:00    
+(50/130): perl-Devel-Size-0.81-2.el8.x86_64.rpm 1.1 MB/s |  34 kB     00:00    
+(51/130): perl-Digest-SHA-6.02-1.el8.x86_64.rpm 1.8 MB/s |  66 kB     00:00    
+(52/130): perl-Encode-Locale-1.05-10.module_el8 621 kB/s |  20 kB     00:00    
+(53/130): perl-Encode-devel-2.97-3.el8.x86_64.r 1.3 MB/s |  38 kB     00:00    
+(54/130): perl-Env-1.04-395.el8.noarch.rpm      763 kB/s |  21 kB     00:00    
+(55/130): perl-ExtUtils-CBuilder-0.280230-2.el8 1.7 MB/s |  48 kB     00:00    
+(56/130): perl-ExtUtils-Command-7.34-1.el8.noar 671 kB/s |  19 kB     00:00    
+(57/130): perl-ExtUtils-Embed-1.34-423.el8_10.1 2.7 MB/s |  79 kB     00:00    
+(58/130): perl-ExtUtils-Install-2.14-4.el8.noar 1.5 MB/s |  46 kB     00:00    
+(59/130): perl-ExtUtils-MM-Utils-7.34-1.el8.noa 545 kB/s |  16 kB     00:00    
+(60/130): perl-ExtUtils-MakeMaker-7.34-1.el8.no 8.9 MB/s | 300 kB     00:00    
+(61/130): perl-ExtUtils-Manifest-1.70-395.el8.n 1.3 MB/s |  36 kB     00:00    
+(62/130): perl-ExtUtils-Miniperl-1.06-423.el8_1 2.6 MB/s |  76 kB     00:00    
+(63/130): perl-ExtUtils-ParseXS-3.35-2.el8.noar 2.9 MB/s |  83 kB     00:00    
+(64/130): perl-File-Fetch-0.56-2.el8.noarch.rpm 1.1 MB/s |  33 kB     00:00    
+(65/130): perl-File-HomeDir-1.002-4.el8.noarch. 1.8 MB/s |  61 kB     00:00    
+(66/130): perl-File-Which-1.22-2.el8.noarch.rpm 716 kB/s |  23 kB     00:00    
+(67/130): perl-Filter-1.58-2.el8.x86_64.rpm     2.6 MB/s |  82 kB     00:00    
+(68/130): perl-Filter-Simple-0.94-2.el8.noarch. 914 kB/s |  29 kB     00:00    
+(69/130): perl-IPC-Cmd-1.02-1.el8.noarch.rpm    1.5 MB/s |  43 kB     00:00    
+(70/130): perl-IPC-SysV-2.07-397.el8.x86_64.rpm 1.5 MB/s |  43 kB     00:00    
+(71/130): perl-IPC-System-Simple-1.25-17.el8.no 1.5 MB/s |  43 kB     00:00    
+(72/130): perl-JSON-PP-2.97.001-3.el8.noarch.rp 2.4 MB/s |  68 kB     00:00    
+(73/130): perl-Locale-Codes-3.57-1.el8.noarch.r 8.7 MB/s | 311 kB     00:00    
+(74/130): perl-Locale-Maketext-1.28-396.el8.noa 3.0 MB/s |  99 kB     00:00    
+(75/130): perl-Locale-Maketext-Simple-0.21-423. 2.6 MB/s |  78 kB     00:00    
+(76/130): perl-MRO-Compat-0.13-4.el8.noarch.rpm 861 kB/s |  24 kB     00:00    
+(77/130): perl-Math-BigInt-FastCalc-0.500.600-6 963 kB/s |  27 kB     00:00    
+(78/130): perl-Math-BigRat-0.2614-1.el8.noarch. 1.4 MB/s |  40 kB     00:00    
+(79/130): perl-Memoize-1.03-423.el8_10.1.noarch 3.7 MB/s | 118 kB     00:00    
+(80/130): perl-Module-Build-0.42.24-5.el8.noarc 7.9 MB/s | 273 kB     00:00    
+(81/130): perl-Module-CoreList-5.20181130-1.el8 2.6 MB/s |  87 kB     00:00    
+(82/130): perl-Module-CoreList-tools-5.20181130 793 kB/s |  22 kB     00:00    
+(83/130): perl-Module-Load-0.32-395.el8.noarch. 674 kB/s |  18 kB     00:00    
+(84/130): perl-Module-Load-Conditional-0.68-395 886 kB/s |  24 kB     00:00    
+(85/130): perl-Module-Loaded-0.08-423.el8_10.1. 2.6 MB/s |  74 kB     00:00    
+(86/130): perl-Module-Metadata-1.000033-395.el8 1.6 MB/s |  44 kB     00:00    
+(87/130): perl-Net-Ping-2.55-423.el8_10.1.noarc 3.4 MB/s | 101 kB     00:00    
+(88/130): perl-Package-Generator-1.106-11.el8.n 962 kB/s |  27 kB     00:00    
+(89/130): perl-Params-Check-0.38-395.el8.noarch 858 kB/s |  23 kB     00:00    
+(90/130): perl-Params-Util-1.07-22.el8.x86_64.r 1.2 MB/s |  44 kB     00:00    
+(91/130): perl-Perl-OSType-1.010-396.el8.noarch 1.0 MB/s |  29 kB     00:00    
+(92/130): perl-PerlIO-via-QuotedPrint-0.08-395. 491 kB/s |  13 kB     00:00    
+(93/130): perl-Pod-Checker-1.73-395.el8.noarch. 1.1 MB/s |  33 kB     00:00    
+(94/130): perl-Pod-Html-1.22.02-423.el8_10.1.no 2.9 MB/s |  87 kB     00:00    
+(95/130): perl-Pod-Parser-1.63-396.el8.noarch.r 3.6 MB/s | 108 kB     00:00    
+(96/130): perl-SelfLoader-1.23-423.el8_10.1.noa 2.9 MB/s |  83 kB     00:00    
+(97/130): perl-Software-License-0.103013-2.el8. 4.2 MB/s | 138 kB     00:00    
+(98/130): perl-Sub-Exporter-0.987-15.el8.noarch 2.2 MB/s |  73 kB     00:00    
+(99/130): perl-Sub-Install-0.928-14.el8.noarch. 956 kB/s |  27 kB     00:00    
+(100/130): perl-Sys-Syslog-0.35-397.el8.x86_64. 1.6 MB/s |  50 kB     00:00    
+(101/130): perl-TermReadKey-2.37-7.el8.x86_64.r 1.3 MB/s |  40 kB     00:00    
+(102/130): perl-Test-1.30-423.el8_10.1.noarch.r 2.9 MB/s |  90 kB     00:00    
+(103/130): perl-Test-Harness-3.42-1.el8.noarch. 7.9 MB/s | 279 kB     00:00    
+(104/130): perl-Test-Simple-1.302135-1.el8.noar  12 MB/s | 516 kB     00:00    
+(105/130): perl-Text-Balanced-2.03-395.el8.noar 1.7 MB/s |  58 kB     00:00    
+(106/130): perl-Text-Glob-0.11-4.el8.noarch.rpm 622 kB/s |  17 kB     00:00    
+(107/130): perl-Text-Template-1.51-1.el8.noarch 2.2 MB/s |  64 kB     00:00    
+(108/130): perl-Time-HiRes-1.9758-2.el8.x86_64. 2.1 MB/s |  60 kB     00:00    
+(109/130): perl-Time-Piece-1.31-423.el8_10.1.x8 3.3 MB/s |  97 kB     00:00    
+(110/130): perl-autodie-2.29-396.el8.noarch.rpm 3.3 MB/s |  98 kB     00:00    
+(111/130): perl-Unicode-Collate-1.25-2.el8.x86_  16 MB/s | 685 kB     00:00    
+(112/130): perl-bignum-0.49-2.el8.noarch.rpm    1.5 MB/s |  43 kB     00:00    
+(113/130): perl-encoding-2.22-3.el8.x86_64.rpm  2.5 MB/s |  68 kB     00:00    
+(114/130): perl-devel-5.26.3-423.el8_10.1.x86_6  16 MB/s | 599 kB     00:00    
+(115/130): perl-experimental-0.019-2.el8.noarch 826 kB/s |  23 kB     00:00    
+(116/130): perl-inc-latest-0.500-9.el8.noarch.r 984 kB/s |  25 kB     00:00    
+(117/130): perl-libnetcfg-5.26.3-423.el8_10.1.n 2.8 MB/s |  77 kB     00:00    
+(118/130): perl-local-lib-2.000024-2.el8.noarch 2.3 MB/s |  74 kB     00:00    
+(119/130): perl-open-1.11-423.el8_10.1.noarch.r 2.9 MB/s |  77 kB     00:00    
+(120/130): perl-perlfaq-5.20180605-1.el8.noarch  12 MB/s | 386 kB     00:00    
+(121/130): perl-srpm-macros-1-25.el8.noarch.rpm 388 kB/s |  11 kB     00:00    
+(122/130): perl-utils-5.26.3-423.el8_10.1.noarc 4.7 MB/s | 129 kB     00:00    
+(123/130): perl-version-0.99.24-1.el8.x86_64.rp 2.3 MB/s |  67 kB     00:00    
+(124/130): python-rpm-macros-3-45.el8.noarch.rp 524 kB/s |  15 kB     00:00    
+(125/130): python-srpm-macros-3-45.el8.noarch.r 596 kB/s |  15 kB     00:00    
+(126/130): python3-rpm-macros-3-45.el8.noarch.r 565 kB/s |  14 kB     00:00    
+(127/130): redhat-rpm-config-131-1.el8.alma.noa 3.2 MB/s |  90 kB     00:00    
+(128/130): qt5-srpm-macros-5.15.3-1.el8.noarch. 218 kB/s | 9.6 kB     00:00    
+(129/130): rust-srpm-macros-5-2.el8.noarch.rpm  334 kB/s | 9.1 kB     00:00    
+(130/130): systemtap-sdt-devel-4.9-3.el8.x86_64 3.1 MB/s |  87 kB     00:00    
+--------------------------------------------------------------------------------
+Total                                           7.9 MB/s |  14 MB     00:01     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Installing       : perl-version-6:0.99.24-1.el8.x86_64                  1/130 
+  Installing       : perl-Time-HiRes-4:1.9758-2.el8.x86_64                2/130 
+  Installing       : perl-CPAN-Meta-Requirements-2.140-396.el8.noarch     3/130 
+  Installing       : perl-ExtUtils-ParseXS-1:3.35-2.el8.noarch            4/130 
+  Installing       : perl-ExtUtils-Manifest-1.70-395.el8.noarch           5/130 
+  Installing       : perl-Test-Harness-1:3.42-1.el8.noarch                6/130 
+  Installing       : perl-Module-CoreList-1:5.20181130-1.el8.noarch       7/130 
+  Installing       : perl-Module-Metadata-1.000033-395.el8.noarch         8/130 
+  Installing       : python-srpm-macros-3-45.el8.noarch                   9/130 
+  Installing       : perl-SelfLoader-1.23-423.el8_10.1.noarch            10/130 
+  Installing       : perl-Perl-OSType-1.010-396.el8.noarch               11/130 
+  Installing       : perl-Module-Load-1:0.32-395.el8.noarch              12/130 
+  Installing       : perl-Filter-2:1.58-2.el8.x86_64                     13/130 
+  Installing       : perl-Compress-Raw-Zlib-2.081-1.el8.x86_64           14/130 
+  Installing       : perl-encoding-4:2.22-3.el8.x86_64                   15/130 
+  Installing       : perl-Text-Balanced-2.03-395.el8.noarch              16/130 
+  Installing       : perl-Net-Ping-2.55-423.el8_10.1.noarch              17/130 
+  Installing       : perl-Sub-Install-0.928-14.el8.noarch                18/130 
+  Installing       : perl-Pod-Html-1.22.02-423.el8_10.1.noarch           19/130 
+  Installing       : perl-Params-Util-1.07-22.el8.x86_64                 20/130 
+  Installing       : perl-Locale-Maketext-1.28-396.el8.noarch            21/130 
+  Installing       : perl-Locale-Maketext-Simple-1:0.21-423.el8_10.1.    22/130 
+  Installing       : perl-Params-Check-1:0.38-395.el8.noarch             23/130 
+  Installing       : perl-Module-Load-Conditional-0.68-395.el8.noarch    24/130 
+  Installing       : perl-ExtUtils-Command-1:7.34-1.el8.noarch           25/130 
+  Installing       : perl-Digest-SHA-1:6.02-1.el8.x86_64                 26/130 
+  Installing       : perl-CPAN-Meta-YAML-0.018-397.el8.noarch            27/130 
+  Installing       : perl-Math-Complex-1.59-423.el8_10.1.noarch          28/130 
+  Installing       : perl-Math-BigInt-1:1.9998.11-7.el8.noarch           29/130 
+  Installing       : perl-JSON-PP-1:2.97.001-3.el8.noarch                30/130 
+  Installing       : perl-CPAN-Meta-2.150010-396.el8.noarch              31/130 
+  Installing       : perl-Math-BigRat-0.2614-1.el8.noarch                32/130 
+  Installing       : perl-Compress-Raw-Bzip2-2.081-1.el8.x86_64          33/130 
+  Installing       : perl-IO-Compress-2.081-2.el8_10.noarch              34/130 
+  Installing       : perl-IO-Zlib-1:1.10-423.el8_10.1.noarch             35/130 
+  Installing       : perl-bignum-0.49-2.el8.noarch                       36/130 
+  Installing       : perl-Math-BigInt-FastCalc-0.500.600-6.el8.x86_64    37/130 
+  Installing       : perl-Data-OptList-0.110-6.el8.noarch                38/130 
+  Installing       : perl-Filter-Simple-0.94-2.el8.noarch                39/130 
+  Installing       : perl-open-1.11-423.el8_10.1.noarch                  40/130 
+  Installing       : perl-Archive-Zip-1.60-3.el8.noarch                  41/130 
+  Installing       : perl-Devel-SelfStubber-1.06-423.el8_10.1.noarch     42/130 
+  Installing       : python-rpm-macros-3-45.el8.noarch                   43/130 
+  Installing       : python3-rpm-macros-3-45.el8.noarch                  44/130 
+  Installing       : perl-Module-CoreList-tools-1:5.20181130-1.el8.no    45/130 
+  Installing       : perl-experimental-0.019-2.el8.noarch                46/130 
+  Installing       : rust-srpm-macros-5-2.el8.noarch                     47/130 
+  Installing       : qt5-srpm-macros-5.15.3-1.el8.noarch                 48/130 
+  Installing       : perl-utils-5.26.3-423.el8_10.1.noarch               49/130 
+  Installing       : perl-srpm-macros-1-25.el8.noarch                    50/130 
+  Installing       : perl-perlfaq-5.20180605-1.el8.noarch                51/130 
+  Installing       : perl-local-lib-2.000024-2.el8.noarch                52/130 
+  Installing       : perl-Unicode-Collate-1.25-2.el8.x86_64              53/130 
+  Installing       : perl-Time-Piece-1.31-423.el8_10.1.x86_64            54/130 
+  Installing       : perl-Text-Template-1.51-1.el8.noarch                55/130 
+  Installing       : perl-Text-Glob-0.11-4.el8.noarch                    56/130 
+  Installing       : perl-Test-Simple-1:1.302135-1.el8.noarch            57/130 
+  Installing       : perl-Test-1.30-423.el8_10.1.noarch                  58/130 
+  Installing       : perl-TermReadKey-2.37-7.el8.x86_64                  59/130 
+  Installing       : perl-Sys-Syslog-0.35-397.el8.x86_64                 60/130 
+  Installing       : perl-Pod-Parser-1.63-396.el8.noarch                 61/130 
+  Installing       : perl-Pod-Checker-4:1.73-395.el8.noarch              62/130 
+  Installing       : perl-PerlIO-via-QuotedPrint-0.08-395.el8.noarch     63/130 
+  Installing       : perl-Package-Generator-1.106-11.el8.noarch          64/130 
+  Installing       : perl-Sub-Exporter-0.987-15.el8.noarch               65/130 
+  Installing       : perl-Module-Loaded-1:0.08-423.el8_10.1.noarch       66/130 
+  Installing       : perl-Memoize-1.03-423.el8_10.1.noarch               67/130 
+  Installing       : perl-MRO-Compat-0.13-4.el8.noarch                   68/130 
+  Installing       : perl-Data-Section-0.200007-3.el8.noarch             69/130 
+  Installing       : perl-Software-License-0.103013-2.el8.noarch         70/130 
+  Installing       : perl-Locale-Codes-3.57-1.el8.noarch                 71/130 
+  Installing       : perl-IPC-System-Simple-1.25-17.el8.noarch           72/130 
+  Installing       : perl-autodie-2.29-396.el8.noarch                    73/130 
+  Installing       : perl-IPC-SysV-2.07-397.el8.x86_64                   74/130 
+  Installing       : perl-File-Which-1.22-2.el8.noarch                   75/130 
+  Installing       : perl-File-HomeDir-1.002-4.el8.noarch                76/130 
+  Installing       : perl-ExtUtils-MM-Utils-1:7.34-1.el8.noarch          77/130 
+  Installing       : perl-IPC-Cmd-2:1.02-1.el8.noarch                    78/130 
+  Installing       : perl-File-Fetch-0.56-2.el8.noarch                   79/130 
+  Installing       : perl-Env-1.04-395.el8.noarch                        80/130 
+  Installing       : perl-Encode-Locale-1.05-10.module_el8.5.0+2812+e    81/130 
+  Installing       : perl-Devel-Size-0.81-2.el8.x86_64                   82/130 
+  Installing       : perl-Devel-Peek-1.26-423.el8_10.1.x86_64            83/130 
+  Installing       : perl-Devel-PPPort-3.36-5.el8.x86_64                 84/130 
+  Installing       : perl-DB_File-1.842-1.el8.x86_64                     85/130 
+  Installing       : perl-Config-Perl-V-0.30-1.el8.noarch                86/130 
+  Installing       : perl-Compress-Bzip2-2.26-6.el8.x86_64               87/130 
+  Installing       : perl-B-Debug-1.26-2.el8.noarch                      88/130 
+  Installing       : perl-Attribute-Handlers-0.99-423.el8_10.1.noarch    89/130 
+  Installing       : openblas-srpm-macros-2-2.el8.noarch                 90/130 
+  Installing       : ocaml-srpm-macros-5-4.el8.noarch                    91/130 
+  Installing       : go-srpm-macros-2-17.el8.noarch                      92/130 
+  Installing       : ghc-srpm-macros-1.4.2-7.el8.noarch                  93/130 
+  Installing       : efi-srpm-macros-3-3.el8.noarch                      94/130 
+  Installing       : dwz-0.12-10.el8.x86_64                              95/130 
+  Installing       : zip-3.0-23.el8.x86_64                               96/130 
+  Installing       : python3-pyparsing-2.1.10-7.el8.noarch               97/130 
+  Installing       : systemtap-sdt-devel-4.9-3.el8.x86_64                98/130 
+  Installing       : perl-Algorithm-Diff-1.1903-9.el8.noarch             99/130 
+  Installing       : perl-Text-Diff-1.45-2.el8.noarch                   100/130 
+  Installing       : perl-Archive-Tar-2.30-3.el8_10.noarch              101/130 
+  Installing       : pcre2-utf32-10.32-4.el8_10.x86_64                  102/130 
+  Installing       : pcre2-utf16-10.32-4.el8_10.x86_64                  103/130 
+  Installing       : pcre2-devel-10.32-4.el8_10.x86_64                  104/130 
+  Installing       : libverto-devel-0.3.2-2.el8.x86_64                  105/130 
+  Installing       : libsepol-devel-2.9-3.el8.x86_64                    106/130 
+  Installing       : libselinux-devel-2.9-11.el8_10.x86_64              107/130 
+  Installing       : libkadm5-1.18.2-34.el8_10.1.x86_64                 108/130 
+  Installing       : libcom_err-devel-1.45.6-7.el8_10.x86_64            109/130 
+  Installing       : keyutils-libs-devel-1.5.10-9.el8.x86_64            110/130 
+  Installing       : gcc-plugin-annobin-8.5.0-31.el8_10.alma.1.x86_64   111/130 
+  Running scriptlet: cyrus-sasl-2.1.27-6.el8_5.x86_64                   112/130 
+  Installing       : cyrus-sasl-2.1.27-6.el8_5.x86_64                   112/130 
+  Running scriptlet: cyrus-sasl-2.1.27-6.el8_5.x86_64                   112/130 
+  Installing       : annobin-13.29-1.el8_10.x86_64                      113/130 
+  Installing       : redhat-rpm-config-131-1.el8.alma.noarch            114/130 
+  Running scriptlet: redhat-rpm-config-131-1.el8.alma.noarch            114/130 
+  Installing       : perl-ExtUtils-Install-2.14-4.el8.noarch            115/130 
+  Installing       : perl-devel-4:5.26.3-423.el8_10.1.x86_64            116/130 
+  Installing       : perl-ExtUtils-MakeMaker-1:7.34-1.el8.noarch        117/130 
+  Installing       : perl-ExtUtils-CBuilder-1:0.280230-2.el8.noarch     118/130 
+  Installing       : perl-ExtUtils-Embed-1.34-423.el8_10.1.noarch       119/130 
+  Installing       : perl-ExtUtils-Miniperl-1.06-423.el8_10.1.noarch    120/130 
+  Installing       : perl-libnetcfg-4:5.26.3-423.el8_10.1.noarch        121/130 
+  Installing       : perl-Encode-devel-4:2.97-3.el8.x86_64              122/130 
+  Installing       : perl-inc-latest-2:0.500-9.el8.noarch               123/130 
+  Installing       : perl-Module-Build-2:0.42.24-5.el8.noarch           124/130 
+  Installing       : perl-CPAN-2.18-402.el8_10.noarch                   125/130 
+  Installing       : perl-4:5.26.3-423.el8_10.1.x86_64                  126/130 
+  Installing       : cyrus-sasl-devel-2.1.27-6.el8_5.x86_64             127/130 
+  Installing       : krb5-devel-1.18.2-34.el8_10.1.x86_64               128/130 
+  Installing       : flex-2.6.1-9.el8.x86_64                            129/130 
+  Running scriptlet: flex-2.6.1-9.el8.x86_64                            129/130 
+  Installing       : pam-devel-1.3.1-40.el8_10.x86_64                   130/130 
+  Running scriptlet: pam-devel-1.3.1-40.el8_10.x86_64                   130/130 
+  Verifying        : annobin-13.29-1.el8_10.x86_64                        1/130 
+  Verifying        : cyrus-sasl-2.1.27-6.el8_5.x86_64                     2/130 
+  Verifying        : cyrus-sasl-devel-2.1.27-6.el8_5.x86_64               3/130 
+  Verifying        : gcc-plugin-annobin-8.5.0-31.el8_10.alma.1.x86_64     4/130 
+  Verifying        : keyutils-libs-devel-1.5.10-9.el8.x86_64              5/130 
+  Verifying        : krb5-devel-1.18.2-34.el8_10.1.x86_64                 6/130 
+  Verifying        : libcom_err-devel-1.45.6-7.el8_10.x86_64              7/130 
+  Verifying        : libkadm5-1.18.2-34.el8_10.1.x86_64                   8/130 
+  Verifying        : libselinux-devel-2.9-11.el8_10.x86_64                9/130 
+  Verifying        : libsepol-devel-2.9-3.el8.x86_64                     10/130 
+  Verifying        : libverto-devel-0.3.2-2.el8.x86_64                   11/130 
+  Verifying        : pam-devel-1.3.1-40.el8_10.x86_64                    12/130 
+  Verifying        : pcre2-devel-10.32-4.el8_10.x86_64                   13/130 
+  Verifying        : pcre2-utf16-10.32-4.el8_10.x86_64                   14/130 
+  Verifying        : pcre2-utf32-10.32-4.el8_10.x86_64                   15/130 
+  Verifying        : perl-Algorithm-Diff-1.1903-9.el8.noarch             16/130 
+  Verifying        : perl-Archive-Tar-2.30-3.el8_10.noarch               17/130 
+  Verifying        : perl-Compress-Raw-Bzip2-2.081-1.el8.x86_64          18/130 
+  Verifying        : perl-Compress-Raw-Zlib-2.081-1.el8.x86_64           19/130 
+  Verifying        : perl-IO-Compress-2.081-2.el8_10.noarch              20/130 
+  Verifying        : perl-IO-Zlib-1:1.10-423.el8_10.1.noarch             21/130 
+  Verifying        : perl-Math-BigInt-1:1.9998.11-7.el8.noarch           22/130 
+  Verifying        : perl-Math-Complex-1.59-423.el8_10.1.noarch          23/130 
+  Verifying        : perl-Text-Diff-1.45-2.el8.noarch                    24/130 
+  Verifying        : python3-pyparsing-2.1.10-7.el8.noarch               25/130 
+  Verifying        : zip-3.0-23.el8.x86_64                               26/130 
+  Verifying        : dwz-0.12-10.el8.x86_64                              27/130 
+  Verifying        : efi-srpm-macros-3-3.el8.noarch                      28/130 
+  Verifying        : flex-2.6.1-9.el8.x86_64                             29/130 
+  Verifying        : ghc-srpm-macros-1.4.2-7.el8.noarch                  30/130 
+  Verifying        : go-srpm-macros-2-17.el8.noarch                      31/130 
+  Verifying        : ocaml-srpm-macros-5-4.el8.noarch                    32/130 
+  Verifying        : openblas-srpm-macros-2-2.el8.noarch                 33/130 
+  Verifying        : perl-4:5.26.3-423.el8_10.1.x86_64                   34/130 
+  Verifying        : perl-Archive-Zip-1.60-3.el8.noarch                  35/130 
+  Verifying        : perl-Attribute-Handlers-0.99-423.el8_10.1.noarch    36/130 
+  Verifying        : perl-B-Debug-1.26-2.el8.noarch                      37/130 
+  Verifying        : perl-CPAN-2.18-402.el8_10.noarch                    38/130 
+  Verifying        : perl-CPAN-Meta-2.150010-396.el8.noarch              39/130 
+  Verifying        : perl-CPAN-Meta-Requirements-2.140-396.el8.noarch    40/130 
+  Verifying        : perl-CPAN-Meta-YAML-0.018-397.el8.noarch            41/130 
+  Verifying        : perl-Compress-Bzip2-2.26-6.el8.x86_64               42/130 
+  Verifying        : perl-Config-Perl-V-0.30-1.el8.noarch                43/130 
+  Verifying        : perl-DB_File-1.842-1.el8.x86_64                     44/130 
+  Verifying        : perl-Data-OptList-0.110-6.el8.noarch                45/130 
+  Verifying        : perl-Data-Section-0.200007-3.el8.noarch             46/130 
+  Verifying        : perl-Devel-PPPort-3.36-5.el8.x86_64                 47/130 
+  Verifying        : perl-Devel-Peek-1.26-423.el8_10.1.x86_64            48/130 
+  Verifying        : perl-Devel-SelfStubber-1.06-423.el8_10.1.noarch     49/130 
+  Verifying        : perl-Devel-Size-0.81-2.el8.x86_64                   50/130 
+  Verifying        : perl-Digest-SHA-1:6.02-1.el8.x86_64                 51/130 
+  Verifying        : perl-Encode-Locale-1.05-10.module_el8.5.0+2812+e    52/130 
+  Verifying        : perl-Encode-devel-4:2.97-3.el8.x86_64               53/130 
+  Verifying        : perl-Env-1.04-395.el8.noarch                        54/130 
+  Verifying        : perl-ExtUtils-CBuilder-1:0.280230-2.el8.noarch      55/130 
+  Verifying        : perl-ExtUtils-Command-1:7.34-1.el8.noarch           56/130 
+  Verifying        : perl-ExtUtils-Embed-1.34-423.el8_10.1.noarch        57/130 
+  Verifying        : perl-ExtUtils-Install-2.14-4.el8.noarch             58/130 
+  Verifying        : perl-ExtUtils-MM-Utils-1:7.34-1.el8.noarch          59/130 
+  Verifying        : perl-ExtUtils-MakeMaker-1:7.34-1.el8.noarch         60/130 
+  Verifying        : perl-ExtUtils-Manifest-1.70-395.el8.noarch          61/130 
+  Verifying        : perl-ExtUtils-Miniperl-1.06-423.el8_10.1.noarch     62/130 
+  Verifying        : perl-ExtUtils-ParseXS-1:3.35-2.el8.noarch           63/130 
+  Verifying        : perl-File-Fetch-0.56-2.el8.noarch                   64/130 
+  Verifying        : perl-File-HomeDir-1.002-4.el8.noarch                65/130 
+  Verifying        : perl-File-Which-1.22-2.el8.noarch                   66/130 
+  Verifying        : perl-Filter-2:1.58-2.el8.x86_64                     67/130 
+  Verifying        : perl-Filter-Simple-0.94-2.el8.noarch                68/130 
+  Verifying        : perl-IPC-Cmd-2:1.02-1.el8.noarch                    69/130 
+  Verifying        : perl-IPC-SysV-2.07-397.el8.x86_64                   70/130 
+  Verifying        : perl-IPC-System-Simple-1.25-17.el8.noarch           71/130 
+  Verifying        : perl-JSON-PP-1:2.97.001-3.el8.noarch                72/130 
+  Verifying        : perl-Locale-Codes-3.57-1.el8.noarch                 73/130 
+  Verifying        : perl-Locale-Maketext-1.28-396.el8.noarch            74/130 
+  Verifying        : perl-Locale-Maketext-Simple-1:0.21-423.el8_10.1.    75/130 
+  Verifying        : perl-MRO-Compat-0.13-4.el8.noarch                   76/130 
+  Verifying        : perl-Math-BigInt-FastCalc-0.500.600-6.el8.x86_64    77/130 
+  Verifying        : perl-Math-BigRat-0.2614-1.el8.noarch                78/130 
+  Verifying        : perl-Memoize-1.03-423.el8_10.1.noarch               79/130 
+  Verifying        : perl-Module-Build-2:0.42.24-5.el8.noarch            80/130 
+  Verifying        : perl-Module-CoreList-1:5.20181130-1.el8.noarch      81/130 
+  Verifying        : perl-Module-CoreList-tools-1:5.20181130-1.el8.no    82/130 
+  Verifying        : perl-Module-Load-1:0.32-395.el8.noarch              83/130 
+  Verifying        : perl-Module-Load-Conditional-0.68-395.el8.noarch    84/130 
+  Verifying        : perl-Module-Loaded-1:0.08-423.el8_10.1.noarch       85/130 
+  Verifying        : perl-Module-Metadata-1.000033-395.el8.noarch        86/130 
+  Verifying        : perl-Net-Ping-2.55-423.el8_10.1.noarch              87/130 
+  Verifying        : perl-Package-Generator-1.106-11.el8.noarch          88/130 
+  Verifying        : perl-Params-Check-1:0.38-395.el8.noarch             89/130 
+  Verifying        : perl-Params-Util-1.07-22.el8.x86_64                 90/130 
+  Verifying        : perl-Perl-OSType-1.010-396.el8.noarch               91/130 
+  Verifying        : perl-PerlIO-via-QuotedPrint-0.08-395.el8.noarch     92/130 
+  Verifying        : perl-Pod-Checker-4:1.73-395.el8.noarch              93/130 
+  Verifying        : perl-Pod-Html-1.22.02-423.el8_10.1.noarch           94/130 
+  Verifying        : perl-Pod-Parser-1.63-396.el8.noarch                 95/130 
+  Verifying        : perl-SelfLoader-1.23-423.el8_10.1.noarch            96/130 
+  Verifying        : perl-Software-License-0.103013-2.el8.noarch         97/130 
+  Verifying        : perl-Sub-Exporter-0.987-15.el8.noarch               98/130 
+  Verifying        : perl-Sub-Install-0.928-14.el8.noarch                99/130 
+  Verifying        : perl-Sys-Syslog-0.35-397.el8.x86_64                100/130 
+  Verifying        : perl-TermReadKey-2.37-7.el8.x86_64                 101/130 
+  Verifying        : perl-Test-1.30-423.el8_10.1.noarch                 102/130 
+  Verifying        : perl-Test-Harness-1:3.42-1.el8.noarch              103/130 
+  Verifying        : perl-Test-Simple-1:1.302135-1.el8.noarch           104/130 
+  Verifying        : perl-Text-Balanced-2.03-395.el8.noarch             105/130 
+  Verifying        : perl-Text-Glob-0.11-4.el8.noarch                   106/130 
+  Verifying        : perl-Text-Template-1.51-1.el8.noarch               107/130 
+  Verifying        : perl-Time-HiRes-4:1.9758-2.el8.x86_64              108/130 
+  Verifying        : perl-Time-Piece-1.31-423.el8_10.1.x86_64           109/130 
+  Verifying        : perl-Unicode-Collate-1.25-2.el8.x86_64             110/130 
+  Verifying        : perl-autodie-2.29-396.el8.noarch                   111/130 
+  Verifying        : perl-bignum-0.49-2.el8.noarch                      112/130 
+  Verifying        : perl-devel-4:5.26.3-423.el8_10.1.x86_64            113/130 
+  Verifying        : perl-encoding-4:2.22-3.el8.x86_64                  114/130 
+  Verifying        : perl-experimental-0.019-2.el8.noarch               115/130 
+  Verifying        : perl-inc-latest-2:0.500-9.el8.noarch               116/130 
+  Verifying        : perl-libnetcfg-4:5.26.3-423.el8_10.1.noarch        117/130 
+  Verifying        : perl-local-lib-2.000024-2.el8.noarch               118/130 
+  Verifying        : perl-open-1.11-423.el8_10.1.noarch                 119/130 
+  Verifying        : perl-perlfaq-5.20180605-1.el8.noarch               120/130 
+  Verifying        : perl-srpm-macros-1-25.el8.noarch                   121/130 
+  Verifying        : perl-utils-5.26.3-423.el8_10.1.noarch              122/130 
+  Verifying        : perl-version-6:0.99.24-1.el8.x86_64                123/130 
+  Verifying        : python-rpm-macros-3-45.el8.noarch                  124/130 
+  Verifying        : python-srpm-macros-3-45.el8.noarch                 125/130 
+  Verifying        : python3-rpm-macros-3-45.el8.noarch                 126/130 
+  Verifying        : qt5-srpm-macros-5.15.3-1.el8.noarch                127/130 
+  Verifying        : redhat-rpm-config-131-1.el8.alma.noarch            128/130 
+  Verifying        : rust-srpm-macros-5-2.el8.noarch                    129/130 
+  Verifying        : systemtap-sdt-devel-4.9-3.el8.x86_64               130/130 
+
+Installed:
+  annobin-13.29-1.el8_10.x86_64                                                 
+  cyrus-sasl-2.1.27-6.el8_5.x86_64                                              
+  cyrus-sasl-devel-2.1.27-6.el8_5.x86_64                                        
+  dwz-0.12-10.el8.x86_64                                                        
+  efi-srpm-macros-3-3.el8.noarch                                                
+  flex-2.6.1-9.el8.x86_64                                                       
+  gcc-plugin-annobin-8.5.0-31.el8_10.alma.1.x86_64                              
+  ghc-srpm-macros-1.4.2-7.el8.noarch                                            
+  go-srpm-macros-2-17.el8.noarch                                                
+  keyutils-libs-devel-1.5.10-9.el8.x86_64                                       
+  krb5-devel-1.18.2-34.el8_10.1.x86_64                                          
+  libcom_err-devel-1.45.6-7.el8_10.x86_64                                       
+  libkadm5-1.18.2-34.el8_10.1.x86_64                                            
+  libselinux-devel-2.9-11.el8_10.x86_64                                         
+  libsepol-devel-2.9-3.el8.x86_64                                               
+  libverto-devel-0.3.2-2.el8.x86_64                                             
+  ocaml-srpm-macros-5-4.el8.noarch                                              
+  openblas-srpm-macros-2-2.el8.noarch                                           
+  pam-devel-1.3.1-40.el8_10.x86_64                                              
+  pcre2-devel-10.32-4.el8_10.x86_64                                             
+  pcre2-utf16-10.32-4.el8_10.x86_64                                             
+  pcre2-utf32-10.32-4.el8_10.x86_64                                             
+  perl-4:5.26.3-423.el8_10.1.x86_64                                             
+  perl-Algorithm-Diff-1.1903-9.el8.noarch                                       
+  perl-Archive-Tar-2.30-3.el8_10.noarch                                         
+  perl-Archive-Zip-1.60-3.el8.noarch                                            
+  perl-Attribute-Handlers-0.99-423.el8_10.1.noarch                              
+  perl-B-Debug-1.26-2.el8.noarch                                                
+  perl-CPAN-2.18-402.el8_10.noarch                                              
+  perl-CPAN-Meta-2.150010-396.el8.noarch                                        
+  perl-CPAN-Meta-Requirements-2.140-396.el8.noarch                              
+  perl-CPAN-Meta-YAML-0.018-397.el8.noarch                                      
+  perl-Compress-Bzip2-2.26-6.el8.x86_64                                         
+  perl-Compress-Raw-Bzip2-2.081-1.el8.x86_64                                    
+  perl-Compress-Raw-Zlib-2.081-1.el8.x86_64                                     
+  perl-Config-Perl-V-0.30-1.el8.noarch                                          
+  perl-DB_File-1.842-1.el8.x86_64                                               
+  perl-Data-OptList-0.110-6.el8.noarch                                          
+  perl-Data-Section-0.200007-3.el8.noarch                                       
+  perl-Devel-PPPort-3.36-5.el8.x86_64                                           
+  perl-Devel-Peek-1.26-423.el8_10.1.x86_64                                      
+  perl-Devel-SelfStubber-1.06-423.el8_10.1.noarch                               
+  perl-Devel-Size-0.81-2.el8.x86_64                                             
+  perl-Digest-SHA-1:6.02-1.el8.x86_64                                           
+  perl-Encode-Locale-1.05-10.module_el8.5.0+2812+ed912d05.noarch                
+  perl-Encode-devel-4:2.97-3.el8.x86_64                                         
+  perl-Env-1.04-395.el8.noarch                                                  
+  perl-ExtUtils-CBuilder-1:0.280230-2.el8.noarch                                
+  perl-ExtUtils-Command-1:7.34-1.el8.noarch                                     
+  perl-ExtUtils-Embed-1.34-423.el8_10.1.noarch                                  
+  perl-ExtUtils-Install-2.14-4.el8.noarch                                       
+  perl-ExtUtils-MM-Utils-1:7.34-1.el8.noarch                                    
+  perl-ExtUtils-MakeMaker-1:7.34-1.el8.noarch                                   
+  perl-ExtUtils-Manifest-1.70-395.el8.noarch                                    
+  perl-ExtUtils-Miniperl-1.06-423.el8_10.1.noarch                               
+  perl-ExtUtils-ParseXS-1:3.35-2.el8.noarch                                     
+  perl-File-Fetch-0.56-2.el8.noarch                                             
+  perl-File-HomeDir-1.002-4.el8.noarch                                          
+  perl-File-Which-1.22-2.el8.noarch                                             
+  perl-Filter-2:1.58-2.el8.x86_64                                               
+  perl-Filter-Simple-0.94-2.el8.noarch                                          
+  perl-IO-Compress-2.081-2.el8_10.noarch                                        
+  perl-IO-Zlib-1:1.10-423.el8_10.1.noarch                                       
+  perl-IPC-Cmd-2:1.02-1.el8.noarch                                              
+  perl-IPC-SysV-2.07-397.el8.x86_64                                             
+  perl-IPC-System-Simple-1.25-17.el8.noarch                                     
+  perl-JSON-PP-1:2.97.001-3.el8.noarch                                          
+  perl-Locale-Codes-3.57-1.el8.noarch                                           
+  perl-Locale-Maketext-1.28-396.el8.noarch                                      
+  perl-Locale-Maketext-Simple-1:0.21-423.el8_10.1.noarch                        
+  perl-MRO-Compat-0.13-4.el8.noarch                                             
+  perl-Math-BigInt-1:1.9998.11-7.el8.noarch                                     
+  perl-Math-BigInt-FastCalc-0.500.600-6.el8.x86_64                              
+  perl-Math-BigRat-0.2614-1.el8.noarch                                          
+  perl-Math-Complex-1.59-423.el8_10.1.noarch                                    
+  perl-Memoize-1.03-423.el8_10.1.noarch                                         
+  perl-Module-Build-2:0.42.24-5.el8.noarch                                      
+  perl-Module-CoreList-1:5.20181130-1.el8.noarch                                
+  perl-Module-CoreList-tools-1:5.20181130-1.el8.noarch                          
+  perl-Module-Load-1:0.32-395.el8.noarch                                        
+  perl-Module-Load-Conditional-0.68-395.el8.noarch                              
+  perl-Module-Loaded-1:0.08-423.el8_10.1.noarch                                 
+  perl-Module-Metadata-1.000033-395.el8.noarch                                  
+  perl-Net-Ping-2.55-423.el8_10.1.noarch                                        
+  perl-Package-Generator-1.106-11.el8.noarch                                    
+  perl-Params-Check-1:0.38-395.el8.noarch                                       
+  perl-Params-Util-1.07-22.el8.x86_64                                           
+  perl-Perl-OSType-1.010-396.el8.noarch                                         
+  perl-PerlIO-via-QuotedPrint-0.08-395.el8.noarch                               
+  perl-Pod-Checker-4:1.73-395.el8.noarch                                        
+  perl-Pod-Html-1.22.02-423.el8_10.1.noarch                                     
+  perl-Pod-Parser-1.63-396.el8.noarch                                           
+  perl-SelfLoader-1.23-423.el8_10.1.noarch                                      
+  perl-Software-License-0.103013-2.el8.noarch                                   
+  perl-Sub-Exporter-0.987-15.el8.noarch                                         
+  perl-Sub-Install-0.928-14.el8.noarch                                          
+  perl-Sys-Syslog-0.35-397.el8.x86_64                                           
+  perl-TermReadKey-2.37-7.el8.x86_64                                            
+  perl-Test-1.30-423.el8_10.1.noarch                                            
+  perl-Test-Harness-1:3.42-1.el8.noarch                                         
+  perl-Test-Simple-1:1.302135-1.el8.noarch                                      
+  perl-Text-Balanced-2.03-395.el8.noarch                                        
+  perl-Text-Diff-1.45-2.el8.noarch                                              
+  perl-Text-Glob-0.11-4.el8.noarch                                              
+  perl-Text-Template-1.51-1.el8.noarch                                          
+  perl-Time-HiRes-4:1.9758-2.el8.x86_64                                         
+  perl-Time-Piece-1.31-423.el8_10.1.x86_64                                      
+  perl-Unicode-Collate-1.25-2.el8.x86_64                                        
+  perl-autodie-2.29-396.el8.noarch                                              
+  perl-bignum-0.49-2.el8.noarch                                                 
+  perl-devel-4:5.26.3-423.el8_10.1.x86_64                                       
+  perl-encoding-4:2.22-3.el8.x86_64                                             
+  perl-experimental-0.019-2.el8.noarch                                          
+  perl-inc-latest-2:0.500-9.el8.noarch                                          
+  perl-libnetcfg-4:5.26.3-423.el8_10.1.noarch                                   
+  perl-local-lib-2.000024-2.el8.noarch                                          
+  perl-open-1.11-423.el8_10.1.noarch                                            
+  perl-perlfaq-5.20180605-1.el8.noarch                                          
+  perl-srpm-macros-1-25.el8.noarch                                              
+  perl-utils-5.26.3-423.el8_10.1.noarch                                         
+  perl-version-6:0.99.24-1.el8.x86_64                                           
+  python-rpm-macros-3-45.el8.noarch                                             
+  python-srpm-macros-3-45.el8.noarch                                            
+  python3-pyparsing-2.1.10-7.el8.noarch                                         
+  python3-rpm-macros-3-45.el8.noarch                                            
+  qt5-srpm-macros-5.15.3-1.el8.noarch                                           
+  redhat-rpm-config-131-1.el8.alma.noarch                                       
+  rust-srpm-macros-5-2.el8.noarch                                               
+  systemtap-sdt-devel-4.9-3.el8.x86_64                                          
+  zip-3.0-23.el8.x86_64                                                         
+
+Complete!
+/var/tmp/openssl-openssl-3.5.8 /var/tmp
+Configuring OpenSSL version 3.5.8 for target linux-x86_64
+Using os-specific seed configuration
+Created configdata.pm
+Running configdata.pm
+Subroutine Text::Template::quotify1 redefined at /usr/share/perl5/vendor_perl/Text/Template.pm line 570.
+Subroutine Text::Template::output_on redefined at /usr/share/perl5/vendor_perl/Text/Template.pm line 570.
+Subroutine Text::Template::quotify_l redefined at /usr/share/perl5/vendor_perl/Text/Template.pm line 570.
+Subroutine Text::Template::output_off redefined at /usr/share/perl5/vendor_perl/Text/Template.pm line 570.
+Created Makefile.in
+Created Makefile
+Created include/openssl/configuration.h
+
+**********************************************************************
+***                                                                ***
+***   OpenSSL has been successfully configured                     ***
+***                                                                ***
+***   If you encounter a problem while building, please open an    ***
+***   issue on GitHub <https://github.com/openssl/openssl/issues>  ***
+***   and include the output from the following command:           ***
+***                                                                ***
+***       perl configdata.pm --dump                                ***
+***                                                                ***
+***   (If you are new to OpenSSL, you might want to consult the    ***
+***   'Troubleshooting' section in the INSTALL.md file first)      ***
+***                                                                ***
+**********************************************************************
+DEBUG: all keys: DEBUG: all keys: APPLINKDIR, BINDIR, CMAKECONFIGDIR, COMMENT, ENGINESDIR, INCLUDEDIR, LDLIBS, LIBDIR, MODULESDIR, PKGCONFIGDIR, PREFIX, VERSION, libdirAPPLINKDIR, BINDIR, CMAKECONFIGDIR, COMMENT, ENGINESDIR, INCLUDEDIR, LDLIBS, LIBDIR, MODULESDIR, PKGCONFIGDIR, PREFIX, VERSION, libdir
+
+DEBUG: LIBDIR = lib64, libdir = /host/tmp/libpq.build/lib64 => LIBDIR = lib64
+Use of uninitialized value in concatenation (.) or string at util/mkinstallvars.pl line 55.
+DEBUG: LIBDIR = , libdir =  => No value given for COMMENT
+Use of uninitialized value in concatenation (.) or string at util/mkinstallvars.pl line 57.
+LIBDIR = 
+No value given for CMAKECONFIGDIR
+DEBUG: PREFIX = /host/tmp/libpq.build => No value given for PKGCONFIGDIR
+No value given for libdir
+DEBUG: PREFIX = . => PREFIX = /host/tmp/libpq.build
+DEBUG: libdir = /host/tmp/libpq.build/lib64 => libdir = /host/tmp/libpq.build/lib64
+DEBUG: BINDIR = bin => PREFIX = /var/tmp/openssl-openssl-3.5.8
+BINDIR = /host/tmp/libpq.build/bin, BINDIR_REL_PREFIX = bin
+DEBUG: LIBDIR = Use of uninitialized value in concatenation (.) or string at util/mkinstallvars.pl line 72.
+lib64 => DEBUG: libdir =  => Use of uninitialized value in concatenation (.) or string at util/mkinstallvars.pl line 75.
+libdir = 
+DEBUG: BINDIR = LIBDIR = /host/tmp/libpq.build/lib64, LIBDIR_REL_PREFIX = lib64apps
+ => DEBUG: INCLUDEDIR = include => INCLUDEDIR = /host/tmp/libpq.build/include, INCLUDEDIR_REL_PREFIX = include
+BINDIR = /var/tmp/openssl-openssl-3.5.8/apps, BINDIR_REL_PREFIX = apps
+DEBUG: APPLINKDIR = include/openssl => DEBUG: LIBDIR = Use of uninitialized value in print at util/mkinstallvars.pl line 91.
+ => APPLINKDIR = /host/tmp/libpq.build/include/openssl, APPLINKDIR_REL_PREFIX = include/openssl
+DEBUG: ENGINESDIR = /host/tmp/libpq.build/lib64/engines-3 => Use of uninitialized value in concatenation (.) or string at util/mkinstallvars.pl line 108.
+LIBDIR = /var/tmp/openssl-openssl-3.5.8, LIBDIR_REL_PREFIX = 
+DEBUG: INCLUDEDIR = [ include, ./include ] => INCLUDEDIR = [ /var/tmp/openssl-openssl-3.5.8/include, /var/tmp/openssl-openssl-3.5.8/include ], INCLUDEDIR_REL_PREFIX = [ include, ./include ]
+DEBUG: APPLINKDIR = ms => APPLINKDIR = /var/tmp/openssl-openssl-3.5.8/ms, APPLINKDIR_REL_PREFIX = ms
+DEBUG: ENGINESDIR = engines => ENGINESDIR = /host/tmp/libpq.build/lib64/engines-3, ENGINESDIR_REL_LIBDIR = engines-3
+ENGINESDIR = /var/tmp/openssl-openssl-3.5.8/engines, ENGINESDIR_REL_LIBDIR = engines
+DEBUG: MODULESDIR = DEBUG: MODULESDIR = /host/tmp/libpq.build/lib64/ossl-modulesproviders =>  => MODULESDIR = /var/tmp/openssl-openssl-3.5.8/providers, MODULESDIR_REL_LIBDIR = providers
+DEBUG: PKGCONFIGDIR = . => PKGCONFIGDIR = /var/tmp/openssl-openssl-3.5.8, PKGCONFIGDIR_REL_LIBDIR = .
+DEBUG: CMAKECONFIGDIR = . => MODULESDIR = /host/tmp/libpq.build/lib64/ossl-modules, MODULESDIR_REL_LIBDIR = ossl-modules
+DEBUG: PKGCONFIGDIR = CMAKECONFIGDIR = /var/tmp/openssl-openssl-3.5.8, CMAKECONFIGDIR_REL_LIBDIR = ./host/tmp/libpq.build/lib64/pkgconfig => 
+PKGCONFIGDIR = /host/tmp/libpq.build/lib64/pkgconfig, PKGCONFIGDIR_REL_LIBDIR = pkgconfigUse of uninitialized value in join or string at util/mkinstallvars.pl line 157.
+
+DEBUG: CMAKECONFIGDIR = /host/tmp/libpq.build/lib64/cmake/OpenSSL => CMAKECONFIGDIR = /host/tmp/libpq.build/lib64/cmake/OpenSSL, CMAKECONFIGDIR_REL_LIBDIR = cmake/OpenSSL
+Use of uninitialized value in concatenation (.) or string at util/mkinstallvars.pl line 137.
+"make" depend && "make" _build_libs
+"make" depend && "make" _build_modules
+"make" depend && "make" _build_programs
+make[1]: Entering directory '/var/tmp/openssl-openssl-3.5.8'
+make[1]: Entering directory '/var/tmp/openssl-openssl-3.5.8'
+make[1]: Entering directory '/var/tmp/openssl-openssl-3.5.8'
+make[1]: Leaving directory '/var/tmp/openssl-openssl-3.5.8'
+make[1]: Leaving directory '/var/tmp/openssl-openssl-3.5.8'
+make[1]: Leaving directory '/var/tmp/openssl-openssl-3.5.8'
+make[1]: Entering directory '/var/tmp/openssl-openssl-3.5.8'
+make[1]: Nothing to be done for '_build_libs'.
+make[1]: Leaving directory '/var/tmp/openssl-openssl-3.5.8'
+created directory `/host/tmp/libpq.build/lib64'
+*** Installing runtime libraries
+install libcrypto.so.3 -> /host/tmp/libpq.build/lib64/libcrypto.so.3
+install libssl.so.3 -> /host/tmp/libpq.build/lib64/libssl.so.3
+*** Installing development files
+created directory `/host/tmp/libpq.build/include'
+created directory `/host/tmp/libpq.build/include/openssl'
+install ./include/openssl/aes.h -> /host/tmp/libpq.build/include/openssl/aes.h
+install ./include/openssl/asn1.h -> /host/tmp/libpq.build/include/openssl/asn1.h
+install ./include/openssl/asn1err.h -> /host/tmp/libpq.build/include/openssl/asn1err.h
+install ./include/openssl/asn1t.h -> /host/tmp/libpq.build/include/openssl/asn1t.h
+install ./include/openssl/async.h -> /host/tmp/libpq.build/include/openssl/async.h
+install ./include/openssl/asyncerr.h -> /host/tmp/libpq.build/include/openssl/asyncerr.h
+install ./include/openssl/bio.h -> /host/tmp/libpq.build/include/openssl/bio.h
+install ./include/openssl/bioerr.h -> /host/tmp/libpq.build/include/openssl/bioerr.h
+make[1]: Entering directory '/var/tmp/openssl-openssl-3.5.8'
+make[1]: Nothing to be done for '_build_programs'.
+install ./include/openssl/blowfish.h -> /host/tmp/libpq.build/include/openssl/blowfish.h
+make[1]: Leaving directory '/var/tmp/openssl-openssl-3.5.8'
+created directory `/host/tmp/libpq.build/bin'
+install ./include/openssl/bn.h -> /host/tmp/libpq.build/include/openssl/bn.h
+*** Installing runtime programs
+install apps/openssl -> /host/tmp/libpq.build/bin/openssl
+install ./include/openssl/bnerr.h -> /host/tmp/libpq.build/include/openssl/bnerr.h
+install ./include/openssl/buffer.h -> /host/tmp/libpq.build/include/openssl/buffer.h
+install tools/c_rehash -> /host/tmp/libpq.build/bin/c_rehash
+install ./include/openssl/buffererr.h -> /host/tmp/libpq.build/include/openssl/buffererr.h
+make[1]: Entering directory '/var/tmp/openssl-openssl-3.5.8'
+make[1]: Nothing to be done for '_build_modules'.
+make[1]: Leaving directory '/var/tmp/openssl-openssl-3.5.8'
+install ./include/openssl/byteorder.h -> /host/tmp/libpq.build/include/openssl/byteorder.h
+created directory `/host/tmp/libpq.build/lib64/ossl-modules'
+created directory `/host/tmp/libpq.build/lib64/engines-3'
+*** Installing modules
+*** Installing engines
+install ./include/openssl/camellia.h -> /host/tmp/libpq.build/include/openssl/camellia.h
+install providers/legacy.so -> /host/tmp/libpq.build/lib64/ossl-modules/legacy.so
+install engines/afalg.so -> /host/tmp/libpq.build/lib64/engines-3/afalg.so
+install ./include/openssl/cast.h -> /host/tmp/libpq.build/include/openssl/cast.h
+install engines/capi.so -> /host/tmp/libpq.build/lib64/engines-3/capi.so
+install ./include/openssl/cmac.h -> /host/tmp/libpq.build/include/openssl/cmac.h
+install engines/loader_attic.so -> /host/tmp/libpq.build/lib64/engines-3/loader_attic.so
+install ./include/openssl/cmp.h -> /host/tmp/libpq.build/include/openssl/cmp.h
+install ./include/openssl/cmp_util.h -> /host/tmp/libpq.build/include/openssl/cmp_util.h
+install engines/padlock.so -> /host/tmp/libpq.build/lib64/engines-3/padlock.so
+install ./include/openssl/cmperr.h -> /host/tmp/libpq.build/include/openssl/cmperr.h
+install ./include/openssl/cms.h -> /host/tmp/libpq.build/include/openssl/cms.h
+install ./include/openssl/cmserr.h -> /host/tmp/libpq.build/include/openssl/cmserr.h
+install ./include/openssl/comp.h -> /host/tmp/libpq.build/include/openssl/comp.h
+install ./include/openssl/comperr.h -> /host/tmp/libpq.build/include/openssl/comperr.h
+install ./include/openssl/conf.h -> /host/tmp/libpq.build/include/openssl/conf.h
+install ./include/openssl/conf_api.h -> /host/tmp/libpq.build/include/openssl/conf_api.h
+install ./include/openssl/conferr.h -> /host/tmp/libpq.build/include/openssl/conferr.h
+install ./include/openssl/configuration.h -> /host/tmp/libpq.build/include/openssl/configuration.h
+install ./include/openssl/conftypes.h -> /host/tmp/libpq.build/include/openssl/conftypes.h
+install ./include/openssl/core.h -> /host/tmp/libpq.build/include/openssl/core.h
+install ./include/openssl/core_dispatch.h -> /host/tmp/libpq.build/include/openssl/core_dispatch.h
+install ./include/openssl/core_names.h -> /host/tmp/libpq.build/include/openssl/core_names.h
+install ./include/openssl/core_object.h -> /host/tmp/libpq.build/include/openssl/core_object.h
+install ./include/openssl/crmf.h -> /host/tmp/libpq.build/include/openssl/crmf.h
+install ./include/openssl/crmferr.h -> /host/tmp/libpq.build/include/openssl/crmferr.h
+install ./include/openssl/crypto.h -> /host/tmp/libpq.build/include/openssl/crypto.h
+install ./include/openssl/cryptoerr.h -> /host/tmp/libpq.build/include/openssl/cryptoerr.h
+install ./include/openssl/cryptoerr_legacy.h -> /host/tmp/libpq.build/include/openssl/cryptoerr_legacy.h
+install ./include/openssl/ct.h -> /host/tmp/libpq.build/include/openssl/ct.h
+install ./include/openssl/cterr.h -> /host/tmp/libpq.build/include/openssl/cterr.h
+install ./include/openssl/decoder.h -> /host/tmp/libpq.build/include/openssl/decoder.h
+install ./include/openssl/decodererr.h -> /host/tmp/libpq.build/include/openssl/decodererr.h
+install ./include/openssl/des.h -> /host/tmp/libpq.build/include/openssl/des.h
+install ./include/openssl/dh.h -> /host/tmp/libpq.build/include/openssl/dh.h
+install ./include/openssl/dherr.h -> /host/tmp/libpq.build/include/openssl/dherr.h
+install ./include/openssl/dsa.h -> /host/tmp/libpq.build/include/openssl/dsa.h
+install ./include/openssl/dsaerr.h -> /host/tmp/libpq.build/include/openssl/dsaerr.h
+install ./include/openssl/dtls1.h -> /host/tmp/libpq.build/include/openssl/dtls1.h
+install ./include/openssl/e_os2.h -> /host/tmp/libpq.build/include/openssl/e_os2.h
+install ./include/openssl/e_ostime.h -> /host/tmp/libpq.build/include/openssl/e_ostime.h
+install ./include/openssl/ebcdic.h -> /host/tmp/libpq.build/include/openssl/ebcdic.h
+install ./include/openssl/ec.h -> /host/tmp/libpq.build/include/openssl/ec.h
+install ./include/openssl/ecdh.h -> /host/tmp/libpq.build/include/openssl/ecdh.h
+install ./include/openssl/ecdsa.h -> /host/tmp/libpq.build/include/openssl/ecdsa.h
+install ./include/openssl/ecerr.h -> /host/tmp/libpq.build/include/openssl/ecerr.h
+install ./include/openssl/encoder.h -> /host/tmp/libpq.build/include/openssl/encoder.h
+install ./include/openssl/encodererr.h -> /host/tmp/libpq.build/include/openssl/encodererr.h
+install ./include/openssl/engine.h -> /host/tmp/libpq.build/include/openssl/engine.h
+install ./include/openssl/engineerr.h -> /host/tmp/libpq.build/include/openssl/engineerr.h
+install ./include/openssl/err.h -> /host/tmp/libpq.build/include/openssl/err.h
+install ./include/openssl/ess.h -> /host/tmp/libpq.build/include/openssl/ess.h
+install ./include/openssl/esserr.h -> /host/tmp/libpq.build/include/openssl/esserr.h
+install ./include/openssl/evp.h -> /host/tmp/libpq.build/include/openssl/evp.h
+install ./include/openssl/evperr.h -> /host/tmp/libpq.build/include/openssl/evperr.h
+install ./include/openssl/fips_names.h -> /host/tmp/libpq.build/include/openssl/fips_names.h
+install ./include/openssl/fipskey.h -> /host/tmp/libpq.build/include/openssl/fipskey.h
+install ./include/openssl/hmac.h -> /host/tmp/libpq.build/include/openssl/hmac.h
+install ./include/openssl/hpke.h -> /host/tmp/libpq.build/include/openssl/hpke.h
+install ./include/openssl/http.h -> /host/tmp/libpq.build/include/openssl/http.h
+install ./include/openssl/httperr.h -> /host/tmp/libpq.build/include/openssl/httperr.h
+install ./include/openssl/idea.h -> /host/tmp/libpq.build/include/openssl/idea.h
+install ./include/openssl/indicator.h -> /host/tmp/libpq.build/include/openssl/indicator.h
+install ./include/openssl/kdf.h -> /host/tmp/libpq.build/include/openssl/kdf.h
+install ./include/openssl/kdferr.h -> /host/tmp/libpq.build/include/openssl/kdferr.h
+install ./include/openssl/lhash.h -> /host/tmp/libpq.build/include/openssl/lhash.h
+install ./include/openssl/macros.h -> /host/tmp/libpq.build/include/openssl/macros.h
+install ./include/openssl/md2.h -> /host/tmp/libpq.build/include/openssl/md2.h
+install ./include/openssl/md4.h -> /host/tmp/libpq.build/include/openssl/md4.h
+install ./include/openssl/md5.h -> /host/tmp/libpq.build/include/openssl/md5.h
+install ./include/openssl/mdc2.h -> /host/tmp/libpq.build/include/openssl/mdc2.h
+install ./include/openssl/ml_kem.h -> /host/tmp/libpq.build/include/openssl/ml_kem.h
+install ./include/openssl/modes.h -> /host/tmp/libpq.build/include/openssl/modes.h
+install ./include/openssl/obj_mac.h -> /host/tmp/libpq.build/include/openssl/obj_mac.h
+install ./include/openssl/objects.h -> /host/tmp/libpq.build/include/openssl/objects.h
+install ./include/openssl/objectserr.h -> /host/tmp/libpq.build/include/openssl/objectserr.h
+install ./include/openssl/ocsp.h -> /host/tmp/libpq.build/include/openssl/ocsp.h
+install ./include/openssl/ocsperr.h -> /host/tmp/libpq.build/include/openssl/ocsperr.h
+install ./include/openssl/opensslconf.h -> /host/tmp/libpq.build/include/openssl/opensslconf.h
+install ./include/openssl/opensslv.h -> /host/tmp/libpq.build/include/openssl/opensslv.h
+install ./include/openssl/ossl_typ.h -> /host/tmp/libpq.build/include/openssl/ossl_typ.h
+install ./include/openssl/param_build.h -> /host/tmp/libpq.build/include/openssl/param_build.h
+install ./include/openssl/params.h -> /host/tmp/libpq.build/include/openssl/params.h
+install ./include/openssl/pem.h -> /host/tmp/libpq.build/include/openssl/pem.h
+install ./include/openssl/pem2.h -> /host/tmp/libpq.build/include/openssl/pem2.h
+install ./include/openssl/pemerr.h -> /host/tmp/libpq.build/include/openssl/pemerr.h
+install ./include/openssl/pkcs12.h -> /host/tmp/libpq.build/include/openssl/pkcs12.h
+install ./include/openssl/pkcs12err.h -> /host/tmp/libpq.build/include/openssl/pkcs12err.h
+install ./include/openssl/pkcs7.h -> /host/tmp/libpq.build/include/openssl/pkcs7.h
+install ./include/openssl/pkcs7err.h -> /host/tmp/libpq.build/include/openssl/pkcs7err.h
+install ./include/openssl/prov_ssl.h -> /host/tmp/libpq.build/include/openssl/prov_ssl.h
+install ./include/openssl/proverr.h -> /host/tmp/libpq.build/include/openssl/proverr.h
+install ./include/openssl/provider.h -> /host/tmp/libpq.build/include/openssl/provider.h
+install ./include/openssl/quic.h -> /host/tmp/libpq.build/include/openssl/quic.h
+install ./include/openssl/rand.h -> /host/tmp/libpq.build/include/openssl/rand.h
+install ./include/openssl/randerr.h -> /host/tmp/libpq.build/include/openssl/randerr.h
+install ./include/openssl/rc2.h -> /host/tmp/libpq.build/include/openssl/rc2.h
+install ./include/openssl/rc4.h -> /host/tmp/libpq.build/include/openssl/rc4.h
+install ./include/openssl/rc5.h -> /host/tmp/libpq.build/include/openssl/rc5.h
+install ./include/openssl/ripemd.h -> /host/tmp/libpq.build/include/openssl/ripemd.h
+install ./include/openssl/rsa.h -> /host/tmp/libpq.build/include/openssl/rsa.h
+install ./include/openssl/rsaerr.h -> /host/tmp/libpq.build/include/openssl/rsaerr.h
+install ./include/openssl/safestack.h -> /host/tmp/libpq.build/include/openssl/safestack.h
+install ./include/openssl/seed.h -> /host/tmp/libpq.build/include/openssl/seed.h
+install ./include/openssl/self_test.h -> /host/tmp/libpq.build/include/openssl/self_test.h
+install ./include/openssl/sha.h -> /host/tmp/libpq.build/include/openssl/sha.h
+install ./include/openssl/srp.h -> /host/tmp/libpq.build/include/openssl/srp.h
+install ./include/openssl/srtp.h -> /host/tmp/libpq.build/include/openssl/srtp.h
+install ./include/openssl/ssl.h -> /host/tmp/libpq.build/include/openssl/ssl.h
+install ./include/openssl/ssl2.h -> /host/tmp/libpq.build/include/openssl/ssl2.h
+install ./include/openssl/ssl3.h -> /host/tmp/libpq.build/include/openssl/ssl3.h
+install ./include/openssl/sslerr.h -> /host/tmp/libpq.build/include/openssl/sslerr.h
+install ./include/openssl/sslerr_legacy.h -> /host/tmp/libpq.build/include/openssl/sslerr_legacy.h
+install ./include/openssl/stack.h -> /host/tmp/libpq.build/include/openssl/stack.h
+install ./include/openssl/store.h -> /host/tmp/libpq.build/include/openssl/store.h
+install ./include/openssl/storeerr.h -> /host/tmp/libpq.build/include/openssl/storeerr.h
+install ./include/openssl/symhacks.h -> /host/tmp/libpq.build/include/openssl/symhacks.h
+install ./include/openssl/thread.h -> /host/tmp/libpq.build/include/openssl/thread.h
+install ./include/openssl/tls1.h -> /host/tmp/libpq.build/include/openssl/tls1.h
+install ./include/openssl/trace.h -> /host/tmp/libpq.build/include/openssl/trace.h
+install ./include/openssl/ts.h -> /host/tmp/libpq.build/include/openssl/ts.h
+install ./include/openssl/tserr.h -> /host/tmp/libpq.build/include/openssl/tserr.h
+install ./include/openssl/txt_db.h -> /host/tmp/libpq.build/include/openssl/txt_db.h
+install ./include/openssl/types.h -> /host/tmp/libpq.build/include/openssl/types.h
+install ./include/openssl/ui.h -> /host/tmp/libpq.build/include/openssl/ui.h
+install ./include/openssl/uierr.h -> /host/tmp/libpq.build/include/openssl/uierr.h
+install ./include/openssl/whrlpool.h -> /host/tmp/libpq.build/include/openssl/whrlpool.h
+install ./include/openssl/x509.h -> /host/tmp/libpq.build/include/openssl/x509.h
+install ./include/openssl/x509_acert.h -> /host/tmp/libpq.build/include/openssl/x509_acert.h
+install ./include/openssl/x509_vfy.h -> /host/tmp/libpq.build/include/openssl/x509_vfy.h
+install ./include/openssl/x509err.h -> /host/tmp/libpq.build/include/openssl/x509err.h
+install ./include/openssl/x509v3.h -> /host/tmp/libpq.build/include/openssl/x509v3.h
+install ./include/openssl/x509v3err.h -> /host/tmp/libpq.build/include/openssl/x509v3err.h
+install ./include/openssl/aes.h -> /host/tmp/libpq.build/include/openssl/aes.h
+install ./include/openssl/asn1.h -> /host/tmp/libpq.build/include/openssl/asn1.h
+install ./include/openssl/asn1err.h -> /host/tmp/libpq.build/include/openssl/asn1err.h
+install ./include/openssl/asn1t.h -> /host/tmp/libpq.build/include/openssl/asn1t.h
+install ./include/openssl/async.h -> /host/tmp/libpq.build/include/openssl/async.h
+install ./include/openssl/asyncerr.h -> /host/tmp/libpq.build/include/openssl/asyncerr.h
+install ./include/openssl/bio.h -> /host/tmp/libpq.build/include/openssl/bio.h
+install ./include/openssl/bioerr.h -> /host/tmp/libpq.build/include/openssl/bioerr.h
+install ./include/openssl/blowfish.h -> /host/tmp/libpq.build/include/openssl/blowfish.h
+install ./include/openssl/bn.h -> /host/tmp/libpq.build/include/openssl/bn.h
+install ./include/openssl/bnerr.h -> /host/tmp/libpq.build/include/openssl/bnerr.h
+install ./include/openssl/buffer.h -> /host/tmp/libpq.build/include/openssl/buffer.h
+install ./include/openssl/buffererr.h -> /host/tmp/libpq.build/include/openssl/buffererr.h
+install ./include/openssl/byteorder.h -> /host/tmp/libpq.build/include/openssl/byteorder.h
+install ./include/openssl/camellia.h -> /host/tmp/libpq.build/include/openssl/camellia.h
+install ./include/openssl/cast.h -> /host/tmp/libpq.build/include/openssl/cast.h
+install ./include/openssl/cmac.h -> /host/tmp/libpq.build/include/openssl/cmac.h
+install ./include/openssl/cmp.h -> /host/tmp/libpq.build/include/openssl/cmp.h
+install ./include/openssl/cmp_util.h -> /host/tmp/libpq.build/include/openssl/cmp_util.h
+install ./include/openssl/cmperr.h -> /host/tmp/libpq.build/include/openssl/cmperr.h
+install ./include/openssl/cms.h -> /host/tmp/libpq.build/include/openssl/cms.h
+install ./include/openssl/cmserr.h -> /host/tmp/libpq.build/include/openssl/cmserr.h
+install ./include/openssl/comp.h -> /host/tmp/libpq.build/include/openssl/comp.h
+install ./include/openssl/comperr.h -> /host/tmp/libpq.build/include/openssl/comperr.h
+install ./include/openssl/conf.h -> /host/tmp/libpq.build/include/openssl/conf.h
+install ./include/openssl/conf_api.h -> /host/tmp/libpq.build/include/openssl/conf_api.h
+install ./include/openssl/conferr.h -> /host/tmp/libpq.build/include/openssl/conferr.h
+install ./include/openssl/configuration.h -> /host/tmp/libpq.build/include/openssl/configuration.h
+install ./include/openssl/conftypes.h -> /host/tmp/libpq.build/include/openssl/conftypes.h
+install ./include/openssl/core.h -> /host/tmp/libpq.build/include/openssl/core.h
+install ./include/openssl/core_dispatch.h -> /host/tmp/libpq.build/include/openssl/core_dispatch.h
+install ./include/openssl/core_names.h -> /host/tmp/libpq.build/include/openssl/core_names.h
+install ./include/openssl/core_object.h -> /host/tmp/libpq.build/include/openssl/core_object.h
+install ./include/openssl/crmf.h -> /host/tmp/libpq.build/include/openssl/crmf.h
+install ./include/openssl/crmferr.h -> /host/tmp/libpq.build/include/openssl/crmferr.h
+install ./include/openssl/crypto.h -> /host/tmp/libpq.build/include/openssl/crypto.h
+install ./include/openssl/cryptoerr.h -> /host/tmp/libpq.build/include/openssl/cryptoerr.h
+install ./include/openssl/cryptoerr_legacy.h -> /host/tmp/libpq.build/include/openssl/cryptoerr_legacy.h
+install ./include/openssl/ct.h -> /host/tmp/libpq.build/include/openssl/ct.h
+install ./include/openssl/cterr.h -> /host/tmp/libpq.build/include/openssl/cterr.h
+install ./include/openssl/decoder.h -> /host/tmp/libpq.build/include/openssl/decoder.h
+install ./include/openssl/decodererr.h -> /host/tmp/libpq.build/include/openssl/decodererr.h
+install ./include/openssl/des.h -> /host/tmp/libpq.build/include/openssl/des.h
+install ./include/openssl/dh.h -> /host/tmp/libpq.build/include/openssl/dh.h
+install ./include/openssl/dherr.h -> /host/tmp/libpq.build/include/openssl/dherr.h
+install ./include/openssl/dsa.h -> /host/tmp/libpq.build/include/openssl/dsa.h
+install ./include/openssl/dsaerr.h -> /host/tmp/libpq.build/include/openssl/dsaerr.h
+install ./include/openssl/dtls1.h -> /host/tmp/libpq.build/include/openssl/dtls1.h
+install ./include/openssl/e_os2.h -> /host/tmp/libpq.build/include/openssl/e_os2.h
+install ./include/openssl/e_ostime.h -> /host/tmp/libpq.build/include/openssl/e_ostime.h
+install ./include/openssl/ebcdic.h -> /host/tmp/libpq.build/include/openssl/ebcdic.h
+install ./include/openssl/ec.h -> /host/tmp/libpq.build/include/openssl/ec.h
+install ./include/openssl/ecdh.h -> /host/tmp/libpq.build/include/openssl/ecdh.h
+install ./include/openssl/ecdsa.h -> /host/tmp/libpq.build/include/openssl/ecdsa.h
+install ./include/openssl/ecerr.h -> /host/tmp/libpq.build/include/openssl/ecerr.h
+install ./include/openssl/encoder.h -> /host/tmp/libpq.build/include/openssl/encoder.h
+install ./include/openssl/encodererr.h -> /host/tmp/libpq.build/include/openssl/encodererr.h
+install ./include/openssl/engine.h -> /host/tmp/libpq.build/include/openssl/engine.h
+install ./include/openssl/engineerr.h -> /host/tmp/libpq.build/include/openssl/engineerr.h
+install ./include/openssl/err.h -> /host/tmp/libpq.build/include/openssl/err.h
+install ./include/openssl/ess.h -> /host/tmp/libpq.build/include/openssl/ess.h
+install ./include/openssl/esserr.h -> /host/tmp/libpq.build/include/openssl/esserr.h
+install ./include/openssl/evp.h -> /host/tmp/libpq.build/include/openssl/evp.h
+install ./include/openssl/evperr.h -> /host/tmp/libpq.build/include/openssl/evperr.h
+install ./include/openssl/fips_names.h -> /host/tmp/libpq.build/include/openssl/fips_names.h
+install ./include/openssl/fipskey.h -> /host/tmp/libpq.build/include/openssl/fipskey.h
+install ./include/openssl/hmac.h -> /host/tmp/libpq.build/include/openssl/hmac.h
+install ./include/openssl/hpke.h -> /host/tmp/libpq.build/include/openssl/hpke.h
+install ./include/openssl/http.h -> /host/tmp/libpq.build/include/openssl/http.h
+install ./include/openssl/httperr.h -> /host/tmp/libpq.build/include/openssl/httperr.h
+install ./include/openssl/idea.h -> /host/tmp/libpq.build/include/openssl/idea.h
+install ./include/openssl/indicator.h -> /host/tmp/libpq.build/include/openssl/indicator.h
+install ./include/openssl/kdf.h -> /host/tmp/libpq.build/include/openssl/kdf.h
+install ./include/openssl/kdferr.h -> /host/tmp/libpq.build/include/openssl/kdferr.h
+install ./include/openssl/lhash.h -> /host/tmp/libpq.build/include/openssl/lhash.h
+install ./include/openssl/macros.h -> /host/tmp/libpq.build/include/openssl/macros.h
+install ./include/openssl/md2.h -> /host/tmp/libpq.build/include/openssl/md2.h
+install ./include/openssl/md4.h -> /host/tmp/libpq.build/include/openssl/md4.h
+install ./include/openssl/md5.h -> /host/tmp/libpq.build/include/openssl/md5.h
+install ./include/openssl/mdc2.h -> /host/tmp/libpq.build/include/openssl/mdc2.h
+install ./include/openssl/ml_kem.h -> /host/tmp/libpq.build/include/openssl/ml_kem.h
+install ./include/openssl/modes.h -> /host/tmp/libpq.build/include/openssl/modes.h
+install ./include/openssl/obj_mac.h -> /host/tmp/libpq.build/include/openssl/obj_mac.h
+install ./include/openssl/objects.h -> /host/tmp/libpq.build/include/openssl/objects.h
+install ./include/openssl/objectserr.h -> /host/tmp/libpq.build/include/openssl/objectserr.h
+install ./include/openssl/ocsp.h -> /host/tmp/libpq.build/include/openssl/ocsp.h
+install ./include/openssl/ocsperr.h -> /host/tmp/libpq.build/include/openssl/ocsperr.h
+install ./include/openssl/opensslconf.h -> /host/tmp/libpq.build/include/openssl/opensslconf.h
+install ./include/openssl/opensslv.h -> /host/tmp/libpq.build/include/openssl/opensslv.h
+install ./include/openssl/ossl_typ.h -> /host/tmp/libpq.build/include/openssl/ossl_typ.h
+install ./include/openssl/param_build.h -> /host/tmp/libpq.build/include/openssl/param_build.h
+install ./include/openssl/params.h -> /host/tmp/libpq.build/include/openssl/params.h
+install ./include/openssl/pem.h -> /host/tmp/libpq.build/include/openssl/pem.h
+install ./include/openssl/pem2.h -> /host/tmp/libpq.build/include/openssl/pem2.h
+install ./include/openssl/pemerr.h -> /host/tmp/libpq.build/include/openssl/pemerr.h
+install ./include/openssl/pkcs12.h -> /host/tmp/libpq.build/include/openssl/pkcs12.h
+install ./include/openssl/pkcs12err.h -> /host/tmp/libpq.build/include/openssl/pkcs12err.h
+install ./include/openssl/pkcs7.h -> /host/tmp/libpq.build/include/openssl/pkcs7.h
+install ./include/openssl/pkcs7err.h -> /host/tmp/libpq.build/include/openssl/pkcs7err.h
+install ./include/openssl/prov_ssl.h -> /host/tmp/libpq.build/include/openssl/prov_ssl.h
+install ./include/openssl/proverr.h -> /host/tmp/libpq.build/include/openssl/proverr.h
+install ./include/openssl/provider.h -> /host/tmp/libpq.build/include/openssl/provider.h
+install ./include/openssl/quic.h -> /host/tmp/libpq.build/include/openssl/quic.h
+install ./include/openssl/rand.h -> /host/tmp/libpq.build/include/openssl/rand.h
+install ./include/openssl/randerr.h -> /host/tmp/libpq.build/include/openssl/randerr.h
+install ./include/openssl/rc2.h -> /host/tmp/libpq.build/include/openssl/rc2.h
+install ./include/openssl/rc4.h -> /host/tmp/libpq.build/include/openssl/rc4.h
+install ./include/openssl/rc5.h -> /host/tmp/libpq.build/include/openssl/rc5.h
+install ./include/openssl/ripemd.h -> /host/tmp/libpq.build/include/openssl/ripemd.h
+install ./include/openssl/rsa.h -> /host/tmp/libpq.build/include/openssl/rsa.h
+install ./include/openssl/rsaerr.h -> /host/tmp/libpq.build/include/openssl/rsaerr.h
+install ./include/openssl/safestack.h -> /host/tmp/libpq.build/include/openssl/safestack.h
+install ./include/openssl/seed.h -> /host/tmp/libpq.build/include/openssl/seed.h
+install ./include/openssl/self_test.h -> /host/tmp/libpq.build/include/openssl/self_test.h
+install ./include/openssl/sha.h -> /host/tmp/libpq.build/include/openssl/sha.h
+install ./include/openssl/srp.h -> /host/tmp/libpq.build/include/openssl/srp.h
+install ./include/openssl/srtp.h -> /host/tmp/libpq.build/include/openssl/srtp.h
+install ./include/openssl/ssl.h -> /host/tmp/libpq.build/include/openssl/ssl.h
+install ./include/openssl/ssl2.h -> /host/tmp/libpq.build/include/openssl/ssl2.h
+install ./include/openssl/ssl3.h -> /host/tmp/libpq.build/include/openssl/ssl3.h
+install ./include/openssl/sslerr.h -> /host/tmp/libpq.build/include/openssl/sslerr.h
+install ./include/openssl/sslerr_legacy.h -> /host/tmp/libpq.build/include/openssl/sslerr_legacy.h
+install ./include/openssl/stack.h -> /host/tmp/libpq.build/include/openssl/stack.h
+install ./include/openssl/store.h -> /host/tmp/libpq.build/include/openssl/store.h
+install ./include/openssl/storeerr.h -> /host/tmp/libpq.build/include/openssl/storeerr.h
+install ./include/openssl/symhacks.h -> /host/tmp/libpq.build/include/openssl/symhacks.h
+install ./include/openssl/thread.h -> /host/tmp/libpq.build/include/openssl/thread.h
+install ./include/openssl/tls1.h -> /host/tmp/libpq.build/include/openssl/tls1.h
+install ./include/openssl/trace.h -> /host/tmp/libpq.build/include/openssl/trace.h
+install ./include/openssl/ts.h -> /host/tmp/libpq.build/include/openssl/ts.h
+install ./include/openssl/tserr.h -> /host/tmp/libpq.build/include/openssl/tserr.h
+install ./include/openssl/txt_db.h -> /host/tmp/libpq.build/include/openssl/txt_db.h
+install ./include/openssl/types.h -> /host/tmp/libpq.build/include/openssl/types.h
+install ./include/openssl/ui.h -> /host/tmp/libpq.build/include/openssl/ui.h
+install ./include/openssl/uierr.h -> /host/tmp/libpq.build/include/openssl/uierr.h
+install ./include/openssl/whrlpool.h -> /host/tmp/libpq.build/include/openssl/whrlpool.h
+install ./include/openssl/x509.h -> /host/tmp/libpq.build/include/openssl/x509.h
+install ./include/openssl/x509_acert.h -> /host/tmp/libpq.build/include/openssl/x509_acert.h
+install ./include/openssl/x509_vfy.h -> /host/tmp/libpq.build/include/openssl/x509_vfy.h
+install ./include/openssl/x509err.h -> /host/tmp/libpq.build/include/openssl/x509err.h
+install ./include/openssl/x509v3.h -> /host/tmp/libpq.build/include/openssl/x509v3.h
+install ./include/openssl/x509v3err.h -> /host/tmp/libpq.build/include/openssl/x509v3err.h
+install libcrypto.a -> /host/tmp/libpq.build/lib64/libcrypto.a
+install libssl.a -> /host/tmp/libpq.build/lib64/libssl.a
+link /host/tmp/libpq.build/lib64/libcrypto.so -> /host/tmp/libpq.build/lib64/libcrypto.so.3
+link /host/tmp/libpq.build/lib64/libssl.so -> /host/tmp/libpq.build/lib64/libssl.so.3
+created directory `/host/tmp/libpq.build/lib64/pkgconfig'
+install exporters/libcrypto.pc -> /host/tmp/libpq.build/lib64/pkgconfig/libcrypto.pc
+install exporters/libssl.pc -> /host/tmp/libpq.build/lib64/pkgconfig/libssl.pc
+install exporters/openssl.pc -> /host/tmp/libpq.build/lib64/pkgconfig/openssl.pc
+created directory `/host/tmp/libpq.build/lib64/cmake'
+created directory `/host/tmp/libpq.build/lib64/cmake/OpenSSL'
+install exporters/OpenSSLConfig.cmake -> /host/tmp/libpq.build/lib64/cmake/OpenSSL/OpenSSLConfig.cmake
+install exporters/OpenSSLConfigVersion.cmake -> /host/tmp/libpq.build/lib64/cmake/OpenSSL/OpenSSLConfigVersion.cmake
+/var/tmp
+/var/tmp/openldap-2.6.14 /var/tmp
+Configuring OpenLDAP 2.6.14-Release ...
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking target system type... x86_64-pc-linux-gnu
+checking configure arguments... done
+checking for cc... cc
+checking for ar... ar
+checking for strip... strip
+checking whether make sets $(MAKE)... yes
+checking how to print strings... printf
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether cc accepts -g... yes
+checking for cc option to enable C11 features... none needed
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by cc... /opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld
+checking if the linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /opt/rh/gcc-toolset-14/root/usr/bin/nm -B
+checking the name lister (/opt/rh/gcc-toolset-14/root/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld option to reload object files... -r
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for archiver @FILE support... @
+checking for ranlib... ranlib
+checking for gawk... gawk
+checking command to parse /opt/rh/gcc-toolset-14/root/usr/bin/nm -B output from cc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for sys/select.h... yes
+checking for sys/socket.h... yes
+checking for sys/time.h... yes
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if cc supports -fno-rtti -fno-exceptions... no
+checking for cc option to produce PIC... -fPIC -DPIC
+checking if cc PIC flag -fPIC -DPIC works... yes
+checking if cc static flag -static works... no
+checking if cc supports -c -o file.o... yes
+checking if cc supports -c -o file.o... (cached) yes
+checking whether the cc linker (/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking for shl_load... no
+checking for shl_load in -ldld... no
+checking for dlopen... no
+checking for dlopen in -ldl... yes
+checking whether a program can dlopen itself... yes
+checking whether a statically linked program can dlopen itself... yes
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... yes
+checking how to run the C preprocessor... cc -E
+checking whether we are using MS Visual C++... no
+checking for windres... no
+checking for be_app in -lbe... no
+checking whether the compiler supports GNU C... (cached) yes
+checking whether cc accepts -g... (cached) yes
+checking for cc option to enable C11 features... (cached) none needed
+checking for cc depend flag... -M
+checking for afopen in -ls... no
+checking for EBCDIC... no
+checking for ANSI C header files... yes
+checking for dirent.h that defines DIR... yes
+checking for library containing opendir... none required
+checking for sys/wait.h that is POSIX.1 compatible... yes
+checking whether termios.h defines TIOCGWINSZ... no
+checking whether sys/ioctl.h defines TIOCGWINSZ... yes
+checking for arpa/inet.h... yes
+checking for arpa/nameser.h... yes
+checking for assert.h... yes
+checking for bits/types.h... yes
+checking for conio.h... no
+checking for crypt.h... yes
+checking for direct.h... no
+checking for errno.h... yes
+checking for fcntl.h... yes
+checking for filio.h... no
+checking for getopt.h... yes
+checking for grp.h... yes
+checking for io.h... no
+checking for libutil.h... no
+checking for limits.h... yes
+checking for locale.h... yes
+checking for malloc.h... yes
+checking for memory.h... yes
+checking for psap.h... no
+checking for pwd.h... yes
+checking for process.h... no
+checking for sgtty.h... yes
+checking for shadow.h... yes
+checking for stddef.h... yes
+checking for string.h... (cached) yes
+checking for strings.h... (cached) yes
+checking for sysexits.h... yes
+checking for sys/file.h... yes
+checking for sys/filio.h... no
+checking for sys/fstyp.h... no
+checking for sys/errno.h... yes
+checking for sys/ioctl.h... yes
+checking for sys/param.h... yes
+checking for sys/privgrp.h... no
+checking for sys/resource.h... yes
+checking for sys/select.h... (cached) yes
+checking for sys/socket.h... (cached) yes
+checking for sys/stat.h... (cached) yes
+checking for sys/syslog.h... yes
+checking for sys/time.h... (cached) yes
+checking for sys/types.h... (cached) yes
+checking for sys/uio.h... yes
+checking for sys/vmount.h... no
+checking for syslog.h... yes
+checking for termios.h... yes
+checking for unistd.h... (cached) yes
+checking for utime.h... yes
+checking for resolv.h... yes
+checking for netinet/tcp.h... yes
+checking for sys/ucred.h... no
+checking for sigaction... yes
+checking for sigset... yes
+checking for fmemopen... yes
+checking for socket... yes
+checking for select... yes
+checking types of arguments for select... int,fd_set *,struct timeval *
+checking for poll... yes
+checking for poll.h... yes
+checking for sys/poll.h... yes
+checking for sys/epoll.h... yes
+checking for epoll system call... yes
+checking for sys/event.h... no
+checking for sys/devpoll.h... no
+checking for strerror... yes
+checking for strerror_r... yes
+checking non-posix strerror_r... no
+checking for regex.h... yes
+checking for library containing regfree... none required
+checking for compatible POSIX regex... yes
+checking for sys/uuid.h... no
+checking for uuid/uuid.h... no
+checking to see if -lrpcrt4 is needed for win32 UUID support... no
+checking for resolver link (default)... no
+checking for resolver link (-lresolv)... yes
+checking for hstrerror... yes
+checking for getaddrinfo... yes
+checking for getnameinfo... yes
+checking for gai_strerror... yes
+checking for inet_ntop... yes
+checking INET6_ADDRSTRLEN... yes
+checking struct sockaddr_storage... yes
+checking for sys/un.h... yes
+checking for openssl/ssl.h... yes
+checking for SSL_CTX_set_ciphersuites in -lssl... yes
+checking for _beginthread... no
+checking for pthread.h... yes
+checking POSIX thread version... 10
+checking for LinuxThreads pthread.h... no
+checking for GNU Pth pthread.h... no
+checking for sched.h... yes
+checking for pthread_create in default libraries... no
+checking for pthread link with -mt... no
+checking for pthread link with -kthread... no
+checking for pthread link with -pthread... yes
+checking for sched_yield... yes
+checking for pthread_yield... yes
+checking for thr_yield... no
+checking for pthread_kill... yes
+checking for pthread_rwlock_destroy with <pthread.h>... yes
+checking for pthread_detach with <pthread.h>... yes
+checking for pthread_setconcurrency... yes
+checking for pthread_getconcurrency... yes
+checking for thr_setconcurrency... no
+checking for thr_getconcurrency... no
+checking for pthread_kill_other_threads_np... no
+checking for LinuxThreads implementation... no
+checking for LinuxThreads consistency... no
+checking if pthread_create() works... yes
+checking if select yields when using pthreads... yes
+checking for thread specific errno... yes
+checking for thread specific h_errno... yes
+checking for ctime_r... yes
+checking for gmtime_r... yes
+checking for localtime_r... yes
+checking for gethostbyname_r... yes
+checking for gethostbyaddr_r... yes
+checking number of arguments of ctime_r... 2
+checking number of arguments of gethostbyname_r... 6
+checking number of arguments of gethostbyaddr_r... 8
+checking for openlog... yes
+checking for sasl/sasl.h... yes
+checking for sasl.h... no
+checking for sasl_client_init in -lsasl2... yes
+checking Cyrus SASL library version... yes
+checking for sasl_version... yes
+checking for systemd/sd-daemon.h... no
+checking fetch(3) library... no
+checking for mode_t... yes
+checking for off_t... yes
+checking for pid_t... yes
+checking for ssize_t... yes
+checking for caddr_t... yes
+checking for size_t... yes
+checking for long long... yes
+checking for ptrdiff_t... yes
+checking for socklen_t... yes
+checking the type of arg 3 to accept()... socklen_t *
+checking for sig_atomic_t... yes
+checking for uid_t in sys/types.h... yes
+checking whether struct tm is in sys/time.h or time.h... time.h
+checking for struct stat.st_blksize... yes
+checking for struct passwd.pw_gecos... yes
+checking for struct passwd.pw_passwd... yes
+checking if toupper() requires islower()... no
+checking for an ANSI C-conforming const... yes
+checking if compiler understands volatile... yes
+checking whether byte ordering is bigendian... no
+checking size of short... 2
+checking size of int... 4
+checking size of long... 8
+checking size of long long... 8
+checking size of wchar_t... 4
+checking for working memcmp... yes
+checking for strftime... yes
+checking for inet_aton()... yes
+checking for _spawnlp... no
+checking for _snprintf... no
+checking for vsnprintf... yes
+checking for _vsnprintf... no
+checking for vprintf... yes
+checking for snprintf... yes
+checking for vsnprintf... (cached) yes
+checking for bcopy... yes
+checking for clock_gettime... yes
+checking for closesocket... no
+checking for chroot... yes
+checking for endgrent... yes
+checking for endpwent... yes
+checking for fcntl... yes
+checking for flock... yes
+checking for fstat... yes
+checking for getdtablesize... yes
+checking for geteuid... yes
+checking for getgrgid... yes
+checking for gethostname... yes
+checking for getpassphrase... no
+checking for getpwuid... yes
+checking for getpwnam... yes
+checking for getspnam... yes
+checking for gettimeofday... yes
+checking for initgroups... yes
+checking for inet_ntoa_b... no
+checking for ioctl... yes
+checking for lockf... yes
+checking for memcpy... yes
+checking for memmove... yes
+checking for memrchr... yes
+checking for mkstemp... yes
+checking for mktemp... yes
+checking for pipe... yes
+checking for read... yes
+checking for recv... yes
+checking for recvfrom... yes
+checking for setpwfile... no
+checking for setgid... yes
+checking for setegid... yes
+checking for setsid... yes
+checking for setuid... yes
+checking for seteuid... yes
+checking for signal... yes
+checking for strdup... yes
+checking for strpbrk... yes
+checking for strrchr... yes
+checking for strsep... yes
+checking for strstr... yes
+checking for strtol... yes
+checking for strtoul... yes
+checking for strtoq... yes
+checking for strtouq... yes
+checking for strtoll... yes
+checking for strtoull... yes
+checking for strspn... yes
+checking for sysconf... yes
+checking for waitpid... yes
+checking for wait4... yes
+checking for write... yes
+checking for send... yes
+checking for sendmsg... yes
+checking for sendto... yes
+checking for getopt... yes
+checking for getpeereid... no
+checking for getpeerucred... no
+checking for struct msghdr.msg_accrightslen... no
+checking for struct msghdr.msg_control... yes
+checking for struct stat.st_fstype... no
+checking for struct stat.st_vfstype... no
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating doc/Makefile
+config.status: creating doc/man/Makefile
+config.status: creating doc/man/man1/Makefile
+config.status: creating doc/man/man3/Makefile
+config.status: creating doc/man/man5/Makefile
+config.status: creating doc/man/man8/Makefile
+config.status: creating clients/Makefile
+config.status: creating clients/tools/Makefile
+config.status: creating include/Makefile
+config.status: creating libraries/Makefile
+config.status: creating libraries/liblber/Makefile
+config.status: creating libraries/liblber/lber.pc
+config.status: creating libraries/libldap/Makefile
+config.status: creating libraries/libldap/ldap.pc
+config.status: creating libraries/liblunicode/Makefile
+config.status: creating libraries/liblutil/Makefile
+config.status: creating libraries/librewrite/Makefile
+config.status: creating servers/Makefile
+config.status: creating servers/slapd/Makefile
+config.status: creating servers/slapd/back-dnssrv/Makefile
+config.status: creating servers/slapd/back-ldap/Makefile
+config.status: creating servers/slapd/back-ldif/Makefile
+config.status: creating servers/slapd/back-mdb/Makefile
+config.status: creating servers/slapd/back-meta/Makefile
+config.status: creating servers/slapd/back-asyncmeta/Makefile
+config.status: creating servers/slapd/back-monitor/Makefile
+config.status: creating servers/slapd/back-null/Makefile
+config.status: creating servers/slapd/back-passwd/Makefile
+config.status: creating servers/slapd/back-perl/Makefile
+config.status: creating servers/slapd/back-relay/Makefile
+config.status: creating servers/slapd/back-sock/Makefile
+config.status: creating servers/slapd/back-sql/Makefile
+config.status: creating servers/slapd/back-wt/Makefile
+config.status: creating servers/slapd/slapi/Makefile
+config.status: creating servers/slapd/overlays/Makefile
+config.status: creating servers/slapd/pwmods/Makefile
+config.status: creating servers/lloadd/Makefile
+config.status: creating tests/Makefile
+config.status: creating tests/run
+config.status: creating tests/progs/Makefile
+config.status: creating include/portable.h
+config.status: creating include/ldap_features.h
+config.status: creating include/lber_types.h
+config.status: executing libtool commands
+config.status: executing default commands
+Making servers/slapd/backends.c
+    Add config ...
+    Add ldif ...
+    Add monitor ...
+    Add null ...
+Making servers/slapd/overlays/statover.c
+    Add syncprov ...
+Please run "make depend" to build dependencies
+Making depend in /var/tmp/openldap-2.6.14
+  Entering subdirectory include
+Making ldap_config.h
+ 
+  Entering subdirectory libraries
+Making depend in /var/tmp/openldap-2.6.14/libraries
+  Entering subdirectory liblutil
+ 
+  Entering subdirectory liblber
+ 
+  Entering subdirectory liblunicode
+ 
+  Entering subdirectory libldap
+ 
+  Entering subdirectory librewrite
+ 
+ 
+  Entering subdirectory clients
+Making depend in /var/tmp/openldap-2.6.14/clients
+  Entering subdirectory tools
+ 
+ 
+  Entering subdirectory servers
+Making depend in /var/tmp/openldap-2.6.14/servers
+  Entering subdirectory slapd
+
+  cd back-asyncmeta && make -s -j4 --jobserver-auth=3,4 depend
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+run configure with --enable-asyncmeta to make back_asyncmeta
+
+  cd back-dnssrv && make -s -j4 --jobserver-auth=3,4 depend
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+run configure with --enable-dnssrv to make back_dnssrv
+
+  cd back-ldap && make -s -j4 --jobserver-auth=3,4 depend
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+run configure with --enable-ldap to make back_ldap
+
+  cd back-ldif && make -s -j4 --jobserver-auth=3,4 depend
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+
+  cd back-mdb && make -s -j4 --jobserver-auth=3,4 depend
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+run configure with --enable-mdb to make back_mdb
+
+  cd back-meta && make -s -j4 --jobserver-auth=3,4 depend
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+run configure with --enable-meta to make back_meta
+
+  cd back-monitor && make -s -j4 --jobserver-auth=3,4 depend
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+
+  cd back-null && make -s -j4 --jobserver-auth=3,4 depend
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+
+  cd back-passwd && make -s -j4 --jobserver-auth=3,4 depend
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+run configure with --enable-passwd to make back_passwd
+
+  cd back-perl && make -s -j4 --jobserver-auth=3,4 depend
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+run configure with --enable-perl to make back_perl
+
+  cd back-relay && make -s -j4 --jobserver-auth=3,4 depend
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+run configure with --enable-relay to make back_relay
+
+  cd back-sock && make -s -j4 --jobserver-auth=3,4 depend
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+run configure with --enable-sock to make back_sock
+
+  cd back-sql && make -s -j4 --jobserver-auth=3,4 depend
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+run configure with --enable-sql to make back_sql
+
+  cd back-wt && make -s -j4 --jobserver-auth=3,4 depend
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+run configure with --enable-wt to make back_wt
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+
+  cd slapi && make -s -j4 --jobserver-auth=3,4 depend
+
+  cd overlays && make -s -j4 --jobserver-auth=3,4 depend
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+
+  cd pwmods && make -s -j4 --jobserver-auth=3,4 depend
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+
+ 
+  Entering subdirectory lloadd
+ 
+ 
+  Entering subdirectory tests
+Making depend in /var/tmp/openldap-2.6.14/tests
+  Entering subdirectory progs
+ 
+ 
+  Entering subdirectory doc
+Making depend in /var/tmp/openldap-2.6.14/doc
+  Entering subdirectory man
+Making depend in /var/tmp/openldap-2.6.14/doc/man
+  Entering subdirectory man1
+ 
+  Entering subdirectory man3
+ 
+  Entering subdirectory man5
+ 
+  Entering subdirectory man8
+ 
+ 
+ 
+ar: creating liblutil.a
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c assert.c  -fPIC -DPIC -o .libs/assert.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c decode.c  -fPIC -DPIC -o .libs/decode.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c encode.c  -fPIC -DPIC -o .libs/encode.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c io.c  -fPIC -DPIC -o .libs/io.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c assert.c -o assert.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c bprint.c  -fPIC -DPIC -o .libs/bprint.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c bprint.c -o bprint.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c io.c -o io.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c encode.c -o encode.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c debug.c  -fPIC -DPIC -o .libs/debug.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c decode.c -o decode.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c debug.c -o debug.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c memory.c  -fPIC -DPIC -o .libs/memory.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c options.c  -fPIC -DPIC -o .libs/options.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c sockbuf.c  -fPIC -DPIC -o .libs/sockbuf.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c options.c -o options.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c memory.c -o memory.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c stdio.c  -fPIC -DPIC -o .libs/stdio.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c stdio.c -o stdio.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c sockbuf.c -o sockbuf.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c version.c  -fPIC -DPIC -o .libs/version.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLBER_LIBRARY -c version.c -o version.o >/dev/null 2>&1
+libtool: link: cc -shared  -fPIC -DPIC  .libs/assert.o .libs/decode.o .libs/encode.o .libs/io.o .libs/bprint.o .libs/debug.o .libs/memory.o .libs/options.o .libs/sockbuf.o .libs/stdio.o .libs/version.o   -L/host/tmp/libpq.build/lib -L/host/tmp/libpq.build/lib64 -lresolv  -g -O2 -Wl,--version-script=./lber.map   -Wl,-soname -Wl,liblber.so.2 -o .libs/liblber.so.2.0.200
+libtool: link: (cd ".libs" && rm -f "liblber.so.2" && ln -s "liblber.so.2.0.200" "liblber.so.2")
+libtool: link: (cd ".libs" && rm -f "liblber.so" && ln -s "liblber.so.2.0.200" "liblber.so")
+libtool: link: ar cru .libs/liblber.a  assert.o decode.o encode.o io.o bprint.o debug.o memory.o options.o sockbuf.o stdio.o version.o
+libtool: link: ranlib .libs/liblber.a
+libtool: link: ( cd ".libs" && rm -f "liblber.la" && ln -s "../liblber.la" "liblber.la" )
+libtool: link: cc -g -O2 -o idtest idtest.o  -L/host/tmp/libpq.build/lib -L/host/tmp/libpq.build/lib64 ./.libs/liblber.a ../../libraries/liblutil/liblutil.a -lresolv
+libtool: link: cc -g -O2 -o dtest dtest.o  -L/host/tmp/libpq.build/lib -L/host/tmp/libpq.build/lib64 ./.libs/liblber.a ../../libraries/liblutil/liblutil.a -lresolv
+libtool: link: cc -g -O2 -o etest etest.o  -L/host/tmp/libpq.build/lib -L/host/tmp/libpq.build/lib64 ./.libs/liblber.a ../../libraries/liblutil/liblutil.a -lresolv
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c open.c  -fPIC -DPIC -o .libs/open.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c bind.c  -fPIC -DPIC -o .libs/bind.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c result.c  -fPIC -DPIC -o .libs/result.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c error.c  -fPIC -DPIC -o .libs/error.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c bind.c -o bind.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c error.c -o error.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c compare.c  -fPIC -DPIC -o .libs/compare.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c open.c -o open.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c compare.c -o compare.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c search.c  -fPIC -DPIC -o .libs/search.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c controls.c  -fPIC -DPIC -o .libs/controls.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c messages.c  -fPIC -DPIC -o .libs/messages.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c result.c -o result.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c messages.c -o messages.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c search.c -o search.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c controls.c -o controls.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c references.c  -fPIC -DPIC -o .libs/references.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c references.c -o references.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c extended.c  -fPIC -DPIC -o .libs/extended.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c cyrus.c  -fPIC -DPIC -o .libs/cyrus.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c modify.c  -fPIC -DPIC -o .libs/modify.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c extended.c -o extended.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c add.c  -fPIC -DPIC -o .libs/add.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c modify.c -o modify.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c add.c -o add.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c modrdn.c  -fPIC -DPIC -o .libs/modrdn.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c delete.c  -fPIC -DPIC -o .libs/delete.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c cyrus.c -o cyrus.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c modrdn.c -o modrdn.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c delete.c -o delete.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c abandon.c  -fPIC -DPIC -o .libs/abandon.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c sasl.c  -fPIC -DPIC -o .libs/sasl.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c sbind.c  -fPIC -DPIC -o .libs/sbind.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c abandon.c -o abandon.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c sbind.c -o sbind.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c unbind.c  -fPIC -DPIC -o .libs/unbind.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c cancel.c  -fPIC -DPIC -o .libs/cancel.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c sasl.c -o sasl.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c filter.c  -fPIC -DPIC -o .libs/filter.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c cancel.c -o cancel.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c unbind.c -o unbind.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c free.c  -fPIC -DPIC -o .libs/free.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c sort.c  -fPIC -DPIC -o .libs/sort.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c free.c -o free.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c passwd.c  -fPIC -DPIC -o .libs/passwd.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c sort.c -o sort.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c filter.c -o filter.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c whoami.c  -fPIC -DPIC -o .libs/whoami.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c passwd.c -o passwd.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c whoami.c -o whoami.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c vc.c  -fPIC -DPIC -o .libs/vc.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c getdn.c  -fPIC -DPIC -o .libs/getdn.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c getentry.c  -fPIC -DPIC -o .libs/getentry.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c vc.c -o vc.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c getentry.c -o getentry.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c getattr.c  -fPIC -DPIC -o .libs/getattr.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c getvalues.c  -fPIC -DPIC -o .libs/getvalues.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c getattr.c -o getattr.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c addentry.c  -fPIC -DPIC -o .libs/addentry.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c addentry.c -o addentry.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c getvalues.c -o getvalues.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c request.c  -fPIC -DPIC -o .libs/request.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c os-ip.c  -fPIC -DPIC -o .libs/os-ip.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c url.c  -fPIC -DPIC -o .libs/url.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c os-ip.c -o os-ip.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c request.c -o request.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c url.c -o url.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c getdn.c -o getdn.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c pagectrl.c  -fPIC -DPIC -o .libs/pagectrl.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c pagectrl.c -o pagectrl.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c sortctrl.c  -fPIC -DPIC -o .libs/sortctrl.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c sortctrl.c -o sortctrl.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c vlvctrl.c  -fPIC -DPIC -o .libs/vlvctrl.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c init.c  -fPIC -DPIC -o .libs/init.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c vlvctrl.c -o vlvctrl.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c options.c  -fPIC -DPIC -o .libs/options.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c init.c -o init.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c print.c  -fPIC -DPIC -o .libs/print.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c print.c -o print.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c options.c -o options.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c string.c  -fPIC -DPIC -o .libs/string.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c util-int.c  -fPIC -DPIC -o .libs/util-int.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c string.c -o string.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c util-int.c -o util-int.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c schema.c  -fPIC -DPIC -o .libs/schema.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c charray.c  -fPIC -DPIC -o .libs/charray.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c os-local.c  -fPIC -DPIC -o .libs/os-local.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c dnssrv.c  -fPIC -DPIC -o .libs/dnssrv.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c charray.c -o charray.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c os-local.c -o os-local.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c dnssrv.c -o dnssrv.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c utf-8.c  -fPIC -DPIC -o .libs/utf-8.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c utf-8-conv.c  -fPIC -DPIC -o .libs/utf-8-conv.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c utf-8-conv.c -o utf-8-conv.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c utf-8.c -o utf-8.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c tls2.c  -fPIC -DPIC -o .libs/tls2.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c tls_o.c  -fPIC -DPIC -o .libs/tls_o.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c tls_g.c  -fPIC -DPIC -o .libs/tls_g.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c tls_g.c -o tls_g.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c turn.c  -fPIC -DPIC -o .libs/turn.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c turn.c -o turn.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c tls2.c -o tls2.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c ppolicy.c  -fPIC -DPIC -o .libs/ppolicy.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c schema.c -o schema.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c tls_o.c -o tls_o.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c ppolicy.c -o ppolicy.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c dds.c  -fPIC -DPIC -o .libs/dds.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c dds.c -o dds.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c txn.c  -fPIC -DPIC -o .libs/txn.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c ldap_sync.c  -fPIC -DPIC -o .libs/ldap_sync.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c txn.c -o txn.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c stctrl.c  -fPIC -DPIC -o .libs/stctrl.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c assertion.c  -fPIC -DPIC -o .libs/assertion.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c ldap_sync.c -o ldap_sync.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c assertion.c -o assertion.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c stctrl.c -o stctrl.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c deref.c  -fPIC -DPIC -o .libs/deref.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c ldifutil.c  -fPIC -DPIC -o .libs/ldifutil.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c ldif.c  -fPIC -DPIC -o .libs/ldif.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c deref.c -o deref.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c fetch.c  -fPIC -DPIC -o .libs/fetch.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c fetch.c -o fetch.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c ldif.c -o ldif.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c ldifutil.c -o ldifutil.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c lbase64.c  -fPIC -DPIC -o .libs/lbase64.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c msctrl.c  -fPIC -DPIC -o .libs/msctrl.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c lbase64.c -o lbase64.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c msctrl.c -o msctrl.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c psearchctrl.c  -fPIC -DPIC -o .libs/psearchctrl.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c threads.c  -fPIC -DPIC -o .libs/threads.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c psearchctrl.c -o psearchctrl.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c rdwr.c  -fPIC -DPIC -o .libs/rdwr.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c tpool.c  -fPIC -DPIC -o .libs/tpool.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c threads.c -o threads.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c rdwr.c -o rdwr.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c rq.c  -fPIC -DPIC -o .libs/rq.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c thr_posix.c  -fPIC -DPIC -o .libs/thr_posix.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c thr_thr.c  -fPIC -DPIC -o .libs/thr_thr.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c thr_thr.c -o thr_thr.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c thr_posix.c -o thr_posix.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c thr_nt.c  -fPIC -DPIC -o .libs/thr_nt.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c thr_nt.c -o thr_nt.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c rq.c -o rq.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c thr_pth.c  -fPIC -DPIC -o .libs/thr_pth.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c thr_pth.c -o thr_pth.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c thr_debug.c  -fPIC -DPIC -o .libs/thr_debug.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c thr_debug.c -o thr_debug.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c account_usability.c  -fPIC -DPIC -o .libs/account_usability.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c avl.c  -fPIC -DPIC -o .libs/avl.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c tavl.c  -fPIC -DPIC -o .libs/tavl.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c tpool.c -o tpool.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c account_usability.c -o account_usability.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c tavl.c -o tavl.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c avl.c -o avl.o >/dev/null 2>&1
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c version.c  -fPIC -DPIC -o .libs/version.o
+libtool: compile:  cc -g -O2 -I../../include -I../../include -I/host/tmp/libpq.build/include/ -DLDAP_LIBRARY -c version.c -o version.o >/dev/null 2>&1
+libtool: link: cc -shared  -fPIC -DPIC  .libs/bind.o .libs/open.o .libs/result.o .libs/error.o .libs/compare.o .libs/search.o .libs/controls.o .libs/messages.o .libs/references.o .libs/extended.o .libs/cyrus.o .libs/modify.o .libs/add.o .libs/modrdn.o .libs/delete.o .libs/abandon.o .libs/sasl.o .libs/sbind.o .libs/unbind.o .libs/cancel.o .libs/filter.o .libs/free.o .libs/sort.o .libs/passwd.o .libs/whoami.o .libs/vc.o .libs/getdn.o .libs/getentry.o .libs/getattr.o .libs/getvalues.o .libs/addentry.o .libs/request.o .libs/os-ip.o .libs/url.o .libs/pagectrl.o .libs/sortctrl.o .libs/vlvctrl.o .libs/init.o .libs/options.o .libs/print.o .libs/string.o .libs/util-int.o .libs/schema.o .libs/charray.o .libs/os-local.o .libs/dnssrv.o .libs/utf-8.o .libs/utf-8-conv.o .libs/tls2.o .libs/tls_o.o .libs/tls_g.o .libs/turn.o .libs/ppolicy.o .libs/dds.o .libs/txn.o .libs/ldap_sync.o .libs/stctrl.o .libs/assertion.o .libs/deref.o .libs/ldifutil.o .libs/ldif.o .libs/fetch.o .libs/lbase64.o .libs/msctrl.o .libs/psearchctrl.o .libs/threads.o .libs/rdwr.o .libs/tpool.o .libs/rq.o .libs/thr_posix.o .libs/thr_thr.o .libs/thr_nt.o .libs/thr_pth.o .libs/thr_debug.o .libs/account_usability.o .libs/avl.o .libs/tavl.o .libs/version.o   -Wl,-rpath -Wl,/var/tmp/openldap-2.6.14/libraries/liblber/.libs -Wl,-rpath -Wl,/host/tmp/libpq.build/lib -L/host/tmp/libpq.build/lib -L/host/tmp/libpq.build/lib64 ../../libraries/liblber/.libs/liblber.so -lresolv -lsasl2 -lssl -lcrypto  -g -O2 -Wl,--version-script=./ldap.map -pthread   -pthread -Wl,-soname -Wl,libldap.so.2 -o .libs/libldap.so.2.0.200
+libtool: link: (cd ".libs" && rm -f "libldap.so.2" && ln -s "libldap.so.2.0.200" "libldap.so.2")
+libtool: link: (cd ".libs" && rm -f "libldap.so" && ln -s "libldap.so.2.0.200" "libldap.so")
+libtool: link: ar cru .libs/libldap.a  bind.o open.o result.o error.o compare.o search.o controls.o messages.o references.o extended.o cyrus.o modify.o add.o modrdn.o delete.o abandon.o sasl.o sbind.o unbind.o cancel.o filter.o free.o sort.o passwd.o whoami.o vc.o getdn.o getentry.o getattr.o getvalues.o addentry.o request.o os-ip.o url.o pagectrl.o sortctrl.o vlvctrl.o init.o options.o print.o string.o util-int.o schema.o charray.o os-local.o dnssrv.o utf-8.o utf-8-conv.o tls2.o tls_o.o tls_g.o turn.o ppolicy.o dds.o txn.o ldap_sync.o stctrl.o assertion.o deref.o ldifutil.o ldif.o fetch.o lbase64.o msctrl.o psearchctrl.o threads.o rdwr.o tpool.o rq.o thr_posix.o thr_thr.o thr_nt.o thr_pth.o thr_debug.o account_usability.o avl.o tavl.o version.o
+libtool: link: ranlib .libs/libldap.a
+libtool: link: ( cd ".libs" && rm -f "libldap.la" && ln -s "../libldap.la" "libldap.la" )
+libtool: link: cc -g -O2 -o dntest dntest.o  -L/host/tmp/libpq.build/lib -L/host/tmp/libpq.build/lib64 ./.libs/libldap.a /var/tmp/openldap-2.6.14/libraries/liblber/.libs/liblber.a ../../libraries/liblber/.libs/liblber.a ../../libraries/liblutil/liblutil.a -lsasl2 -lssl -lcrypto -lresolv -pthread
+libtool: link: cc -g -O2 -o ltest test.o  -L/host/tmp/libpq.build/lib -L/host/tmp/libpq.build/lib64 ./.libs/libldap.a /var/tmp/openldap-2.6.14/libraries/liblber/.libs/liblber.a ../../libraries/liblber/.libs/liblber.a ../../libraries/liblutil/liblutil.a -lsasl2 -lssl -lcrypto -lresolv -pthread
+libtool: link: cc -g -O2 -o apitest apitest.o  -L/host/tmp/libpq.build/lib -L/host/tmp/libpq.build/lib64 ./.libs/libldap.a /var/tmp/openldap-2.6.14/libraries/liblber/.libs/liblber.a ../../libraries/liblber/.libs/liblber.a ../../libraries/liblutil/liblutil.a -lsasl2 -lssl -lcrypto -lresolv -pthread
+libtool: link: cc -g -O2 -o ftest ftest.o  -L/host/tmp/libpq.build/lib -L/host/tmp/libpq.build/lib64 ./.libs/libldap.a /var/tmp/openldap-2.6.14/libraries/liblber/.libs/liblber.a ../../libraries/liblber/.libs/liblber.a ../../libraries/liblutil/liblutil.a -lsasl2 -lssl -lcrypto -lresolv -pthread
+/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld: warning: libcrypto.so.1.1, needed by /lib64/libgssapi_krb5.so.2, may conflict with libcrypto.so.3
+/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld: warning: : warning: libcrypto.so.1.1libcrypto.so.1.1, needed by , needed by /lib64/libgssapi_krb5.so.2/lib64/libgssapi_krb5.so.2, may conflict with , may conflict with libcrypto.so.3libcrypto.so.3
+
+/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld: warning: libcrypto.so.1.1, needed by /lib64/libgssapi_krb5.so.2, may conflict with libcrypto.so.3
+libtool: link: cc -g -O2 -o urltest urltest.o  -L/host/tmp/libpq.build/lib -L/host/tmp/libpq.build/lib64 ./.libs/libldap.a /var/tmp/openldap-2.6.14/libraries/liblber/.libs/liblber.a ../../libraries/liblber/.libs/liblber.a ../../libraries/liblutil/liblutil.a -lsasl2 -lssl -lcrypto -lresolv -pthread
+libtool: link: cc -g -O2 -o testavl testavl.o  -L/host/tmp/libpq.build/lib -L/host/tmp/libpq.build/lib64 ./.libs/libldap.a /var/tmp/openldap-2.6.14/libraries/liblber/.libs/liblber.a ../../libraries/liblber/.libs/liblber.a ../../libraries/liblutil/liblutil.a -lsasl2 -lssl -lcrypto -lresolv -pthread
+/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld: warning: libcrypto.so.1.1, needed by /lib64/libgssapi_krb5.so.2, may conflict with libcrypto.so.3
+/opt/rh/gcc-toolset-14/root/usr/libexec/gcc/x86_64-redhat-linux/14/ld: warning: libcrypto.so.1.1, needed by /lib64/libgssapi_krb5.so.2, may conflict with libcrypto.so.3
+make: Entering directory '/var/tmp/openldap-2.6.14/libraries/liblber'
+../../build/shtool mkdir -p /host/tmp/libpq.build/lib
+/bin/sh ../../libtool --mode=install ../../build/shtool install -c   -m 644 liblber.la /host/tmp/libpq.build/lib
+libtool: install: ../../build/shtool install -c -m 644 .libs/liblber.so.2.0.200 /host/tmp/libpq.build/lib/liblber.so.2.0.200
+libtool: install: (cd /host/tmp/libpq.build/lib && { ln -s -f liblber.so.2.0.200 liblber.so.2 || { rm -f liblber.so.2 && ln -s liblber.so.2.0.200 liblber.so.2; }; })
+libtool: install: (cd /host/tmp/libpq.build/lib && { ln -s -f liblber.so.2.0.200 liblber.so || { rm -f liblber.so && ln -s liblber.so.2.0.200 liblber.so; }; })
+libtool: install: ../../build/shtool install -c -m 644 .libs/liblber.lai /host/tmp/libpq.build/lib/liblber.la
+libtool: install: ../../build/shtool install -c -m 644 .libs/liblber.a /host/tmp/libpq.build/lib/liblber.a
+libtool: install: chmod 644 /host/tmp/libpq.build/lib/liblber.a
+libtool: install: ranlib /host/tmp/libpq.build/lib/liblber.a
+libtool: finish: PATH="/opt/clang/bin:/opt/rh/gcc-toolset-14/root/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/sbin" ldconfig -n /host/tmp/libpq.build/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /host/tmp/libpq.build/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+/bin/sh ../../libtool --mode=finish /host/tmp/libpq.build/lib
+libtool: finish: PATH="/opt/clang/bin:/opt/rh/gcc-toolset-14/root/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/sbin" ldconfig -n /host/tmp/libpq.build/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /host/tmp/libpq.build/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make: Leaving directory '/var/tmp/openldap-2.6.14/libraries/liblber'
+make: Entering directory '/var/tmp/openldap-2.6.14/libraries/libldap'
+../../build/shtool mkdir -p /host/tmp/libpq.build/lib
+/bin/sh ../../libtool --mode=install ../../build/shtool install -c   -m 644 libldap.la /host/tmp/libpq.build/lib
+libtool: warning: relinking 'libldap.la'
+libtool: install: (cd /var/tmp/openldap-2.6.14/libraries/libldap; /bin/sh "/var/tmp/openldap-2.6.14/libtool"  --mode=relink cc -g -O2 -L/host/tmp/libpq.build/lib -L/host/tmp/libpq.build/lib64 -version-info 2:200:0 -rpath /host/tmp/libpq.build/lib -Wl,--version-script=./ldap.map -o libldap.la bind.lo open.lo result.lo error.lo compare.lo search.lo controls.lo messages.lo references.lo extended.lo cyrus.lo modify.lo add.lo modrdn.lo delete.lo abandon.lo sasl.lo sbind.lo unbind.lo cancel.lo filter.lo free.lo sort.lo passwd.lo whoami.lo vc.lo getdn.lo getentry.lo getattr.lo getvalues.lo addentry.lo request.lo os-ip.lo url.lo pagectrl.lo sortctrl.lo vlvctrl.lo init.lo options.lo print.lo string.lo util-int.lo schema.lo charray.lo os-local.lo dnssrv.lo utf-8.lo utf-8-conv.lo tls2.lo tls_o.lo tls_g.lo turn.lo ppolicy.lo dds.lo txn.lo ldap_sync.lo stctrl.lo assertion.lo deref.lo ldifutil.lo ldif.lo fetch.lo lbase64.lo msctrl.lo psearchctrl.lo threads.lo rdwr.lo tpool.lo rq.lo thr_posix.lo thr_thr.lo thr_nt.lo thr_pth.lo thr_debug.lo account_usability.lo avl.lo tavl.lo version.lo ../../libraries/liblber/liblber.la -lresolv -lsasl2 -lssl -lcrypto -pthread )
+libtool: relink: cc -shared  -fPIC -DPIC  .libs/bind.o .libs/open.o .libs/result.o .libs/error.o .libs/compare.o .libs/search.o .libs/controls.o .libs/messages.o .libs/references.o .libs/extended.o .libs/cyrus.o .libs/modify.o .libs/add.o .libs/modrdn.o .libs/delete.o .libs/abandon.o .libs/sasl.o .libs/sbind.o .libs/unbind.o .libs/cancel.o .libs/filter.o .libs/free.o .libs/sort.o .libs/passwd.o .libs/whoami.o .libs/vc.o .libs/getdn.o .libs/getentry.o .libs/getattr.o .libs/getvalues.o .libs/addentry.o .libs/request.o .libs/os-ip.o .libs/url.o .libs/pagectrl.o .libs/sortctrl.o .libs/vlvctrl.o .libs/init.o .libs/options.o .libs/print.o .libs/string.o .libs/util-int.o .libs/schema.o .libs/charray.o .libs/os-local.o .libs/dnssrv.o .libs/utf-8.o .libs/utf-8-conv.o .libs/tls2.o .libs/tls_o.o .libs/tls_g.o .libs/turn.o .libs/ppolicy.o .libs/dds.o .libs/txn.o .libs/ldap_sync.o .libs/stctrl.o .libs/assertion.o .libs/deref.o .libs/ldifutil.o .libs/ldif.o .libs/fetch.o .libs/lbase64.o .libs/msctrl.o .libs/psearchctrl.o .libs/threads.o .libs/rdwr.o .libs/tpool.o .libs/rq.o .libs/thr_posix.o .libs/thr_thr.o .libs/thr_nt.o .libs/thr_pth.o .libs/thr_debug.o .libs/account_usability.o .libs/avl.o .libs/tavl.o .libs/version.o   -Wl,-rpath -Wl,/host/tmp/libpq.build/lib -L/host/tmp/libpq.build/lib -L/host/tmp/libpq.build/lib64 -llber -lresolv -lsasl2 -lssl -lcrypto  -g -O2 -Wl,--version-script=./ldap.map -pthread   -pthread -Wl,-soname -Wl,libldap.so.2 -o .libs/libldap.so.2.0.200
+libtool: install: ../../build/shtool install -c -m 644 .libs/libldap.so.2.0.200T /host/tmp/libpq.build/lib/libldap.so.2.0.200
+libtool: install: (cd /host/tmp/libpq.build/lib && { ln -s -f libldap.so.2.0.200 libldap.so.2 || { rm -f libldap.so.2 && ln -s libldap.so.2.0.200 libldap.so.2; }; })
+libtool: install: (cd /host/tmp/libpq.build/lib && { ln -s -f libldap.so.2.0.200 libldap.so || { rm -f libldap.so && ln -s libldap.so.2.0.200 libldap.so; }; })
+libtool: install: ../../build/shtool install -c -m 644 .libs/libldap.lai /host/tmp/libpq.build/lib/libldap.la
+libtool: install: ../../build/shtool install -c -m 644 .libs/libldap.a /host/tmp/libpq.build/lib/libldap.a
+libtool: install: chmod 644 /host/tmp/libpq.build/lib/libldap.a
+libtool: install: ranlib /host/tmp/libpq.build/lib/libldap.a
+libtool: finish: PATH="/opt/clang/bin:/opt/rh/gcc-toolset-14/root/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/sbin" ldconfig -n /host/tmp/libpq.build/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /host/tmp/libpq.build/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+/bin/sh ../../libtool --mode=finish /host/tmp/libpq.build/lib
+libtool: finish: PATH="/opt/clang/bin:/opt/rh/gcc-toolset-14/root/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/sbin" ldconfig -n /host/tmp/libpq.build/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /host/tmp/libpq.build/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+../../build/shtool mkdir -p /host/tmp/libpq.build/etc/openldap
+installing ldap.conf in /host/tmp/libpq.build/etc/openldap
+../../build/shtool install -c  -m 644  ./ldap.conf /host/tmp/libpq.build/etc/openldap/ldap.conf
+make: Leaving directory '/var/tmp/openldap-2.6.14/libraries/libldap'
+make: Entering directory '/var/tmp/openldap-2.6.14/include'
+../build/shtool mkdir -p /host/tmp/libpq.build/include
+for header in ./lber.h lber_types.h \
+	./ldap.h ./ldap_cdefs.h \
+	./ldap_schema.h ./ldap_utf8.h \
+	./slapi-plugin.h ldap_features.h \
+	./ldif.h ./openldap.h ; \
+do \
+	../build/shtool install -c  -m 644 $header /host/tmp/libpq.build/include; \
+done
+make: Leaving directory '/var/tmp/openldap-2.6.14/include'
+/var/tmp
+/var/tmp/postgres-REL_17_11 /var/tmp
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking which template to use... linux
+checking whether NLS is wanted... no
+checking for default port number... 5432
+checking for block size... 8kB
+checking for segment size... 1GB
+checking for WAL block size... 8kB
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether we are using the GNU C compiler... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to accept ISO C89... none needed
+checking for gcc option to accept ISO C99... none needed
+checking for g++... g++
+checking whether we are using the GNU C++ compiler... yes
+checking whether g++ accepts -g... yes
+checking for gawk... gawk
+checking whether gcc supports -Wdeclaration-after-statement, for CFLAGS... yes
+checking whether gcc supports -Werror=vla, for CFLAGS... yes
+checking whether gcc supports -Werror=unguarded-availability-new, for CFLAGS... no
+checking whether g++ supports -Werror=unguarded-availability-new, for CXXFLAGS... no
+checking whether gcc supports -Wendif-labels, for CFLAGS... yes
+checking whether g++ supports -Wendif-labels, for CXXFLAGS... yes
+checking whether gcc supports -Wmissing-format-attribute, for CFLAGS... yes
+checking whether g++ supports -Wmissing-format-attribute, for CXXFLAGS... yes
+checking whether gcc supports -Wimplicit-fallthrough=3, for CFLAGS... yes
+checking whether g++ supports -Wimplicit-fallthrough=3, for CXXFLAGS... yes
+checking whether gcc supports -Wcast-function-type, for CFLAGS... yes
+checking whether g++ supports -Wcast-function-type, for CXXFLAGS... yes
+checking whether gcc supports -Wshadow=compatible-local, for CFLAGS... yes
+checking whether g++ supports -Wshadow=compatible-local, for CXXFLAGS... yes
+checking whether gcc supports -Wformat-security, for CFLAGS... yes
+checking whether g++ supports -Wformat-security, for CXXFLAGS... yes
+checking whether gcc supports -fno-strict-aliasing, for CFLAGS... yes
+checking whether g++ supports -fno-strict-aliasing, for CXXFLAGS... yes
+checking whether gcc supports -fwrapv, for CFLAGS... yes
+checking whether g++ supports -fwrapv, for CXXFLAGS... yes
+checking whether gcc supports -fexcess-precision=standard, for CFLAGS... yes
+checking whether g++ supports -fexcess-precision=standard, for CXXFLAGS... yes
+checking whether gcc supports -funroll-loops, for CFLAGS_UNROLL_LOOPS... yes
+checking whether gcc supports -ftree-vectorize, for CFLAGS_VECTORIZE... yes
+checking whether gcc supports -Wunused-command-line-argument, for NOT_THE_CFLAGS... no
+checking whether gcc supports -Wcompound-token-split-by-macro, for NOT_THE_CFLAGS... no
+checking whether gcc supports -Wformat-truncation, for NOT_THE_CFLAGS... yes
+checking whether gcc supports -Wstringop-truncation, for NOT_THE_CFLAGS... yes
+checking whether gcc supports -Wcast-function-type-strict, for NOT_THE_CFLAGS... no
+checking whether gcc supports -fvisibility=hidden, for CFLAGS_SL_MODULE... yes
+checking whether g++ supports -fvisibility=hidden, for CXXFLAGS_SL_MODULE... yes
+checking whether g++ supports -fvisibility-inlines-hidden, for CXXFLAGS_SL_MODULE... yes
+checking whether the C compiler still works... yes
+checking how to run the C preprocessor... gcc -E
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking whether to build with ICU support... no
+checking whether to build with Tcl... no
+checking whether to build Perl modules... no
+checking whether to build Python modules... no
+checking whether to build with GSSAPI support... yes
+checking whether to build with PAM support... yes
+checking whether to build with BSD Authentication support... no
+checking whether to build with LDAP support... yes
+checking whether to build with Bonjour support... no
+checking whether to build with SELinux support... no
+checking whether to build with systemd support... no
+checking whether to build with XML support... no
+checking whether to build with LZ4 support... no
+checking whether to build with ZSTD support... no
+checking for strip... strip
+checking whether it is possible to strip libraries... yes
+checking for ar... ar
+checking for a BSD-compatible install... /usr/bin/install -c
+checking for tar... /usr/bin/tar
+checking whether ln -s works... yes
+checking for a thread-safe mkdir -p... /usr/bin/mkdir -p
+checking for bison... /usr/bin/bison
+configure: using bison (GNU Bison) 3.0.4
+checking for flex... /usr/bin/flex
+configure: using flex 2.6.1
+checking for perl... /usr/bin/perl
+configure: using perl 5.26.3
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for ANSI C header files... yes
+checking for sys/types.h... yes
+checking for sys/stat.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for memory.h... yes
+checking for strings.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for unistd.h... yes
+checking whether gcc is Clang... no
+checking whether pthreads work with -pthread... yes
+checking for joinable pthread attribute... PTHREAD_CREATE_JOINABLE
+checking whether more special flags are required for pthreads... no
+checking for PTHREAD_PRIO_INHERIT... yes
+checking pthread.h usability... yes
+checking pthread.h presence... yes
+checking for pthread.h... yes
+checking for strerror_r... yes
+checking whether strerror_r returns int... no
+checking for main in -lm... yes
+checking for library containing setproctitle... no
+checking for library containing dlsym... -ldl
+checking for library containing socket... none required
+checking for library containing getopt_long... none required
+checking for library containing shm_open... -lrt
+checking for library containing shm_unlink... none required
+checking for library containing clock_gettime... none required
+checking for library containing shmget... none required
+checking for library containing backtrace_symbols... none required
+checking for library containing pthread_barrier_wait... -lpthread
+checking for inflate in -lz... yes
+checking for library containing gss_store_cred_into... -lgssapi_krb5
+checking for CRYPTO_new_ex_data in -lcrypto... yes
+checking for SSL_new in -lssl... yes
+checking for SSL_CTX_set_cert_cb... yes
+checking for OPENSSL_init_ssl... yes
+checking for BIO_meth_new... yes
+checking for ASN1_STRING_get0_data... yes
+checking for HMAC_CTX_new... yes
+checking for HMAC_CTX_free... yes
+checking for CRYPTO_lock... no
+checking for X509_get_signature_info... yes
+checking for SSL_CTX_set_num_tickets... yes
+checking for pam_start in -lpam... yes
+checking for ldap_bind in -lldap... yes
+checking for ldap_initialize... yes
+checking for ldap_verify_credentials... yes
+checking atomic.h usability... no
+checking atomic.h presence... no
+checking for atomic.h... no
+checking copyfile.h usability... no
+checking copyfile.h presence... no
+checking for copyfile.h... no
+checking execinfo.h usability... yes
+checking execinfo.h presence... yes
+checking for execinfo.h... yes
+checking getopt.h usability... yes
+checking getopt.h presence... yes
+checking for getopt.h... yes
+checking ifaddrs.h usability... yes
+checking ifaddrs.h presence... yes
+checking for ifaddrs.h... yes
+checking langinfo.h usability... yes
+checking langinfo.h presence... yes
+checking for langinfo.h... yes
+checking mbarrier.h usability... no
+checking mbarrier.h presence... no
+checking for mbarrier.h... no
+checking sys/epoll.h usability... yes
+checking sys/epoll.h presence... yes
+checking for sys/epoll.h... yes
+checking sys/event.h usability... no
+checking sys/event.h presence... no
+checking for sys/event.h... no
+checking sys/personality.h usability... yes
+checking sys/personality.h presence... yes
+checking for sys/personality.h... yes
+checking sys/prctl.h usability... yes
+checking sys/prctl.h presence... yes
+checking for sys/prctl.h... yes
+checking sys/procctl.h usability... no
+checking sys/procctl.h presence... no
+checking for sys/procctl.h... no
+checking sys/signalfd.h usability... yes
+checking sys/signalfd.h presence... yes
+checking for sys/signalfd.h... yes
+checking sys/ucred.h usability... no
+checking sys/ucred.h presence... no
+checking for sys/ucred.h... no
+checking termios.h usability... yes
+checking termios.h presence... yes
+checking for termios.h... yes
+checking ucred.h usability... no
+checking ucred.h presence... no
+checking for ucred.h... no
+checking zlib.h usability... yes
+checking zlib.h presence... yes
+checking for zlib.h... yes
+checking for lz4... no
+checking for zstd... no
+checking gssapi/gssapi.h usability... yes
+checking gssapi/gssapi.h presence... yes
+checking for gssapi/gssapi.h... yes
+checking gssapi/gssapi_ext.h usability... yes
+checking gssapi/gssapi_ext.h presence... yes
+checking for gssapi/gssapi_ext.h... yes
+checking for openssl... /usr/bin/openssl
+configure: using openssl: OpenSSL 1.1.1k  FIPS 25 Mar 2021
+checking openssl/ssl.h usability... yes
+checking openssl/ssl.h presence... yes
+checking for openssl/ssl.h... yes
+checking openssl/err.h usability... yes
+checking openssl/err.h presence... yes
+checking for openssl/err.h... yes
+checking security/pam_appl.h usability... yes
+checking security/pam_appl.h presence... yes
+checking for security/pam_appl.h... yes
+checking ldap.h usability... yes
+checking ldap.h presence... yes
+checking for ldap.h... yes
+checking for compatible LDAP implementation... yes
+checking whether byte ordering is bigendian... no
+checking for inline... inline
+checking for C printf format archetype... gnu_printf
+checking for C++ printf format archetype... gnu_printf
+checking for _Static_assert... yes
+checking for typeof... typeof
+checking for __builtin_types_compatible_p... yes
+checking for __builtin_constant_p... yes
+checking for __builtin_unreachable... yes
+checking for computed goto support... yes
+checking for struct tm.tm_zone... yes
+checking for union semun... no
+checking for socklen_t... yes
+checking for struct sockaddr.sa_len... no
+checking for locale_t... yes
+checking for C/C++ restrict keyword... __restrict
+checking for struct option... yes
+checking whether assembler supports x86_64 popcntq... yes
+checking for special C compiler options needed for large files... no
+checking for _FILE_OFFSET_BITS value needed for large files... no
+checking size of off_t... 8
+checking size of bool... 1
+checking for int timezone... yes
+checking for wcstombs_l declaration... no
+checking for backtrace_symbols... yes
+checking for copyfile... no
+checking for copy_file_range... yes
+checking for getifaddrs... yes
+checking for getpeerucred... no
+checking for inet_pton... yes
+checking for kqueue... no
+checking for mbstowcs_l... no
+checking for posix_fallocate... yes
+checking for ppoll... yes
+checking for pthread_is_threaded_np... no
+checking for setproctitle... no
+checking for setproctitle_fast... no
+checking for strsignal... yes
+checking for syncfs... yes
+checking for sync_file_range... yes
+checking for uselocale... yes
+checking for wcstombs_l... no
+checking for __builtin_bswap16... yes
+checking for __builtin_bswap32... yes
+checking for __builtin_bswap64... yes
+checking for __builtin_clz... yes
+checking for __builtin_ctz... yes
+checking for __builtin_popcount... yes
+checking for __builtin_frame_address... yes
+checking for _LARGEFILE_SOURCE value needed for large files... no
+checking how gcc reports undeclared, standard C functions... error
+checking for posix_fadvise... yes
+checking whether posix_fadvise is declared... yes
+checking whether fdatasync is declared... yes
+checking whether strlcat is declared... no
+checking whether strlcpy is declared... no
+checking whether strnlen is declared... yes
+checking whether timingsafe_bcmp is declared... no
+checking whether preadv is declared... yes
+checking whether pwritev is declared... yes
+checking whether strchrnul is declared... yes
+checking whether memset_s is declared... no
+checking whether F_FULLFSYNC is declared... no
+checking for explicit_bzero... yes
+checking for getopt... yes
+checking for getpeereid... no
+checking for inet_aton... yes
+checking for mkdtemp... yes
+checking for strlcat... no
+checking for strlcpy... no
+checking for strnlen... yes
+checking for timingsafe_bcmp... no
+checking for pthread_barrier_wait... yes
+checking for getopt_long... yes
+checking for syslog... yes
+checking syslog.h usability... yes
+checking syslog.h presence... yes
+checking for syslog.h... yes
+checking for opterr... yes
+checking for optreset... no
+checking test program... ok
+checking whether long int is 64 bits... yes
+checking for __builtin_mul_overflow... yes
+checking size of void *... 8
+checking size of size_t... 8
+checking size of long... 8
+checking alignment of short... 2
+checking alignment of int... 4
+checking alignment of long... 8
+checking alignment of double... 8
+checking for int8... no
+checking for uint8... no
+checking for int64... no
+checking for uint64... no
+checking for __int128... yes
+checking for __int128 alignment bug... ok
+checking alignment of PG_INT128_TYPE... 16
+checking for builtin __sync char locking functions... yes
+checking for builtin __sync int32 locking functions... yes
+checking for builtin __sync int32 atomic operations... yes
+checking for builtin __sync int64 atomic operations... yes
+checking for builtin __atomic int32 atomic operations... yes
+checking for builtin __atomic int64 atomic operations... yes
+checking for __get_cpuid... yes
+checking for __get_cpuid_count... yes
+checking for _xgetbv with CFLAGS=... no
+checking for _xgetbv with CFLAGS=-mxsave... yes
+checking for _mm512_popcnt_epi64 with CFLAGS=... no
+checking for _mm512_popcnt_epi64 with CFLAGS=-mavx512vpopcntdq -mavx512bw... yes
+checking for _mm_crc32_u8 and _mm_crc32_u32 with CFLAGS=... no
+checking for _mm_crc32_u8 and _mm_crc32_u32 with CFLAGS=-msse4.2... yes
+checking for __crc32cb, __crc32ch, __crc32cw, and __crc32cd with CFLAGS=... no
+checking for __crc32cb, __crc32ch, __crc32cw, and __crc32cd with CFLAGS=-march=armv8-a+crc+simd... no
+checking for __crc32cb, __crc32ch, __crc32cw, and __crc32cd with CFLAGS=-march=armv8-a+crc... no
+checking for __builtin_loongarch_crcc_w_b_w, __builtin_loongarch_crcc_w_h_w, __builtin_loongarch_crcc_w_w_w and __builtin_loongarch_crcc_w_d_w... no
+checking which CRC-32C implementation to use... SSE 4.2 with runtime check
+checking for library containing sem_init... none required
+checking which semaphore API to use... unnamed POSIX
+checking which random number source to use... OpenSSL
+checking for xmllint... /usr/bin/xmllint
+checking for xsltproc... no
+checking for fop... no
+checking for dbtoepub... no
+checking whether gcc supports -Wl,--as-needed, for LDFLAGS... yes
+checking whether gcc supports -Wl,--export-dynamic, for LDFLAGS_EX_BE... yes
+configure: using compiler=gcc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)
+configure: using CFLAGS=-Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wendif-labels -Wmissing-format-attribute -Wimplicit-fallthrough=3 -Wcast-function-type -Wshadow=compatible-local -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -O2
+configure: using CPPFLAGS=-I/host/tmp/libpq.build/include/ -D_GNU_SOURCE 
+configure: using LDFLAGS=-L/host/tmp/libpq.build/lib -L/host/tmp/libpq.build/lib64  -Wl,--as-needed
+configure: creating ./config.status
+config.status: creating GNUmakefile
+config.status: creating src/Makefile.global
+config.status: creating src/include/pg_config.h
+config.status: creating src/include/pg_config_ext.h
+config.status: creating src/interfaces/ecpg/include/ecpg_config.h
+config.status: linking src/backend/port/tas/dummy.s to src/backend/port/tas.s
+config.status: linking src/backend/port/posix_sema.c to src/backend/port/pg_sema.c
+config.status: linking src/backend/port/sysv_shmem.c to src/backend/port/pg_shmem.c
+config.status: linking src/include/port/linux.h to src/include/pg_config_os.h
+config.status: linking src/makefiles/Makefile.linux to src/Makefile.port
+make: Entering directory '/var/tmp/postgres-REL_17_11/src/interfaces/libpq'
+make -C ../../../src/backend generated-headers
+/usr/bin/mkdir -p '/host/tmp/libpq.build/lib' '/host/tmp/libpq.build/lib/pkgconfig' 
+/usr/bin/mkdir -p '/host/tmp/libpq.build/include' '/host/tmp/libpq.build/include/postgresql/internal' '/host/tmp/libpq.build/share/postgresql'
+/usr/bin/install -c -m 644 libpq.pc '/host/tmp/libpq.build/lib/pkgconfig/libpq.pc'
+make[1]: Entering directory '/var/tmp/postgres-REL_17_11/src/backend'
+make -C ../include/catalog generated-headers
+make -C nodes generated-header-symlinks
+make -C utils generated-header-symlinks
+make[2]: Entering directory '/var/tmp/postgres-REL_17_11/src/include/catalog'
+make[2]: Nothing to be done for 'generated-headers'.
+make[2]: Leaving directory '/var/tmp/postgres-REL_17_11/src/include/catalog'
+make[2]: Entering directory '/var/tmp/postgres-REL_17_11/src/backend/nodes'
+make[2]: Nothing to be done for 'generated-header-symlinks'.
+make[2]: Leaving directory '/var/tmp/postgres-REL_17_11/src/backend/nodes'
+make[2]: Entering directory '/var/tmp/postgres-REL_17_11/src/backend/utils'
+make -C adt jsonpath_gram.h
+make[3]: Entering directory '/var/tmp/postgres-REL_17_11/src/backend/utils/adt'
+make[3]: 'jsonpath_gram.h' is up to date.
+make[3]: Leaving directory '/var/tmp/postgres-REL_17_11/src/backend/utils/adt'
+make[2]: Leaving directory '/var/tmp/postgres-REL_17_11/src/backend/utils'
+make[1]: Leaving directory '/var/tmp/postgres-REL_17_11/src/backend'
+make -C ../../../src/port all
+make[1]: Entering directory '/var/tmp/postgres-REL_17_11/src/port'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/var/tmp/postgres-REL_17_11/src/port'
+make -C ../../../src/common all
+make[1]: Entering directory '/var/tmp/postgres-REL_17_11/src/common'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/var/tmp/postgres-REL_17_11/src/common'
+/usr/bin/install -c -m 755  libpq.so.5.17 '/host/tmp/libpq.build/lib/libpq.so.5.17'
+/usr/bin/install -c -m 644  libpq.a '/host/tmp/libpq.build/lib/libpq.a'
+cd '/host/tmp/libpq.build/lib' && \
+rm -f libpq.so.5 && \
+ln -s libpq.so.5.17 libpq.so.5
+cd '/host/tmp/libpq.build/lib' && \
+rm -f libpq.so && \
+ln -s libpq.so.5.17 libpq.so
+/usr/bin/install -c -m 644 ./libpq-fe.h '/host/tmp/libpq.build/include'
+/usr/bin/install -c -m 644 ./libpq-events.h '/host/tmp/libpq.build/include'
+/usr/bin/install -c -m 644 ./libpq-int.h '/host/tmp/libpq.build/include/postgresql/internal'
+/usr/bin/install -c -m 644 ./fe-auth-sasl.h '/host/tmp/libpq.build/include/postgresql/internal'
+/usr/bin/install -c -m 644 ./pqexpbuffer.h '/host/tmp/libpq.build/include/postgresql/internal'
+/usr/bin/install -c -m 644 ./pg_service.conf.sample '/host/tmp/libpq.build/share/postgresql/pg_service.conf.sample'
+make: Leaving directory '/var/tmp/postgres-REL_17_11/src/interfaces/libpq'
+make: Entering directory '/var/tmp/postgres-REL_17_11/src/bin/pg_config'
+make -C ../../../src/backend generated-headers
+/usr/bin/mkdir -p '/host/tmp/libpq.build/bin'
+make[1]: Entering directory '/var/tmp/postgres-REL_17_11/src/backend'
+make -C ../include/catalog generated-headers
+make -C nodes generated-header-symlinks
+make -C utils generated-header-symlinks
+make[2]: Entering directory '/var/tmp/postgres-REL_17_11/src/backend/nodes'
+make[2]: Nothing to be done for 'generated-header-symlinks'.
+make[2]: Leaving directory '/var/tmp/postgres-REL_17_11/src/backend/nodes'
+make[2]: Entering directory '/var/tmp/postgres-REL_17_11/src/backend/utils'
+make -C adt jsonpath_gram.h
+make[2]: Entering directory '/var/tmp/postgres-REL_17_11/src/include/catalog'
+make[2]: Nothing to be done for 'generated-headers'.
+make[2]: Leaving directory '/var/tmp/postgres-REL_17_11/src/include/catalog'
+make[3]: Entering directory '/var/tmp/postgres-REL_17_11/src/backend/utils/adt'
+make[3]: 'jsonpath_gram.h' is up to date.
+make[3]: Leaving directory '/var/tmp/postgres-REL_17_11/src/backend/utils/adt'
+make[2]: Leaving directory '/var/tmp/postgres-REL_17_11/src/backend/utils'
+make[1]: Leaving directory '/var/tmp/postgres-REL_17_11/src/backend'
+make -C ../../../src/port all
+make[1]: Entering directory '/var/tmp/postgres-REL_17_11/src/port'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/var/tmp/postgres-REL_17_11/src/port'
+make -C ../../../src/common all
+make[1]: Entering directory '/var/tmp/postgres-REL_17_11/src/common'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/var/tmp/postgres-REL_17_11/src/common'
+/usr/bin/install -c -m 755 pg_config '/host/tmp/libpq.build/bin/pg_config'
+make: Leaving directory '/var/tmp/postgres-REL_17_11/src/bin/pg_config'
+make: Entering directory '/var/tmp/postgres-REL_17_11/src/include'
+make -C ../../src/backend generated-headers
+/usr/bin/mkdir -p '/host/tmp/libpq.build/include/libpq' '/host/tmp/libpq.build/include/postgresql/internal/libpq'
+/usr/bin/mkdir -p '/host/tmp/libpq.build/include/postgresql/server'/access '/host/tmp/libpq.build/include/postgresql/server'/archive '/host/tmp/libpq.build/include/postgresql/server'/bootstrap '/host/tmp/libpq.build/include/postgresql/server'/catalog '/host/tmp/libpq.build/include/postgresql/server'/commands '/host/tmp/libpq.build/include/postgresql/server'/common '/host/tmp/libpq.build/include/postgresql/server'/datatype '/host/tmp/libpq.build/include/postgresql/server'/executor '/host/tmp/libpq.build/include/postgresql/server'/fe_utils '/host/tmp/libpq.build/include/postgresql/server'/foreign '/host/tmp/libpq.build/include/postgresql/server'/jit '/host/tmp/libpq.build/include/postgresql/server'/lib '/host/tmp/libpq.build/include/postgresql/server'/libpq '/host/tmp/libpq.build/include/postgresql/server'/mb '/host/tmp/libpq.build/include/postgresql/server'/nodes '/host/tmp/libpq.build/include/postgresql/server'/optimizer '/host/tmp/libpq.build/include/postgresql/server'/parser '/host/tmp/libpq.build/include/postgresql/server'/partitioning '/host/tmp/libpq.build/include/postgresql/server'/postmaster '/host/tmp/libpq.build/include/postgresql/server'/regex '/host/tmp/libpq.build/include/postgresql/server'/replication '/host/tmp/libpq.build/include/postgresql/server'/rewrite '/host/tmp/libpq.build/include/postgresql/server'/statistics '/host/tmp/libpq.build/include/postgresql/server'/storage '/host/tmp/libpq.build/include/postgresql/server'/tcop '/host/tmp/libpq.build/include/postgresql/server'/snowball '/host/tmp/libpq.build/include/postgresql/server'/snowball/libstemmer '/host/tmp/libpq.build/include/postgresql/server'/tsearch '/host/tmp/libpq.build/include/postgresql/server'/tsearch/dicts '/host/tmp/libpq.build/include/postgresql/server'/utils '/host/tmp/libpq.build/include/postgresql/server'/port '/host/tmp/libpq.build/include/postgresql/server'/port/atomics '/host/tmp/libpq.build/include/postgresql/server'/port/win32 '/host/tmp/libpq.build/include/postgresql/server'/port/win32_msvc '/host/tmp/libpq.build/include/postgresql/server'/port/win32_msvc/sys '/host/tmp/libpq.build/include/postgresql/server'/port/win32/arpa '/host/tmp/libpq.build/include/postgresql/server'/port/win32/netinet '/host/tmp/libpq.build/include/postgresql/server'/port/win32/sys '/host/tmp/libpq.build/include/postgresql/server'/portability
+make[1]: Entering directory '/var/tmp/postgres-REL_17_11/src/backend'
+make -C ../include/catalog generated-headers
+make -C nodes generated-header-symlinks
+make -C utils generated-header-symlinks
+make[2]: Entering directory '/var/tmp/postgres-REL_17_11/src/backend/nodes'
+make[2]: Nothing to be done for 'generated-header-symlinks'.
+make[2]: Leaving directory '/var/tmp/postgres-REL_17_11/src/backend/nodes'
+make[2]: Entering directory '/var/tmp/postgres-REL_17_11/src/backend/utils'
+make -C adt jsonpath_gram.h
+make[2]: Entering directory '/var/tmp/postgres-REL_17_11/src/include/catalog'
+make[2]: Nothing to be done for 'generated-headers'.
+make[2]: Leaving directory '/var/tmp/postgres-REL_17_11/src/include/catalog'
+make[3]: Entering directory '/var/tmp/postgres-REL_17_11/src/backend/utils/adt'
+make[3]: 'jsonpath_gram.h' is up to date.
+make[3]: Leaving directory '/var/tmp/postgres-REL_17_11/src/backend/utils/adt'
+make[2]: Leaving directory '/var/tmp/postgres-REL_17_11/src/backend/utils'
+make[1]: Leaving directory '/var/tmp/postgres-REL_17_11/src/backend'
+/usr/bin/install -c -m 644 ./postgres_ext.h   '/host/tmp/libpq.build/include'
+/usr/bin/install -c -m 644 ./libpq/libpq-fs.h '/host/tmp/libpq.build/include/libpq'
+/usr/bin/install -c -m 644 pg_config.h     '/host/tmp/libpq.build/include'
+/usr/bin/install -c -m 644 pg_config_ext.h '/host/tmp/libpq.build/include'
+/usr/bin/install -c -m 644 pg_config_os.h  '/host/tmp/libpq.build/include'
+/usr/bin/install -c -m 644 ./pg_config_manual.h '/host/tmp/libpq.build/include'
+/usr/bin/install -c -m 644 ./c.h            '/host/tmp/libpq.build/include/postgresql/internal'
+/usr/bin/install -c -m 644 ./port.h         '/host/tmp/libpq.build/include/postgresql/internal'
+/usr/bin/install -c -m 644 ./postgres_fe.h  '/host/tmp/libpq.build/include/postgresql/internal'
+/usr/bin/install -c -m 644 ./libpq/pqcomm.h '/host/tmp/libpq.build/include/postgresql/internal/libpq'
+/usr/bin/install -c -m 644 ./libpq/protocol.h '/host/tmp/libpq.build/include/postgresql/internal/libpq'
+/usr/bin/install -c -m 644 pg_config.h     '/host/tmp/libpq.build/include/postgresql/server'
+/usr/bin/install -c -m 644 pg_config_ext.h '/host/tmp/libpq.build/include/postgresql/server'
+/usr/bin/install -c -m 644 pg_config_os.h  '/host/tmp/libpq.build/include/postgresql/server'
+/usr/bin/install -c -m 644 nodes/nodetags.h '/host/tmp/libpq.build/include/postgresql/server/nodes'
+/usr/bin/install -c -m 644 utils/errcodes.h '/host/tmp/libpq.build/include/postgresql/server/utils'
+/usr/bin/install -c -m 644 utils/fmgroids.h '/host/tmp/libpq.build/include/postgresql/server/utils'
+/usr/bin/install -c -m 644 utils/fmgrprotos.h '/host/tmp/libpq.build/include/postgresql/server/utils'
+/usr/bin/install -c -m 644 ./*.h '/host/tmp/libpq.build/include/postgresql/server'
+for dir in access archive bootstrap catalog commands common datatype executor fe_utils foreign jit lib libpq mb nodes optimizer parser partitioning postmaster regex replication rewrite statistics storage tcop snowball snowball/libstemmer tsearch tsearch/dicts utils port port/atomics port/win32 port/win32_msvc port/win32_msvc/sys port/win32/arpa port/win32/netinet port/win32/sys portability; do \
+  /usr/bin/install -c -m 644 ./$dir/*.h '/host/tmp/libpq.build/include/postgresql/server'/$dir || exit; \
+done
+make -C catalog install
+make[1]: Entering directory '/var/tmp/postgres-REL_17_11/src/include/catalog'
+/usr/bin/mkdir -p '/host/tmp/libpq.build/share/postgresql' '/host/tmp/libpq.build/include/postgresql/server'
+/usr/bin/install -c -m 644 postgres.bki '/host/tmp/libpq.build/share/postgresql/postgres.bki'
+/usr/bin/install -c -m 644 system_constraints.sql '/host/tmp/libpq.build/share/postgresql/system_constraints.sql'
+make[1]: Leaving directory '/var/tmp/postgres-REL_17_11/src/include/catalog'
+make: Leaving directory '/var/tmp/postgres-REL_17_11/src/include'
+/var/tmp

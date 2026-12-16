@@ -1,0 +1,72 @@
+{
+  "docker_config_metadata_changes": [
+    "ArgsEscaped"
+  ],
+  "specs_layer_uncompressed_digest": "sha256:98944ac3a534480392f90e306f763ce06fcf83aabb74a797e98da06246c0651b",
+  "stock": {
+    "g++-default.so": {
+      "bind_now": false,
+      "gnu_relro": true,
+      "sha256": "3d743e23dda5f7b768e7a045c56f3f448c50d99d5373b69cbd4634be986649d7"
+    },
+    "g++-executable": {
+      "bind_now": false,
+      "gnu_relro": true,
+      "sha256": "55859c04030ebcc17e73bc0a56c546425cf0b8f90ba7085e6d650342c31210ce"
+    },
+    "g++-lazy.so": {
+      "bind_now": false,
+      "gnu_relro": true,
+      "sha256": "3d743e23dda5f7b768e7a045c56f3f448c50d99d5373b69cbd4634be986649d7"
+    },
+    "gcc-default.so": {
+      "bind_now": false,
+      "gnu_relro": true,
+      "sha256": "3b8c192c085668d4ec1a5a9bb220370bdbefdb8998d2f6eb56ac6ac52792f8f2"
+    },
+    "gcc-executable": {
+      "bind_now": false,
+      "gnu_relro": true,
+      "sha256": "2fbf287eec766b8d7b9a145bafaa63c4e30aaf7bcd0295b42cf264ca036fe7eb"
+    },
+    "gcc-lazy.so": {
+      "bind_now": false,
+      "gnu_relro": true,
+      "sha256": "3b8c192c085668d4ec1a5a9bb220370bdbefdb8998d2f6eb56ac6ac52792f8f2"
+    }
+  },
+  "stock_image_id": "sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e",
+  "test": {
+    "g++-default.so": {
+      "bind_now": true,
+      "gnu_relro": true,
+      "sha256": "3b1a38e88469b88ff28965ad4d16b9524d0a079a20eafd543a1b2028d101c11c"
+    },
+    "g++-executable": {
+      "bind_now": false,
+      "gnu_relro": true,
+      "sha256": "55859c04030ebcc17e73bc0a56c546425cf0b8f90ba7085e6d650342c31210ce"
+    },
+    "g++-lazy.so": {
+      "bind_now": false,
+      "gnu_relro": true,
+      "sha256": "3d743e23dda5f7b768e7a045c56f3f448c50d99d5373b69cbd4634be986649d7"
+    },
+    "gcc-default.so": {
+      "bind_now": true,
+      "gnu_relro": true,
+      "sha256": "359b7fc372e412e752f65e3c883c4392efdc60ea255e1247ef1958b75a37bfad"
+    },
+    "gcc-executable": {
+      "bind_now": false,
+      "gnu_relro": true,
+      "sha256": "2fbf287eec766b8d7b9a145bafaa63c4e30aaf7bcd0295b42cf264ca036fe7eb"
+    },
+    "gcc-lazy.so": {
+      "bind_now": false,
+      "gnu_relro": true,
+      "sha256": "3b8c192c085668d4ec1a5a9bb220370bdbefdb8998d2f6eb56ac6ac52792f8f2"
+    }
+  },
+  "test_image_id": "sha256:f9666b9fcb38420184b926a98abfe3c5206c5c5f27faf0e9d83304c5b994cbb5"
+}

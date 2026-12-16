@@ -1,0 +1,1337 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/asyncpg.gfeinyx4/now/wheelhouse"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/asyncpg.gfeinyx4/src/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: cp38-*
+    requires_python: >=3.9.0
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/asyncpg.gfeinyx4/now/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/asyncpg.gfeinyx4/src
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all:     .github/workflows/install-postgres.sh && .github/workflows/install-krb5.sh 
+  before_build: 
+  before_test: 
+  build_frontend: build
+  build_verbosity: 0
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=4,5,6,7', '--label=org.hardening-census.trial=asyncpg')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+  manylinux_images: 
+    x86_64: manylinux-relro-trial:20261216-a68affc83eb8
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: PY=`which python` && chmod -R go+rX "$(dirname $(dirname $(dirname $PY)))" && su -l apgtest -c "$PY {project}/tests/__init__.py" 
+  test_environment: 
+  test_extras: 
+  test_groups: 
+    test
+  test_requires: 
+    flake8~=6.1
+    flake8-pyi~=24.1.0
+    distro~=1.9.0
+    uvloop>=0.23.0; platform_system != "Windows"
+    gssapi; platform_system == "Linux"
+    k5test; platform_system == "Linux"
+    sspilib; platform_system == "Windows"
+    mypy~=1.8.0
+    pytest
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/asyncpg.gfeinyx4/cache
+
+cibuildwheel: warning: Invalid skip selector: 'cp38-*'. cibuildwheel 4.x no longer supports Python < 3.9. Please use the 3.x series or update `skip`. This selector will have no effect. 
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image manylinux-relro-trial:20261216-a68affc83eb8...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect manylinux-relro-trial:20261216-a68affc83eb8 --format '{{.Os}}/{{.Architecture}}'
+5d6fcf204069da4813373ba3a4000ede17f6ec326c2b31828f8b0dc6ab5c480e
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.82s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.10s
+Running before_all...
+
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + sh -c '    .github/workflows/install-postgres.sh && .github/workflows/install-krb5.sh '
++ shopt -s nullglob
++ [[ linux-gnu == linux* ]]
++ PGVERSION=12
++ '[' -e /etc/os-release ']'
++ source /etc/os-release
+++ NAME=AlmaLinux
+++ VERSION='8.10 (Cerulean Leopard)'
+++ ID=almalinux
+++ ID_LIKE='rhel centos fedora'
+++ VERSION_ID=8.10
+++ PLATFORM_ID=platform:el8
+++ PRETTY_NAME='AlmaLinux 8.10 (Cerulean Leopard)'
+++ ANSI_COLOR='0;34'
+++ LOGO=fedora-logo-icon
+++ CPE_NAME=cpe:/o:almalinux:almalinux:8::baseos
+++ HOME_URL=https://almalinux.org/
+++ DOCUMENTATION_URL=https://wiki.almalinux.org/
+++ BUG_REPORT_URL=https://bugs.almalinux.org/
+++ ALMALINUX_MANTISBT_PROJECT=AlmaLinux-8
+++ ALMALINUX_MANTISBT_PROJECT_VERSION=8.10
+++ REDHAT_SUPPORT_PRODUCT=AlmaLinux
+++ REDHAT_SUPPORT_PRODUCT_VERSION=8.10
+++ SUPPORT_END=2029-06-01
++ '[' almalinux = debian -o almalinux = ubuntu ']'
++ '[' almalinux = almalinux ']'
++ yum install -y postgresql-server postgresql-devel postgresql-contrib
+AlmaLinux 8 - BaseOS                             63 MB/s | 127 MB     00:02    
+AlmaLinux 8 - AppStream                          42 MB/s |  37 MB     00:00    
+AlmaLinux 8 - Extras                            120 kB/s |  24 kB     00:00    
+AlmaLinux 8 - PowerTools                         15 MB/s | 7.5 MB     00:00    
+Extra Packages for Enterprise Linux 8 - x86_64   33 MB/s |  14 MB     00:00    
+Dependencies resolved.
+==========================================================================================
+ Package              Arch    Version                                     Repo        Size
+==========================================================================================
+Installing:
+ libpq-devel          x86_64  13.23-2.el8_10                              appstream   98 k
+ postgresql-contrib   x86_64  10.23-4.module_el8.9.0+3736+952d0ed7.alma.1 appstream  811 k
+ postgresql-server    x86_64  10.23-4.module_el8.9.0+3736+952d0ed7.alma.1 appstream  5.1 M
+Installing dependencies:
+ libpq                x86_64  13.23-2.el8_10                              appstream  199 k
+ libxslt              x86_64  1.1.32-6.4.el8_10                           baseos     250 k
+ postgresql           x86_64  10.23-4.module_el8.9.0+3736+952d0ed7.alma.1 appstream  1.5 M
+Enabling module streams:
+ postgresql                   10                                                          
+
+Transaction Summary
+==========================================================================================
+Install  6 Packages
+
+Total download size: 7.9 M
+Installed size: 30 M
+Downloading Packages:
+(1/6): libpq-devel-13.23-2.el8_10.x86_64.rpm    858 kB/s |  98 kB     00:00    
+(2/6): libpq-13.23-2.el8_10.x86_64.rpm          1.5 MB/s | 199 kB     00:00    
+(3/6): libxslt-1.1.32-6.4.el8_10.x86_64.rpm     1.7 MB/s | 250 kB     00:00    
+(4/6): postgresql-contrib-10.23-4.module_el8.9.  11 MB/s | 811 kB     00:00    
+(5/6): postgresql-10.23-4.module_el8.9.0+3736+9  14 MB/s | 1.5 MB     00:00    
+(6/6): postgresql-server-10.23-4.module_el8.9.0  32 MB/s | 5.1 MB     00:00    
+--------------------------------------------------------------------------------
+Total                                            17 MB/s | 7.9 MB     00:00     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Installing       : libpq-13.23-2.el8_10.x86_64                            1/6 
+  Installing       : postgresql-10.23-4.module_el8.9.0+3736+952d0ed7.alma   2/6 
+  Installing       : libxslt-1.1.32-6.4.el8_10.x86_64                       3/6 
+  Installing       : postgresql-contrib-10.23-4.module_el8.9.0+3736+952d0   4/6 
+  Running scriptlet: postgresql-server-10.23-4.module_el8.9.0+3736+952d0e   5/6 
+  Installing       : postgresql-server-10.23-4.module_el8.9.0+3736+952d0e   5/6 
+  Running scriptlet: postgresql-server-10.23-4.module_el8.9.0+3736+952d0e   5/6 
+  Installing       : libpq-devel-13.23-2.el8_10.x86_64                      6/6 
+  Running scriptlet: libpq-devel-13.23-2.el8_10.x86_64                      6/6 
+  Verifying        : libxslt-1.1.32-6.4.el8_10.x86_64                       1/6 
+  Verifying        : libpq-13.23-2.el8_10.x86_64                            2/6 
+  Verifying        : libpq-devel-13.23-2.el8_10.x86_64                      3/6 
+  Verifying        : postgresql-10.23-4.module_el8.9.0+3736+952d0ed7.alma   4/6 
+  Verifying        : postgresql-contrib-10.23-4.module_el8.9.0+3736+952d0   5/6 
+  Verifying        : postgresql-server-10.23-4.module_el8.9.0+3736+952d0e   6/6 
+
+Installed:
+  libpq-13.23-2.el8_10.x86_64                                                   
+  libpq-devel-13.23-2.el8_10.x86_64                                             
+  libxslt-1.1.32-6.4.el8_10.x86_64                                              
+  postgresql-10.23-4.module_el8.9.0+3736+952d0ed7.alma.1.x86_64                 
+  postgresql-contrib-10.23-4.module_el8.9.0+3736+952d0ed7.alma.1.x86_64         
+  postgresql-server-10.23-4.module_el8.9.0+3736+952d0ed7.alma.1.x86_64          
+
+Complete!
++ useradd -m -s /bin/bash apgtest
++ shopt -s nullglob
++ [[ linux-gnu == linux* ]]
+++ id -u
++ '[' 0 = 0 ']'
++ SUDO=
++ '[' -e /etc/os-release ']'
++ source /etc/os-release
+++ NAME=AlmaLinux
+++ VERSION='8.10 (Cerulean Leopard)'
+++ ID=almalinux
+++ ID_LIKE='rhel centos fedora'
+++ VERSION_ID=8.10
+++ PLATFORM_ID=platform:el8
+++ PRETTY_NAME='AlmaLinux 8.10 (Cerulean Leopard)'
+++ ANSI_COLOR='0;34'
+++ LOGO=fedora-logo-icon
+++ CPE_NAME=cpe:/o:almalinux:almalinux:8::baseos
+++ HOME_URL=https://almalinux.org/
+++ DOCUMENTATION_URL=https://wiki.almalinux.org/
+++ BUG_REPORT_URL=https://bugs.almalinux.org/
+++ ALMALINUX_MANTISBT_PROJECT=AlmaLinux-8
+++ ALMALINUX_MANTISBT_PROJECT_VERSION=8.10
+++ REDHAT_SUPPORT_PRODUCT=AlmaLinux
+++ REDHAT_SUPPORT_PRODUCT_VERSION=8.10
+++ SUPPORT_END=2029-06-01
++ '[' almalinux = debian -o almalinux = ubuntu ']'
++ '[' almalinux = almalinux ']'
++ dnf install -y krb5-server krb5-workstation krb5-libs krb5-devel
+Last metadata expiration check: 0:00:09 ago on Wed 16 Dec 2026 05:38:17 PM UTC.
+Package krb5-libs-1.18.2-34.el8_10.1.x86_64 is already installed.
+Dependencies resolved.
+================================================================================
+ Package                 Arch       Version                 Repository     Size
+================================================================================
+Installing:
+ krb5-devel              x86_64     1.18.2-34.el8_10.1      baseos        566 k
+ krb5-server             x86_64     1.18.2-34.el8_10.1      baseos        1.1 M
+ krb5-workstation        x86_64     1.18.2-34.el8_10.1      baseos        962 k
+Installing dependencies:
+ keyutils-libs-devel     x86_64     1.5.10-9.el8            baseos         47 k
+ libcom_err-devel        x86_64     1.45.6-7.el8_10         baseos         38 k
+ libev                   x86_64     4.24-6.el8              appstream      52 k
+ libkadm5                x86_64     1.18.2-34.el8_10.1      baseos        192 k
+ libselinux-devel        x86_64     2.9-11.el8_10           baseos        199 k
+ libsepol-devel          x86_64     2.9-3.el8               baseos         86 k
+ libss                   x86_64     1.45.6-7.el8_10         baseos         53 k
+ libverto-devel          x86_64     0.3.2-2.el8             baseos         17 k
+ libverto-libev          x86_64     0.3.2-2.el8             appstream      15 k
+ logrotate               x86_64     3.14.0-6.el8            baseos         85 k
+ pcre2-devel             x86_64     10.32-4.el8_10          baseos        604 k
+ pcre2-utf16             x86_64     10.32-4.el8_10          baseos        228 k
+ pcre2-utf32             x86_64     10.32-4.el8_10          baseos        220 k
+ words                   noarch     3.0-28.el8              baseos        1.4 M
+
+Transaction Summary
+================================================================================
+Install  17 Packages
+
+Total download size: 5.7 M
+Installed size: 14 M
+Downloading Packages:
+(1/17): keyutils-libs-devel-1.5.10-9.el8.x86_64 308 kB/s |  47 kB     00:00    
+(2/17): krb5-devel-1.18.2-34.el8_10.1.x86_64.rp 1.4 MB/s | 566 kB     00:00    
+(3/17): krb5-workstation-1.18.2-34.el8_10.1.x86 2.8 MB/s | 962 kB     00:00    
+(4/17): libcom_err-devel-1.45.6-7.el8_10.x86_64 267 kB/s |  38 kB     00:00    
+(5/17): krb5-server-1.18.2-34.el8_10.1.x86_64.r 1.5 MB/s | 1.1 MB     00:00    
+(6/17): libkadm5-1.18.2-34.el8_10.1.x86_64.rpm  653 kB/s | 192 kB     00:00    
+(7/17): libselinux-devel-2.9-11.el8_10.x86_64.r 674 kB/s | 199 kB     00:00    
+(8/17): libsepol-devel-2.9-3.el8.x86_64.rpm     432 kB/s |  86 kB     00:00    
+(9/17): libverto-devel-0.3.2-2.el8.x86_64.rpm    75 kB/s |  17 kB     00:00    
+(10/17): libss-1.45.6-7.el8_10.x86_64.rpm       162 kB/s |  53 kB     00:00    
+(11/17): logrotate-3.14.0-6.el8.x86_64.rpm      268 kB/s |  85 kB     00:00    
+(12/17): pcre2-utf16-10.32-4.el8_10.x86_64.rpm  1.5 MB/s | 228 kB     00:00    
+(13/17): pcre2-utf32-10.32-4.el8_10.x86_64.rpm  1.2 MB/s | 220 kB     00:00    
+(14/17): pcre2-devel-10.32-4.el8_10.x86_64.rpm  1.3 MB/s | 604 kB     00:00    
+(15/17): libev-4.24-6.el8.x86_64.rpm            284 kB/s |  52 kB     00:00    
+(16/17): words-3.0-28.el8.noarch.rpm            3.6 MB/s | 1.4 MB     00:00    
+(17/17): libverto-libev-0.3.2-2.el8.x86_64.rpm   65 kB/s |  15 kB     00:00    
+--------------------------------------------------------------------------------
+Total                                           218 kB/s | 5.7 MB     00:26     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Installing       : libkadm5-1.18.2-34.el8_10.1.x86_64                    1/17 
+  Installing       : libss-1.45.6-7.el8_10.x86_64                          2/17 
+  Running scriptlet: libss-1.45.6-7.el8_10.x86_64                          2/17 
+  Installing       : libev-4.24-6.el8.x86_64                               3/17 
+  Installing       : libverto-libev-0.3.2-2.el8.x86_64                     4/17 
+  Installing       : words-3.0-28.el8.noarch                               5/17 
+  Installing       : pcre2-utf32-10.32-4.el8_10.x86_64                     6/17 
+  Installing       : pcre2-utf16-10.32-4.el8_10.x86_64                     7/17 
+  Installing       : pcre2-devel-10.32-4.el8_10.x86_64                     8/17 
+  Running scriptlet: logrotate-3.14.0-6.el8.x86_64                         9/17 
+  Installing       : logrotate-3.14.0-6.el8.x86_64                         9/17 
+  Installing       : libverto-devel-0.3.2-2.el8.x86_64                    10/17 
+  Installing       : libsepol-devel-2.9-3.el8.x86_64                      11/17 
+  Installing       : libselinux-devel-2.9-11.el8_10.x86_64                12/17 
+  Installing       : libcom_err-devel-1.45.6-7.el8_10.x86_64              13/17 
+  Installing       : keyutils-libs-devel-1.5.10-9.el8.x86_64              14/17 
+  Installing       : krb5-devel-1.18.2-34.el8_10.1.x86_64                 15/17 
+  Installing       : krb5-server-1.18.2-34.el8_10.1.x86_64                16/17 
+  Running scriptlet: krb5-server-1.18.2-34.el8_10.1.x86_64                16/17 
+System has not been booted with systemd as init system (PID 1). Can't operate.
+Failed to connect to bus: Host is down
+
+  Installing       : krb5-workstation-1.18.2-34.el8_10.1.x86_64           17/17 
+  Running scriptlet: krb5-workstation-1.18.2-34.el8_10.1.x86_64           17/17 
+  Verifying        : keyutils-libs-devel-1.5.10-9.el8.x86_64               1/17 
+  Verifying        : krb5-devel-1.18.2-34.el8_10.1.x86_64                  2/17 
+  Verifying        : krb5-server-1.18.2-34.el8_10.1.x86_64                 3/17 
+  Verifying        : krb5-workstation-1.18.2-34.el8_10.1.x86_64            4/17 
+  Verifying        : libcom_err-devel-1.45.6-7.el8_10.x86_64               5/17 
+  Verifying        : libkadm5-1.18.2-34.el8_10.1.x86_64                    6/17 
+  Verifying        : libselinux-devel-2.9-11.el8_10.x86_64                 7/17 
+  Verifying        : libsepol-devel-2.9-3.el8.x86_64                       8/17 
+  Verifying        : libss-1.45.6-7.el8_10.x86_64                          9/17 
+  Verifying        : libverto-devel-0.3.2-2.el8.x86_64                    10/17 
+  Verifying        : logrotate-3.14.0-6.el8.x86_64                        11/17 
+  Verifying        : pcre2-devel-10.32-4.el8_10.x86_64                    12/17 
+  Verifying        : pcre2-utf16-10.32-4.el8_10.x86_64                    13/17 
+  Verifying        : pcre2-utf32-10.32-4.el8_10.x86_64                    14/17 
+  Verifying        : words-3.0-28.el8.noarch                              15/17 
+  Verifying        : libev-4.24-6.el8.x86_64                              16/17 
+  Verifying        : libverto-libev-0.3.2-2.el8.x86_64                    17/17 
+
+Installed:
+  keyutils-libs-devel-1.5.10-9.el8.x86_64                                       
+  krb5-devel-1.18.2-34.el8_10.1.x86_64                                          
+  krb5-server-1.18.2-34.el8_10.1.x86_64                                         
+  krb5-workstation-1.18.2-34.el8_10.1.x86_64                                    
+  libcom_err-devel-1.45.6-7.el8_10.x86_64                                       
+  libev-4.24-6.el8.x86_64                                                       
+  libkadm5-1.18.2-34.el8_10.1.x86_64                                            
+  libselinux-devel-2.9-11.el8_10.x86_64                                         
+  libsepol-devel-2.9-3.el8.x86_64                                               
+  libss-1.45.6-7.el8_10.x86_64                                                  
+  libverto-devel-0.3.2-2.el8.x86_64                                             
+  libverto-libev-0.3.2-2.el8.x86_64                                             
+  logrotate-3.14.0-6.el8.x86_64                                                 
+  pcre2-devel-10.32-4.el8_10.x86_64                                             
+  pcre2-utf16-10.32-4.el8_10.x86_64                                             
+  pcre2-utf32-10.32-4.el8_10.x86_64                                             
+  words-3.0-28.el8.noarch                                                       
+
+Complete!
+
+                                                                      ✓ 65.28s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.10s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - Cython>=3.2.1,<4.0.0
+  - packaging>=24.0
+  - setuptools>=77.0.3
+* Getting build dependencies for wheel...
+* Installing packages in isolated environment:
+  - Cython>=3.2.1,<4.0.0
+* Installed build dependency versions:
+  - cython==3.3.2
+  - packaging==26.4
+  - setuptools==84.2.1
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-313/asyncpg
+copying asyncpg/connect_utils.py -> build/lib.linux-x86_64-cpython-313/asyncpg
+copying asyncpg/connresource.py -> build/lib.linux-x86_64-cpython-313/asyncpg
+copying asyncpg/cursor.py -> build/lib.linux-x86_64-cpython-313/asyncpg
+copying asyncpg/pool.py -> build/lib.linux-x86_64-cpython-313/asyncpg
+copying asyncpg/prepared_stmt.py -> build/lib.linux-x86_64-cpython-313/asyncpg
+copying asyncpg/__init__.py -> build/lib.linux-x86_64-cpython-313/asyncpg
+copying asyncpg/utils.py -> build/lib.linux-x86_64-cpython-313/asyncpg
+copying asyncpg/_version.py -> build/lib.linux-x86_64-cpython-313/asyncpg
+copying asyncpg/_asyncio_compat.py -> build/lib.linux-x86_64-cpython-313/asyncpg
+copying asyncpg/compat.py -> build/lib.linux-x86_64-cpython-313/asyncpg
+copying asyncpg/serverversion.py -> build/lib.linux-x86_64-cpython-313/asyncpg
+copying asyncpg/introspection.py -> build/lib.linux-x86_64-cpython-313/asyncpg
+copying asyncpg/transaction.py -> build/lib.linux-x86_64-cpython-313/asyncpg
+copying asyncpg/types.py -> build/lib.linux-x86_64-cpython-313/asyncpg
+copying asyncpg/connection.py -> build/lib.linux-x86_64-cpython-313/asyncpg
+copying asyncpg/cluster.py -> build/lib.linux-x86_64-cpython-313/asyncpg
+creating build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/protocol/__init__.py -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+creating build/lib.linux-x86_64-cpython-313/asyncpg/_testbase
+copying asyncpg/_testbase/__init__.py -> build/lib.linux-x86_64-cpython-313/asyncpg/_testbase
+copying asyncpg/_testbase/fuzzer.py -> build/lib.linux-x86_64-cpython-313/asyncpg/_testbase
+creating build/lib.linux-x86_64-cpython-313/asyncpg/exceptions
+copying asyncpg/exceptions/_base.py -> build/lib.linux-x86_64-cpython-313/asyncpg/exceptions
+copying asyncpg/exceptions/__init__.py -> build/lib.linux-x86_64-cpython-313/asyncpg/exceptions
+creating build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+copying asyncpg/pgproto/__init__.py -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+copying asyncpg/pgproto/types.py -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+creating build/lib.linux-x86_64-cpython-313/asyncpg/protocol/codecs
+copying asyncpg/protocol/codecs/__init__.py -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol/codecs
+running egg_info
+creating asyncpg.egg-info
+writing asyncpg.egg-info/PKG-INFO
+writing dependency_links to asyncpg.egg-info/dependency_links.txt
+writing requirements to asyncpg.egg-info/requires.txt
+writing top-level names to asyncpg.egg-info/top_level.txt
+writing manifest file 'asyncpg.egg-info/SOURCES.txt'
+warning: asyncpg/pgproto/./uuid.pyx:59:19: Global cdef variable used with subinterpreter support enabled.
+This variable is not currently in the per-interpreter module state but this will likely change in future releases.
+warning: asyncpg/pgproto/./codecs/datetime.pyx:18:13: Global cdef variable used with subinterpreter support enabled.
+This variable is not currently in the per-interpreter module state but this will likely change in future releases.
+warning: asyncpg/pgproto/./codecs/datetime.pyx:22:13: Global cdef variable used with subinterpreter support enabled.
+This variable is not currently in the per-interpreter module state but this will likely change in future releases.
+warning: asyncpg/pgproto/./codecs/datetime.pyx:26:13: Global cdef variable used with subinterpreter support enabled.
+This variable is not currently in the per-interpreter module state but this will likely change in future releases.
+warning: asyncpg/pgproto/./codecs/datetime.pyx:30:19: Global cdef variable used with subinterpreter support enabled.
+This variable is not currently in the per-interpreter module state but this will likely change in future releases.
+warning: asyncpg/pgproto/./codecs/datetime.pyx:31:19: Global cdef variable used with subinterpreter support enabled.
+This variable is not currently in the per-interpreter module state but this will likely change in future releases.
+warning: asyncpg/pgproto/./codecs/datetime.pyx:32:19: Global cdef variable used with subinterpreter support enabled.
+This variable is not currently in the per-interpreter module state but this will likely change in future releases.
+warning: asyncpg/pgproto/./codecs/datetime.pyx:33:19: Global cdef variable used with subinterpreter support enabled.
+This variable is not currently in the per-interpreter module state but this will likely change in future releases.
+warning: asyncpg/pgproto/./codecs/datetime.pyx:38:13: Global cdef variable used with subinterpreter support enabled.
+This variable is not currently in the per-interpreter module state but this will likely change in future releases.
+warning: asyncpg/pgproto/./codecs/datetime.pyx:41:13: Global cdef variable used with subinterpreter support enabled.
+This variable is not currently in the per-interpreter module state but this will likely change in future releases.
+warning: asyncpg/pgproto/./codecs/datetime.pyx:46:13: Global cdef variable used with subinterpreter support enabled.
+This variable is not currently in the per-interpreter module state but this will likely change in future releases.
+warning: asyncpg/pgproto/./codecs/datetime.pyx:49:13: Global cdef variable used with subinterpreter support enabled.
+This variable is not currently in the per-interpreter module state but this will likely change in future releases.
+warning: asyncpg/pgproto/./codecs/datetime.pyx:53:13: Global cdef variable used with subinterpreter support enabled.
+This variable is not currently in the per-interpreter module state but this will likely change in future releases.
+warning: asyncpg/pgproto/./codecs/datetime.pyx:58:13: Global cdef variable used with subinterpreter support enabled.
+This variable is not currently in the per-interpreter module state but this will likely change in future releases.
+warning: asyncpg/protocol/codecs/array.pyx:18:13: Global cdef variable used with subinterpreter support enabled.
+This variable is not currently in the per-interpreter module state but this will likely change in future releases.
+Compiling asyncpg/pgproto/pgproto.pyx because it changed.
+Compiling asyncpg/protocol/protocol.pyx because it changed.
+[1/2] Cythonizing asyncpg/pgproto/pgproto.pyx
+[2/2] Cythonizing asyncpg/protocol/protocol.pyx
+reading manifest file 'asyncpg.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching '*.py' under directory 'examples'
+adding license file 'LICENSE'
+writing manifest file 'asyncpg.egg-info/SOURCES.txt'
+copying asyncpg/protocol/consts.pxi -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/protocol/coreproto.pxd -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/protocol/coreproto.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/protocol/cpythonx.pxd -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/protocol/encodings.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/protocol/pgtypes.pxi -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/protocol/prepared_stmt.pxd -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/protocol/prepared_stmt.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/protocol/protocol.pxd -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/protocol/protocol.pyi -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/protocol/protocol.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/protocol/record.pyi -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/protocol/recordcapi.pxd -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/protocol/scram.pxd -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/protocol/scram.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/protocol/settings.pxd -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/protocol/settings.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol
+copying asyncpg/pgproto/__init__.pxd -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+copying asyncpg/pgproto/buffer.pxd -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+copying asyncpg/pgproto/buffer.pxi -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+copying asyncpg/pgproto/buffer.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+copying asyncpg/pgproto/consts.pxi -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+copying asyncpg/pgproto/cpythonx.pxd -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+copying asyncpg/pgproto/debug.pxd -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+copying asyncpg/pgproto/frb.pxd -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+copying asyncpg/pgproto/frb.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+copying asyncpg/pgproto/hton.pxd -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+copying asyncpg/pgproto/pgproto.pxd -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+copying asyncpg/pgproto/pgproto.pyi -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+copying asyncpg/pgproto/pgproto.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+copying asyncpg/pgproto/tohex.pxd -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+copying asyncpg/pgproto/uuid.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto
+copying asyncpg/protocol/codecs/array.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol/codecs
+copying asyncpg/protocol/codecs/base.pxd -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol/codecs
+copying asyncpg/protocol/codecs/base.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol/codecs
+copying asyncpg/protocol/codecs/pgproto.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol/codecs
+copying asyncpg/protocol/codecs/range.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol/codecs
+copying asyncpg/protocol/codecs/record.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol/codecs
+copying asyncpg/protocol/codecs/textutils.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/protocol/codecs
+creating build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/__init__.pxd -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/bits.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/bytea.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/context.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/datetime.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/float.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/geometry.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/hstore.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/int.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/json.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/jsonpath.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/misc.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/network.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/numeric.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/pg_snapshot.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/text.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/tid.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+copying asyncpg/pgproto/codecs/uuid.pyx -> build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs
+running build_ext
+building 'asyncpg.pgproto.pgproto' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -DCYTHON_USE_MODULE_STATE=1 -DCYTHON_PEP489_MULTI_PHASE_INIT=1 -DCYTHON_USE_TYPE_SPECS=1 -Iasyncpg/pgproto -I/tmp/build-env-vvlpr7e2/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c asyncpg/pgproto/pgproto.c -o build/temp.linux-x86_64-cpython-313/asyncpg/pgproto/pgproto.o -O2 -fsigned-char -Wall -Wsign-compare -Wconversion
+asyncpg/pgproto/pgproto.c:3951:97: warning: integer constant is so large that it is unsigned
+ 3951 | static int64_t const __pyx_v_7asyncpg_7pgproto_7pgproto_pg_time64_negative_infinity = ((int64_t)9223372036854775808);
+      |                                                                                                 ^~~~~~~~~~~~~~~~~~~
+In file included from /opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_code.h:12,
+                 from /opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_frame.h:13,
+                 from asyncpg/pgproto/pgproto.c:54711:
+/opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_backoff.h: In function ‘make_backoff_counter’:
+/opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_backoff.h:66:20: warning: conversion from ‘uint16_t’ {aka ‘short unsigned int’} to ‘short unsigned int:12’ may change value [-Wconversion]
+   66 |     result.value = value;
+      |                    ^~~~~
+/opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_backoff.h:67:22: warning: conversion from ‘uint16_t’ {aka ‘short unsigned int’} to ‘unsigned char:4’ may change value [-Wconversion]
+   67 |     result.backoff = backoff;
+      |                      ^~~~~~~
+/opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_backoff.h: In function ‘restart_backoff_counter’:
+/opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_backoff.h:84:66: warning: conversion from ‘int’ to ‘uint16_t’ {aka ‘short unsigned int’} may change value [-Wconversion]
+   84 |         return make_backoff_counter((1 << (counter.backoff + 1)) - 1, counter.backoff + 1);
+      |                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+/opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_frame.h: In function ‘_PyFrame_SafeGetLasti’:
+/opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_frame.h:166:51: warning: conversion to ‘long unsigned int’ from ‘int’ may change the sign of the result [-Wsign-conversion]
+  166 |     return (int)(f->instr_ptr - _PyCode_CODE(co)) * sizeof(_Py_CODEUNIT);
+      |                                                   ^
+asyncpg/pgproto/pgproto.c: In function ‘__Pyx_State_AddModuleInterpIdAsIndex’:
+asyncpg/pgproto/pgproto.c:59309:64: warning: conversion to ‘long unsigned int’ from ‘Py_ssize_t’ {aka ‘long int’} may change the sign of the result [-Wsign-conversion]
+59309 |             sizeof(__Pyx_ModuleStateLookupData)+(to_allocate-1)*sizeof(__Pyx_InterpreterIdAndModule));
+      |                                                                ^
+asyncpg/pgproto/pgproto.c: In function ‘__Pyx_State_AddModule’:
+asyncpg/pgproto/pgproto.c:59393:36: warning: conversion to ‘long unsigned int’ from ‘Py_ssize_t’ {aka ‘long int’} may change the sign of the result [-Wsign-conversion]
+59393 |                     (to_allocate-1)*sizeof(__Pyx_InterpreterIdAndModule));
+      |                                    ^
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/asyncpg/pgproto/pgproto.o -o build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/pgproto.cpython-313-x86_64-linux-gnu.so -lm
+building 'asyncpg.protocol.record' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -DCYTHON_USE_MODULE_STATE=1 -DCYTHON_PEP489_MULTI_PHASE_INIT=1 -DCYTHON_USE_TYPE_SPECS=1 -Iasyncpg/protocol/record/ -I/tmp/build-env-vvlpr7e2/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c asyncpg/protocol/record/recordobj.c -o build/temp.linux-x86_64-cpython-313/asyncpg/protocol/record/recordobj.o -O2 -fsigned-char -Wall -Wsign-compare -Wconversion
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/asyncpg/protocol/record/recordobj.o -o build/lib.linux-x86_64-cpython-313/asyncpg/protocol/record.cpython-313-x86_64-linux-gnu.so -lm
+building 'asyncpg.protocol.protocol' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -DCYTHON_USE_MODULE_STATE=1 -DCYTHON_PEP489_MULTI_PHASE_INIT=1 -DCYTHON_USE_TYPE_SPECS=1 -Iasyncpg/pgproto -Iasyncpg/pgproto/ -I/tmp/build-env-vvlpr7e2/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c asyncpg/protocol/protocol.c -o build/temp.linux-x86_64-cpython-313/asyncpg/protocol/protocol.o -O2 -fsigned-char -Wall -Wsign-compare -Wconversion
+In file included from /opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_code.h:12,
+                 from /opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_frame.h:13,
+                 from asyncpg/protocol/protocol.c:109503:
+/opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_backoff.h: In function ‘make_backoff_counter’:
+/opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_backoff.h:66:20: warning: conversion from ‘uint16_t’ {aka ‘short unsigned int’} to ‘short unsigned int:12’ may change value [-Wconversion]
+   66 |     result.value = value;
+      |                    ^~~~~
+/opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_backoff.h:67:22: warning: conversion from ‘uint16_t’ {aka ‘short unsigned int’} to ‘unsigned char:4’ may change value [-Wconversion]
+   67 |     result.backoff = backoff;
+      |                      ^~~~~~~
+/opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_backoff.h: In function ‘restart_backoff_counter’:
+/opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_backoff.h:84:66: warning: conversion from ‘int’ to ‘uint16_t’ {aka ‘short unsigned int’} may change value [-Wconversion]
+   84 |         return make_backoff_counter((1 << (counter.backoff + 1)) - 1, counter.backoff + 1);
+      |                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+/opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_frame.h: In function ‘_PyFrame_SafeGetLasti’:
+/opt/_internal/cpython-3.13.18/include/python3.13/internal/pycore_frame.h:166:51: warning: conversion to ‘long unsigned int’ from ‘int’ may change the sign of the result [-Wsign-conversion]
+  166 |     return (int)(f->instr_ptr - _PyCode_CODE(co)) * sizeof(_Py_CODEUNIT);
+      |                                                   ^
+asyncpg/protocol/protocol.c: In function ‘__Pyx_State_AddModuleInterpIdAsIndex’:
+asyncpg/protocol/protocol.c:120583:64: warning: conversion to ‘long unsigned int’ from ‘Py_ssize_t’ {aka ‘long int’} may change the sign of the result [-Wsign-conversion]
+120583 |             sizeof(__Pyx_ModuleStateLookupData)+(to_allocate-1)*sizeof(__Pyx_InterpreterIdAndModule));
+       |                                                                ^
+asyncpg/protocol/protocol.c: In function ‘__Pyx_State_AddModule’:
+asyncpg/protocol/protocol.c:120667:36: warning: conversion to ‘long unsigned int’ from ‘Py_ssize_t’ {aka ‘long int’} may change the sign of the result [-Wsign-conversion]
+120667 |                     (to_allocate-1)*sizeof(__Pyx_InterpreterIdAndModule));
+       |                                    ^
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/asyncpg/protocol/protocol.o -o build/lib.linux-x86_64-cpython-313/asyncpg/protocol/protocol.cpython-313-x86_64-linux-gnu.so -lm
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/asyncpg
+copying build/lib.linux-x86_64-cpython-313/asyncpg/connect_utils.py -> build/bdist.linux-x86_64/wheel/./asyncpg
+copying build/lib.linux-x86_64-cpython-313/asyncpg/connresource.py -> build/bdist.linux-x86_64/wheel/./asyncpg
+copying build/lib.linux-x86_64-cpython-313/asyncpg/cursor.py -> build/bdist.linux-x86_64/wheel/./asyncpg
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pool.py -> build/bdist.linux-x86_64/wheel/./asyncpg
+copying build/lib.linux-x86_64-cpython-313/asyncpg/prepared_stmt.py -> build/bdist.linux-x86_64/wheel/./asyncpg
+creating build/bdist.linux-x86_64/wheel/asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/record.pyi -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/protocol.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/protocol.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/recordcapi.pxd -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/cpythonx.pxd -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/pgtypes.pxi -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/prepared_stmt.pxd -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/scram.pxd -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/coreproto.pxd -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/scram.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/__init__.py -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/settings.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/settings.pxd -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+creating build/bdist.linux-x86_64/wheel/asyncpg/protocol/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/codecs/range.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/codecs/base.pxd -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/codecs/base.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/codecs/__init__.py -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/codecs/record.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/codecs/array.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/codecs/pgproto.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/codecs/textutils.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/encodings.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/record.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/protocol.pxd -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/coreproto.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/protocol.pyi -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/prepared_stmt.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+copying build/lib.linux-x86_64-cpython-313/asyncpg/protocol/consts.pxi -> build/bdist.linux-x86_64/wheel/./asyncpg/protocol
+creating build/bdist.linux-x86_64/wheel/asyncpg/_testbase
+copying build/lib.linux-x86_64-cpython-313/asyncpg/_testbase/__init__.py -> build/bdist.linux-x86_64/wheel/./asyncpg/_testbase
+copying build/lib.linux-x86_64-cpython-313/asyncpg/_testbase/fuzzer.py -> build/bdist.linux-x86_64/wheel/./asyncpg/_testbase
+creating build/bdist.linux-x86_64/wheel/asyncpg/exceptions
+copying build/lib.linux-x86_64-cpython-313/asyncpg/exceptions/_base.py -> build/bdist.linux-x86_64/wheel/./asyncpg/exceptions
+copying build/lib.linux-x86_64-cpython-313/asyncpg/exceptions/__init__.py -> build/bdist.linux-x86_64/wheel/./asyncpg/exceptions
+copying build/lib.linux-x86_64-cpython-313/asyncpg/__init__.py -> build/bdist.linux-x86_64/wheel/./asyncpg
+copying build/lib.linux-x86_64-cpython-313/asyncpg/utils.py -> build/bdist.linux-x86_64/wheel/./asyncpg
+copying build/lib.linux-x86_64-cpython-313/asyncpg/_version.py -> build/bdist.linux-x86_64/wheel/./asyncpg
+copying build/lib.linux-x86_64-cpython-313/asyncpg/_asyncio_compat.py -> build/bdist.linux-x86_64/wheel/./asyncpg
+copying build/lib.linux-x86_64-cpython-313/asyncpg/compat.py -> build/bdist.linux-x86_64/wheel/./asyncpg
+copying build/lib.linux-x86_64-cpython-313/asyncpg/serverversion.py -> build/bdist.linux-x86_64/wheel/./asyncpg
+copying build/lib.linux-x86_64-cpython-313/asyncpg/introspection.py -> build/bdist.linux-x86_64/wheel/./asyncpg
+copying build/lib.linux-x86_64-cpython-313/asyncpg/transaction.py -> build/bdist.linux-x86_64/wheel/./asyncpg
+copying build/lib.linux-x86_64-cpython-313/asyncpg/types.py -> build/bdist.linux-x86_64/wheel/./asyncpg
+copying build/lib.linux-x86_64-cpython-313/asyncpg/connection.py -> build/bdist.linux-x86_64/wheel/./asyncpg
+creating build/bdist.linux-x86_64/wheel/asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/cpythonx.pxd -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/buffer.pxd -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/pgproto.pxd -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/tohex.pxd -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/frb.pxd -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/__init__.py -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/uuid.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/frb.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/buffer.pxi -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/pgproto.pyi -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/types.py -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/__init__.pxd -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/pgproto.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/pgproto.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+creating build/bdist.linux-x86_64/wheel/asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/bits.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/context.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/geometry.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/network.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/pg_snapshot.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/json.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/datetime.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/tid.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/float.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/int.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/numeric.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/uuid.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/bytea.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/__init__.pxd -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/text.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/hstore.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/misc.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/codecs/jsonpath.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto/codecs
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/buffer.pyx -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/hton.pxd -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/debug.pxd -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/pgproto/consts.pxi -> build/bdist.linux-x86_64/wheel/./asyncpg/pgproto
+copying build/lib.linux-x86_64-cpython-313/asyncpg/cluster.py -> build/bdist.linux-x86_64/wheel/./asyncpg
+running install_egg_info
+Copying asyncpg.egg-info to build/bdist.linux-x86_64/wheel/./asyncpg-0.32.0-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/asyncpg-0.32.0.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-7af_udjj/asyncpg-0.32.0-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'asyncpg/__init__.py'
+adding 'asyncpg/_asyncio_compat.py'
+adding 'asyncpg/_version.py'
+adding 'asyncpg/cluster.py'
+adding 'asyncpg/compat.py'
+adding 'asyncpg/connect_utils.py'
+adding 'asyncpg/connection.py'
+adding 'asyncpg/connresource.py'
+adding 'asyncpg/cursor.py'
+adding 'asyncpg/introspection.py'
+adding 'asyncpg/pool.py'
+adding 'asyncpg/prepared_stmt.py'
+adding 'asyncpg/serverversion.py'
+adding 'asyncpg/transaction.py'
+adding 'asyncpg/types.py'
+adding 'asyncpg/utils.py'
+adding 'asyncpg/_testbase/__init__.py'
+adding 'asyncpg/_testbase/fuzzer.py'
+adding 'asyncpg/exceptions/__init__.py'
+adding 'asyncpg/exceptions/_base.py'
+adding 'asyncpg/pgproto/__init__.pxd'
+adding 'asyncpg/pgproto/__init__.py'
+adding 'asyncpg/pgproto/buffer.pxd'
+adding 'asyncpg/pgproto/buffer.pxi'
+adding 'asyncpg/pgproto/buffer.pyx'
+adding 'asyncpg/pgproto/consts.pxi'
+adding 'asyncpg/pgproto/cpythonx.pxd'
+adding 'asyncpg/pgproto/debug.pxd'
+adding 'asyncpg/pgproto/frb.pxd'
+adding 'asyncpg/pgproto/frb.pyx'
+adding 'asyncpg/pgproto/hton.pxd'
+adding 'asyncpg/pgproto/pgproto.cpython-313-x86_64-linux-gnu.so'
+adding 'asyncpg/pgproto/pgproto.pxd'
+adding 'asyncpg/pgproto/pgproto.pyi'
+adding 'asyncpg/pgproto/pgproto.pyx'
+adding 'asyncpg/pgproto/tohex.pxd'
+adding 'asyncpg/pgproto/types.py'
+adding 'asyncpg/pgproto/uuid.pyx'
+adding 'asyncpg/pgproto/codecs/__init__.pxd'
+adding 'asyncpg/pgproto/codecs/bits.pyx'
+adding 'asyncpg/pgproto/codecs/bytea.pyx'
+adding 'asyncpg/pgproto/codecs/context.pyx'
+adding 'asyncpg/pgproto/codecs/datetime.pyx'
+adding 'asyncpg/pgproto/codecs/float.pyx'
+adding 'asyncpg/pgproto/codecs/geometry.pyx'
+adding 'asyncpg/pgproto/codecs/hstore.pyx'
+adding 'asyncpg/pgproto/codecs/int.pyx'
+adding 'asyncpg/pgproto/codecs/json.pyx'
+adding 'asyncpg/pgproto/codecs/jsonpath.pyx'
+adding 'asyncpg/pgproto/codecs/misc.pyx'
+adding 'asyncpg/pgproto/codecs/network.pyx'
+adding 'asyncpg/pgproto/codecs/numeric.pyx'
+adding 'asyncpg/pgproto/codecs/pg_snapshot.pyx'
+adding 'asyncpg/pgproto/codecs/text.pyx'
+adding 'asyncpg/pgproto/codecs/tid.pyx'
+adding 'asyncpg/pgproto/codecs/uuid.pyx'
+adding 'asyncpg/protocol/__init__.py'
+adding 'asyncpg/protocol/consts.pxi'
+adding 'asyncpg/protocol/coreproto.pxd'
+adding 'asyncpg/protocol/coreproto.pyx'
+adding 'asyncpg/protocol/cpythonx.pxd'
+adding 'asyncpg/protocol/encodings.pyx'
+adding 'asyncpg/protocol/pgtypes.pxi'
+adding 'asyncpg/protocol/prepared_stmt.pxd'
+adding 'asyncpg/protocol/prepared_stmt.pyx'
+adding 'asyncpg/protocol/protocol.cpython-313-x86_64-linux-gnu.so'
+adding 'asyncpg/protocol/protocol.pxd'
+adding 'asyncpg/protocol/protocol.pyi'
+adding 'asyncpg/protocol/protocol.pyx'
+adding 'asyncpg/protocol/record.cpython-313-x86_64-linux-gnu.so'
+adding 'asyncpg/protocol/record.pyi'
+adding 'asyncpg/protocol/recordcapi.pxd'
+adding 'asyncpg/protocol/scram.pxd'
+adding 'asyncpg/protocol/scram.pyx'
+adding 'asyncpg/protocol/settings.pxd'
+adding 'asyncpg/protocol/settings.pyx'
+adding 'asyncpg/protocol/codecs/__init__.py'
+adding 'asyncpg/protocol/codecs/array.pyx'
+adding 'asyncpg/protocol/codecs/base.pxd'
+adding 'asyncpg/protocol/codecs/base.pyx'
+adding 'asyncpg/protocol/codecs/pgproto.pyx'
+adding 'asyncpg/protocol/codecs/range.pyx'
+adding 'asyncpg/protocol/codecs/record.pyx'
+adding 'asyncpg/protocol/codecs/textutils.pyx'
+adding 'asyncpg-0.32.0.dist-info/licenses/LICENSE'
+adding 'asyncpg-0.32.0.dist-info/METADATA'
+adding 'asyncpg-0.32.0.dist-info/WHEEL'
+adding 'asyncpg-0.32.0.dist-info/top_level.txt'
+adding 'asyncpg-0.32.0.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built asyncpg-0.32.0-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-eae678e9-2071-4d20-9723-7cc27d98c83e:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/asyncpg.gfeinyx4/now/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                      ✓ 44.63s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/asyncpg-0.32.0-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing asyncpg-0.32.0-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_17_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_17_x86_64, manylinux2014_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_17_x86_64, cp313-cp313-manylinux2014_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/asyncpg-0.32.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-eae678e9-2071-4d20-9723-7cc27d98c83e:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/asyncpg.gfeinyx4/now/repaired_wheel
+
+                                                                       ✓ 1.19s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + pip install virtualenv -c /constraints.txt
+Collecting virtualenv
+  Downloading virtualenv-21.17.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting distlib<1,>=0.4.3 (from virtualenv)
+  Downloading distlib-0.4.4-py2.py3-none-any.whl.metadata (5.3 kB)
+Collecting filelock<5,>=3.24.2 (from virtualenv)
+  Downloading filelock-4.4.1-py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: packaging>=26.3 in /opt/_internal/cpython-3.13.18/lib/python3.13/site-packages (from virtualenv) (26.4)
+Collecting platformdirs<5,>=4.4 (from virtualenv)
+  Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+Collecting python-discovery>=1.6.1 (from virtualenv)
+  Downloading python_discovery-1.9.11-py3-none-any.whl.metadata (4.2 kB)
+Downloading virtualenv-21.17.0-py3-none-any.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 48.7 MB/s  0:00:00
+Downloading distlib-0.4.4-py2.py3-none-any.whl (472 kB)
+Downloading filelock-4.4.1-py3-none-any.whl (245 kB)
+Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+Downloading python_discovery-1.9.11-py3-none-any.whl (100 kB)
+Installing collected packages: distlib, platformdirs, filelock, python-discovery, virtualenv
+
+Successfully installed distlib-0.4.4 filelock-4.4.1 platformdirs-4.14.10 python-discovery-1.9.11 virtualenv-21.17.0
+    + mktemp -d
+    + python -m virtualenv --no-periodic-update --pip=embed --no-setuptools /tmp/tmp.cslDktVUKx/venv
+created virtual environment CPython3.13.18.final.0-64-x86_64 in 240ms
+  creator CPython3Posix(dest=/tmp/tmp.cslDktVUKx/venv, clear=False, no_vcs_ignore=False, venv_redirect=None, global=False)
+  seeder FromAppData(download=False, pip=embed, via=copy, app_data_dir=/root/.cache/virtualenv)
+    added seed packages: pip==26.3
+  activators BashActivator,CShellActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator,XonshActivator
+    + pip install /tmp/cibuildwheel/repaired_wheel/asyncpg-0.32.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing /tmp/cibuildwheel/repaired_wheel/asyncpg-0.32.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: asyncpg
+Successfully installed asyncpg-0.32.0
+    + pip install 'flake8~=6.1' 'flake8-pyi~=24.1.0' 'distro~=1.9.0' 'uvloop>=0.23.0; platform_system != "Windows"' 'gssapi; platform_system == "Linux"' 'k5test; platform_system == "Linux"' 'sspilib; platform_system == "Windows"' 'mypy~=1.8.0' pytest
+Ignoring sspilib: markers 'platform_system == "Windows"' don't match your environment
+Collecting flake8~=6.1
+  Downloading flake8-6.1.0-py2.py3-none-any.whl.metadata (3.8 kB)
+Collecting flake8-pyi~=24.1.0
+  Downloading flake8_pyi-24.1.0-py3-none-any.whl.metadata (4.7 kB)
+Collecting distro~=1.9.0
+  Downloading distro-1.9.0-py3-none-any.whl.metadata (6.8 kB)
+Collecting uvloop>=0.23.0
+  Downloading uvloop-0.24.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (4.9 kB)
+Collecting gssapi
+  Downloading gssapi-1.12.0.tar.gz (95 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting k5test
+  Downloading k5test-0.10.4-py2.py3-none-any.whl.metadata (2.8 kB)
+Collecting mypy~=1.8.0
+  Downloading mypy-1.8.0-py3-none-any.whl.metadata (1.8 kB)
+Collecting pytest
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting mccabe<0.8.0,>=0.7.0 (from flake8~=6.1)
+  Downloading mccabe-0.7.0-py2.py3-none-any.whl.metadata (5.0 kB)
+Collecting pycodestyle<2.12.0,>=2.11.0 (from flake8~=6.1)
+  Downloading pycodestyle-2.11.1-py2.py3-none-any.whl.metadata (4.5 kB)
+Collecting pyflakes<3.2.0,>=3.1.0 (from flake8~=6.1)
+  Downloading pyflakes-3.1.0-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting typing-extensions>=4.1.0 (from mypy~=1.8.0)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting mypy-extensions>=1.0.0 (from mypy~=1.8.0)
+  Downloading mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+Collecting decorator (from gssapi)
+  Downloading decorator-5.3.2-py3-none-any.whl.metadata (4.1 kB)
+Collecting iniconfig>=2 (from pytest)
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest)
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest)
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Downloading flake8-6.1.0-py2.py3-none-any.whl (58 kB)
+Downloading flake8_pyi-24.1.0-py3-none-any.whl (24 kB)
+Downloading distro-1.9.0-py3-none-any.whl (20 kB)
+Downloading mypy-1.8.0-py3-none-any.whl (2.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.6/2.6 MB 45.4 MB/s  0:00:00
+Downloading mccabe-0.7.0-py2.py3-none-any.whl (7.3 kB)
+Downloading pycodestyle-2.11.1-py2.py3-none-any.whl (31 kB)
+Downloading pyflakes-3.1.0-py2.py3-none-any.whl (62 kB)
+Downloading uvloop-0.24.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 84.5 MB/s  0:00:00
+Downloading k5test-0.10.4-py2.py3-none-any.whl (11 kB)
+Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 48.1 MB/s  0:00:00
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading decorator-5.3.2-py3-none-any.whl (11 kB)
+Building wheels for collected packages: gssapi
+  Building wheel for gssapi (pyproject.toml): started
+  Building wheel for gssapi (pyproject.toml): finished with status 'done'
+  Created wheel for gssapi: filename=gssapi-1.12.0-cp311-abi3-linux_x86_64.whl size=4402699 sha256=24f2d649d7012ef4b580d8303eb831711a53187bcad02629421b3e023d864b37
+  Stored in directory: /root/.cache/pip/wheels/7e/cb/47/afaaf581704d141764a6d7d7f911595e1e9cdd9984d1cef782
+Successfully built gssapi
+Installing collected packages: uvloop, typing-extensions, pygments, pyflakes, pycodestyle, pluggy, packaging, mypy-extensions, mccabe, k5test, iniconfig, distro, decorator, pytest, mypy, gssapi, flake8, flake8-pyi
+
+Successfully installed decorator-5.3.2 distro-1.9.0 flake8-6.1.0 flake8-pyi-24.1.0 gssapi-1.12.0 iniconfig-2.3.1 k5test-0.10.4 mccabe-0.7.0 mypy-1.8.0 mypy-extensions-1.2.0 packaging-26.4 pluggy-1.7.0 pycodestyle-2.11.1 pyflakes-3.1.0 pygments-2.21.0 pytest-9.2.0 typing-extensions-4.16.0 uvloop-0.24.0
+    + mkdir -p /tmp/tmp.cslDktVUKx/test_cwd
+    + mkdir -p /tmp/tmp.cslDktVUKx/test_cwd
+    + sh -c 'PY=`which python` && chmod -R go+rX "$(dirname $(dirname $(dirname $PY)))" && su -l apgtest -c "$PY /project/tests/__init__.py" '
+test_environment_asyncpg_version (test__environment.TestEnvironment.test_environment_asyncpg_version) ... skipped 'environ[ASYNCPG_VERSION] is not set'
+test_environment_server_version (test__environment.TestEnvironment.test_environment_server_version) ... skipped 'environ[PGVERSION] is not set'
+test_flake8 (test__sourcecode.TestCodeQuality.test_flake8) ... ok
+test_mypy (test__sourcecode.TestCodeQuality.test_mypy) ... ok
+test_cancel_request_times_out_during_network_loss (test_adversity.TestConnectionLoss.test_cancel_request_times_out_during_network_loss) ... ok
+test_connection_close_timeout (test_adversity.TestConnectionLoss.test_connection_close_timeout) ... ok
+test_pool_acquire_timeout (test_adversity.TestConnectionLoss.test_pool_acquire_timeout) ... ok
+test_pool_handles_abrupt_connection_loss (test_adversity.TestConnectionLoss.test_pool_handles_abrupt_connection_loss) ... ok
+test_pool_release_timeout (test_adversity.TestConnectionLoss.test_pool_release_timeout) ... ok
+test_prepare_cache_invalidation_in_pool (test_cache_invalidation.TestCacheInvalidation.test_prepare_cache_invalidation_in_pool) ... ok
+test_prepare_cache_invalidation_in_transaction (test_cache_invalidation.TestCacheInvalidation.test_prepare_cache_invalidation_in_transaction) ... ok
+test_prepare_cache_invalidation_silent (test_cache_invalidation.TestCacheInvalidation.test_prepare_cache_invalidation_silent) ... ok
+test_prepared_type_cache_invalidation (test_cache_invalidation.TestCacheInvalidation.test_prepared_type_cache_invalidation) ... ok
+test_type_cache_invalidation_in_cancelled_transaction (test_cache_invalidation.TestCacheInvalidation.test_type_cache_invalidation_in_cancelled_transaction) ... ok
+test_type_cache_invalidation_in_pool (test_cache_invalidation.TestCacheInvalidation.test_type_cache_invalidation_in_pool) ... ok
+test_type_cache_invalidation_in_transaction (test_cache_invalidation.TestCacheInvalidation.test_type_cache_invalidation_in_transaction) ... ok
+test_type_cache_invalidation_on_change_attr (test_cache_invalidation.TestCacheInvalidation.test_type_cache_invalidation_on_change_attr) ... ok
+test_type_cache_invalidation_on_drop_type_attr (test_cache_invalidation.TestCacheInvalidation.test_type_cache_invalidation_on_drop_type_attr) ... ok
+test_cancellation_01 (test_cancellation.TestCancellation.test_cancellation_01) ... ok
+test_cancellation_02 (test_cancellation.TestCancellation.test_cancellation_02) ... ok
+test_cancellation_03 (test_cancellation.TestCancellation.test_cancellation_03) ... ok
+test_cancellation_04 (test_cancellation.TestCancellation.test_cancellation_04) ... ok
+test_all_builtin_types_handled (test_codecs.TestCodecs.test_all_builtin_types_handled) ... ok
+test_array_with_custom_json_text_codec (test_codecs.TestCodecs.test_array_with_custom_json_text_codec) ... ok
+test_arrays (test_codecs.TestCodecs.test_arrays)
+Test encoding/decoding of arrays (particularly multidimensional). ... ok
+test_bitstring (test_codecs.TestCodecs.test_bitstring) ... ok
+test_composites (test_codecs.TestCodecs.test_composites)
+Test encoding/decoding of composite types. ... ok
+test_composites_in_arrays (test_codecs.TestCodecs.test_composites_in_arrays) ... ok
+test_custom_codec_binary (test_codecs.TestCodecs.test_custom_codec_binary)
+Test encoding/decoding using a custom codec in binary mode. ... ok
+test_custom_codec_composite_non_tuple (test_codecs.TestCodecs.test_custom_codec_composite_non_tuple) ... ok
+test_custom_codec_composite_tuple (test_codecs.TestCodecs.test_custom_codec_composite_tuple) ... ok
+test_custom_codec_on_domain (test_codecs.TestCodecs.test_custom_codec_on_domain)
+Test encoding/decoding using a custom codec on a domain. ... ok
+test_custom_codec_on_enum (test_codecs.TestCodecs.test_custom_codec_on_enum)
+Test encoding/decoding using a custom codec on an enum. ... ok
+test_custom_codec_on_enum_array (test_codecs.TestCodecs.test_custom_codec_on_enum_array)
+Test encoding/decoding using a custom codec on an enum array. ... ok
+test_custom_codec_on_stdsql_types (test_codecs.TestCodecs.test_custom_codec_on_stdsql_types) ... ok
+test_custom_codec_override_binary (test_codecs.TestCodecs.test_custom_codec_override_binary)
+Test overriding core codecs. ... ok
+test_custom_codec_override_text (test_codecs.TestCodecs.test_custom_codec_override_text)
+Test overriding core codecs. ... ok
+test_custom_codec_override_tuple (test_codecs.TestCodecs.test_custom_codec_override_tuple)
+Test overriding core codecs. ... ok
+test_custom_codec_text (test_codecs.TestCodecs.test_custom_codec_text)
+Test encoding/decoding using a custom codec in text mode. ... ok
+test_domains (test_codecs.TestCodecs.test_domains)
+Test encoding/decoding of composite types. ... ok
+test_enum (test_codecs.TestCodecs.test_enum) ... ok
+test_enum_and_range (test_codecs.TestCodecs.test_enum_and_range) ... ok
+test_enum_function_return (test_codecs.TestCodecs.test_enum_function_return) ... ok
+test_enum_in_array (test_codecs.TestCodecs.test_enum_in_array) ... ok
+test_enum_in_composite (test_codecs.TestCodecs.test_enum_in_composite) ... ok
+test_extra_codec_alias (test_codecs.TestCodecs.test_extra_codec_alias)
+Test encoding/decoding of a builtin non-pg_catalog codec. ... ok
+test_interval (test_codecs.TestCodecs.test_interval) ... ok
+test_invalid_input (test_codecs.TestCodecs.test_invalid_input) ... ok
+test_multirange_types (test_codecs.TestCodecs.test_multirange_types)
+Test encoding/decoding of multirange types. ... skipped 'this server does not support multirange types'
+test_no_result (test_codecs.TestCodecs.test_no_result) ... ok
+test_numeric (test_codecs.TestCodecs.test_numeric) ... ok
+test_oid8 (test_codecs.TestCodecs.test_oid8) ... skipped 'oid8 requires PostgreSQL 19 or later'
+test_range_types (test_codecs.TestCodecs.test_range_types)
+Test encoding/decoding of range types. ... ok
+test_regdatabase (test_codecs.TestCodecs.test_regdatabase) ... skipped 'regdatabase requires PostgreSQL 19 or later'
+test_relacl_array_type (test_codecs.TestCodecs.test_relacl_array_type) ... ok
+test_standard_codecs (test_codecs.TestCodecs.test_standard_codecs)
+Test encoding/decoding of standard data types and arrays thereof. ... ok
+test_table_as_composite (test_codecs.TestCodecs.test_table_as_composite) ... ok
+test_timetz_encoding (test_codecs.TestCodecs.test_timetz_encoding) ... ok
+test_unhandled_type_fallback (test_codecs.TestCodecs.test_unhandled_type_fallback) ... ok
+test_unknown_type_text_fallback (test_codecs.TestCodecs.test_unknown_type_text_fallback) ... ok
+test_void (test_codecs.TestCodecs.test_void) ... ok
+test_custom_codec_large_oid (test_codecs.TestCodecsLargeOIDs.test_custom_codec_large_oid) ... ok
+test_auth_bad_user (test_connect.TestAuthentication.test_auth_bad_user) ... ok
+test_auth_md5_unsupported (test_connect.TestAuthentication.test_auth_md5_unsupported) ... ok
+test_auth_password_cleartext (test_connect.TestAuthentication.test_auth_password_cleartext) ... ok
+test_auth_password_cleartext_callable (test_connect.TestAuthentication.test_auth_password_cleartext_callable) ... ok
+test_auth_password_cleartext_callable_awaitable (test_connect.TestAuthentication.test_auth_password_cleartext_callable_awaitable) ... ok
+test_auth_password_cleartext_callable_coroutine (test_connect.TestAuthentication.test_auth_password_cleartext_callable_coroutine) ... ok
+test_auth_password_cleartext_without_password (test_connect.TestAuthentication.test_auth_password_cleartext_without_password) ... ok
+test_auth_password_md5 (test_connect.TestAuthentication.test_auth_password_md5) ... ok
+test_auth_password_scram_sha_256 (test_connect.TestAuthentication.test_auth_password_scram_sha_256) ... ok
+test_auth_reject (test_connect.TestAuthentication.test_auth_reject) ... ok
+test_auth_trust (test_connect.TestAuthentication.test_auth_trust) ... ok
+test_ssl_connection_client_auth_custom_context (test_connect.TestClientSSLConnection.test_ssl_connection_client_auth_custom_context) ... ok
+test_ssl_connection_client_auth_dot_postgresql (test_connect.TestClientSSLConnection.test_ssl_connection_client_auth_dot_postgresql) ... ok
+test_ssl_connection_client_auth_dsn (test_connect.TestClientSSLConnection.test_ssl_connection_client_auth_dsn) ... ok
+test_ssl_connection_client_auth_env (test_connect.TestClientSSLConnection.test_ssl_connection_client_auth_env) ... ok
+test_ssl_connection_client_auth_fails_with_wrong_setup (test_connect.TestClientSSLConnection.test_ssl_connection_client_auth_fails_with_wrong_setup) ... ok
+test_connect_args_validation (test_connect.TestConnectParams.test_connect_args_validation) ... ok
+test_connect_connection_service_file (test_connect.TestConnectParams.test_connect_connection_service_file) ... ok
+test_connect_params (test_connect.TestConnectParams.test_connect_params) ... ok
+test_connect_pgpass_badness_mode (test_connect.TestConnectParams.test_connect_pgpass_badness_mode) ... ok
+test_connect_pgpass_badness_non_file (test_connect.TestConnectParams.test_connect_pgpass_badness_non_file) ... ok
+test_connect_pgpass_inaccessible_directory (test_connect.TestConnectParams.test_connect_pgpass_inaccessible_directory) ... ok
+test_connect_pgpass_inaccessible_file (test_connect.TestConnectParams.test_connect_pgpass_inaccessible_file) ... ok
+test_connect_pgpass_nonexistent (test_connect.TestConnectParams.test_connect_pgpass_nonexistent) ... ok
+test_connect_pgpass_regular (test_connect.TestConnectParams.test_connect_pgpass_regular) ... ok
+test_test_connect_params_environ (test_connect.TestConnectParams.test_test_connect_params_environ) ... ok
+test_test_connect_params_run_testcase (test_connect.TestConnectParams.test_test_connect_params_run_testcase) ... ok
+test_connection_cancelled_during_transport_setup (test_connect.TestConnection.test_connection_cancelled_during_transport_setup) ... ok
+test_connection_implicit_host (test_connect.TestConnection.test_connection_implicit_host) ... ok
+test_connection_isinstance (test_connect.TestConnection.test_connection_isinstance) ... ok
+test_connection_no_home_dir (test_connect.TestConnection.test_connection_no_home_dir) ... ok
+test_connection_ssl_to_no_ssl_server (test_connect.TestConnection.test_connection_ssl_to_no_ssl_server) ... ok
+test_connection_sslmode_no_ssl_server (test_connect.TestConnection.test_connection_sslmode_no_ssl_server) ... ok
+test_connection_use_after_close (test_connect.TestConnection.test_connection_use_after_close) ... ok
+test_prefer_standby_picks_master_when_standby_is_down (test_connect.TestConnectionAttributes.test_prefer_standby_picks_master_when_standby_is_down) ... ok
+test_prefer_standby_when_standby_is_up (test_connect.TestConnectionAttributes.test_prefer_standby_when_standby_is_up) ... ok
+test_rejected_standby_is_terminated_before_primary (test_connect.TestConnectionAttributes.test_rejected_standby_is_terminated_before_primary) ... ok
+test_target_attribute_not_matched (test_connect.TestConnectionAttributes.test_target_attribute_not_matched) ... skipped 'PostgreSQL<14 does not support these features'
+test_target_server_attribute_port (test_connect.TestConnectionAttributes.test_target_server_attribute_port) ... skipped 'PostgreSQL<14 does not support these features'
+test_connect_terminates_rejected_connections (test_connect.TestConnectionCleanup.test_connect_terminates_rejected_connections) ... ok
+test_rejected_host_cannot_time_out_selected_connection (test_connect.TestConnectionCleanup.test_rejected_host_cannot_time_out_selected_connection) ... ok
+test_no_explicit_close_no_debug (test_connect.TestConnectionGC.test_no_explicit_close_no_debug) ... ok
+test_no_explicit_close_with_debug (test_connect.TestConnectionGC.test_no_explicit_close_with_debug) ... ok
+test_auth_gssapi_bad_srvname (test_connect.TestGssAuthentication.test_auth_gssapi_bad_srvname) ... ok
+test_auth_gssapi_bad_user (test_connect.TestGssAuthentication.test_auth_gssapi_bad_user) ... ok
+test_auth_gssapi_ok (test_connect.TestGssAuthentication.test_auth_gssapi_ok) ... ok
+test_nossl_connection_pool (test_connect.TestNoSSLConnection.test_nossl_connection_pool) ... ok
+test_nossl_connection_prefer_cancel (test_connect.TestNoSSLConnection.test_nossl_connection_prefer_cancel) ... ok
+test_nossl_connection_sslmode (test_connect.TestNoSSLConnection.test_nossl_connection_sslmode) ... ok
+test_nossl_handshake_fallback (test_connect.TestNoSSLConnection.test_nossl_handshake_fallback) ... skipped 'PostgreSQL < 12 cannot set SSL protocol version'
+test_direct_tls_configuration_sources (test_connect.TestSSLConnection.test_direct_tls_configuration_sources) ... ok
+test_direct_tls_connection (test_connect.TestSSLConnection.test_direct_tls_connection) ... ok
+test_direct_tls_native (test_connect.TestSSLConnection.test_direct_tls_native) ... skipped 'native direct TLS requires PostgreSQL 17+'
+test_executemany_uvloop_ssl_issue_700 (test_connect.TestSSLConnection.test_executemany_uvloop_ssl_issue_700) ... ok
+test_ssl_cannot_connect_now_failover (test_connect.TestSSLConnection.test_ssl_cannot_connect_now_failover) ... ok
+test_ssl_client_authentication_error_is_terminal (test_connect.TestSSLConnection.test_ssl_client_authentication_error_is_terminal) ... ok
+test_ssl_connect_timeout_and_cancellation (test_connect.TestSSLConnection.test_ssl_connect_timeout_and_cancellation) ... ok
+test_ssl_connection_custom_context (test_connect.TestSSLConnection.test_ssl_connection_custom_context) ... ok
+test_ssl_connection_default_context (test_connect.TestSSLConnection.test_ssl_connection_default_context) ... ok
+test_ssl_connection_pool (test_connect.TestSSLConnection.test_ssl_connection_pool) ... ok
+test_ssl_connection_sslmode (test_connect.TestSSLConnection.test_ssl_connection_sslmode) ... ok
+test_ssl_declined_and_disconnect_attempt_counts (test_connect.TestSSLConnection.test_ssl_declined_and_disconnect_attempt_counts) ... ok
+test_ssl_fallback_error_cause (test_connect.TestSSLConnection.test_ssl_fallback_error_cause) ... ok
+test_ssl_fallback_timeout_and_cancellation (test_connect.TestSSLConnection.test_ssl_fallback_timeout_and_cancellation) ... ok
+test_ssl_handshake_failure_cause (test_connect.TestSSLConnection.test_ssl_handshake_failure_cause) ... skipped 'PostgreSQL < 12 cannot set SSL protocol version'
+test_ssl_post_authentication_server_error (test_connect.TestSSLConnection.test_ssl_post_authentication_server_error) ... ok
+test_ssl_startup_retry_boundary (test_connect.TestSSLConnection.test_ssl_startup_retry_boundary) ... ok
+test_sslmode_preserves_password_error (test_connect.TestSSLConnection.test_sslmode_preserves_password_error) ... ok
+test_sslrequest_errors_are_terminal (test_connect.TestSSLConnection.test_sslrequest_errors_are_terminal) ... ok
+test_tls_version (test_connect.TestSSLConnection.test_tls_version) ... skipped 'PostgreSQL < 12 cannot set ssl protocol version'
+test_get_settings_01 (test_connect.TestSettings.test_get_settings_01) ... ok
+test_server_version_01 (test_connect.TestSettings.test_server_version_01) ... ok
+test_server_version_02 (test_connect.TestSettings.test_server_version_02) ... ok
+test_auth_sspi (test_connect.TestSspiAuthentication.test_auth_sspi) ... skipped 'SSPI is only available on Windows'
+test_copy_from_query_basics (test_copy.TestCopyFrom.test_copy_from_query_basics) ... ok
+test_copy_from_query_cancellation_explicit (test_copy.TestCopyFrom.test_copy_from_query_cancellation_explicit) ... ok
+test_copy_from_query_cancellation_on_sink_error (test_copy.TestCopyFrom.test_copy_from_query_cancellation_on_sink_error) ... ok
+test_copy_from_query_cancellation_while_waiting_for_data (test_copy.TestCopyFrom.test_copy_from_query_cancellation_while_waiting_for_data) ... ok
+test_copy_from_query_timeout_1 (test_copy.TestCopyFrom.test_copy_from_query_timeout_1) ... ok
+test_copy_from_query_timeout_2 (test_copy.TestCopyFrom.test_copy_from_query_timeout_2) ... ok
+test_copy_from_query_to_bad_output (test_copy.TestCopyFrom.test_copy_from_query_to_bad_output) ... ok
+test_copy_from_query_to_path (test_copy.TestCopyFrom.test_copy_from_query_to_path) ... ok
+test_copy_from_query_to_path_like (test_copy.TestCopyFrom.test_copy_from_query_to_path_like) ... ok
+test_copy_from_query_to_sink (test_copy.TestCopyFrom.test_copy_from_query_to_sink) ... ok
+test_copy_from_query_with_args (test_copy.TestCopyFrom.test_copy_from_query_with_args) ... ok
+test_copy_from_table_basics (test_copy.TestCopyFrom.test_copy_from_table_basics) ... ok
+test_copy_from_table_large_rows (test_copy.TestCopyFrom.test_copy_from_table_large_rows) ... ok
+test_copy_records_to_table_1 (test_copy.TestCopyTo.test_copy_records_to_table_1) ... ok
+test_copy_records_to_table_async (test_copy.TestCopyTo.test_copy_records_to_table_async) ... ok
+test_copy_records_to_table_generator_error (test_copy.TestCopyTo.test_copy_records_to_table_generator_error) ... ok
+test_copy_records_to_table_no_binary_codec (test_copy.TestCopyTo.test_copy_records_to_table_no_binary_codec) ... ok
+test_copy_records_to_table_no_stmt_cache (test_copy.TestCopyTo.test_copy_records_to_table_no_stmt_cache) ... ok
+test_copy_records_to_table_stmt_cache (test_copy.TestCopyTo.test_copy_records_to_table_stmt_cache) ... ok
+test_copy_records_to_table_unprintable_error (test_copy.TestCopyTo.test_copy_records_to_table_unprintable_error) ... ok
+test_copy_records_to_table_where (test_copy.TestCopyTo.test_copy_records_to_table_where) ... skipped 'COPY WHERE not supported on server'
+test_copy_to_table_basics (test_copy.TestCopyTo.test_copy_to_table_basics) ... ok
+test_copy_to_table_fail_in_source_1 (test_copy.TestCopyTo.test_copy_to_table_fail_in_source_1) ... ok
+test_copy_to_table_fail_in_source_2 (test_copy.TestCopyTo.test_copy_to_table_fail_in_source_2) ... ok
+test_copy_to_table_from_bytes_like (test_copy.TestCopyTo.test_copy_to_table_from_bytes_like) ... ok
+test_copy_to_table_from_file_path (test_copy.TestCopyTo.test_copy_to_table_from_file_path) ... ok
+test_copy_to_table_large_rows (test_copy.TestCopyTo.test_copy_to_table_large_rows) ... ok
+test_copy_to_table_timeout (test_copy.TestCopyTo.test_copy_to_table_timeout) ... ok
+test_cursor_01 (test_cursor.TestCursor.test_cursor_01) ... ok
+test_cursor_02 (test_cursor.TestCursor.test_cursor_02) ... ok
+test_cursor_03 (test_cursor.TestCursor.test_cursor_03) ... ok
+test_cursor_04 (test_cursor.TestCursor.test_cursor_04) ... ok
+test_cursor_05_unnamed_statement_reparsed (test_cursor.TestCursor.test_cursor_05_unnamed_statement_reparsed) ... ok
+test_cursor_external_transaction (test_cursor.TestCursor.test_cursor_external_transaction) ... ok
+test_cursor_iterable_01 (test_cursor.TestIterableCursor.test_cursor_iterable_01) ... ok
+test_cursor_iterable_02 (test_cursor.TestIterableCursor.test_cursor_iterable_02) ... ok
+test_cursor_iterable_03 (test_cursor.TestIterableCursor.test_cursor_iterable_03) ... ok
+test_cursor_iterable_04 (test_cursor.TestIterableCursor.test_cursor_iterable_04) ... ok
+test_cursor_iterable_05 (test_cursor.TestIterableCursor.test_cursor_iterable_05) ... ok
+test_cursor_iterable_06 (test_cursor.TestIterableCursor.test_cursor_iterable_06) ... ok
+test_exceptions_exported (test_exceptions.TestExceptions.test_exceptions_exported) ... ok
+test_exceptions_str (test_exceptions.TestExceptions.test_exceptions_str) ... ok
+test_exceptions_unpacking (test_exceptions.TestExceptions.test_exceptions_unpacking) ... ok
+test_executemany_bad_input (test_execute.TestExecuteMany.test_executemany_bad_input) ... ok
+test_executemany_basic (test_execute.TestExecuteMany.test_executemany_basic) ... ok
+test_executemany_client_failure_after_writes (test_execute.TestExecuteMany.test_executemany_client_failure_after_writes) ... ok
+test_executemany_client_failure_in_transaction (test_execute.TestExecuteMany.test_executemany_client_failure_in_transaction) ... ok
+test_executemany_client_server_failure_conflict (test_execute.TestExecuteMany.test_executemany_client_server_failure_conflict) ... ok
+test_executemany_error_in_input_gen (test_execute.TestExecuteMany.test_executemany_error_in_input_gen) ... ok
+test_executemany_prepare (test_execute.TestExecuteMany.test_executemany_prepare) ... ok
+test_executemany_returning (test_execute.TestExecuteMany.test_executemany_returning) ... ok
+test_executemany_server_failure (test_execute.TestExecuteMany.test_executemany_server_failure) ... ok
+test_executemany_server_failure_after_writes (test_execute.TestExecuteMany.test_executemany_server_failure_after_writes) ... ok
+test_executemany_server_failure_during_writes (test_execute.TestExecuteMany.test_executemany_server_failure_during_writes) ... ok
+test_executemany_timeout (test_execute.TestExecuteMany.test_executemany_timeout) ... ok
+test_executemany_timeout_flow_control (test_execute.TestExecuteMany.test_executemany_timeout_flow_control) ... ok
+test_execute_exceptions_1 (test_execute.TestExecuteScript.test_execute_exceptions_1) ... ok
+test_execute_script_1 (test_execute.TestExecuteScript.test_execute_script_1) ... ok
+test_execute_script_2 (test_execute.TestExecuteScript.test_execute_script_2) ... ok
+test_execute_script_3 (test_execute.TestExecuteScript.test_execute_script_3) ... ok
+test_execute_script_check_transactionality (test_execute.TestExecuteScript.test_execute_script_check_transactionality) ... ok
+test_execute_script_interrupted_by_server (test_execute.TestExecuteScript.test_execute_script_interrupted_by_server) ... ok
+test_execute_script_interrupted_close (test_execute.TestExecuteScript.test_execute_script_interrupted_close) ... ok
+test_execute_script_interrupted_terminate (test_execute.TestExecuteScript.test_execute_script_interrupted_terminate) ... ok
+test_introspection_loads_basetypes_of_domains (test_introspection.TestIntrospection.test_introspection_loads_basetypes_of_domains) ... ok
+test_introspection_no_stmt_cache_01 (test_introspection.TestIntrospection.test_introspection_no_stmt_cache_01) ... ok
+test_introspection_no_stmt_cache_02 (test_introspection.TestIntrospection.test_introspection_no_stmt_cache_02) ... ok
+test_introspection_no_stmt_cache_03 (test_introspection.TestIntrospection.test_introspection_no_stmt_cache_03) ... ok
+test_introspection_on_large_db (test_introspection.TestIntrospection.test_introspection_on_large_db) ... ok
+test_introspection_retries_after_cache_bust (test_introspection.TestIntrospection.test_introspection_retries_after_cache_bust) ... ok
+test_introspection_sticks_for_ps (test_introspection.TestIntrospection.test_introspection_sticks_for_ps) ... ok
+test_connection_termination_callback_called_on_local (test_listeners.TestConnectionTerminationListener.test_connection_termination_callback_called_on_local) ... ok
+test_connection_termination_callback_called_on_remote (test_listeners.TestConnectionTerminationListener.test_connection_termination_callback_called_on_remote) ... ok
+test_dangling_listener_warns (test_listeners.TestListeners.test_dangling_listener_warns) ... ok
+test_listen_01 (test_listeners.TestListeners.test_listen_01) ... ok
+test_listen_02 (test_listeners.TestListeners.test_listen_02) ... ok
+test_listen_notletters (test_listeners.TestListeners.test_listen_notletters) ... ok
+test_dangling_log_listener_warns (test_listeners.TestLogListeners.test_dangling_log_listener_warns) ... ok
+test_log_listener_01 (test_listeners.TestLogListeners.test_log_listener_01) ... ok
+test_log_listener_02 (test_listeners.TestLogListeners.test_log_listener_02) ... ok
+test_log_listener_03 (test_listeners.TestLogListeners.test_log_listener_03) ... ok
+test_error_logging (test_logging.TestQueryLogging.test_error_logging) ... ok
+test_logging_context (test_logging.TestQueryLogging.test_logging_context) ... ok
+test_logging_context_removed_on_error (test_logging.TestQueryLogging.test_logging_context_removed_on_error) ... ok
+test_standby_cursors (test_pool.TestHotStandby.test_standby_cursors) ... ok
+test_standby_pool_01 (test_pool.TestHotStandby.test_standby_pool_01) ... ok
+test_pool_01 (test_pool.TestPool.test_pool_01) ... ok
+test_pool_02 (test_pool.TestPool.test_pool_02) ... ok
+test_pool_03 (test_pool.TestPool.test_pool_03) ... ok
+test_pool_04 (test_pool.TestPool.test_pool_04) ... ok
+test_pool_05 (test_pool.TestPool.test_pool_05) ... ok
+test_pool_06 (test_pool.TestPool.test_pool_06) ... ok
+test_pool_07 (test_pool.TestPool.test_pool_07) ... ok
+test_pool_08 (test_pool.TestPool.test_pool_08) ... ok
+test_pool_09 (test_pool.TestPool.test_pool_09) ... ok
+test_pool_10 (test_pool.TestPool.test_pool_10) ... ok
+test_pool_11 (test_pool.TestPool.test_pool_11) ... ok
+test_pool_12 (test_pool.TestPool.test_pool_12) ... ok
+test_pool_13 (test_pool.TestPool.test_pool_13) ... ok
+test_pool_auth (test_pool.TestPool.test_pool_auth) ... ok
+test_pool_close_timeout (test_pool.TestPool.test_pool_close_timeout) ... ok
+test_pool_close_waits_for_release (test_pool.TestPool.test_pool_close_waits_for_release) ... ok
+test_pool_closing (test_pool.TestPool.test_pool_closing) ... ok
+test_pool_config_persistence (test_pool.TestPool.test_pool_config_persistence) ... ok
+test_pool_connection_execute_many (test_pool.TestPool.test_pool_connection_execute_many) ... ok
+test_pool_connection_methods (test_pool.TestPool.test_pool_connection_methods) ... ok
+test_pool_exception_in_setup_and_init (test_pool.TestPool.test_pool_exception_in_setup_and_init) ... ok
+test_pool_expire_connections (test_pool.TestPool.test_pool_expire_connections) ... ok
+test_pool_floor_reconnect_honors_expired_generation (test_pool.TestPool.test_pool_floor_reconnect_honors_expired_generation) ... ok
+test_pool_gc_does_not_restore_min_size (test_pool.TestPool.test_pool_gc_does_not_restore_min_size) ... ok
+test_pool_handles_asyncgen_finalization (test_pool.TestPool.test_pool_handles_asyncgen_finalization) ... ok
+test_pool_handles_inactive_connection_errors (test_pool.TestPool.test_pool_handles_inactive_connection_errors) ... ok
+test_pool_handles_query_cancel_in_release (test_pool.TestPool.test_pool_handles_query_cancel_in_release) ... ok
+test_pool_handles_task_cancel_in_acquire_with_timeout (test_pool.TestPool.test_pool_handles_task_cancel_in_acquire_with_timeout) ... ok
+test_pool_handles_task_cancel_in_release (test_pool.TestPool.test_pool_handles_task_cancel_in_release) ... ok
+test_pool_handles_transaction_exit_in_asyncgen_1 (test_pool.TestPool.test_pool_handles_transaction_exit_in_asyncgen_1) ... ok
+test_pool_handles_transaction_exit_in_asyncgen_2 (test_pool.TestPool.test_pool_handles_transaction_exit_in_asyncgen_2) ... ok
+test_pool_implicit_init_size (test_pool.TestPool.test_pool_implicit_init_size) ... ok
+test_pool_init_and_use_race (test_pool.TestPool.test_pool_init_and_use_race) ... ok
+test_pool_init_race (test_pool.TestPool.test_pool_init_race) ... ok
+test_pool_init_run_until_complete (test_pool.TestPool.test_pool_init_run_until_complete) ... ok
+test_pool_init_size_and_min_size_getters (test_pool.TestPool.test_pool_init_size_and_min_size_getters) ... ok
+test_pool_max_inactive_time_01 (test_pool.TestPool.test_pool_max_inactive_time_01) ... ok
+test_pool_max_inactive_time_02 (test_pool.TestPool.test_pool_max_inactive_time_02) ... ok
+test_pool_max_inactive_time_03 (test_pool.TestPool.test_pool_max_inactive_time_03) ... ok
+test_pool_max_inactive_time_04 (test_pool.TestPool.test_pool_max_inactive_time_04) ... ok
+test_pool_max_inactive_time_05 (test_pool.TestPool.test_pool_max_inactive_time_05) ... ok
+test_pool_min_size_backs_off_on_target_attribute_mismatch (test_pool.TestPool.test_pool_min_size_backs_off_on_target_attribute_mismatch) ... ok
+test_pool_min_size_keeps_connections_alive (test_pool.TestPool.test_pool_min_size_keeps_connections_alive) ... ok
+test_pool_min_size_partial_keep (test_pool.TestPool.test_pool_min_size_partial_keep) ... ok
+test_pool_min_size_reconnect_after_expiry (test_pool.TestPool.test_pool_min_size_reconnect_after_expiry) ... ok
+test_pool_min_size_restored_after_idle_connection_loss (test_pool.TestPool.test_pool_min_size_restored_after_idle_connection_loss) ... ok
+test_pool_min_size_restored_after_multiple_losses (test_pool.TestPool.test_pool_min_size_restored_after_multiple_losses) ... ok
+test_pool_min_size_restored_after_recycling (test_pool.TestPool.test_pool_min_size_restored_after_recycling) ... ok
+test_pool_min_size_retries_closed_connection (test_pool.TestPool.test_pool_min_size_retries_closed_connection) ... ok
+test_pool_min_size_retries_failed_reconnect (test_pool.TestPool.test_pool_min_size_retries_failed_reconnect) ... ok
+test_pool_min_size_reuses_retained_connections (test_pool.TestPool.test_pool_min_size_reuses_retained_connections) ... ok
+test_pool_min_size_validation (test_pool.TestPool.test_pool_min_size_validation) ... ok
+test_pool_min_size_zero_allows_full_expiry (test_pool.TestPool.test_pool_min_size_zero_allows_full_expiry) ... ok
+test_pool_no_acquire_deadlock (test_pool.TestPool.test_pool_no_acquire_deadlock) ... ok
+test_pool_release_after_background_cancel_timeout (test_pool.TestPool.test_pool_release_after_background_cancel_timeout) ... ok
+test_pool_release_after_protocol_abort (test_pool.TestPool.test_pool_release_after_protocol_abort) ... ok
+test_pool_release_in_xact (test_pool.TestPool.test_pool_release_in_xact)
+Test that Connection.reset() closes any open transaction. ... ok
+test_pool_release_timeout_during_cancellation (test_pool.TestPool.test_pool_release_timeout_during_cancellation) ... ok
+test_pool_remote_close (test_pool.TestPool.test_pool_remote_close) ... ok
+test_pool_set_connection_args (test_pool.TestPool.test_pool_set_connection_args) ... ok
+test_pool_shutdown_cancels_floor_reconnect (test_pool.TestPool.test_pool_shutdown_cancels_floor_reconnect) ... ok
+test_pool_shutdown_cleans_idle_connections (test_pool.TestPool.test_pool_shutdown_cleans_idle_connections) ... ok
+test_pool_size_and_capacity (test_pool.TestPool.test_pool_size_and_capacity) ... ok
+test_full_reconnect_on_node_change_role (test_pool.TestPoolReconnectWithTargetSessionAttrs.test_full_reconnect_on_node_change_role) ... skipped 'PostgreSQL < 12 cannot support standby.signal'
+test_prepare_01 (test_prepare.TestPrepare.test_prepare_01) ... ok
+test_prepare_02 (test_prepare.TestPrepare.test_prepare_02) ... ok
+test_prepare_03 (test_prepare.TestPrepare.test_prepare_03) ... ok
+test_prepare_04 (test_prepare.TestPrepare.test_prepare_04) ... ok
+test_prepare_05_unknownoid (test_prepare.TestPrepare.test_prepare_05_unknownoid) ... ok
+test_prepare_06_interrupted_close (test_prepare.TestPrepare.test_prepare_06_interrupted_close) ... ok
+test_prepare_07_interrupted_terminate (test_prepare.TestPrepare.test_prepare_07_interrupted_terminate) ... ok
+test_prepare_08_big_result (test_prepare.TestPrepare.test_prepare_08_big_result) ... ok
+test_prepare_09_raise_error (test_prepare.TestPrepare.test_prepare_09_raise_error) ... ok
+test_prepare_10_stmt_lru (test_prepare.TestPrepare.test_prepare_10_stmt_lru) ... ok
+test_prepare_11_stmt_gc (test_prepare.TestPrepare.test_prepare_11_stmt_gc) ... ok
+test_prepare_12_stmt_gc (test_prepare.TestPrepare.test_prepare_12_stmt_gc) ... ok
+test_prepare_13_connect (test_prepare.TestPrepare.test_prepare_13_connect) ... ok
+test_prepare_14_explain (test_prepare.TestPrepare.test_prepare_14_explain) ... ok
+test_prepare_15_stmt_gc_cache_disabled (test_prepare.TestPrepare.test_prepare_15_stmt_gc_cache_disabled) ... ok
+test_prepare_16_command_result (test_prepare.TestPrepare.test_prepare_16_command_result) ... ok
+test_prepare_17_stmt_closed_lru (test_prepare.TestPrepare.test_prepare_17_stmt_closed_lru) ... ok
+test_prepare_18_empty_result (test_prepare.TestPrepare.test_prepare_18_empty_result) ... ok
+test_prepare_19_concurrent_calls (test_prepare.TestPrepare.test_prepare_19_concurrent_calls) ... ok
+test_prepare_20_concurrent_calls (test_prepare.TestPrepare.test_prepare_20_concurrent_calls) ... ok
+test_prepare_21_errors (test_prepare.TestPrepare.test_prepare_21_errors) ... ok
+test_prepare_22_empty (test_prepare.TestPrepare.test_prepare_22_empty) ... ok
+test_prepare_23_no_stmt_cache_seq (test_prepare.TestPrepare.test_prepare_23_no_stmt_cache_seq) ... ok
+test_prepare_24_max_lifetime (test_prepare.TestPrepare.test_prepare_24_max_lifetime) ... ok
+test_prepare_25_max_lifetime_reset (test_prepare.TestPrepare.test_prepare_25_max_lifetime_reset) ... ok
+test_prepare_26_max_lifetime_max_size (test_prepare.TestPrepare.test_prepare_26_max_lifetime_max_size) ... ok
+test_prepare_27_max_cacheable_statement_size (test_prepare.TestPrepare.test_prepare_27_max_cacheable_statement_size) ... ok
+test_prepare_28_max_args (test_prepare.TestPrepare.test_prepare_28_max_args) ... ok
+test_prepare_29_duplicates (test_prepare.TestPrepare.test_prepare_29_duplicates) ... ok
+test_prepare_30_invalid_arg_count (test_prepare.TestPrepare.test_prepare_30_invalid_arg_count) ... ok
+test_prepare_31_pgbouncer_note (test_prepare.TestPrepare.test_prepare_31_pgbouncer_note) ... ok
+test_prepare_does_not_use_cache (test_prepare.TestPrepare.test_prepare_does_not_use_cache) ... ok
+test_prepare_explicitly_named (test_prepare.TestPrepare.test_prepare_explicitly_named) ... ok
+test_prepare_fetchmany (test_prepare.TestPrepare.test_prepare_fetchmany) ... ok
+test_prepare_statement_invalid (test_prepare.TestPrepare.test_prepare_statement_invalid) ... ok
+test_record_cmp (test_record.TestRecord.test_record_cmp) ... ok
+test_record_contains (test_record.TestRecord.test_record_contains) ... ok
+test_record_duplicate_colnames (test_record.TestRecord.test_record_duplicate_colnames)
+Test that Record handles duplicate column names. ... ok
+test_record_empty (test_record.TestRecord.test_record_empty) ... ok
+test_record_freelist_ok (test_record.TestRecord.test_record_freelist_ok) ... ok
+test_record_gc (test_record.TestRecord.test_record_gc) ... ok
+test_record_get (test_record.TestRecord.test_record_get) ... ok
+test_record_get_invalid_args (test_record.TestRecord.test_record_get_invalid_args) ... ok
+test_record_hash (test_record.TestRecord.test_record_hash) ... ok
+test_record_immutable (test_record.TestRecord.test_record_immutable) ... ok
+test_record_isinstance (test_record.TestRecord.test_record_isinstance)
+Test that Record works with isinstance. ... ok
+test_record_items (test_record.TestRecord.test_record_items) ... ok
+test_record_iter (test_record.TestRecord.test_record_iter) ... ok
+test_record_keys (test_record.TestRecord.test_record_keys) ... ok
+test_record_len_getindex (test_record.TestRecord.test_record_len_getindex) ... ok
+test_record_no_new (test_record.TestRecord.test_record_no_new)
+Instances of Record cannot be directly created. ... ok
+test_record_not_pickleable (test_record.TestRecord.test_record_not_pickleable) ... ok
+test_record_repr (test_record.TestRecord.test_record_repr) ... ok
+test_record_slice (test_record.TestRecord.test_record_slice) ... ok
+test_record_subclass_01 (test_record.TestRecord.test_record_subclass_01) ... ok
+test_record_subclass_02 (test_record.TestRecord.test_record_subclass_02) ... ok
+test_record_subclass_03 (test_record.TestRecord.test_record_subclass_03) ... ok
+test_record_subclass_04 (test_record.TestRecord.test_record_subclass_04) ... ok
+test_record_subclass_05 (test_record.TestRecord.test_record_subclass_05) ... ok
+test_record_subclass_06 (test_record.TestRecord.test_record_subclass_06) ... ok
+test_record_values (test_record.TestRecord.test_record_values) ... ok
+test_matches_reference_hifi (test_scram.TestSCRAMSaltedPassword.test_matches_reference_hifi) ... ok
+test_rfc7677_salted_password (test_scram.TestSCRAMSaltedPassword.test_rfc7677_salted_password) ... ok
+test_rfc7914_vectors (test_scram.TestSCRAMSaltedPassword.test_rfc7914_vectors) ... ok
+test_uses_hashlib_pbkdf2_hmac (test_scram.TestSCRAMSaltedPassword.test_uses_hashlib_pbkdf2_hmac) ... ok
+test_tests_assertLoopErrorHandlerCalled_01 (test_test.TestHelpers.test_tests_assertLoopErrorHandlerCalled_01) ... ok
+test_tests_fail_1 (test_test.TestTests.test_tests_fail_1) ... ok
+test_cancel_attempt_expires_during_close (test_timeout.TestCloseTimeoutPendingCancel.test_cancel_attempt_expires_during_close) ... ok
+test_cancel_attempt_has_one_deadline (test_timeout.TestCloseTimeoutPendingCancel.test_cancel_attempt_has_one_deadline) ... ok
+test_cancel_close_aborts_transport (test_timeout.TestCloseTimeoutPendingCancel.test_cancel_close_aborts_transport) ... ok
+test_close_has_one_timeout_budget (test_timeout.TestCloseTimeoutPendingCancel.test_close_has_one_timeout_budget) ... ok
+test_close_timeout_resolves_running_query (test_timeout.TestCloseTimeoutPendingCancel.test_close_timeout_resolves_running_query) ... ok
+test_close_times_out_pending_cancel (test_timeout.TestCloseTimeoutPendingCancel.test_close_times_out_pending_cancel) ... ok
+test_close_uses_command_timeout (test_timeout.TestCloseTimeoutPendingCancel.test_close_uses_command_timeout) ... ok
+test_connection_lost_during_close (test_timeout.TestCloseTimeoutPendingCancel.test_connection_lost_during_close) ... ok
+test_failed_cancel_during_close_without_timeout (test_timeout.TestCloseTimeoutPendingCancel.test_failed_cancel_during_close_without_timeout) ... ok
+test_next_command_timeout_includes_pending_cancel (test_timeout.TestCloseTimeoutPendingCancel.test_next_command_timeout_includes_pending_cancel) ... ok
+test_command_timeout_01 (test_timeout.TestConnectionCommandTimeout.test_command_timeout_01) ... ok
+test_invalid_timeout (test_timeout.TestTimeout.test_invalid_timeout) ... ok
+test_timeout_01 (test_timeout.TestTimeout.test_timeout_01) ... ok
+test_timeout_02 (test_timeout.TestTimeout.test_timeout_02) ... ok
+test_timeout_03 (test_timeout.TestTimeout.test_timeout_03) ... ok
+test_timeout_04 (test_timeout.TestTimeout.test_timeout_04) ... ok
+test_timeout_05 (test_timeout.TestTimeout.test_timeout_05) ... ok
+test_timeout_06 (test_timeout.TestTimeout.test_timeout_06) ... ok
+test_timeout_covers_prepare_01 (test_timeout.TestTimeoutCoversPrepare.test_timeout_covers_prepare_01) ... ok
+test_isolation_level (test_transaction.TestTransaction.test_isolation_level) ... ok
+test_nested_isolation_level (test_transaction.TestTransaction.test_nested_isolation_level) ... ok
+test_transaction_interface_errors (test_transaction.TestTransaction.test_transaction_interface_errors) ... ok
+test_transaction_nested (test_transaction.TestTransaction.test_transaction_nested) ... ok
+test_transaction_regular (test_transaction.TestTransaction.test_transaction_regular) ... ok
+test_transaction_within_manual_transaction (test_transaction.TestTransaction.test_transaction_within_manual_transaction) ... ok
+test_range_issubset (test_types.TestTypes.test_range_issubset) ... ok
+test_mogrify_multiple (test_utils.TestUtils.test_mogrify_multiple) ... ok
+test_mogrify_simple (test_utils.TestUtils.test_mogrify_simple) ... ok
+
+----------------------------------------------------------------------
+Ran 381 tests in 145.272s
+
+OK (skipped=14)
+    + rm -rf /tmp/tmp.cslDktVUKx
+    + mkdir -p /output
+    + mv /tmp/cibuildwheel/repaired_wheel/asyncpg-0.32.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl /output
+
+                                                                     ✓ 195.00s
+
+✓ cp313-manylinux_x86_64 finished in 4 minutes
+Copying wheels back to host...
+
++ docker cp cibuildwheel-eae678e9-2071-4d20-9723-7cc27d98c83e:/output/. /srv/manylinux-trial/tmp/asyncpg.gfeinyx4/now/wheelhouse
+
+                                                                       ✓ 0.02s
+
+1 wheel produced in 5 minutes
+
+  cp313-manylinux_x86_64: asyncpg-0.32.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 3.8 MB in 4 minutes, SHA256=385e92650089de7c84f8034672427d4db4b25b5e342ca073eaf71282b6756c0e
+

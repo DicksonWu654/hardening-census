@@ -1,0 +1,1394 @@
+{
+  "name": "aiohttp",
+  "paired_import_timings": {
+    "cpu": 8,
+    "module": "aiohttp",
+    "now_median_ns": 273093427,
+    "paired_median_delta_ns": 915764,
+    "paired_median_delta_percent": 0.33375224689364824,
+    "pairs": [
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 273093427,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 270176336,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 268177826,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 270965125,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 280429165,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 273306424,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 271265322,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 277623084,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 267996190,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 273847783,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 291121938,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 280415302,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 278968467,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 270127699,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 269151002,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 266990437,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 269336032,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 269044681,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 272790990,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 266367083,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 275300134,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 274384370,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 274268063,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 280719821,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 276995717,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 268555220,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 284456795,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 280234620,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 266908732,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 265629036,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 276983179,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 262782531,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 269801001,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 262848271,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 265795709,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 278317356,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 274392745,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 279328211,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 276183959,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 296633119,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 309000456,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 280204396,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 270931806,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 272256794,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 273044589,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 290482940,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 262256447,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 266714719,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 275079262,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 277136769,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 255605854,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 259212753,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 279850302,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 257013089,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 256829897,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 264845810,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 256863834,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 304024942,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 292313228,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "now",
+          "stock"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 285181706,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      },
+      {
+        "now": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 273731277,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/now/lib/python3.13/site-packages/aiohttp/__init__.py"
+        },
+        "order": [
+          "stock",
+          "now"
+        ],
+        "stock": {
+          "dlopen_flags": 2,
+          "elapsed_ns": 268987985,
+          "loaded_native_members": [
+            "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+            "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+            "frozenlist/_frozenlist.cpython-313-x86_64-linux-gnu.so",
+            "multidict/_multidict.cpython-313-x86_64-linux-gnu.so",
+            "propcache/_helpers_c.cpython-313-x86_64-linux-gnu.so",
+            "yarl/_quoting_c.cpython-313-x86_64-linux-gnu.so"
+          ],
+          "module_file": "/var/tmp/tmp.3hMYY1est7/stock/lib/python3.13/site-packages/aiohttp/__init__.py"
+        }
+      }
+    ],
+    "stock_median_ns": 272256794
+  },
+  "regression_classification": "same_errors_in_both_variants",
+  "specs_default_now": {
+    "abi3_audit": "not_run",
+    "auditwheel_repair": {
+      "cibuildwheel_repair_step": "ok",
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}",
+        "+ sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/aiohttp-3.14.5-cp313-cp313-linux_x86_64.whl'",
+        "Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/aiohttp-3.14.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+      ],
+      "status": "ok"
+    },
+    "build": {
+      "status": "ok"
+    },
+    "cibuildwheel": "fail",
+    "errors": [
+      "cibuildwheel: error: Command ['sh', '-c', 'python -m pip install -r /project/requirements/test.in -c /project/requirements/test.txt'] failed with code 1."
+    ],
+    "exit_code": 1,
+    "log": "logs/aiohttp-now.log",
+    "repaired_wheel": {
+      "built_wheel_sha256": "3d0f369d4b020f6731c1d744914bec5b5d0ef28971459f626fbc6fbde93275c3",
+      "bytes": 1910974,
+      "elf": [
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "cda4c663342294981785ab45ba67bf44c1eccdd4"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "c55e32f441db9abc87b8561f528805e000b43fd797ba4ee194c634c4897c002d",
+          "size": 3347336,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "d102a7320d4115fe83991b50cec01067e303cf80"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "7e6162e148d09a5a6438da27ea7447ea10f50d282cf992314ea6f1d892db9d22",
+          "size": 465920,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "31dbdf0a7d6a3a1661295587af3d7e27445d2b3c"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "70bfc0619395be79040ab6d53cede6b1b085456d3976b369d0ef97a129a3bacb",
+          "size": 249920,
+          "soname": null
+        },
+        {
+          "bind_now": true,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "85efcd52ef8f0ddd57bfc88dc224a9b49228550a"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "full",
+          "sha256": "c5820393481934963e23a05a865ef0d952707063b39b3e20074176510acd6900",
+          "size": 1961336,
+          "soname": null
+        }
+      ],
+      "filename": "aiohttp-3.14.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "c6d2c243de410e1cc4c6d0fc3315bc12050e001a6f9a2b5aa317e95082212c08"
+    },
+    "tests": {
+      "command": "pytest --junitxml=junit.xml -m 'not dev_mode and not autobahn'",
+      "status": "fail",
+      "summaries": []
+    },
+    "wheel_size_bytes": 1910974
+  },
+  "stock": {
+    "abi3_audit": "not_run",
+    "auditwheel_repair": {
+      "cibuildwheel_repair_step": "ok",
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}",
+        "+ sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/aiohttp-3.14.5-cp313-cp313-linux_x86_64.whl'",
+        "Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/aiohttp-3.14.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+      ],
+      "status": "ok"
+    },
+    "build": {
+      "status": "ok"
+    },
+    "cibuildwheel": "fail",
+    "errors": [
+      "cibuildwheel: error: Command ['sh', '-c', 'python -m pip install -r /project/requirements/test.in -c /project/requirements/test.txt'] failed with code 1."
+    ],
+    "exit_code": 1,
+    "log": "logs/aiohttp-stock.log",
+    "repaired_wheel": {
+      "built_wheel_sha256": "c0bbb43a7afca3bd2a7f0496a4c0838bf3586826c0f525d9cbd7144a07a6f9d8",
+      "bytes": 1911039,
+      "elf": [
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "8b1195ec7a25921f7721d33e87547c243a2a3761"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "aiohttp/_http_parser.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "244b648157bea6f5ee574a270a1c809aaffc9062a6fb2d3205a1badf85ac581a",
+          "size": 3349584,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "5ae462404abef989ff7a766d68866171056dcc03"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "aiohttp/_http_writer.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "79c73b4f6d99519d261f36f30295aac514a322117f122b56fe1b8fdcc57e80f3",
+          "size": 466728,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "35102589127507290fa95c1188f067b6b0b59c5d"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "aiohttp/_websocket/mask.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "c5a326e9fbec751cae9975f237027d9a00905bed98c0c28a38b240c82210a477",
+          "size": 250632,
+          "soname": null
+        },
+        {
+          "bind_now": false,
+          "compiler_comments": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-11)"
+          ],
+          "elf_type": "DYN",
+          "gnu_build_ids": [
+            "03981c23e5c8548e888dc96e3aa62bac6ac098f3"
+          ],
+          "identified_libraries": [],
+          "is_shared_object": true,
+          "machine": "EM_X86_64",
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "parse_error": null,
+          "path": "aiohttp/_websocket/reader_c.cpython-313-x86_64-linux-gnu.so",
+          "provenance": "wheel_member",
+          "relro": "partial",
+          "sha256": "a2d7e1e5190685c33ddafd433ce1ec6e879ce0dac134655c4c872bb0028b1c80",
+          "size": 1958600,
+          "soname": null
+        }
+      ],
+      "filename": "aiohttp-3.14.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "f513c7c990ae30406c67edb15ba21c73335295a1f24c0e9d474b0e455ed39c61"
+    },
+    "tests": {
+      "command": "pytest --junitxml=junit.xml -m 'not dev_mode and not autobahn'",
+      "status": "fail",
+      "summaries": []
+    },
+    "wheel_size_bytes": 1911039
+  },
+  "wheel_size_delta_bytes": -65,
+  "wheel_size_delta_percent": -0.003401291130111783
+}

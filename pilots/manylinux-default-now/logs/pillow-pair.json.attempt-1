@@ -1,0 +1,65 @@
+{
+  "name": "pillow",
+  "paired_import_timings": null,
+  "regression_classification": "same_errors_in_both_variants",
+  "specs_default_now": {
+    "auditwheel_repair": {
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}"
+      ],
+      "status": "not_run"
+    },
+    "build": {
+      "status": "fail"
+    },
+    "cibuildwheel": "fail",
+    "errors": [
+      ".github/workflows/wheels-dependencies.sh: line 85: wheels/multibuild/common_utils.sh: No such file or directory",
+      ".github/workflows/wheels-dependencies.sh: line 86: wheels/multibuild/library_builders.sh: No such file or directory",
+      ".github/workflows/wheels-dependencies.sh: line 88: wheels/multibuild/manylinux_utils.sh: No such file or directory",
+      "The headers or library files could not be found for jpeg,",
+      "The headers or library files could not be found for jpeg,",
+      "TIP pass --env-dir and --sdist-extract-dir to keep the build environment and sources, then see https://build.pypa.io/en/stable/how-to/troubleshooting.html#debug-a-failed-build for help debugging a failed build",
+      "cibuildwheel: error: Command ['python', '-m', 'build', PurePosixPath('/project'), '--wheel', '--outdir=/tmp/cibuildwheel/built_wheel', '-Craqm=enable', '-Craqm=vendor', '-Cfribidi=vendor', '-Cimagequant=disable'] failed with code 1."
+    ],
+    "exit_code": 1,
+    "log": "logs/pillow-now.log",
+    "repaired_wheel": null,
+    "tests": {
+      "status": "not_run",
+      "summaries": []
+    },
+    "wheel_size_bytes": null
+  },
+  "stock": {
+    "auditwheel_repair": {
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}"
+      ],
+      "status": "not_run"
+    },
+    "build": {
+      "status": "fail"
+    },
+    "cibuildwheel": "fail",
+    "errors": [
+      ".github/workflows/wheels-dependencies.sh: line 85: wheels/multibuild/common_utils.sh: No such file or directory",
+      ".github/workflows/wheels-dependencies.sh: line 86: wheels/multibuild/library_builders.sh: No such file or directory",
+      ".github/workflows/wheels-dependencies.sh: line 88: wheels/multibuild/manylinux_utils.sh: No such file or directory",
+      "The headers or library files could not be found for jpeg,",
+      "The headers or library files could not be found for jpeg,",
+      "TIP pass --env-dir and --sdist-extract-dir to keep the build environment and sources, then see https://build.pypa.io/en/stable/how-to/troubleshooting.html#debug-a-failed-build for help debugging a failed build",
+      "cibuildwheel: error: Command ['python', '-m', 'build', PurePosixPath('/project'), '--wheel', '--outdir=/tmp/cibuildwheel/built_wheel', '-Craqm=enable', '-Craqm=vendor', '-Cfribidi=vendor', '-Cimagequant=disable'] failed with code 1."
+    ],
+    "exit_code": 1,
+    "log": "logs/pillow-stock.log",
+    "repaired_wheel": null,
+    "tests": {
+      "status": "not_run",
+      "summaries": []
+    },
+    "wheel_size_bytes": null
+  },
+  "wheel_size_delta_bytes": null,
+  "wheel_size_delta_percent": null
+}

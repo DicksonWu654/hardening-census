@@ -1,0 +1,384 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/websockets.q_izp1un/now/wheelhouse"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/websockets.q_izp1un/src/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: 
+    requires_python: >=3.11
+    enable: ['pypy']
+  output_dir: /srv/manylinux-trial/tmp/websockets.q_izp1un/now/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/websockets.q_izp1un/src
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: 
+  before_build: 
+  before_test: 
+  build_frontend: build
+  build_verbosity: 0
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=0,1,2,3', '--label=org.hardening-census.trial=websockets')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+  manylinux_images: 
+    x86_64: manylinux-relro-trial:20261216-a68affc83eb8
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: 
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/websockets.q_izp1un/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image manylinux-relro-trial:20261216-a68affc83eb8...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect manylinux-relro-trial:20261216-a68affc83eb8 --format '{{.Os}}/{{.Architecture}}'
+aac8ea8360a0727a60129f94ff9fa00f9acefe13c921930b15613fe90ad7b0f3
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.82s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.12s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.16s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools
+* Getting build dependencies for wheel...
+running egg_info
+creating src/websockets.egg-info
+writing src/websockets.egg-info/PKG-INFO
+writing dependency_links to src/websockets.egg-info/dependency_links.txt
+writing entry points to src/websockets.egg-info/entry_points.txt
+writing top-level names to src/websockets.egg-info/top_level.txt
+writing manifest file 'src/websockets.egg-info/SOURCES.txt'
+reading manifest file 'src/websockets.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+writing manifest file 'src/websockets.egg-info/SOURCES.txt'
+* Installed build dependency versions:
+  - setuptools==84.2.1
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/auth.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/datastructures.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/proxy.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/cli.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/typing.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/version.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/http11.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/server.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/client.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/__main__.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/__init__.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/headers.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/uri.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/utils.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/exceptions.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/connection.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/streams.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/imports.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/frames.py -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/protocol.py -> build/lib.linux-x86_64-cpython-313/websockets
+creating build/lib.linux-x86_64-cpython-313/websockets/trio
+copying src/websockets/trio/router.py -> build/lib.linux-x86_64-cpython-313/websockets/trio
+copying src/websockets/trio/server.py -> build/lib.linux-x86_64-cpython-313/websockets/trio
+copying src/websockets/trio/client.py -> build/lib.linux-x86_64-cpython-313/websockets/trio
+copying src/websockets/trio/__init__.py -> build/lib.linux-x86_64-cpython-313/websockets/trio
+copying src/websockets/trio/utils.py -> build/lib.linux-x86_64-cpython-313/websockets/trio
+copying src/websockets/trio/messages.py -> build/lib.linux-x86_64-cpython-313/websockets/trio
+copying src/websockets/trio/connection.py -> build/lib.linux-x86_64-cpython-313/websockets/trio
+creating build/lib.linux-x86_64-cpython-313/websockets/legacy
+copying src/websockets/legacy/auth.py -> build/lib.linux-x86_64-cpython-313/websockets/legacy
+copying src/websockets/legacy/handshake.py -> build/lib.linux-x86_64-cpython-313/websockets/legacy
+copying src/websockets/legacy/server.py -> build/lib.linux-x86_64-cpython-313/websockets/legacy
+copying src/websockets/legacy/client.py -> build/lib.linux-x86_64-cpython-313/websockets/legacy
+copying src/websockets/legacy/__init__.py -> build/lib.linux-x86_64-cpython-313/websockets/legacy
+copying src/websockets/legacy/framing.py -> build/lib.linux-x86_64-cpython-313/websockets/legacy
+copying src/websockets/legacy/exceptions.py -> build/lib.linux-x86_64-cpython-313/websockets/legacy
+copying src/websockets/legacy/http.py -> build/lib.linux-x86_64-cpython-313/websockets/legacy
+copying src/websockets/legacy/protocol.py -> build/lib.linux-x86_64-cpython-313/websockets/legacy
+creating build/lib.linux-x86_64-cpython-313/websockets/extensions
+copying src/websockets/extensions/base.py -> build/lib.linux-x86_64-cpython-313/websockets/extensions
+copying src/websockets/extensions/__init__.py -> build/lib.linux-x86_64-cpython-313/websockets/extensions
+copying src/websockets/extensions/permessage_deflate.py -> build/lib.linux-x86_64-cpython-313/websockets/extensions
+creating build/lib.linux-x86_64-cpython-313/websockets/asyncio
+copying src/websockets/asyncio/router.py -> build/lib.linux-x86_64-cpython-313/websockets/asyncio
+copying src/websockets/asyncio/server.py -> build/lib.linux-x86_64-cpython-313/websockets/asyncio
+copying src/websockets/asyncio/client.py -> build/lib.linux-x86_64-cpython-313/websockets/asyncio
+copying src/websockets/asyncio/__init__.py -> build/lib.linux-x86_64-cpython-313/websockets/asyncio
+copying src/websockets/asyncio/messages.py -> build/lib.linux-x86_64-cpython-313/websockets/asyncio
+copying src/websockets/asyncio/connection.py -> build/lib.linux-x86_64-cpython-313/websockets/asyncio
+creating build/lib.linux-x86_64-cpython-313/websockets/sync
+copying src/websockets/sync/router.py -> build/lib.linux-x86_64-cpython-313/websockets/sync
+copying src/websockets/sync/server.py -> build/lib.linux-x86_64-cpython-313/websockets/sync
+copying src/websockets/sync/client.py -> build/lib.linux-x86_64-cpython-313/websockets/sync
+copying src/websockets/sync/__init__.py -> build/lib.linux-x86_64-cpython-313/websockets/sync
+copying src/websockets/sync/utils.py -> build/lib.linux-x86_64-cpython-313/websockets/sync
+copying src/websockets/sync/messages.py -> build/lib.linux-x86_64-cpython-313/websockets/sync
+copying src/websockets/sync/connection.py -> build/lib.linux-x86_64-cpython-313/websockets/sync
+running egg_info
+writing src/websockets.egg-info/PKG-INFO
+writing dependency_links to src/websockets.egg-info/dependency_links.txt
+writing entry points to src/websockets.egg-info/entry_points.txt
+writing top-level names to src/websockets.egg-info/top_level.txt
+reading manifest file 'src/websockets.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+writing manifest file 'src/websockets.egg-info/SOURCES.txt'
+copying src/websockets/py.typed -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/speedups.c -> build/lib.linux-x86_64-cpython-313/websockets
+copying src/websockets/speedups.pyi -> build/lib.linux-x86_64-cpython-313/websockets
+running build_ext
+building 'websockets.speedups' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/tmp/build-env-eyfp1wqh/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c src/websockets/speedups.c -o build/temp.linux-x86_64-cpython-313/src/websockets/speedups.o
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/src/websockets/speedups.o -o build/lib.linux-x86_64-cpython-313/websockets/speedups.cpython-313-x86_64-linux-gnu.so
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/auth.py -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/datastructures.py -> build/bdist.linux-x86_64/wheel/./websockets
+creating build/bdist.linux-x86_64/wheel/websockets/trio
+copying build/lib.linux-x86_64-cpython-313/websockets/trio/router.py -> build/bdist.linux-x86_64/wheel/./websockets/trio
+copying build/lib.linux-x86_64-cpython-313/websockets/trio/server.py -> build/bdist.linux-x86_64/wheel/./websockets/trio
+copying build/lib.linux-x86_64-cpython-313/websockets/trio/client.py -> build/bdist.linux-x86_64/wheel/./websockets/trio
+copying build/lib.linux-x86_64-cpython-313/websockets/trio/__init__.py -> build/bdist.linux-x86_64/wheel/./websockets/trio
+copying build/lib.linux-x86_64-cpython-313/websockets/trio/utils.py -> build/bdist.linux-x86_64/wheel/./websockets/trio
+copying build/lib.linux-x86_64-cpython-313/websockets/trio/messages.py -> build/bdist.linux-x86_64/wheel/./websockets/trio
+copying build/lib.linux-x86_64-cpython-313/websockets/trio/connection.py -> build/bdist.linux-x86_64/wheel/./websockets/trio
+copying build/lib.linux-x86_64-cpython-313/websockets/proxy.py -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/cli.py -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/speedups.c -> build/bdist.linux-x86_64/wheel/./websockets
+creating build/bdist.linux-x86_64/wheel/websockets/legacy
+copying build/lib.linux-x86_64-cpython-313/websockets/legacy/auth.py -> build/bdist.linux-x86_64/wheel/./websockets/legacy
+copying build/lib.linux-x86_64-cpython-313/websockets/legacy/handshake.py -> build/bdist.linux-x86_64/wheel/./websockets/legacy
+copying build/lib.linux-x86_64-cpython-313/websockets/legacy/server.py -> build/bdist.linux-x86_64/wheel/./websockets/legacy
+copying build/lib.linux-x86_64-cpython-313/websockets/legacy/client.py -> build/bdist.linux-x86_64/wheel/./websockets/legacy
+copying build/lib.linux-x86_64-cpython-313/websockets/legacy/__init__.py -> build/bdist.linux-x86_64/wheel/./websockets/legacy
+copying build/lib.linux-x86_64-cpython-313/websockets/legacy/framing.py -> build/bdist.linux-x86_64/wheel/./websockets/legacy
+copying build/lib.linux-x86_64-cpython-313/websockets/legacy/exceptions.py -> build/bdist.linux-x86_64/wheel/./websockets/legacy
+copying build/lib.linux-x86_64-cpython-313/websockets/legacy/http.py -> build/bdist.linux-x86_64/wheel/./websockets/legacy
+copying build/lib.linux-x86_64-cpython-313/websockets/legacy/protocol.py -> build/bdist.linux-x86_64/wheel/./websockets/legacy
+copying build/lib.linux-x86_64-cpython-313/websockets/typing.py -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/version.py -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/http11.py -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/server.py -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/client.py -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/__main__.py -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/__init__.py -> build/bdist.linux-x86_64/wheel/./websockets
+creating build/bdist.linux-x86_64/wheel/websockets/extensions
+copying build/lib.linux-x86_64-cpython-313/websockets/extensions/base.py -> build/bdist.linux-x86_64/wheel/./websockets/extensions
+copying build/lib.linux-x86_64-cpython-313/websockets/extensions/__init__.py -> build/bdist.linux-x86_64/wheel/./websockets/extensions
+copying build/lib.linux-x86_64-cpython-313/websockets/extensions/permessage_deflate.py -> build/bdist.linux-x86_64/wheel/./websockets/extensions
+copying build/lib.linux-x86_64-cpython-313/websockets/headers.py -> build/bdist.linux-x86_64/wheel/./websockets
+creating build/bdist.linux-x86_64/wheel/websockets/asyncio
+copying build/lib.linux-x86_64-cpython-313/websockets/asyncio/router.py -> build/bdist.linux-x86_64/wheel/./websockets/asyncio
+copying build/lib.linux-x86_64-cpython-313/websockets/asyncio/server.py -> build/bdist.linux-x86_64/wheel/./websockets/asyncio
+copying build/lib.linux-x86_64-cpython-313/websockets/asyncio/client.py -> build/bdist.linux-x86_64/wheel/./websockets/asyncio
+copying build/lib.linux-x86_64-cpython-313/websockets/asyncio/__init__.py -> build/bdist.linux-x86_64/wheel/./websockets/asyncio
+copying build/lib.linux-x86_64-cpython-313/websockets/asyncio/messages.py -> build/bdist.linux-x86_64/wheel/./websockets/asyncio
+copying build/lib.linux-x86_64-cpython-313/websockets/asyncio/connection.py -> build/bdist.linux-x86_64/wheel/./websockets/asyncio
+copying build/lib.linux-x86_64-cpython-313/websockets/uri.py -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/utils.py -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/speedups.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/exceptions.py -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/connection.py -> build/bdist.linux-x86_64/wheel/./websockets
+creating build/bdist.linux-x86_64/wheel/websockets/sync
+copying build/lib.linux-x86_64-cpython-313/websockets/sync/router.py -> build/bdist.linux-x86_64/wheel/./websockets/sync
+copying build/lib.linux-x86_64-cpython-313/websockets/sync/server.py -> build/bdist.linux-x86_64/wheel/./websockets/sync
+copying build/lib.linux-x86_64-cpython-313/websockets/sync/client.py -> build/bdist.linux-x86_64/wheel/./websockets/sync
+copying build/lib.linux-x86_64-cpython-313/websockets/sync/__init__.py -> build/bdist.linux-x86_64/wheel/./websockets/sync
+copying build/lib.linux-x86_64-cpython-313/websockets/sync/utils.py -> build/bdist.linux-x86_64/wheel/./websockets/sync
+copying build/lib.linux-x86_64-cpython-313/websockets/sync/messages.py -> build/bdist.linux-x86_64/wheel/./websockets/sync
+copying build/lib.linux-x86_64-cpython-313/websockets/sync/connection.py -> build/bdist.linux-x86_64/wheel/./websockets/sync
+copying build/lib.linux-x86_64-cpython-313/websockets/speedups.pyi -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/streams.py -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/imports.py -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/py.typed -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/frames.py -> build/bdist.linux-x86_64/wheel/./websockets
+copying build/lib.linux-x86_64-cpython-313/websockets/protocol.py -> build/bdist.linux-x86_64/wheel/./websockets
+running install_egg_info
+Copying src/websockets.egg-info to build/bdist.linux-x86_64/wheel/./websockets-17.4-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/websockets-17.4.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-j0b0y2bx/websockets-17.4-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'websockets/__init__.py'
+adding 'websockets/__main__.py'
+adding 'websockets/auth.py'
+adding 'websockets/cli.py'
+adding 'websockets/client.py'
+adding 'websockets/connection.py'
+adding 'websockets/datastructures.py'
+adding 'websockets/exceptions.py'
+adding 'websockets/frames.py'
+adding 'websockets/headers.py'
+adding 'websockets/http11.py'
+adding 'websockets/imports.py'
+adding 'websockets/protocol.py'
+adding 'websockets/proxy.py'
+adding 'websockets/py.typed'
+adding 'websockets/server.py'
+adding 'websockets/speedups.c'
+adding 'websockets/speedups.cpython-313-x86_64-linux-gnu.so'
+adding 'websockets/speedups.pyi'
+adding 'websockets/streams.py'
+adding 'websockets/typing.py'
+adding 'websockets/uri.py'
+adding 'websockets/utils.py'
+adding 'websockets/version.py'
+adding 'websockets/asyncio/__init__.py'
+adding 'websockets/asyncio/client.py'
+adding 'websockets/asyncio/connection.py'
+adding 'websockets/asyncio/messages.py'
+adding 'websockets/asyncio/router.py'
+adding 'websockets/asyncio/server.py'
+adding 'websockets/extensions/__init__.py'
+adding 'websockets/extensions/base.py'
+adding 'websockets/extensions/permessage_deflate.py'
+adding 'websockets/legacy/__init__.py'
+adding 'websockets/legacy/auth.py'
+adding 'websockets/legacy/client.py'
+adding 'websockets/legacy/exceptions.py'
+adding 'websockets/legacy/framing.py'
+adding 'websockets/legacy/handshake.py'
+adding 'websockets/legacy/http.py'
+adding 'websockets/legacy/protocol.py'
+adding 'websockets/legacy/server.py'
+adding 'websockets/sync/__init__.py'
+adding 'websockets/sync/client.py'
+adding 'websockets/sync/connection.py'
+adding 'websockets/sync/messages.py'
+adding 'websockets/sync/router.py'
+adding 'websockets/sync/server.py'
+adding 'websockets/sync/utils.py'
+adding 'websockets/trio/__init__.py'
+adding 'websockets/trio/client.py'
+adding 'websockets/trio/connection.py'
+adding 'websockets/trio/messages.py'
+adding 'websockets/trio/router.py'
+adding 'websockets/trio/server.py'
+adding 'websockets/trio/utils.py'
+adding 'websockets-17.4.dist-info/licenses/LICENSE'
+adding 'websockets-17.4.dist-info/METADATA'
+adding 'websockets-17.4.dist-info/WHEEL'
+adding 'websockets-17.4.dist-info/entry_points.txt'
+adding 'websockets-17.4.dist-info/top_level.txt'
+adding 'websockets-17.4.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built websockets-17.4-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-4d3bc3e7-8c01-4fc4-bc5f-49a8ee87a28a:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/websockets.q_izp1un/now/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                       ✓ 2.91s
+Repairing wheel...
+
+    + sh -c 'auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/websockets-17.4-cp313-cp313-linux_x86_64.whl'
+INFO:auditwheel.main_repair:Repairing websockets-17.4-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_5_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_5_x86_64, manylinux1_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_5_x86_64, cp313-cp313-manylinux1_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/websockets-17.4-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-4d3bc3e7-8c01-4fc4-bc5f-49a8ee87a28a:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/websockets.q_izp1un/now/repaired_wheel
+
+                                                                       ✓ 0.73s
+No audit required for this wheel, as it is not abi3
+    + mkdir -p /output
+    + mv /tmp/cibuildwheel/repaired_wheel/websockets-17.4-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl /output
+
+✓ cp313-manylinux_x86_64 finished in 3 seconds
+Copying wheels back to host...
+
++ docker cp cibuildwheel-4d3bc3e7-8c01-4fc4-bc5f-49a8ee87a28a:/output/. /srv/manylinux-trial/tmp/websockets.q_izp1un/now/wheelhouse
+
+                                                                       ✓ 0.02s
+
+1 wheel produced in 5 seconds
+
+  cp313-manylinux_x86_64: websockets-17.4-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl 226.4 kB in 3 seconds, SHA256=1f158f03b260fac7081d6092c955e4f3cf609a96430bbe56ee3a6bba079329ca
+

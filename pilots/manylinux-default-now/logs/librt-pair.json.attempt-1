@@ -1,0 +1,57 @@
+{
+  "name": "librt",
+  "paired_import_timings": null,
+  "regression_classification": "same_errors_in_both_variants",
+  "specs_default_now": {
+    "auditwheel_repair": {
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}"
+      ],
+      "status": "not_run"
+    },
+    "build": {
+      "status": "ok"
+    },
+    "cibuildwheel": "fail",
+    "errors": [
+      "ValueError: SELinux policy is not managed or store cannot be accessed.",
+      "cibuildwheel: error:",
+      "Build failed because a pure Python wheel was generated."
+    ],
+    "exit_code": 5,
+    "log": "logs/librt-now.log",
+    "repaired_wheel": null,
+    "tests": {
+      "status": "not_run",
+      "summaries": []
+    },
+    "wheel_size_bytes": null
+  },
+  "stock": {
+    "auditwheel_repair": {
+      "log_lines": [
+        "repair_command: auditwheel repair -w {dest_dir} {wheel}"
+      ],
+      "status": "not_run"
+    },
+    "build": {
+      "status": "ok"
+    },
+    "cibuildwheel": "fail",
+    "errors": [
+      "ValueError: SELinux policy is not managed or store cannot be accessed.",
+      "cibuildwheel: error:",
+      "Build failed because a pure Python wheel was generated."
+    ],
+    "exit_code": 5,
+    "log": "logs/librt-stock.log",
+    "repaired_wheel": null,
+    "tests": {
+      "status": "not_run",
+      "summaries": []
+    },
+    "wheel_size_bytes": null
+  },
+  "wheel_size_delta_bytes": null,
+  "wheel_size_delta_percent": null
+}

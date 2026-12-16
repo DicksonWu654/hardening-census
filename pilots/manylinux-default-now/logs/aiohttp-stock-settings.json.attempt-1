@@ -1,0 +1,11 @@
+{
+  "CIBW_ARCHS": "x86_64",
+  "CIBW_BEFORE_TEST": "python -m pip install -r {project}/requirements/test.in -c {project}/requirements/test.txt",
+  "CIBW_BUILD": "cp313-manylinux_x86_64",
+  "CIBW_CACHE_PATH": "/srv/manylinux-trial/tmp/aiohttp.6p_o04w5/cache",
+  "CIBW_CONTAINER_ENGINE": "docker; disable-host-mount: true; create_args: --cpus=4 --cpuset-cpus=8,9,10,11 --label=org.hardening-census.trial=aiohttp",
+  "CIBW_ENVIRONMENT_PASS_LINUX": "PYTEST_XDIST_AUTO_NUM_WORKERS",
+  "CIBW_MANYLINUX_X86_64_IMAGE": "quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e",
+  "CIBW_TEST_COMMAND": "pytest --junitxml=junit.xml -m 'not dev_mode and not autobahn'",
+  "CIBW_TEST_SOURCES": "pytest.ini .coveragerc.toml tests README.rst"
+}

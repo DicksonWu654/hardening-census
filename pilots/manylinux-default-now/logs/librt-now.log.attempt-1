@@ -1,0 +1,357 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/librt.mwwvzcvv/now/wheelhouse"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/librt.mwwvzcvv/src/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: 
+    requires_python: >=3.10
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/librt.mwwvzcvv/now/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/librt.mwwvzcvv/src
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: yum install -y llvm-toolset || yum -v install -y llvm-toolset
+  before_build: 
+  before_test: pip install pytest mypy_extensions
+  build_frontend: build
+  build_verbosity: 1
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=8,9,10,11', '--label=org.hardening-census.trial=librt')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+    CC="clang"
+  manylinux_images: 
+    x86_64: manylinux-relro-trial:20261216-a68affc83eb8
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: auditwheel repair -w {dest_dir} {wheel}
+  test_command: pytest smoke_tests.py
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+  test_runtime: 
+    args: ()
+  test_sources: 
+    smoke_tests.py
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/librt.mwwvzcvv/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image manylinux-relro-trial:20261216-a68affc83eb8...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect manylinux-relro-trial:20261216-a68affc83eb8 --format '{{.Os}}/{{.Architecture}}'
+30c9b4b3b85390756497f80d48d3e930c8c5d46e6977ea11d0c088809f21702e
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.80s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.11s
+Running before_all...
+
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + sh -c 'yum install -y llvm-toolset || yum -v install -y llvm-toolset'
+AlmaLinux 8 - BaseOS                             38 MB/s | 127 MB     00:03    
+AlmaLinux 8 - AppStream                          15 MB/s |  37 MB     00:02    
+AlmaLinux 8 - Extras                             49 kB/s |  24 kB     00:00    
+AlmaLinux 8 - PowerTools                        8.3 MB/s | 7.5 MB     00:00    
+Extra Packages for Enterprise Linux 8 - x86_64  9.4 MB/s |  14 MB     00:01    
+Dependencies resolved.
+=================================================================================================
+ Package                          Arch    Version                                Repo        Size
+=================================================================================================
+Installing:
+ llvm-toolset                     x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream   42 k
+Installing dependencies:
+ clang                            x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream  178 k
+ clang-libs                       x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream   30 M
+ clang-resource-filesystem        x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream   43 k
+ gcc-c++                          x86_64  8.5.0-31.el8_10.alma.1                 appstream   12 M
+ gcc-toolset-15-binutils          x86_64  2.44-3.el8_10                          appstream  7.0 M
+ gcc-toolset-15-gcc               x86_64  15.2.1-7.3.el8_10                      appstream   55 M
+ gcc-toolset-15-gcc-c++           x86_64  15.2.1-7.3.el8_10                      appstream   17 M
+ gcc-toolset-15-libstdc++-devel   x86_64  15.2.1-7.3.el8_10                      appstream  4.3 M
+ gcc-toolset-15-runtime           x86_64  15.0-9.el8_10                          appstream   26 k
+ lld                              x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream   63 k
+ lld-libs                         x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream  2.0 M
+ llvm                             x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream   27 M
+ llvm-filesystem                  x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream   37 k
+ llvm-libs                        x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream   35 M
+Installing weak dependencies:
+ compiler-rt                      x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream  4.2 M
+ gcc-toolset-15-libatomic-devel   x86_64  15.2.1-7.3.el8_10                      appstream   30 k
+ libomp                           x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream  1.0 M
+ libomp-devel                     x86_64  22.1.8-2.module_el8.10.0+4359+f07421b9 appstream  541 k
+Enabling module streams:
+ llvm-toolset                             rhel8                                                  
+
+Transaction Summary
+=================================================================================================
+Install  19 Packages
+
+Total download size: 196 M
+Installed size: 679 M
+Downloading Packages:
+(1/19): clang-resource-filesystem-22.1.8-2.modu 368 kB/s |  43 kB     00:00    
+(2/19): clang-22.1.8-2.module_el8.10.0+4359+f07 1.3 MB/s | 178 kB     00:00    
+(3/19): compiler-rt-22.1.8-2.module_el8.10.0+43 4.3 MB/s | 4.2 MB     00:00    
+(4/19): gcc-c++-8.5.0-31.el8_10.alma.1.x86_64.r 9.4 MB/s |  12 MB     00:01    
+(5/19): gcc-toolset-15-binutils-2.44-3.el8_10.x  15 MB/s | 7.0 MB     00:00    
+(6/19): clang-libs-22.1.8-2.module_el8.10.0+435  15 MB/s |  30 MB     00:02    
+(7/19): gcc-toolset-15-libatomic-devel-15.2.1-7 1.0 MB/s |  30 kB     00:00    
+(8/19): gcc-toolset-15-libstdc++-devel-15.2.1-7  26 MB/s | 4.3 MB     00:00    
+(9/19): gcc-toolset-15-runtime-15.0-9.el8_10.x8 272 kB/s |  26 kB     00:00    
+(10/19): libomp-22.1.8-2.module_el8.10.0+4359+f 9.6 MB/s | 1.0 MB     00:00    
+(11/19): libomp-devel-22.1.8-2.module_el8.10.0+ 9.3 MB/s | 541 kB     00:00    
+(12/19): lld-22.1.8-2.module_el8.10.0+4359+f074 1.9 MB/s |  63 kB     00:00    
+(13/19): gcc-toolset-15-gcc-c++-15.2.1-7.3.el8_  15 MB/s |  17 MB     00:01    
+(14/19): lld-libs-22.1.8-2.module_el8.10.0+4359  10 MB/s | 2.0 MB     00:00    
+(15/19): llvm-filesystem-22.1.8-2.module_el8.10  15 kB/s |  37 kB     00:02    
+(16/19): llvm-22.1.8-2.module_el8.10.0+4359+f07 5.6 MB/s |  27 MB     00:04    
+(17/19): llvm-toolset-22.1.8-2.module_el8.10.0+ 1.3 MB/s |  42 kB     00:00    
+(18/19): gcc-toolset-15-gcc-15.2.1-7.3.el8_10.x 9.0 MB/s |  55 MB     00:06    
+(19/19): llvm-libs-22.1.8-2.module_el8.10.0+435  11 MB/s |  35 MB     00:03    
+--------------------------------------------------------------------------------
+Total                                            23 MB/s | 196 MB     00:08     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Installing       : gcc-toolset-15-runtime-15.0-9.el8_10.x86_64           1/19 
+  Running scriptlet: gcc-toolset-15-runtime-15.0-9.el8_10.x86_64           1/19 
+ValueError: SELinux policy is not managed or store cannot be accessed.
+
+  Installing       : clang-resource-filesystem-22.1.8-2.module_el8.10.0    2/19 
+  Installing       : compiler-rt-22.1.8-2.module_el8.10.0+4359+f07421b9    3/19 
+  Installing       : gcc-toolset-15-binutils-2.44-3.el8_10.x86_64          4/19 
+  Running scriptlet: gcc-toolset-15-binutils-2.44-3.el8_10.x86_64          4/19 
+  Installing       : gcc-toolset-15-libatomic-devel-15.2.1-7.3.el8_10.x    5/19 
+  Installing       : gcc-toolset-15-libstdc++-devel-15.2.1-7.3.el8_10.x    6/19 
+  Installing       : llvm-filesystem-22.1.8-2.module_el8.10.0+4359+f074    7/19 
+  Installing       : llvm-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.x    8/19 
+  Installing       : libomp-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_    9/19 
+  Installing       : libomp-devel-22.1.8-2.module_el8.10.0+4359+f07421b   10/19 
+  Installing       : lld-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.x8   11/19 
+  Installing       : lld-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64    12/19 
+  Running scriptlet: lld-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64    12/19 
+  Installing       : llvm-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64   13/19 
+  Installing       : gcc-c++-8.5.0-31.el8_10.alma.1.x86_64                14/19 
+  Installing       : gcc-toolset-15-gcc-15.2.1-7.3.el8_10.x86_64          15/19 
+  Installing       : gcc-toolset-15-gcc-c++-15.2.1-7.3.el8_10.x86_64      16/19 
+  Installing       : clang-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.   17/19 
+  Installing       : clang-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_6   18/19 
+  Installing       : llvm-toolset-22.1.8-2.module_el8.10.0+4359+f07421b   19/19 
+  Running scriptlet: llvm-toolset-22.1.8-2.module_el8.10.0+4359+f07421b   19/19 
+  Verifying        : clang-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_6    1/19 
+  Verifying        : clang-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.    2/19 
+  Verifying        : clang-resource-filesystem-22.1.8-2.module_el8.10.0    3/19 
+  Verifying        : compiler-rt-22.1.8-2.module_el8.10.0+4359+f07421b9    4/19 
+  Verifying        : gcc-c++-8.5.0-31.el8_10.alma.1.x86_64                 5/19 
+  Verifying        : gcc-toolset-15-binutils-2.44-3.el8_10.x86_64          6/19 
+  Verifying        : gcc-toolset-15-gcc-15.2.1-7.3.el8_10.x86_64           7/19 
+  Verifying        : gcc-toolset-15-gcc-c++-15.2.1-7.3.el8_10.x86_64       8/19 
+  Verifying        : gcc-toolset-15-libatomic-devel-15.2.1-7.3.el8_10.x    9/19 
+  Verifying        : gcc-toolset-15-libstdc++-devel-15.2.1-7.3.el8_10.x   10/19 
+  Verifying        : gcc-toolset-15-runtime-15.0-9.el8_10.x86_64          11/19 
+  Verifying        : libomp-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_   12/19 
+  Verifying        : libomp-devel-22.1.8-2.module_el8.10.0+4359+f07421b   13/19 
+  Verifying        : lld-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64    14/19 
+  Verifying        : lld-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.x8   15/19 
+  Verifying        : llvm-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64   16/19 
+  Verifying        : llvm-filesystem-22.1.8-2.module_el8.10.0+4359+f074   17/19 
+  Verifying        : llvm-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.x   18/19 
+  Verifying        : llvm-toolset-22.1.8-2.module_el8.10.0+4359+f07421b   19/19 
+
+Installed:
+  clang-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                           
+  clang-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                      
+  clang-resource-filesystem-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64       
+  compiler-rt-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                     
+  gcc-c++-8.5.0-31.el8_10.alma.1.x86_64                                         
+  gcc-toolset-15-binutils-2.44-3.el8_10.x86_64                                  
+  gcc-toolset-15-gcc-15.2.1-7.3.el8_10.x86_64                                   
+  gcc-toolset-15-gcc-c++-15.2.1-7.3.el8_10.x86_64                               
+  gcc-toolset-15-libatomic-devel-15.2.1-7.3.el8_10.x86_64                       
+  gcc-toolset-15-libstdc++-devel-15.2.1-7.3.el8_10.x86_64                       
+  gcc-toolset-15-runtime-15.0-9.el8_10.x86_64                                   
+  libomp-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                          
+  libomp-devel-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                    
+  lld-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                             
+  lld-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                        
+  llvm-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                            
+  llvm-filesystem-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                 
+  llvm-libs-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                       
+  llvm-toolset-22.1.8-2.module_el8.10.0+4359+f07421b9.x86_64                    
+
+Complete!
+
+                                                                      ✓ 55.84s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.07s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project --wheel --outdir=/tmp/cibuildwheel/built_wheel
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools >= 77.0.3
+* Getting build dependencies for wheel...
+running egg_info
+creating librt.egg-info
+writing librt.egg-info/PKG-INFO
+writing dependency_links to librt.egg-info/dependency_links.txt
+writing requirements to librt.egg-info/requires.txt
+writing top-level names to librt.egg-info/top_level.txt
+writing manifest file 'librt.egg-info/SOURCES.txt'
+reading manifest file 'librt.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching 'build_setup.py'
+adding license file 'LICENSE'
+writing manifest file 'librt.egg-info/SOURCES.txt'
+* Installed build dependency versions:
+  - setuptools==84.2.1
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+running egg_info
+writing librt.egg-info/PKG-INFO
+writing dependency_links to librt.egg-info/dependency_links.txt
+writing requirements to librt.egg-info/requires.txt
+writing top-level names to librt.egg-info/top_level.txt
+reading manifest file 'librt.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching 'build_setup.py'
+adding license file 'LICENSE'
+writing manifest file 'librt.egg-info/SOURCES.txt'
+creating build/lib/librt
+copying librt/__init__.pyi -> build/lib/librt
+copying librt/base64.pyi -> build/lib/librt
+copying librt/internal.pyi -> build/lib/librt
+copying librt/py.typed -> build/lib/librt
+copying librt/random.pyi -> build/lib/librt
+copying librt/strings.pyi -> build/lib/librt
+copying librt/threading.pyi -> build/lib/librt
+copying librt/time.pyi -> build/lib/librt
+copying librt/vecs.pyi -> build/lib/librt
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/librt
+copying build/lib/librt/base64.pyi -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib/librt/time.pyi -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib/librt/threading.pyi -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib/librt/random.pyi -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib/librt/vecs.pyi -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib/librt/strings.pyi -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib/librt/py.typed -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib/librt/internal.pyi -> build/bdist.linux-x86_64/wheel/./librt
+copying build/lib/librt/__init__.pyi -> build/bdist.linux-x86_64/wheel/./librt
+running install_egg_info
+Copying librt.egg-info to build/bdist.linux-x86_64/wheel/./librt-0.17.0-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/librt-0.17.0.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-x2a9fwmi/librt-0.17.0-py3-none-any.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'librt/__init__.pyi'
+adding 'librt/base64.pyi'
+adding 'librt/internal.pyi'
+adding 'librt/py.typed'
+adding 'librt/random.pyi'
+adding 'librt/strings.pyi'
+adding 'librt/threading.pyi'
+adding 'librt/time.pyi'
+adding 'librt/vecs.pyi'
+adding 'librt-0.17.0.dist-info/licenses/LICENSE'
+adding 'librt-0.17.0.dist-info/METADATA'
+adding 'librt-0.17.0.dist-info/WHEEL'
+adding 'librt-0.17.0.dist-info/top_level.txt'
+adding 'librt-0.17.0.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built librt-0.17.0-py3-none-any.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-f0b784ca-1470-41f6-af69-6da83530bb4e:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/librt.mwwvzcvv/now/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                       ✕ 2.93s
+cibuildwheel: error: 
+Build failed because a pure Python wheel was generated.
+
+If you intend to build a pure-Python wheel, you don't need
+cibuildwheel - use `pip wheel .`, `pipx run build --wheel`, `uv
+build --wheel`, etc. instead. You only need cibuildwheel if you
+have compiled (not Python) code in your wheels making them depend
+on the platform.
+
+If you expected a platform wheel, check your project configuration,
+or run cibuildwheel with CIBW_BUILD_VERBOSITY=1 to view build logs.
+
+

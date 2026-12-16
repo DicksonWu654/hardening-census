@@ -1,0 +1,390 @@
+["/srv/manylinux-trial/tmp/runner/bin/python", "-IB", "/srv/manylinux-trial/cibw_capture.py", "--platform", "linux", "--output-dir", "/srv/manylinux-trial/tmp/psycopg-binary.g3lhsuwn/stock/wheelhouse", "psycopg_binary"]
+
+     _ _       _ _   _       _           _
+ ___|_| |_ _ _|_| |_| |_ _ _| |_ ___ ___| |
+|  _| | . | | | | | . | | | |   | -_| -_| |
+|___|_|___|___|_|_|___|_____|_|_|___|___|_|
+
+cibuildwheel version 4.4.0
+
+Config file: /srv/manylinux-trial/tmp/psycopg-binary.g3lhsuwn/src/psycopg_binary/pyproject.toml
+
+Build options:
+  platform: linux
+  allow_empty: False
+  architectures: x86_64
+  build_selector: 
+    build_config: cp313-manylinux_x86_64
+    skip_config: 
+    requires_python: >=3.10
+    enable: []
+  output_dir: /srv/manylinux-trial/tmp/psycopg-binary.g3lhsuwn/stock/wheelhouse
+  package_dir: /srv/manylinux-trial/tmp/psycopg-binary.g3lhsuwn/src/psycopg_binary
+  test_selector: 
+    skip_config:
+  audit_command: 
+    abi3audit --strict --report {abi3_wheel}
+  audit_requires: 
+    abi3audit
+  before_all: ./tools/ci/wheel_linux_before_all.sh
+  before_build: 
+  before_test: 
+  build_frontend: build
+  build_verbosity: 0
+  config_settings: 
+  container_engine: 
+    name: docker
+    create_args: ('--cpus=4', '--cpuset-cpus=0,1,2,3', '--label=org.hardening-census.trial=psycopg-binary', '--mount=type=bind,source=/srv/manylinux-trial/tmp/psycopg-binary.g3lhsuwn/libpq,target=/host/tmp/libpq.build,readonly')
+    disable_host_mount: True
+  dependency_constraints: pinned
+  environment: 
+    LIBPQ_VERSION=18.7
+    OPENSSL_VERSION=3.5.10
+    PSYCOPG_IMPL=binary
+    PSYCOPG_TEST_DSN="host=postgres user=postgres"
+    PGPASSWORD=password
+    LIBPQ_BUILD_PREFIX=/host/tmp/libpq.build
+    PATH="$LIBPQ_BUILD_PREFIX/bin:$PATH"
+    LD_LIBRARY_PATH="$LIBPQ_BUILD_PREFIX/lib:$LIBPQ_BUILD_PREFIX/lib64"
+    PSYCOPG_TEST_WANT_LIBPQ_BUILD=18.7
+    PSYCOPG_TEST_WANT_LIBPQ_IMPORT=18.7
+    PYTEST_ADDOPTS="-m 'not slow and not flakey' --color yes"
+  manylinux_images: 
+    x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e
+    i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+    pypy_x86_64: quay.io/pypa/manylinux_2_28_x86_64@sha256:0f9ea13290d1f6b5c77cffbade29e127b0b1905a240afa4d79a18f5276c1a08d
+    aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    ppc64le: quay.io/pypa/manylinux_2_28_ppc64le@sha256:179da5b0a8b547a91faee226aee3c6c929e9eee5273ebfa5cbc149a749c1ed61
+    s390x: quay.io/pypa/manylinux_2_28_s390x@sha256:26f7606dbe58d8e4ffca415d011128877436f54e42daec8ec5e1d4dad3a368d7
+    armv7l: quay.io/pypa/manylinux_2_31_armv7l@sha256:87b45e06248929a1afad079b8defd1572ee362ed914d7e68777159f1f264ef4a
+    riscv64: quay.io/pypa/manylinux_2_39_riscv64@sha256:e7684d1894dc8cc9a9ca1341fb71ce898efd32bda7caeffe5fb1bc2429fe8ee2
+    pypy_aarch64: quay.io/pypa/manylinux_2_28_aarch64@sha256:dfe4867a17a887bb249f5a293a001e063c4a2a28b063b1a3a6d72f479cada460
+    pypy_i686: quay.io/pypa/manylinux_2_28_i686@sha256:34f0e426740755c7cc5fda8ed760ff090ab51791227f03888e6bd7b04b4858e4
+  musllinux_images: 
+    x86_64: quay.io/pypa/musllinux_1_2_x86_64@sha256:dda7de39913af3c23f545dac5f73eca70a05ca8b030f518c587f8abd740ee3d0
+    i686: quay.io/pypa/musllinux_1_2_i686@sha256:6d974c373623d86b7f6e864a14a45749de1a1d270554b1a59d87c40961d20072
+    aarch64: quay.io/pypa/musllinux_1_2_aarch64@sha256:9f39d449253e828321c748953154385febda6a1b71e4d03fec13a58294371a39
+    ppc64le: quay.io/pypa/musllinux_1_2_ppc64le@sha256:a2aeedcd81630d26ff9780bb9540489aef1587eb949882ed9fcc6a3a24415e5f
+    s390x: quay.io/pypa/musllinux_1_2_s390x@sha256:5f55c9273ab27c9aada0feb3cbda39c8f39eeaa3ac04e23984991814cd71fc69
+    armv7l: quay.io/pypa/musllinux_1_2_armv7l@sha256:2ee92120fa7d988507a8a181957ebd391d4420fc7daf5a7ad23e6e70ca3480c4
+    riscv64: quay.io/pypa/musllinux_1_2_riscv64@sha256:70e91a52062bbe21ee5694cad80c96ecffa7075ccfcd83c71fe9fd471a568473
+  pyodide_version: None
+  repair_command: ./tools/ci/strip_wheel.sh {wheel} && auditwheel repair -w {dest_dir} {wheel}
+  test_command: pytest {project}/tests
+  test_environment: 
+  test_extras: 
+  test_groups: 
+  test_requires: 
+    ./psycopg[test]
+    ./psycopg_pool
+  test_runtime: 
+    args: ()
+  test_sources: 
+  xbuild_files: 
+    numpy: ['numpy/_core/include/numpy/_numpyconfig.h', 'numpy/_core/include/numpy/numpyconfig.h', 'numpy/_core/lib/libnpymath.a', 'numpy/random/lib/libnpyrandom.a']
+  xbuild_tools: None
+
+Cache folder: /srv/manylinux-trial/tmp/psycopg-binary.g3lhsuwn/cache
+
+1 build selected:
+cp313-manylinux_x86_64
+
+Here we go!
+
+Starting container image quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e...
+
+info: This container will host the build for cp313-manylinux_x86_64...
++ docker version -f '{{json .}}'
++ docker image inspect quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e --format '{{.Os}}/{{.Architecture}}'
+c801593358d24d452e5753282027a0aa1ff2ba3052e8a1c365942bda9cb9b411
+    + /bin/true
+    + mkdir -p /project
+    + manylinux-interpreters --help
+    + manylinux-interpreters ensure cp313-cp313
+'cp313-cp313' already installed at '/opt/python/cp313-cp313'
+
+                                                                       ✓ 0.79s
+Copying project into container...
+
+    + mkdir -p /project
+    + mkdir -p /
+
+                                                                       ✓ 0.11s
+Running before_all...
+
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + sh -c ./tools/ci/wheel_linux_before_all.sh
+libpq already available: build skipped
+
+                                                                       ✓ 0.08s
+
+Building cp313-manylinux_x86_64 wheel
+CPython 3.13 manylinux x86_64
+
+Setting up build environment...
+
+    + mkdir -p /
+    + /opt/python/cp39-cp39/bin/python -c 'import sys, json, os; json.dump(os.environ.copy(), sys.stdout)'
+    + which python
+    + python -V -V
+Python 3.13.18 (main, Dec  9 2026, 05:44:43) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]
+    + which pip
+
+                                                                       ✓ 0.07s
+Building wheel...
+
+    + rm -rf /tmp/cibuildwheel/built_wheel
+    + mkdir -p /tmp/cibuildwheel/built_wheel
+    + python -m build /project/psycopg_binary --wheel --outdir=/tmp/cibuildwheel/built_wheel
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools == 84.1.0
+  - tomli >= 2.0.1; python_version < '3.11'
+  - wheel >= 0.37
+* Getting build dependencies for wheel...
+* Installing packages in isolated environment:
+  - Cython >= 3.1.1
+* Installed build dependency versions:
+  - cython==3.3.2
+  - setuptools==84.1.0
+  - wheel==0.48.0
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib.linux-x86_64-cpython-313/psycopg_binary
+copying psycopg_binary/version.py -> build/lib.linux-x86_64-cpython-313/psycopg_binary
+copying psycopg_binary/__init__.py -> build/lib.linux-x86_64-cpython-313/psycopg_binary
+running egg_info
+creating psycopg_binary.egg-info
+writing psycopg_binary.egg-info/PKG-INFO
+writing dependency_links to psycopg_binary.egg-info/dependency_links.txt
+writing top-level names to psycopg_binary.egg-info/top_level.txt
+writing manifest file 'psycopg_binary.egg-info/SOURCES.txt'
+Compiling psycopg_binary/_psycopg.pyx because it changed.
+Compiling psycopg_binary/pq.pyx because it changed.
+[1/2] Cythonizing psycopg_binary/_psycopg.pyx
+[2/2] Cythonizing psycopg_binary/pq.pyx
+reading manifest file 'psycopg_binary.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE.txt'
+writing manifest file 'psycopg_binary.egg-info/SOURCES.txt'
+copying psycopg_binary/_psycopg.pyi -> build/lib.linux-x86_64-cpython-313/psycopg_binary
+copying psycopg_binary/py.typed -> build/lib.linux-x86_64-cpython-313/psycopg_binary
+running build_ext
+building 'psycopg_binary._psycopg' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/host/tmp/libpq.build/include -I/tmp/build-env-jw1aj3ll/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c psycopg_binary/_psycopg.c -o build/temp.linux-x86_64-cpython-313/psycopg_binary/_psycopg.o
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/host/tmp/libpq.build/include -I/tmp/build-env-jw1aj3ll/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c psycopg_binary/types/numutils.c -o build/temp.linux-x86_64-cpython-313/psycopg_binary/types/numutils.o
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/psycopg_binary/_psycopg.o build/temp.linux-x86_64-cpython-313/psycopg_binary/types/numutils.o -L/host/tmp/libpq.build/lib -lpq -o build/lib.linux-x86_64-cpython-313/psycopg_binary/_psycopg.cpython-313-x86_64-linux-gnu.so
+building 'psycopg_binary.pq' extension
+gcc -pthread -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/host/tmp/libpq.build/include -I/tmp/build-env-jw1aj3ll/include -I/opt/_internal/cpython-3.13.18/include/python3.13 -c psycopg_binary/pq.c -o build/temp.linux-x86_64-cpython-313/psycopg_binary/pq.o
+gcc -pthread -shared build/temp.linux-x86_64-cpython-313/psycopg_binary/pq.o -L/host/tmp/libpq.build/lib -lpq -o build/lib.linux-x86_64-cpython-313/psycopg_binary/pq.cpython-313-x86_64-linux-gnu.so
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/psycopg_binary
+copying build/lib.linux-x86_64-cpython-313/psycopg_binary/pq.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./psycopg_binary
+copying build/lib.linux-x86_64-cpython-313/psycopg_binary/version.py -> build/bdist.linux-x86_64/wheel/./psycopg_binary
+copying build/lib.linux-x86_64-cpython-313/psycopg_binary/__init__.py -> build/bdist.linux-x86_64/wheel/./psycopg_binary
+copying build/lib.linux-x86_64-cpython-313/psycopg_binary/_psycopg.cpython-313-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./psycopg_binary
+copying build/lib.linux-x86_64-cpython-313/psycopg_binary/py.typed -> build/bdist.linux-x86_64/wheel/./psycopg_binary
+copying build/lib.linux-x86_64-cpython-313/psycopg_binary/_psycopg.pyi -> build/bdist.linux-x86_64/wheel/./psycopg_binary
+running install_egg_info
+Copying psycopg_binary.egg-info to build/bdist.linux-x86_64/wheel/./psycopg_binary-3.3.10-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/psycopg_binary-3.3.10.dist-info/WHEEL
+creating '/tmp/cibuildwheel/built_wheel/.tmp-uvqy36as/psycopg_binary-3.3.10-cp313-cp313-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'psycopg_binary/__init__.py'
+adding 'psycopg_binary/_psycopg.cpython-313-x86_64-linux-gnu.so'
+adding 'psycopg_binary/_psycopg.pyi'
+adding 'psycopg_binary/pq.cpython-313-x86_64-linux-gnu.so'
+adding 'psycopg_binary/py.typed'
+adding 'psycopg_binary/version.py'
+adding 'psycopg_binary-3.3.10.dist-info/licenses/LICENSE.txt'
+adding 'psycopg_binary-3.3.10.dist-info/METADATA'
+adding 'psycopg_binary-3.3.10.dist-info/WHEEL'
+adding 'psycopg_binary-3.3.10.dist-info/top_level.txt'
+adding 'psycopg_binary-3.3.10.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+WARNING `[tool.setuptools.ext-modules]` in `pyproject.toml` is still *experimental* and likely to change in future releases.
+Successfully built psycopg_binary-3.3.10-cp313-cp313-linux_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/built_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-25493ee3-85bb-4d0c-8fdb-ae52b3f90f24:/tmp/cibuildwheel/built_wheel/. /srv/manylinux-trial/tmp/psycopg-binary.g3lhsuwn/stock/built_wheel
+    + rm -rf /tmp/cibuildwheel/repaired_wheel
+    + mkdir -p /tmp/cibuildwheel/repaired_wheel
+
+                                                                      ✓ 38.18s
+Repairing wheel...
+
+    + sh -c './tools/ci/strip_wheel.sh /tmp/cibuildwheel/built_wheel/psycopg_binary-3.3.10-cp313-cp313-linux_x86_64.whl && auditwheel repair -w /tmp/cibuildwheel/repaired_wheel /tmp/cibuildwheel/built_wheel/psycopg_binary-3.3.10-cp313-cp313-linux_x86_64.whl'
+
+Libs before:
+-rw-r--r-- 1 root root 3142112 Dec 16 18:31 ./psycopg_binary/pq.cpython-313-x86_64-linux-gnu.so
+-rw-r--r-- 1 root root 7166184 Dec 16 18:31 ./psycopg_binary/_psycopg.cpython-313-x86_64-linux-gnu.so
+
+Dependencies versions of '_psycopg.so' library:
+/project/tools/ci/print_so_versions.sh: TODO! unexpected Linux distribution: 'almalinux'
+
+Libs after:
+-rw-r--r-- 1 root root 335824 Dec 16 18:31 ./psycopg_binary/pq.cpython-313-x86_64-linux-gnu.so
+-rw-r--r-- 1 root root 841416 Dec 16 18:31 ./psycopg_binary/_psycopg.cpython-313-x86_64-linux-gnu.so
+/project
+INFO:auditwheel.main_repair:Repairing psycopg_binary-3.3.10-cp313-cp313-linux_x86_64.whl
+INFO:auditwheel.main_repair:Wheel is eligible for a higher priority tag. You requested manylinux_2_28_x86_64 but I have found this wheel is eligible for manylinux_2_27_x86_64.
+INFO:auditwheel.wheeltools:Previous filename tags: linux_x86_64
+INFO:auditwheel.wheeltools:New filename tags: manylinux_2_27_x86_64, manylinux_2_28_x86_64
+INFO:auditwheel.wheeltools:Previous WHEEL info tags: cp313-cp313-linux_x86_64
+INFO:auditwheel.wheeltools:New WHEEL info tags: cp313-cp313-manylinux_2_27_x86_64, cp313-cp313-manylinux_2_28_x86_64
+INFO:auditwheel.main_repair:
+Fixed-up wheel written to /tmp/cibuildwheel/repaired_wheel/psycopg_binary-3.3.10-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+    + /opt/python/cp39-cp39/bin/python -c "import sys, json, glob; json.dump(glob.glob('/tmp/cibuildwheel/repaired_wheel/*.whl'), sys.stdout)"
++ docker cp cibuildwheel-25493ee3-85bb-4d0c-8fdb-ae52b3f90f24:/tmp/cibuildwheel/repaired_wheel/. /srv/manylinux-trial/tmp/psycopg-binary.g3lhsuwn/stock/repaired_wheel
+
+                                                                       ✓ 1.55s
+No audit required for this wheel, as it is not abi3
+Testing wheel...
+
+    + pip install virtualenv -c /constraints.txt
+Collecting virtualenv
+  Downloading virtualenv-21.17.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting distlib<1,>=0.4.3 (from virtualenv)
+  Downloading distlib-0.4.4-py2.py3-none-any.whl.metadata (5.3 kB)
+Collecting filelock<5,>=3.24.2 (from virtualenv)
+  Downloading filelock-4.4.1-py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: packaging>=26.3 in /opt/_internal/cpython-3.13.18/lib/python3.13/site-packages (from virtualenv) (26.4)
+Collecting platformdirs<5,>=4.4 (from virtualenv)
+  Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+Collecting python-discovery>=1.6.1 (from virtualenv)
+  Downloading python_discovery-1.9.11-py3-none-any.whl.metadata (4.2 kB)
+Downloading virtualenv-21.17.0-py3-none-any.whl (3.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 42.1 MB/s  0:00:00
+Downloading distlib-0.4.4-py2.py3-none-any.whl (472 kB)
+Downloading filelock-4.4.1-py3-none-any.whl (245 kB)
+Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+Downloading python_discovery-1.9.11-py3-none-any.whl (100 kB)
+Installing collected packages: distlib, platformdirs, filelock, python-discovery, virtualenv
+
+Successfully installed distlib-0.4.4 filelock-4.4.1 platformdirs-4.14.10 python-discovery-1.9.11 virtualenv-21.17.0
+    + mktemp -d
+    + python -m virtualenv --no-periodic-update --pip=embed --no-setuptools /tmp/tmp.BZlXYKxAo6/venv
+created virtual environment CPython3.13.18.final.0-64-x86_64 in 243ms
+  creator CPython3Posix(dest=/tmp/tmp.BZlXYKxAo6/venv, clear=False, no_vcs_ignore=False, venv_redirect=None, global=False)
+  seeder FromAppData(download=False, pip=embed, via=copy, app_data_dir=/root/.cache/virtualenv)
+    added seed packages: pip==26.3
+  activators BashActivator,CShellActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator,XonshActivator
+    + pip install /tmp/cibuildwheel/repaired_wheel/psycopg_binary-3.3.10-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Processing /tmp/cibuildwheel/repaired_wheel/psycopg_binary-3.3.10-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: psycopg-binary
+Successfully installed psycopg-binary-3.3.10
+    + pip install './psycopg[test]' ./psycopg_pool
+Processing ./psycopg
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Processing ./psycopg_pool
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting typing-extensions>=4.6 (from psycopg-pool==3.3.4.dev1)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting anyio>=4.0 (from psycopg==3.3.10)
+  Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Collecting mypy>=2.1.0 (from psycopg==3.3.10)
+  Downloading mypy-2.5.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+Collecting pproxy>=2.7 (from psycopg==3.3.10)
+  Downloading pproxy-2.7.9-py3-none-any.whl.metadata (31 kB)
+Collecting pytest>=6.2.5 (from psycopg==3.3.10)
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting pytest-cov>=3.0 (from psycopg==3.3.10)
+  Downloading pytest_cov-7.1.0-py3-none-any.whl.metadata (32 kB)
+Collecting pytest-randomly>=3.5 (from psycopg==3.3.10)
+  Downloading pytest_randomly-5.1.0-py3-none-any.whl.metadata (8.9 kB)
+Collecting idna>=2.8 (from anyio>=4.0->psycopg==3.3.10)
+  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Collecting mypy_extensions>=1.2.0 (from mypy>=2.1.0->psycopg==3.3.10)
+  Downloading mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+Collecting pathspec>=1.0.0 (from mypy>=2.1.0->psycopg==3.3.10)
+  Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+Collecting librt>=0.17.0 (from mypy>=2.1.0->psycopg==3.3.10)
+  Downloading librt-0.17.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (1.3 kB)
+Collecting ast-serialize<1.0.0,>=0.13.1 (from mypy>=2.1.0->psycopg==3.3.10)
+  Downloading ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.4 kB)
+Collecting iniconfig>=2 (from pytest>=6.2.5->psycopg==3.3.10)
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest>=6.2.5->psycopg==3.3.10)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest>=6.2.5->psycopg==3.3.10)
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest>=6.2.5->psycopg==3.3.10)
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting coverage>=7.10.6 (from coverage[toml]>=7.10.6->pytest-cov>=3.0->psycopg==3.3.10)
+  Downloading coverage-7.18.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (8.3 kB)
+Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+Downloading idna-3.22-py3-none-any.whl (70 kB)
+Downloading mypy-2.5.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (15.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.3/15.3 MB 85.2 MB/s  0:00:00
+Downloading ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 55.6 MB/s  0:00:00
+Downloading librt-0.17.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (622 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 622.8/622.8 kB 24.2 MB/s  0:00:00
+Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+Downloading pproxy-2.7.9-py3-none-any.whl (42 kB)
+Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 52.7 MB/s  0:00:00
+Downloading pytest_cov-7.1.0-py3-none-any.whl (22 kB)
+Downloading coverage-7.18.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (265 kB)
+Downloading pytest_randomly-5.1.0-py3-none-any.whl (9.0 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Building wheels for collected packages: psycopg, psycopg-pool
+  Building wheel for psycopg (pyproject.toml): started
+  Building wheel for psycopg (pyproject.toml): finished with status 'done'
+  Created wheel for psycopg: filename=psycopg-3.3.10-py3-none-any.whl size=228268 sha256=6c99e48e67940d96610a07f090f3bff6b110a3c429439933f517c1b5b96ad794
+  Stored in directory: /tmp/pip-ephem-wheel-cache-jzjfqzpd/wheels/bb/44/fd/3534866c06e5f055b18bdb0169208008ac2e61c537b3bc6096
+  Building wheel for psycopg-pool (pyproject.toml): started
+  Building wheel for psycopg-pool (pyproject.toml): finished with status 'done'
+  Created wheel for psycopg-pool: filename=psycopg_pool-3.3.4.dev1-py3-none-any.whl size=42164 sha256=c89bb438c5d9ea2cc4cb2aa033c8826d1902ebca71e7dfde981b902a6913bddd
+  Stored in directory: /tmp/pip-ephem-wheel-cache-jzjfqzpd/wheels/48/46/a6/e0c630399fe9a3aecec37cd853ec8007bf41f7d14c2ef1ff6e
+Successfully built psycopg psycopg-pool
+Installing collected packages: typing-extensions, pygments, psycopg, pproxy, pluggy, pathspec, packaging, mypy_extensions, iniconfig, idna, coverage, ast-serialize, pytest, psycopg-pool, librt, anyio, pytest-randomly, pytest-cov, mypy
+
+Successfully installed anyio-4.16.0 ast-serialize-0.13.1 coverage-7.18.0 idna-3.22 iniconfig-2.3.1 librt-0.17.0 mypy-2.5.0 mypy_extensions-1.2.0 packaging-26.4 pathspec-1.1.1 pluggy-1.7.0 pproxy-2.7.9 psycopg-3.3.10 psycopg-pool-3.3.4.dev1 pygments-2.21.0 pytest-9.2.0 pytest-cov-7.1.0 pytest-randomly-5.1.0 typing-extensions-4.16.0
+    + mkdir -p /tmp/tmp.BZlXYKxAo6/test_cwd
+    + mkdir -p /tmp/tmp.BZlXYKxAo6/test_cwd
+    + sh -c 'pytest /project/tests'
+[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0
+Using --randomly-seed=3772396969
+default selector: EpollSelector
+Server version: unknown (failed to resolve host 'postgres': [Errno -2] Name or service not known)
+libpq wrapper implementation: binary
+libpq used: 180007
+libpq compiled: 180007
+rootdir: /project
+configfile: pyproject.toml
+plugins: anyio-4.16.0, cov-7.1.0, randomly-5.1.0
+collected 6725 items / 991 deselected / 3 skipped / 5734 selected
+
+../../../project/tests/test_cursor_server.py 
+
+[36m[1m=========================== short test summary info ============================[0m
+[33mSKIPPED[0m [1] ../../../project/tests/test_gevent.py:9: could not import 'gevent': No module named 'gevent'
+[33mSKIPPED[0m [1] ../../../project/tests/types/test_numpy.py:10: could not import 'numpy': No module named 'numpy'
+[33mSKIPPED[0m [1] ../../../project/tests/types/test_shapely.py:8: could not import 'shapely': No module named 'shapely'
+! _pytest.outcomes.Exit: failed to connect to the test database: failed to resolve host 'postgres': [Errno -2] Name or service not known !
+[33m====================== [33m[1m3 skipped[0m, [33m[1m991 deselected[0m[33m in 3.58s[0m[33m ======================[0m
+
+                                                                      ✕ 17.37s
+cibuildwheel: error: Command ['sh', '-c', 'pytest /project/tests'] failed with code 2. 
+

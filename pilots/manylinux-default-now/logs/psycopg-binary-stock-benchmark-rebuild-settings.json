@@ -1,0 +1,14 @@
+{
+  "CIBW_ARCHS": "x86_64",
+  "CIBW_BEFORE_ALL_LINUX": "./tools/ci/wheel_linux_before_all.sh",
+  "CIBW_BUILD": "cp313-manylinux_x86_64",
+  "CIBW_CACHE_PATH": "/srv/manylinux-trial/tmp/psycopg-binary.g3lhsuwn/cache",
+  "CIBW_CONTAINER_ENGINE": "docker; disable-host-mount: true; create_args: --cpus=4 --cpuset-cpus=0,1,2,3 --label=org.hardening-census.trial=psycopg-binary --mount=type=bind,source=/srv/manylinux-trial/tmp/psycopg-binary.g3lhsuwn/libpq,target=/host/tmp/libpq.build,readonly",
+  "CIBW_ENVIRONMENT": "PSYCOPG_IMPL=binary PSYCOPG_TEST_DSN=\"host=postgres user=postgres\" PGPASSWORD=password LIBPQ_BUILD_PREFIX=/host/tmp/libpq.build PATH=\"$LIBPQ_BUILD_PREFIX/bin:$PATH\" LD_LIBRARY_PATH=\"$LIBPQ_BUILD_PREFIX/lib:$LIBPQ_BUILD_PREFIX/lib64\" PSYCOPG_TEST_WANT_LIBPQ_BUILD=18.7 PSYCOPG_TEST_WANT_LIBPQ_IMPORT=18.7 PYTEST_ADDOPTS=\"-m 'not slow and not flakey' --color yes\"",
+  "CIBW_ENVIRONMENT_PASS_LINUX": "LIBPQ_VERSION OPENSSL_VERSION",
+  "CIBW_MANYLINUX_X86_64_IMAGE": "quay.io/pypa/manylinux_2_28_x86_64@sha256:a68affc83eb85ea2d53c3ae9a72166148da53633b0a0e78b09b4ada08d958f5e",
+  "CIBW_REPAIR_WHEEL_COMMAND": "./tools/ci/strip_wheel.sh {wheel} && auditwheel repair -w {dest_dir} {wheel}",
+  "CIBW_TEST_COMMAND": "pytest {project}/tests",
+  "CIBW_TEST_REQUIRES": "./psycopg[test] ./psycopg_pool",
+  "CIBW_TEST_SKIP_LINUX": "*"
+}
