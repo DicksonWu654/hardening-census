@@ -1,0 +1,31 @@
+{
+  "name": "msgpackr-extract",
+  "version": "3.0.7",
+  "cases": {
+    "lazy": {
+      "rc": 0,
+      "seconds": 0.13,
+      "log": "logs/published-suites/msgpackr-extract/lazy-test.log",
+      "matched_loads": [
+        "build/Release/extract.node"
+      ],
+      "status": "pass"
+    },
+    "eager": {
+      "rc": 0,
+      "seconds": 0.18,
+      "log": "logs/published-suites/msgpackr-extract/eager-test.log",
+      "matched_loads": [
+        "build/Release/extract.node"
+      ],
+      "status": "pass"
+    }
+  },
+  "install": {
+    "rc": 0,
+    "seconds": 6.69,
+    "log": "logs/published-suites/msgpackr-extract/install.log"
+  },
+  "artifact": "https://registry.npmjs.org/@msgpackr-extract/msgpackr-extract-linux-x64/-/msgpackr-extract-linux-x64-3.0.7.tgz",
+  "sha256": "ec75cfd36ab615166d08f079e4af4e7405e45cd3e08095b74ce6fcfb3a795faf"
+}

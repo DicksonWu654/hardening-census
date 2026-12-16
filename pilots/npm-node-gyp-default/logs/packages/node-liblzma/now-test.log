@@ -1,0 +1,351 @@
+$ bash -c 'npm test'
+npm warn Unknown env config "jobs". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "nodedir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "target". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown project config "shamefully-hoist". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown project config "strict-peer-dependencies". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown project config "auto-install-peers". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown project config "node-linker". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> node-liblzma@5.1.3 test
+> vitest run && pnpm -r --filter './packages/*' test
+
+[33mTesting types with tsc and vue-tsc is an experimental feature.
+Breaking changes might not follow SemVer, please pin Vitest's version when using it.[39m
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.11 [39m[90m/trial/builds/node-liblzma[39m
+
+ [31m❯[39m test/wasm/inline.test.ts [2m([22m[2m4 tests[22m[2m | [22m[31m4 failed[39m[2m)[22m[32m 48[2mms[22m[39m
+[31m     [31m×[31m should load the WASM module from inline base64[39m[32m 21[2mms[22m[39m[33m (retry x1)[39m
+[31m     [31m×[31m should return cached module on second call[39m[32m 10[2mms[22m[39m[33m (retry x1)[39m
+[31m     [31m×[31m should return same module for concurrent calls[39m[32m 7[2mms[22m[39m[33m (retry x1)[39m
+[31m     [31m×[31m should make getModule() work after initialization[39m[32m 8[2mms[22m[39m[33m (retry x1)[39m
+ [31m❯[39m test/wasm/bindings.test.ts [2m([22m[2m37 tests[22m[2m | [22m[33m37 skipped[39m[2m)[22m[32m 10[2mms[22m[39m
+       [2m[90m↓[39m[22m should load the WASM module
+       [2m[90m↓[39m[22m should return a valid liblzma version
+       [2m[90m↓[39m[22m should support CRC32
+       [2m[90m↓[39m[22m should support CRC64
+       [2m[90m↓[39m[22m should support SHA-256
+       [2m[90m↓[39m[22m should support NONE check
+       [2m[90m↓[39m[22m should allocate and free a stream struct
+       [2m[90m↓[39m[22m should report totalIn and totalOut after encoding
+       [2m[90m↓[39m[22m should handle double-free gracefully
+       [2m[90m↓[39m[22m should initialize an easy encoder and produce output
+       [2m[90m↓[39m[22m should initialize encoder with preset 0 (fastest)
+       [2m[90m↓[39m[22m should initialize a stream decoder
+       [2m[90m↓[39m[22m should accept a number memlimit
+       [2m[90m↓[39m[22m should initialize an auto decoder and decompress XZ data
+       [2m[90m↓[39m[22m should accept a custom memlimit as number
+       [2m[90m↓[39m[22m should accept a BigInt memlimit
+       [2m[90m↓[39m[22m should compress a small buffer
+       [2m[90m↓[39m[22m should compress with different presets (0-6)
+       [2m[90m↓[39m[22m should decompress a buffer compressed by easyBufferEncode
+       [2m[90m↓[39m[22m should handle empty input after compression
+       [2m[90m↓[39m[22m should throw on invalid XZ data
+       [2m[90m↓[39m[22m should accept a number memlimit
+       [2m[90m↓[39m[22m should accept a BigInt memlimit
+       [2m[90m↓[39m[22m should decompress data larger than 4096 bytes
+       [2m[90m↓[39m[22m should encode via streaming and produce valid XZ
+       [2m[90m↓[39m[22m should decode via streaming
+       [2m[90m↓[39m[22m should handle 1MB data
+       [2m[90m↓[39m[22m should throw on corrupt data in streamBufferDecode
+       [2m[90m↓[39m[22m should throw on corrupt data in processStream (decode)
+       [2m[90m↓[39m[22m should allocate, execute callback, and free memory
+       [2m[90m↓[39m[22m should free memory even when callback throws
+       [2m[90m↓[39m[22m should work with async callbacks
+       [2m[90m↓[39m[22m should throw when module is not initialized
+       [2m[90m↓[39m[22m should return the same module when called concurrently
+       [2m[90m↓[39m[22m should return cached instance on subsequent calls
+       [2m[90m↓[39m[22m should load on Node with no custom loader (initModule() zero-config)
+       [2m[90m↓[39m[22m should produce output decompressible by native xz tool
+ [31m❯[39m test/wasm/decompress-memlimit.test.ts [2m([22m[2m28 tests[22m[2m | [22m[33m28 skipped[39m[2m)[22m[32m 6[2mms[22m[39m
+     [2m[90m↓[39m[22m rejects with LZMAMemoryLimitError when memlimit is too small (number)
+     [2m[90m↓[39m[22m rejects with code LZMA_MEMLIMIT_ERROR when memlimit is too small
+     [2m[90m↓[39m[22m rejects with LZMAMemoryLimitError when memlimit is too small (bigint)
+     [2m[90m↓[39m[22m succeeds with sufficient memlimit (number: 256 MiB)
+     [2m[90m↓[39m[22m succeeds with sufficient memlimit (bigint: 256 MiB)
+     [2m[90m↓[39m[22m succeeds with no memlimit (uses default 256 MiB)
+       [2m[90m↓[39m[22m rejects NaN memlimit with LZMAOptionsError
+       [2m[90m↓[39m[22m rejects Infinity memlimit with LZMAOptionsError
+       [2m[90m↓[39m[22m rejects fractional memlimit with LZMAOptionsError
+       [2m[90m↓[39m[22m rejects negative memlimit with LZMAOptionsError
+       [2m[90m↓[39m[22m passes LZMAMemoryLimitError to callback when memlimit too small
+       [2m[90m↓[39m[22m succeeds via callback with sufficient memlimit
+       [2m[90m↓[39m[22m rejects number equal to 2**53 with LZMAOptionsError
+       [2m[90m↓[39m[22m rejects number well above MAX_SAFE_INTEGER (2**60) with LZMAOptionsError
+       [2m[90m↓[39m[22m accepts bigint 2n**53n (same magnitude, no precision loss)
+       [2m[90m↓[39m[22m accepts Number.MAX_SAFE_INTEGER itself (exactly representable)
+         [2m[90m↓[39m[22m rejects NaN memlimit
+         [2m[90m↓[39m[22m rejects Infinity memlimit
+         [2m[90m↓[39m[22m rejects fractional memlimit
+         [2m[90m↓[39m[22m rejects negative memlimit
+         [2m[90m↓[39m[22m rejects negative bigint memlimit
+         [2m[90m↓[39m[22m rejects number above MAX_SAFE_INTEGER
+         [2m[90m↓[39m[22m rejects NaN memlimit
+         [2m[90m↓[39m[22m rejects Infinity memlimit
+         [2m[90m↓[39m[22m rejects fractional memlimit
+         [2m[90m↓[39m[22m rejects negative memlimit
+         [2m[90m↓[39m[22m rejects negative bigint memlimit
+         [2m[90m↓[39m[22m rejects number above MAX_SAFE_INTEGER
+ [31m❯[39m test/wasm/compat.test.ts [2m([22m[2m13 tests[22m[2m | [22m[33m13 skipped[39m[2m)[22m[32m 8[2mms[22m[39m
+       [2m[90m↓[39m[22m should produce valid XZ from both native and WASM
+       [2m[90m↓[39m[22m should produce compatible output with preset 1
+       [2m[90m↓[39m[22m should decompress native-compressed data with WASM
+       [2m[90m↓[39m[22m should cross-decompress large data
+       [2m[90m↓[39m[22m should decompress WASM-compressed data with native
+       [2m[90m↓[39m[22m should cross-decompress large data
+       [2m[90m↓[39m[22m should handle cancelled stream without crashing
+       [2m[90m↓[39m[22m should handle very large data gracefully
+       [2m[90m↓[39m[22m should have WASM binary under 100KB gzipped
+       [2m[90m↓[39m[22m should have total bundle (WASM + glue) under 100KB gzipped
+       [2m[90m↓[39m[22m should stream compress and decompress 500KB
+       [2m[90m↓[39m[22m should handle 3 parallel compressions
+       [2m[90m↓[39m[22m should handle mixed compress/decompress operations
+ [31m❯[39m test/wasm/decompress.test.ts [2m([22m[2m9 tests[22m[2m | [22m[33m9 skipped[39m[2m)[22m[32m 11[2mms[22m[39m
+       [2m[90m↓[39m[22m SC-02: should decompress and match original
+       [2m[90m↓[39m[22m should handle large data (100KB)
+       [2m[90m↓[39m[22m SC-11: should throw on invalid XZ data
+       [2m[90m↓[39m[22m should throw on truncated XZ data
+       [2m[90m↓[39m[22m should decompress via callback
+       [2m[90m↓[39m[22m should accept opts + callback (3-arg overload)
+       [2m[90m↓[39m[22m should pass error to callback on invalid input
+       [2m[90m↓[39m[22m should pass error to callback with opts on invalid input
+       [2m[90m↓[39m[22m SC-10b: should throw in browser (WASM) environment
+ [31m❯[39m test/wasm/utils.test.ts [2m([22m[2m21 tests[22m[2m | [22m[33m21 skipped[39m[2m)[22m[32m 8[2mms[22m[39m
+       [2m[90m↓[39m[22m should detect XZ compressed data
+       [2m[90m↓[39m[22m should reject plain text
+       [2m[90m↓[39m[22m should reject too-short buffer
+       [2m[90m↓[39m[22m should reject empty buffer
+       [2m[90m↓[39m[22m should detect XZ magic bytes directly
+       [2m[90m↓[39m[22m should accept ArrayBuffer input
+       [2m[90m↓[39m[22m should return a semver-like string
+       [2m[90m↓[39m[22m should return a numeric version
+       [2m[90m↓[39m[22m should return memory usage for preset 6
+       [2m[90m↓[39m[22m should increase with higher presets
+       [2m[90m↓[39m[22m should return a positive number
+       [2m[90m↓[39m[22m should parse a valid XZ file index
+       [2m[90m↓[39m[22m should return correct uncompressedSize
+       [2m[90m↓[39m[22m should return correct blockCount
+       [2m[90m↓[39m[22m should handle larger data correctly
+       [2m[90m↓[39m[22m should throw on non-XZ data
+       [2m[90m↓[39m[22m should throw on too-small XZ data
+       [2m[90m↓[39m[22m should throw on invalid XZ footer magic bytes
+       [2m[90m↓[39m[22m should throw on invalid backward size
+       [2m[90m↓[39m[22m should throw on invalid XZ index indicator
+       [2m[90m↓[39m[22m should throw on VLI with too many continuation bytes
+ [31m❯[39m test/wasm/compress.test.ts [2m([22m[2m9 tests[22m[2m | [22m[33m9 skipped[39m[2m)[22m[32m 5[2mms[22m[39m
+       [2m[90m↓[39m[22m SC-01: should compress a buffer and produce valid XZ
+       [2m[90m↓[39m[22m should accept string input
+       [2m[90m↓[39m[22m should accept ArrayBuffer input
+       [2m[90m↓[39m[22m SC-03: higher presets should produce smaller output
+       [2m[90m↓[39m[22m should handle empty input
+       [2m[90m↓[39m[22m should compress via callback
+       [2m[90m↓[39m[22m should accept opts + callback
+       [2m[90m↓[39m[22m should pass error to callback on compression failure
+       [2m[90m↓[39m[22m SC-10b: should throw in browser (WASM) environment
+ [31m❯[39m test/wasm/stream.test.ts [2m([22m[2m6 tests[22m[2m | [22m[33m6 skipped[39m[2m)[22m[32m 8[2mms[22m[39m
+       [2m[90m↓[39m[22m SC-04: should compress a stream to valid XZ
+       [2m[90m↓[39m[22m should compress with custom preset
+       [2m[90m↓[39m[22m SC-05: should decompress a stream
+       [2m[90m↓[39m[22m should error on completely invalid data in decompression stream
+       [2m[90m↓[39m[22m should handle data split into small chunks
+       [2m[90m↓[39m[22m should handle single-byte chunks
+[90mstdout[2m | test/testsuite.ts[2m > [22m[2mXz[2m > [22m[2mshould compress and output[2m > [22m[2min threaded mode
+[22m[39mliblzma built with threads support.
+
+[90mstdout[2m | test/testsuite.ts[2m > [22m[2mUnXZ[2m > [22m[2mshould accept LZMA_FILTER_X86 with generated node addon[2m > [22m[2min async mode using promises, and compare output sizes
+[22m[39mCompressed size with X86 filter: 35764
+Compressed size without X86 filter: 42072
+
+ [32m✓[39m test/testsuite.ts [2m([22m[2m38 tests[22m[2m)[22m[33m 861[2mms[22m[39m
+ [32m✓[39m test/integration/robustness.test.ts [2m([22m[2m17 tests[22m[2m)[22m[33m 605[2mms[22m[39m
+       [33m[2m✓[22m[39m should not leak memory with repeated operations [33m 391[2mms[22m[39m
+ [32m✓[39m test/wasm/exports.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 78[2mms[22m[39m
+ [32m✓[39m test/file-helpers.test.ts [2m([22m[2m9 tests[22m[2m)[22m[33m 354[2mms[22m[39m
+ [32m✓[39m test/integration/pool.test.ts [2m([22m[2m27 tests[22m[2m)[22m[33m 333[2mms[22m[39m
+ [32m✓[39m test/integration/concurrency.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 169[2mms[22m[39m
+ [32m✓[39m test/integration/callbacks.test.ts [2m([22m[2m18 tests[22m[2m)[22m[32m 204[2mms[22m[39m
+ [32m✓[39m test/native/native_errors_simple.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 200[2mms[22m[39m
+ [32m✓[39m test/integration/parameter_parsing_and_async_paths.test.ts [2m([22m[2m22 tests[22m[2m)[22m[32m 81[2mms[22m[39m
+ [32m✓[39m test/integration/stream_lifecycle_operations.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 108[2mms[22m[39m
+ [32m✓[39m test/integration/error_recovery_and_state_transitions.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 84[2mms[22m[39m
+ [32m✓[39m test/unit/constants_and_buffer_operations.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 75[2mms[22m[39m
+ [32m✓[39m test/native/native-fingerprint.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 102[2mms[22m[39m
+ [32m✓[39m test/native/native_errors.test.ts [2m([22m[2m20 tests[22m[2m)[22m[32m 64[2mms[22m[39m
+ [32m✓[39m test/integration/edge_cases_and_filter_processing.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 36[2mms[22m[39m
+ [32m✓[39m test/integration/constructor_and_sync_processing.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 74[2mms[22m[39m
+ [32m✓[39m test/native/memlimit.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 77[2mms[22m[39m
+ [32m✓[39m test/unit/progress.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 51[2mms[22m[39m
+ [32m✓[39m test/integration/filter_validation_and_stream_states.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 36[2mms[22m[39m
+ [32m✓[39m test/unit/utils.test.ts [2m([22m[2m22 tests[22m[2m)[22m[32m 32[2mms[22m[39m
+ [32m✓[39m test/unit/errors.test.ts [2m([22m[2m34 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m test/unit/deep_copy_options.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 33[2mms[22m[39m
+ [32m✓[39m test/exports/exports_and_conditional_paths.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m test/exports/thread_support_and_exports.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/integration/test_async_errors.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/lzma_base.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/wasm/stream-directive-hygiene.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 3[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Suites 7 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m test/wasm/bindings.test.ts[2m > [22mWASM Bindings (Block 2)
+[31m[1mLZMAError[22m: Failed to load WASM module: Cannot find module '/src/wasm/liblzma.js' imported from /trial/builds/node-liblzma/src/wasm/bindings.ts[39m
+[36m [2m❯[22m initModule src/wasm/bindings.ts:[2m111:11[22m[39m
+    [90m109|[39m   } [35mcatch[39m (err) {
+    [90m110|[39m     modulePromise [33m=[39m [35mnull[39m[33m;[39m
+    [90m111|[39m     [35mthrow[39m [35mnew[39m [33mLZMAError[39m(
+    [90m   |[39m           [31m^[39m
+    [90m112|[39m       `Failed to load WASM module: ${err instanceof Error ? err.messag…
+    [90m113|[39m       [33m-[39m[34m1[39m
+[90m [2m❯[22m test/wasm/bindings.test.ts:[2m35:5[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/15]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m test/wasm/compat.test.ts[2m > [22mWASM Compatibility (Block 7)
+[31m[1mLZMAError[22m: Failed to load WASM module: Cannot find module '/src/wasm/liblzma.js' imported from /trial/builds/node-liblzma/src/wasm/bindings.ts[39m
+[36m [2m❯[22m initModule src/wasm/bindings.ts:[2m111:11[22m[39m
+    [90m109|[39m   } [35mcatch[39m (err) {
+    [90m110|[39m     modulePromise [33m=[39m [35mnull[39m[33m;[39m
+    [90m111|[39m     [35mthrow[39m [35mnew[39m [33mLZMAError[39m(
+    [90m   |[39m           [31m^[39m
+    [90m112|[39m       `Failed to load WASM module: ${err instanceof Error ? err.messag…
+    [90m113|[39m       [33m-[39m[34m1[39m
+[90m [2m❯[22m test/wasm/compat.test.ts:[2m18:5[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/15]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m test/wasm/compress.test.ts[2m > [22mWASM Compress (Block 3)
+[31m[1mLZMAError[22m: Failed to load WASM module: Cannot find module '/src/wasm/liblzma.js' imported from /trial/builds/node-liblzma/src/wasm/bindings.ts[39m
+[36m [2m❯[22m initModule src/wasm/bindings.ts:[2m111:11[22m[39m
+    [90m109|[39m   } [35mcatch[39m (err) {
+    [90m110|[39m     modulePromise [33m=[39m [35mnull[39m[33m;[39m
+    [90m111|[39m     [35mthrow[39m [35mnew[39m [33mLZMAError[39m(
+    [90m   |[39m           [31m^[39m
+    [90m112|[39m       `Failed to load WASM module: ${err instanceof Error ? err.messag…
+    [90m113|[39m       [33m-[39m[34m1[39m
+[90m [2m❯[22m test/wasm/compress.test.ts:[2m13:5[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/15]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m test/wasm/decompress-memlimit.test.ts[2m > [22mWASM unxzAsync — memlimit option
+[31m[1mLZMAError[22m: Failed to load WASM module: Cannot find module '/src/wasm/liblzma.js' imported from /trial/builds/node-liblzma/src/wasm/bindings.ts[39m
+[36m [2m❯[22m initModule src/wasm/bindings.ts:[2m111:11[22m[39m
+    [90m109|[39m   } [35mcatch[39m (err) {
+    [90m110|[39m     modulePromise [33m=[39m [35mnull[39m[33m;[39m
+    [90m111|[39m     [35mthrow[39m [35mnew[39m [33mLZMAError[39m(
+    [90m   |[39m           [31m^[39m
+    [90m112|[39m       `Failed to load WASM module: ${err instanceof Error ? err.messag…
+    [90m113|[39m       [33m-[39m[34m1[39m
+[90m [2m❯[22m test/wasm/decompress-memlimit.test.ts:[2m37:5[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/15]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m test/wasm/decompress.test.ts[2m > [22mWASM Decompress (Block 3)
+[31m[1mLZMAError[22m: Failed to load WASM module: Cannot find module '/src/wasm/liblzma.js' imported from /trial/builds/node-liblzma/src/wasm/bindings.ts[39m
+[36m [2m❯[22m initModule src/wasm/bindings.ts:[2m111:11[22m[39m
+    [90m109|[39m   } [35mcatch[39m (err) {
+    [90m110|[39m     modulePromise [33m=[39m [35mnull[39m[33m;[39m
+    [90m111|[39m     [35mthrow[39m [35mnew[39m [33mLZMAError[39m(
+    [90m   |[39m           [31m^[39m
+    [90m112|[39m       `Failed to load WASM module: ${err instanceof Error ? err.messag…
+    [90m113|[39m       [33m-[39m[34m1[39m
+[90m [2m❯[22m test/wasm/decompress.test.ts:[2m13:5[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/15]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m test/wasm/stream.test.ts[2m > [22mWASM Streaming (Block 4)
+[31m[1mLZMAError[22m: Failed to load WASM module: Cannot find module '/src/wasm/liblzma.js' imported from /trial/builds/node-liblzma/src/wasm/bindings.ts[39m
+[36m [2m❯[22m initModule src/wasm/bindings.ts:[2m111:11[22m[39m
+    [90m109|[39m   } [35mcatch[39m (err) {
+    [90m110|[39m     modulePromise [33m=[39m [35mnull[39m[33m;[39m
+    [90m111|[39m     [35mthrow[39m [35mnew[39m [33mLZMAError[39m(
+    [90m   |[39m           [31m^[39m
+    [90m112|[39m       `Failed to load WASM module: ${err instanceof Error ? err.messag…
+    [90m113|[39m       [33m-[39m[34m1[39m
+[90m [2m❯[22m test/wasm/stream.test.ts:[2m13:5[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/15]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m test/wasm/utils.test.ts[2m > [22mWASM Utils (Block 5)
+[31m[1mLZMAError[22m: Failed to load WASM module: Cannot find module '/src/wasm/liblzma.js' imported from /trial/builds/node-liblzma/src/wasm/bindings.ts[39m
+[36m [2m❯[22m initModule src/wasm/bindings.ts:[2m111:11[22m[39m
+    [90m109|[39m   } [35mcatch[39m (err) {
+    [90m110|[39m     modulePromise [33m=[39m [35mnull[39m[33m;[39m
+    [90m111|[39m     [35mthrow[39m [35mnew[39m [33mLZMAError[39m(
+    [90m   |[39m           [31m^[39m
+    [90m112|[39m       `Failed to load WASM module: ${err instanceof Error ? err.messag…
+    [90m113|[39m       [33m-[39m[34m1[39m
+[90m [2m❯[22m test/wasm/utils.test.ts:[2m19:5[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/15]⎯[22m[39m
+
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 4 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m test/wasm/inline.test.ts[2m > [22mInline WASM initialization[2m > [22mshould load the WASM module from inline base64
+[41m[1m FAIL [22m[49m test/wasm/inline.test.ts[2m > [22mInline WASM initialization[2m > [22mshould load the WASM module from inline base64
+[31m[1mLZMAError[22m: Failed to load WASM module: Cannot find module '/src/wasm/liblzma.js' imported from /trial/builds/node-liblzma/src/lzma.inline.ts[39m
+[36m [2m❯[22m initModule src/wasm/bindings.ts:[2m111:11[22m[39m
+    [90m109|[39m   } [35mcatch[39m (err) {
+    [90m110|[39m     modulePromise [33m=[39m [35mnull[39m[33m;[39m
+    [90m111|[39m     [35mthrow[39m [35mnew[39m [33mLZMAError[39m(
+    [90m   |[39m           [31m^[39m
+    [90m112|[39m       `Failed to load WASM module: ${err instanceof Error ? err.messag…
+    [90m113|[39m       [33m-[39m[34m1[39m
+[90m [2m❯[22m ensureInlineInit src/lzma.inline.ts:[2m32:22[22m[39m
+[90m [2m❯[22m test/wasm/inline.test.ts:[2m23:17[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/15]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m test/wasm/inline.test.ts[2m > [22mInline WASM initialization[2m > [22mshould return cached module on second call
+[41m[1m FAIL [22m[49m test/wasm/inline.test.ts[2m > [22mInline WASM initialization[2m > [22mshould return cached module on second call
+[31m[1mLZMAError[22m: Failed to load WASM module: Cannot find module '/src/wasm/liblzma.js' imported from /trial/builds/node-liblzma/src/lzma.inline.ts[39m
+[36m [2m❯[22m initModule src/wasm/bindings.ts:[2m111:11[22m[39m
+    [90m109|[39m   } [35mcatch[39m (err) {
+    [90m110|[39m     modulePromise [33m=[39m [35mnull[39m[33m;[39m
+    [90m111|[39m     [35mthrow[39m [35mnew[39m [33mLZMAError[39m(
+    [90m   |[39m           [31m^[39m
+    [90m112|[39m       `Failed to load WASM module: ${err instanceof Error ? err.messag…
+    [90m113|[39m       [33m-[39m[34m1[39m
+[90m [2m❯[22m ensureInlineInit src/lzma.inline.ts:[2m32:22[22m[39m
+[90m [2m❯[22m test/wasm/inline.test.ts:[2m31:18[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/15]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m test/wasm/inline.test.ts[2m > [22mInline WASM initialization[2m > [22mshould return same module for concurrent calls
+[41m[1m FAIL [22m[49m test/wasm/inline.test.ts[2m > [22mInline WASM initialization[2m > [22mshould return same module for concurrent calls
+[31m[1mLZMAError[22m: Failed to load WASM module: Cannot find module '/src/wasm/liblzma.js' imported from /trial/builds/node-liblzma/src/lzma.inline.ts[39m
+[36m [2m❯[22m initModule src/wasm/bindings.ts:[2m111:11[22m[39m
+    [90m109|[39m   } [35mcatch[39m (err) {
+    [90m110|[39m     modulePromise [33m=[39m [35mnull[39m[33m;[39m
+    [90m111|[39m     [35mthrow[39m [35mnew[39m [33mLZMAError[39m(
+    [90m   |[39m           [31m^[39m
+    [90m112|[39m       `Failed to load WASM module: ${err instanceof Error ? err.messag…
+    [90m113|[39m       [33m-[39m[34m1[39m
+[90m [2m❯[22m ensureInlineInit src/lzma.inline.ts:[2m32:22[22m[39m
+[90m [2m❯[22m test/wasm/inline.test.ts:[2m37:32[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/15]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m test/wasm/inline.test.ts[2m > [22mInline WASM initialization[2m > [22mshould make getModule() work after initialization
+[41m[1m FAIL [22m[49m test/wasm/inline.test.ts[2m > [22mInline WASM initialization[2m > [22mshould make getModule() work after initialization
+[31m[1mLZMAError[22m: Failed to load WASM module: Cannot find module '/src/wasm/liblzma.js' imported from /trial/builds/node-liblzma/src/lzma.inline.ts[39m
+[36m [2m❯[22m initModule src/wasm/bindings.ts:[2m111:11[22m[39m
+    [90m109|[39m   } [35mcatch[39m (err) {
+    [90m110|[39m     modulePromise [33m=[39m [35mnull[39m[33m;[39m
+    [90m111|[39m     [35mthrow[39m [35mnew[39m [33mLZMAError[39m(
+    [90m   |[39m           [31m^[39m
+    [90m112|[39m       `Failed to load WASM module: ${err instanceof Error ? err.messag…
+    [90m113|[39m       [33m-[39m[34m1[39m
+[90m [2m❯[22m ensureInlineInit src/lzma.inline.ts:[2m32:22[22m[39m
+[90m [2m❯[22m test/wasm/inline.test.ts:[2m47:5[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/15]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m8 failed[39m[22m[2m | [22m[1m[32m27 passed[39m[22m[90m (35)[39m
+[2m      Tests [22m [1m[31m4 failed[39m[22m[2m | [22m[1m[32m365 passed[39m[22m[2m | [22m[33m123 skipped[39m[90m (492)[39m
+[2mType Errors [22m [2mno errors[22m
+[2m   Start at [22m 20:27:03
+[2m   Duration [22m 15.37s[2m (transform 5.57s, setup 0ms, import 6.44s, tests 3.82s, environment 4ms)[22m
+

@@ -1,0 +1,31 @@
+{
+  "name": "keccak",
+  "version": "3.0.4",
+  "cases": {
+    "lazy": {
+      "rc": 0,
+      "seconds": 0.72,
+      "log": "logs/published-suites/keccak/lazy-test.log",
+      "matched_loads": [
+        "build/Release/keccak.node"
+      ],
+      "status": "pass"
+    },
+    "eager": {
+      "rc": 0,
+      "seconds": 0.69,
+      "log": "logs/published-suites/keccak/eager-test.log",
+      "matched_loads": [
+        "build/Release/keccak.node"
+      ],
+      "status": "pass"
+    }
+  },
+  "install": {
+    "rc": 0,
+    "seconds": 9.44,
+    "log": "logs/published-suites/keccak/install.log"
+  },
+  "artifact": "https://registry.npmjs.org/keccak/-/keccak-3.0.4.tgz",
+  "sha256": "4d7676e5676781e977aa00b0452ad3e0239da012cabe26f547ecc8d8a2f537de"
+}

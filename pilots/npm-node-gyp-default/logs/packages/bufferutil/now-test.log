@@ -1,0 +1,26 @@
+$ bash -c 'npm test'
+npm warn Unknown env config "jobs". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "nodedir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> bufferutil@4.2.0 test
+> mocha
+
+
+
+  bindings
+    ✔ masks a buffer (1/2)
+    ✔ masks a buffer (2/2)
+    ✔ unmasks a buffer
+
+  fallback
+    ✔ masks a buffer (1/2)
+    ✔ masks a buffer (2/2)
+    ✔ unmasks a buffer
+
+  bindings match fallback
+    ✔ masks
+    ✔ unmasks
+
+
+  8 passing (7ms)
+

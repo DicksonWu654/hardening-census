@@ -1,0 +1,31 @@
+{
+  "name": "tree-sitter",
+  "version": "0.25.1",
+  "cases": {
+    "lazy": {
+      "rc": 0,
+      "seconds": 0.38,
+      "log": "logs/published-suites/tree-sitter/lazy-test.log",
+      "matched_loads": [
+        "build/Release/tree-sitter.node"
+      ],
+      "status": "pass"
+    },
+    "eager": {
+      "rc": 0,
+      "seconds": 0.38,
+      "log": "logs/published-suites/tree-sitter/eager-test.log",
+      "matched_loads": [
+        "build/Release/tree-sitter.node"
+      ],
+      "status": "pass"
+    }
+  },
+  "install": {
+    "rc": 0,
+    "seconds": 1.09,
+    "log": "logs/published-suites/tree-sitter/install.log"
+  },
+  "artifact": "https://registry.npmjs.org/tree-sitter/-/tree-sitter-0.25.1.tgz",
+  "sha256": "07aeba8dd71630e7e72b2d4ca3bd2680c3471824100cc5ebff44e78a6ed0b6d3"
+}

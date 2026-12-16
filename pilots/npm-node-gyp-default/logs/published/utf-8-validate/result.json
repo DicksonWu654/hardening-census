@@ -1,0 +1,226 @@
+{
+  "source": "utf-8-validate",
+  "version": "6.1.0",
+  "binaries": [
+    {
+      "path": "package/prebuilds/linux-x64/utf-8-validate.node",
+      "sha256": "d9142b20561caba68f9fb66f6a3e0d0a26994c0129ac1a3bffb60537d5cefab7",
+      "gnu_relro": true,
+      "bind_now": false,
+      "node_api": false,
+      "jump_slots": [
+        "_ZN17is_utf8_internals13validate_utf8EPKcm",
+        "_ZN17is_utf8_internals25get_active_implementationEv",
+        "_ZN17is_utf8_internals29get_available_implementationsEv",
+        "_ZNK17is_utf8_internals8internal29available_implementation_list21detect_best_supportedEv",
+        "_ZNK17is_utf8_internals8internal29available_implementation_list3endEv",
+        "_ZNK17is_utf8_internals8internal29available_implementation_list5beginEv",
+        "_ZNK17is_utf8_internals8internal49detect_best_supported_implementation_on_first_use8set_bestEv",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_createERmm@GLIBCXX_3.4.21",
+        "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEC1ERKS4_@GLIBCXX_3.4.21",
+        "_ZSt19__throw_logic_errorPKc@GLIBCXX_3.4",
+        "_ZdlPv@GLIBCXX_3.4",
+        "__assert_fail@GLIBC_2.2.5",
+        "__cxa_atexit@GLIBC_2.2.5",
+        "__cxa_guard_acquire@CXXABI_1.3",
+        "__cxa_guard_release@CXXABI_1.3",
+        "__memcpy_chk@GLIBC_2.3.4",
+        "__stack_chk_fail@GLIBC_2.4",
+        "getenv@GLIBC_2.2.5",
+        "is_utf8",
+        "memcmp@GLIBC_2.2.5",
+        "memcpy@GLIBC_2.14",
+        "napi_create_function",
+        "napi_get_boolean",
+        "napi_get_buffer_info",
+        "napi_get_cb_info",
+        "napi_module_register",
+        "strlen@GLIBC_2.2.5"
+      ],
+      "needed": [
+        "libstdc++.so.6",
+        "libc.so.6"
+      ],
+      "undefined": [
+        [
+          "_ITM_deregisterTMCloneTable",
+          "WEAK",
+          "DEFAULT"
+        ],
+        [
+          "_ITM_registerTMCloneTable",
+          "WEAK",
+          "DEFAULT"
+        ],
+        [
+          "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_createERmm",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEC1ERKS4_",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "_ZSt19__throw_logic_errorPKc",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "_ZdlPv",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "__assert_fail",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "__cxa_atexit",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "__cxa_finalize",
+          "WEAK",
+          "DEFAULT"
+        ],
+        [
+          "__cxa_guard_acquire",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "__cxa_guard_release",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "__cxa_pure_virtual",
+          "WEAK",
+          "DEFAULT"
+        ],
+        [
+          "__gmon_start__",
+          "WEAK",
+          "DEFAULT"
+        ],
+        [
+          "__memcpy_chk",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "__stack_chk_fail",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "getenv",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "memcmp",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "memcpy",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "napi_create_function",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "napi_get_boolean",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "napi_get_buffer_info",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "napi_get_cb_info",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "napi_module_register",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "strlen",
+          "GLOBAL",
+          "DEFAULT"
+        ]
+      ],
+      "loads": {
+        "26.15.0": {
+          "lazy": {
+            "rc": 0,
+            "seconds": 0.44,
+            "log": "logs/published/utf-8-validate/0-26.15.0-LAZY.log",
+            "mode_control": "process.dlopen flags",
+            "undefined_symbol": null,
+            "abi_mismatch": false
+          },
+          "now": {
+            "rc": 0,
+            "seconds": 0.07,
+            "log": "logs/published/utf-8-validate/0-26.15.0-NOW.log",
+            "mode_control": "process.dlopen flags",
+            "undefined_symbol": null,
+            "abi_mismatch": false
+          }
+        },
+        "6.14.2": {
+          "lazy": {
+            "rc": 0,
+            "seconds": 0.07,
+            "log": "logs/published/utf-8-validate/0-6.14.2-LAZY.log",
+            "mode_control": "LD_BIND_NOW",
+            "undefined_symbol": null,
+            "abi_mismatch": false
+          },
+          "now": {
+            "rc": 0,
+            "seconds": 0.09,
+            "log": "logs/published/utf-8-validate/0-6.14.2-NOW.log",
+            "mode_control": "LD_BIND_NOW",
+            "undefined_symbol": null,
+            "abi_mismatch": false
+          }
+        },
+        "8.11.2": {
+          "lazy": {
+            "rc": 0,
+            "seconds": 0.09,
+            "log": "logs/published/utf-8-validate/0-8.11.2-LAZY.log",
+            "mode_control": "LD_BIND_NOW",
+            "undefined_symbol": null,
+            "abi_mismatch": false
+          },
+          "now": {
+            "rc": 0,
+            "seconds": 0.08,
+            "log": "logs/published/utf-8-validate/0-8.11.2-NOW.log",
+            "mode_control": "LD_BIND_NOW",
+            "undefined_symbol": null,
+            "abi_mismatch": false
+          }
+        }
+      }
+    }
+  ],
+  "artifact": "https://registry.npmjs.org/utf-8-validate/-/utf-8-validate-6.1.0.tgz",
+  "sha256": "e1789c0348467209d361358d49b555788c11bf6f4bb448285f9b4731f16c56dc"
+}

@@ -1,0 +1,248 @@
+
+Elf file type is DYN (Shared object file)
+Entry point 0x0
+There are 11 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x01cae8 0x01cae8 R   0x1000
+  LOAD           0x01d000 0x000000000001d000 0x000000000001d000 0x1cdcad 0x1cdcad R E 0x1000
+  LOAD           0x1eb000 0x00000000001eb000 0x00000000001eb000 0x03712c 0x03712c R   0x1000
+  LOAD           0x222710 0x0000000000223710 0x0000000000223710 0x0084a8 0x008b10 RW  0x1000
+  DYNAMIC        0x2257e8 0x00000000002267e8 0x00000000002267e8 0x000200 0x000200 RW  0x8
+  NOTE           0x0002a8 0x00000000000002a8 0x00000000000002a8 0x000020 0x000020 R   0x8
+  NOTE           0x0002c8 0x00000000000002c8 0x00000000000002c8 0x000024 0x000024 R   0x4
+  GNU_PROPERTY   0x0002a8 0x00000000000002a8 0x00000000000002a8 0x000020 0x000020 R   0x8
+  GNU_EH_FRAME   0x20137c 0x000000000020137c 0x000000000020137c 0x004a64 0x004a64 R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x10
+  GNU_RELRO      0x222710 0x0000000000223710 0x0000000000223710 0x0038f0 0x0038f0 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .note.gnu.property .note.gnu.build-id .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rela.dyn .rela.plt 
+   01     .init .plt .plt.got .plt.sec .text .fini 
+   02     .rodata .eh_frame_hdr .eh_frame .gcc_except_table 
+   03     .init_array .fini_array .data.rel.ro .dynamic .got .got.plt .data .bss 
+   04     .dynamic 
+   05     .note.gnu.property 
+   06     .note.gnu.build-id 
+   07     .note.gnu.property 
+   08     .eh_frame_hdr 
+   09     
+   10     .init_array .fini_array .data.rel.ro .dynamic .got 
+
+Dynamic section at offset 0x2257e8 contains 28 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [node_sqlite3.node]
+ 0x000000000000000c (INIT)               0x1d000
+ 0x000000000000000d (FINI)               0x1eaca0
+ 0x0000000000000019 (INIT_ARRAY)         0x223710
+ 0x000000000000001b (INIT_ARRAYSZ)       8 (bytes)
+ 0x000000000000001a (FINI_ARRAY)         0x223718
+ 0x000000000000001c (FINI_ARRAYSZ)       8 (bytes)
+ 0x000000006ffffef5 (GNU_HASH)           0x2f0
+ 0x0000000000000005 (STRTAB)             0x6560
+ 0x0000000000000006 (SYMTAB)             0x1748
+ 0x000000000000000a (STRSZ)              31540 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x226fe8
+ 0x0000000000000002 (PLTRELSZ)           9864 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0x1a460
+ 0x0000000000000007 (RELA)               0xe838
+ 0x0000000000000008 (RELASZ)             48168 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000006ffffffe (VERNEED)            0xe718
+ 0x000000006fffffff (VERNEEDNUM)         4
+ 0x000000006ffffff0 (VERSYM)             0xe094
+ 0x000000006ffffff9 (RELACOUNT)          1436
+ 0x0000000000000000 (NULL)               0x0
+
+Undefined dynamic symbols
+_ITM_deregisterTMCloneTable WEAK DEFAULT
+_ITM_registerTMCloneTable WEAK DEFAULT
+_Unwind_Resume GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE15_M_replace_coldEPcmPKcmm GLOBAL DEFAULT
+_ZSt17__throw_bad_allocv GLOBAL DEFAULT
+_ZSt18_Rb_tree_decrementPSt18_Rb_tree_node_base GLOBAL DEFAULT
+_ZSt19__throw_logic_errorPKc GLOBAL DEFAULT
+_ZSt20__throw_length_errorPKc GLOBAL DEFAULT
+_ZSt28__throw_bad_array_new_lengthv GLOBAL DEFAULT
+_ZSt29_Rb_tree_insert_and_rebalancebPSt18_Rb_tree_node_baseS0_RS_ GLOBAL DEFAULT
+_ZSt9terminatev GLOBAL DEFAULT
+_ZdaPv GLOBAL DEFAULT
+_ZdlPvm GLOBAL DEFAULT
+_Znam GLOBAL DEFAULT
+_Znwm GLOBAL DEFAULT
+__cxa_begin_catch GLOBAL DEFAULT
+__cxa_end_catch GLOBAL DEFAULT
+__cxa_finalize WEAK DEFAULT
+__cxa_pure_virtual WEAK DEFAULT
+__cxa_rethrow GLOBAL DEFAULT
+__cxa_throw_bad_array_new_length GLOBAL DEFAULT
+__errno_location GLOBAL DEFAULT
+__gmon_start__ WEAK DEFAULT
+__gxx_personality_v0 GLOBAL DEFAULT
+__memcpy_chk GLOBAL DEFAULT
+__memmove_chk GLOBAL DEFAULT
+__memset_chk GLOBAL DEFAULT
+__stack_chk_fail GLOBAL DEFAULT
+access GLOBAL DEFAULT
+acos GLOBAL DEFAULT
+acosh GLOBAL DEFAULT
+asin GLOBAL DEFAULT
+asinh GLOBAL DEFAULT
+atan GLOBAL DEFAULT
+atan2 GLOBAL DEFAULT
+atanh GLOBAL DEFAULT
+close GLOBAL DEFAULT
+cos GLOBAL DEFAULT
+cosh GLOBAL DEFAULT
+dlclose GLOBAL DEFAULT
+dlerror GLOBAL DEFAULT
+dlopen GLOBAL DEFAULT
+dlsym GLOBAL DEFAULT
+exp GLOBAL DEFAULT
+fchmod GLOBAL DEFAULT
+fchown GLOBAL DEFAULT
+fcntl GLOBAL DEFAULT
+fmod GLOBAL DEFAULT
+free GLOBAL DEFAULT
+fstat64 GLOBAL DEFAULT
+fsync GLOBAL DEFAULT
+ftruncate64 GLOBAL DEFAULT
+getcwd GLOBAL DEFAULT
+getenv GLOBAL DEFAULT
+geteuid GLOBAL DEFAULT
+getpid GLOBAL DEFAULT
+gettimeofday GLOBAL DEFAULT
+localtime GLOBAL DEFAULT
+log GLOBAL DEFAULT
+log10 GLOBAL DEFAULT
+log2 GLOBAL DEFAULT
+lstat64 GLOBAL DEFAULT
+malloc GLOBAL DEFAULT
+memchr GLOBAL DEFAULT
+memcmp GLOBAL DEFAULT
+memcpy GLOBAL DEFAULT
+memmove GLOBAL DEFAULT
+memset GLOBAL DEFAULT
+mkdir GLOBAL DEFAULT
+mmap64 GLOBAL DEFAULT
+mremap GLOBAL DEFAULT
+munmap GLOBAL DEFAULT
+nanosleep GLOBAL DEFAULT
+napi_add_finalizer GLOBAL DEFAULT
+napi_async_destroy GLOBAL DEFAULT
+napi_call_function GLOBAL DEFAULT
+napi_close_callback_scope GLOBAL DEFAULT
+napi_close_escapable_handle_scope GLOBAL DEFAULT
+napi_close_handle_scope GLOBAL DEFAULT
+napi_coerce_to_number GLOBAL DEFAULT
+napi_coerce_to_string GLOBAL DEFAULT
+napi_create_array_with_length GLOBAL DEFAULT
+napi_create_async_work GLOBAL DEFAULT
+napi_create_buffer_copy GLOBAL DEFAULT
+napi_create_double GLOBAL DEFAULT
+napi_create_error GLOBAL DEFAULT
+napi_create_function GLOBAL DEFAULT
+napi_create_object GLOBAL DEFAULT
+napi_create_reference GLOBAL DEFAULT
+napi_create_string_utf8 GLOBAL DEFAULT
+napi_create_type_error GLOBAL DEFAULT
+napi_define_class GLOBAL DEFAULT
+napi_define_properties GLOBAL DEFAULT
+napi_delete_async_work GLOBAL DEFAULT
+napi_delete_reference GLOBAL DEFAULT
+napi_escape_handle GLOBAL DEFAULT
+napi_fatal_error GLOBAL DEFAULT
+napi_get_and_clear_last_exception GLOBAL DEFAULT
+napi_get_array_length GLOBAL DEFAULT
+napi_get_boolean GLOBAL DEFAULT
+napi_get_cb_info GLOBAL DEFAULT
+napi_get_element GLOBAL DEFAULT
+napi_get_global GLOBAL DEFAULT
+napi_get_instance_data GLOBAL DEFAULT
+napi_get_last_error_info GLOBAL DEFAULT
+napi_get_named_property GLOBAL DEFAULT
+napi_get_new_target GLOBAL DEFAULT
+napi_get_null GLOBAL DEFAULT
+napi_get_property GLOBAL DEFAULT
+napi_get_property_names GLOBAL DEFAULT
+napi_get_reference_value GLOBAL DEFAULT
+napi_get_typedarray_info GLOBAL DEFAULT
+napi_get_undefined GLOBAL DEFAULT
+napi_get_uv_event_loop GLOBAL DEFAULT
+napi_get_value_bool GLOBAL DEFAULT
+napi_get_value_double GLOBAL DEFAULT
+napi_get_value_int32 GLOBAL DEFAULT
+napi_get_value_string_utf8 GLOBAL DEFAULT
+napi_has_property GLOBAL DEFAULT
+napi_instanceof GLOBAL DEFAULT
+napi_is_array GLOBAL DEFAULT
+napi_is_buffer GLOBAL DEFAULT
+napi_is_exception_pending GLOBAL DEFAULT
+napi_open_escapable_handle_scope GLOBAL DEFAULT
+napi_open_handle_scope GLOBAL DEFAULT
+napi_queue_async_work GLOBAL DEFAULT
+napi_reference_ref GLOBAL DEFAULT
+napi_reference_unref GLOBAL DEFAULT
+napi_remove_wrap GLOBAL DEFAULT
+napi_set_element GLOBAL DEFAULT
+napi_set_instance_data GLOBAL DEFAULT
+napi_set_named_property GLOBAL DEFAULT
+napi_set_property GLOBAL DEFAULT
+napi_strict_equals GLOBAL DEFAULT
+napi_throw GLOBAL DEFAULT
+napi_typeof GLOBAL DEFAULT
+napi_unwrap GLOBAL DEFAULT
+napi_wrap GLOBAL DEFAULT
+open64 GLOBAL DEFAULT
+pow GLOBAL DEFAULT
+pread64 GLOBAL DEFAULT
+pthread_create GLOBAL DEFAULT
+pthread_join GLOBAL DEFAULT
+pthread_mutex_destroy GLOBAL DEFAULT
+pthread_mutex_init GLOBAL DEFAULT
+pthread_mutex_lock GLOBAL DEFAULT
+pthread_mutex_trylock GLOBAL DEFAULT
+pthread_mutex_unlock GLOBAL DEFAULT
+pthread_mutexattr_destroy GLOBAL DEFAULT
+pthread_mutexattr_init GLOBAL DEFAULT
+pthread_mutexattr_settype GLOBAL DEFAULT
+pwrite64 GLOBAL DEFAULT
+qsort GLOBAL DEFAULT
+read GLOBAL DEFAULT
+readlink GLOBAL DEFAULT
+realloc GLOBAL DEFAULT
+rmdir GLOBAL DEFAULT
+sin GLOBAL DEFAULT
+sinh GLOBAL DEFAULT
+sqrt GLOBAL DEFAULT
+stat64 GLOBAL DEFAULT
+strchr GLOBAL DEFAULT
+strcmp GLOBAL DEFAULT
+strcspn GLOBAL DEFAULT
+strlen GLOBAL DEFAULT
+strncmp GLOBAL DEFAULT
+strrchr GLOBAL DEFAULT
+strspn GLOBAL DEFAULT
+sysconf GLOBAL DEFAULT
+tan GLOBAL DEFAULT
+tanh GLOBAL DEFAULT
+time GLOBAL DEFAULT
+trunc GLOBAL DEFAULT
+unlink GLOBAL DEFAULT
+utimes GLOBAL DEFAULT
+uv_async_init GLOBAL DEFAULT
+uv_async_send GLOBAL DEFAULT
+uv_close GLOBAL DEFAULT
+uv_mutex_destroy GLOBAL DEFAULT
+uv_mutex_init GLOBAL DEFAULT
+uv_mutex_lock GLOBAL DEFAULT
+uv_mutex_unlock GLOBAL DEFAULT
+write GLOBAL DEFAULT

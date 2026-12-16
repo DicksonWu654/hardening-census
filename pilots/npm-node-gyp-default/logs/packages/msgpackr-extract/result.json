@@ -1,0 +1,341 @@
+{
+  "source": {
+    "id": "msgpackr-extract",
+    "name": "msgpackr-extract",
+    "version": "3.0.7",
+    "repo": "kriszyp/msgpackr-extract",
+    "revision": "c7ff49b038c24ac19463dc90ed4420255ede0219",
+    "url": "https://codeload.github.com/kriszyp/msgpackr-extract/tar.gz/c7ff49b038c24ac19463dc90ed4420255ede0219",
+    "engines": null,
+    "registry_integrity": "sha512-/dOQboWnkR1cjm88XyH/cGSivECGgyQu3814+bNUAq5wACQC8Ya/CViB9WApvWJ5Hya/JJQQmUeBFOZj8MLjGA==",
+    "sha256": "888576baedb7a8ec5b63b04a1c9e149eaf4ba56192d04d4d9a64f4dee746fe34",
+    "binding_gyp": [
+      "binding.gyp"
+    ]
+  },
+  "configuration": {
+    "old": "16.20.2",
+    "floor": "Node 16 in prebuild workflow, no engines.node",
+    "env": {
+      "ENABLE_V8_FUNCTIONS": "false"
+    }
+  },
+  "headers": "26.15.0",
+  "arms": {
+    "stock": {
+      "binaries": [
+        {
+          "path": "build/Release/extract.node",
+          "sha256": "bfb17bc1efced39a62a9149022e3cf16a56395487c966ad550fc95f1ba3ee07c",
+          "gnu_relro": true,
+          "bind_now": false,
+          "node_api": true,
+          "jump_slots": [
+            "_Znwm@GLIBCXX_3.4",
+            "__tls_get_addr@GLIBC_2.3",
+            "napi_create_array_with_length",
+            "napi_create_string_latin1",
+            "napi_create_string_utf8",
+            "napi_define_properties",
+            "napi_get_arraybuffer_info",
+            "napi_get_cb_info",
+            "napi_get_undefined",
+            "napi_get_value_uint32",
+            "napi_set_element",
+            "napi_throw_range_error",
+            "napi_throw_type_error"
+          ],
+          "needed": [
+            "libstdc++.so.6",
+            "ld-linux-x86-64.so.2"
+          ],
+          "undefined": [
+            [
+              "_ITM_deregisterTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_ITM_registerTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_Znwm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_finalize",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__gmon_start__",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__tls_get_addr",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_array_with_length",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_string_latin1",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_string_utf8",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_define_properties",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_arraybuffer_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_cb_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_undefined",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_value_uint32",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_set_element",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_throw_range_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_throw_type_error",
+              "GLOBAL",
+              "DEFAULT"
+            ]
+          ],
+          "loads": {
+            "16.20.2": {
+              "rc": 0,
+              "seconds": 0.04,
+              "log": "logs/packages/msgpackr-extract/stock-extract-16.20.2.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false,
+              "forced_now": {
+                "rc": 0,
+                "seconds": 0.04,
+                "log": "logs/packages/msgpackr-extract/stock-extract-16.20.2.forced-now.log",
+                "undefined_symbol": null,
+                "abi_mismatch": false
+              }
+            },
+            "26.15.0": {
+              "rc": 0,
+              "seconds": 0.07,
+              "log": "logs/packages/msgpackr-extract/stock-extract-26.15.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false,
+              "forced_now": {
+                "rc": 0,
+                "seconds": 0.03,
+                "log": "logs/packages/msgpackr-extract/stock-extract-26.15.0.forced-now.log",
+                "undefined_symbol": null,
+                "abi_mismatch": false
+              }
+            }
+          }
+        }
+      ],
+      "build": {
+        "rc": 0,
+        "seconds": 0.51,
+        "log": "logs/packages/msgpackr-extract/stock-build.log"
+      },
+      "suite": {
+        "rc": 0,
+        "seconds": 0.21,
+        "log": "logs/packages/msgpackr-extract/stock-test.log",
+        "matched_loads": [
+          "build/Release/extract.node"
+        ],
+        "status": "pass"
+      }
+    },
+    "now": {
+      "binaries": [
+        {
+          "path": "build/Release/extract.node",
+          "sha256": "724fa352ca3a187f1ba8470192d216b2824b00df97a7a5f4291fd0cb0f37aca7",
+          "gnu_relro": true,
+          "bind_now": true,
+          "node_api": true,
+          "jump_slots": [
+            "_Znwm@GLIBCXX_3.4",
+            "__tls_get_addr@GLIBC_2.3",
+            "napi_create_array_with_length",
+            "napi_create_string_latin1",
+            "napi_create_string_utf8",
+            "napi_define_properties",
+            "napi_get_arraybuffer_info",
+            "napi_get_cb_info",
+            "napi_get_undefined",
+            "napi_get_value_uint32",
+            "napi_set_element",
+            "napi_throw_range_error",
+            "napi_throw_type_error"
+          ],
+          "needed": [
+            "libstdc++.so.6",
+            "ld-linux-x86-64.so.2"
+          ],
+          "undefined": [
+            [
+              "_ITM_deregisterTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_ITM_registerTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_Znwm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_finalize",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__gmon_start__",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__tls_get_addr",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_array_with_length",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_string_latin1",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_string_utf8",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_define_properties",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_arraybuffer_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_cb_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_undefined",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_value_uint32",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_set_element",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_throw_range_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_throw_type_error",
+              "GLOBAL",
+              "DEFAULT"
+            ]
+          ],
+          "loads": {
+            "16.20.2": {
+              "rc": 0,
+              "seconds": 0.03,
+              "log": "logs/packages/msgpackr-extract/now-extract-16.20.2.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false
+            },
+            "26.15.0": {
+              "rc": 0,
+              "seconds": 0.04,
+              "log": "logs/packages/msgpackr-extract/now-extract-26.15.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false
+            }
+          }
+        }
+      ],
+      "build": {
+        "rc": 0,
+        "seconds": 0.34,
+        "log": "logs/packages/msgpackr-extract/now-build.log"
+      },
+      "suite": {
+        "rc": 0,
+        "seconds": 0.21,
+        "log": "logs/packages/msgpackr-extract/now-test.log",
+        "matched_loads": [
+          "build/Release/extract.node"
+        ],
+        "status": "pass"
+      }
+    }
+  },
+  "source_package_version": "3.0.7",
+  "install": {
+    "rc": 0,
+    "seconds": 9.08,
+    "log": "logs/packages/msgpackr-extract/install.log"
+  },
+  "dependency_lock_sha256": "d88a197ed97d8a2f146738ee39deff418de359eaf63f01927dfb717a4fdc0836"
+}

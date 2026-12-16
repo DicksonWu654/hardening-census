@@ -1,0 +1,10 @@
+$ flock /trial/node/6.14.2.lock bash -c '
+set -euo pipefail
+if test -x /trial/node/node-v6.14.2-linux-x64/bin/node; then exit 0; fi
+cd /trial/node
+base=https://nodejs.org/dist/v6.14.2
+curl -fsSL --retry 2 "$base/node-v6.14.2-linux-x64.tar.xz" -o "node-v6.14.2-linux-x64.tar.xz"
+curl -fsSL --retry 2 "$base/SHASUMS256.txt" | awk '"'"'$2=="node-v6.14.2-linux-x64.tar.xz"'"'"' | sha256sum -c
+tar -xJf "node-v6.14.2-linux-x64.tar.xz"
+rm "node-v6.14.2-linux-x64.tar.xz"
+'

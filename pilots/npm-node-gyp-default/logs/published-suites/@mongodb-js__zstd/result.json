@@ -1,0 +1,31 @@
+{
+  "name": "@mongodb-js/zstd",
+  "version": "7.0.1",
+  "cases": {
+    "lazy": {
+      "rc": 1,
+      "seconds": 2.56,
+      "log": "logs/published-suites/@mongodb-js__zstd/lazy-test.log",
+      "matched_loads": [
+        "build/Release/zstd.node"
+      ],
+      "status": "fail"
+    },
+    "eager": {
+      "rc": 1,
+      "seconds": 2.28,
+      "log": "logs/published-suites/@mongodb-js__zstd/eager-test.log",
+      "matched_loads": [
+        "build/Release/zstd.node"
+      ],
+      "status": "fail"
+    }
+  },
+  "install": {
+    "rc": 0,
+    "seconds": 4.32,
+    "log": "logs/published-suites/@mongodb-js__zstd/install.log"
+  },
+  "artifact": "https://github.com/mongodb-js/zstd/releases/download/v7.0.1/zstd-v7.0.1-napi-v9-linux-x64.tar.gz",
+  "sha256": "cea2e6320dbc9c708c5e0598468441f848fb40d55e0a7fbf5ce8203e0f03031c"
+}

@@ -1,0 +1,29 @@
+$ bash -c 'npm run build-js'
+
+> lmdb@3.5.12 build-js
+> rollup -c
+
+[36m
+[1mnode-index.js[22m → [1mdist/index.cjs[22m...[39m
+[1m[33m(!) Unresolved dependencies[39m[22m
+[90mhttps://rollupjs.org/guide/en/#warning-treating-module-as-external-dependency[39m
+[1mnode:module[22m (imported by node-index.js)
+[1mnode:path[22m (imported by native.js)
+[1mnode:url[22m (imported by native.js)
+[1mnode-gyp-build-optional-packages[22m (imported by native.js)
+[1mnode:events[22m (imported by index.js)
+[1mnode:os[22m (imported by index.js)
+[1mnode:fs[22m (imported by index.js)
+[1mmsgpackr[22m (imported by index.js)
+[1mweak-lru-cache[22m (imported by index.js)
+[1mordered-binary[22m (imported by index.js)
+[1m@harperfast/extended-iterable[22m (imported by index.js, read.js)
+[1m[33m(!) Unused external imports[39m[22m
+join imported from external module "node:path" but never used in "native.js"
+[1m[33m(!) Mixing named and default exports[39m[22m
+[90mhttps://rollupjs.org/guide/en/#outputexports[39m
+[1mThe following entry modules are using named and default exports together:[22m
+node-index.js
+
+Consumers of your bundle will have to use chunk['default'] to access their default export, which may not be what you want. Use `output.exports: 'named'` to disable this warning
+[32mcreated [1mdist/index.cjs[22m in [1m184ms[22m[39m

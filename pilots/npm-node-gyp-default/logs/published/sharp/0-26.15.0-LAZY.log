@@ -1,0 +1,5 @@
+$ /trial/node/node-v26.15.0-linux-x64/bin/node -e 'var fs=require('"'"'fs'"'"'), path=process.argv[1], mode=process.argv[2];
+var m=new (require('"'"'module'"'"'))(path,module);
+process.dlopen(m,path,require('"'"'os'"'"').constants.dlopen['"'"'RTLD_'"'"'+mode]);
+console.log(JSON.stringify({node:process.version,napi:process.versions.napi,modules:process.versions.modules,exports:Object.keys(m.exports)}));' /trial/published/sharp/package/lib/sharp-linux-x64-0.35.6.node LAZY
+{"node":"v26.15.0","napi":"10","modules":"147","exports":["metadata","pipeline","cache","concurrency","counters","simd","libvipsVersion","format","block","_maxColourDistance","_isUsingJemalloc","_isUsingX64V2","stats"]}

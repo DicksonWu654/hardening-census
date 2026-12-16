@@ -1,0 +1,38 @@
+$ bash -c 'dbus-run-session -- sh -c '"'"'printf trial | gnome-keyring-daemon --unlock && TRIAL_MOCHA_REQUIRE=babel-core/register node /evidence/run_mocha.cjs spec/*.js'"'"''
+SSH_AUTH_SOCK=/trial/published-suites/keytar/home-lazy/keyring/ssh
+
+
+  keytar
+    setPassword/getPassword(service, account)
+      ✔ sets and yields the password for the service and account (394ms)
+      ✔ yields null when the password was not found
+      error handling
+        setPassword
+          ✔ handles when an object is provided for service
+          ✔ handles when an object is provided for username
+          ✔ handles when an object is provided for password
+        getPassword
+          ✔ handles when an object is provided for service
+          ✔ handles when an object is provided for username
+      Unicode support
+        ✔ handles unicode strings everywhere (354ms)
+    deletePassword(service, account)
+      ✔ yields true when the password was deleted (71ms)
+      ✔ yields false when the password didn't exist
+      error handling
+        ✔ handles when an object is provided for service
+        ✔ handles when an object is provided for username
+    findPassword(service)
+      ✔ yields a password for the service (252ms)
+      ✔ yields null when no password can be found
+      ✔ handles when an object is provided for service
+    findCredentials(service)
+      ✔ yields an array of the credentials (731ms)
+      ✔ returns an empty array when no credentials are found
+      ✔ handles when an object is provided for service
+      Unicode support
+        ✔ handles unicode strings everywhere (681ms)
+
+
+  19 passing (4s)
+

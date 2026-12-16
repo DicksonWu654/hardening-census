@@ -1,0 +1,162 @@
+$ bash -c 'node test/support/createdb.js && TRIAL_MOCHA_TIMEOUT=480000 node /evidence/run_mocha.cjs test/*.test.js'
+okay: database already created (/trial/published-suites/sqlite3/test/support/big.db)
+
+
+  query properties
+    ✔ should return the correct lastID (234ms)
+    ✔ should return the correct changes count
+
+  async_hooks
+    ✔ should support performance measuring with async hooks
+
+  backup
+    ✔ output db created once step is called
+    ✔ copies source fully with step(-1) (41ms)
+    ✔ backup db not created if finished immediately
+    ✔ error closing db if backup not finished
+    ✔ using the backup after finished is an error
+    ✔ remaining/pageCount are available after call to step
+    ✔ backup works if database is modified half-way through (104ms)
+    ✔ can backup from temp to main
+    ✔ can backup from main to temp
+    ✔ cannot backup to a locked db
+    ✔ fuss-free incremental backups work (239ms)
+    ✔ setting retryErrors to empty disables automatic finishing (47ms)
+    ✔ setting retryErrors enables automatic finishing (44ms)
+    ✔ default retryErrors will retry on a locked/busy db (54ms)
+
+  blob
+    ✔ should insert blobs
+    ✔ should retrieve the blobs
+
+  cache
+    ✔ should cache Database objects while opening
+    ✔ should cache Database objects after they are open
+
+  constants
+    ✔ should have the right OPEN_* flags
+    ✔ should have the right error flags
+
+  error handling
+    ✔ throw when calling Database() without new
+    ✔ should error when calling Database#get on a missing table
+    ✔ Database#all prepare fail
+    ✔ Database#run prepare fail
+    ✔ Database#each prepare fail
+    ✔ Database#each prepare fail without completion handler
+    ✔ Database#get prepare fail with param binding
+    ✔ Database#all prepare fail with param binding
+    ✔ Database#run prepare fail with param binding
+    ✔ Database#each prepare fail with param binding
+    ✔ Database#each prepare fail with param binding without completion handler
+
+  each
+    ✔ retrieve 100,000 rows with Statement#each (135ms)
+    ✔ Statement#each with complete callback
+
+  exec
+    ✔ Database#exec
+    ✔ retrieve database structure
+
+  fts
+    ✔ should create a new fts4 table
+
+  interrupt
+    ✔ should interrupt queries
+    ✔ should throw if interrupt is called before open
+    ✔ should throw if interrupt is called after close
+    ✔ should throw if interrupt is called during close
+
+  buffer
+    ✔ should insert blobs
+
+  json
+    ✔ should select JSON
+
+  limit
+    ✔ should support applying limits via configure
+
+  map
+    ✔ test Database#map() with two columns
+    ✔ test Database#map() with three columns
+
+  named columns
+    ✔ should create the table
+    ✔ should insert a value
+    ✔ should retrieve the values
+    ✔ should be able to retrieve rowid of last inserted value
+
+  named parameters
+    ✔ should create the table
+    ✔ should insert a value with $ placeholders
+    ✔ should insert a value with : placeholders
+    ✔ should insert a value with @ placeholders
+    ✔ should insert a value with @ placeholders using an array
+    ✔ should insert a value with indexed placeholders
+    ✔ should insert a value with autoindexed placeholders
+    ✔ should retrieve all inserted values
+
+  null error
+    ✔ should create a table
+    ✔ should insert rows with lots of null values (17630ms)
+    ✔ should have created the database
+
+  open/close
+    ✔ should not be unable to open an inaccessible database
+    open and close non-existant database
+      ✔ should open the database
+      ✔ should close the database
+      ✔ should have created the file
+    open and close non-existant shared database
+      ✔ should open the database
+      ✔ should close the database
+      ✔ should have created the file
+    open and close shared memory database
+      ✔ should open the first database
+      ✔ should open the second database
+      ✔ first database should set the user_version
+      ✔ second database should get the user_version
+      ✔ should close the first database
+      ✔ should close the second database
+    creating database without create flag
+      ✔ should fail to open the database
+      ✔ should not have created the file
+    open and close memory database queuing
+      ✔ should open the database
+      ✔ should close the database
+      ✔ shouldn't close the database again
+    closing with unfinalized statements
+      ✔ should create a table
+      ✔ should prepare/run a statement
+      ✔ should fail to close the database
+      ✔ should succeed to close the database after finalizing
+
+  data types
+    ✔ should serialize Date()
+    ✔ should serialize RegExp()
+    ✔ should serialize float 4294967296.249
+    ✔ should serialize float 3.141592653589793
+    ✔ should serialize float 3924729304762836.5
+    ✔ should serialize float 1797451264095
+    ✔ should serialize float 912667.394828365
+    ✔ should serialize float 2.3948728634826374e+83
+    ✔ should serialize float 9.293476892934982e+300
+    ✔ should serialize float Infinity
+    ✔ should serialize float -9.293476892934982e+300
+    ✔ should serialize float -2.3948728634826374e+83
+    ✔ should serialize float -Infinity
+    ✔ should serialize integer 4294967299
+    ✔ should serialize integer 3924729304762836
+    ✔ should serialize integer 1797451264095
+    ✔ should serialize integer 2.3948728634826374e+83
+    ✔ should serialize integer 9.293476892934982e+300
+    ✔ should serialize integer Infinity
+    ✔ should serialize integer -9.293476892934982e+300
+    ✔ should serialize integer -2.3948728634826374e+83
+    ✔ should serialize integer -Infinity
+    ✔ should ignore faulty toString
+    ✔ should ignore faulty toString in array
+    ✔ should ignore faulty toString set to function
+
+  parallel
+    ✔ should create the table (86ms)

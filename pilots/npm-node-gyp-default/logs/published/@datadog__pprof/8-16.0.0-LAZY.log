@@ -1,0 +1,22 @@
+$ /trial/published/@datadog__pprof/node-v16.0.0-linux-x64/bin/node -e 'var fs=require('"'"'fs'"'"'), path=process.argv[1], mode=process.argv[2];
+var m=new (require('"'"'module'"'"'))(path,module);
+process.dlopen(m,path,require('"'"'os'"'"').constants.dlopen['"'"'RTLD_'"'"'+mode]);
+console.log(JSON.stringify({node:process.version,napi:process.versions.napi,modules:process.versions.modules,exports:Object.keys(m.exports)}));' /trial/published/@datadog__pprof/package/prebuilds/linux-x64/dd_pprof.node.abi147.node LAZY
+[eval]:3
+process.dlopen(m,path,require('os').constants.dlopen['RTLD_'+mode]);
+        ^
+
+Error: The module '/trial/published/@datadog__pprof/package/prebuilds/linux-x64/dd_pprof.node.abi147.node'
+was compiled against a different Node.js version using
+NODE_MODULE_VERSION 147. This version of Node.js requires
+NODE_MODULE_VERSION 93. Please try re-compiling or re-installing
+the module (for instance, using `npm rebuild` or `npm install`).
+    at [eval]:3:9
+    at Script.runInThisContext (node:vm:131:12)
+    at Object.runInThisContext (node:vm:308:38)
+    at node:internal/process/execution:81:19
+    at [eval]-wrapper:6:22
+    at evalScript (node:internal/process/execution:80:60)
+    at node:internal/main/eval_string:27:3 {
+  code: 'ERR_DLOPEN_FAILED'
+}

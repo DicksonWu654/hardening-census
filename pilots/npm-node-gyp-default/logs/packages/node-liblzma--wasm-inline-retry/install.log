@@ -1,0 +1,33 @@
+$ pnpm install --ignore-scripts --frozen-lockfile --store-dir=/trial/pnpm-store
+Scope: all 3 workspace projects
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +442
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 442, reused 442, downloaded 0, added 442, done
+ WARN  Failed to create bin at /trial/builds/node-liblzma--wasm-inline-retry/node_modules/.bin/nxz. ENOENT: no such file or directory, open '/trial/builds/node-liblzma--wasm-inline-retry/node_modules/@oorabona/nxz/lib/nxz.js'
+
+dependencies:
++ node-addon-api 8.9.2
++ node-gyp-build 4.8.4
+
+devDependencies:
++ @biomejs/biome 2.5.13
++ @oorabona/release-it-preset 1.5.2
++ @oorabona/vitest-monocart-coverage 3.0.1
++ @types/node 26.5.1
++ @vitest/coverage-istanbul 4.1.11
++ @vitest/coverage-v8 4.1.11
++ @vitest/ui 4.1.11
++ nano-staged 0.9.0
++ node-gyp 13.0.2
++ prebuildify 6.0.1
++ release-it 21.0.3
++ simple-git-hooks 2.14.0
++ tsd 0.33.0
++ typedoc 0.28.20
++ typedoc-material-theme 1.4.1
++ typescript 6.0.3
++ vitest 4.1.11
+
+Done in 1.1s using pnpm v10.15.0

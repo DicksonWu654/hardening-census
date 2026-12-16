@@ -1,0 +1,18 @@
+$ bash -c 'npm test -- --runInBand'
+npm warn Unknown env config "jobs". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "nodedir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> bcrypt@6.0.0 test
+> jest --runInBand
+
+PASS test/repetitions.test.js
+PASS test/implementation.test.js
+PASS test/async.test.js
+PASS test/promise.test.js
+PASS test/sync.test.js
+
+Test Suites: 5 passed, 5 total
+Tests:       75 passed, 75 total
+Snapshots:   0 total
+Time:        4.972 s, estimated 6 s
+Ran all test suites.

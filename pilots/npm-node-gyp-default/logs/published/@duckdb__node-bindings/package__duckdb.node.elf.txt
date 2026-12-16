@@ -1,0 +1,520 @@
+
+Elf file type is DYN (Shared object file)
+Entry point 0x0
+There are 9 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x01bc98 0x01bc98 R   0x1000
+  LOAD           0x01c000 0x000000000001c000 0x000000000001c000 0x035f9d 0x035f9d R E 0x1000
+  LOAD           0x052000 0x0000000000052000 0x0000000000052000 0x00dc64 0x00dc64 R   0x1000
+  LOAD           0x0608e0 0x00000000000608e0 0x00000000000608e0 0x0027f0 0x002c60 RW  0x1000
+  DYNAMIC        0x060f58 0x0000000000060f58 0x0000000000060f58 0x000230 0x000230 RW  0x8
+  NOTE           0x000238 0x0000000000000238 0x0000000000000238 0x000024 0x000024 R   0x4
+  GNU_EH_FRAME   0x054e88 0x0000000000054e88 0x0000000000054e88 0x00126c 0x00126c R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x10
+  GNU_RELRO      0x0608e0 0x00000000000608e0 0x00000000000608e0 0x001720 0x001720 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .note.gnu.build-id .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rela.dyn .rela.plt 
+   01     .init .plt .text .fini 
+   02     .rodata .eh_frame_hdr .eh_frame .gcc_except_table 
+   03     .init_array .fini_array .data.rel.ro .dynamic .got .got.plt .data .bss 
+   04     .dynamic 
+   05     .note.gnu.build-id 
+   06     .eh_frame_hdr 
+   07     
+   08     .init_array .fini_array .data.rel.ro .dynamic .got 
+
+Dynamic section at offset 0x60f58 contains 31 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libduckdb.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [duckdb.node]
+ 0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN]
+ 0x000000000000000c (INIT)               0x1c000
+ 0x000000000000000d (FINI)               0x51f90
+ 0x0000000000000019 (INIT_ARRAY)         0x608e0
+ 0x000000000000001b (INIT_ARRAYSZ)       8 (bytes)
+ 0x000000000000001a (FINI_ARRAY)         0x608e8
+ 0x000000000000001c (FINI_ARRAYSZ)       8 (bytes)
+ 0x000000006ffffef5 (GNU_HASH)           0x260
+ 0x0000000000000005 (STRTAB)             0x7dc0
+ 0x0000000000000006 (SYMTAB)             0x16a0
+ 0x000000000000000a (STRSZ)              51339 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x61fe8
+ 0x0000000000000002 (PLTRELSZ)           12840 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0x18a70
+ 0x0000000000000007 (RELA)               0x14fd8
+ 0x0000000000000008 (RELASZ)             15000 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000006ffffffe (VERNEED)            0x14ee8
+ 0x000000006fffffff (VERNEEDNUM)         4
+ 0x000000006ffffff0 (VERSYM)             0x1464c
+ 0x000000006ffffff9 (RELACOUNT)          3
+ 0x0000000000000000 (NULL)               0x0
+
+Undefined dynamic symbols
+_ITM_deregisterTMCloneTable WEAK DEFAULT
+_ITM_registerTMCloneTable WEAK DEFAULT
+_Unwind_Resume GLOBAL DEFAULT
+_ZNSt18condition_variable10notify_oneEv GLOBAL DEFAULT
+_ZNSt18condition_variable4waitERSt11unique_lockISt5mutexE GLOBAL DEFAULT
+_ZNSt18condition_variableC1Ev GLOBAL DEFAULT
+_ZNSt18condition_variableD1Ev GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE15_M_replace_coldEPcmPKcmm GLOBAL DEFAULT
+_ZNSt9exceptionD2Ev GLOBAL DEFAULT
+_ZSt17__throw_bad_allocv GLOBAL DEFAULT
+_ZSt19__throw_logic_errorPKc GLOBAL DEFAULT
+_ZSt20__throw_length_errorPKc GLOBAL DEFAULT
+_ZSt20__throw_system_errori GLOBAL DEFAULT
+_ZSt24__throw_out_of_range_fmtPKcz GLOBAL DEFAULT
+_ZSt25__throw_bad_function_callv GLOBAL DEFAULT
+_ZSt9terminatev GLOBAL DEFAULT
+_ZTVN10__cxxabiv117__class_type_infoE GLOBAL DEFAULT
+_ZTVN10__cxxabiv120__si_class_type_infoE GLOBAL DEFAULT
+_ZTVN10__cxxabiv121__vmi_class_type_infoE GLOBAL DEFAULT
+_ZdaPv GLOBAL DEFAULT
+_ZdlPvm GLOBAL DEFAULT
+_Znam GLOBAL DEFAULT
+_Znwm GLOBAL DEFAULT
+__cxa_allocate_exception GLOBAL DEFAULT
+__cxa_begin_catch GLOBAL DEFAULT
+__cxa_end_catch GLOBAL DEFAULT
+__cxa_finalize WEAK DEFAULT
+__cxa_free_exception GLOBAL DEFAULT
+__cxa_guard_acquire GLOBAL DEFAULT
+__cxa_guard_release GLOBAL DEFAULT
+__cxa_pure_virtual WEAK DEFAULT
+__cxa_rethrow GLOBAL DEFAULT
+__cxa_throw GLOBAL DEFAULT
+__cxa_throw_bad_array_new_length GLOBAL DEFAULT
+__gmon_start__ WEAK DEFAULT
+__gxx_personality_v0 GLOBAL DEFAULT
+__pthread_key_create WEAK DEFAULT
+abort GLOBAL DEFAULT
+duckdb_append_blob GLOBAL DEFAULT
+duckdb_append_bool GLOBAL DEFAULT
+duckdb_append_data_chunk GLOBAL DEFAULT
+duckdb_append_date GLOBAL DEFAULT
+duckdb_append_default GLOBAL DEFAULT
+duckdb_append_double GLOBAL DEFAULT
+duckdb_append_float GLOBAL DEFAULT
+duckdb_append_hugeint GLOBAL DEFAULT
+duckdb_append_int16 GLOBAL DEFAULT
+duckdb_append_int32 GLOBAL DEFAULT
+duckdb_append_int64 GLOBAL DEFAULT
+duckdb_append_int8 GLOBAL DEFAULT
+duckdb_append_interval GLOBAL DEFAULT
+duckdb_append_null GLOBAL DEFAULT
+duckdb_append_time GLOBAL DEFAULT
+duckdb_append_timestamp GLOBAL DEFAULT
+duckdb_append_uhugeint GLOBAL DEFAULT
+duckdb_append_uint16 GLOBAL DEFAULT
+duckdb_append_uint32 GLOBAL DEFAULT
+duckdb_append_uint64 GLOBAL DEFAULT
+duckdb_append_uint8 GLOBAL DEFAULT
+duckdb_append_value GLOBAL DEFAULT
+duckdb_append_varchar_length GLOBAL DEFAULT
+duckdb_appender_clear GLOBAL DEFAULT
+duckdb_appender_close GLOBAL DEFAULT
+duckdb_appender_column_count GLOBAL DEFAULT
+duckdb_appender_column_type GLOBAL DEFAULT
+duckdb_appender_create GLOBAL DEFAULT
+duckdb_appender_create_ext GLOBAL DEFAULT
+duckdb_appender_destroy GLOBAL DEFAULT
+duckdb_appender_end_row GLOBAL DEFAULT
+duckdb_appender_error GLOBAL DEFAULT
+duckdb_appender_flush GLOBAL DEFAULT
+duckdb_array_type_array_size GLOBAL DEFAULT
+duckdb_array_type_child_type GLOBAL DEFAULT
+duckdb_array_vector_get_child GLOBAL DEFAULT
+duckdb_bind_add_result_column GLOBAL DEFAULT
+duckdb_bind_blob GLOBAL DEFAULT
+duckdb_bind_boolean GLOBAL DEFAULT
+duckdb_bind_date GLOBAL DEFAULT
+duckdb_bind_decimal GLOBAL DEFAULT
+duckdb_bind_double GLOBAL DEFAULT
+duckdb_bind_float GLOBAL DEFAULT
+duckdb_bind_get_extra_info GLOBAL DEFAULT
+duckdb_bind_get_named_parameter GLOBAL DEFAULT
+duckdb_bind_get_parameter GLOBAL DEFAULT
+duckdb_bind_get_parameter_count GLOBAL DEFAULT
+duckdb_bind_hugeint GLOBAL DEFAULT
+duckdb_bind_int16 GLOBAL DEFAULT
+duckdb_bind_int32 GLOBAL DEFAULT
+duckdb_bind_int64 GLOBAL DEFAULT
+duckdb_bind_int8 GLOBAL DEFAULT
+duckdb_bind_interval GLOBAL DEFAULT
+duckdb_bind_null GLOBAL DEFAULT
+duckdb_bind_parameter_index GLOBAL DEFAULT
+duckdb_bind_set_bind_data GLOBAL DEFAULT
+duckdb_bind_set_cardinality GLOBAL DEFAULT
+duckdb_bind_set_error GLOBAL DEFAULT
+duckdb_bind_time GLOBAL DEFAULT
+duckdb_bind_timestamp GLOBAL DEFAULT
+duckdb_bind_timestamp_tz GLOBAL DEFAULT
+duckdb_bind_uhugeint GLOBAL DEFAULT
+duckdb_bind_uint16 GLOBAL DEFAULT
+duckdb_bind_uint32 GLOBAL DEFAULT
+duckdb_bind_uint64 GLOBAL DEFAULT
+duckdb_bind_uint8 GLOBAL DEFAULT
+duckdb_bind_value GLOBAL DEFAULT
+duckdb_bind_varchar_length GLOBAL DEFAULT
+duckdb_catalog_entry_get_name GLOBAL DEFAULT
+duckdb_catalog_entry_get_type GLOBAL DEFAULT
+duckdb_catalog_get_entry GLOBAL DEFAULT
+duckdb_catalog_get_type_name GLOBAL DEFAULT
+duckdb_clear_bindings GLOBAL DEFAULT
+duckdb_client_context_get_catalog GLOBAL DEFAULT
+duckdb_client_context_get_connection_id GLOBAL DEFAULT
+duckdb_close GLOBAL DEFAULT
+duckdb_column_count GLOBAL DEFAULT
+duckdb_column_logical_type GLOBAL DEFAULT
+duckdb_column_name GLOBAL DEFAULT
+duckdb_column_type GLOBAL DEFAULT
+duckdb_config_count GLOBAL DEFAULT
+duckdb_connect GLOBAL DEFAULT
+duckdb_connection_get_client_context GLOBAL DEFAULT
+duckdb_create_array_type GLOBAL DEFAULT
+duckdb_create_array_value GLOBAL DEFAULT
+duckdb_create_bignum GLOBAL DEFAULT
+duckdb_create_bit GLOBAL DEFAULT
+duckdb_create_blob GLOBAL DEFAULT
+duckdb_create_bool GLOBAL DEFAULT
+duckdb_create_config GLOBAL DEFAULT
+duckdb_create_data_chunk GLOBAL DEFAULT
+duckdb_create_date GLOBAL DEFAULT
+duckdb_create_decimal GLOBAL DEFAULT
+duckdb_create_decimal_type GLOBAL DEFAULT
+duckdb_create_double GLOBAL DEFAULT
+duckdb_create_enum_type GLOBAL DEFAULT
+duckdb_create_enum_value GLOBAL DEFAULT
+duckdb_create_float GLOBAL DEFAULT
+duckdb_create_hugeint GLOBAL DEFAULT
+duckdb_create_instance_cache GLOBAL DEFAULT
+duckdb_create_int16 GLOBAL DEFAULT
+duckdb_create_int32 GLOBAL DEFAULT
+duckdb_create_int64 GLOBAL DEFAULT
+duckdb_create_int8 GLOBAL DEFAULT
+duckdb_create_interval GLOBAL DEFAULT
+duckdb_create_list_type GLOBAL DEFAULT
+duckdb_create_list_value GLOBAL DEFAULT
+duckdb_create_logical_type GLOBAL DEFAULT
+duckdb_create_map_type GLOBAL DEFAULT
+duckdb_create_map_value GLOBAL DEFAULT
+duckdb_create_null_value GLOBAL DEFAULT
+duckdb_create_scalar_function GLOBAL DEFAULT
+duckdb_create_struct_type GLOBAL DEFAULT
+duckdb_create_struct_value GLOBAL DEFAULT
+duckdb_create_table_function GLOBAL DEFAULT
+duckdb_create_time GLOBAL DEFAULT
+duckdb_create_time_ns GLOBAL DEFAULT
+duckdb_create_time_tz GLOBAL DEFAULT
+duckdb_create_time_tz_value GLOBAL DEFAULT
+duckdb_create_timestamp GLOBAL DEFAULT
+duckdb_create_timestamp_ms GLOBAL DEFAULT
+duckdb_create_timestamp_ns GLOBAL DEFAULT
+duckdb_create_timestamp_s GLOBAL DEFAULT
+duckdb_create_timestamp_tz GLOBAL DEFAULT
+duckdb_create_timestamp_tz_ns GLOBAL DEFAULT
+duckdb_create_uhugeint GLOBAL DEFAULT
+duckdb_create_uint16 GLOBAL DEFAULT
+duckdb_create_uint32 GLOBAL DEFAULT
+duckdb_create_uint64 GLOBAL DEFAULT
+duckdb_create_uint8 GLOBAL DEFAULT
+duckdb_create_union_type GLOBAL DEFAULT
+duckdb_create_union_value GLOBAL DEFAULT
+duckdb_create_uuid GLOBAL DEFAULT
+duckdb_create_varchar_length GLOBAL DEFAULT
+duckdb_create_vector GLOBAL DEFAULT
+duckdb_data_chunk_get_column_count GLOBAL DEFAULT
+duckdb_data_chunk_get_size GLOBAL DEFAULT
+duckdb_data_chunk_get_vector GLOBAL DEFAULT
+duckdb_data_chunk_reset GLOBAL DEFAULT
+duckdb_data_chunk_set_size GLOBAL DEFAULT
+duckdb_decimal_internal_type GLOBAL DEFAULT
+duckdb_decimal_scale GLOBAL DEFAULT
+duckdb_decimal_to_double GLOBAL DEFAULT
+duckdb_decimal_width GLOBAL DEFAULT
+duckdb_destroy_catalog GLOBAL DEFAULT
+duckdb_destroy_catalog_entry GLOBAL DEFAULT
+duckdb_destroy_client_context GLOBAL DEFAULT
+duckdb_destroy_config GLOBAL DEFAULT
+duckdb_destroy_data_chunk GLOBAL DEFAULT
+duckdb_destroy_extracted GLOBAL DEFAULT
+duckdb_destroy_instance_cache GLOBAL DEFAULT
+duckdb_destroy_logical_type GLOBAL DEFAULT
+duckdb_destroy_pending GLOBAL DEFAULT
+duckdb_destroy_prepare GLOBAL DEFAULT
+duckdb_destroy_result GLOBAL DEFAULT
+duckdb_destroy_scalar_function GLOBAL DEFAULT
+duckdb_destroy_table_function GLOBAL DEFAULT
+duckdb_destroy_value GLOBAL DEFAULT
+duckdb_destroy_vector GLOBAL DEFAULT
+duckdb_disconnect GLOBAL DEFAULT
+duckdb_double_to_decimal GLOBAL DEFAULT
+duckdb_double_to_hugeint GLOBAL DEFAULT
+duckdb_double_to_uhugeint GLOBAL DEFAULT
+duckdb_enum_dictionary_size GLOBAL DEFAULT
+duckdb_enum_dictionary_value GLOBAL DEFAULT
+duckdb_enum_internal_type GLOBAL DEFAULT
+duckdb_execute_pending GLOBAL DEFAULT
+duckdb_execute_prepared GLOBAL DEFAULT
+duckdb_execute_prepared_streaming GLOBAL DEFAULT
+duckdb_extract_statements GLOBAL DEFAULT
+duckdb_extract_statements_error GLOBAL DEFAULT
+duckdb_fetch_chunk GLOBAL DEFAULT
+duckdb_free GLOBAL DEFAULT
+duckdb_from_date GLOBAL DEFAULT
+duckdb_from_time GLOBAL DEFAULT
+duckdb_from_time_tz GLOBAL DEFAULT
+duckdb_from_timestamp GLOBAL DEFAULT
+duckdb_function_get_bind_data GLOBAL DEFAULT
+duckdb_function_get_extra_info GLOBAL DEFAULT
+duckdb_function_get_init_data GLOBAL DEFAULT
+duckdb_function_get_local_init_data GLOBAL DEFAULT
+duckdb_function_set_error GLOBAL DEFAULT
+duckdb_geometry_type_get_crs GLOBAL DEFAULT
+duckdb_get_bignum GLOBAL DEFAULT
+duckdb_get_bit GLOBAL DEFAULT
+duckdb_get_blob GLOBAL DEFAULT
+duckdb_get_bool GLOBAL DEFAULT
+duckdb_get_config_flag GLOBAL DEFAULT
+duckdb_get_date GLOBAL DEFAULT
+duckdb_get_decimal GLOBAL DEFAULT
+duckdb_get_double GLOBAL DEFAULT
+duckdb_get_enum_value GLOBAL DEFAULT
+duckdb_get_float GLOBAL DEFAULT
+duckdb_get_hugeint GLOBAL DEFAULT
+duckdb_get_int16 GLOBAL DEFAULT
+duckdb_get_int32 GLOBAL DEFAULT
+duckdb_get_int64 GLOBAL DEFAULT
+duckdb_get_int8 GLOBAL DEFAULT
+duckdb_get_interval GLOBAL DEFAULT
+duckdb_get_list_child GLOBAL DEFAULT
+duckdb_get_list_size GLOBAL DEFAULT
+duckdb_get_map_key GLOBAL DEFAULT
+duckdb_get_map_size GLOBAL DEFAULT
+duckdb_get_map_value GLOBAL DEFAULT
+duckdb_get_or_create_from_cache GLOBAL DEFAULT
+duckdb_get_struct_child GLOBAL DEFAULT
+duckdb_get_table_names GLOBAL DEFAULT
+duckdb_get_time GLOBAL DEFAULT
+duckdb_get_time_ns GLOBAL DEFAULT
+duckdb_get_time_tz GLOBAL DEFAULT
+duckdb_get_timestamp GLOBAL DEFAULT
+duckdb_get_timestamp_ms GLOBAL DEFAULT
+duckdb_get_timestamp_ns GLOBAL DEFAULT
+duckdb_get_timestamp_s GLOBAL DEFAULT
+duckdb_get_timestamp_tz GLOBAL DEFAULT
+duckdb_get_timestamp_tz_ns GLOBAL DEFAULT
+duckdb_get_type_id GLOBAL DEFAULT
+duckdb_get_uhugeint GLOBAL DEFAULT
+duckdb_get_uint16 GLOBAL DEFAULT
+duckdb_get_uint32 GLOBAL DEFAULT
+duckdb_get_uint64 GLOBAL DEFAULT
+duckdb_get_uint8 GLOBAL DEFAULT
+duckdb_get_uuid GLOBAL DEFAULT
+duckdb_get_value_type GLOBAL DEFAULT
+duckdb_get_varchar GLOBAL DEFAULT
+duckdb_hugeint_to_double GLOBAL DEFAULT
+duckdb_init_get_bind_data GLOBAL DEFAULT
+duckdb_init_get_column_count GLOBAL DEFAULT
+duckdb_init_get_column_index GLOBAL DEFAULT
+duckdb_init_get_extra_info GLOBAL DEFAULT
+duckdb_init_set_error GLOBAL DEFAULT
+duckdb_init_set_init_data GLOBAL DEFAULT
+duckdb_init_set_max_threads GLOBAL DEFAULT
+duckdb_interrupt GLOBAL DEFAULT
+duckdb_is_finite_date GLOBAL DEFAULT
+duckdb_is_finite_timestamp GLOBAL DEFAULT
+duckdb_is_finite_timestamp_ms GLOBAL DEFAULT
+duckdb_is_finite_timestamp_ns GLOBAL DEFAULT
+duckdb_is_finite_timestamp_s GLOBAL DEFAULT
+duckdb_is_null_value GLOBAL DEFAULT
+duckdb_library_version GLOBAL DEFAULT
+duckdb_list_type_child_type GLOBAL DEFAULT
+duckdb_list_vector_get_child GLOBAL DEFAULT
+duckdb_list_vector_get_size GLOBAL DEFAULT
+duckdb_list_vector_reserve GLOBAL DEFAULT
+duckdb_list_vector_set_size GLOBAL DEFAULT
+duckdb_logical_type_get_alias GLOBAL DEFAULT
+duckdb_logical_type_set_alias GLOBAL DEFAULT
+duckdb_malloc GLOBAL DEFAULT
+duckdb_map_type_key_type GLOBAL DEFAULT
+duckdb_map_type_value_type GLOBAL DEFAULT
+duckdb_nparams GLOBAL DEFAULT
+duckdb_open_ext GLOBAL DEFAULT
+duckdb_param_logical_type GLOBAL DEFAULT
+duckdb_param_type GLOBAL DEFAULT
+duckdb_parameter_name GLOBAL DEFAULT
+duckdb_pending_error GLOBAL DEFAULT
+duckdb_pending_execute_check_state GLOBAL DEFAULT
+duckdb_pending_execute_task GLOBAL DEFAULT
+duckdb_pending_execution_is_finished GLOBAL DEFAULT
+duckdb_pending_prepared GLOBAL DEFAULT
+duckdb_pending_prepared_streaming GLOBAL DEFAULT
+duckdb_prepare GLOBAL DEFAULT
+duckdb_prepare_error GLOBAL DEFAULT
+duckdb_prepare_extracted_statement GLOBAL DEFAULT
+duckdb_prepared_statement_column_count GLOBAL DEFAULT
+duckdb_prepared_statement_column_logical_type GLOBAL DEFAULT
+duckdb_prepared_statement_column_name GLOBAL DEFAULT
+duckdb_prepared_statement_column_type GLOBAL DEFAULT
+duckdb_prepared_statement_type GLOBAL DEFAULT
+duckdb_query GLOBAL DEFAULT
+duckdb_query_progress GLOBAL DEFAULT
+duckdb_register_scalar_function GLOBAL DEFAULT
+duckdb_register_table_function GLOBAL DEFAULT
+duckdb_result_chunk_count GLOBAL DEFAULT
+duckdb_result_error GLOBAL DEFAULT
+duckdb_result_get_chunk GLOBAL DEFAULT
+duckdb_result_is_streaming GLOBAL DEFAULT
+duckdb_result_return_type GLOBAL DEFAULT
+duckdb_result_statement_type GLOBAL DEFAULT
+duckdb_row_count GLOBAL DEFAULT
+duckdb_rows_changed GLOBAL DEFAULT
+duckdb_scalar_function_add_parameter GLOBAL DEFAULT
+duckdb_scalar_function_bind_get_extra_info GLOBAL DEFAULT
+duckdb_scalar_function_bind_set_error GLOBAL DEFAULT
+duckdb_scalar_function_get_bind_data GLOBAL DEFAULT
+duckdb_scalar_function_get_client_context GLOBAL DEFAULT
+duckdb_scalar_function_get_extra_info GLOBAL DEFAULT
+duckdb_scalar_function_get_state GLOBAL DEFAULT
+duckdb_scalar_function_init_get_bind_data GLOBAL DEFAULT
+duckdb_scalar_function_init_get_client_context GLOBAL DEFAULT
+duckdb_scalar_function_init_get_extra_info GLOBAL DEFAULT
+duckdb_scalar_function_init_set_error GLOBAL DEFAULT
+duckdb_scalar_function_init_set_state GLOBAL DEFAULT
+duckdb_scalar_function_set_bind GLOBAL DEFAULT
+duckdb_scalar_function_set_bind_data GLOBAL DEFAULT
+duckdb_scalar_function_set_bind_data_copy GLOBAL DEFAULT
+duckdb_scalar_function_set_error GLOBAL DEFAULT
+duckdb_scalar_function_set_extra_info GLOBAL DEFAULT
+duckdb_scalar_function_set_function GLOBAL DEFAULT
+duckdb_scalar_function_set_init GLOBAL DEFAULT
+duckdb_scalar_function_set_name GLOBAL DEFAULT
+duckdb_scalar_function_set_return_type GLOBAL DEFAULT
+duckdb_scalar_function_set_special_handling GLOBAL DEFAULT
+duckdb_scalar_function_set_varargs GLOBAL DEFAULT
+duckdb_scalar_function_set_volatile GLOBAL DEFAULT
+duckdb_set_config GLOBAL DEFAULT
+duckdb_struct_type_child_count GLOBAL DEFAULT
+duckdb_struct_type_child_name GLOBAL DEFAULT
+duckdb_struct_type_child_type GLOBAL DEFAULT
+duckdb_struct_vector_get_child GLOBAL DEFAULT
+duckdb_table_function_add_named_parameter GLOBAL DEFAULT
+duckdb_table_function_add_parameter GLOBAL DEFAULT
+duckdb_table_function_get_client_context GLOBAL DEFAULT
+duckdb_table_function_set_bind GLOBAL DEFAULT
+duckdb_table_function_set_extra_info GLOBAL DEFAULT
+duckdb_table_function_set_function GLOBAL DEFAULT
+duckdb_table_function_set_init GLOBAL DEFAULT
+duckdb_table_function_set_local_init GLOBAL DEFAULT
+duckdb_table_function_set_name GLOBAL DEFAULT
+duckdb_table_function_supports_projection_pushdown GLOBAL DEFAULT
+duckdb_to_date GLOBAL DEFAULT
+duckdb_to_time GLOBAL DEFAULT
+duckdb_to_timestamp GLOBAL DEFAULT
+duckdb_uhugeint_to_double GLOBAL DEFAULT
+duckdb_union_type_member_count GLOBAL DEFAULT
+duckdb_union_type_member_name GLOBAL DEFAULT
+duckdb_union_type_member_type GLOBAL DEFAULT
+duckdb_validity_row_is_valid GLOBAL DEFAULT
+duckdb_validity_set_row_invalid GLOBAL DEFAULT
+duckdb_validity_set_row_valid GLOBAL DEFAULT
+duckdb_validity_set_row_validity GLOBAL DEFAULT
+duckdb_vector_assign_string_element_len GLOBAL DEFAULT
+duckdb_vector_ensure_validity_writable GLOBAL DEFAULT
+duckdb_vector_get_column_type GLOBAL DEFAULT
+duckdb_vector_get_data GLOBAL DEFAULT
+duckdb_vector_get_validity GLOBAL DEFAULT
+duckdb_vector_reference_value GLOBAL DEFAULT
+duckdb_vector_size GLOBAL DEFAULT
+memchr GLOBAL DEFAULT
+memcpy GLOBAL DEFAULT
+memmove GLOBAL DEFAULT
+memset GLOBAL DEFAULT
+napi_add_env_cleanup_hook GLOBAL DEFAULT
+napi_add_finalizer GLOBAL DEFAULT
+napi_async_destroy GLOBAL DEFAULT
+napi_call_function GLOBAL DEFAULT
+napi_call_threadsafe_function GLOBAL DEFAULT
+napi_check_object_type_tag GLOBAL DEFAULT
+napi_close_callback_scope GLOBAL DEFAULT
+napi_close_escapable_handle_scope GLOBAL DEFAULT
+napi_close_handle_scope GLOBAL DEFAULT
+napi_create_async_work GLOBAL DEFAULT
+napi_create_bigint_int64 GLOBAL DEFAULT
+napi_create_bigint_uint64 GLOBAL DEFAULT
+napi_create_bigint_words GLOBAL DEFAULT
+napi_create_buffer_copy GLOBAL DEFAULT
+napi_create_double GLOBAL DEFAULT
+napi_create_error GLOBAL DEFAULT
+napi_create_external GLOBAL DEFAULT
+napi_create_function GLOBAL DEFAULT
+napi_create_object GLOBAL DEFAULT
+napi_create_promise GLOBAL DEFAULT
+napi_create_range_error GLOBAL DEFAULT
+napi_create_reference GLOBAL DEFAULT
+napi_create_string_latin1 GLOBAL DEFAULT
+napi_create_string_utf8 GLOBAL DEFAULT
+napi_create_threadsafe_function GLOBAL DEFAULT
+napi_create_type_error GLOBAL DEFAULT
+napi_define_properties GLOBAL DEFAULT
+napi_delete_async_work GLOBAL DEFAULT
+napi_delete_reference GLOBAL DEFAULT
+napi_escape_handle GLOBAL DEFAULT
+napi_fatal_error GLOBAL DEFAULT
+napi_get_and_clear_last_exception GLOBAL DEFAULT
+napi_get_array_length GLOBAL DEFAULT
+napi_get_arraybuffer_info GLOBAL DEFAULT
+napi_get_boolean GLOBAL DEFAULT
+napi_get_cb_info GLOBAL DEFAULT
+napi_get_element GLOBAL DEFAULT
+napi_get_instance_data GLOBAL DEFAULT
+napi_get_last_error_info GLOBAL DEFAULT
+napi_get_named_property GLOBAL DEFAULT
+napi_get_null GLOBAL DEFAULT
+napi_get_property GLOBAL DEFAULT
+napi_get_reference_value GLOBAL DEFAULT
+napi_get_typedarray_info GLOBAL DEFAULT
+napi_get_undefined GLOBAL DEFAULT
+napi_get_value_bigint_int64 GLOBAL DEFAULT
+napi_get_value_bigint_uint64 GLOBAL DEFAULT
+napi_get_value_bigint_words GLOBAL DEFAULT
+napi_get_value_bool GLOBAL DEFAULT
+napi_get_value_double GLOBAL DEFAULT
+napi_get_value_external GLOBAL DEFAULT
+napi_get_value_int32 GLOBAL DEFAULT
+napi_get_value_int64 GLOBAL DEFAULT
+napi_get_value_string_utf8 GLOBAL DEFAULT
+napi_get_value_uint32 GLOBAL DEFAULT
+napi_has_property GLOBAL DEFAULT
+napi_is_exception_pending GLOBAL DEFAULT
+napi_open_escapable_handle_scope GLOBAL DEFAULT
+napi_open_handle_scope GLOBAL DEFAULT
+napi_queue_async_work GLOBAL DEFAULT
+napi_reject_deferred GLOBAL DEFAULT
+napi_release_threadsafe_function GLOBAL DEFAULT
+napi_resolve_deferred GLOBAL DEFAULT
+napi_set_element GLOBAL DEFAULT
+napi_set_instance_data GLOBAL DEFAULT
+napi_set_named_property GLOBAL DEFAULT
+napi_throw GLOBAL DEFAULT
+napi_type_tag_object GLOBAL DEFAULT
+napi_typeof GLOBAL DEFAULT
+napi_unref_threadsafe_function GLOBAL DEFAULT
+pthread_mutex_lock WEAK DEFAULT
+pthread_mutex_unlock WEAK DEFAULT
+pthread_self GLOBAL DEFAULT
+strcmp GLOBAL DEFAULT
+strlen GLOBAL DEFAULT

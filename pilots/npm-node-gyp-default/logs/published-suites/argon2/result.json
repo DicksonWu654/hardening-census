@@ -1,0 +1,31 @@
+{
+  "name": "argon2",
+  "version": "0.45.2",
+  "cases": {
+    "lazy": {
+      "rc": 0,
+      "seconds": 3.82,
+      "log": "logs/published-suites/argon2/lazy-test.log",
+      "matched_loads": [
+        "build/Release/argon2.node"
+      ],
+      "status": "pass"
+    },
+    "eager": {
+      "rc": 0,
+      "seconds": 3.39,
+      "log": "logs/published-suites/argon2/eager-test.log",
+      "matched_loads": [
+        "build/Release/argon2.node"
+      ],
+      "status": "pass"
+    }
+  },
+  "install": {
+    "rc": 0,
+    "seconds": 1.23,
+    "log": "logs/published-suites/argon2/install.log"
+  },
+  "artifact": "https://registry.npmjs.org/argon2/-/argon2-0.45.2.tgz",
+  "sha256": "1f5f177ba0e1ce88ed26983d5ea565a55fa0e4eb4c6213943667ea945f61dba2"
+}

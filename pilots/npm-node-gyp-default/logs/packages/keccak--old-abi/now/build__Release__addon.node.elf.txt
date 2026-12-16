@@ -1,0 +1,129 @@
+
+Elf file type is DYN (Shared object file)
+Entry point 0x0
+There are 9 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x0038e0 0x0038e0 R   0x1000
+  LOAD           0x004000 0x0000000000004000 0x0000000000004000 0x020d59 0x020d59 R E 0x1000
+  LOAD           0x025000 0x0000000000025000 0x0000000000025000 0x001a44 0x001a44 R   0x1000
+  LOAD           0x0278c0 0x00000000000278c0 0x00000000000278c0 0x0007b8 0x0007c0 RW  0x1000
+  DYNAMIC        0x027a48 0x0000000000027a48 0x0000000000027a48 0x000210 0x000210 RW  0x8
+  NOTE           0x000238 0x0000000000000238 0x0000000000000238 0x000024 0x000024 R   0x4
+  GNU_EH_FRAME   0x025370 0x0000000000025370 0x0000000000025370 0x0002b4 0x0002b4 R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x10
+  GNU_RELRO      0x0278c0 0x00000000000278c0 0x00000000000278c0 0x000740 0x000740 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .note.gnu.build-id .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rela.dyn .rela.plt 
+   01     .init .plt .plt.got .text .fini 
+   02     .rodata .eh_frame_hdr .eh_frame .gcc_except_table 
+   03     .init_array .fini_array .data.rel.ro .dynamic .got .data .bss 
+   04     .dynamic 
+   05     .note.gnu.build-id 
+   06     .eh_frame_hdr 
+   07     
+   08     .init_array .fini_array .data.rel.ro .dynamic .got 
+
+Dynamic section at offset 0x27a48 contains 29 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [addon.node]
+ 0x000000000000000c (INIT)               0x4000
+ 0x000000000000000d (FINI)               0x24d50
+ 0x0000000000000019 (INIT_ARRAY)         0x278c0
+ 0x000000000000001b (INIT_ARRAYSZ)       16 (bytes)
+ 0x000000000000001a (FINI_ARRAY)         0x278d0
+ 0x000000000000001c (FINI_ARRAYSZ)       8 (bytes)
+ 0x000000006ffffef5 (GNU_HASH)           0x260
+ 0x0000000000000005 (STRTAB)             0x13f8
+ 0x0000000000000006 (SYMTAB)             0x528
+ 0x000000000000000a (STRSZ)              5287 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x27c58
+ 0x0000000000000002 (PLTRELSZ)           2040 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0x30e8
+ 0x0000000000000007 (RELA)               0x2aa0
+ 0x0000000000000008 (RELASZ)             1608 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000000000001e (FLAGS)              BIND_NOW
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW
+ 0x000000006ffffffe (VERNEED)            0x29e0
+ 0x000000006fffffff (VERNEEDNUM)         3
+ 0x000000006ffffff0 (VERSYM)             0x28a0
+ 0x000000006ffffff9 (RELACOUNT)          6
+ 0x0000000000000000 (NULL)               0x0
+
+Undefined dynamic symbols
+_ITM_deregisterTMCloneTable WEAK DEFAULT
+_ITM_registerTMCloneTable WEAK DEFAULT
+_Unwind_Resume GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6resizeEmc GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7reserveEm GLOBAL DEFAULT
+_ZNSt9exceptionD2Ev GLOBAL DEFAULT
+_ZTVN10__cxxabiv117__class_type_infoE GLOBAL DEFAULT
+_ZTVN10__cxxabiv120__si_class_type_infoE GLOBAL DEFAULT
+_ZTVN10__cxxabiv121__vmi_class_type_infoE GLOBAL DEFAULT
+_ZdaPv GLOBAL DEFAULT
+_ZdlPvm GLOBAL DEFAULT
+_Znam GLOBAL DEFAULT
+_Znwm GLOBAL DEFAULT
+__cxa_allocate_exception GLOBAL DEFAULT
+__cxa_begin_catch GLOBAL DEFAULT
+__cxa_call_terminate GLOBAL DEFAULT
+__cxa_end_catch GLOBAL DEFAULT
+__cxa_finalize WEAK DEFAULT
+__cxa_free_exception GLOBAL DEFAULT
+__cxa_pure_virtual WEAK DEFAULT
+__cxa_throw GLOBAL DEFAULT
+__cxa_throw_bad_array_new_length GLOBAL DEFAULT
+__gmon_start__ WEAK DEFAULT
+__gxx_personality_v0 GLOBAL DEFAULT
+memcpy GLOBAL DEFAULT
+memset GLOBAL DEFAULT
+napi_async_destroy GLOBAL DEFAULT
+napi_call_function GLOBAL DEFAULT
+napi_close_callback_scope GLOBAL DEFAULT
+napi_close_escapable_handle_scope GLOBAL DEFAULT
+napi_close_handle_scope GLOBAL DEFAULT
+napi_create_buffer GLOBAL DEFAULT
+napi_create_error GLOBAL DEFAULT
+napi_create_external GLOBAL DEFAULT
+napi_create_function GLOBAL DEFAULT
+napi_create_reference GLOBAL DEFAULT
+napi_create_string_utf8 GLOBAL DEFAULT
+napi_create_symbol GLOBAL DEFAULT
+napi_create_type_error GLOBAL DEFAULT
+napi_define_class GLOBAL DEFAULT
+napi_define_properties GLOBAL DEFAULT
+napi_delete_reference GLOBAL DEFAULT
+napi_escape_handle GLOBAL DEFAULT
+napi_fatal_error GLOBAL DEFAULT
+napi_get_and_clear_last_exception GLOBAL DEFAULT
+napi_get_buffer_info GLOBAL DEFAULT
+napi_get_cb_info GLOBAL DEFAULT
+napi_get_last_error_info GLOBAL DEFAULT
+napi_get_named_property GLOBAL DEFAULT
+napi_get_new_target GLOBAL DEFAULT
+napi_get_node_version GLOBAL DEFAULT
+napi_get_reference_value GLOBAL DEFAULT
+napi_get_typedarray_info GLOBAL DEFAULT
+napi_get_undefined GLOBAL DEFAULT
+napi_get_value_string_utf8 GLOBAL DEFAULT
+napi_get_value_uint32 GLOBAL DEFAULT
+napi_is_exception_pending GLOBAL DEFAULT
+napi_module_register GLOBAL DEFAULT
+napi_open_escapable_handle_scope GLOBAL DEFAULT
+napi_open_handle_scope GLOBAL DEFAULT
+napi_remove_wrap GLOBAL DEFAULT
+napi_throw GLOBAL DEFAULT
+napi_throw_type_error GLOBAL DEFAULT
+napi_unwrap GLOBAL DEFAULT
+napi_wrap GLOBAL DEFAULT
+strlen GLOBAL DEFAULT

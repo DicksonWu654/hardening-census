@@ -1,0 +1,11 @@
+$ flock /trial/node/18.0.0.lock bash -c '
+set -euo pipefail
+if test -x /trial/node/node-v18.0.0-linux-x64/bin/node; then exit 0; fi
+cd /trial/node
+base=https://nodejs.org/dist/v18.0.0
+curl -fsSL --retry 2 "$base/node-v18.0.0-linux-x64.tar.xz" -o "node-v18.0.0-linux-x64.tar.xz"
+curl -fsSL --retry 2 "$base/SHASUMS256.txt" | awk '"'"'$2=="node-v18.0.0-linux-x64.tar.xz"'"'"' | sha256sum -c
+tar -xJf "node-v18.0.0-linux-x64.tar.xz"
+rm "node-v18.0.0-linux-x64.tar.xz"
+'
+node-v18.0.0-linux-x64.tar.xz: OK

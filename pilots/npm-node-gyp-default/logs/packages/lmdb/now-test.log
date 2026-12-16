@@ -1,0 +1,476 @@
+$ bash -c 'npm test'
+
+> lmdb@3.5.12 test
+> mocha test/**.test.js --expose-gc --recursive
+
+
+
+  argument types
+    ✔ rejects an encryptionKey that is neither a string nor a Buffer
+    ✔ accepts a Buffer encryptionKey with the same bytes as a string key
+    ✔ closes an environment that never finished opening
+    ✔ rejects a non-ArrayBuffer default buffer
+    ✔ rejects an unwrappable environment
+    ✔ rejects non-numeric open flags
+    ✔ rejects a non-function copy callback
+
+  download-lmdb-prebuilds
+    ✔ runs the msgpackr-extract download without its bin on PATH (159ms)
+
+  lmdb-js
+    Basic use
+      ✔ will not open non-existent db with create disabled
+      ✔ simple open
+      ✔ zero length values
+      ✔ query of keys
+      ✔ reverse query range
+      ✔ more reverse query range
+      ✔ clear between puts
+      ✔ string
+      ✔ string with version
+      ✔ string with version branching
+      ✔ deep ifVersion
+      ✔ repeated ifNoExists
+      ✔ string with compression and versions
+      ✔ repeated compressions
+      ✔ forced compression due to starting with 255
+      ✔ bigger puts, testing free space management
+      ✔ store objects
+      ✔ store binary
+      ✔ writes batch with callback
+      ✔ conditional put
+      - trigger sync commit
+      ✔ should iterate over query
+      ✔ should iterate over query, across transactions
+      ✔ should break out of query
+      ✔ forEach and filter
+      ✔ getRange with arrays
+      ✔ should iterate over query with offset/limit
+      ✔ should iterate over query with inclusiveEnd/exclusiveStart
+      ✔ should handle open iterators and cursor renewal
+      ✔ should iterate over dupsort query, with removal
+      ✔ should not decode keys for dupsort values in a synchronous write transaction
+      ✔ should not decode keys for dupsort values in an asynchronous write transaction
+      ✔ should iterate over ordered-binary dupsort query with start/end
+      ✔ should count ordered-binary dupsort query with start/end
+      ✔ should reverse iterate ordered-binary dupsort query with start/end
+      ✔ doesExist
+      ✔ should iterate over keys without duplicates
+      ✔ big keys
+      ✔ getAsync
+      ✔ getUserSharedBuffer
+      ✔ getUserSharedBuffer with callbacks
+      ✔ committed event
+      ✔ prefetch
+      ✔ invalid key
+      ✔ put options (sync)
+      ✔ use read transaction
+      ✔ async transactions
+      ✔ async transactions with async callbacks
+      ✔ child transaction in sync transaction
+      ✔ async transaction with interrupting sync transaction default order
+      ✔ multiple async mixed
+      ✔ async transaction with ifNoExists
+      ✔ big child transactions
+      ✔ handle write transaction with hanging cursors
+      ✔ mixed batches
+      ✔ levelup style callback
+      ✔ batch operations
+      ✔ batch array
+      ✔ read and write with binary encoding (127ms)
+      ✔ read and write with binary encoding of key and value
+      - large txn
+      ✔ clearAsync with different keys
+      ✔ use random access structures with retain
+      ✔ larger buffers, retained
+      ✔ larger buffers from write txn
+      ✔ concurrent txns (533ms)
+      ✔ assign timestamps
+      ✔ lock/unlock notifications
+      ✔ tryLock/unlock without a version stay paired as they are optimized (152ms)
+      ✔ lock/unlock with worker (44ms)
+      ✔ direct write
+      - large direct write tearing
+      - small direct write tearing
+      ✔ open and close (357ms)
+      ✔ use random access structures
+      ✔ can backup and use backup (2189ms)
+    Basic use with overlapping sync
+      ✔ will not open non-existent db with create disabled
+      ✔ simple open
+      ✔ zero length values
+      ✔ query of keys
+      ✔ reverse query range
+      ✔ more reverse query range
+      ✔ clear between puts
+      ✔ track metrics
+      ✔ string
+      ✔ string with version
+      ✔ string with version branching
+      ✔ deep ifVersion
+      ✔ repeated ifNoExists
+      ✔ string with compression and versions
+      ✔ repeated compressions
+      ✔ forced compression due to starting with 255
+      ✔ bigger puts, testing free space management
+      ✔ store objects
+      ✔ store binary
+      ✔ writes batch with callback
+      ✔ conditional put
+      - trigger sync commit
+      ✔ should iterate over query
+      ✔ should iterate over query, across transactions
+      ✔ should break out of query
+      ✔ forEach and filter
+      ✔ getRange with arrays
+      ✔ should iterate over query with offset/limit
+      ✔ should iterate over query with inclusiveEnd/exclusiveStart
+      ✔ should handle open iterators and cursor renewal
+      ✔ should iterate over dupsort query, with removal
+      ✔ should not decode keys for dupsort values in a synchronous write transaction
+      ✔ should not decode keys for dupsort values in an asynchronous write transaction
+      ✔ should iterate over ordered-binary dupsort query with start/end
+      ✔ should count ordered-binary dupsort query with start/end
+      ✔ should reverse iterate ordered-binary dupsort query with start/end
+      ✔ doesExist
+      ✔ should iterate over keys without duplicates
+      ✔ big keys
+      ✔ getAsync
+      ✔ getUserSharedBuffer
+      ✔ getUserSharedBuffer with callbacks
+      ✔ committed event
+      ✔ prefetch
+      ✔ invalid key
+      ✔ put options (sync)
+      ✔ use read transaction
+      ✔ async transactions
+      ✔ async transactions with async callbacks
+      ✔ child transaction in sync transaction
+      ✔ async transaction with interrupting sync transaction default order
+      ✔ multiple async mixed
+      ✔ async transaction with ifNoExists
+      ✔ big child transactions
+      ✔ handle write transaction with hanging cursors
+      ✔ mixed batches
+      ✔ levelup style callback
+      ✔ batch operations
+      ✔ batch array
+      ✔ read and write with binary encoding (127ms)
+      ✔ read and write with binary encoding of key and value
+      - large txn
+      ✔ clearAsync with different keys
+      ✔ use random access structures with retain
+      ✔ larger buffers, retained
+      ✔ larger buffers from write txn
+      ✔ concurrent txns (544ms)
+      ✔ assign timestamps
+      ✔ lock/unlock notifications
+      ✔ tryLock/unlock without a version stay paired as they are optimized (125ms)
+      ✔ lock/unlock with worker
+      ✔ direct write
+      - large direct write tearing
+      - small direct write tearing
+      ✔ open and close (310ms)
+      ✔ use random access structures
+      ✔ can backup and use backup (1804ms)
+    Basic use with encryption
+      ✔ will not open non-existent db with create disabled
+      ✔ simple open
+      ✔ zero length values
+      ✔ query of keys
+      ✔ reverse query range
+      ✔ more reverse query range
+      ✔ clear between puts
+      ✔ string
+      ✔ string with version
+      ✔ string with version branching
+      ✔ deep ifVersion
+      ✔ repeated ifNoExists
+      ✔ string with compression and versions
+      ✔ repeated compressions
+      ✔ forced compression due to starting with 255
+      ✔ bigger puts, testing free space management (75ms)
+      ✔ store objects
+      ✔ store binary
+      ✔ writes batch with callback
+      ✔ conditional put
+      - trigger sync commit
+      ✔ should iterate over query
+      ✔ should iterate over query, across transactions
+      ✔ should break out of query
+      ✔ forEach and filter
+      ✔ getRange with arrays
+      ✔ should iterate over query with offset/limit
+      ✔ should iterate over query with inclusiveEnd/exclusiveStart
+      ✔ should handle open iterators and cursor renewal
+      ✔ should iterate over dupsort query, with removal
+      ✔ should not decode keys for dupsort values in a synchronous write transaction
+      ✔ should not decode keys for dupsort values in an asynchronous write transaction
+      ✔ should iterate over ordered-binary dupsort query with start/end
+      ✔ should count ordered-binary dupsort query with start/end
+      ✔ should reverse iterate ordered-binary dupsort query with start/end
+      ✔ doesExist
+      ✔ should iterate over keys without duplicates
+      ✔ big keys
+      ✔ getUserSharedBuffer
+      ✔ getUserSharedBuffer with callbacks
+      ✔ committed event
+      ✔ prefetch
+      ✔ invalid key
+      ✔ put options (sync)
+      ✔ use read transaction
+      ✔ async transactions
+      ✔ async transactions with async callbacks
+      ✔ child transaction in sync transaction (107ms)
+      ✔ async transaction with interrupting sync transaction default order
+      ✔ multiple async mixed
+      ✔ async transaction with ifNoExists
+      ✔ big child transactions
+      ✔ handle write transaction with hanging cursors
+      ✔ mixed batches
+      ✔ levelup style callback
+      ✔ batch operations
+      ✔ batch array
+      ✔ read and write with binary encoding (159ms)
+      ✔ read and write with binary encoding of key and value
+      - large txn
+      ✔ clearAsync with different keys
+      ✔ use random access structures with retain
+      ✔ larger buffers, retained
+      ✔ larger buffers from write txn
+      ✔ concurrent txns (717ms)
+      ✔ assign timestamps
+      ✔ lock/unlock notifications
+      ✔ tryLock/unlock without a version stay paired as they are optimized (254ms)
+      ✔ lock/unlock with worker (60ms)
+      ✔ direct write
+      - large direct write tearing
+      - small direct write tearing
+      ✔ open and close
+      ✔ use random access structures
+      ✔ can backup and use backup
+    Basic use with JSON
+      ✔ will not open non-existent db with create disabled
+      ✔ simple open
+      ✔ zero length values
+      ✔ query of keys
+      ✔ reverse query range
+      ✔ more reverse query range
+      ✔ clear between puts
+      ✔ string
+      ✔ string with version
+      ✔ string with version branching
+      ✔ deep ifVersion
+      ✔ repeated ifNoExists
+      ✔ string with compression and versions
+      ✔ repeated compressions
+      ✔ forced compression due to starting with 255
+      ✔ bigger puts, testing free space management
+      ✔ store objects
+      ✔ store binary
+      ✔ writes batch with callback
+      ✔ conditional put
+      - trigger sync commit
+      ✔ should iterate over query
+      ✔ should iterate over query, across transactions
+      ✔ should break out of query
+      ✔ forEach and filter
+      ✔ getRange with arrays
+      ✔ should iterate over query with offset/limit
+      ✔ should iterate over query with inclusiveEnd/exclusiveStart
+      ✔ should handle open iterators and cursor renewal
+      ✔ should iterate over dupsort query, with removal
+      ✔ should not decode keys for dupsort values in a synchronous write transaction
+      ✔ should not decode keys for dupsort values in an asynchronous write transaction
+      ✔ should iterate over ordered-binary dupsort query with start/end
+      ✔ should count ordered-binary dupsort query with start/end
+      ✔ should reverse iterate ordered-binary dupsort query with start/end
+      ✔ doesExist
+      ✔ should iterate over keys without duplicates
+      ✔ big keys
+      ✔ getAsync
+      ✔ getUserSharedBuffer
+      ✔ getUserSharedBuffer with callbacks
+      ✔ committed event
+      ✔ prefetch
+      ✔ invalid key
+      ✔ put options (sync)
+      ✔ use read transaction
+      ✔ async transactions
+      ✔ async transactions with async callbacks
+      ✔ child transaction in sync transaction
+      ✔ async transaction with interrupting sync transaction default order
+      ✔ multiple async mixed
+      ✔ async transaction with ifNoExists
+      ✔ big child transactions
+      ✔ handle write transaction with hanging cursors
+      ✔ mixed batches
+      ✔ levelup style callback
+      ✔ batch operations
+      ✔ batch array
+      ✔ read and write with binary encoding (122ms)
+      ✔ read and write with binary encoding of key and value
+      - large txn
+      ✔ clearAsync with different keys
+      ✔ use random access structures with retain
+      ✔ larger buffers, retained (66ms)
+      ✔ larger buffers from write txn (48ms)
+      ✔ concurrent txns (534ms)
+      ✔ assign timestamps
+      ✔ lock/unlock notifications
+      ✔ tryLock/unlock without a version stay paired as they are optimized (359ms)
+      ✔ lock/unlock with worker (64ms)
+      ✔ direct write (276ms)
+      - large direct write tearing
+      - small direct write tearing
+      ✔ open and close (1454ms)
+      ✔ use random access structures
+      ✔ can backup and use backup (1871ms)
+    Basic use with ordered-binary
+      ✔ will not open non-existent db with create disabled
+      ✔ simple open
+      ✔ zero length values
+      ✔ query of keys
+      ✔ reverse query range
+      ✔ more reverse query range
+      ✔ clear between puts
+      ✔ string
+      ✔ string with version
+      ✔ string with version branching
+      ✔ deep ifVersion
+      ✔ repeated ifNoExists
+      ✔ string with compression and versions
+      ✔ repeated compressions
+      ✔ forced compression due to starting with 255
+    Basic use with caching
+      ✔ will not open non-existent db with create disabled
+      ✔ simple open
+      ✔ zero length values
+      ✔ query of keys
+      ✔ reverse query range
+      ✔ more reverse query range
+      ✔ clear between puts
+      ✔ string
+      ✔ string with version
+      ✔ string with version branching
+      ✔ deep ifVersion
+      ✔ repeated ifNoExists
+      ✔ string with compression and versions
+      ✔ repeated compressions
+      ✔ forced compression due to starting with 255
+      ✔ bigger puts, testing free space management (38ms)
+      ✔ store objects
+      ✔ store binary
+      ✔ writes batch with callback
+      ✔ conditional put
+      - trigger sync commit
+      ✔ should iterate over query
+      ✔ should iterate over query, across transactions
+      ✔ should break out of query
+      ✔ forEach and filter
+      ✔ getRange with arrays
+      ✔ should iterate over query with offset/limit
+      ✔ should iterate over query with inclusiveEnd/exclusiveStart
+      ✔ should handle open iterators and cursor renewal
+      ✔ should iterate over dupsort query, with removal
+      ✔ should not decode keys for dupsort values in a synchronous write transaction
+      ✔ should not decode keys for dupsort values in an asynchronous write transaction
+      ✔ should iterate over ordered-binary dupsort query with start/end
+      ✔ should count ordered-binary dupsort query with start/end
+      ✔ should reverse iterate ordered-binary dupsort query with start/end
+      ✔ doesExist
+      ✔ should iterate over keys without duplicates
+      ✔ big keys
+      ✔ getAsync
+      ✔ getUserSharedBuffer
+      ✔ getUserSharedBuffer with callbacks
+      ✔ committed event
+      ✔ prefetch
+      ✔ invalid key
+      ✔ put options (sync)
+      ✔ use read transaction
+      ✔ async transactions
+      ✔ async transactions with async callbacks
+      ✔ child transaction in sync transaction
+      ✔ async transaction with interrupting sync transaction default order
+      ✔ multiple async mixed
+      ✔ async transaction with ifNoExists
+      ✔ big child transactions
+      ✔ handle write transaction with hanging cursors
+      ✔ mixed batches
+      ✔ levelup style callback
+      ✔ batch operations
+      ✔ batch array
+      ✔ read and write with binary encoding (131ms)
+      ✔ read and write with binary encoding of key and value
+      - large txn
+      ✔ clearAsync with different keys
+      ✔ use random access structures with retain
+      ✔ larger buffers, retained (42ms)
+      ✔ larger buffers from write txn
+      ✔ concurrent txns (514ms)
+      ✔ assign timestamps
+      ✔ lock/unlock notifications
+      ✔ tryLock/unlock without a version stay paired as they are optimized (278ms)
+      ✔ lock/unlock with worker (54ms)
+      ✔ direct write
+      - large direct write tearing
+      - small direct write tearing
+      ✔ open and close (386ms)
+      ✔ use random access structures
+      ✔ can backup and use backup (2379ms)
+    direct key
+      ✔ should serialize and deserialize keys
+    uint32 keys
+      ✔ write and read range
+    ExtendedIterable
+      ✔ map iterate
+      ✔ concat and iterate
+    mixed keys
+      ✔ create with keys (59ms)
+    Renewing cursor snapshot release
+      ✔ releases an orphaned read snapshot once only renewing cursors remain (294ms)
+      ✔ releases the read snapshot when a renewing iterator is suspended across a reset (no other refs) (567ms)
+    Parked cursor lifetime
+      ✔ reuses a parked cursor across a read txn reset (60ms)
+      ✔ closes a parked cursor across a read txn reset when remapping (308ms)
+      ✔ follows the remapping of an env it attaches to, not its own options
+      ✔ does not keep a cursor parked on a read txn once it is orphaned (49ms)
+      ✔ does not keep a cursor parked on a read txn that opening a database commits (170ms)
+      ✔ keeps an iterator reading across a database opened in a write transaction (68ms)
+      ✔ opens a database read-only while an iterator holds the shared read txn (72ms)
+      ✔ closes a parked cursor before its store or root closes (44ms)
+    Commit resolution with a transaction callback pending
+      ✔ reads ranges on a read transaction from a commit listener (235ms)
+      ✔ resolves a commit that a later transaction callback awaits (62ms)
+      ✔ runs a synchronous transaction from a commit listener (84ms)
+    Close with reads in flight
+      ✔ resolves only once the environment has closed
+      ✔ a repeated close waits for the first
+    Close releases the environment
+      ✔ does not accumulate file descriptors across open and close (443ms)
+    Compacted copy
+      ✔ can be emptied in one transaction when it holds values spanning several pages (1799ms)
+    User shared buffers on a closed database
+      ✔ getUserSharedBuffer throws instead of faulting
+      ✔ notify on a buffer that outlived its env throws instead of faulting
+    Threads
+done 0 10200n
+
+      ✔ will run a group of threads with write transactions (1883ms)
+    Cross-environment writes
+      ✔ will not deadlock async transaction callbacks with synchronous writes to another environment (1098ms)
+      ✔ will not deadlock async transaction callbacks with synchronous writes to another environment with overlapping sync (484ms)
+    Commit listener cursors
+      ✔ closes an environment whose commit listener read ranges while a transaction callback was pending (697ms)
+    Read-only Threads
+{ workerCount: 20 }
+
+done 0
+
+      ✔ will run a group of threads with read-only transactions (903ms)
+
+
+  412 passing (28s)
+  20 pending
+

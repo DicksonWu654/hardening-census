@@ -1,0 +1,31 @@
+{
+  "name": "bufferutil",
+  "version": "4.2.0",
+  "cases": {
+    "lazy": {
+      "rc": 0,
+      "seconds": 0.22,
+      "log": "logs/published-suites/bufferutil/lazy-test.log",
+      "matched_loads": [
+        "build/Release/bufferutil.node"
+      ],
+      "status": "pass"
+    },
+    "eager": {
+      "rc": 0,
+      "seconds": 0.18,
+      "log": "logs/published-suites/bufferutil/eager-test.log",
+      "matched_loads": [
+        "build/Release/bufferutil.node"
+      ],
+      "status": "pass"
+    }
+  },
+  "install": {
+    "rc": 0,
+    "seconds": 4.5,
+    "log": "logs/published-suites/bufferutil/install.log"
+  },
+  "artifact": "https://registry.npmjs.org/bufferutil/-/bufferutil-4.2.0.tgz",
+  "sha256": "5188503861441cf6431dc8343e63c677605c19cd3b1cf8b19c4fb381ce4a9094"
+}

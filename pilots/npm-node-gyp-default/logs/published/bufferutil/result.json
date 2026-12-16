@@ -1,0 +1,146 @@
+{
+  "source": "bufferutil",
+  "version": "4.2.0",
+  "binaries": [
+    {
+      "path": "package/prebuilds/linux-x64/bufferutil.node",
+      "sha256": "10a7fc9d786735b54bc9dec40fcad9067ff2cec7174a483c3376d4768c4d953c",
+      "gnu_relro": true,
+      "bind_now": false,
+      "node_api": false,
+      "jump_slots": [
+        "__assert_fail@GLIBC_2.2.5",
+        "__stack_chk_fail@GLIBC_2.4",
+        "napi_create_function",
+        "napi_get_buffer_info",
+        "napi_get_cb_info",
+        "napi_get_value_int64",
+        "napi_module_register",
+        "napi_set_named_property"
+      ],
+      "needed": [
+        "libc.so.6"
+      ],
+      "undefined": [
+        [
+          "_ITM_deregisterTMCloneTable",
+          "WEAK",
+          "DEFAULT"
+        ],
+        [
+          "_ITM_registerTMCloneTable",
+          "WEAK",
+          "DEFAULT"
+        ],
+        [
+          "__assert_fail",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "__cxa_finalize",
+          "WEAK",
+          "DEFAULT"
+        ],
+        [
+          "__gmon_start__",
+          "WEAK",
+          "DEFAULT"
+        ],
+        [
+          "__stack_chk_fail",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "napi_create_function",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "napi_get_buffer_info",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "napi_get_cb_info",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "napi_get_value_int64",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "napi_module_register",
+          "GLOBAL",
+          "DEFAULT"
+        ],
+        [
+          "napi_set_named_property",
+          "GLOBAL",
+          "DEFAULT"
+        ]
+      ],
+      "loads": {
+        "26.15.0": {
+          "lazy": {
+            "rc": 0,
+            "seconds": 0.23,
+            "log": "logs/published/bufferutil/0-26.15.0-LAZY.log",
+            "mode_control": "process.dlopen flags",
+            "undefined_symbol": null,
+            "abi_mismatch": false
+          },
+          "now": {
+            "rc": 0,
+            "seconds": 0.3,
+            "log": "logs/published/bufferutil/0-26.15.0-NOW.log",
+            "mode_control": "process.dlopen flags",
+            "undefined_symbol": null,
+            "abi_mismatch": false
+          }
+        },
+        "6.14.2": {
+          "lazy": {
+            "rc": 0,
+            "seconds": 0.09,
+            "log": "logs/published/bufferutil/0-6.14.2-LAZY.log",
+            "mode_control": "LD_BIND_NOW",
+            "undefined_symbol": null,
+            "abi_mismatch": false
+          },
+          "now": {
+            "rc": 0,
+            "seconds": 0.07,
+            "log": "logs/published/bufferutil/0-6.14.2-NOW.log",
+            "mode_control": "LD_BIND_NOW",
+            "undefined_symbol": null,
+            "abi_mismatch": false
+          }
+        },
+        "8.11.2": {
+          "lazy": {
+            "rc": 0,
+            "seconds": 0.07,
+            "log": "logs/published/bufferutil/0-8.11.2-LAZY.log",
+            "mode_control": "LD_BIND_NOW",
+            "undefined_symbol": null,
+            "abi_mismatch": false
+          },
+          "now": {
+            "rc": 0,
+            "seconds": 0.07,
+            "log": "logs/published/bufferutil/0-8.11.2-NOW.log",
+            "mode_control": "LD_BIND_NOW",
+            "undefined_symbol": null,
+            "abi_mismatch": false
+          }
+        }
+      }
+    }
+  ],
+  "artifact": "https://registry.npmjs.org/bufferutil/-/bufferutil-4.2.0.tgz",
+  "sha256": "5188503861441cf6431dc8343e63c677605c19cd3b1cf8b19c4fb381ce4a9094"
+}

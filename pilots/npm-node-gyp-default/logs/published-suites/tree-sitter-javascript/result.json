@@ -1,0 +1,31 @@
+{
+  "name": "tree-sitter-javascript",
+  "version": "0.25.0",
+  "cases": {
+    "lazy": {
+      "rc": 0,
+      "seconds": 0.16,
+      "log": "logs/published-suites/tree-sitter-javascript/lazy-test.log",
+      "matched_loads": [
+        "build/Release/tree-sitter-javascript.node"
+      ],
+      "status": "pass"
+    },
+    "eager": {
+      "rc": 0,
+      "seconds": 0.15,
+      "log": "logs/published-suites/tree-sitter-javascript/eager-test.log",
+      "matched_loads": [
+        "build/Release/tree-sitter-javascript.node"
+      ],
+      "status": "pass"
+    }
+  },
+  "install": {
+    "rc": 0,
+    "seconds": 1.15,
+    "log": "logs/published-suites/tree-sitter-javascript/install.log"
+  },
+  "artifact": "https://registry.npmjs.org/tree-sitter-javascript/-/tree-sitter-javascript-0.25.0.tgz",
+  "sha256": "6214ce23d03aba525ba8edd6ca7caf365c969f2c2dbfc353e376ca54507ffb92"
+}

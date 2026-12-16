@@ -1,0 +1,57 @@
+$ bash -c 'npm test'
+npm warn Unknown env config "jobs". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "nodedir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> argon2@0.45.2 test
+> node --test test.cjs
+
+▶ hash
+  ✔ hash with argon2i (82.928018ms)
+  ✔ argon2i with raw hash (108.078038ms)
+  ✔ hash with argon2d (120.207288ms)
+  ✔ argon2d with raw hash (124.53292ms)
+  ✔ hash with argon2id (94.354877ms)
+  ✔ argon2id with raw hash (110.390329ms)
+  ✔ with null in password (115.224982ms)
+  ✔ with raw hash, null in password (105.116087ms)
+  ✔ with associated data (101.335354ms)
+  ✔ with secret (108.221912ms)
+✔ hash (1073.926874ms)
+▶ set options
+  ✔ hash with time cost (114.626501ms)
+  ✔ hash with high time cost (0.61864ms)
+  ✔ hash with hash length (101.868341ms)
+  ✔ hash with high hash length (0.504312ms)
+  ✔ hash with memory cost (14.235087ms)
+  ✔ hash with high memory cost (0.151259ms)
+  ✔ hash with parallelism (154.544896ms)
+  ✔ hash with high parallelism (0.339327ms)
+  ✔ hash with all options (26.725445ms)
+✔ set options (414.492444ms)
+▶ needsRehash
+  ✔ needs rehash old version (116.118766ms)
+  ✔ needs rehash low memory cost (51.733825ms)
+  ✔ needs rehash low time cost (80.148673ms)
+✔ needsRehash (248.590059ms)
+▶ verify
+  ✔ verify correct password (246.451689ms)
+  ✔ verify wrong password (186.62273ms)
+  ✔ verify with null in password (198.340825ms)
+  ✔ verify with associated data (200.895989ms)
+  ✔ verify with secret (213.843459ms)
+  ✔ verify with options without secret (199.753358ms)
+  ✔ verify argon2d correct password (184.656156ms)
+  ✔ verify argon2d wrong password (214.889203ms)
+  ✔ verify argon2id correct password (210.34385ms)
+  ✔ verify argon2id wrong password (207.824945ms)
+  ✔ verify old hash format (9.232082ms)
+  ✔ verify invalid hash function (0.444908ms)
+✔ verify (2075.567865ms)
+ℹ tests 34
+ℹ suites 4
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3909.194053

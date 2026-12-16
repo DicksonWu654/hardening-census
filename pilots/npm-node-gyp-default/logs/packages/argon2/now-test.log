@@ -1,0 +1,57 @@
+$ bash -c 'npm test'
+npm warn Unknown env config "jobs". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "nodedir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> argon2@0.45.2 test
+> node --test test.cjs
+
+▶ hash
+  ✔ hash with argon2i (105.610304ms)
+  ✔ argon2i with raw hash (101.64622ms)
+  ✔ hash with argon2d (97.722886ms)
+  ✔ argon2d with raw hash (96.731114ms)
+  ✔ hash with argon2id (71.126697ms)
+  ✔ argon2id with raw hash (56.446633ms)
+  ✔ with null in password (60.124809ms)
+  ✔ with raw hash, null in password (64.695889ms)
+  ✔ with associated data (62.477137ms)
+  ✔ with secret (71.884944ms)
+✔ hash (791.392808ms)
+▶ set options
+  ✔ hash with time cost (91.254877ms)
+  ✔ hash with high time cost (0.742757ms)
+  ✔ hash with hash length (70.938859ms)
+  ✔ hash with high hash length (0.426143ms)
+  ✔ hash with memory cost (10.684092ms)
+  ✔ hash with high memory cost (0.374294ms)
+  ✔ hash with parallelism (144.38928ms)
+  ✔ hash with high parallelism (0.888515ms)
+  ✔ hash with all options (31.761081ms)
+✔ set options (352.727605ms)
+▶ needsRehash
+  ✔ needs rehash old version (127.234985ms)
+  ✔ needs rehash low memory cost (53.944299ms)
+  ✔ needs rehash low time cost (80.858864ms)
+✔ needsRehash (262.751629ms)
+▶ verify
+  ✔ verify correct password (218.336467ms)
+  ✔ verify wrong password (197.921481ms)
+  ✔ verify with null in password (196.517072ms)
+  ✔ verify with associated data (209.229954ms)
+  ✔ verify with secret (170.446057ms)
+  ✔ verify with options without secret (147.615062ms)
+  ✔ verify argon2d correct password (136.150781ms)
+  ✔ verify argon2d wrong password (147.487879ms)
+  ✔ verify argon2id correct password (121.41506ms)
+  ✔ verify argon2id wrong password (151.055945ms)
+  ✔ verify old hash format (15.303173ms)
+  ✔ verify invalid hash function (0.71812ms)
+✔ verify (1714.179832ms)
+ℹ tests 34
+ℹ suites 4
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3287.788356

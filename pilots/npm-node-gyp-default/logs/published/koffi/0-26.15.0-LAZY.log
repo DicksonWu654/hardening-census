@@ -1,0 +1,5 @@
+$ /trial/node/node-v26.15.0-linux-x64/bin/node -e 'var fs=require('"'"'fs'"'"'), path=process.argv[1], mode=process.argv[2];
+var m=new (require('"'"'module'"'"'))(path,module);
+process.dlopen(m,path,require('"'"'os'"'"').constants.dlopen['"'"'RTLD_'"'"'+mode]);
+console.log(JSON.stringify({node:process.version,napi:process.versions.napi,modules:process.versions.modules,exports:Object.keys(m.exports)}));' /trial/published/koffi/package/linux_x64/koffi.node LAZY
+{"node":"v26.15.0","napi":"10","modules":"147","exports":["config","stats","struct","pack","union","Union","opaque","pointer","disposable","array","proto","enumeration","alias","type","sizeof","alignof","offsetof","load","in","out","inout","alloc","free","register","unregister","as","address","call","encode","view","decode","reset","errno","os","extension","LibraryHandle","TypeObject","types","node","version"]}

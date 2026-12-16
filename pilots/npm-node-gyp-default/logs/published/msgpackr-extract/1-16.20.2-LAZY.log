@@ -1,0 +1,5 @@
+$ /trial/published/msgpackr-extract/node-v16.20.2-linux-x64/bin/node -e 'var fs=require('"'"'fs'"'"'), path=process.argv[1], mode=process.argv[2];
+var m=new (require('"'"'module'"'"'))(path,module);
+process.dlopen(m,path,require('"'"'os'"'"').constants.dlopen['"'"'RTLD_'"'"'+mode]);
+console.log(JSON.stringify({node:process.version,napi:process.versions.napi,modules:process.versions.modules,exports:Object.keys(m.exports)}));' /trial/published/msgpackr-extract/package/node.napi.glibc.node LAZY
+{"node":"v16.20.2","napi":"8","modules":"93","exports":[]}

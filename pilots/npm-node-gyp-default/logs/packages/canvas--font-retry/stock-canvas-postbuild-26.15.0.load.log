@@ -1,0 +1,20 @@
+$ /trial/node/node-v26.15.0-linux-x64/bin/node -e 'var a=require(process.argv[1]); console.log(JSON.stringify({node:process.version,napi:process.versions.napi,modules:process.versions.modules,exports:Object.keys(a)}))' /trial/builds/canvas--font-retry/build/Release/canvas-postbuild.node
+node:internal/modules/cjs/loader:2135
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: Module did not self-register: '/trial/builds/canvas--font-retry/build/Release/canvas-postbuild.node'.
+    at Object..node (node:internal/modules/cjs/loader:2135:18)
+    at Module.load (node:internal/modules/cjs/loader:1690:32)
+    at Module._load (node:internal/modules/cjs/loader:1480:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1713:12)
+    at require (node:internal/modules/helpers:332:16)
+    at [eval]:1:7
+    at runScriptInThisContext (node:internal/vm:219:10)
+    at node:internal/process/execution:485:12
+    at [eval]-wrapper:6:24 {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v26.15.0

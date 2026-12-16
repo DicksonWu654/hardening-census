@@ -1,0 +1,16 @@
+$ /trial/node/node-v10.0.0-linux-x64/bin/node -e 'var a=require(process.argv[1]); console.log(JSON.stringify({node:process.version,napi:process.versions.napi,modules:process.versions.modules,exports:Object.keys(a)}))' /trial/builds/keccak/build/Release/addon.node
+internal/modules/cjs/loader.js:707
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: Module did not self-register.
+    at Object.Module._extensions..node (internal/modules/cjs/loader.js:707:18)
+    at Module.load (internal/modules/cjs/loader.js:589:32)
+    at tryModuleLoad (internal/modules/cjs/loader.js:528:12)
+    at Function.Module._load (internal/modules/cjs/loader.js:520:3)
+    at Module.require (internal/modules/cjs/loader.js:626:17)
+    at require (internal/modules/cjs/helpers.js:20:18)
+    at [eval]:1:7
+    at Script.runInThisContext (vm.js:91:20)
+    at Object.runInThisContext (vm.js:298:38)
+    at Object.<anonymous> ([eval]-wrapper:6:22)

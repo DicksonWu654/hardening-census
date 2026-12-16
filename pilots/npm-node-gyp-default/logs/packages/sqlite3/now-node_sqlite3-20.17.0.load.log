@@ -1,0 +1,2 @@
+$ /trial/node/node-v20.17.0-linux-x64/bin/node -e 'var a=require(process.argv[1]); console.log(JSON.stringify({node:process.version,napi:process.versions.napi,modules:process.versions.modules,exports:Object.keys(a)}))' /trial/builds/sqlite3/build/Release/node_sqlite3.node
+timeout: the monitored command dumped core

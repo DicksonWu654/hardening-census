@@ -1,0 +1,1029 @@
+{
+  "source": {
+    "id": "argon2",
+    "name": "argon2",
+    "version": "0.45.2",
+    "repo": "ranisalt/node-argon2",
+    "revision": "23b62102615421ef49618ed3307870f868a38852",
+    "url": "https://codeload.github.com/ranisalt/node-argon2/tar.gz/23b62102615421ef49618ed3307870f868a38852",
+    "engines": {
+      "node": ">=16.17.0"
+    },
+    "registry_integrity": "sha512-41gOiSQBpQf+7H7HyLZbUqRZxrNk5ps39TsJKILjWuOyAOialUkztuIVL/Y/l+n5iSA2C4/jFg3FUYso/cX7TA==",
+    "sha256": "4c09df5420247790c909e424a298236a3d10a0c7b48d2fe791b204df86af2a61",
+    "gitmodules": "[submodule \"argon2\"]\n\tpath = argon2\n\turl = https://github.com/P-H-C/phc-winner-argon2.git\n",
+    "binding_gyp": [
+      "binding.gyp"
+    ],
+    "submodules": [
+      {
+        "path": "argon2",
+        "revision": "62358ba2123abd17fccf2a108a301d4b52c01a7c",
+        "url": "https://codeload.github.com/P-H-C/phc-winner-argon2/tar.gz/62358ba2123abd17fccf2a108a301d4b52c01a7c",
+        "archive": "argon2--argon2.tgz",
+        "sha256": "d177732879114c07a5ab7e6533e61d2c9dff204044335537c89ed16e7d3e4e2f"
+      }
+    ]
+  },
+  "configuration": {
+    "old": "16.17.0",
+    "env": {
+      "GYP_DEFINES": "napi_build_version=8",
+      "ZERO_AR_DATE": "1"
+    },
+    "prepare": "npm run prepare"
+  },
+  "headers": "26.15.0",
+  "arms": {
+    "stock": {
+      "binaries": [
+        {
+          "path": "build/Release/argon2.node",
+          "sha256": "5fd476baf606d5d5cd8fff156c5f4c153d52fccaca83d73b90eb6b4a2f04cbf3",
+          "gnu_relro": true,
+          "bind_now": false,
+          "node_api": true,
+          "jump_slots": [
+            "_Unwind_Resume@GCC_3.0",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_assignERKS4_",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEC1IS3_EEPKcRKS3_",
+            "_ZNSt9exceptionD2Ev@GLIBCXX_3.4",
+            "_ZSt17__throw_bad_allocv@GLIBCXX_3.4",
+            "_ZSt19__throw_logic_errorPKc@GLIBCXX_3.4",
+            "_ZSt20__throw_length_errorPKc@GLIBCXX_3.4",
+            "_ZdaPv@GLIBCXX_3.4",
+            "_ZdlPvm@CXXABI_1.3.9",
+            "_Znam@GLIBCXX_3.4",
+            "_Znwm@GLIBCXX_3.4",
+            "__cxa_allocate_exception@CXXABI_1.3",
+            "__cxa_begin_catch@CXXABI_1.3",
+            "__cxa_end_catch@CXXABI_1.3",
+            "__cxa_free_exception@CXXABI_1.3",
+            "__cxa_throw@CXXABI_1.3",
+            "__cxa_throw_bad_array_new_length@CXXABI_1.3.8",
+            "__explicit_bzero_chk@GLIBC_2.25",
+            "calloc@GLIBC_2.2.5",
+            "free@GLIBC_2.2.5",
+            "malloc@GLIBC_2.2.5",
+            "memcpy@GLIBC_2.14",
+            "memset@GLIBC_2.2.5",
+            "napi_add_finalizer",
+            "napi_call_function",
+            "napi_close_escapable_handle_scope",
+            "napi_close_handle_scope",
+            "napi_coerce_to_number",
+            "napi_create_async_work",
+            "napi_create_buffer_copy",
+            "napi_create_error",
+            "napi_create_function",
+            "napi_create_object",
+            "napi_create_promise",
+            "napi_create_reference",
+            "napi_create_string_latin1",
+            "napi_create_string_utf8",
+            "napi_create_type_error",
+            "napi_define_properties",
+            "napi_delete_async_work",
+            "napi_delete_reference",
+            "napi_escape_handle",
+            "napi_fatal_error",
+            "napi_get_and_clear_last_exception",
+            "napi_get_cb_info",
+            "napi_get_last_error_info",
+            "napi_get_named_property",
+            "napi_get_property",
+            "napi_get_reference_value",
+            "napi_get_typedarray_info",
+            "napi_get_value_string_utf8",
+            "napi_get_value_uint32",
+            "napi_has_property",
+            "napi_is_exception_pending",
+            "napi_open_escapable_handle_scope",
+            "napi_open_handle_scope",
+            "napi_queue_async_work",
+            "napi_reject_deferred",
+            "napi_resolve_deferred",
+            "napi_set_named_property",
+            "napi_throw",
+            "napi_typeof",
+            "pthread_create@GLIBC_2.34",
+            "pthread_exit@GLIBC_2.2.5",
+            "pthread_join@GLIBC_2.34",
+            "strlen@GLIBC_2.2.5"
+          ],
+          "needed": [
+            "libstdc++.so.6",
+            "libgcc_s.so.1",
+            "libc.so.6"
+          ],
+          "undefined": [
+            [
+              "_ITM_deregisterTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_ITM_registerTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_Unwind_Resume",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZNSt9exceptionD2Ev",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZSt17__throw_bad_allocv",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZSt19__throw_logic_errorPKc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZSt20__throw_length_errorPKc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv117__class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv120__si_class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv121__vmi_class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZdaPv",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZdlPvm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_Znam",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_Znwm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_allocate_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_begin_catch",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_end_catch",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_finalize",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_free_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_pure_virtual",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_throw",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_throw_bad_array_new_length",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__explicit_bzero_chk",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__gmon_start__",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__gxx_personality_v0",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "calloc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "free",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "malloc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "memcpy",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "memset",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_add_finalizer",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_call_function",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_close_escapable_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_close_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_coerce_to_number",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_async_work",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_buffer_copy",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_function",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_object",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_promise",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_reference",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_string_latin1",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_string_utf8",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_type_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_define_properties",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_delete_async_work",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_delete_reference",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_escape_handle",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_fatal_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_and_clear_last_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_cb_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_last_error_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_named_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_reference_value",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_typedarray_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_value_string_utf8",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_value_uint32",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_has_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_is_exception_pending",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_open_escapable_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_open_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_queue_async_work",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_reject_deferred",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_resolve_deferred",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_set_named_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_throw",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_typeof",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "pthread_create",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "pthread_exit",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "pthread_join",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "strlen",
+              "GLOBAL",
+              "DEFAULT"
+            ]
+          ],
+          "loads": {
+            "16.17.0": {
+              "rc": 0,
+              "seconds": 0.05,
+              "log": "logs/packages/argon2/stock-argon2-16.17.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false,
+              "forced_now": {
+                "rc": 0,
+                "seconds": 0.05,
+                "log": "logs/packages/argon2/stock-argon2-16.17.0.forced-now.log",
+                "undefined_symbol": null,
+                "abi_mismatch": false
+              }
+            },
+            "26.15.0": {
+              "rc": 0,
+              "seconds": 0.04,
+              "log": "logs/packages/argon2/stock-argon2-26.15.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false,
+              "forced_now": {
+                "rc": 0,
+                "seconds": 0.04,
+                "log": "logs/packages/argon2/stock-argon2-26.15.0.forced-now.log",
+                "undefined_symbol": null,
+                "abi_mismatch": false
+              }
+            }
+          }
+        }
+      ],
+      "build": {
+        "rc": 0,
+        "seconds": 3.5,
+        "log": "logs/packages/argon2/stock-build.log"
+      },
+      "suite": {
+        "rc": 0,
+        "seconds": 4.11,
+        "log": "logs/packages/argon2/stock-test.log",
+        "matched_loads": [
+          "build/Release/argon2.node"
+        ],
+        "status": "pass"
+      }
+    },
+    "now": {
+      "binaries": [
+        {
+          "path": "build/Release/argon2.node",
+          "sha256": "92df050dffe7c313f01d29db162a20af580ac35d5ae8b9c652e155f8190e11e4",
+          "gnu_relro": true,
+          "bind_now": true,
+          "node_api": true,
+          "jump_slots": [
+            "_Unwind_Resume@GCC_3.0",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_assignERKS4_",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEC1IS3_EEPKcRKS3_",
+            "_ZNSt9exceptionD2Ev@GLIBCXX_3.4",
+            "_ZSt17__throw_bad_allocv@GLIBCXX_3.4",
+            "_ZSt19__throw_logic_errorPKc@GLIBCXX_3.4",
+            "_ZSt20__throw_length_errorPKc@GLIBCXX_3.4",
+            "_ZdaPv@GLIBCXX_3.4",
+            "_ZdlPvm@CXXABI_1.3.9",
+            "_Znam@GLIBCXX_3.4",
+            "_Znwm@GLIBCXX_3.4",
+            "__cxa_allocate_exception@CXXABI_1.3",
+            "__cxa_begin_catch@CXXABI_1.3",
+            "__cxa_end_catch@CXXABI_1.3",
+            "__cxa_free_exception@CXXABI_1.3",
+            "__cxa_throw@CXXABI_1.3",
+            "__cxa_throw_bad_array_new_length@CXXABI_1.3.8",
+            "__explicit_bzero_chk@GLIBC_2.25",
+            "calloc@GLIBC_2.2.5",
+            "free@GLIBC_2.2.5",
+            "malloc@GLIBC_2.2.5",
+            "memcpy@GLIBC_2.14",
+            "memset@GLIBC_2.2.5",
+            "napi_add_finalizer",
+            "napi_call_function",
+            "napi_close_escapable_handle_scope",
+            "napi_close_handle_scope",
+            "napi_coerce_to_number",
+            "napi_create_async_work",
+            "napi_create_buffer_copy",
+            "napi_create_error",
+            "napi_create_function",
+            "napi_create_object",
+            "napi_create_promise",
+            "napi_create_reference",
+            "napi_create_string_latin1",
+            "napi_create_string_utf8",
+            "napi_create_type_error",
+            "napi_define_properties",
+            "napi_delete_async_work",
+            "napi_delete_reference",
+            "napi_escape_handle",
+            "napi_fatal_error",
+            "napi_get_and_clear_last_exception",
+            "napi_get_cb_info",
+            "napi_get_last_error_info",
+            "napi_get_named_property",
+            "napi_get_property",
+            "napi_get_reference_value",
+            "napi_get_typedarray_info",
+            "napi_get_value_string_utf8",
+            "napi_get_value_uint32",
+            "napi_has_property",
+            "napi_is_exception_pending",
+            "napi_open_escapable_handle_scope",
+            "napi_open_handle_scope",
+            "napi_queue_async_work",
+            "napi_reject_deferred",
+            "napi_resolve_deferred",
+            "napi_set_named_property",
+            "napi_throw",
+            "napi_typeof",
+            "pthread_create@GLIBC_2.34",
+            "pthread_exit@GLIBC_2.2.5",
+            "pthread_join@GLIBC_2.34",
+            "strlen@GLIBC_2.2.5"
+          ],
+          "needed": [
+            "libstdc++.so.6",
+            "libgcc_s.so.1",
+            "libc.so.6"
+          ],
+          "undefined": [
+            [
+              "_ITM_deregisterTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_ITM_registerTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_Unwind_Resume",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZNSt9exceptionD2Ev",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZSt17__throw_bad_allocv",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZSt19__throw_logic_errorPKc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZSt20__throw_length_errorPKc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv117__class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv120__si_class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv121__vmi_class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZdaPv",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZdlPvm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_Znam",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_Znwm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_allocate_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_begin_catch",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_end_catch",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_finalize",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_free_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_pure_virtual",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_throw",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_throw_bad_array_new_length",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__explicit_bzero_chk",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__gmon_start__",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__gxx_personality_v0",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "calloc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "free",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "malloc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "memcpy",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "memset",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_add_finalizer",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_call_function",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_close_escapable_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_close_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_coerce_to_number",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_async_work",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_buffer_copy",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_function",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_object",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_promise",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_reference",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_string_latin1",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_string_utf8",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_type_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_define_properties",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_delete_async_work",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_delete_reference",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_escape_handle",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_fatal_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_and_clear_last_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_cb_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_last_error_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_named_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_reference_value",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_typedarray_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_value_string_utf8",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_value_uint32",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_has_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_is_exception_pending",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_open_escapable_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_open_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_queue_async_work",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_reject_deferred",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_resolve_deferred",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_set_named_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_throw",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_typeof",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "pthread_create",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "pthread_exit",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "pthread_join",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "strlen",
+              "GLOBAL",
+              "DEFAULT"
+            ]
+          ],
+          "loads": {
+            "16.17.0": {
+              "rc": 0,
+              "seconds": 0.05,
+              "log": "logs/packages/argon2/now-argon2-16.17.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false
+            },
+            "26.15.0": {
+              "rc": 0,
+              "seconds": 0.04,
+              "log": "logs/packages/argon2/now-argon2-26.15.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false
+            }
+          }
+        }
+      ],
+      "build": {
+        "rc": 0,
+        "seconds": 2.78,
+        "log": "logs/packages/argon2/now-build.log"
+      },
+      "suite": {
+        "rc": 0,
+        "seconds": 3.53,
+        "log": "logs/packages/argon2/now-test.log",
+        "matched_loads": [
+          "build/Release/argon2.node"
+        ],
+        "status": "pass"
+      }
+    }
+  },
+  "source_package_version": "0.45.2",
+  "install": {
+    "rc": 0,
+    "seconds": 1.6,
+    "log": "logs/packages/argon2/install.log"
+  },
+  "dependency_lock_sha256": "ee827bc023cbe37cfaef8607978258522e623c1e3563d09a13fac8d275acbabc",
+  "prepare": {
+    "rc": 0,
+    "seconds": 0.3,
+    "log": "logs/packages/argon2/prepare.log"
+  }
+}

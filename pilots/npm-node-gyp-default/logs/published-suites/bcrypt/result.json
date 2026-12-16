@@ -1,0 +1,31 @@
+{
+  "name": "bcrypt",
+  "version": "6.0.0",
+  "cases": {
+    "lazy": {
+      "rc": 0,
+      "seconds": 6.08,
+      "log": "logs/published-suites/bcrypt/lazy-test.log",
+      "matched_loads": [
+        "build/Release/bcrypt_lib.node"
+      ],
+      "status": "pass"
+    },
+    "eager": {
+      "rc": 0,
+      "seconds": 6.01,
+      "log": "logs/published-suites/bcrypt/eager-test.log",
+      "matched_loads": [
+        "build/Release/bcrypt_lib.node"
+      ],
+      "status": "pass"
+    }
+  },
+  "install": {
+    "rc": 0,
+    "seconds": 2.14,
+    "log": "logs/published-suites/bcrypt/install.log"
+  },
+  "artifact": "https://registry.npmjs.org/bcrypt/-/bcrypt-6.0.0.tgz",
+  "sha256": "3b2478cda06f066c744e06cd0b68f55e14cc546c19ee2b80be600dfc65b5ae20"
+}

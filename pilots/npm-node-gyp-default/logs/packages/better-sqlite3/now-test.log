@@ -1,0 +1,480 @@
+$ bash -c 'npm test'
+npm warn Unknown env config "jobs". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "nodedir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "target". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> better-sqlite3@13.2.0 test
+> mocha --exit --slow=75 --timeout=5000
+
+
+
+  SqliteError
+    ✔ should be a subclass of Error
+    ✔ should have the correct name
+    ✔ should accept two arguments for setting the message and error code
+    ✔ should capture stack traces
+
+  entrypoints
+    ✔ publishes a statically-bound entrypoint for the current platform
+    ✔ rejects nativeBinding from statically-bound entrypoints
+    ✔ keeps detection and compilation out of static entrypoint graphs
+
+  new Database()
+    ✔ should throw when given invalid argument types
+    ✔ should throw when boolean options are provided as non-booleans
+    ✔ should allow anonymous temporary databases to be created
+    ✔ should allow anonymous in-memory databases to be created
+    ✔ should allow disk-bound databases to be created
+    ✔ should allow readonly database connections to be created
+    ✔ should not allow the "readonly" option for in-memory databases
+    ✔ should accept the "fileMustExist" option
+    ✔ should accept the "timeout" option
+    ✔ should accept the "nativeBinding" option
+    ✔ should throw an Error if the directory does not exist
+    ✔ should have a proper prototype chain
+    ✔ should work properly when called as a function
+    ✔ should work properly when subclassed
+
+  Database#close()
+    ✔ should cause db.open to return false
+    ✔ should return the database object
+    ✔ should prevent any further database operations
+    ✔ should prevent any existing statements from running (67ms)
+    ✔ should delete the database's associated temporary files (49ms)
+
+  Database#pragma()
+    ✔ should throw an exception if a string is not provided
+    ✔ should throw an exception if boolean options are provided as non-booleans
+    ✔ should throw an exception if invalid/redundant SQL is provided
+    ✔ should execute the pragma, returning rows of results
+    ✔ should optionally return simpler results
+    ✔ should obey PRAGMA changes
+    ✔ should respect readonly connections
+    ✔ should return undefined if no rows exist and simpler results are desired
+
+  Database#prepare()
+    ✔ should throw an exception if a string is not provided
+    ✔ should throw an exception if invalid SQL is provided
+    ✔ should throw an exception if no statements are provided
+    ✔ should throw an exception if more than one statement is provided
+    ✔ should create a prepared Statement object
+    ✔ should create a prepared Statement object with just an expression
+    ✔ should set the correct values for "reader" and "readonly"
+    ✔ should create a prepared Statement object ignoring trailing comments and whitespace
+
+  Database#exec()
+    ✔ should throw an exception if a string is not provided
+    ✔ should throw an exception if invalid SQL is provided
+    ✔ should obey the restrictions of readonly mode
+    ✔ should execute the SQL, returning the database object itself (59ms)
+
+  Database#explain()
+    ✔ should throw an exception if a string is not provided
+    ✔ should throw an exception if invalid SQL is provided
+    ✔ should return the bytecode program as an array of rows
+    ✔ should explain statements with unbound parameters
+    ✔ should explain statements with multiple unbound parameters
+    ✔ should return the query plan when prefixed with QUERY PLAN
+
+  new Database(fd)
+    ✔ should throw when given invalid file descriptor numbers
+    ✔ should require the "journalFd" option
+    ✔ should open a database from file descriptors
+    ✔ should open an existing database (49ms)
+    ✔ should not take ownership of the file descriptors
+    ✔ should throw when a file descriptor is not open
+    ✔ should throw when a file descriptor is not a regular file
+    ✔ should throw when a file descriptor is not readable
+    ✔ should throw when a file descriptor is in append mode
+    ✔ should throw when both file descriptors refer to the same file
+    ✔ should throw when a file has already been deleted
+    ✔ should require the "readonly" option for read-only file descriptors (44ms)
+    ✔ should respect the "readonly" option for writable file descriptors
+    ✔ should throw when the database is in WAL mode
+    ✔ should not allow WAL mode
+    ✔ should never delete the journal file (47ms)
+    ✔ should support transactions and rollbacks (50ms)
+    ✔ should allow attaching path-based databases (44ms)
+    ✔ should not allow transactions that write to multiple databases
+    ✔ should not allow attaching other file descriptor databases by name
+    ✔ should not allow different journal files for the same database
+    when a file is deleted or replaced
+      ✔ should fail closed if the database file is deleted
+      ✔ should fail closed if the database file is replaced
+      ✔ should fail closed if the journal file is deleted
+      ✔ should fail closed if the journal file is replaced
+      ✔ should fail closed if a path-based connection deletes the journal (53ms)
+      ✔ should fail closed if the journal is deleted during a read transaction (99ms)
+      ✔ should not attach an unreported error message to an unrelated error
+    crash recovery
+      ✔ should be performed by file descriptor connections (163ms)
+      ✔ should be performed by path-based connections (250ms)
+      ✔ should not be performed by readonly connections (183ms)
+    locking
+      ✔ should coordinate between connections sharing file descriptors (39ms)
+      ✔ should allow writes after a read-only connection opens the database first
+      ✔ should coordinate with path-based connections in other processes (79ms)
+      ✔ should coordinate between processes using separately opened file descriptors (92ms)
+      ✔ should coordinate between processes using file descriptors inherited from the same open() call (88ms)
+
+  Statement#run()
+    ✔ should work with CREATE TABLE
+    ✔ should work with CREATE TABLE IF NOT EXISTS
+    ✔ should work with SELECT
+    ✔ should work with INSERT INTO (116ms)
+    ✔ should work with UPDATE (177ms)
+    ✔ should work with DELETE FROM (226ms)
+    ✔ should work with BEGIN and COMMIT (144ms)
+    ✔ should work with DROP TABLE (183ms)
+    ✔ should throw an exception for failed constraints (325ms)
+    ✔ should allow ad-hoc transactions (126ms)
+    ✔ should not count changes from indirect mechanisms (114ms)
+    ✔ should count accurate DELETE changes when a dropped table has side effects (128ms)
+    ✔ should obey the restrictions of readonly mode
+    ✔ should accept bind parameters (260ms)
+
+  Statement#get()
+    ✔ should throw an exception when used on a statement that returns no data
+    ✔ should return the first matching row
+    ✔ should work with RETURNING clause
+    ✔ should obey the current pluck and expand settings
+    ✔ should return undefined when no rows were found
+    ✔ should accept bind parameters
+
+  Statement#all()
+    ✔ should throw an exception when used on a statement that returns no data
+    ✔ should return an array of every matching row
+    ✔ should work with RETURNING clause
+    ✔ should obey the current pluck and expand settings
+    ✔ should return an empty array when no rows were found
+    ✔ should accept bind parameters
+
+  Statement#iterate()
+    ✔ should throw an exception when used on a statement that returns no data
+    ✔ should return an iterator over each matching row
+    ✔ should work with RETURNING clause
+    ✔ should obey the current pluck and expand settings
+    ✔ should close the iterator when throwing in a for-of loop
+    ✔ should close the iterator when using break in a for-of loop
+    ✔ should return an empty iterator when no rows were found
+    ✔ should accept bind parameters
+
+  Statement#bind()
+    ✔ should permanently bind the given parameters (62ms)
+    ✔ should not allow you to bind temporary parameters afterwards
+    ✔ should throw an exception when invoked twice on the same statement
+    ✔ should throw an exception when invalid parameters are given
+    ✔ should not treat class instances as plain objects
+    ✔ should not treat class instances from other realms as plain objects
+    ✔ should recognize plain objects created in other realms (58ms)
+    ✔ should propagate exceptions thrown while accessing array/object members
+    ✔ should properly bind empty buffers
+    ✔ should properly bind empty strings
+
+  Statement#columns()
+    ✔ should throw an exception if invoked on a non-reader statement
+    ✔ should return an array of column descriptors
+    ✔ should not return stale column descriptors after being recompiled
+
+  Statement#toString()
+    ✔ should return the source SQL for a statement with no parameters
+    ✔ should return the source SQL when parameters have not been bound
+    ✔ should not use temporary parameters passed to execution methods
+    ✔ should return the expanded SQL after parameters are bound
+    ✔ should expand NULL and blob parameters
+    ✔ should return the source SQL when bound with no parameters
+    ✔ should return the source SQL after the database is closed
+    ✔ should be used when coercing a statement to a string
+
+  Database#transaction()
+    ✔ should throw an exception if a function is not provided
+    ✔ should return a new transaction function
+    transaction function
+      ✔ should execute the wrapped function
+      ✔ should execute within an isolated transaction
+      ✔ should rollback the transaction if an exception is thrown
+      ✔ should work when nested within other transaction functions (42ms)
+      ✔ should be able to perform partial rollbacks when nested
+      ✔ should work when the transaction is rolled back internally (46ms)
+
+  Database#pragma('wal_checkpoint(RESTART)')
+    when used without a specified database
+      ✔ every insert should increase the size of the WAL file
+      ✔ inserts after a checkpoint should NOT increase the size of the WAL file (75ms)
+    when used on a specific database
+      ✔ every insert should increase the size of the WAL file (89ms)
+      ✔ inserts after a checkpoint should NOT increase the size of the WAL file
+
+  Database#function()
+    ✔ should throw an exception if the correct arguments are not provided
+    ✔ should throw an exception if boolean options are provided as non-booleans
+    ✔ should throw an exception if the provided name is empty
+    ✔ should throw an exception if function.length is invalid
+    ✔ should register the given function and return the database object
+    ✔ should enable the registered function to be executed from SQL
+    ✔ should use a strict number of arguments by default
+    ✔ should accept a "varargs" option
+    ✔ should cause the function to throw when returning an invalid value
+    ✔ should propagate exceptions thrown in the registered function
+    ✔ should close a statement iterator that caused its function to throw (72ms)
+    ✔ should be able to register multiple functions with the same name
+    ✔ should not be able to affect bound buffers mid-query
+    should not affect external environment
+      ✔ busy state
+      ✔ was_js_error state (59ms)
+
+  Database#aggregate()
+    ✔ should throw an exception if the correct arguments are not provided
+    ✔ should throw an exception if boolean options are provided as non-booleans
+    ✔ should throw an exception if function options are provided as non-fns
+    ✔ should throw an exception if the provided name is empty
+    ✔ should throw an exception if step.length or inverse.length is invalid
+    ✔ should register an aggregate function and return the database object
+    ✔ should enable the registered aggregate function to be executed from SQL
+    ✔ should use a strict number of arguments by default
+    ✔ should accept a "varargs" option
+    ✔ should accept an optional start value
+    ✔ should accept an optional start() function
+    ✔ should not change the aggregate value when step() returns undefined
+    ✔ should accept a result() transformer function
+    ✔ should interpret undefined as null within a result() function
+    ✔ should accept an inverse() function to support aggregate window functions
+    ✔ should not change the aggregate value when inverse() returns undefined
+    ✔ should potentially call result() multiple times for window functions
+    ✔ should infer argument count from the greater of step() and inverse()
+    ✔ should throw an exception if the database is busy
+    ✔ should cause the database to become busy when executing the aggregate
+    ✔ should cause the aggregate to throw when returning an invalid value
+    ✔ should close a statement iterator that caused its aggregate to throw (1058ms)
+    ✔ should be able to register multiple aggregates with the same name
+    ✔ should not be able to affect bound buffers mid-query
+    should propagate exceptions
+      ✔ thrown in the start() function
+      ✔ thrown in the step() function
+      ✔ thrown in the inverse() function
+      ✔ thrown in the result() function
+      ✔ thrown due to returning an invalid value
+    should not affect external environment
+      ✔ busy state
+      ✔ was_js_error state (59ms)
+
+  Database#table()
+    ✔ should throw an exception if the correct arguments are not provided
+    ✔ should throw an exception if boolean options are provided as non-booleans
+    ✔ should throw an exception if the "columns" option is invalid
+    ✔ should throw an exception if the "parameters" option is invalid
+    ✔ should reject non-string parameters even if Array.prototype.every is polluted
+    ✔ should throw an exception if the "rows" option is invalid
+    ✔ should throw an exception if the provided name is empty
+    ✔ should throw an exception if generator.length is invalid
+    ✔ should register a virtual table and return the database object
+    ✔ should enable the registered virtual table to be queried from SQL
+    ✔ should infer parameters for the virtual table
+    ✔ should accept explicit parameters for the virtual table
+    ✔ should accept a large number of parameters for the virtual table
+    ✔ should correctly handle arguments even when used out of order
+    ✔ should correctly handle arguments that are constrained to other arguments
+    ✔ should throw an exception if the database is busy
+    ✔ should cause the database to become busy when querying the virtual table
+    ✔ should cause the virtual table to throw when yielding an invalid value
+    ✔ should allow arrays to be yielded as rows
+    ✔ should allow objects to be yielded as rows
+    ✔ should throw an exception if an invalid array is yielded
+    ✔ should throw an exception if an invalid object is yielded
+    ✔ should automatically assign rowids without affecting yielded objects
+    ✔ should be driven by stmt.iterate() one row at a time
+    ✔ should throw an exception if preparing a statement that uses an unsupported operator on a parameter
+    ✔ should properly escape column and parameter names
+    ✔ should not allow CREATE VIRTUAL TABLE statements by default
+    ✔ should support CREATE VIRTUAL TABLE statements by accepting a factory function (72ms)
+    ✔ should correctly handle omitted arguments in any order
+    ✔ should not call the generator function if any arguments are NULL
+    ✔ should close a statement iterator that caused a virtual table to throw (105ms)
+    ✔ should not be able to affect bound buffers mid-query
+    ✔ should correctly handle limit and offset clause
+    should propagate exceptions
+      ✔ thrown in the factory function
+      ✔ thrown in the rows() function (290ms)
+      ✔ thrown due to yielding an invalid value
+    should not affect external environment
+      ✔ busy state
+      ✔ was_js_error state (68ms)
+
+  Database#loadExtension()
+    ✔ should throw an exception if a string argument is not given
+    ✔ should throw an exception if the database is busy
+    ✔ should throw an exception if the extension is not found
+    ✔ should register the specified extension
+    ✔ should not allow registering extensions with SQL
+
+  Database#backup()
+    ✔ should be rejected when destination is not a string
+    ✔ should not allow an empty destination string
+    ✔ should not allow a :memory: destination
+    ✔ should backup the database and fulfill the returned promise
+    ✔ should be rejected if the directory does not exist
+    ✔ should be rejected if a database cannot be opened at the destination
+    ✔ should accept the "attached" option (41ms)
+    ✔ should accept the "progress" option (55ms)
+    ✔ should allow control over transfer sizes via the progress callback (81ms)
+    ✔ should be aborted if an error is thrown inside the progress callback
+    ✔ should be aborted if the progress callback returns a non-number
+    ✔ should rollback an aborted backup file if it was not newly created (58ms)
+    ✔ should delete an aborted backup file if it was newly created
+    ✔ should be aborted if the connection is closed during a backup
+
+  Database#serialize()
+    ✔ should serialize the database and return a buffer (45ms)
+    ✔ should return a buffer that can be used by the Database constructor (71ms)
+    ✔ should accept the "attached" option
+    ✔ should return a buffer that can be opened with the "readonly" option
+    ✔ should work with an empty database
+
+  BigInts
+    ✔ should bind to prepared statements (200ms)
+    ✔ should be allowed as a return value in user-defined functions
+    ✔ should get returned by operations after setting .safeIntegers() (269ms)
+    ✔ should get passed to functions defined with the "safeIntegers" option
+    ✔ should get passed to aggregates defined with the "safeIntegers" option
+    ✔ should get passed to virtual tables defined with the "safeIntegers" option
+    ✔ should respect the default setting on the database (41ms)
+
+  node::AtExit()
+    ✔ should close all databases when the process exits gracefully (253ms)
+
+  integrity checks
+    Database#prepare()
+      ✔ while iterating (allowed)
+      ✔ while busy (blocked)
+      ✔ while closed (blocked)
+    Database#exec()
+      ✔ while iterating (blocked)
+      ✔ while busy (blocked) (47ms)
+      ✔ while closed (blocked)
+    Database#pragma()
+      ✔ while iterating (blocked)
+      ✔ while busy (blocked)
+      ✔ while closed (blocked)
+    Database#pragma('wal_checkpoint(RESTART)')
+      ✔ while iterating (blocked)
+      ✔ while busy (blocked)
+      ✔ while closed (blocked)
+    Database#backup()
+      ✔ while iterating (allowed) (210ms)
+      ✔ while busy (allowed) (215ms)
+      ✔ while closed (blocked)
+    Database#function()
+      ✔ while iterating (blocked)
+      ✔ while busy (blocked)
+      ✔ while closed (blocked)
+    Database#aggregate()
+      ✔ while iterating (blocked)
+      ✔ while busy (blocked)
+      ✔ while closed (blocked)
+    Database#table()
+      ✔ while iterating (blocked)
+      ✔ while busy (blocked)
+      ✔ while closed (blocked)
+    Database#loadExtension()
+      ✔ while iterating (blocked)
+      ✔ while busy (blocked)
+      ✔ while closed (blocked)
+    Database#close()
+      ✔ while iterating (blocked)
+      ✔ while busy (blocked)
+      ✔ while closed (allowed)
+    Database#defaultSafeIntegers()
+      ✔ while iterating (allowed)
+      ✔ while busy (allowed)
+      ✔ while closed (allowed)
+    Database#open
+      ✔ while iterating (allowed)
+      ✔ while busy (allowed)
+      ✔ while closed (allowed)
+    Database#inTransaction
+      ✔ while iterating (allowed)
+      ✔ while busy (allowed)
+      ✔ while closed (allowed)
+    Statement#run()
+      ✔ while iterating (blocked) (71ms)
+      ✔ while busy (blocked) (181ms)
+      ✔ while closed (blocked)
+    Statement#get()
+      ✔ while iterating (allowed)
+      ✔ while self-iterating (blocked)
+      ✔ while busy (blocked)
+      ✔ while closed (blocked)
+    Statement#all()
+      ✔ while iterating (allowed)
+      ✔ while self-iterating (blocked)
+      ✔ while busy (blocked)
+      ✔ while closed (blocked)
+    Statement#iterate()
+      ✔ while iterating (allowed)
+      ✔ while self-iterating (blocked)
+      ✔ while busy (blocked)
+      ✔ while closed (blocked)
+    Statement#bind()
+      ✔ while iterating (allowed)
+      ✔ while self-iterating (blocked)
+      ✔ while busy (blocked)
+      ✔ while closed (blocked)
+    Statement#pluck()
+      ✔ while iterating (allowed)
+      ✔ while self-iterating (blocked)
+      ✔ while busy (blocked)
+      ✔ while closed (allowed)
+    Statement#expand()
+      ✔ while iterating (allowed)
+      ✔ while self-iterating (blocked)
+      ✔ while busy (blocked)
+      ✔ while closed (allowed)
+    Statement#raw()
+      ✔ while iterating (allowed)
+      ✔ while self-iterating (blocked)
+      ✔ while busy (blocked)
+      ✔ while closed (allowed)
+    Statement#safeIntegers()
+      ✔ while iterating (allowed)
+      ✔ while self-iterating (blocked)
+      ✔ while busy (blocked)
+      ✔ while closed (allowed)
+    Statement#columns()
+      ✔ while iterating (allowed)
+      ✔ while self-iterating (allowed)
+      ✔ while busy (blocked)
+      ✔ while closed (blocked)
+    StatementIterator#next()
+      ✔ while iterating (allowed)
+      ✔ while self-iterating (allowed)
+      ✔ while busy (blocked)
+      ✔ while closed (allowed)
+    StatementIterator#return()
+      ✔ while iterating (allowed)
+      ✔ while self-iterating (allowed)
+      ✔ while busy (blocked)
+      ✔ while closed (allowed)
+
+  verbose mode
+    ✔ should throw when not given a function or null/undefined
+    ✔ should allow explicit null or undefined as a no-op
+    ✔ should invoke the given function with all executed SQL (141ms)
+    ✔ should not fully expand very long bound parameter
+    ✔ should abort the execution if the logger function throws (597ms)
+
+  Worker Threads
+    ✔ are properly supported
+
+  Database#unsafeMode()
+    ✔ should not allow unsafe operations by default
+    ✔ should allow unsafe operations when toggled on (96ms)
+    ✔ should throw if the database is closed
+
+  miscellaneous
+    ✔ supports LIMIT in DELETE statements (105ms)
+    ✔ supports LIMIT in UPDATE statements (190ms)
+    ✔ persists non-trivial quantities of reads and writes
+
+
+  369 passing (41s)
+

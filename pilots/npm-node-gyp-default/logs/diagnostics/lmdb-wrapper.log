@@ -1,0 +1,64 @@
+
+added 11 packages in 1s
+3.5.12
+node_modules/node-gyp-build-optional-packages/node-gyp-build.js:161:      tags.napi = true
+node_modules/node-gyp-build-optional-packages/node-gyp-build.js:163:      tags.abi = tag.slice(3)
+node_modules/node-gyp-build-optional-packages/node-gyp-build.js:184:    if (tags.abi !== abi && !tags.napi) return false
+node_modules/node-gyp-build-optional-packages/node-gyp-build.js:194:  return tags.runtime === 'node' && tags.napi
+node_modules/node-gyp-build-optional-packages/node-gyp-build.js:202:    } else if (a.abi !== b.abi) {
+{"node":"v26.15.0","result":"value"}
+{"node":"v26.15.0","result":"value"}
+
+Node 20.20.0 V8 header signatures
+tar: node-v20.20.0/include/node/v8-fast-api-calls.h: Not found in archive
+tar: Exiting with failure status due to previous errors
+
+Node 22.22.2 V8 header signatures
+tar: node-v22.22.2/include/node/v8-fast-api-calls.h: Not found in archive
+tar: Exiting with failure status due to previous errors
+
+Node 26.15.0 V8 header signatures
+tar: node-v26.15.0/include/node/v8-fast-api-calls.h: Not found in archive
+tar: Exiting with failure status due to previous errors
+0000000000bc0a20 T v8::CFunctionInfo::CFunctionInfo(v8::CTypeInfo const&, unsigned int, v8::CTypeInfo const*, v8::CFunctionInfo::Int64Representation)
+0000000000bc0a20 T v8::CFunctionInfo::CFunctionInfo(v8::CTypeInfo const&, unsigned int, v8::CTypeInfo const*, v8::CFunctionInfo::Int64Representation)
+
+Published Node 20.20.0 source header
+396:  CFunctionInfo(const CTypeInfo& return_info, unsigned int arg_count,
+397-                const CTypeInfo* arg_info);
+398-
+399-  const CTypeInfo& ReturnInfo() const { return return_info_; }
+400-
+401-  // The argument count, not including the v8::FastApiCallbackOptions
+
+Published Node 22.22.2 source header
+402:  CFunctionInfo(const CTypeInfo& return_info, unsigned int arg_count,
+403-                const CTypeInfo* arg_info,
+404-                Int64Representation repr = Int64Representation::kNumber);
+405-
+406-  const CTypeInfo& ReturnInfo() const { return return_info_; }
+407-
+
+Published Node 26.15.0 source header
+316:  CFunctionInfo(const CTypeInfo& return_info, unsigned int arg_count,
+317-                const CTypeInfo* arg_info,
+318-                Int64Representation repr = Int64Representation::kNumber);
+319-
+320-  const CTypeInfo& ReturnInfo() const { return return_info_; }
+321-
+12:	if (versions.v8 && +majorVersion == nativeAddon.version.nodeCompiledVersion) {
+13-		let v8Funcs = {};
+14-		let fastApiCalls =
+15-			(majorVersion == 17 ||
+16-				majorVersion == 18 ||
+17-				(majorVersion == 16 && minorVersion > 8)) &&
+18-			!process.env.DISABLE_TURBO_CALLS;
+19-		if (fastApiCalls) {
+20-			require('v8').setFlagsFromString('--turbo-fast-api-calls');
+21-		}
+22-		nativeAddon.enableDirectV8(v8Funcs, fastApiCalls);
+23-		Object.assign(nativeAddon, v8Funcs);
+24-		v8AccelerationEnabled = true;
+25-	} else if (majorVersion == 14) {
+26-		// node v14 only has ABI compatibility with node v16 for zero-arg clearKeptObjects
+27-		let v8Funcs = {};

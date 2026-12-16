@@ -1,0 +1,28 @@
+From 7b0c1965c4937fbe85395267a65b40852afec72c Mon Sep 17 00:00:00 2001
+From: Dickson <dickson.wu654@gmail.com>
+Date: Wed, 16 Dec 2026 19:39:18 +0000
+Subject: [PATCH] feat: enable full RELRO for Linux addon targets
+
+---
+ addon.gypi | 5 +++++
+ 1 file changed, 5 insertions(+)
+
+diff --git a/addon.gypi b/addon.gypi
+index 4f112df..e700050 100644
+--- a/addon.gypi
++++ b/addon.gypi
+@@ -49,6 +49,11 @@
+             '-undefined dynamic_lookup'
+           ],
+         },
++        'conditions': [
++          ['OS=="linux"', {
++            'ldflags': ['-Wl,-z,relro,-z,now'],
++          }],
++        ],
+       }],
+ 
+       ['_type=="static_library"', {
+-- 
+2.43.0
+

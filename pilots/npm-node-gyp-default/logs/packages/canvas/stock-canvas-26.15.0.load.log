@@ -1,0 +1,2 @@
+$ /trial/node/node-v26.15.0-linux-x64/bin/node -e 'var a=require(process.argv[1]); console.log(JSON.stringify({node:process.version,napi:process.versions.napi,modules:process.versions.modules,exports:Object.keys(a)}))' /trial/builds/canvas/build/Release/canvas.node
+{"node":"v26.15.0","napi":"10","modules":"147","exports":["Canvas","GetSource","SetSource","Image","ImageData","CanvasRenderingContext2d","CanvasGradient","CanvasPattern","setDOMMatrix","setParseFont","cairoVersion","jpegVersion","gifVersion","rsvgVersion","pangoVersion","freetypeVersion"]}

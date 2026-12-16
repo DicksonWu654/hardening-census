@@ -1,0 +1,49 @@
+{
+  "source": {
+    "id": "keytar",
+    "name": "keytar",
+    "version": "7.9.0",
+    "repo": "atom/node-keytar",
+    "revision": "5adb540f8557801c52254e969a6c7ed9ef4d16f0",
+    "url": "https://codeload.github.com/atom/node-keytar/tar.gz/5adb540f8557801c52254e969a6c7ed9ef4d16f0",
+    "engines": null,
+    "registry_integrity": "sha512-VPD8mtVtm5JNtA2AErl6Chp06JBfy7diFQ7TQQhdpWOl6MrCRB+eRbvAZUsbGQS9kiMq0coJsy0W0vHpDCkWsQ==",
+    "sha256": "c31188ba978a656f71351d79dd93041cfe0ecd67082cd586f6657dc85391185e",
+    "binding_gyp": [
+      "binding.gyp"
+    ]
+  },
+  "configuration": {
+    "old": "10.0.0",
+    "floor": "Node-API 3 prebuild runtime floor, no engines.node",
+    "test": "dbus-run-session -- sh -c 'printf trial | gnome-keyring-daemon --unlock && TRIAL_MOCHA_REQUIRE=babel-core/register node /evidence/run_mocha.cjs spec/*.js'",
+    "per_abi": true
+  },
+  "headers": "10.0.0",
+  "variant": "old-abi",
+  "arms": {
+    "stock": {
+      "binaries": [],
+      "build": {
+        "rc": 1,
+        "seconds": 0.26,
+        "log": "logs/packages/keytar--old-abi/stock-build.log"
+      }
+    },
+    "now": {
+      "binaries": [],
+      "build": {
+        "rc": 1,
+        "seconds": 0.43,
+        "log": "logs/packages/keytar--old-abi/now-build.log"
+      }
+    }
+  },
+  "source_package_version": "7.9.0",
+  "install": {
+    "rc": 0,
+    "seconds": 12.39,
+    "log": "logs/packages/keytar--old-abi/install.log"
+  },
+  "dependency_lock_sha256": "307d54f861e50e4389ea9dea150d7dd422ccc6c58fdbb903e5ba2e5c7d28d92c"
+}

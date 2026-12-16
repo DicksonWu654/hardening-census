@@ -1,0 +1,31 @@
+{
+  "name": "tree-sitter-bash",
+  "version": "0.25.1",
+  "cases": {
+    "lazy": {
+      "rc": 0,
+      "seconds": 0.16,
+      "log": "logs/published-suites/tree-sitter-bash/lazy-test.log",
+      "matched_loads": [
+        "build/Release/tree-sitter-bash.node"
+      ],
+      "status": "pass"
+    },
+    "eager": {
+      "rc": 0,
+      "seconds": 0.13,
+      "log": "logs/published-suites/tree-sitter-bash/eager-test.log",
+      "matched_loads": [
+        "build/Release/tree-sitter-bash.node"
+      ],
+      "status": "pass"
+    }
+  },
+  "install": {
+    "rc": 0,
+    "seconds": 1.42,
+    "log": "logs/published-suites/tree-sitter-bash/install.log"
+  },
+  "artifact": "https://registry.npmjs.org/tree-sitter-bash/-/tree-sitter-bash-0.25.1.tgz",
+  "sha256": "d4b2819508ea97cb8953fff7e304a610d443007bd395c8f03a15de9a8ae4a6f9"
+}

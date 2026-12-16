@@ -1,0 +1,332 @@
+
+Elf file type is DYN (Shared object file)
+Entry point 0x0
+There are 10 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x041648 0x041648 R   0x1000
+  LOAD           0x042000 0x0000000000042000 0x0000000000042000 0x0f4fe1 0x0f4fe1 R E 0x1000
+  LOAD           0x137000 0x0000000000137000 0x0000000000137000 0x049474 0x049474 R   0x1000
+  LOAD           0x180c10 0x0000000000181c10 0x0000000000181c10 0x009608 0x00c330 RW  0x1000
+  DYNAMIC        0x187828 0x0000000000188828 0x0000000000188828 0x000210 0x000210 RW  0x8
+  NOTE           0x000270 0x0000000000000270 0x0000000000000270 0x000024 0x000024 R   0x4
+  TLS            0x180c10 0x0000000000181c10 0x0000000000181c10 0x000000 0x000021 R   0x8
+  GNU_EH_FRAME   0x16a104 0x000000000016a104 0x000000000016a104 0x003e3c 0x003e3c R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x10
+  GNU_RELRO      0x180c10 0x0000000000181c10 0x0000000000181c10 0x0073f0 0x0073f0 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .note.gnu.build-id .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rela.dyn .rela.plt 
+   01     .init .plt .plt.got .text malloc_hook .fini 
+   02     .rodata flags_help_cold .eh_frame_hdr .eh_frame 
+   03     .init_array .fini_array .data.rel.ro .dynamic .got .got.plt .data .bss 
+   04     .dynamic 
+   05     .note.gnu.build-id 
+   06     .tbss 
+   07     .eh_frame_hdr 
+   08     
+   09     .init_array .fini_array .data.rel.ro .dynamic .got 
+
+Dynamic section at offset 0x187828 contains 29 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+ 0x000000000000000e (SONAME)             Library soname: [re2.node]
+ 0x000000000000000c (INIT)               0x42000
+ 0x000000000000000d (FINI)               0x136fd8
+ 0x0000000000000019 (INIT_ARRAY)         0x181c10
+ 0x000000000000001b (INIT_ARRAYSZ)       40 (bytes)
+ 0x000000000000001a (FINI_ARRAY)         0x181c38
+ 0x000000000000001c (FINI_ARRAYSZ)       8 (bytes)
+ 0x000000006ffffef5 (GNU_HASH)           0x298
+ 0x0000000000000005 (STRTAB)             0xeba0
+ 0x0000000000000006 (SYMTAB)             0x3500
+ 0x000000000000000a (STRSZ)              128862 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x188fe8
+ 0x0000000000000002 (PLTRELSZ)           23640 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0x3b9f0
+ 0x0000000000000007 (RELA)               0x2f468
+ 0x0000000000000008 (RELASZ)             50568 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000006ffffffe (VERNEED)            0x2f238
+ 0x000000006fffffff (VERNEEDNUM)         5
+ 0x000000006ffffff0 (VERSYM)             0x2e2fe
+ 0x000000006ffffff9 (RELACOUNT)          1680
+ 0x0000000000000000 (NULL)               0x0
+
+Undefined dynamic symbols
+_ITM_deregisterTMCloneTable WEAK DEFAULT
+_ITM_registerTMCloneTable WEAK DEFAULT
+_ZN2v811HandleScope16DeleteExtensionsEPNS_7IsolateE GLOBAL DEFAULT
+_ZN2v811HandleScope6ExtendEPNS_7IsolateE GLOBAL DEFAULT
+_ZN2v812api_internal12ToLocalEmptyEv GLOBAL DEFAULT
+_ZN2v812api_internal13DisposeGlobalEPm GLOBAL DEFAULT
+_ZN2v812api_internal18GlobalizeReferenceEPNS_8internal7IsolateEm GLOBAL DEFAULT
+_ZN2v812api_internal23GetFunctionTemplateDataEPNS_7IsolateENS_5LocalINS_4DataEEE GLOBAL DEFAULT
+_ZN2v812api_internal8MakeWeakEPPm GLOBAL DEFAULT
+_ZN2v812api_internal8MakeWeakEPmPvPFvRKNS_16WeakCallbackInfoIvEEENS_16WeakCallbackTypeE GLOBAL DEFAULT
+_ZN2v812api_internal9ClearWeakEPm GLOBAL DEFAULT
+_ZN2v814ObjectTemplate11NewInstanceENS_5LocalINS_7ContextEEE GLOBAL DEFAULT
+_ZN2v814ObjectTemplate21SetInternalFieldCountEi GLOBAL DEFAULT
+_ZN2v814ObjectTemplate3NewEPNS_7IsolateENS_5LocalINS_16FunctionTemplateEEE GLOBAL DEFAULT
+_ZN2v815ArrayBufferView10ByteLengthEv GLOBAL DEFAULT
+_ZN2v815ArrayBufferView10ByteOffsetEv GLOBAL DEFAULT
+_ZN2v815ArrayBufferView6BufferEv GLOBAL DEFAULT
+_ZN2v816FunctionTemplate11GetFunctionENS_5LocalINS_7ContextEEE GLOBAL DEFAULT
+_ZN2v816FunctionTemplate11HasInstanceENS_5LocalINS_5ValueEEE GLOBAL DEFAULT
+_ZN2v816FunctionTemplate12SetClassNameENS_5LocalINS_6StringEEE GLOBAL DEFAULT
+_ZN2v816FunctionTemplate16InstanceTemplateEv GLOBAL DEFAULT
+_ZN2v816FunctionTemplate17PrototypeTemplateEv GLOBAL DEFAULT
+_ZN2v816FunctionTemplate3NewEPNS_7IsolateEPFvRKNS_20FunctionCallbackInfoINS_5ValueEEEENS_5LocalIS4_EENSA_INS_9SignatureEEEiNS_19ConstructorBehaviorENS_14SideEffectTypeEPKNS_9CFunctionEttt GLOBAL DEFAULT
+_ZN2v820ToExternalPointerTagEt GLOBAL DEFAULT
+_ZN2v824EscapableHandleScopeBase10EscapeSlotEPm GLOBAL DEFAULT
+_ZN2v824EscapableHandleScopeBaseC2EPNS_7IsolateE GLOBAL DEFAULT
+_ZN2v85Array3NewEPNS_7IsolateEi GLOBAL DEFAULT
+_ZN2v86Number3NewEPNS_7IsolateEd GLOBAL DEFAULT
+_ZN2v86Object14CallAsFunctionENS_5LocalINS_7ContextEEENS1_INS_5ValueEEEiPS5_ GLOBAL DEFAULT
+_ZN2v86Object14SetPrototypeV2ENS_5LocalINS_7ContextEEENS1_INS_5ValueEEE GLOBAL DEFAULT
+_ZN2v86Object16SetInternalFieldEiNS_5LocalINS_4DataEEE GLOBAL DEFAULT
+_ZN2v86Object20SlowGetInternalFieldEi GLOBAL DEFAULT
+_ZN2v86Object21SetNativeDataPropertyENS_5LocalINS_7ContextEEENS1_INS_4NameEEEPFvS5_RKNS_20PropertyCallbackInfoINS_5ValueEEEEPFvS5_NS1_IS7_EERKNS6_IvEEESD_NS_17PropertyAttributeENS_14SideEffectTypeESK_ GLOBAL DEFAULT
+_ZN2v86Object32SetAlignedPointerInInternalFieldEiPvt GLOBAL DEFAULT
+_ZN2v86Object38SlowGetAlignedPointerFromInternalFieldEit GLOBAL DEFAULT
+_ZN2v86Object3GetENS_5LocalINS_7ContextEEENS1_INS_5ValueEEE GLOBAL DEFAULT
+_ZN2v86Object3GetENS_5LocalINS_7ContextEEEj GLOBAL DEFAULT
+_ZN2v86Object3NewEPNS_7IsolateE GLOBAL DEFAULT
+_ZN2v86Object3SetENS_5LocalINS_7ContextEEENS1_INS_5ValueEEES5_ GLOBAL DEFAULT
+_ZN2v86Object3SetENS_5LocalINS_7ContextEEEjNS1_INS_5ValueEEE GLOBAL DEFAULT
+_ZN2v86String11NewFromUtf8EPNS_7IsolateEPKcNS_13NewStringTypeEi GLOBAL DEFAULT
+_ZN2v86String9Utf8ValueC1EPNS_7IsolateENS_5LocalINS_5ValueEEE GLOBAL DEFAULT
+_ZN2v86String9Utf8ValueD1Ev GLOBAL DEFAULT
+_ZN2v86Symbol11GetIteratorEPNS_7IsolateE GLOBAL DEFAULT
+_ZN2v87Context6GlobalEv GLOBAL DEFAULT
+_ZN2v87Integer15NewFromUnsignedEPNS_7IsolateEj GLOBAL DEFAULT
+_ZN2v87Integer3NewEPNS_7IsolateEi GLOBAL DEFAULT
+_ZN2v87Isolate10GetCurrentEv GLOBAL DEFAULT
+_ZN2v87Isolate14ThrowExceptionENS_5LocalINS_5ValueEEE GLOBAL DEFAULT
+_ZN2v87Isolate17GetCurrentContextEv GLOBAL DEFAULT
+_ZN2v88External3NewEPNS_7IsolateEPvt GLOBAL DEFAULT
+_ZN2v88Function4CallENS_5LocalINS_7ContextEEENS1_INS_5ValueEEEiPS5_ GLOBAL DEFAULT
+_ZN2v88Template21SetNativeDataPropertyENS_5LocalINS_4NameEEEPFvS3_RKNS_20PropertyCallbackInfoINS_5ValueEEEEPFvS3_NS1_IS5_EERKNS4_IvEEESB_NS_17PropertyAttributeENS_14SideEffectTypeESI_ GLOBAL DEFAULT
+_ZN2v88Template3SetENS_5LocalINS_4NameEEENS1_INS_4DataEEENS_17PropertyAttributeE GLOBAL DEFAULT
+_ZN2v88internal9Internals17GetCurrentIsolateEv GLOBAL DEFAULT
+_ZN2v89Exception10RangeErrorENS_5LocalINS_6StringEEENS1_INS_5ValueEEE GLOBAL DEFAULT
+_ZN2v89Exception11SyntaxErrorENS_5LocalINS_6StringEEENS1_INS_5ValueEEE GLOBAL DEFAULT
+_ZN2v89Exception5ErrorENS_5LocalINS_6StringEEENS1_INS_5ValueEEE GLOBAL DEFAULT
+_ZN2v89Exception9TypeErrorENS_5LocalINS_6StringEEENS1_INS_5ValueEEE GLOBAL DEFAULT
+_ZN2v89Signature3NewEPNS_7IsolateENS_5LocalINS_16FunctionTemplateEEE GLOBAL DEFAULT
+_ZN4node25AddEnvironmentCleanupHookEPN2v87IsolateEPFvPvES3_ GLOBAL DEFAULT
+_ZN4node6Buffer11HasInstanceEN2v85LocalINS1_5ValueEEE GLOBAL DEFAULT
+_ZN4node6Buffer3NewEPN2v87IsolateENS1_5LocalINS1_6StringEEENS_8encodingE GLOBAL DEFAULT
+_ZN4node6Buffer4CopyEPN2v87IsolateEPKcm GLOBAL DEFAULT
+_ZN4node6Buffer4DataEN2v85LocalINS1_5ValueEEE GLOBAL DEFAULT
+_ZN4node6Buffer4DataEN2v85LocalINS1_6ObjectEEE GLOBAL DEFAULT
+_ZN4node6Buffer6LengthEN2v85LocalINS1_5ValueEEE GLOBAL DEFAULT
+_ZN4node6Buffer6LengthEN2v85LocalINS1_6ObjectEEE GLOBAL DEFAULT
+_ZNK2v811ArrayBuffer10ByteLengthEv GLOBAL DEFAULT
+_ZNK2v811ArrayBuffer4DataEv GLOBAL DEFAULT
+_ZNK2v817SharedArrayBuffer10ByteLengthEv GLOBAL DEFAULT
+_ZNK2v817SharedArrayBuffer4DataEv GLOBAL DEFAULT
+_ZNK2v85Array6LengthEv GLOBAL DEFAULT
+_ZNK2v85Value10IsFunctionEv GLOBAL DEFAULT
+_ZNK2v85Value11FullIsFalseEv GLOBAL DEFAULT
+_ZNK2v85Value11NumberValueENS_5LocalINS_7ContextEEE GLOBAL DEFAULT
+_ZNK2v85Value11Uint32ValueENS_5LocalINS_7ContextEEE GLOBAL DEFAULT
+_ZNK2v85Value12BooleanValueEPNS_7IsolateE GLOBAL DEFAULT
+_ZNK2v85Value13IsArrayBufferEv GLOBAL DEFAULT
+_ZNK2v85Value17IsArrayBufferViewEv GLOBAL DEFAULT
+_ZNK2v85Value19IsSharedArrayBufferEv GLOBAL DEFAULT
+_ZNK2v85Value7IsArrayEv GLOBAL DEFAULT
+_ZNK2v85Value7ToInt32ENS_5LocalINS_7ContextEEE GLOBAL DEFAULT
+_ZNK2v85Value8IsNumberEv GLOBAL DEFAULT
+_ZNK2v85Value8IsObjectEv GLOBAL DEFAULT
+_ZNK2v85Value8IsRegExpEv GLOBAL DEFAULT
+_ZNK2v85Value8ToObjectENS_5LocalINS_7ContextEEE GLOBAL DEFAULT
+_ZNK2v85Value8ToStringENS_5LocalINS_7ContextEEE GLOBAL DEFAULT
+_ZNK2v85Value9ToIntegerENS_5LocalINS_7ContextEEE GLOBAL DEFAULT
+_ZNK2v86RegExp8GetFlagsEv GLOBAL DEFAULT
+_ZNK2v86RegExp9GetSourceEv GLOBAL DEFAULT
+_ZNK2v86String11WriteUtf8V2EPNS_7IsolateEPcmiPm GLOBAL DEFAULT
+_ZNK2v86String12Utf8LengthV2EPNS_7IsolateE GLOBAL DEFAULT
+_ZNK2v86String6LengthEv GLOBAL DEFAULT
+_ZNK2v88External5ValueEt GLOBAL DEFAULT
+_ZNK2v88Function11NewInstanceENS_5LocalINS_7ContextEEEiPNS1_INS_5ValueEEE GLOBAL DEFAULT
+_ZNKSt12__basic_fileIcE7is_openEv GLOBAL DEFAULT
+_ZNKSt5ctypeIcE13_M_widen_initEv GLOBAL DEFAULT
+_ZNKSt8__detail20_Prime_rehash_policy14_M_need_rehashEmmm GLOBAL DEFAULT
+_ZNSo3putEc GLOBAL DEFAULT
+_ZNSo5flushEv GLOBAL DEFAULT
+_ZNSo5writeEPKcl GLOBAL DEFAULT
+_ZNSo9_M_insertIPKvEERSoT_ GLOBAL DEFAULT
+_ZNSo9_M_insertIbEERSoT_ GLOBAL DEFAULT
+_ZNSo9_M_insertIdEERSoT_ GLOBAL DEFAULT
+_ZNSo9_M_insertIlEERSoT_ GLOBAL DEFAULT
+_ZNSo9_M_insertImEERSoT_ GLOBAL DEFAULT
+_ZNSo9_M_insertIxEERSoT_ GLOBAL DEFAULT
+_ZNSo9_M_insertIyEERSoT_ GLOBAL DEFAULT
+_ZNSolsEi GLOBAL DEFAULT
+_ZNSolsEs GLOBAL DEFAULT
+_ZNSt12__basic_fileIcED1Ev GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEE4openEPKcSt13_Ios_Openmode GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEE5closeEv GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEEC1Ev GLOBAL DEFAULT
+_ZNSt15basic_streambufIcSt11char_traitsIcEE4syncEv GLOBAL DEFAULT
+_ZNSt15basic_streambufIcSt11char_traitsIcEE5imbueERKSt6locale GLOBAL DEFAULT
+_ZNSt15basic_streambufIcSt11char_traitsIcEE5uflowEv GLOBAL DEFAULT
+_ZNSt15basic_streambufIcSt11char_traitsIcEE6setbufEPcl GLOBAL DEFAULT
+_ZNSt15basic_streambufIcSt11char_traitsIcEE6xsgetnEPcl GLOBAL DEFAULT
+_ZNSt15basic_streambufIcSt11char_traitsIcEE6xsputnEPKcl GLOBAL DEFAULT
+_ZNSt15basic_streambufIcSt11char_traitsIcEE7seekoffElSt12_Ios_SeekdirSt13_Ios_Openmode GLOBAL DEFAULT
+_ZNSt15basic_streambufIcSt11char_traitsIcEE7seekposESt4fposI11__mbstate_tESt13_Ios_Openmode GLOBAL DEFAULT
+_ZNSt15basic_streambufIcSt11char_traitsIcEE8overflowEi GLOBAL DEFAULT
+_ZNSt15basic_streambufIcSt11char_traitsIcEE9pbackfailEi GLOBAL DEFAULT
+_ZNSt15basic_streambufIcSt11char_traitsIcEE9showmanycEv GLOBAL DEFAULT
+_ZNSt15basic_streambufIcSt11char_traitsIcEE9underflowEv GLOBAL DEFAULT
+_ZNSt6chrono3_V212steady_clock3nowEv GLOBAL DEFAULT
+_ZNSt6localeC1Ev GLOBAL DEFAULT
+_ZNSt6localeD1Ev GLOBAL DEFAULT
+_ZNSt6thread20hardware_concurrencyEv GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE15_M_replace_coldEPcmPKcmm GLOBAL DEFAULT
+_ZNSt8ios_baseC2Ev GLOBAL DEFAULT
+_ZNSt8ios_baseD2Ev GLOBAL DEFAULT
+_ZNSt9basic_iosIcSt11char_traitsIcEE4initEPSt15basic_streambufIcS1_E GLOBAL DEFAULT
+_ZNSt9basic_iosIcSt11char_traitsIcEE5clearESt12_Ios_Iostate GLOBAL DEFAULT
+_ZNSt9basic_iosIcSt11char_traitsIcEE5rdbufEPSt15basic_streambufIcS1_E GLOBAL DEFAULT
+_ZSt11_Hash_bytesPKvmm GLOBAL DEFAULT
+_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l GLOBAL DEFAULT
+_ZSt16__throw_bad_castv GLOBAL DEFAULT
+_ZSt17__throw_bad_allocv GLOBAL DEFAULT
+_ZSt18_Rb_tree_decrementPSt18_Rb_tree_node_base GLOBAL DEFAULT
+_ZSt18_Rb_tree_incrementPKSt18_Rb_tree_node_base GLOBAL DEFAULT
+_ZSt18_Rb_tree_incrementPSt18_Rb_tree_node_base GLOBAL DEFAULT
+_ZSt19__throw_logic_errorPKc GLOBAL DEFAULT
+_ZSt20__throw_length_errorPKc GLOBAL DEFAULT
+_ZSt20__throw_system_errori GLOBAL DEFAULT
+_ZSt21ios_base_library_initv GLOBAL DEFAULT
+_ZSt24__throw_out_of_range_fmtPKcz GLOBAL DEFAULT
+_ZSt25__throw_bad_function_callv GLOBAL DEFAULT
+_ZSt28_Rb_tree_rebalance_for_erasePSt18_Rb_tree_node_baseRS_ GLOBAL DEFAULT
+_ZSt28__throw_bad_array_new_lengthv GLOBAL DEFAULT
+_ZSt29_Rb_tree_insert_and_rebalancebPSt18_Rb_tree_node_baseS0_RS_ GLOBAL DEFAULT
+_ZSt4cerr GLOBAL DEFAULT
+_ZSt7getlineIcSt11char_traitsIcESaIcEERSt13basic_istreamIT_T0_ES7_RNSt7__cxx1112basic_stringIS4_S5_T1_EES4_ GLOBAL DEFAULT
+_ZTHN3re25hooks7contextE WEAK DEFAULT
+_ZTTNSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEEE GLOBAL DEFAULT
+_ZTTNSt7__cxx1119basic_ostringstreamIcSt11char_traitsIcESaIcEEE GLOBAL DEFAULT
+_ZTTSt14basic_ifstreamIcSt11char_traitsIcEE GLOBAL DEFAULT
+_ZTVNSt7__cxx1115basic_stringbufIcSt11char_traitsIcESaIcEEE GLOBAL DEFAULT
+_ZTVNSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEEE GLOBAL DEFAULT
+_ZTVNSt7__cxx1119basic_ostringstreamIcSt11char_traitsIcESaIcEEE GLOBAL DEFAULT
+_ZTVSo GLOBAL DEFAULT
+_ZTVSt13basic_filebufIcSt11char_traitsIcEE GLOBAL DEFAULT
+_ZTVSt14basic_ifstreamIcSt11char_traitsIcEE GLOBAL DEFAULT
+_ZTVSt15basic_streambufIcSt11char_traitsIcEE GLOBAL DEFAULT
+_ZTVSt9basic_iosIcSt11char_traitsIcEE GLOBAL DEFAULT
+_ZdaPv GLOBAL DEFAULT
+_ZdlPvm GLOBAL DEFAULT
+_Znam GLOBAL DEFAULT
+_Znwm GLOBAL DEFAULT
+_ZnwmRKSt9nothrow_t GLOBAL DEFAULT
+__ctype_b_loc GLOBAL DEFAULT
+__cxa_atexit GLOBAL DEFAULT
+__cxa_demangle GLOBAL DEFAULT
+__cxa_finalize WEAK DEFAULT
+__cxa_guard_acquire GLOBAL DEFAULT
+__cxa_guard_release GLOBAL DEFAULT
+__cxa_pure_virtual WEAK DEFAULT
+__errno_location GLOBAL DEFAULT
+__gcov_dump WEAK DEFAULT
+__gcov_flush WEAK DEFAULT
+__gmon_start__ WEAK DEFAULT
+__isoc23_strtol GLOBAL DEFAULT
+__isoc23_strtoll GLOBAL DEFAULT
+__isoc23_strtoul GLOBAL DEFAULT
+__isoc23_strtoull GLOBAL DEFAULT
+__popcountdi2 GLOBAL DEFAULT
+__tls_get_addr GLOBAL DEFAULT
+__udivmodti4 GLOBAL DEFAULT
+__udivti3 GLOBAL DEFAULT
+__umodti3 GLOBAL DEFAULT
+_exit GLOBAL DEFAULT
+abort GLOBAL DEFAULT
+clock_gettime GLOBAL DEFAULT
+close GLOBAL DEFAULT
+exit GLOBAL DEFAULT
+fclose GLOBAL DEFAULT
+fcntl64 GLOBAL DEFAULT
+fdopen GLOBAL DEFAULT
+ferror GLOBAL DEFAULT
+fread GLOBAL DEFAULT
+free GLOBAL DEFAULT
+frexp GLOBAL DEFAULT
+frexpl GLOBAL DEFAULT
+fseek GLOBAL DEFAULT
+fstat64 GLOBAL DEFAULT
+fwrite GLOBAL DEFAULT
+getauxval GLOBAL DEFAULT
+getenv GLOBAL DEFAULT
+getpagesize GLOBAL DEFAULT
+getpid GLOBAL DEFAULT
+getrlimit64 GLOBAL DEFAULT
+gmtime_r GLOBAL DEFAULT
+ldexp GLOBAL DEFAULT
+ldexpf GLOBAL DEFAULT
+ldexpl GLOBAL DEFAULT
+localeconv GLOBAL DEFAULT
+localtime_r GLOBAL DEFAULT
+log GLOBAL DEFAULT
+malloc GLOBAL DEFAULT
+memchr GLOBAL DEFAULT
+memcmp GLOBAL DEFAULT
+memcpy GLOBAL DEFAULT
+memmove GLOBAL DEFAULT
+memset GLOBAL DEFAULT
+mktime GLOBAL DEFAULT
+mmap64 GLOBAL DEFAULT
+modf GLOBAL DEFAULT
+munmap GLOBAL DEFAULT
+nan GLOBAL DEFAULT
+nanf GLOBAL DEFAULT
+nanosleep GLOBAL DEFAULT
+nextafterf GLOBAL DEFAULT
+node_module_register GLOBAL DEFAULT
+open64 GLOBAL DEFAULT
+prctl GLOBAL DEFAULT
+pread64 GLOBAL DEFAULT
+pthread_getschedparam GLOBAL DEFAULT
+pthread_getspecific GLOBAL DEFAULT
+pthread_key_create GLOBAL DEFAULT
+pthread_mutex_lock GLOBAL DEFAULT
+pthread_mutex_unlock GLOBAL DEFAULT
+pthread_self GLOBAL DEFAULT
+pthread_setspecific GLOBAL DEFAULT
+pthread_sigmask GLOBAL DEFAULT
+read GLOBAL DEFAULT
+round GLOBAL DEFAULT
+sched_yield GLOBAL DEFAULT
+sigfillset GLOBAL DEFAULT
+snprintf GLOBAL DEFAULT
+stderr GLOBAL DEFAULT
+strchr GLOBAL DEFAULT
+strcmp GLOBAL DEFAULT
+strcpy GLOBAL DEFAULT
+strdup GLOBAL DEFAULT
+strerror_r GLOBAL DEFAULT
+strlen GLOBAL DEFAULT
+strncmp GLOBAL DEFAULT
+strncpy GLOBAL DEFAULT
+strnlen GLOBAL DEFAULT
+strstr GLOBAL DEFAULT
+strtod GLOBAL DEFAULT
+strtof GLOBAL DEFAULT
+syscall GLOBAL DEFAULT
+sysconf GLOBAL DEFAULT
+vsnprintf GLOBAL DEFAULT
+wcslen GLOBAL DEFAULT

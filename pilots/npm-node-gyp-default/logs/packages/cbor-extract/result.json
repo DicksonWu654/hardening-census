@@ -1,0 +1,341 @@
+{
+  "source": {
+    "id": "cbor-extract",
+    "name": "cbor-extract",
+    "version": "2.2.3",
+    "repo": "kriszyp/cbor-extract",
+    "revision": "872ee4bd0bb7355c0d1d07b3f4503d9ecc545e12",
+    "url": "https://codeload.github.com/kriszyp/cbor-extract/tar.gz/872ee4bd0bb7355c0d1d07b3f4503d9ecc545e12",
+    "engines": null,
+    "registry_integrity": "sha512-zTOCEYwiQDChj5DV/sUqccv3jhdZqbhymztwcrW2LncIG2fPPkb1ceK5rmr0bdtxzJCXoWzZ95shA+uaSH8cKw==",
+    "sha256": "fbd8aefe670338f05cacf3c6c7efecb7c1896141006f6fffb148b042e7275188",
+    "binding_gyp": [
+      "binding.gyp"
+    ]
+  },
+  "configuration": {
+    "old": "16.20.2",
+    "floor": "Node 16 in prebuild workflow, no engines.node",
+    "env": {
+      "ENABLE_V8_FUNCTIONS": "false"
+    }
+  },
+  "headers": "26.15.0",
+  "arms": {
+    "stock": {
+      "binaries": [
+        {
+          "path": "build/Release/extract.node",
+          "sha256": "7b2982a8fd129ac5af080c6f891241ab584f8cf767e7a58a011ece214b2429a4",
+          "gnu_relro": true,
+          "bind_now": false,
+          "node_api": true,
+          "jump_slots": [
+            "_Znwm@GLIBCXX_3.4",
+            "__tls_get_addr@GLIBC_2.3",
+            "napi_create_array_with_length",
+            "napi_create_string_latin1",
+            "napi_create_string_utf8",
+            "napi_define_properties",
+            "napi_get_buffer_info",
+            "napi_get_cb_info",
+            "napi_get_undefined",
+            "napi_get_value_uint32",
+            "napi_set_element",
+            "napi_throw_range_error",
+            "napi_throw_type_error"
+          ],
+          "needed": [
+            "libstdc++.so.6",
+            "ld-linux-x86-64.so.2"
+          ],
+          "undefined": [
+            [
+              "_ITM_deregisterTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_ITM_registerTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_Znwm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_finalize",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__gmon_start__",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__tls_get_addr",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_array_with_length",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_string_latin1",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_string_utf8",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_define_properties",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_buffer_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_cb_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_undefined",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_value_uint32",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_set_element",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_throw_range_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_throw_type_error",
+              "GLOBAL",
+              "DEFAULT"
+            ]
+          ],
+          "loads": {
+            "16.20.2": {
+              "rc": 0,
+              "seconds": 0.1,
+              "log": "logs/packages/cbor-extract/stock-extract-16.20.2.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false,
+              "forced_now": {
+                "rc": 0,
+                "seconds": 0.04,
+                "log": "logs/packages/cbor-extract/stock-extract-16.20.2.forced-now.log",
+                "undefined_symbol": null,
+                "abi_mismatch": false
+              }
+            },
+            "26.15.0": {
+              "rc": 0,
+              "seconds": 0.07,
+              "log": "logs/packages/cbor-extract/stock-extract-26.15.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false,
+              "forced_now": {
+                "rc": 0,
+                "seconds": 0.03,
+                "log": "logs/packages/cbor-extract/stock-extract-26.15.0.forced-now.log",
+                "undefined_symbol": null,
+                "abi_mismatch": false
+              }
+            }
+          }
+        }
+      ],
+      "build": {
+        "rc": 0,
+        "seconds": 0.48,
+        "log": "logs/packages/cbor-extract/stock-build.log"
+      },
+      "suite": {
+        "rc": 0,
+        "seconds": 0.33,
+        "log": "logs/packages/cbor-extract/stock-test.log",
+        "matched_loads": [
+          "build/Release/extract.node"
+        ],
+        "status": "pass"
+      }
+    },
+    "now": {
+      "binaries": [
+        {
+          "path": "build/Release/extract.node",
+          "sha256": "08e4a65485fe07a037bc061691eef980188a6a4d4aebe937a8f26da16a1568b1",
+          "gnu_relro": true,
+          "bind_now": true,
+          "node_api": true,
+          "jump_slots": [
+            "_Znwm@GLIBCXX_3.4",
+            "__tls_get_addr@GLIBC_2.3",
+            "napi_create_array_with_length",
+            "napi_create_string_latin1",
+            "napi_create_string_utf8",
+            "napi_define_properties",
+            "napi_get_buffer_info",
+            "napi_get_cb_info",
+            "napi_get_undefined",
+            "napi_get_value_uint32",
+            "napi_set_element",
+            "napi_throw_range_error",
+            "napi_throw_type_error"
+          ],
+          "needed": [
+            "libstdc++.so.6",
+            "ld-linux-x86-64.so.2"
+          ],
+          "undefined": [
+            [
+              "_ITM_deregisterTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_ITM_registerTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_Znwm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_finalize",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__gmon_start__",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__tls_get_addr",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_array_with_length",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_string_latin1",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_string_utf8",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_define_properties",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_buffer_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_cb_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_undefined",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_value_uint32",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_set_element",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_throw_range_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_throw_type_error",
+              "GLOBAL",
+              "DEFAULT"
+            ]
+          ],
+          "loads": {
+            "16.20.2": {
+              "rc": 0,
+              "seconds": 0.04,
+              "log": "logs/packages/cbor-extract/now-extract-16.20.2.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false
+            },
+            "26.15.0": {
+              "rc": 0,
+              "seconds": 0.04,
+              "log": "logs/packages/cbor-extract/now-extract-26.15.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false
+            }
+          }
+        }
+      ],
+      "build": {
+        "rc": 0,
+        "seconds": 0.37,
+        "log": "logs/packages/cbor-extract/now-build.log"
+      },
+      "suite": {
+        "rc": 0,
+        "seconds": 0.25,
+        "log": "logs/packages/cbor-extract/now-test.log",
+        "matched_loads": [
+          "build/Release/extract.node"
+        ],
+        "status": "pass"
+      }
+    }
+  },
+  "source_package_version": "2.2.3",
+  "install": {
+    "rc": 0,
+    "seconds": 8.62,
+    "log": "logs/packages/cbor-extract/install.log"
+  },
+  "dependency_lock_sha256": "cef38c0cb1acdceac7e525720d614eca4b5d281d98c65f48cacdc0fbdb3f0742"
+}

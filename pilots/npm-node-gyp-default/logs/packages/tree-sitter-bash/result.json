@@ -1,0 +1,919 @@
+{
+  "source": {
+    "id": "tree-sitter-bash",
+    "name": "tree-sitter-bash",
+    "version": "0.25.1",
+    "repo": "tree-sitter/tree-sitter-bash",
+    "revision": "801326684a26ffc4e749bb016c50c6c30bdfa345",
+    "url": "https://codeload.github.com/tree-sitter/tree-sitter-bash/tar.gz/801326684a26ffc4e749bb016c50c6c30bdfa345",
+    "engines": null,
+    "registry_integrity": "sha512-7hMytuYIMoXOq24yRulgIxthE9YmggZIOHCyPTTuJcu6EU54tYD+4G39cUb28kxC6jMf/AbPfWGLQtgPTdh3xw==",
+    "sha256": "3753046cb188289e409c5bcbb534f6f98b20d37b9c40b3d104b9871c843ec05f",
+    "binding_gyp": [
+      "binding.gyp"
+    ]
+  },
+  "configuration": {
+    "old": "20.19.6",
+    "floor": "Oldest CI Node of the tree-sitter host package, no package engines.node",
+    "test_peer": {
+      "package": "tree-sitter",
+      "url": "https://registry.npmjs.org/tree-sitter/-/tree-sitter-0.25.1.tgz",
+      "sha256": "07aeba8dd71630e7e72b2d4ca3bd2680c3471824100cc5ebff44e78a6ed0b6d3"
+    }
+  },
+  "headers": "26.15.0",
+  "arms": {
+    "stock": {
+      "binaries": [
+        {
+          "path": "build/Release/tree_sitter_bash_binding.node",
+          "sha256": "807fbdeb5a00c83c42ce96e1305f809e2c945701721a4fe8fad9e7202180b92f",
+          "gnu_relro": true,
+          "bind_now": false,
+          "node_api": true,
+          "jump_slots": [
+            "_Unwind_Resume@GCC_3.0",
+            "_Z4InitN4Napi3EnvENS_6ObjectE",
+            "_ZN4Napi11HandleScopeD1Ev",
+            "_ZN4Napi20EscapableHandleScopeD1Ev",
+            "_ZN4Napi5Error3NewEP10napi_env__",
+            "_ZN4Napi5Error5FatalEPKcS2_",
+            "_ZN4Napi6String4FromIS0_EES0_P10napi_env__RKT_",
+            "_ZNK4Napi5Error26ThrowAsJavaScriptExceptionEv",
+            "_ZNK4Napi6String9Utf8ValueB5cxx11Ev",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv",
+            "_ZNSt9exceptionD2Ev@GLIBCXX_3.4",
+            "_ZSt17__throw_bad_allocv@GLIBCXX_3.4",
+            "_ZSt19__throw_logic_errorPKc@GLIBCXX_3.4",
+            "_ZSt20__throw_length_errorPKc@GLIBCXX_3.4",
+            "_ZdlPvm@CXXABI_1.3.9",
+            "_Znwm@GLIBCXX_3.4",
+            "__assert_fail@GLIBC_2.2.5",
+            "__ctype_b_loc@GLIBC_2.3",
+            "__cxa_allocate_exception@CXXABI_1.3",
+            "__cxa_begin_catch@CXXABI_1.3",
+            "__cxa_end_catch@CXXABI_1.3",
+            "__cxa_free_exception@CXXABI_1.3",
+            "__cxa_throw@CXXABI_1.3",
+            "calloc@GLIBC_2.2.5",
+            "free@GLIBC_2.2.5",
+            "iswalnum@GLIBC_2.2.5",
+            "iswalpha@GLIBC_2.2.5",
+            "iswdigit@GLIBC_2.2.5",
+            "iswspace@GLIBC_2.2.5",
+            "malloc@GLIBC_2.2.5",
+            "memcpy@GLIBC_2.14",
+            "memset@GLIBC_2.2.5",
+            "napi_async_destroy",
+            "napi_call_function",
+            "napi_close_callback_scope",
+            "napi_close_escapable_handle_scope",
+            "napi_close_handle_scope",
+            "napi_create_error",
+            "napi_create_external",
+            "napi_create_object",
+            "napi_create_reference",
+            "napi_create_string_utf8",
+            "napi_create_type_error",
+            "napi_define_properties",
+            "napi_delete_reference",
+            "napi_escape_handle",
+            "napi_fatal_error",
+            "napi_get_and_clear_last_exception",
+            "napi_get_last_error_info",
+            "napi_get_named_property",
+            "napi_get_property",
+            "napi_get_reference_value",
+            "napi_get_value_string_utf8",
+            "napi_has_property",
+            "napi_is_exception_pending",
+            "napi_open_escapable_handle_scope",
+            "napi_open_handle_scope",
+            "napi_set_named_property",
+            "napi_throw",
+            "napi_type_tag_object",
+            "napi_typeof",
+            "realloc@GLIBC_2.2.5",
+            "strcmp@GLIBC_2.2.5",
+            "strlen@GLIBC_2.2.5",
+            "tree_sitter_bash"
+          ],
+          "needed": [
+            "libstdc++.so.6",
+            "libgcc_s.so.1",
+            "libc.so.6"
+          ],
+          "undefined": [
+            [
+              "_ITM_deregisterTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_ITM_registerTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_Unwind_Resume",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZNSt9exceptionD2Ev",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZSt17__throw_bad_allocv",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZSt19__throw_logic_errorPKc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZSt20__throw_length_errorPKc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv117__class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv120__si_class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv121__vmi_class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZdlPvm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_Znwm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__assert_fail",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__ctype_b_loc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_allocate_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_begin_catch",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_end_catch",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_finalize",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_free_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_pure_virtual",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_throw",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__gmon_start__",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__gxx_personality_v0",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "calloc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "free",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "iswalnum",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "iswalpha",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "iswdigit",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "iswspace",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "malloc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "memcpy",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "memset",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_async_destroy",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_call_function",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_close_callback_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_close_escapable_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_close_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_external",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_object",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_reference",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_string_utf8",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_type_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_define_properties",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_delete_reference",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_escape_handle",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_fatal_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_and_clear_last_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_last_error_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_named_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_reference_value",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_value_string_utf8",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_has_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_is_exception_pending",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_open_escapable_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_open_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_set_named_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_throw",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_type_tag_object",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_typeof",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "realloc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "strcmp",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "strlen",
+              "GLOBAL",
+              "DEFAULT"
+            ]
+          ],
+          "loads": {
+            "20.19.6": {
+              "rc": 0,
+              "seconds": 0.04,
+              "log": "logs/packages/tree-sitter-bash/stock-tree_sitter_bash_binding-20.19.6.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false,
+              "forced_now": {
+                "rc": 0,
+                "seconds": 0.04,
+                "log": "logs/packages/tree-sitter-bash/stock-tree_sitter_bash_binding-20.19.6.forced-now.log",
+                "undefined_symbol": null,
+                "abi_mismatch": false
+              }
+            },
+            "26.15.0": {
+              "rc": 0,
+              "seconds": 0.05,
+              "log": "logs/packages/tree-sitter-bash/stock-tree_sitter_bash_binding-26.15.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false,
+              "forced_now": {
+                "rc": 0,
+                "seconds": 0.08,
+                "log": "logs/packages/tree-sitter-bash/stock-tree_sitter_bash_binding-26.15.0.forced-now.log",
+                "undefined_symbol": null,
+                "abi_mismatch": false
+              }
+            }
+          }
+        }
+      ],
+      "build": {
+        "rc": 0,
+        "seconds": 2.1,
+        "log": "logs/packages/tree-sitter-bash/stock-build.log"
+      },
+      "suite": {
+        "rc": 0,
+        "seconds": 0.29,
+        "log": "logs/packages/tree-sitter-bash/stock-test.log",
+        "matched_loads": [
+          "build/Release/tree_sitter_bash_binding.node"
+        ],
+        "status": "pass"
+      }
+    },
+    "now": {
+      "binaries": [
+        {
+          "path": "build/Release/tree_sitter_bash_binding.node",
+          "sha256": "827a18ea4d4ae4aca9bcdd53f91f9d03cc8280523ddbbf3b5cf4d8117fb0ad42",
+          "gnu_relro": true,
+          "bind_now": true,
+          "node_api": true,
+          "jump_slots": [
+            "_Unwind_Resume@GCC_3.0",
+            "_Z4InitN4Napi3EnvENS_6ObjectE",
+            "_ZN4Napi11HandleScopeD1Ev",
+            "_ZN4Napi20EscapableHandleScopeD1Ev",
+            "_ZN4Napi5Error3NewEP10napi_env__",
+            "_ZN4Napi5Error5FatalEPKcS2_",
+            "_ZN4Napi6String4FromIS0_EES0_P10napi_env__RKT_",
+            "_ZNK4Napi5Error26ThrowAsJavaScriptExceptionEv",
+            "_ZNK4Napi6String9Utf8ValueB5cxx11Ev",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv",
+            "_ZNSt9exceptionD2Ev@GLIBCXX_3.4",
+            "_ZSt17__throw_bad_allocv@GLIBCXX_3.4",
+            "_ZSt19__throw_logic_errorPKc@GLIBCXX_3.4",
+            "_ZSt20__throw_length_errorPKc@GLIBCXX_3.4",
+            "_ZdlPvm@CXXABI_1.3.9",
+            "_Znwm@GLIBCXX_3.4",
+            "__assert_fail@GLIBC_2.2.5",
+            "__ctype_b_loc@GLIBC_2.3",
+            "__cxa_allocate_exception@CXXABI_1.3",
+            "__cxa_begin_catch@CXXABI_1.3",
+            "__cxa_end_catch@CXXABI_1.3",
+            "__cxa_free_exception@CXXABI_1.3",
+            "__cxa_throw@CXXABI_1.3",
+            "calloc@GLIBC_2.2.5",
+            "free@GLIBC_2.2.5",
+            "iswalnum@GLIBC_2.2.5",
+            "iswalpha@GLIBC_2.2.5",
+            "iswdigit@GLIBC_2.2.5",
+            "iswspace@GLIBC_2.2.5",
+            "malloc@GLIBC_2.2.5",
+            "memcpy@GLIBC_2.14",
+            "memset@GLIBC_2.2.5",
+            "napi_async_destroy",
+            "napi_call_function",
+            "napi_close_callback_scope",
+            "napi_close_escapable_handle_scope",
+            "napi_close_handle_scope",
+            "napi_create_error",
+            "napi_create_external",
+            "napi_create_object",
+            "napi_create_reference",
+            "napi_create_string_utf8",
+            "napi_create_type_error",
+            "napi_define_properties",
+            "napi_delete_reference",
+            "napi_escape_handle",
+            "napi_fatal_error",
+            "napi_get_and_clear_last_exception",
+            "napi_get_last_error_info",
+            "napi_get_named_property",
+            "napi_get_property",
+            "napi_get_reference_value",
+            "napi_get_value_string_utf8",
+            "napi_has_property",
+            "napi_is_exception_pending",
+            "napi_open_escapable_handle_scope",
+            "napi_open_handle_scope",
+            "napi_set_named_property",
+            "napi_throw",
+            "napi_type_tag_object",
+            "napi_typeof",
+            "realloc@GLIBC_2.2.5",
+            "strcmp@GLIBC_2.2.5",
+            "strlen@GLIBC_2.2.5",
+            "tree_sitter_bash"
+          ],
+          "needed": [
+            "libstdc++.so.6",
+            "libgcc_s.so.1",
+            "libc.so.6"
+          ],
+          "undefined": [
+            [
+              "_ITM_deregisterTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_ITM_registerTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_Unwind_Resume",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZNSt9exceptionD2Ev",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZSt17__throw_bad_allocv",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZSt19__throw_logic_errorPKc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZSt20__throw_length_errorPKc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv117__class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv120__si_class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv121__vmi_class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZdlPvm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_Znwm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__assert_fail",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__ctype_b_loc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_allocate_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_begin_catch",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_end_catch",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_finalize",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_free_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_pure_virtual",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_throw",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__gmon_start__",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__gxx_personality_v0",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "calloc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "free",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "iswalnum",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "iswalpha",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "iswdigit",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "iswspace",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "malloc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "memcpy",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "memset",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_async_destroy",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_call_function",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_close_callback_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_close_escapable_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_close_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_external",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_object",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_reference",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_string_utf8",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_type_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_define_properties",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_delete_reference",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_escape_handle",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_fatal_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_and_clear_last_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_last_error_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_named_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_reference_value",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_value_string_utf8",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_has_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_is_exception_pending",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_open_escapable_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_open_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_set_named_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_throw",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_type_tag_object",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_typeof",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "realloc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "strcmp",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "strlen",
+              "GLOBAL",
+              "DEFAULT"
+            ]
+          ],
+          "loads": {
+            "20.19.6": {
+              "rc": 0,
+              "seconds": 0.04,
+              "log": "logs/packages/tree-sitter-bash/now-tree_sitter_bash_binding-20.19.6.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false
+            },
+            "26.15.0": {
+              "rc": 0,
+              "seconds": 0.04,
+              "log": "logs/packages/tree-sitter-bash/now-tree_sitter_bash_binding-26.15.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false
+            }
+          }
+        }
+      ],
+      "build": {
+        "rc": 0,
+        "seconds": 2.32,
+        "log": "logs/packages/tree-sitter-bash/now-build.log"
+      },
+      "suite": {
+        "rc": 0,
+        "seconds": 0.33,
+        "log": "logs/packages/tree-sitter-bash/now-test.log",
+        "matched_loads": [
+          "build/Release/tree_sitter_bash_binding.node"
+        ],
+        "status": "pass"
+      }
+    }
+  },
+  "source_package_version": "0.25.1",
+  "install": {
+    "rc": 0,
+    "seconds": 1.27,
+    "log": "logs/packages/tree-sitter-bash/install.log"
+  },
+  "dependency_lock_sha256": "02a8773db8f93fb4486e1fa0d0d01fd6750ac4be4f4c326f3f247612b0dd684f"
+}

@@ -1,0 +1,277 @@
+
+Elf file type is DYN (Shared object file)
+Entry point 0x0
+There are 9 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x01a318 0x01a318 R   0x1000
+  LOAD           0x01b000 0x000000000001b000 0x000000000001b000 0x057fd5 0x057fd5 R E 0x1000
+  LOAD           0x073000 0x0000000000073000 0x0000000000073000 0x00c39c 0x00c39c R   0x1000
+  LOAD           0x0800c8 0x00000000000800c8 0x00000000000800c8 0x0023c0 0x002508 RW  0x1000
+  DYNAMIC        0x080c20 0x0000000000080c20 0x0000000000080c20 0x000210 0x000210 RW  0x8
+  NOTE           0x000238 0x0000000000000238 0x0000000000000238 0x000024 0x000024 R   0x4
+  GNU_EH_FRAME   0x073fe8 0x0000000000073fe8 0x0000000000073fe8 0x001344 0x001344 R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x10
+  GNU_RELRO      0x0800c8 0x00000000000800c8 0x00000000000800c8 0x001f38 0x001f38 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .note.gnu.build-id .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rela.dyn .rela.plt 
+   01     .init .plt .plt.got .text .fini 
+   02     .rodata .eh_frame_hdr .eh_frame .gcc_except_table 
+   03     .init_array .fini_array .data.rel.ro .dynamic .got .data .bss 
+   04     .dynamic 
+   05     .note.gnu.build-id 
+   06     .eh_frame_hdr 
+   07     
+   08     .init_array .fini_array .data.rel.ro .dynamic .got 
+
+Dynamic section at offset 0x80c20 contains 29 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [watcher.node]
+ 0x000000000000000c (INIT)               0x1b000
+ 0x000000000000000d (FINI)               0x72fcc
+ 0x0000000000000019 (INIT_ARRAY)         0x800c8
+ 0x000000000000001b (INIT_ARRAYSZ)       16 (bytes)
+ 0x000000000000001a (FINI_ARRAY)         0x800d8
+ 0x000000000000001c (FINI_ARRAYSZ)       8 (bytes)
+ 0x000000006ffffef5 (GNU_HASH)           0x260
+ 0x0000000000000005 (STRTAB)             0x6438
+ 0x0000000000000006 (SYMTAB)             0x1638
+ 0x000000000000000a (STRSZ)              56332 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x80e30
+ 0x0000000000000002 (PLTRELSZ)           10368 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0x17a98
+ 0x0000000000000007 (RELA)               0x148b8
+ 0x0000000000000008 (RELASZ)             12768 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000000000001e (FLAGS)              BIND_NOW
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW
+ 0x000000006ffffffe (VERNEED)            0x146c8
+ 0x000000006fffffff (VERNEEDNUM)         3
+ 0x000000006ffffff0 (VERSYM)             0x14044
+ 0x000000006ffffff9 (RELACOUNT)          158
+ 0x0000000000000000 (NULL)               0x0
+
+Undefined dynamic symbols
+_ITM_deregisterTMCloneTable WEAK DEFAULT
+_ITM_registerTMCloneTable WEAK DEFAULT
+_Unwind_Resume GLOBAL DEFAULT
+_ZNKSt13runtime_error4whatEv GLOBAL DEFAULT
+_ZNKSt5ctypeIcE13_M_widen_initEv GLOBAL DEFAULT
+_ZNKSt6locale2id5_M_idEv GLOBAL DEFAULT
+_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE5rfindEPKcmm GLOBAL DEFAULT
+_ZNKSt8__detail20_Prime_rehash_policy11_M_next_bktEm GLOBAL DEFAULT
+_ZNKSt8__detail20_Prime_rehash_policy14_M_need_rehashEmmm GLOBAL DEFAULT
+_ZNSi10_M_extractIlEERSiRT_ GLOBAL DEFAULT
+_ZNSi4peekEv GLOBAL DEFAULT
+_ZNSi4readEPcl GLOBAL DEFAULT
+_ZNSi5tellgEv GLOBAL DEFAULT
+_ZNSi5ungetEv GLOBAL DEFAULT
+_ZNSi6ignoreEl GLOBAL DEFAULT
+_ZNSo5writeEPKcl GLOBAL DEFAULT
+_ZNSo9_M_insertIPKvEERSoT_ GLOBAL DEFAULT
+_ZNSt11regex_errorD1Ev GLOBAL DEFAULT
+_ZNSt12__basic_fileIcED1Ev GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEE4openEPKcSt13_Ios_Openmode GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEE5closeEv GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEEC1Ev GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEED1Ev GLOBAL DEFAULT
+_ZNSt13runtime_errorC1EOS_ GLOBAL DEFAULT
+_ZNSt13runtime_errorC1EPKc GLOBAL DEFAULT
+_ZNSt13runtime_errorC1ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE GLOBAL DEFAULT
+_ZNSt13runtime_errorC2EPKc GLOBAL DEFAULT
+_ZNSt13runtime_errorC2ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE GLOBAL DEFAULT
+_ZNSt13runtime_errorD1Ev GLOBAL DEFAULT
+_ZNSt13runtime_errorD2Ev GLOBAL DEFAULT
+_ZNSt14basic_ifstreamIcSt11char_traitsIcEED1Ev GLOBAL DEFAULT
+_ZNSt14basic_ofstreamIcSt11char_traitsIcEED1Ev GLOBAL DEFAULT
+_ZNSt18condition_variable10notify_allEv GLOBAL DEFAULT
+_ZNSt18condition_variable4waitERSt11unique_lockISt5mutexE GLOBAL DEFAULT
+_ZNSt18condition_variableC1Ev GLOBAL DEFAULT
+_ZNSt18condition_variableD1Ev GLOBAL DEFAULT
+_ZNSt19_Sp_make_shared_tag5_S_eqERKSt9type_info GLOBAL DEFAULT
+_ZNSt5ctypeIcE2idE GLOBAL DEFAULT
+_ZNSt6chrono3_V212steady_clock3nowEv GLOBAL DEFAULT
+_ZNSt6localeC1ERKS_ GLOBAL DEFAULT
+_ZNSt6localeC1Ev GLOBAL DEFAULT
+_ZNSt6localeD1Ev GLOBAL DEFAULT
+_ZNSt6localeaSERKS_ GLOBAL DEFAULT
+_ZNSt6thread15_M_start_threadESt10unique_ptrINS_6_StateESt14default_deleteIS1_EEPFvvE GLOBAL DEFAULT
+_ZNSt6thread4joinEv GLOBAL DEFAULT
+_ZNSt6thread6_StateD2Ev GLOBAL DEFAULT
+_ZNSt6thread6detachEv GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_replaceEmmPKcm GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE12_M_constructEmc GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE14_M_replace_auxEmmmc GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6appendEPKc GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6appendEPKcm GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6resizeEmc GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7reserveEm GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcm GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_assignERKS4_ GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_createERmm GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_mutateEmmPKcm GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9push_backEc GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEC1EOS4_ GLOBAL DEFAULT
+_ZNSt7__cxx1115basic_stringbufIcSt11char_traitsIcESaIcEE7_M_syncEPcmm GLOBAL DEFAULT
+_ZNSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEED1Ev GLOBAL DEFAULT
+_ZNSt7__cxx1119basic_istringstreamIcSt11char_traitsIcESaIcEED1Ev GLOBAL DEFAULT
+_ZNSt7__cxx1119basic_ostringstreamIcSt11char_traitsIcESaIcEED1Ev GLOBAL DEFAULT
+_ZNSt7__cxx117collateIcE2idE GLOBAL DEFAULT
+_ZNSt8ios_baseC2Ev GLOBAL DEFAULT
+_ZNSt8ios_baseD2Ev GLOBAL DEFAULT
+_ZNSt9basic_iosIcSt11char_traitsIcEE4initEPSt15basic_streambufIcS1_E GLOBAL DEFAULT
+_ZNSt9basic_iosIcSt11char_traitsIcEE5clearESt12_Ios_Iostate GLOBAL DEFAULT
+_ZSt11_Hash_bytesPKvmm GLOBAL DEFAULT
+_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l GLOBAL DEFAULT
+_ZSt16__throw_bad_castv GLOBAL DEFAULT
+_ZSt17__throw_bad_allocv GLOBAL DEFAULT
+_ZSt18_Rb_tree_decrementPSt18_Rb_tree_node_base GLOBAL DEFAULT
+_ZSt18_Rb_tree_incrementPSt18_Rb_tree_node_base GLOBAL DEFAULT
+_ZSt19__throw_logic_errorPKc GLOBAL DEFAULT
+_ZSt19__throw_regex_errorNSt15regex_constants10error_typeE GLOBAL DEFAULT
+_ZSt20__throw_length_errorPKc GLOBAL DEFAULT
+_ZSt20__throw_system_errori GLOBAL DEFAULT
+_ZSt24__throw_out_of_range_fmtPKcz GLOBAL DEFAULT
+_ZSt25__throw_bad_function_callv GLOBAL DEFAULT
+_ZSt28__throw_bad_array_new_lengthv GLOBAL DEFAULT
+_ZSt29_Rb_tree_insert_and_rebalancebPSt18_Rb_tree_node_baseS0_RS_ GLOBAL DEFAULT
+_ZSt9terminatev GLOBAL DEFAULT
+_ZStrsIcSt11char_traitsIcESaIcEERSt13basic_istreamIT_T0_ES7_RNSt7__cxx1112basic_stringIS4_S5_T1_EE GLOBAL DEFAULT
+_ZTIPKc GLOBAL DEFAULT
+_ZTTNSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEEE GLOBAL DEFAULT
+_ZTTNSt7__cxx1119basic_istringstreamIcSt11char_traitsIcESaIcEEE GLOBAL DEFAULT
+_ZTTNSt7__cxx1119basic_ostringstreamIcSt11char_traitsIcESaIcEEE GLOBAL DEFAULT
+_ZTTSt14basic_ifstreamIcSt11char_traitsIcEE GLOBAL DEFAULT
+_ZTTSt14basic_ofstreamIcSt11char_traitsIcEE GLOBAL DEFAULT
+_ZTVN10__cxxabiv117__class_type_infoE GLOBAL DEFAULT
+_ZTVN10__cxxabiv120__si_class_type_infoE GLOBAL DEFAULT
+_ZTVNSt7__cxx1115basic_stringbufIcSt11char_traitsIcESaIcEEE GLOBAL DEFAULT
+_ZTVNSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEEE GLOBAL DEFAULT
+_ZTVNSt7__cxx1119basic_istringstreamIcSt11char_traitsIcESaIcEEE GLOBAL DEFAULT
+_ZTVNSt7__cxx1119basic_ostringstreamIcSt11char_traitsIcESaIcEEE GLOBAL DEFAULT
+_ZTVSt11regex_error GLOBAL DEFAULT
+_ZTVSt13basic_filebufIcSt11char_traitsIcEE GLOBAL DEFAULT
+_ZTVSt14basic_ifstreamIcSt11char_traitsIcEE GLOBAL DEFAULT
+_ZTVSt14basic_ofstreamIcSt11char_traitsIcEE GLOBAL DEFAULT
+_ZTVSt15basic_streambufIcSt11char_traitsIcEE GLOBAL DEFAULT
+_ZTVSt9basic_iosIcSt11char_traitsIcEE GLOBAL DEFAULT
+_ZdaPv GLOBAL DEFAULT
+_ZdlPvm GLOBAL DEFAULT
+_Znam GLOBAL DEFAULT
+_Znwm GLOBAL DEFAULT
+__cxa_allocate_exception GLOBAL DEFAULT
+__cxa_atexit GLOBAL DEFAULT
+__cxa_begin_catch GLOBAL DEFAULT
+__cxa_call_terminate GLOBAL DEFAULT
+__cxa_end_catch GLOBAL DEFAULT
+__cxa_finalize WEAK DEFAULT
+__cxa_free_exception GLOBAL DEFAULT
+__cxa_guard_abort GLOBAL DEFAULT
+__cxa_guard_acquire GLOBAL DEFAULT
+__cxa_guard_release GLOBAL DEFAULT
+__cxa_pure_virtual WEAK DEFAULT
+__cxa_rethrow GLOBAL DEFAULT
+__cxa_throw GLOBAL DEFAULT
+__cxa_throw_bad_array_new_length GLOBAL DEFAULT
+__errno_location GLOBAL DEFAULT
+__gmon_start__ WEAK DEFAULT
+__gxx_personality_v0 GLOBAL DEFAULT
+__isoc23_fscanf GLOBAL DEFAULT
+__libc_single_threaded GLOBAL DEFAULT
+__stack_chk_fail GLOBAL DEFAULT
+close GLOBAL DEFAULT
+closedir GLOBAL DEFAULT
+connect GLOBAL DEFAULT
+fclose GLOBAL DEFAULT
+fdopendir GLOBAL DEFAULT
+fopen64 GLOBAL DEFAULT
+fprintf GLOBAL DEFAULT
+fread GLOBAL DEFAULT
+fstatat64 GLOBAL DEFAULT
+getenv GLOBAL DEFAULT
+inotify_add_watch GLOBAL DEFAULT
+inotify_init1 GLOBAL DEFAULT
+inotify_rm_watch GLOBAL DEFAULT
+lstat64 GLOBAL DEFAULT
+memcmp GLOBAL DEFAULT
+memcpy GLOBAL DEFAULT
+memmove GLOBAL DEFAULT
+memset GLOBAL DEFAULT
+napi_add_finalizer GLOBAL DEFAULT
+napi_async_destroy GLOBAL DEFAULT
+napi_call_function GLOBAL DEFAULT
+napi_call_threadsafe_function GLOBAL DEFAULT
+napi_close_callback_scope GLOBAL DEFAULT
+napi_close_escapable_handle_scope GLOBAL DEFAULT
+napi_close_handle_scope GLOBAL DEFAULT
+napi_create_array_with_length GLOBAL DEFAULT
+napi_create_async_work GLOBAL DEFAULT
+napi_create_double GLOBAL DEFAULT
+napi_create_error GLOBAL DEFAULT
+napi_create_function GLOBAL DEFAULT
+napi_create_object GLOBAL DEFAULT
+napi_create_promise GLOBAL DEFAULT
+napi_create_reference GLOBAL DEFAULT
+napi_create_string_utf8 GLOBAL DEFAULT
+napi_create_threadsafe_function GLOBAL DEFAULT
+napi_create_type_error GLOBAL DEFAULT
+napi_define_properties GLOBAL DEFAULT
+napi_delete_async_work GLOBAL DEFAULT
+napi_delete_reference GLOBAL DEFAULT
+napi_escape_handle GLOBAL DEFAULT
+napi_fatal_error GLOBAL DEFAULT
+napi_fatal_exception GLOBAL DEFAULT
+napi_get_and_clear_last_exception GLOBAL DEFAULT
+napi_get_array_length GLOBAL DEFAULT
+napi_get_cb_info GLOBAL DEFAULT
+napi_get_last_error_info GLOBAL DEFAULT
+napi_get_null GLOBAL DEFAULT
+napi_get_property GLOBAL DEFAULT
+napi_get_reference_value GLOBAL DEFAULT
+napi_get_undefined GLOBAL DEFAULT
+napi_get_value_string_utf8 GLOBAL DEFAULT
+napi_has_property GLOBAL DEFAULT
+napi_is_array GLOBAL DEFAULT
+napi_is_exception_pending GLOBAL DEFAULT
+napi_module_register GLOBAL DEFAULT
+napi_open_escapable_handle_scope GLOBAL DEFAULT
+napi_open_handle_scope GLOBAL DEFAULT
+napi_queue_async_work GLOBAL DEFAULT
+napi_reference_unref GLOBAL DEFAULT
+napi_reject_deferred GLOBAL DEFAULT
+napi_release_threadsafe_function GLOBAL DEFAULT
+napi_resolve_deferred GLOBAL DEFAULT
+napi_set_element GLOBAL DEFAULT
+napi_set_property GLOBAL DEFAULT
+napi_strict_equals GLOBAL DEFAULT
+napi_throw GLOBAL DEFAULT
+napi_typeof GLOBAL DEFAULT
+open64 GLOBAL DEFAULT
+openat64 GLOBAL DEFAULT
+pclose GLOBAL DEFAULT
+pipe2 GLOBAL DEFAULT
+poll GLOBAL DEFAULT
+popen GLOBAL DEFAULT
+pthread_cond_clockwait GLOBAL DEFAULT
+pthread_mutex_lock GLOBAL DEFAULT
+pthread_mutex_unlock GLOBAL DEFAULT
+pthread_self GLOBAL DEFAULT
+read GLOBAL DEFAULT
+readdir64 GLOBAL DEFAULT
+shutdown GLOBAL DEFAULT
+socket GLOBAL DEFAULT
+stat64 GLOBAL DEFAULT
+strchr GLOBAL DEFAULT
+strerror GLOBAL DEFAULT
+strlen GLOBAL DEFAULT
+strncpy GLOBAL DEFAULT
+write GLOBAL DEFAULT

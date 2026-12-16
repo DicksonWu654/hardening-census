@@ -1,0 +1,289 @@
+{
+  "source": {
+    "id": "bufferutil",
+    "name": "bufferutil",
+    "version": "4.2.0",
+    "repo": "websockets/bufferutil",
+    "revision": "d8aa572cfd1f6308dc5947c2d1227930a175c040",
+    "url": "https://codeload.github.com/websockets/bufferutil/tar.gz/d8aa572cfd1f6308dc5947c2d1227930a175c040",
+    "engines": {
+      "node": ">=6.14.2"
+    },
+    "registry_integrity": "sha512-gyy58jET9kst2IGyBKb96a4Y2bPGTHXGyCd0/1eqIV3hr1Sz3VxtA8n7bXh8fLIuE2K6Z0Upax5a5Msx+HU1IQ==",
+    "sha256": "e455fb3a4e4ade38176cf6733cf8e41439df1c6e013919e2d9c69a67b0fb26c6",
+    "binding_gyp": [
+      "binding.gyp"
+    ]
+  },
+  "configuration": {
+    "old": "6.14.2",
+    "headers": "8.11.2",
+    "extra": [
+      "8.11.2"
+    ]
+  },
+  "headers": "8.11.2",
+  "arms": {
+    "stock": {
+      "binaries": [
+        {
+          "path": "build/Release/bufferutil.node",
+          "sha256": "dc779ac65849e8c7671799013052a99d945bb8061fa98948984daa604dc1a618",
+          "gnu_relro": true,
+          "bind_now": false,
+          "node_api": false,
+          "jump_slots": [
+            "__assert_fail@GLIBC_2.2.5",
+            "napi_create_function",
+            "napi_get_buffer_info",
+            "napi_get_cb_info",
+            "napi_get_value_int64",
+            "napi_module_register",
+            "napi_set_named_property"
+          ],
+          "needed": [
+            "libc.so.6"
+          ],
+          "undefined": [
+            [
+              "_ITM_deregisterTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_ITM_registerTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__assert_fail",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_finalize",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__gmon_start__",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_function",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_buffer_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_cb_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_value_int64",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_module_register",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_set_named_property",
+              "GLOBAL",
+              "DEFAULT"
+            ]
+          ],
+          "loads": {
+            "26.15.0": {
+              "rc": 0,
+              "seconds": 0.03,
+              "log": "logs/packages/bufferutil/stock-bufferutil-26.15.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false,
+              "forced_now": {
+                "rc": 0,
+                "seconds": 0.05,
+                "log": "logs/packages/bufferutil/stock-bufferutil-26.15.0.forced-now.log",
+                "undefined_symbol": null,
+                "abi_mismatch": false
+              }
+            },
+            "6.14.2": {
+              "rc": 0,
+              "seconds": 0.06,
+              "log": "logs/packages/bufferutil/stock-bufferutil-6.14.2.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false,
+              "forced_now": {
+                "rc": 0,
+                "seconds": 0.04,
+                "log": "logs/packages/bufferutil/stock-bufferutil-6.14.2.forced-now.log",
+                "undefined_symbol": null,
+                "abi_mismatch": false
+              }
+            },
+            "8.11.2": {
+              "rc": 0,
+              "seconds": 0.04,
+              "log": "logs/packages/bufferutil/stock-bufferutil-8.11.2.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false,
+              "forced_now": {
+                "rc": 0,
+                "seconds": 0.04,
+                "log": "logs/packages/bufferutil/stock-bufferutil-8.11.2.forced-now.log",
+                "undefined_symbol": null,
+                "abi_mismatch": false
+              }
+            }
+          }
+        }
+      ],
+      "build": {
+        "rc": 0,
+        "seconds": 1.98,
+        "log": "logs/packages/bufferutil/stock-build.log"
+      },
+      "suite": {
+        "rc": 0,
+        "seconds": 0.36,
+        "log": "logs/packages/bufferutil/stock-test.log",
+        "matched_loads": [
+          "build/Release/bufferutil.node"
+        ],
+        "status": "pass"
+      }
+    },
+    "now": {
+      "binaries": [
+        {
+          "path": "build/Release/bufferutil.node",
+          "sha256": "f26ad82b1e4cfbc298e37db3345dc4618a77c575216c9ff50a254f897527f4b5",
+          "gnu_relro": true,
+          "bind_now": true,
+          "node_api": false,
+          "jump_slots": [
+            "__assert_fail@GLIBC_2.2.5",
+            "napi_create_function",
+            "napi_get_buffer_info",
+            "napi_get_cb_info",
+            "napi_get_value_int64",
+            "napi_module_register",
+            "napi_set_named_property"
+          ],
+          "needed": [
+            "libc.so.6"
+          ],
+          "undefined": [
+            [
+              "_ITM_deregisterTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_ITM_registerTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__assert_fail",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_finalize",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__gmon_start__",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_function",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_buffer_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_cb_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_value_int64",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_module_register",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_set_named_property",
+              "GLOBAL",
+              "DEFAULT"
+            ]
+          ],
+          "loads": {
+            "26.15.0": {
+              "rc": 0,
+              "seconds": 0.03,
+              "log": "logs/packages/bufferutil/now-bufferutil-26.15.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false
+            },
+            "6.14.2": {
+              "rc": 0,
+              "seconds": 0.06,
+              "log": "logs/packages/bufferutil/now-bufferutil-6.14.2.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false
+            },
+            "8.11.2": {
+              "rc": 0,
+              "seconds": 0.05,
+              "log": "logs/packages/bufferutil/now-bufferutil-8.11.2.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false
+            }
+          }
+        }
+      ],
+      "build": {
+        "rc": 0,
+        "seconds": 0.66,
+        "log": "logs/packages/bufferutil/now-build.log"
+      },
+      "suite": {
+        "rc": 0,
+        "seconds": 0.59,
+        "log": "logs/packages/bufferutil/now-test.log",
+        "matched_loads": [
+          "build/Release/bufferutil.node"
+        ],
+        "status": "pass"
+      }
+    }
+  },
+  "source_package_version": "4.2.0",
+  "install": {
+    "rc": 0,
+    "seconds": 5.01,
+    "log": "logs/packages/bufferutil/install.log"
+  }
+}

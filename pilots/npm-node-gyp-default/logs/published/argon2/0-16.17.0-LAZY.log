@@ -1,0 +1,5 @@
+$ /trial/published/argon2/node-v16.17.0-linux-x64/bin/node -e 'var fs=require('"'"'fs'"'"'), path=process.argv[1], mode=process.argv[2];
+var m=new (require('"'"'module'"'"'))(path,module);
+process.dlopen(m,path,require('"'"'os'"'"').constants.dlopen['"'"'RTLD_'"'"'+mode]);
+console.log(JSON.stringify({node:process.version,napi:process.versions.napi,modules:process.versions.modules,exports:Object.keys(m.exports)}));' /trial/published/argon2/package/prebuilds/linux-x64/argon2.glibc.node LAZY
+{"node":"v16.17.0","napi":"8","modules":"93","exports":["hash"]}

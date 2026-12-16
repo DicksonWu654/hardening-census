@@ -1,0 +1,2 @@
+$ /trial/node/node-v26.15.0-linux-x64/bin/node -e 'var a=require(process.argv[1]); console.log(JSON.stringify({node:process.version,napi:process.versions.napi,modules:process.versions.modules,exports:Object.keys(a)}))' /trial/builds/secp256k1/build/Release/addon.node
+{"node":"v26.15.0","napi":"10","modules":"147","exports":["Secp256k1"]}

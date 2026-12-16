@@ -1,0 +1,7 @@
+$ /trial/node/node-v26.15.0-linux-x64/bin/node -e 'var path=process.argv[1], mode=process.argv[2];
+var m=new (require('"'"'module'"'"'))(path,module);
+var dlopen=require('"'"'os'"'"').constants.dlopen;
+if (dlopen) process.dlopen(m,path,dlopen['"'"'RTLD_'"'"'+mode]);
+else m.exports=require(path);
+console.log(JSON.stringify({node:process.version,napi:process.versions.napi,modules:process.versions.modules,exports:Object.keys(m.exports)}));' /trial/published/bufferutil/package/prebuilds/linux-x64/bufferutil.node NOW
+{"node":"v26.15.0","napi":"10","modules":"147","exports":["mask","unmask"]}

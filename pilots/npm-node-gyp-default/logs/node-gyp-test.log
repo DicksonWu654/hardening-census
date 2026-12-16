@@ -1,0 +1,165 @@
+npm warn Unknown env config "jobs". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "nodedir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> node-gyp@13.2.0 test
+> cross-env NODE_GYP_NULL_LOGGER=true mocha --timeout 30000 test/test-download.js test/test-*
+
+
+
+  download
+    ✔ download over http
+    ✔ download over https with custom ca
+    ✔ download over http with proxy
+    ✔ download over https with proxy and custom ca
+    ✔ download over http with noproxy
+    ✔ download with missing cafile
+    ✔ check certificate splitting
+    ✔ download will retry on ECONNRESET (1508ms)
+    - download headers (actual)
+
+  addon
+    ✔ build simple addon (1483ms)
+    - build simple addon in path with non-ascii characters
+    ✔ addon works with renamed host executable (2999ms)
+
+  build symlink fallback
+    ✔ continues and warns when symlink creation fails
+    ✔ fails if symlink creation failed for unknown reason
+
+  configure-nodedir
+    ✔ configure nodedir with node-gyp command line (38ms)
+
+  configure-python
+    ✔ configure PYTHONPATH with no existing env
+    ✔ configure PYTHONPATH with existing env of one dir
+    ✔ configure PYTHONPATH with existing env of multiple dirs
+
+  create-config-gypi
+    ✔ config.gypi with no options
+    ✔ config.gypi with --debug
+    ✔ config.gypi with custom options
+    ✔ config.gypi with nodedir
+    ✔ config.gypi with --force-process-config
+    ✔ config.gypi disables LTO for addon builds on Windows
+    ✔ config.gypi parsing
+
+  find-accessible-sync
+    ✔ find accessible - empty array
+    ✔ find accessible - single item array, readable
+    ✔ find accessible - single item array, readable in subdir
+    ✔ find accessible - single item array, unreadable
+    ✔ find accessible - multi item array, no matches
+    ✔ find accessible - multi item array, single match
+    ✔ find accessible - multi item array, return first match
+
+  find-node-directory
+    ✔ test find-node-directory - node install
+    ✔ test find-node-directory - node build
+    ✔ test find-node-directory - node in bin directory
+    ✔ test find-node-directory - node in build release dir
+    ✔ test find-node-directory - node in Debug release dir
+    ✔ test find-node-directory - not found
+    ✔ test find-node-directory - node install
+
+  find-python
+    ✔ find python
+    ✔ find python - encoding (57ms)
+    ✔ find python - python
+    ✔ find python - python too old
+    ✔ find python - no python
+    ✔ find python - no python2, no python, unix
+    ✔ find python - no python, use python launcher
+    ✔ find python - no python, no python launcher, good guess
+    ✔ find python - no python, no python launcher, bad guess
+
+  find-visualstudio
+    ✔ VS2013
+    ✔ VS2013 should not be found on new node versions
+    ✔ VS2015
+    ✔ error from PowerShell
+    ✔ empty output from PowerShell
+    ✔ output from PowerShell not JSON
+    ✔ wrong JSON from PowerShell
+    ✔ empty JSON from PowerShell
+    ✔ future version
+    ✔ single unusable VS2017
+    ✔ minimal VS2017 Build Tools
+    ✔ VS2017 Community with C++ workload
+    ✔ VS2017 Express
+    ✔ VS2019 Preview with C++ workload
+    ✔ minimal VS2019 Build Tools
+    ✔ VS2019 Community with C++ workload
+    ✔ VS2022 Preview with C++ workload
+    ✔ VS2026 Preview with C++ workload
+    ✔ VS2026 Release with C++ workload
+    ✔ VS2022 Build Tools with ARM64 MSVC only
+    ✔ VSSetup: VS2022 with C++ workload without SDK
+    ✔ VSSetup: VS2019 with C++ workload
+    ✔ VSSetup: VS2022 with C++ workload
+    ✔ VSSetup: VS2022 and VS2019 with C++ workload
+    ✔ VSSetup: VS2022 with multiple installations
+    ✔ fail when looking for invalid path
+    ✔ look for VS2013 by version number
+    ✔ look for VS2013 by installation path
+    ✔ look for VS2015 by version number
+    ✔ look for VS2015 by installation path
+    ✔ look for VS2017 by version number
+    ✔ look for VS2017 by installation path
+    ✔ look for VS2019 by version number
+    ✔ look for VS2019 by installation path
+    ✔ look for VS2022 by version number
+    ✔ msvs_version match should be case insensitive
+    ✔ latest version should be found by default
+    ✔ run on a usable VS Command Prompt
+    ✔ VCINSTALLDIR match should be case insensitive
+    ✔ run on a unusable VS Command Prompt
+    ✔ run on a VS Command Prompt with matching msvs_version
+    ✔ run on a VS Command Prompt with mismatched msvs_version
+    ✔ run on a portable VS Command Prompt with sufficient environs
+
+  install
+    ✔ EACCES retry once
+    ✔ download a tarball whose last bytes arrive late (235ms)
+    parallel
+      - Skipping parallel installs test due to test environment configuration
+      - Skipping parallel installs test due to test environment configuration
+      - Skipping parallel installs test due to test environment configuration
+
+  options
+    ✔ options in environment
+    ✔ options with spaces in environment
+    ✔ options with msvs_version
+    ✔ --msvs_version on the command line, as the README documents it
+    ✔ --msvs_version with a separate value
+    ✔ --msvs-version on the command line
+    ✔ --loglevel on the command line wins over npm_config_loglevel
+
+  process-release
+    ✔ test process release - process.version = 0.8.20
+    ✔ test process release - process.version = 0.10.21
+    ✔ test process release - process.version = 0.12.9
+    ✔ test process release - process.version = 0.10.41
+    ✔ test process release - process.release ~ node@0.10.42
+    ✔ test process release - process.release ~ node@0.12.10
+    ✔ test process release - process.release ~ node@4.1.23
+    ✔ test process release - process.release ~ node@4.1.23 / corp build
+    ✔ test process release - process.release ~ node@12.8.0 Windows
+    ✔ test process release - process.release ~ node@12.8.0 Windows ARM64
+    ✔ test process release - process.release ~ node@4.1.23 --target=0.10.40
+    ✔ test process release - process.release ~ node@4.1.23 --dist-url=https://foo.bar/baz
+    ✔ test process release - process.release ~ frankenstein@4.1.23
+    ✔ test process release - process.release ~ frankenstein@4.1.23 --dist-url=http://foo.bar/baz/
+    ✔ test process release - process.release ~ node@4.0.0-rc.4
+    ✔ test process release - process.release ~ node@4.0.0-rc.4 passed as argv[0]
+    ✔ test process release - process.release ~ node@4.0.0-rc.4 - bogus string passed as argv[0]
+    ✔ test process release - NODEJS_ORG_MIRROR
+
+  windows-cross-compile
+    - build simple node-api addon
+
+
+  116 passing (7s)
+  6 pending
+
+
+Exit status 0

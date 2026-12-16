@@ -1,0 +1,35 @@
+{
+  "name": "sqlite3",
+  "version": "6.0.1",
+  "cases": {
+    "eager": {
+      "rc": 0,
+      "seconds": 208.39,
+      "log": "logs/published-suites/sqlite3/eager-test.log",
+      "matched_loads": [
+        "build/Release/node_sqlite3.node"
+      ],
+      "status": "pass"
+    },
+    "lazy": {
+      "rc": 0,
+      "seconds": 128.27,
+      "log": "logs/published-suites/sqlite3/lazy-test.log",
+      "matched_loads": [
+        "build/Release/node_sqlite3.node"
+      ],
+      "status": "pass"
+    }
+  },
+  "install": {
+    "rc": 0,
+    "seconds": 8.06,
+    "log": "logs/published-suites/sqlite3/install.log"
+  },
+  "artifact": "https://github.com/TryGhost/node-sqlite3/releases/download/v6.0.1/sqlite3-v6.0.1-napi-v6-linux-x64.tar.gz",
+  "sha256": "3b2aba05ec737aeed4d686b7309df57b1c93a217c8d7f3a09aa952a87db071b6",
+  "order": [
+    "eager",
+    "lazy"
+  ]
+}

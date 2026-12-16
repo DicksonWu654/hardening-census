@@ -1,0 +1,20 @@
+$ /trial/node/node-v22.0.0-linux-x64/bin/node -e 'var a=require(process.argv[1]); console.log(JSON.stringify({node:process.version,napi:process.versions.napi,modules:process.versions.modules,exports:Object.keys(a)}))' /trial/builds/better-sqlite3--old-abi/build/Release/test_extension.node
+node:internal/modules/cjs/loader:1572
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: Module did not self-register: '/trial/builds/better-sqlite3--old-abi/build/Release/test_extension.node'.
+    at Module._extensions..node (node:internal/modules/cjs/loader:1572:18)
+    at Module.load (node:internal/modules/cjs/loader:1265:32)
+    at Module._load (node:internal/modules/cjs/loader:1081:12)
+    at Module.require (node:internal/modules/cjs/loader:1290:19)
+    at require (node:internal/modules/helpers:188:18)
+    at [eval]:1:7
+    at runScriptInThisContext (node:internal/vm:209:10)
+    at node:internal/process/execution:118:14
+    at [eval]-wrapper:6:24
+    at runScript (node:internal/process/execution:101:62) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v22.0.0

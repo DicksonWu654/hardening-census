@@ -1,0 +1,31 @@
+{
+  "name": "@parcel/watcher",
+  "version": "2.6.0",
+  "cases": {
+    "lazy": {
+      "rc": 1,
+      "seconds": 23.48,
+      "log": "logs/published-suites/@parcel__watcher/lazy-test.log",
+      "matched_loads": [
+        "build/Release/watcher.node"
+      ],
+      "status": "fail"
+    },
+    "eager": {
+      "rc": 1,
+      "seconds": 73.3,
+      "log": "logs/published-suites/@parcel__watcher/eager-test.log",
+      "matched_loads": [
+        "build/Release/watcher.node"
+      ],
+      "status": "fail"
+    }
+  },
+  "install": {
+    "rc": 0,
+    "seconds": 8.69,
+    "log": "logs/published-suites/@parcel__watcher/install.log"
+  },
+  "artifact": "https://registry.npmjs.org/@parcel/watcher-linux-x64-glibc/-/watcher-linux-x64-glibc-2.6.0.tgz",
+  "sha256": "71577edb66f1f63e7b8b9c47cb69347bb9724b2a2ce9c9a1bd47ea985a9777c9"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "canvas",
+  "version": "3.2.5",
+  "cases": {
+    "lazy": {
+      "rc": 0,
+      "seconds": 0.59,
+      "log": "logs/published-suites/canvas/lazy-test.log",
+      "matched_loads": [
+        "build/Release/canvas.node"
+      ],
+      "status": "pass"
+    },
+    "eager": {
+      "rc": 0,
+      "seconds": 0.26,
+      "log": "logs/published-suites/canvas/eager-test.log",
+      "matched_loads": [
+        "build/Release/canvas.node"
+      ],
+      "status": "pass"
+    }
+  },
+  "install": {
+    "rc": 0,
+    "seconds": 27.57,
+    "log": "logs/published-suites/canvas/install.log"
+  },
+  "artifact": "https://github.com/Automattic/node-canvas/releases/download/v3.2.5/canvas-v3.2.5-napi-v7-linux-x64.tar.gz",
+  "sha256": "044a8d64e2cfb983380492b5dfa1b4fbfc9fd71545d84f4d76bc49869fd48667"
+}

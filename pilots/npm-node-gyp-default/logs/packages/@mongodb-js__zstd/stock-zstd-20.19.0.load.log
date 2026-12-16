@@ -1,0 +1,2 @@
+$ /trial/node/node-v20.19.0-linux-x64/bin/node -e 'var a=require(process.argv[1]); console.log(JSON.stringify({node:process.version,napi:process.versions.napi,modules:process.versions.modules,exports:Object.keys(a)}))' /trial/builds/@mongodb-js__zstd/build/Release/zstd.node
+{"node":"v20.19.0","napi":"9","modules":"115","exports":["compress","decompress","getDefinedNapiVersion"]}

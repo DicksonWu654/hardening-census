@@ -1,0 +1,822 @@
+$ bash -c 'make test-tap'
+./node_modules/.bin/tape test/index.js && node -p "process.platform"
+TAP version 13
+# secp256k1 bindings
+Set seed: d2dc75894b6ee17796f58602fcb3451ca0d5a2e67983311f7947ecc7f5d1cff7
+# contextRandomize
+# arg: invalid seed
+ok 1 should be be an Uint8Array or null
+ok 2 should have length 32
+# valid seed
+ok 3 pass random buffer with length 32
+ok 4 pass seed as null
+# privateKeyVerify
+# arg: invalid private key
+ok 5 should be an Uint8Array
+ok 6 should have length 32
+# validate invalid private keys
+ok 7 0 should be invalid private key
+ok 8 N should be invalid private key
+# random tests
+ok 9 should be a valid private key
+# privateKeyNegate
+# arg: invalid private key
+ok 10 should be an Uint8Array
+ok 11 should have length 32
+# negate valid private keys
+ok 12 negate 0 private key
+ok 13 negate N private key
+ok 14 negate overflowed private key
+# random tests
+ok 15 should be equivalent
+# privateKeyTweakAdd
+# arg: invalid private key
+ok 16 should be an Uint8Array
+ok 17 should have length 32
+# arg: invalid tweak
+ok 18 should be an Uint8Array
+ok 19 should have length 32
+ok 20 tweak overflow
+# should throw if result is invalid (zero private key: (N - 1) + 1
+ok 21 should throw
+# should be OK without overflow
+ok 22 should be equivalent
+# random tests
+ok 23 should be equivalent
+# privateKeyTweakMul
+# arg: invalid private key
+ok 24 should be an Uint8Array
+ok 25 should have length 32
+# arg: invalid tweak
+ok 26 should be an Uint8Array
+ok 27 should have length 32
+ok 28 tweak should be less than N
+ok 29 tweak should not be equal to 0
+# should be OK without overflow
+ok 30 should be equivalent
+# random tests
+ok 31 should be equivalent
+# publicKeyVerify
+# arg: invalid public key
+ok 32 should be an Uint8Array
+ok 33 should have length 33 or 65
+# validate invalid public keys
+ok 34 invalid version byte
+ok 35 invalid Y
+ok 36 invalid length
+ok 37 zero uncompressed
+ok 38 zero compressed
+# random tests
+ok 39 should be a valid public key
+ok 40 should be a valid public key
+# publicKeyCreate
+# arg: invalid private key
+ok 41 should be an Uint8Array
+ok 42 should have length 32
+ok 43 should throw error on private key equal to N
+ok 44 should throw error on private key equal to 0
+# arg: invalid compressed flag
+ok 45 should be a Boolean
+# arg: invalid output
+ok 46 should be an Uint8Array
+ok 47 should have length 33 if compressed
+ok 48 should have length 65 if uncompressed
+ok 49 compressed form should ask Uint8Array with length 33
+ok 50 uncompressed form should ask Uint8Array with length 65
+# random tests
+ok 51 should be equivalent
+ok 52 should be equivalent
+# publicKeyConvert
+# arg: invalid public key
+ok 53 should be an Uint8Array
+ok 54 should have length 33 or 65
+ok 55 should throw for invalid public key
+# arg: invalid compressed flag
+ok 56 should be a Boolean
+# arg: invalid output
+ok 57 should be an Uint8Array
+ok 58 should have length 33 if compressed
+ok 59 should have length 65 if uncompressed
+ok 60 compressed form should ask Uint8Array with length 33
+ok 61 uncompressed form should ask Uint8Array with length 65
+# special tests for cover loadPublicKey
+ok 62 overflowed compressed key
+ok 63 overflowed uncompressed key (x part)
+ok 64 overflowed uncompressed key (y part)
+ok 65 odd flag for 0x06/0x07
+# random tests
+ok 66 should be equivalent
+ok 67 should be equivalent
+# publicKeyNegate
+# arg: invalid public key
+ok 68 should be an Uint8Array
+ok 69 should have length 33 or 65
+ok 70 should throw for invalid public key
+# arg: invalid compressed flag
+ok 71 should be a boolean
+# arg: invalid output
+ok 72 should be an Uint8Array
+ok 73 should have length 33 if compressed
+ok 74 should have length 65 if uncompressed
+ok 75 compressed form should ask Uint8Array with length 33
+ok 76 uncompressed form should ask Uint8Array with length 65
+# random tests
+ok 77 should be equivalent
+ok 78 should be equivalent
+# publicKeyCombine
+# arg: invalid public keys
+ok 79 should be an Array
+ok 80 array should have at least 1 item
+ok 81 public key should be an Uint8Array
+ok 82 public key should have length 33 or 65
+ok 83 should throw for invalid public key
+ok 84 should throw on invalid result: P + (-P) = 0
+# arg: invalid compressed flag
+ok 85 should be a boolean
+# arg: invalid output
+ok 86 should be an Uint8Array
+ok 87 should have length 33 if compressed
+ok 88 should have length 65 if uncompressed
+ok 89 compressed form should ask Uint8Array with length 33
+ok 90 uncompressed form should ask Uint8Array with length 65
+# random tests
+ok 91 should be equivalent
+ok 92 should be equivalent
+# publicKeyTweakAdd
+# arg: invalid public key
+ok 93 should be an Uint8Array
+ok 94 should have length 33 or 65
+ok 95 should throws for invalid public key
+# arg: invalid tweak
+ok 96 should be an Uint8Array
+ok 97 should have length 32
+ok 98 should throw for overflowed tweak
+ok 99 should throw on invalid result: G * 1 - G = 0
+# arg: invalid compressed flag
+ok 100 should be a boolean
+# arg: invalid output
+ok 101 should be an Uint8Array
+ok 102 should have length 33 if compressed
+ok 103 should have length 65 if uncompressed
+ok 104 compressed form should ask Uint8Array with length 33
+ok 105 uncompressed form should ask Uint8Array with length 65
+# random tests
+ok 106 should be equivalent
+ok 107 should be equivalent
+# publicKeyTweakMul
+# arg: invalid public key
+ok 108 should be an Uint8Array
+ok 109 should have length 33 or 65
+ok 110 should throws for invalid public key
+# arg: invalid tweak
+ok 111 should be an Uint8Array
+ok 112 should have length 32
+ok 113 should throw for overflowed tweak
+ok 114 should throw for zero tweak
+# arg: invalid compressed flag
+ok 115 should be a boolean
+# arg: invalid output
+ok 116 should be an Uint8Array
+ok 117 should have length 33 if compressed
+ok 118 should have length 65 if uncompressed
+ok 119 compressed form should ask Uint8Array with length 33
+ok 120 uncompressed form should ask Uint8Array with length 65
+# random tests
+ok 121 should be equivalent
+ok 122 should be equivalent
+# signatureNormalize
+# arg: invalid signature should be a Buffer
+ok 123 should be an Uint8Array
+ok 124 should have length 64
+ok 125 should throw error for invalid signature: r equal to N
+# do not change valid signature (s equal to N/2)
+ok 126 should be equivalent
+# normalize signature (s equal to N/2 + 1)
+ok 127 should be equivalent
+# random tests
+ok 128 should be equivalent
+# signatureExport
+# invalid: signature
+ok 129 should be an Uint8Array
+ok 130 should have length 64
+ok 131 should throw error for invalid signature: r equal to N
+# arg: invalid output
+ok 132 should be an Uint8Array
+ok 133 should have length 72 if compressed
+ok 134 should ask Uint8Array with length 72
+# signatureImport
+# invalid: signature
+ok 135 should be an Uint8Array
+ok 136 should throw error for invalid signature
+# arg: invalid output
+ok 137 should be an Uint8Array
+ok 138 should have length 64 if compressed
+ok 139 should ask Uint8Array with length 64
+# signatureExport/signatureImport
+# random tests
+ok 140 should be equivalent
+# ecdsaSign
+# arg: invalid message
+ok 141 should be be an Uint8Array
+ok 142 should have length 32
+# arg: invalid private key
+ok 143 should be be an Uint8Array
+ok 144 should have length 32
+ok 145 should throw on zero private key
+ok 146 should throw on overflowed private key: equal to N
+# arg: invalid options
+ok 147 should be an Object
+ok 148 should be an Object
+ok 149 data should be an Uint8Array
+ok 150 default nonce data should have length 32
+ok 151 noncefn should be a Function
+# arg: invalid output
+ok 152 should be an Uint8Array
+ok 153 should have length 64
+ok 154 should ask Uint8Array with length 64
+# noncefn usage
+# noncefn call
+ok 155 should be equivalent
+ok 156 should be equivalent
+ok 157 should be equivalent
+ok 158 should be equivalent
+ok 159 should be equivalent
+ok 160 should be equivalent
+# options are read once
+ok 161 the captured data is passed to noncefn
+ok 162 each option is captured exactly once
+# noncefn result uses its real byte length
+ok 163 a spoofed nonce length does not change the signature
+ok 164 a spoofed nonce length does not change the recovery id
+ok 165 an undersized nonce cannot masquerade as 32 bytes
+# invalid nonce
+ok 166 nonce should be an Uint8Array
+ok 167 nonce should be an Uint8Array
+ok 168 nonce should be an Uint8Array
+ok 169 nonce should not be another typed-array kind
+# options.data mixes into the default nonce
+ok 170 a 32-byte data changes the signature
+ok 171 the signature matches rfc6979 with data as the personalization string
+ok 172 the data-derived signature still verifies
+ok 173 signing is deterministic in data
+# ecdsaVerify
+# arg: invalid signature
+ok 174 should be be an Uint8Array
+ok 175 should have length 64
+ok 176 should throw for invalid signature: r equal to N
+# arg: invalid message
+ok 177 should be be an Uint8Array
+ok 178 should have length 32
+# arg: invalid public key
+ok 179 should be be an Uint8Array
+ok 180 should have length 33 or 65
+ok 181 should throw on invalid public key: version is 0x01
+# return true/false
+ok 182 true for valid data
+ok 183 false for new message
+ok 184 false for invalid signature (zero r)
+ok 185 false for invalid signature (zero s)
+# ecdsaRecover
+# arg: invalid signature
+ok 186 should be be an Uint8Array
+ok 187 should have length 64
+ok 188 should throw on invalid signature: r equal to N
+# arg: invalid recovery
+ok 189 should be a Number
+ok 190 should throw for recovery outside interval
+# arg: invalid message
+ok 191 should be be an Uint8Array
+ok 192 should have length 32
+# arg: invalid compressed flag
+ok 193 should be a boolean
+# arg: invalid output
+ok 194 should be an Uint8Array
+ok 195 should have length 33 if compressed
+ok 196 should have length 65 if uncompressed
+ok 197 compressed form should ask Uint8Array with length 33
+ok 198 uncompressed form should ask Uint8Array with length 65
+# can not be recovered
+ok 199 invalid signature (zero r)
+ok 200 invalid signature (zero s)
+ok 201 invalid recovery id
+# ecdsaSign/ecdsaVerify/ecdsaRecover
+# random tests
+ok 202 should be equivalent
+ok 203 should be equivalent
+ok 204 should be truthy
+ok 205 should be equivalent
+ok 206 should be equivalent
+# ecdh
+# arg: invalid public key
+ok 207 should be an Uint8Array
+ok 208 should have length 33 or 65
+ok 209 should throw on invalid public key: version 0x01
+# arg: invalid private key
+ok 210 should be an Uint8Array
+ok 211 should have length 32
+ok 212 should throw for overflowed private key
+ok 213 should throw for zero private key
+# arg: invalid options
+ok 214 should be an Object
+ok 215 should be an Object
+ok 216 data should be an Uint8Array
+ok 217 hashfn should be a Function
+ok 218 xbuf should be an Uint8Array
+ok 219 xbuf should have length 32
+ok 220 ybuf should be an Uint8Array
+ok 221 ybuf should have length 32
+# arg: invalid output
+ok 222 should be an Uint8Array
+ok 223 should have length 32
+ok 224 compressed form should ask Uint8Array with length 32
+# hashfn usage
+# hashfn call
+ok 225 should be equivalent
+ok 226 should be equivalent
+ok 227 should be equivalent
+ok 228 should be equivalent
+ok 229 should be equivalent
+# options are read once
+ok 230 the captured options are used for ecdh
+ok 231 each option is captured exactly once
+# zero-length custom output
+ok 232 returns the caller-provided empty output
+ok 233 accepts an empty hash result
+# custom output and hash results use real byte lengths
+ok 234 returns the caller-provided output
+ok 235 a spoofed hash length does not change the copied result
+ok 236 an undersized hash result cannot masquerade as the output size
+# invalid hash
+ok 237 result of hashfn should be Uint8Array
+ok 238 result of hashfn should be Uint8Array with same length as output
+ok 239 result of hashfn should not be another typed-array kind
+# random tests
+ok 240 should be equivalent
+# spoofed .length is rejected
+ok 241 defineProperty length spoof is rejected
+ok 242 the in-place write path is never reached with a spoofed length
+ok 243 subclass length getter is rejected
+ok 244 spoofed length does not satisfy a multi-length check
+ok 245 a spoofed-length output buffer is rejected
+ok 246 prototype-level length ov# a spoofed .length does not alter a correctly-sized input
+ok 247 privateKeyVerify ignores the spoofed length
+ok 248 the correctly-sized key is still seen as valid
+ok 249 publicKeyCreate derives the same key regardless of the spoofed length
+ok 250 privateKeyTweakAdd ignores a spoofed length on the tweak
+ok 251 privateKeyTweakAdd ignores a spoofed length on the private key
+ok 252 ecdsaSign ignores a spoofed length on the message
+ok 253 ecdsaVerify ignores a spoofed length on the message
+# a prototype-level length override does not change a parsed scalar
+o# native fixed-length Uint8Array validation
+# fixed-length input
+ok 255 accepts an exact Uint8Array
+ok 256 accepts an exact Buffer
+ok 257 rejects an oversized Uint8Array using its native byte length
+ok 258 rejects another typed-array kind with the same byte length
+# fixed-length output
+ok 259 accepts an exact Uint8Array
+ok 260 accepts an exact Buffer
+ok 261 rejects an oversized output using its native byte length
+ok 262 rejects another output typed-array kind with the same byte length
+ok 263 rejects a spoofed-length output using its native byte length
+# in-place write (privateKeyNegate)
+ok 264 accepts an exact Uint8Array
+ok 265 accepts an exact Buffer
+ok 266 rejects an undersized buffer before the 32-byte in-place write
+# every fixed-length native argument checks its real byte length
+ok 267 contextRandomize seed
+ok 268 privateKeyVerify private key
+ok 269 privateKeyNegate private key
+ok 270 privateKeyTweakAdd private key
+ok 271 privateKeyTweakAdd tweak
+ok 272 privateKeyTweakMul private key
+ok 273 privateKeyTweakMul tweak
+ok 274 publicKeyCreate private key
+ok 275 publicKeyTweakAdd tweak
+ok 276 publicKeyTweakMul tweak
+ok 277 signatureNormalize signature
+ok 278 signatureExport output
+ok 279 signatureExport signature
+ok 280 signatureImport output
+ok 281 ecdsaSign output
+ok 282 ecdsaSign message
+ok 283 ecdsaSign private key
+ok 284 ecdsaSign default nonce data
+ok 285 ecdsaVerify signature
+ok 286 ecdsaVerify message
+ok 287 ecdsaRecover signature
+ok 288 ecdsaRecover message
+ok 289 ecdh default output
+ok 290 ecdh private key
+ok 291 ecdh x buffer
+ok 292 ecdh y buffer
+# nonce data (ecdsaSign options.data)
+ok 293 accepts exact 32-byte data for the default nonce function
+ok 294 rejects undersized data before it is read as rfc6979 entropy
+ok 295 accepts any-length data when a custom nonce function is supplied
+ok 296 hands the data to the nonce function unchanged
+# callback result must be a Uint8Array of the right kind
+ok 297 a wrong-kind nonce function result fails signing
+ok 298 a wrong-kind hash function result fails ecdh
+# callback state is isolated across reentrant calls
+ok 299 a nested signature succeeds
+ok 300 the outer signature succeeds after retrying its own callback
+ok 301 the outer call retains its nonce function
+ok 302 the nested call does not replace outer state
+ok 303 a nested ecdh succeeds
+ok 304 the outer ecdh retains its original output length
+ok 305 the nested result is copied
+ok 306 the outer result is copied
+# callback exceptions do not poison later calls
+ok 307 a nonce callback exception is propagated
+ok 308 signing still succeeds after a callback exception
+ok 309 a hash callback exception is propagated
+ok 310 ecdh still succeeds after a callback exception
+# outputs are revalidated after callback detachment
+ok 311 signing rejects an output detached in the nonce callback
+ok 312 ecdh rejects an output detached in the hash callback
+# outputs are revalidated after callback growth
+ok 313 signing rejects an output whose length changed in the nonce callback
+ok 314 ecdh rejects an output whose length changed in the hash callback
+# hash buffers (ecdh options.xbuf / options.ybuf)
+ok 315 rejects an undersized xbuf before the 32-byte write
+ok 316 rejects an undersized ybuf before the 32-byte write
+# ignores a spoofed length property
+ok 317 sanity: spoofed length reads as 32
+ok 318 read path uses the native byte length, not the spoofed one
+ok 319 write path uses the native byte length, not the spoofed one
+ok 320 subclass length getter is ignored
+# elliptic
+Set seed: d2dc75894b6ee17796f58602fcb3451ca0d5a2e67983311f7947ecc7f5d1cff7
+# contextRandomize
+# arg: invalid seed
+ok 321 should be be an Uint8Array or null
+ok 322 should have length 32
+# valid seed
+ok 323 pass random buffer with length 32
+ok 324 pass seed as null
+# privateKeyVerify
+# arg: invalid private key
+ok 325 should be an Uint8Array
+ok 326 should have length 32
+# validate invalid private keys
+ok 327 0 should be invalid private key
+ok 328 N should be invalid private key
+# random tests
+ok 329 should be a valid private key
+# privateKeyNegate
+# arg: invalid private key
+ok 330 should be an Uint8Array
+ok 331 should have length 32
+# negate valid private keys
+ok 332 negate 0 private key
+ok 333 negate N private key
+ok 334 negate overflowed private key
+# random tests
+ok 335 should be equivalent
+# privateKeyTweakAdd
+# arg: invalid private key
+ok 336 should be an Uint8Array
+ok 337 should have length 32
+# arg: invalid tweak
+ok 338 should be an Uint8Array
+ok 339 should have length 32
+ok 340 tweak overflow
+# should throw if result is invalid (zero private key: (N - 1) + 1
+ok 341 should throw
+# should be OK without overflow
+ok 342 should be equivalent
+# random tests
+ok 343 should be equivalent
+# privateKeyTweakMul
+# arg: invalid private key
+ok 344 should be an Uint8Array
+ok 345 should have length 32
+# arg: invalid tweak
+ok 346 should be an Uint8Array
+ok 347 should have length 32
+ok 348 tweak should be less than N
+ok 349 tweak should not be equal to 0
+# should be OK without overflow
+ok 350 should be equivalent
+# random tests
+ok 351 should be equivalent
+# publicKeyVerify
+# arg: invalid public key
+ok 352 should be an Uint8Array
+ok 353 should have length 33 or 65
+# validate invalid public keys
+ok 354 invalid version byte
+ok 355 invalid Y
+ok 356 invalid length
+ok 357 zero uncompressed
+ok 358 zero compressed
+# random tests
+ok 359 should be a valid public key
+ok 360 should be a valid public key
+# publicKeyCreate
+# arg: invalid private key
+ok 361 should be an Uint8Array
+ok 362 should have length 32
+ok 363 should throw error on private key equal to N
+ok 364 should throw error on private key equal to 0
+# arg: invalid compressed flag
+ok 365 should be a Boolean
+# arg: invalid output
+ok 366 should be an Uint8Array
+ok 367 should have length 33 if compressed
+ok 368 should have length 65 if uncompressed
+ok 369 compressed form should ask Uint8Array with length 33
+ok 370 uncompressed form should ask Uint8Array with length 65
+# random tests
+ok 371 should be equivalent
+ok 372 should be equivalent
+# publicKeyConvert
+# arg: invalid public key
+ok 373 should be an Uint8Array
+ok 374 should have length 33 or 65
+ok 375 should throw for invalid public key
+# arg: invalid compressed flag
+ok 376 should be a Boolean
+# arg: invalid output
+ok 377 should be an Uint8Array
+ok 378 should have length 33 if compressed
+ok 379 should have length 65 if uncompressed
+ok 380 compressed form should ask Uint8Array with length 33
+ok 381 uncompressed form should ask Uint8Array with length 65
+# special tests for cover loadPublicKey
+ok 382 overflowed compressed key
+ok 383 overflowed uncompressed key (x part)
+ok 384 overflowed uncompressed key (y part)
+ok 385 odd flag for 0x06/0x07
+# random tests
+ok 386 should be equivalent
+ok 387 should be equivalent
+# publicKeyNegate
+# arg: invalid public key
+ok 388 should be an Uint8Array
+ok 389 should have length 33 or 65
+ok 390 should throw for invalid public key
+# arg: invalid compressed flag
+ok 391 should be a boolean
+# arg: invalid output
+ok 392 should be an Uint8Array
+ok 393 should have length 33 if compressed
+ok 394 should have length 65 if uncompressed
+ok 395 compressed form should ask Uint8Array with length 33
+ok 396 uncompressed form should ask Uint8Array with length 65
+# random tests
+ok 397 should be equivalent
+ok 398 should be equivalent
+# publicKeyCombine
+# arg: invalid public keys
+ok 399 should be an Array
+ok 400 array should have at least 1 item
+ok 401 public key should be an Uint8Array
+ok 402 public key should have length 33 or 65
+ok 403 should throw for invalid public key
+ok 404 should throw on invalid result: P + (-P) = 0
+# arg: invalid compressed flag
+ok 405 should be a boolean
+# arg: invalid output
+ok 406 should be an Uint8Array
+ok 407 should have length 33 if compressed
+ok 408 should have length 65 if uncompressed
+ok 409 compressed form should ask Uint8Array with length 33
+ok 410 uncompressed form should ask Uint8Array with length 65
+# random tests
+ok 411 should be equivalent
+ok 412 should be equivalent
+# publicKeyTweakAdd
+# arg: invalid public key
+ok 413 should be an Uint8Array
+ok 414 should have length 33 or 65
+ok 415 should throws for invalid public key
+# arg: invalid tweak
+ok 416 should be an Uint8Array
+ok 417 should have length 32
+ok 418 should throw for overflowed tweak
+ok 419 should throw on invalid result: G * 1 - G = 0
+# arg: invalid compressed flag
+ok 420 should be a boolean
+# arg: invalid output
+ok 421 should be an Uint8Array
+ok 422 should have length 33 if compressed
+ok 423 should have length 65 if uncompressed
+ok 424 compressed form should ask Uint8Array with length 33
+ok 425 uncompressed form should ask Uint8Array with length 65
+# random tests
+ok 426 should be equivalent
+ok 427 should be equivalent
+# publicKeyTweakMul
+# arg: invalid public key
+ok 428 should be an Uint8Array
+ok 429 should have length 33 or 65
+ok 430 should throws for invalid public key
+# arg: invalid tweak
+ok 431 should be an Uint8Array
+ok 432 should have length 32
+ok 433 should throw for overflowed tweak
+ok 434 should throw for zero tweak
+# arg: invalid compressed flag
+ok 435 should be a boolean
+# arg: invalid output
+ok 436 should be an Uint8Array
+ok 437 should have length 33 if compressed
+ok 438 should have length 65 if uncompressed
+ok 439 compressed form should ask Uint8Array with length 33
+ok 440 uncompressed form should ask Uint8Array with length 65
+# random tests
+ok 441 should be equivalent
+ok 442 should be equivalent
+# signatureNormalize
+# arg: invalid signature should be a Buffer
+ok 443 should be an Uint8Array
+ok 444 should have length 64
+ok 445 should throw error for invalid signature: r equal to N
+# do not change valid signature (s equal to N/2)
+ok 446 should be equivalent
+# normalize signature (s equal to N/2 + 1)
+ok 447 should be equivalent
+# random tests
+ok 448 should be equivalent
+# signatureExport
+# invalid: signature
+ok 449 should be an Uint8Array
+ok 450 should have length 64
+ok 451 should throw error for invalid signature: r equal to N
+# arg: invalid output
+ok 452 should be an Uint8Array
+ok 453 should have length 72 if compressed
+ok 454 should ask Uint8Array with length 72
+# signatureImport
+# invalid: signature
+ok 455 should be an Uint8Array
+ok 456 should throw error for invalid signature
+# arg: invalid output
+ok 457 should be an Uint8Array
+ok 458 should have length 64 if compressed
+ok 459 should ask Uint8Array with length 64
+# signatureExport/signatureImport
+# random tests
+ok 460 should be equivalent
+# ecdsaSign
+# arg: invalid message
+ok 461 should be be an Uint8Array
+ok 462 should have length 32
+# arg: invalid private key
+ok 463 should be be an Uint8Array
+ok 464 should have length 32
+ok 465 should throw on zero private key
+ok 466 should throw on overflowed private key: equal to N
+# arg: invalid options
+ok 467 should be an Object
+ok 468 should be an Object
+ok 469 data should be an Uint8Array
+ok 470 default nonce data should have length 32
+ok 471 noncefn should be a Function
+# arg: invalid output
+ok 472 should be an Uint8Array
+ok 473 should have length 64
+ok 474 should ask Uint8Array with length 64
+# noncefn usage
+# noncefn call
+ok 475 should be equivalent
+ok 476 should be equivalent
+ok 477 should be equivalent
+ok 478 should be equivalent
+ok 479 should be equivalent
+ok 480 should be equivalent
+# options are read once
+ok 481 the captured data is passed to noncefn
+ok 482 each option is captured exactly once
+# noncefn result uses its real byte length
+ok 483 a spoofed nonce length does not change the signature
+ok 484 a spoofed nonce length does not change the recovery id
+ok 485 an undersized nonce cannot masquerade as 32 bytes
+# invalid nonce
+ok 486 nonce should be an Uint8Array
+ok 487 nonce should be an Uint8Array
+ok 488 nonce should be an Uint8Array
+ok 489 nonce should not be another typed-array kind
+# options.data mixes into the default nonce
+ok 490 a 32-byte data changes the signature
+ok 491 the signature matches rfc6979 with data as the personalization string
+ok 492 the data-derived signature still verifies
+ok 493 signing is deterministic in data
+# ecdsaVerify
+# arg: invalid signature
+ok 494 should be be an Uint8Array
+ok 495 should have length 64
+ok 496 should throw for invalid signature: r equal to N
+# arg: invalid message
+ok 497 should be be an Uint8Array
+ok 498 should have length 32
+# arg: invalid public key
+ok 499 should be be an Uint8Array
+ok 500 should have length 33 or 65
+ok 501 should throw on invalid public key: version is 0x01
+# return true/false
+ok 502 true for valid data
+ok 503 false for new message
+ok 504 false for invalid signature (zero r)
+ok 505 false for invalid signature (zero s)
+# ecdsaRecover
+# arg: invalid signature
+ok 506 should be be an Uint8Array
+ok 507 should have length 64
+ok 508 should throw on invalid signature: r equal to N
+# arg: invalid recovery
+ok 509 should be a Number
+ok 510 should throw for recovery outside interval
+# arg: invalid message
+ok 511 should be be an Uint8Array
+ok 512 should have length 32
+# arg: invalid compressed flag
+ok 513 should be a boolean
+# arg: invalid output
+ok 514 should be an Uint8Array
+ok 515 should have length 33 if compressed
+ok 516 should have length 65 if uncompressed
+ok 517 compressed form should ask Uint8Array with length 33
+ok 518 uncompressed form should ask Uint8Array with length 65
+# can not be recovered
+ok 519 invalid signature (zero r)
+ok 520 invalid signature (zero s)
+ok 521 invalid recovery id
+# ecdsaSign/ecdsaVerify/ecdsaRecover
+# random tests
+ok 522 should be equivalent
+ok 523 should be equivalent
+ok 524 should be truthy
+ok 525 should be equivalent
+ok 526 should be equivalent
+# ecdh
+# arg: invalid public key
+ok 527 should be an Uint8Array
+ok 528 should have length 33 or 65
+ok 529 should throw on invalid public key: version 0x01
+# arg: invalid private key
+ok 530 should be an Uint8Array
+ok 531 should have length 32
+ok 532 should throw for overflowed private key
+ok 533 should throw for zero private key
+# arg: invalid options
+ok 534 should be an Object
+ok 535 should be an Object
+ok 536 data should be an Uint8Array
+ok 537 hashfn should be a Function
+ok 538 xbuf should be an Uint8Array
+ok 539 xbuf should have length 32
+ok 540 ybuf should be an Uint8Array
+ok 541 ybuf should have length 32
+# arg: invalid output
+ok 542 should be an Uint8Array
+ok 543 should have length 32
+ok 544 compressed form should ask Uint8Array with length 32
+# hashfn usage
+# hashfn call
+ok 545 should be equivalent
+ok 546 should be equivalent
+ok 547 should be equivalent
+ok 548 should be equivalent
+ok 549 should be equivalent
+# options are read once
+ok 550 the captured options are used for ecdh
+ok 551 each option is captured exactly once
+# zero-length custom output
+ok 552 returns the caller-provided empty output
+ok 553 accepts an empty hash result
+# custom output and hash results use real byte lengths
+ok 554 returns the caller-provided output
+ok 555 a spoofed hash length does not change the copied result
+ok 556 an undersized hash result cannot masquerade as the output size
+# invalid hash
+ok 557 result of hashfn should be Uint8Array
+ok 558 result of hashfn should be Uint8Array with same length as output
+ok 559 result of hashfn should not be another typed-array kind
+# random tests
+ok 560 should be equivalent
+# spoofed .length is rejected
+ok 561 defineProperty length spoof is rejected
+ok 562 the in-place write path is never reached with a spoofed length
+ok 563 subclass length getter is rejected
+ok 564 spoofed length does not satisfy a multi-length check
+ok 565 a spoofed-length output buffer is rejected
+ok 566 prototype-level length ov# a spoofed .length does not alter a correctly-sized input
+ok 567 privateKeyVerify ignores the spoofed length
+ok 568 the correctly-sized key is still seen as valid
+ok 569 publicKeyCreate derives the same key regardless of the spoofed length
+ok 570 privateKeyTweakAdd ignores a spoofed length on the tweak
+ok 571 privateKeyTweakAdd ignores a spoofed length on the private key
+ok 572 ecdsaSign ignores a spoofed length on the message
+ok 573 ecdsaVerify ignores a spoofed length on the message
+# a prototype-level length override does not change a parsed scalar
+o
+1..574
+# tests 574
+# pass  574
+
+# ok
+
+linux

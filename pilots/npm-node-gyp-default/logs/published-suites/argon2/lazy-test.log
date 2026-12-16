@@ -1,0 +1,51 @@
+$ bash -c 'node --test test.cjs'
+▶ hash
+  ✔ hash with argon2i (77.989695ms)
+  ✔ argon2i with raw hash (68.739401ms)
+  ✔ hash with argon2d (71.896503ms)
+  ✔ argon2d with raw hash (74.513958ms)
+  ✔ hash with argon2id (74.912626ms)
+  ✔ argon2id with raw hash (81.093946ms)
+  ✔ with null in password (79.60725ms)
+  ✔ with raw hash, null in password (87.235179ms)
+  ✔ with associated data (74.287187ms)
+  ✔ with secret (82.769661ms)
+✔ hash (775.533166ms)
+▶ set options
+  ✔ hash with time cost (89.604954ms)
+  ✔ hash with high time cost (0.549054ms)
+  ✔ hash with hash length (84.359412ms)
+  ✔ hash with high hash length (0.316041ms)
+  ✔ hash with memory cost (14.137983ms)
+  ✔ hash with high memory cost (0.275735ms)
+  ✔ hash with parallelism (108.214848ms)
+  ✔ hash with high parallelism (0.290072ms)
+  ✔ hash with all options (18.01342ms)
+✔ set options (316.602276ms)
+▶ needsRehash
+  ✔ needs rehash old version (72.635006ms)
+  ✔ needs rehash low memory cost (36.113806ms)
+  ✔ needs rehash low time cost (79.197371ms)
+✔ needsRehash (188.427639ms)
+▶ verify
+  ✔ verify correct password (237.713493ms)
+  ✔ verify wrong password (247.876801ms)
+  ✔ verify with null in password (237.846074ms)
+  ✔ verify with associated data (233.463975ms)
+  ✔ verify with secret (223.230193ms)
+  ✔ verify with options without secret (238.215788ms)
+  ✔ verify argon2d correct password (242.654465ms)
+  ✔ verify argon2d wrong password (255.810332ms)
+  ✔ verify argon2id correct password (237.675751ms)
+  ✔ verify argon2id wrong password (249.452156ms)
+  ✔ verify old hash format (9.583767ms)
+  ✔ verify invalid hash function (0.470164ms)
+✔ verify (2416.558935ms)
+ℹ tests 34
+ℹ suites 4
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3770.804293

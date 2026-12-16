@@ -1,0 +1,421 @@
+$ bash -c 'npm test'
+npm warn Unknown env config "jobs". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "nodedir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "target". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> @datadog/pprof@5.21.0 pretest
+> npm run compile
+
+npm warn Unknown env config "target". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "nodedir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "jobs". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> @datadog/pprof@5.21.0 compile
+> tsc -p .
+
+
+> @datadog/pprof@5.21.0 test
+> npm run test:js
+
+npm warn Unknown env config "target". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "nodedir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "jobs". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> @datadog/pprof@5.21.0 test:js
+> nyc mocha -r source-map-support/register out/test/test-*.js
+
+
+
+[26889:0x58a54d13b000]       43 ms: Scavenge 5.7 (6.9) -> 5.2 (7.4) MB, pooled: 0.0 MB, 3.64 / 0.00 ms (average mu = 1.000, current mu = 1.000) allocation failure; 
+[26889:0x58a54d13b000]       55 ms: Scavenge 6.1 (8.1) -> 5.7 (8.4) MB, pooled: 0.0 MB, 0.69 / 0.00 ms (average mu = 1.000, current mu = 1.000) allocation failure; 
+[26889:0x58a54d13b000]       70 ms: Scavenge 6.7 (8.6) -> 6.2 (9.1) MB, pooled: 0.0 MB, 3.12 / 0.00 ms (average mu = 1.000, current mu = 1.000) allocation failure; 
+[26889:0x58a54d13b000]      103 ms: Scavenge 8.6 (10.4) -> 7.7 (11.4) MB, pooled: 0.0 MB, 0.48 / 0.00 ms (average mu = 1.000, current mu = 1.000) allocation failure; 
+[26889:0x58a54d13b000]      117 ms: Scavenge 9.1 (12.4) -> 8.3 (12.9) MB, pooled: 0.0 MB, 0.83 / 0.00 ms (average mu = 1.000, current mu = 1.000) allocation failure; 
+[26889:0x58a54d13b000]      161 ms: Scavenge 14.9 (17.7) -> 12.9 (18.9) MB, pooled: 0.0 MB, 1.25 / 0.01 ms (average mu = 1.000, current mu = 1.000) allocation failure; 
+[26889:0x58a54d13b000]      174 ms: Scavenge 15.3 (20.9) -> 15.2 (21.9) MB, pooled: 0.0 MB, 7.49 / 0.00 ms (average mu = 1.000, current mu = 1.000) allocation failure; 
+10 allocation profiles: 6.132ms
+[26889:0x58a54d13b000]      201 ms: Incremental Mark-Compact 19.0 (24.2) -> 17.9 (24.2) MB, pooled: 0.0 MB, 2.77 / 0.00 ms (+ 5.4 ms in 47 steps since start of marking, biggest step 2.7 ms, walltime since start of marking 11 ms) (average mu = 0.959, current mu = 0.959) finalize incremental marking via task; GC in old space requested
+  ✔ should collect allocation profiles without forcing GC (227ms)
+  isAsyncContextFrameActive
+    ✔ gives the same answer on every call
+    ✔ reports it active when Node enables it by default (154ms)
+    - reports it inactive when Node has no support for it
+    ✔ reports it inactive when the command line turns it off (150ms)
+    ✔ reports it inactive when NODE_OPTIONS turns it off (127ms)
+    - reports it active when NODE_OPTIONS turns it on
+
+  getProcessContextAttributes
+    ✔ refuses to declare the schema without AsyncContextFrame (142ms)
+
+  cpedMapContains
+    ✔ finds the running storage bound to its store
+    ✔ does not match a foreign key
+    ✔ does not match a different value for the right key
+    ✔ is false outside any run
+    ✔ is false when called without a key and value
+
+  GetValueFromMap (through TimeProfiler)
+    basic context storage and retrieval
+      ✔ should store and retrieve a simple object context
+      ✔ should store and retrieve context with multiple properties
+      ✔ should handle context updates
+      ✔ should return undefined for undefined context
+      ✔ should work with createContextHolder pattern
+    multiple context frames
+      ✔ should isolate contexts in different async frames
+      ✔ should handle nested async frames
+
+  HeapProfiler V2 API
+    v8ProfileV2
+      ✔ should return AllocationProfileNode
+      ✔ should throw error when profiler not started
+    mapAllocationProfile
+      ✔ should return AllocationProfileNode directly
+    profileV2
+      ✔ should produce valid pprof Profile
+    Memory comparison
+ V1 initial: 3212864, afterTraversal: 3569664 
+        | V2 initial: 558408, afterTraversal: 1775992
+      ✔ mapAllocationProfile should use less initial memory than getAllocationProfile (18180ms)
+
+  HeapProfiler
+    profile
+      ✔ should return a profile equal to the expected profile when external memory is allocated
+      ✔ should capture a profile matching the serialized one
+      ✔ should capture a profile to visit later
+      ✔ should return a profile equal to the expected profile when including all samples
+      ✔ should return a profile equal to the expected profile when excluding profiler samples
+      ✔ should return a profile equal to the expected profile when adding labels
+      ✔ should reset the allocation window even when processing throws
+      ✔ should use allocation profile mode when allocations is passed
+      ✔ should preserve allocation stats for external memory in allocation mode
+      ✔ should throw when profileV2 is requested from allocation mode
+      ✔ should throw error when not started
+      ✔ should throw error when started then stopped
+    start
+      ✔ should call startSamplingHeapProfiler
+      ✔ should pass allocations to startSamplingHeapProfiler
+      ✔ should throw error when enabled and started with different parameters
+    stop
+      ✔ should not call stopSamplingHeapProfiler if profiler not started
+      ✔ should call stopSamplingHeapProfiler if profiler started
+
+  foreign heap sampler
+    ✔ should not crash when V8 heap sampling was enabled outside of pprof (179ms)
+
+  OOMMonitoring
+    ✔ should dump an OOM profile after an allocation collection (423ms)
+    ✔ should restore an automatic heap limit extension (370ms)
+    ✔ should restore a configured heap limit extension (399ms)
+    ✔ should grant exactly one young generation when set to auto (452ms)
+    ✔ should not grant a top-level extension when the size is 0 (440ms)
+Main thread: nworkers=0 workerMaxOldGenerationSizeMb=undefined maxCount=12 sleepMs=50 sizeQuantum=5242880
+NearHeapLimit(count=1): current_heap_limit=52428800, initial_heap_limit=52428800
+Spawning export process: /trial/node/node-v26.15.0-linux-x64/bin/node /trial/builds/@datadog__pprof/out/test/check_profile.js /trial/tmp/heap_profile_4ho2WQ 
+
+<--- Last few GCs --->
+en[28036:0x61f7d06a4000]      686 ms: Incremental Mark-Compact 55.1 (74.2) -> 45.1 (74.2) MB, pooled: 0.5 MB, 0.90 / 0.01 ms (+ 3.3 ms in 78 steps since start of marking, biggest step 0.1 ms, walltime since start of marking 5 ms) (average mu = 0.916, curren[28036:0x61f7d06a4000]      761 ms: Incremental Mark-Compact (reduce) 60.1 (79.2) -> 50.1 (51.9) MB, pooled: 0.0 MB, 11.86 / 0.00 ms (+ 1.6 ms in 44 steps since start of marking, biggest step 0.1 ms, walltime since start of marking 16 ms) (average mu = 0.
+FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+ 1: 0x61f7b8634385  [/trial/node/node-v26.15.0-linux-x64/bin/node]
+ 2: 0x61f7b8634610 node::OOMErrorHandler(char const*, v8::OOMDetails const&) [/trial/node/node-v26.15.0-linux-x64/bin/node]
+ 3: 0x61f7b8aec094  [/trial/node/node-v26.15.0-linux-x64/bin/node]
+ 4: 0x61f7b8d6ba67  [/trial/node/node-v26.15.0-linux-x64/bin/node]
+ 5: 0x61f7b8d69bca  [/trial/node/node-v26.15.0-linux-x64/bin/node]
+ 6: 0x61f7b8d8137e  [/trial/node/node-v26.15.0-linux-x64/bin/node]
+ 7: 0x61f7b88a1993 node::PerIsolatePlatformData::RunForegroundTask(std::unique_ptr<v8::Task, std::default_delete<v8::Task> >) [/trial/node/node-v26.15.0-linux-x64/bin/node]
+ 8: 0x61f7b88a03cd node::PerIsolatePlatformData::FlushForegroundTasksInternal() [/trial/node/node-v26.15.0-linux-x64/bin/node]
+ 9: 0x61f7b9863bcb  [/trial/node/node-v26.15.0-linux-x64/bin/node]
+10: 0x61f7b9877431  [/trial/node/node-v26.15.0-linux-x64/bin/node]
+11: 0x61f7b98644f0 uv_run [/trial/node/node-v26.15.0-linux-x64/bin/node]
+12: 0x61f7b86a8495 node::SpinEventLoopInternal(node::Environment*) [/trial/node/node-v26.15.0-linux-x64/bin/node]
+13: 0x61f7b885556d node::NodeMainInstance::Run() [/trial/node/node-v26.15.0-linux-x64/bin/node]
+14: 0x61f7b878810b node::Start(int, char**) [/trial/node/node-v26.15.0-linux-x64/bin/node]
+15: 0x72da427ccca8  [/lib/x86_64-linux-gnu/libc.so.6]
+16: 0x72da427ccd65 __libc_start_main [/lib/x86_64-linux-gnu/libc.so.6]
+17: 0x61f7b86a60ae _start [/trial/node/node-v26.15.0-linux-x64/bin/node]
+    ✔ should call external process upon OOM (970ms)
+
+  package manifest
+    ✔ declares no npm build lifecycle scripts (Yarn Berry YN0007)
+    ✔ opts out of node-gyp on install via gypfile:false (npm implicit rebuild)
+
+  otel-serializer
+    time profiles
+      ✔ has the same totals as the pprof serializer for the fixture
+      ✔ has the same totals as the pprof serializer for a profile with contexts
+      ✔ has the same totals as the pprof serializer for a profile with contexts, with a sample per context
+      ✔ folds the count into wall time when every sample is an observation
+      ✔ keeps the count when a sampling event is summed
+      ✔ starts the profiles at the start of collection
+      ✔ starts each dictionary table with its zero value
+      ✔ merges timestamped samples with the same stack and attributes
+      ✔ sums samples without a timestamp into one value
+      ✔ keeps idle samples in the wall profile with zero wall time
+      ✔ turns labels into links with extractLink
+      ✔ validates and copies link IDs
+      ✔ keeps attributes apart whatever their keys and values contain
+      ✔ sets the resource attributes and scope
+      ✔ encodes number labels as int or double attributes
+      ✔ carries the columns of frames
+      ✔ keeps functions from different original files apart
+      ✔ shares functions that encode the same, across scripts
+      ✔ keeps only the columns of frames with missing source maps on request
+    heap profiles
+      ✔ has the same totals as the pprof serializer
+      ✔ has allocation profiles in allocation mode
+    OtelProfilesBuilder
+      ✔ puts several profiles in one request, with the same totals
+      ✔ renames sample types and period types
+      ✔ gives all profiles the union of their time ranges
+      ✔ shares dictionary entries between profiles
+      ✔ doesn't fold a count that observations wouldn't match
+      ✔ sets a visit's attributes and original payload on its profiles
+      ✔ interns profile attributes by value
+      ✔ adds the profiles of a visit when it ends, so a failed visit adds none
+      ✔ interns label attributes by key, value and type
+      ✔ gives samples without frames the zero-value stack
+    package exports
+      ✔ exports the OTel builder
+
+  OTEP-4947 thread context (Linux-only)
+    isolate teardown
+      ✔ should not abort when contexts are collected during teardown (209ms)
+    ThreadContext construction
+      ✔ accepts Uint8Array trace and span IDs
+      ✔ accepts Buffer (Uint8Array subclass) trace and span IDs
+      ✔ rejects wrong-length traceId
+      ✔ rejects wrong-length spanId
+      ✔ rejects non-Uint8Array traceId
+    attribute encoding
+      ✔ leaves attrs_data empty when no attributes are provided
+      ✔ encodes attributes by position
+      ✔ skips null and undefined slots
+      ✔ skips trailing array holes
+      ✔ coerces non-string values via toString
+      ✔ truncates values longer than 255 bytes to 255
+      ✔ does not split a multibyte UTF-8 codepoint at the truncation boundary
+      ✔ right-sizes an empty record to 28 bytes
+      ✔ right-sizes a one-short-attribute record to 28 + 2 + len bytes
+      ✔ skip-and-continue truncates past the 612-byte cap
+      ✔ rejects attributes array longer than 256
+      ✔ rejects non-array attributes argument
+    runWithContext lifecycle
+      ✔ returns the callback result
+      ✔ has no active record outside the call
+      ✔ has no active record after the call returns
+      ✔ restores the parent context after a nested call returns
+      ✔ keeps the same record after awaits
+      ✔ keeps concurrent async calls isolated
+    enterWithContext
+      ✔ attaches the record to the current async scope
+    clearContext
+      ✔ detaches the active record within a scope
+      ✔ drops the active record so getContext returns undefined
+      ✔ is idempotent (calling with no context or twice is a no-op)
+      ✔ lets a nested runWithContext re-establish a record
+      ✔ lets enterWithContext re-establish a record
+    appendAttributes
+      ✔ adds entries to the current record
+      ✔ writes in-place when bytes fit in the slack
+      ✔ grows the record geometrically when slack runs out
+      ✔ is a no-op when given an empty array
+      ✔ is a no-op when all slots are null/undefined
+      ✔ silently drops entries past the 612-byte cap and sets the truncated flag
+      ✔ propagates through async continuations
+    isContextTruncated
+      ✔ returns false outside a context
+      ✔ returns false for a non-truncated record
+      ✔ reflects appended-then-overflowed entries
+    traceFlags
+      ✔ defaults to 0 when not supplied
+      ✔ writes the byte given at construction
+      ✔ keeps bits W3C has not defined rather than masking them off
+      ✔ coexists with attributes in the fourth argument
+      ✔ rejects non-integers and out-of-range values
+      ✔ setTraceFlags overwrites in place, visible on the shared record
+      ✔ survives an append that reallocates the record
+      ✔ setTraceFlags still reaches the record after a reallocation
+    invalidate
+      ✔ flips the record valid byte to 0 in place
+      ✔ is idempotent
+      ✔ appendAttributes after invalidate mutates attrs_data but leaves valid=0
+    invalidate then grow
+      ✔ should survive an append that reallocates after invalidate (241ms)
+    getProcessContextAttributes
+      ✔ rejects non-array keys
+      ✔ rejects more than 256 keys
+      ✔ rejects duplicate names
+      ✔ rejects non-string entries
+      ✔ returns the expected shape
+      ✔ is frozen and a defensive copy
+    discovery contract
+      ✔ places internal field 0 at the record slot offset it publishes
+      ✔ exports otel_thread_ctx_nodejs_v1 as a TLS dynsym
+
+  profile-encoded
+    encode
+      ✔ should encode profile such that the encoded profile can be decoded
+    encodeSync
+      ✔ should encode profile such that the encoded profile can be decoded
+
+  profile-normalizer
+    normalizeTimeProfile
+      ✔ should have the same samples as the serialized pprof profile
+      ✔ should give the collection time exactly, as a bigint
+      ✔ should give the start of the collection period
+      ✔ should describe wall and sample count types, and CPU when present
+      ✔ should keep only string, number and bigint labels
+      ✔ should put synthetic runtime frames under a Node.js frame
+      ✔ should emit a sample per labelled context and give idle zero wall time
+      ✔ should emit a timestamped sample per context with samplePerContext
+      ✔ should pass the context to generateLabels
+      ✔ should keep frames from different original files apart
+      ✔ should keep named and anonymous functions apart
+      ✔ should strip file:// prefixes from script names
+    visitTimeProfile
+      ✔ should deliver metadata first, frames and stacks once before use, and end last
+      ✔ should deliver a stack per distinct frame sequence that has samples
+    normalizeHeapProfile
+      ✔ should have the same samples as the serialized pprof profile
+      ✔ should omit samples under ignoreSamplesPath
+    frameFunctionName
+      ✔ should return the name when there is one
+      ✔ should synthesize names for anonymous functions
+
+  profile-serializer
+    serializeTimeProfile
+      ✔ should produce expected profile
+      ✔ does not pack the column for frames without a missing source map, even when columnNumbers is "pack"
+      ✔ should omit non-jS threads CPU time when profile has no CPU time
+      ✔ should omit non-jS threads CPU time when it is zero
+      ✔ should produce Non-JS thread sample with zero wall time
+    frame identity
+      ✔ should keep frames from different original files apart
+      ✔ should keep named and anonymous functions apart
+    label builder
+      ✔ should accept strings, numbers, and bigints
+    serializeHeapProfile
+      ✔ should produce expected profile
+      ✔ does not pack the column without a missing source map, even when columnNumbers is "pack"
+      ✔ should produce expected profile when there is anonymous function
+      ✔ should emit in-use and allocation values when allocations are enabled
+      ✔ should throw when allocation values are missing in allocation mode
+    source map specified
+      serializeHeapProfile
+        ✔ should produce expected profile
+      serializeTimeProfile
+        ✔ should produce expected profile
+    missing source map file reporting
+      ✔ serializeTimeProfile emits missing-map token when a map is declared but absent
+      ✔ packs the column for a missing-map frame when columnNumbers is "pack"
+      ✔ emits the real column in the pprof Line.column field and keeps the line plain when columnNumbers is "emit"
+      ✔ does not carry a column under "emit" for a frame with no missing map
+      ✔ leaves a missing-map frame line plain under the default "drop"
+      ✔ serializeHeapProfile emits missing-map token when a map is declared but absent
+      ✔ does not emit missing-map token when no source mapper is used
+      ✔ does not emit missing-map token when all maps are found
+    source map with column 0 (LineTick simulation)
+      ✔ should map column 0 to first mapping on line (LEAST_UPPER_BOUND fallback)
+      ✔ should map to second call when column points to it (V8 14+ with LineTick.column)
+      ✔ should map to first call when column points to it (V8 14+ with LineTick.column)
+    PprofProfileBuilder
+      ✔ builds the same profile as serializeTimeProfile
+      ✔ takes samples from a visitor that emits them itself
+      ✔ encodes sample timestamps as the label the options name
+      ✔ takes a single visit
+      ✔ is exported from the package
+
+  extractSourceMappingURL
+    ✔ returns URL from a standard annotation
+    ✔ accepts legacy //@ prefix
+    ✔ skips trailing empty and whitespace-only lines
+    ✔ allows leading whitespace before //
+    ✔ returns undefined when last non-empty line has no // comment
+    ✔ returns undefined when // comment does not match annotation pattern
+    ✔ returns undefined (early exit) when last non-empty line is not an annotation, even if earlier lines are
+    ✔ returns undefined when comment contains a double-quote
+    ✔ returns undefined when comment contains a single-quote
+    ✔ returns undefined when comment contains a backtick
+    ✔ returns undefined for empty content
+    ✔ returns undefined for whitespace-only content
+    ✔ handles all line terminator variants
+    ✔ returns a data: URL for inline source maps
+
+  readSourceMappingURL
+    ✔ reads external URL from a small file (fits entirely in tail)
+    ✔ reads inline data: URL from a small file (fits entirely in tail)
+    ✔ returns undefined for a small file with no annotation
+    ✔ reads external URL from a large file (last line short, captured in tail)
+    ✔ reads large inline data: URL — no trailing newline (full-file fallback)
+    ✔ reads large inline data: URL — single trailing newline (full-file fallback)
+    ✔ reads large inline data: URL — multiple trailing empty lines (full-file fallback)
+    ✔ returns undefined for a large file with no annotation
+    ✔ returns undefined for an empty file
+
+  SourceMapper.loadDirectory
+    ✔ falls back to .map file when sourceMappingURL points to a non-existent file
+    ✔ loads no mapping when sourceMappingURL points to a non-existent file and there is no .map fallback
+    ✔ sets missingMapFile=true when sourceMappingURL declares a missing map
+    ✔ does not set missingMapFile when file has no sourceMappingURL
+    ✔ does not set missingMapFile for an inline data: URL with charset parameter
+    ✔ does not set missingMapFile when map was found via .map fallback
+
+  SourceMapper.mappingInfo — webpack-style single-line bundle
+    ✔ resolves functions correctly when real column numbers are available (Node.js ≥ 25 behaviour)
+    ✔ resolves column=0 to the first mapping on the line (Node.js < 25 behaviour — known limitation)
+
+  Time Profiler
+    ✔ should put sample timestamps within the collection period (286ms)
+    ✔ should have async IDs when enabled (571ms)
+    profile
+      ✔ should exclude program and idle time (582ms)
+      ✔ should update state (181ms)
+      ✔ should have labels (1587ms)
+    profile (w/ stubs)
+      ✔ should profile during duration and finish profiling after duration (1001ms)
+      ✔ should return a profile equal to the expected profile (501ms)
+      ✔ should stay usable when processing the stopped profile throws
+      ✔ should be able to restart when stopping
+      ✔ should capture a profile matching the serialized one
+      ✔ should have stopped when a captured profile is visited
+      ✔ should visit a captured profile with the source mapper of the capture
+      ✔ should capture profiles to visit into a builder
+      ✔ should serialize with the source mapper still set when stopping
+    profileV2
+      ✔ should exclude program and idle time (579ms)
+      ✔ should preserve line-number root children metadata in lazy view (279ms)
+    profileV2 (w/ stubs)
+      ✔ should profile during duration and finish profiling after duration (1001ms)
+      ✔ should return a profile equal to the expected profile (501ms)
+      ✔ should stay usable when processing the stopped profile throws
+      ✔ should be able to restart when stopping
+    v8BugWorkaround (w/ stubs)
+      ✔ should reset profiler when empty profile is returned and restart is requested
+    lowCardinalityLabels
+      ✔ should handle lowCardinalityLabels parameter in stop function (588ms)
+    Memory comparison
+v1 :  10617328 15603496 10488192
+v2 :  9920 6151848 6152104
+      ✔ stopAndCollect should use less memory than stop when profile is large (41338ms)
+    getNativeThreadId
+      ✔ should return a number
+    runWithContext
+      ✔ should throw when profiler is not started
+      ✔ should throw when useCPED is not enabled (60ms)
+      ✔ should run function with context when useCPED is enabled (59ms)
+      ✔ should pass arguments to function correctly (66ms)
+      ✔ should return function result (60ms)
+      ✔ should handle nested runWithContext calls (60ms)
+      ✔ should isolate context from outside runWithContext (41ms)
+      ✔ should work with async functions (69ms)
+
+  Worker Threads
+    ✔ should work (4627ms)
+    ✔ should not crash when worker is terminated (2340ms)
+
+
+  257 passing (1m)
+  2 pending
+

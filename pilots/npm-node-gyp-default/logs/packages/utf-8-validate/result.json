@@ -1,0 +1,437 @@
+{
+  "source": {
+    "id": "utf-8-validate",
+    "name": "utf-8-validate",
+    "version": "6.1.0",
+    "repo": "websockets/utf-8-validate",
+    "revision": "12ffd4344cd7be946fd39e31ce4a20087033ae06",
+    "url": "https://codeload.github.com/websockets/utf-8-validate/tar.gz/12ffd4344cd7be946fd39e31ce4a20087033ae06",
+    "engines": {
+      "node": ">=6.14.2"
+    },
+    "registry_integrity": "sha512-+VqK0s7hdUuvL95ExzfqCqvsuA2A+3KzNYibPeeDnGU9L5onk8CY5/H30kCHLpVMzEh6HV9Dv8uw+E+Mz4X/dA==",
+    "sha256": "c5bc2319835e359af3dc9bb179c00d09b5eb14bda5ad73b854af57d11adbd394",
+    "binding_gyp": [
+      "binding.gyp"
+    ]
+  },
+  "configuration": {
+    "old": "6.14.2",
+    "headers": "8.11.2",
+    "extra": [
+      "8.11.2"
+    ]
+  },
+  "headers": "8.11.2",
+  "arms": {
+    "stock": {
+      "binaries": [
+        {
+          "path": "build/Release/validation.node",
+          "sha256": "846192eb6197140cf4baa9efe441fc0dce8572313e4e84a302d39052a85540c4",
+          "gnu_relro": true,
+          "bind_now": false,
+          "node_api": false,
+          "jump_slots": [
+            "_ZN17is_utf8_internals13validate_utf8EPKcm",
+            "_ZN17is_utf8_internals25get_active_implementationEv",
+            "_ZN17is_utf8_internals29get_available_implementationsEv",
+            "_ZNK17is_utf8_internals8internal29available_implementation_list21detect_best_supportedEv",
+            "_ZNK17is_utf8_internals8internal29available_implementation_list3endEv",
+            "_ZNK17is_utf8_internals8internal29available_implementation_list5beginEv",
+            "_ZNK17is_utf8_internals8internal49detect_best_supported_implementation_on_first_use8set_bestEv",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv@GLIBCXX_3.4.21",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_createERmm@GLIBCXX_3.4.21",
+            "_ZSt19__throw_logic_errorPKc@GLIBCXX_3.4",
+            "_ZdlPv@GLIBCXX_3.4",
+            "__assert_fail@GLIBC_2.2.5",
+            "__cxa_atexit@GLIBC_2.2.5",
+            "__cxa_guard_acquire@CXXABI_1.3",
+            "__cxa_guard_release@CXXABI_1.3",
+            "getenv@GLIBC_2.2.5",
+            "is_utf8",
+            "memcmp@GLIBC_2.2.5",
+            "memcpy@GLIBC_2.14",
+            "napi_create_function",
+            "napi_get_boolean",
+            "napi_get_buffer_info",
+            "napi_get_cb_info",
+            "napi_module_register",
+            "strlen@GLIBC_2.2.5"
+          ],
+          "needed": [
+            "libstdc++.so.6",
+            "libc.so.6"
+          ],
+          "undefined": [
+            [
+              "_ITM_deregisterTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_ITM_registerTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_createERmm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZSt19__throw_logic_errorPKc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZdlPv",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__assert_fail",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_atexit",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_finalize",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_guard_acquire",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_guard_release",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_pure_virtual",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__gmon_start__",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "getenv",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "memcmp",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "memcpy",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_function",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_boolean",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_buffer_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_cb_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_module_register",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "strlen",
+              "GLOBAL",
+              "DEFAULT"
+            ]
+          ],
+          "loads": {
+            "26.15.0": {
+              "rc": 0,
+              "seconds": 0.03,
+              "log": "logs/packages/utf-8-validate/stock-validation-26.15.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false,
+              "forced_now": {
+                "rc": 0,
+                "seconds": 0.03,
+                "log": "logs/packages/utf-8-validate/stock-validation-26.15.0.forced-now.log",
+                "undefined_symbol": null,
+                "abi_mismatch": false
+              }
+            },
+            "6.14.2": {
+              "rc": 0,
+              "seconds": 0.04,
+              "log": "logs/packages/utf-8-validate/stock-validation-6.14.2.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false,
+              "forced_now": {
+                "rc": 0,
+                "seconds": 0.05,
+                "log": "logs/packages/utf-8-validate/stock-validation-6.14.2.forced-now.log",
+                "undefined_symbol": null,
+                "abi_mismatch": false
+              }
+            },
+            "8.11.2": {
+              "rc": 0,
+              "seconds": 0.05,
+              "log": "logs/packages/utf-8-validate/stock-validation-8.11.2.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false,
+              "forced_now": {
+                "rc": 0,
+                "seconds": 0.05,
+                "log": "logs/packages/utf-8-validate/stock-validation-8.11.2.forced-now.log",
+                "undefined_symbol": null,
+                "abi_mismatch": false
+              }
+            }
+          }
+        }
+      ],
+      "build": {
+        "rc": 0,
+        "seconds": 3.06,
+        "log": "logs/packages/utf-8-validate/stock-build.log"
+      },
+      "suite": {
+        "rc": 0,
+        "seconds": 0.6,
+        "log": "logs/packages/utf-8-validate/stock-test.log",
+        "matched_loads": [
+          "build/Release/validation.node"
+        ],
+        "status": "pass"
+      }
+    },
+    "now": {
+      "binaries": [
+        {
+          "path": "build/Release/validation.node",
+          "sha256": "c2d06f8c0d7f50ffc97aefa39d69efba71f26d7a2426bfda2c4dccfb891d1e9b",
+          "gnu_relro": true,
+          "bind_now": true,
+          "node_api": false,
+          "jump_slots": [
+            "_ZN17is_utf8_internals13validate_utf8EPKcm",
+            "_ZN17is_utf8_internals25get_active_implementationEv",
+            "_ZN17is_utf8_internals29get_available_implementationsEv",
+            "_ZNK17is_utf8_internals8internal29available_implementation_list21detect_best_supportedEv",
+            "_ZNK17is_utf8_internals8internal29available_implementation_list3endEv",
+            "_ZNK17is_utf8_internals8internal29available_implementation_list5beginEv",
+            "_ZNK17is_utf8_internals8internal49detect_best_supported_implementation_on_first_use8set_bestEv",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv@GLIBCXX_3.4.21",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_createERmm@GLIBCXX_3.4.21",
+            "_ZSt19__throw_logic_errorPKc@GLIBCXX_3.4",
+            "_ZdlPv@GLIBCXX_3.4",
+            "__assert_fail@GLIBC_2.2.5",
+            "__cxa_atexit@GLIBC_2.2.5",
+            "__cxa_guard_acquire@CXXABI_1.3",
+            "__cxa_guard_release@CXXABI_1.3",
+            "getenv@GLIBC_2.2.5",
+            "is_utf8",
+            "memcmp@GLIBC_2.2.5",
+            "memcpy@GLIBC_2.14",
+            "napi_create_function",
+            "napi_get_boolean",
+            "napi_get_buffer_info",
+            "napi_get_cb_info",
+            "napi_module_register",
+            "strlen@GLIBC_2.2.5"
+          ],
+          "needed": [
+            "libstdc++.so.6",
+            "libc.so.6"
+          ],
+          "undefined": [
+            [
+              "_ITM_deregisterTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_ITM_registerTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_createERmm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZSt19__throw_logic_errorPKc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZdlPv",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__assert_fail",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_atexit",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_finalize",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_guard_acquire",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_guard_release",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_pure_virtual",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__gmon_start__",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "getenv",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "memcmp",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "memcpy",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_function",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_boolean",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_buffer_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_cb_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_module_register",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "strlen",
+              "GLOBAL",
+              "DEFAULT"
+            ]
+          ],
+          "loads": {
+            "26.15.0": {
+              "rc": 0,
+              "seconds": 0.14,
+              "log": "logs/packages/utf-8-validate/now-validation-26.15.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false
+            },
+            "6.14.2": {
+              "rc": 0,
+              "seconds": 0.06,
+              "log": "logs/packages/utf-8-validate/now-validation-6.14.2.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false
+            },
+            "8.11.2": {
+              "rc": 0,
+              "seconds": 0.04,
+              "log": "logs/packages/utf-8-validate/now-validation-8.11.2.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false
+            }
+          }
+        }
+      ],
+      "build": {
+        "rc": 0,
+        "seconds": 2.18,
+        "log": "logs/packages/utf-8-validate/now-build.log"
+      },
+      "suite": {
+        "rc": 0,
+        "seconds": 0.2,
+        "log": "logs/packages/utf-8-validate/now-test.log",
+        "matched_loads": [
+          "build/Release/validation.node"
+        ],
+        "status": "pass"
+      }
+    }
+  },
+  "source_package_version": "6.1.0",
+  "install": {
+    "rc": 0,
+    "seconds": 11.05,
+    "log": "logs/packages/utf-8-validate/install.log"
+  }
+}

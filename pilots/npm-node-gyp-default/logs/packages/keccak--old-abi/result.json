@@ -1,0 +1,980 @@
+{
+  "source": {
+    "id": "keccak",
+    "name": "keccak",
+    "version": "3.0.4",
+    "repo": "cryptocoinjs/keccak",
+    "revision": "a048e85d21b7d727ee298ba42b01ffd454222d23",
+    "url": "https://codeload.github.com/cryptocoinjs/keccak/tar.gz/a048e85d21b7d727ee298ba42b01ffd454222d23",
+    "engines": {
+      "node": ">=10.0.0"
+    },
+    "registry_integrity": "sha512-3vKuW0jV8J3XNTzvfyicFR5qvxrSAGl7KIhvgOu5cmWwM7tZRj3fMbj/pfIf4be7aznbc+prBWGjywox/g2Y6Q==",
+    "sha256": "dfb107fc0be14aaf55f7252a198a42d02f581d7ecb12f76f64b6a1e507b150e1",
+    "gitmodules": "[submodule \"util/XKCP\"]\n\tpath = util/XKCP\n\turl = https://github.com/XKCP/XKCP.git\n",
+    "binding_gyp": [
+      "binding.gyp"
+    ],
+    "submodules": [
+      {
+        "path": "util/XKCP",
+        "revision": "58b20ec99f8a891913d8cf0ea350d05b6fb3ae41",
+        "url": "https://codeload.github.com/XKCP/XKCP/tar.gz/58b20ec99f8a891913d8cf0ea350d05b6fb3ae41",
+        "archive": "keccak--util__XKCP.tgz",
+        "sha256": "e4ea8b3672a62b13334d7ce5c501a3590c2cb7a343448f7269aa2e9c8ecb49c7"
+      }
+    ]
+  },
+  "configuration": {
+    "old": "10.0.0",
+    "test": "node test/index.js",
+    "per_abi": true
+  },
+  "headers": "10.0.0",
+  "variant": "old-abi",
+  "arms": {
+    "stock": {
+      "binaries": [
+        {
+          "path": "build/Release/addon.node",
+          "sha256": "7d6b395e697873a7488179495f6b51a65300cc0f981d83b1e591ea9fca2c6729",
+          "gnu_relro": true,
+          "bind_now": false,
+          "node_api": false,
+          "jump_slots": [
+            "KeccakF1600_FastLoop_Absorb",
+            "KeccakP1600_12rounds_FastLoop_Absorb",
+            "KeccakP1600_AddBytes",
+            "KeccakP1600_AddBytesInLane",
+            "KeccakP1600_AddLanes",
+            "KeccakP1600_ExtractAndAddBytesInLane",
+            "KeccakP1600_ExtractAndAddLanes",
+            "KeccakP1600_ExtractBytes",
+            "KeccakP1600_ExtractBytesInLane",
+            "KeccakP1600_ExtractLanes",
+            "KeccakP1600_Initialize",
+            "KeccakP1600_OverwriteBytesInLane",
+            "KeccakP1600_OverwriteLanes",
+            "KeccakP1600_Permute_12rounds",
+            "KeccakP1600_Permute_24rounds",
+            "KeccakWidth1600_12rounds_SpongeAbsorbLastFewBits",
+            "KeccakWidth1600_SpongeAbsorb",
+            "KeccakWidth1600_SpongeAbsorbLastFewBits",
+            "KeccakWidth1600_SpongeInitialize",
+            "KeccakWidth1600_SpongeSqueeze",
+            "_Unwind_Resume@GCC_3.0",
+            "_Z4InitN4Napi3EnvENS_6ObjectE",
+            "_ZN13KeccakWrapper4InitEN4Napi3EnvE",
+            "_ZN13KeccakWrapperC1ERKN4Napi12CallbackInfoE",
+            "_ZN4Napi20EscapableHandleScopeD1Ev",
+            "_ZN4Napi5Error3NewEP10napi_env__",
+            "_ZN4Napi5Error5FatalEPKcS2_",
+            "_ZNK4Napi5Error26ThrowAsJavaScriptExceptionEv",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv@GLIBCXX_3.4.21",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6resizeEmc@GLIBCXX_3.4.21",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7reserveEm@GLIBCXX_3.4.21",
+            "_ZNSt9exceptionD2Ev@GLIBCXX_3.4",
+            "_ZdaPv@GLIBCXX_3.4",
+            "_ZdlPvm@CXXABI_1.3.9",
+            "_Znam@GLIBCXX_3.4",
+            "_Znwm@GLIBCXX_3.4",
+            "__cxa_allocate_exception@CXXABI_1.3",
+            "__cxa_begin_catch@CXXABI_1.3",
+            "__cxa_call_terminate@CXXABI_1.3.15",
+            "__cxa_end_catch@CXXABI_1.3",
+            "__cxa_free_exception@CXXABI_1.3",
+            "__cxa_throw@CXXABI_1.3",
+            "__cxa_throw_bad_array_new_length@CXXABI_1.3.8",
+            "memcpy@GLIBC_2.14",
+            "memset@GLIBC_2.2.5",
+            "napi_async_destroy",
+            "napi_call_function",
+            "napi_close_callback_scope",
+            "napi_close_escapable_handle_scope",
+            "napi_close_handle_scope",
+            "napi_create_buffer",
+            "napi_create_error",
+            "napi_create_external",
+            "napi_create_function",
+            "napi_create_reference",
+            "napi_create_string_utf8",
+            "napi_create_symbol",
+            "napi_create_type_error",
+            "napi_define_class",
+            "napi_define_properties",
+            "napi_delete_reference",
+            "napi_escape_handle",
+            "napi_fatal_error",
+            "napi_get_and_clear_last_exception",
+            "napi_get_buffer_info",
+            "napi_get_cb_info",
+            "napi_get_last_error_info",
+            "napi_get_named_property",
+            "napi_get_new_target",
+            "napi_get_node_version",
+            "napi_get_reference_value",
+            "napi_get_typedarray_info",
+            "napi_get_undefined",
+            "napi_get_value_string_utf8",
+            "napi_get_value_uint32",
+            "napi_is_exception_pending",
+            "napi_module_register",
+            "napi_open_escapable_handle_scope",
+            "napi_open_handle_scope",
+            "napi_remove_wrap",
+            "napi_throw",
+            "napi_throw_type_error",
+            "napi_unwrap",
+            "napi_wrap",
+            "strlen@GLIBC_2.2.5"
+          ],
+          "needed": [
+            "libstdc++.so.6",
+            "libgcc_s.so.1",
+            "libc.so.6"
+          ],
+          "undefined": [
+            [
+              "_ITM_deregisterTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_ITM_registerTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_Unwind_Resume",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6resizeEmc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7reserveEm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZNSt9exceptionD2Ev",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv117__class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv120__si_class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv121__vmi_class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZdaPv",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZdlPvm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_Znam",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_Znwm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_allocate_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_begin_catch",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_call_terminate",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_end_catch",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_finalize",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_free_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_pure_virtual",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_throw",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_throw_bad_array_new_length",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__gmon_start__",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__gxx_personality_v0",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "memcpy",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "memset",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_async_destroy",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_call_function",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_close_callback_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_close_escapable_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_close_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_buffer",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_external",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_function",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_reference",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_string_utf8",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_symbol",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_type_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_define_class",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_define_properties",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_delete_reference",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_escape_handle",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_fatal_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_and_clear_last_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_buffer_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_cb_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_last_error_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_named_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_new_target",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_node_version",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_reference_value",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_typedarray_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_undefined",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_value_string_utf8",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_value_uint32",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_is_exception_pending",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_module_register",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_open_escapable_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_open_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_remove_wrap",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_throw",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_throw_type_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_unwrap",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_wrap",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "strlen",
+              "GLOBAL",
+              "DEFAULT"
+            ]
+          ],
+          "loads": {
+            "10.0.0": {
+              "rc": 0,
+              "seconds": 0.81,
+              "log": "logs/packages/keccak--old-abi/stock-addon-10.0.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false,
+              "forced_now": {
+                "rc": 0,
+                "seconds": 0.06,
+                "log": "logs/packages/keccak--old-abi/stock-addon-10.0.0.forced-now.log",
+                "undefined_symbol": null,
+                "abi_mismatch": false
+              }
+            },
+            "26.15.0": {
+              "rc": 0,
+              "seconds": 0.06,
+              "log": "logs/packages/keccak--old-abi/stock-addon-26.15.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false,
+              "forced_now": {
+                "rc": 0,
+                "seconds": 0.06,
+                "log": "logs/packages/keccak--old-abi/stock-addon-26.15.0.forced-now.log",
+                "undefined_symbol": null,
+                "abi_mismatch": false
+              }
+            }
+          }
+        }
+      ],
+      "build": {
+        "rc": 0,
+        "seconds": 5.68,
+        "log": "logs/packages/keccak--old-abi/stock-build.log"
+      }
+    },
+    "now": {
+      "binaries": [
+        {
+          "path": "build/Release/addon.node",
+          "sha256": "2f93f3576baf478a091fadadb9387434583ba3773f94df939f2b6fcaf88eb886",
+          "gnu_relro": true,
+          "bind_now": true,
+          "node_api": false,
+          "jump_slots": [
+            "KeccakF1600_FastLoop_Absorb",
+            "KeccakP1600_12rounds_FastLoop_Absorb",
+            "KeccakP1600_AddBytes",
+            "KeccakP1600_AddBytesInLane",
+            "KeccakP1600_AddLanes",
+            "KeccakP1600_ExtractAndAddBytesInLane",
+            "KeccakP1600_ExtractAndAddLanes",
+            "KeccakP1600_ExtractBytes",
+            "KeccakP1600_ExtractBytesInLane",
+            "KeccakP1600_ExtractLanes",
+            "KeccakP1600_Initialize",
+            "KeccakP1600_OverwriteBytesInLane",
+            "KeccakP1600_OverwriteLanes",
+            "KeccakP1600_Permute_12rounds",
+            "KeccakP1600_Permute_24rounds",
+            "KeccakWidth1600_12rounds_SpongeAbsorbLastFewBits",
+            "KeccakWidth1600_SpongeAbsorb",
+            "KeccakWidth1600_SpongeAbsorbLastFewBits",
+            "KeccakWidth1600_SpongeInitialize",
+            "KeccakWidth1600_SpongeSqueeze",
+            "_Unwind_Resume@GCC_3.0",
+            "_Z4InitN4Napi3EnvENS_6ObjectE",
+            "_ZN13KeccakWrapper4InitEN4Napi3EnvE",
+            "_ZN13KeccakWrapperC1ERKN4Napi12CallbackInfoE",
+            "_ZN4Napi20EscapableHandleScopeD1Ev",
+            "_ZN4Napi5Error3NewEP10napi_env__",
+            "_ZN4Napi5Error5FatalEPKcS2_",
+            "_ZNK4Napi5Error26ThrowAsJavaScriptExceptionEv",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv@GLIBCXX_3.4.21",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6resizeEmc@GLIBCXX_3.4.21",
+            "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7reserveEm@GLIBCXX_3.4.21",
+            "_ZNSt9exceptionD2Ev@GLIBCXX_3.4",
+            "_ZdaPv@GLIBCXX_3.4",
+            "_ZdlPvm@CXXABI_1.3.9",
+            "_Znam@GLIBCXX_3.4",
+            "_Znwm@GLIBCXX_3.4",
+            "__cxa_allocate_exception@CXXABI_1.3",
+            "__cxa_begin_catch@CXXABI_1.3",
+            "__cxa_call_terminate@CXXABI_1.3.15",
+            "__cxa_end_catch@CXXABI_1.3",
+            "__cxa_free_exception@CXXABI_1.3",
+            "__cxa_throw@CXXABI_1.3",
+            "__cxa_throw_bad_array_new_length@CXXABI_1.3.8",
+            "memcpy@GLIBC_2.14",
+            "memset@GLIBC_2.2.5",
+            "napi_async_destroy",
+            "napi_call_function",
+            "napi_close_callback_scope",
+            "napi_close_escapable_handle_scope",
+            "napi_close_handle_scope",
+            "napi_create_buffer",
+            "napi_create_error",
+            "napi_create_external",
+            "napi_create_function",
+            "napi_create_reference",
+            "napi_create_string_utf8",
+            "napi_create_symbol",
+            "napi_create_type_error",
+            "napi_define_class",
+            "napi_define_properties",
+            "napi_delete_reference",
+            "napi_escape_handle",
+            "napi_fatal_error",
+            "napi_get_and_clear_last_exception",
+            "napi_get_buffer_info",
+            "napi_get_cb_info",
+            "napi_get_last_error_info",
+            "napi_get_named_property",
+            "napi_get_new_target",
+            "napi_get_node_version",
+            "napi_get_reference_value",
+            "napi_get_typedarray_info",
+            "napi_get_undefined",
+            "napi_get_value_string_utf8",
+            "napi_get_value_uint32",
+            "napi_is_exception_pending",
+            "napi_module_register",
+            "napi_open_escapable_handle_scope",
+            "napi_open_handle_scope",
+            "napi_remove_wrap",
+            "napi_throw",
+            "napi_throw_type_error",
+            "napi_unwrap",
+            "napi_wrap",
+            "strlen@GLIBC_2.2.5"
+          ],
+          "needed": [
+            "libstdc++.so.6",
+            "libgcc_s.so.1",
+            "libc.so.6"
+          ],
+          "undefined": [
+            [
+              "_ITM_deregisterTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_ITM_registerTMCloneTable",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "_Unwind_Resume",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6resizeEmc",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7reserveEm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZNSt9exceptionD2Ev",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv117__class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv120__si_class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZTVN10__cxxabiv121__vmi_class_type_infoE",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZdaPv",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_ZdlPvm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_Znam",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "_Znwm",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_allocate_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_begin_catch",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_call_terminate",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_end_catch",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_finalize",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_free_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_pure_virtual",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_throw",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__cxa_throw_bad_array_new_length",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "__gmon_start__",
+              "WEAK",
+              "DEFAULT"
+            ],
+            [
+              "__gxx_personality_v0",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "memcpy",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "memset",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_async_destroy",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_call_function",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_close_callback_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_close_escapable_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_close_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_buffer",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_external",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_function",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_reference",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_string_utf8",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_symbol",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_create_type_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_define_class",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_define_properties",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_delete_reference",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_escape_handle",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_fatal_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_and_clear_last_exception",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_buffer_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_cb_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_last_error_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_named_property",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_new_target",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_node_version",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_reference_value",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_typedarray_info",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_undefined",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_value_string_utf8",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_get_value_uint32",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_is_exception_pending",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_module_register",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_open_escapable_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_open_handle_scope",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_remove_wrap",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_throw",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_throw_type_error",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_unwrap",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "napi_wrap",
+              "GLOBAL",
+              "DEFAULT"
+            ],
+            [
+              "strlen",
+              "GLOBAL",
+              "DEFAULT"
+            ]
+          ],
+          "loads": {
+            "10.0.0": {
+              "rc": 0,
+              "seconds": 0.05,
+              "log": "logs/packages/keccak--old-abi/now-addon-10.0.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false
+            },
+            "26.15.0": {
+              "rc": 0,
+              "seconds": 0.03,
+              "log": "logs/packages/keccak--old-abi/now-addon-26.15.0.load.log",
+              "undefined_symbol": null,
+              "abi_mismatch": false
+            }
+          }
+        }
+      ],
+      "build": {
+        "rc": 0,
+        "seconds": 4.45,
+        "log": "logs/packages/keccak--old-abi/now-build.log"
+      }
+    }
+  },
+  "source_package_version": "3.0.4",
+  "install": {
+    "rc": 0,
+    "seconds": 25.05,
+    "log": "logs/packages/keccak--old-abi/install.log"
+  },
+  "dependency_lock_sha256": "498cc07cc33bb82a7ff5c6ac0dde6e35577478a1556bc01c48c627b993675720"
+}

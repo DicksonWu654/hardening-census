@@ -1,0 +1,493 @@
+
+Elf file type is DYN (Shared object file)
+Entry point 0x0
+There are 9 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x010e50 0x010e50 R   0x1000
+  LOAD           0x011000 0x0000000000011000 0x0000000000011000 0x04144d 0x04144d R E 0x1000
+  LOAD           0x053000 0x0000000000053000 0x0000000000053000 0x0110ea 0x0110ea R   0x1000
+  LOAD           0x0645e8 0x00000000000655e8 0x00000000000655e8 0x001640 0x001790 RW  0x1000
+  DYNAMIC        0x064c28 0x0000000000065c28 0x0000000000065c28 0x000250 0x000250 RW  0x8
+  NOTE           0x000238 0x0000000000000238 0x0000000000000238 0x000024 0x000024 R   0x4
+  GNU_EH_FRAME   0x057704 0x0000000000057704 0x0000000000057704 0x0013fc 0x0013fc R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x10
+  GNU_RELRO      0x0645e8 0x00000000000655e8 0x00000000000655e8 0x000a18 0x000a18 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .note.gnu.build-id .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rela.dyn .rela.plt 
+   01     .init .plt .text .fini 
+   02     .rodata .eh_frame_hdr .eh_frame .gcc_except_table 
+   03     .init_array .fini_array .data.rel.ro .dynamic .got .got.plt .data .bss 
+   04     .dynamic 
+   05     .note.gnu.build-id 
+   06     .eh_frame_hdr 
+   07     
+   08     .init_array .fini_array .data.rel.ro .dynamic .got 
+
+Dynamic section at offset 0x64c28 contains 33 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libvips-cpp.so.8.18.8]
+ 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+ 0x000000000000000e (SONAME)             Library soname: [sharp-linux-x64-0.35.6.node]
+ 0x000000000000000f (RPATH)              Library rpath: [$ORIGIN/../../sharp-libvips-linux-x64/lib:$ORIGIN/../../../sharp-libvips-linux-x64/1.3.5/lib:$ORIGIN/../../node_modules/@img/sharp-libvips-linux-x64/lib:$ORIGIN/../../../node_modules/@img/sharp-libvips-linux-x64/lib:$ORIGIN/../../../../../@img-sharp-libvips-linux-x64-npm-1.3.5-c530f5440e/node_modules/@img/sharp-libvips-linux-x64/lib]
+ 0x000000000000000c (INIT)               0x11000
+ 0x000000000000000d (FINI)               0x52440
+ 0x0000000000000019 (INIT_ARRAY)         0x655e8
+ 0x000000000000001b (INIT_ARRAYSZ)       16 (bytes)
+ 0x000000000000001a (FINI_ARRAY)         0x655f8
+ 0x000000000000001c (FINI_ARRAYSZ)       8 (bytes)
+ 0x000000006ffffef5 (GNU_HASH)           0x260
+ 0x0000000000000005 (STRTAB)             0x5108
+ 0x0000000000000006 (SYMTAB)             0xc50
+ 0x000000000000000a (STRSZ)              32104 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x65fe8
+ 0x0000000000000002 (PLTRELSZ)           9192 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0xea68
+ 0x0000000000000007 (RELA)               0xd5e0
+ 0x0000000000000008 (RELASZ)             5256 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000006ffffffb (FLAGS_1)            Flags: NODELETE
+ 0x000000006ffffffe (VERNEED)            0xd430
+ 0x000000006fffffff (VERNEEDNUM)         6
+ 0x000000006ffffff0 (VERSYM)             0xce70
+ 0x000000006ffffff9 (RELACOUNT)          115
+ 0x0000000000000000 (NULL)               0x0
+
+Undefined dynamic symbols
+_ITM_deregisterTMCloneTable WEAK DEFAULT
+_ITM_registerTMCloneTable WEAK DEFAULT
+_Unwind_Resume GLOBAL DEFAULT
+_ZN4vips12VInterpolate13new_from_nameEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips6VErrorC1Ev GLOBAL DEFAULT
+_ZN4vips6VImage10gaussnoiseEiiPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips6VImage10new_matrixEii GLOBAL DEFAULT
+_ZN4vips6VImage11new_matrixvEiiz GLOBAL DEFAULT
+_ZN4vips6VImage13new_from_fileEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips6VImage14pdfload_bufferEP9_VipsBlobPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips6VImage14svgload_bufferEP9_VipsBlobPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips6VImage15jpegload_bufferEP9_VipsBlobPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips6VImage15new_from_bufferEPKvmPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips6VImage15webpload_bufferEP9_VipsBlobPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips6VImage4textEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips6VImage5blackEiiPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips6VImage7pdfloadEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips6VImage7svgloadEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips6VImage8bandjoinESt6vectorIS0_SaIS0_EEPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips6VImage8identityEPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips6VImage8jpegloadEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips6VImage8webploadEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips6VImage9arrayjoinESt6vectorIS0_SaIS0_EEPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips6VImage9compositeESt6vectorIS0_SaIS0_EES1_IiSaIiEEPNS_7VOptionE GLOBAL DEFAULT
+_ZN4vips7VOption3setEPKcNS_7VObjectE GLOBAL DEFAULT
+_ZN4vips7VOption3setEPKcPi GLOBAL DEFAULT
+_ZN4vips7VOption3setEPKcS2_ GLOBAL DEFAULT
+_ZN4vips7VOption3setEPKcSt6vectorIdSaIdEE GLOBAL DEFAULT
+_ZN4vips7VOption3setEPKcSt6vectorIiSaIiEE GLOBAL DEFAULT
+_ZN4vips7VOption3setEPKcb GLOBAL DEFAULT
+_ZN4vips7VOption3setEPKcd GLOBAL DEFAULT
+_ZN4vips7VOption3setEPKci GLOBAL DEFAULT
+_ZN4vips9to_vectorEd GLOBAL DEFAULT
+_ZN4vipsanENS_6VImageES0_ GLOBAL DEFAULT
+_ZN4vipsdvENS_6VImageEd GLOBAL DEFAULT
+_ZN4vipsgeENS_6VImageEd GLOBAL DEFAULT
+_ZN4vipsltENS_6VImageEd GLOBAL DEFAULT
+_ZN4vipsmiENS_6VImageEd GLOBAL DEFAULT
+_ZN4vipsmiEdNS_6VImageE GLOBAL DEFAULT
+_ZN4vipsmlENS_6VImageES0_ GLOBAL DEFAULT
+_ZN4vipsmlENS_6VImageESt6vectorIdSaIdEE GLOBAL DEFAULT
+_ZN4vipsmlEdNS_6VImageE GLOBAL DEFAULT
+_ZN4vipsplENS_6VImageESt6vectorIdSaIdEE GLOBAL DEFAULT
+_ZNK4vips6VImage10hist_localEiiPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage10icc_exportEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage10icc_importEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage10uhdr2scRGBEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage11colourspaceE18VipsInterpretationPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage11premultiplyEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage12extract_areaEiiiiPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage12extract_bandEiPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage12hist_entropyEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage13dzsave_bufferEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage13icc_transformEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage13unpremultiplyEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage14bandjoin_constESt6vectorIdSaIdEEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage14gifsave_bufferEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage14hist_find_ndimEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage14jxlsave_bufferEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage14pngsave_bufferEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage15heifsave_bufferEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage15jp2ksave_bufferEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage15jpegsave_bufferEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage15tiffsave_bufferEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage15uhdrsave_bufferEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage15webpsave_bufferEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage3maxEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage3minEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage3rotE9VipsAnglePNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage4castE14VipsBandFormatPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage4convES0_PNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage4copyEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage4dE00ES0_PNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage4flipE13VipsDirectionPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage4gridEiiiPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage4rankEiiiPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage5embedEiiiiPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage5gammaEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage5morphES0_23VipsOperationMorphologyPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage5statsEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage6affineESt6vectorIdSaIdEEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage6dzsaveEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage6invertEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage6linearESt6vectorIdSaIdEES3_PNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage6maplutES0_PNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage6maxposEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage6recombES0_PNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage6resizeEdPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage6rotateEdPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage7booleanES0_20VipsOperationBooleanPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage7deviateEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage7flattenEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage7gifsaveEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage7jxlsaveEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage7percentEdPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage7pngsaveEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage7sharpenEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage8bandboolE20VipsOperationBooleanPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage8bandjoinES0_PNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage8getpointEiiPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage8heifsaveEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage8jp2ksaveEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage8jpegsaveEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage8tiffsaveEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage8uhdrsaveEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage8vipssaveEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage8webpsaveEPKcPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage9find_trimEPiS1_S1_PNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage9gaussblurEdPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage9hist_findEPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage9replicateEiiPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImage9smartcropEiiPNS_7VOptionE GLOBAL DEFAULT
+_ZNK4vips6VImageclEii GLOBAL DEFAULT
+_ZNK4vips6VImageixEi GLOBAL DEFAULT
+_ZNKSt12__basic_fileIcE7is_openEv GLOBAL DEFAULT
+_ZNKSt13runtime_error4whatEv GLOBAL DEFAULT
+_ZNKSt19__codecvt_utf8_baseIwE10do_unshiftER11__mbstate_tPcS3_RS3_ GLOBAL DEFAULT
+_ZNKSt19__codecvt_utf8_baseIwE11do_encodingEv GLOBAL DEFAULT
+_ZNKSt19__codecvt_utf8_baseIwE13do_max_lengthEv GLOBAL DEFAULT
+_ZNKSt19__codecvt_utf8_baseIwE16do_always_noconvEv GLOBAL DEFAULT
+_ZNKSt19__codecvt_utf8_baseIwE5do_inER11__mbstate_tPKcS4_RS4_PwS6_RS6_ GLOBAL DEFAULT
+_ZNKSt19__codecvt_utf8_baseIwE6do_outER11__mbstate_tPKwS4_RS4_PcS6_RS6_ GLOBAL DEFAULT
+_ZNKSt19__codecvt_utf8_baseIwE9do_lengthER11__mbstate_tPKcS4_m GLOBAL DEFAULT
+_ZNKSt6locale2id5_M_idEv GLOBAL DEFAULT
+_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE16find_last_not_ofEPKcm GLOBAL DEFAULT
+_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE4findEPKcm GLOBAL DEFAULT
+_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6substrEmm GLOBAL DEFAULT
+_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7compareERKS4_ GLOBAL DEFAULT
+_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7compareEmmRKS4_ GLOBAL DEFAULT
+_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE8capacityEv GLOBAL DEFAULT
+_ZNKSt8__detail20_Prime_rehash_policy14_M_need_rehashEmmm GLOBAL DEFAULT
+_ZNSolsEPSt15basic_streambufIcSt11char_traitsIcEE GLOBAL DEFAULT
+_ZNSt12__basic_fileIcE8sys_openEiSt13_Ios_Openmode GLOBAL DEFAULT
+_ZNSt12__basic_fileIcED1Ev GLOBAL DEFAULT
+_ZNSt12system_errorD2Ev GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEE27_M_allocate_internal_bufferEv GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEE4syncEv GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEE5closeEv GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEE5imbueERKSt6locale GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEE6setbufEPcl GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEE6xsgetnEPcl GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEE6xsputnEPKcl GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEE7seekoffElSt12_Ios_SeekdirSt13_Ios_Openmode GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEE7seekposESt4fposI11__mbstate_tESt13_Ios_Openmode GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEE8overflowEi GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEE9pbackfailEi GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEE9showmanycEv GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEE9underflowEv GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEEC2Ev GLOBAL DEFAULT
+_ZNSt13basic_filebufIcSt11char_traitsIcEED2Ev GLOBAL DEFAULT
+_ZNSt13runtime_errorC1EPKc GLOBAL DEFAULT
+_ZNSt13runtime_errorC1ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE GLOBAL DEFAULT
+_ZNSt13runtime_errorC2ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE GLOBAL DEFAULT
+_ZNSt13runtime_errorD1Ev GLOBAL DEFAULT
+_ZNSt13runtime_errorD2Ev GLOBAL DEFAULT
+_ZNSt15basic_streambufIcSt11char_traitsIcEE5uflowEv GLOBAL DEFAULT
+_ZNSt19__codecvt_utf8_baseIwED2Ev GLOBAL DEFAULT
+_ZNSt3_V215system_categoryEv GLOBAL DEFAULT
+_ZNSt3_V216generic_categoryEv GLOBAL DEFAULT
+_ZNSt6localeD1Ev GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE13_S_copy_charsEPcPKcS7_ GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6appendEPKc GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6appendEPKcm GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6appendERKS4_ GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6insertEmPKc GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6resizeEm GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_createERmm GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEC1EOS4_ GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEC1ERKS4_ GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEaSEOS4_ GLOBAL DEFAULT
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEaSEPKc GLOBAL DEFAULT
+_ZNSt7codecvtIwc11__mbstate_tE2idE GLOBAL DEFAULT
+_ZNSt7codecvtIwc11__mbstate_tEC2Em GLOBAL DEFAULT
+_ZNSt8ios_baseC2Ev GLOBAL DEFAULT
+_ZNSt8ios_baseD2Ev GLOBAL DEFAULT
+_ZNSt9basic_iosIcSt11char_traitsIcEE4initEPSt15basic_streambufIcS1_E GLOBAL DEFAULT
+_ZNSt9exceptionD2Ev GLOBAL DEFAULT
+_ZSt11_Hash_bytesPKvmm GLOBAL DEFAULT
+_ZSt11__once_call GLOBAL DEFAULT
+_ZSt15__once_callable GLOBAL DEFAULT
+_ZSt16__throw_bad_castv GLOBAL DEFAULT
+_ZSt17__throw_bad_allocv GLOBAL DEFAULT
+_ZSt18_Rb_tree_decrementPSt18_Rb_tree_node_base GLOBAL DEFAULT
+_ZSt19__throw_logic_errorPKc GLOBAL DEFAULT
+_ZSt20__throw_length_errorPKc GLOBAL DEFAULT
+_ZSt20__throw_out_of_rangePKc GLOBAL DEFAULT
+_ZSt20__throw_system_errori GLOBAL DEFAULT
+_ZSt21ios_base_library_initv GLOBAL DEFAULT
+_ZSt24__throw_invalid_argumentPKc GLOBAL DEFAULT
+_ZSt24__throw_out_of_range_fmtPKcz GLOBAL DEFAULT
+_ZSt25__throw_bad_function_callv GLOBAL DEFAULT
+_ZSt28__throw_bad_array_new_lengthv GLOBAL DEFAULT
+_ZSt29_Rb_tree_insert_and_rebalancebPSt18_Rb_tree_node_baseS0_RS_ GLOBAL DEFAULT
+_ZSt9terminatev GLOBAL DEFAULT
+_ZTISt12system_error GLOBAL DEFAULT
+_ZTISt13basic_filebufIcSt11char_traitsIcEE GLOBAL DEFAULT
+_ZTISt19__codecvt_utf8_baseIwE GLOBAL DEFAULT
+_ZTVN10__cxxabiv117__class_type_infoE GLOBAL DEFAULT
+_ZTVN10__cxxabiv120__si_class_type_infoE GLOBAL DEFAULT
+_ZTVN10__cxxabiv121__vmi_class_type_infoE GLOBAL DEFAULT
+_ZTVN4vips7VOptionE GLOBAL DEFAULT
+_ZTVSo GLOBAL DEFAULT
+_ZTVSt12system_error GLOBAL DEFAULT
+_ZTVSt13basic_filebufIcSt11char_traitsIcEE GLOBAL DEFAULT
+_ZTVSt15basic_streambufIcSt11char_traitsIcEE GLOBAL DEFAULT
+_ZTVSt9basic_iosIcSt11char_traitsIcEE GLOBAL DEFAULT
+_ZdaPv GLOBAL DEFAULT
+_ZdlPvm GLOBAL DEFAULT
+_Znam GLOBAL DEFAULT
+_Znwm GLOBAL DEFAULT
+__cxa_allocate_exception GLOBAL DEFAULT
+__cxa_atexit GLOBAL DEFAULT
+__cxa_begin_catch GLOBAL DEFAULT
+__cxa_end_catch GLOBAL DEFAULT
+__cxa_finalize WEAK DEFAULT
+__cxa_free_exception GLOBAL DEFAULT
+__cxa_pure_virtual WEAK DEFAULT
+__cxa_rethrow GLOBAL DEFAULT
+__cxa_throw GLOBAL DEFAULT
+__cxa_throw_bad_array_new_length GLOBAL DEFAULT
+__errno_location GLOBAL DEFAULT
+__gcc_personality_v0 GLOBAL DEFAULT
+__gmon_start__ WEAK DEFAULT
+__gxx_personality_v0 GLOBAL DEFAULT
+__lxstat GLOBAL DEFAULT
+__once_proxy GLOBAL DEFAULT
+__pthread_key_create WEAK DEFAULT
+__stack_chk_fail GLOBAL DEFAULT
+__tls_get_addr GLOBAL DEFAULT
+__xstat GLOBAL DEFAULT
+abort GLOBAL DEFAULT
+ceil GLOBAL DEFAULT
+chdir GLOBAL DEFAULT
+close GLOBAL DEFAULT
+closedir GLOBAL DEFAULT
+dirfd GLOBAL DEFAULT
+fchmod GLOBAL DEFAULT
+fchmodat GLOBAL DEFAULT
+fdopendir GLOBAL DEFAULT
+fprintf GLOBAL DEFAULT
+free GLOBAL DEFAULT
+g_free GLOBAL DEFAULT
+g_log_set_handler GLOBAL DEFAULT
+g_malloc GLOBAL DEFAULT
+g_object_ref GLOBAL DEFAULT
+g_object_unref GLOBAL DEFAULT
+g_signal_connect_data GLOBAL DEFAULT
+g_utf8_validate GLOBAL DEFAULT
+getcwd GLOBAL DEFAULT
+link GLOBAL DEFAULT
+lseek GLOBAL DEFAULT
+mallctl WEAK DEFAULT
+memchr GLOBAL DEFAULT
+memcmp GLOBAL DEFAULT
+memcpy GLOBAL DEFAULT
+memmove GLOBAL DEFAULT
+memset GLOBAL DEFAULT
+mkdir GLOBAL DEFAULT
+napi_add_finalizer GLOBAL DEFAULT
+napi_async_destroy GLOBAL DEFAULT
+napi_call_function GLOBAL DEFAULT
+napi_close_callback_scope GLOBAL DEFAULT
+napi_close_escapable_handle_scope GLOBAL DEFAULT
+napi_close_handle_scope GLOBAL DEFAULT
+napi_create_array GLOBAL DEFAULT
+napi_create_array_with_length GLOBAL DEFAULT
+napi_create_async_work GLOBAL DEFAULT
+napi_create_buffer_copy GLOBAL DEFAULT
+napi_create_double GLOBAL DEFAULT
+napi_create_error GLOBAL DEFAULT
+napi_create_external_buffer GLOBAL DEFAULT
+napi_create_function GLOBAL DEFAULT
+napi_create_object GLOBAL DEFAULT
+napi_create_reference GLOBAL DEFAULT
+napi_create_string_latin1 GLOBAL DEFAULT
+napi_create_string_utf8 GLOBAL DEFAULT
+napi_create_type_error GLOBAL DEFAULT
+napi_define_properties GLOBAL DEFAULT
+napi_delete_async_work GLOBAL DEFAULT
+napi_delete_reference GLOBAL DEFAULT
+napi_escape_handle GLOBAL DEFAULT
+napi_fatal_error GLOBAL DEFAULT
+napi_get_and_clear_last_exception GLOBAL DEFAULT
+napi_get_array_length GLOBAL DEFAULT
+napi_get_boolean GLOBAL DEFAULT
+napi_get_cb_info GLOBAL DEFAULT
+napi_get_element GLOBAL DEFAULT
+napi_get_last_error_info GLOBAL DEFAULT
+napi_get_named_property GLOBAL DEFAULT
+napi_get_null GLOBAL DEFAULT
+napi_get_property GLOBAL DEFAULT
+napi_get_property_names GLOBAL DEFAULT
+napi_get_reference_value GLOBAL DEFAULT
+napi_get_typedarray_info GLOBAL DEFAULT
+napi_get_undefined GLOBAL DEFAULT
+napi_get_value_bool GLOBAL DEFAULT
+napi_get_value_double GLOBAL DEFAULT
+napi_get_value_int32 GLOBAL DEFAULT
+napi_get_value_int64 GLOBAL DEFAULT
+napi_get_value_string_utf8 GLOBAL DEFAULT
+napi_get_value_uint32 GLOBAL DEFAULT
+napi_has_named_property GLOBAL DEFAULT
+napi_has_own_property GLOBAL DEFAULT
+napi_has_property GLOBAL DEFAULT
+napi_is_exception_pending GLOBAL DEFAULT
+napi_make_callback GLOBAL DEFAULT
+napi_open_escapable_handle_scope GLOBAL DEFAULT
+napi_open_handle_scope GLOBAL DEFAULT
+napi_queue_async_work GLOBAL DEFAULT
+napi_set_element GLOBAL DEFAULT
+napi_set_named_property GLOBAL DEFAULT
+napi_throw GLOBAL DEFAULT
+napi_typeof GLOBAL DEFAULT
+open GLOBAL DEFAULT
+openat GLOBAL DEFAULT
+pthread_mutex_lock WEAK DEFAULT
+pthread_mutex_unlock WEAK DEFAULT
+pthread_once WEAK DEFAULT
+readdir GLOBAL DEFAULT
+readlink GLOBAL DEFAULT
+realpath GLOBAL DEFAULT
+remove GLOBAL DEFAULT
+rename GLOBAL DEFAULT
+round GLOBAL DEFAULT
+secure_getenv GLOBAL DEFAULT
+sendfile GLOBAL DEFAULT
+snprintf GLOBAL DEFAULT
+statvfs GLOBAL DEFAULT
+stderr GLOBAL DEFAULT
+strchr GLOBAL DEFAULT
+strcmp GLOBAL DEFAULT
+strlen GLOBAL DEFAULT
+strtol GLOBAL DEFAULT
+symlink GLOBAL DEFAULT
+truncate GLOBAL DEFAULT
+unlinkat GLOBAL DEFAULT
+utimensat GLOBAL DEFAULT
+vips_align_get_type GLOBAL DEFAULT
+vips_area_free_cb GLOBAL DEFAULT
+vips_area_unref GLOBAL DEFAULT
+vips_array_double_get_type GLOBAL DEFAULT
+vips_array_int_get_type GLOBAL DEFAULT
+vips_band_format_get_type GLOBAL DEFAULT
+vips_band_format_is8bit GLOBAL DEFAULT
+vips_blend_mode_get_type GLOBAL DEFAULT
+vips_blob_get_type GLOBAL DEFAULT
+vips_blob_new GLOBAL DEFAULT
+vips_cache_get_max GLOBAL DEFAULT
+vips_cache_get_max_files GLOBAL DEFAULT
+vips_cache_get_max_mem GLOBAL DEFAULT
+vips_cache_get_size GLOBAL DEFAULT
+vips_cache_set_max GLOBAL DEFAULT
+vips_cache_set_max_files GLOBAL DEFAULT
+vips_cache_set_max_mem GLOBAL DEFAULT
+vips_class_find GLOBAL DEFAULT
+vips_concurrency_get GLOBAL DEFAULT
+vips_concurrency_set GLOBAL DEFAULT
+vips_enum_from_nick GLOBAL DEFAULT
+vips_enum_nick GLOBAL DEFAULT
+vips_error GLOBAL DEFAULT
+vips_error_clear GLOBAL DEFAULT
+vips_extend_get_type GLOBAL DEFAULT
+vips_fail_on_get_type GLOBAL DEFAULT
+vips_foreign_dz_container_get_type GLOBAL DEFAULT
+vips_foreign_dz_depth_get_type GLOBAL DEFAULT
+vips_foreign_dz_layout_get_type GLOBAL DEFAULT
+vips_foreign_find_load GLOBAL DEFAULT
+vips_foreign_find_load_buffer GLOBAL DEFAULT
+vips_foreign_heif_compression_get_type GLOBAL DEFAULT
+vips_foreign_tiff_compression_get_type GLOBAL DEFAULT
+vips_foreign_tiff_predictor_get_type GLOBAL DEFAULT
+vips_foreign_tiff_resunit_get_type GLOBAL DEFAULT
+vips_foreign_webp_preset_get_type GLOBAL DEFAULT
+vips_image_copy_memory GLOBAL DEFAULT
+vips_image_get_array_double GLOBAL DEFAULT
+vips_image_get_array_int GLOBAL DEFAULT
+vips_image_get_bands GLOBAL DEFAULT
+vips_image_get_blob GLOBAL DEFAULT
+vips_image_get_format GLOBAL DEFAULT
+vips_image_get_gainmap GLOBAL DEFAULT
+vips_image_get_height GLOBAL DEFAULT
+vips_image_get_int GLOBAL DEFAULT
+vips_image_get_interpretation GLOBAL DEFAULT
+vips_image_get_page_height GLOBAL DEFAULT
+vips_image_get_string GLOBAL DEFAULT
+vips_image_get_typeof GLOBAL DEFAULT
+vips_image_get_width GLOBAL DEFAULT
+vips_image_get_xoffset GLOBAL DEFAULT
+vips_image_get_xres GLOBAL DEFAULT
+vips_image_get_yoffset GLOBAL DEFAULT
+vips_image_hasalpha GLOBAL DEFAULT
+vips_image_is_sequential GLOBAL DEFAULT
+vips_image_map GLOBAL DEFAULT
+vips_image_new_from_image GLOBAL DEFAULT
+vips_image_new_from_memory GLOBAL DEFAULT
+vips_image_new_matrix_from_array GLOBAL DEFAULT
+vips_image_remove GLOBAL DEFAULT
+vips_image_set_array_int GLOBAL DEFAULT
+vips_image_set_blob GLOBAL DEFAULT
+vips_image_set_double GLOBAL DEFAULT
+vips_image_set_int GLOBAL DEFAULT
+vips_image_set_kill GLOBAL DEFAULT
+vips_image_set_progress GLOBAL DEFAULT
+vips_image_set_string GLOBAL DEFAULT
+vips_image_write_to_memory GLOBAL DEFAULT
+vips_init GLOBAL DEFAULT
+vips_interpretation_get_type GLOBAL DEFAULT
+vips_interpretation_max_alpha GLOBAL DEFAULT
+vips_isprefix GLOBAL DEFAULT
+vips_kernel_get_type GLOBAL DEFAULT
+vips_malloc GLOBAL DEFAULT
+vips_operation_block_set GLOBAL DEFAULT
+vips_operation_boolean_get_type GLOBAL DEFAULT
+vips_precision_get_type GLOBAL DEFAULT
+vips_ref_string_get_type GLOBAL DEFAULT
+vips_text_wrap_get_type GLOBAL DEFAULT
+vips_thread_shutdown GLOBAL DEFAULT
+vips_tracked_get_files GLOBAL DEFAULT
+vips_tracked_get_mem GLOBAL DEFAULT
+vips_tracked_get_mem_highwater GLOBAL DEFAULT
+vips_type_find GLOBAL DEFAULT
+vips_vector_isenabled GLOBAL DEFAULT
+vips_vector_set_enabled GLOBAL DEFAULT
+vips_version GLOBAL DEFAULT
+vsnprintf GLOBAL DEFAULT
+wmemcpy GLOBAL DEFAULT
+wmemset GLOBAL DEFAULT

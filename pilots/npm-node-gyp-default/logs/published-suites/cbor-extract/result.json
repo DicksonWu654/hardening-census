@@ -1,0 +1,31 @@
+{
+  "name": "cbor-extract",
+  "version": "2.2.3",
+  "cases": {
+    "lazy": {
+      "rc": 0,
+      "seconds": 0.19,
+      "log": "logs/published-suites/cbor-extract/lazy-test.log",
+      "matched_loads": [
+        "build/Release/cbor-extract.node"
+      ],
+      "status": "pass"
+    },
+    "eager": {
+      "rc": 0,
+      "seconds": 0.27,
+      "log": "logs/published-suites/cbor-extract/eager-test.log",
+      "matched_loads": [
+        "build/Release/cbor-extract.node"
+      ],
+      "status": "pass"
+    }
+  },
+  "install": {
+    "rc": 0,
+    "seconds": 3.42,
+    "log": "logs/published-suites/cbor-extract/install.log"
+  },
+  "artifact": "https://registry.npmjs.org/@cbor-extract/cbor-extract-linux-x64/-/cbor-extract-linux-x64-2.2.3.tgz",
+  "sha256": "380d3ccc0c9b12a67422f18b1f508a9b89afa9dfa5bc209573d1e0392354940a"
+}

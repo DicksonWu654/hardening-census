@@ -1,0 +1,791 @@
+$ bash -c 'npm test'
+npm warn Unknown env config "jobs". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "nodedir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "target". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown project config "shamefully-hoist". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown project config "strict-peer-dependencies". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown project config "auto-install-peers". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown project config "node-linker". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> node-liblzma@5.1.3 test
+> vitest run && pnpm -r --filter './packages/*' test
+
+[33mTesting types with tsc and vue-tsc is an experimental feature.
+Breaking changes might not follow SemVer, please pin Vitest's version when using it.[39m
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.11 [39m[90m/trial/builds/node-liblzma--wasm-inline-retry[39m
+
+ [32m✓[39m test/wasm/compat.test.ts [2m([22m[2m13 tests[22m[2m)[22m[33m 3338[2mms[22m[39m
+       [33m[2m✓[22m[39m should handle very large data gracefully [33m 1888[2mms[22m[39m
+       [33m[2m✓[22m[39m should stream compress and decompress 500KB [33m 1032[2mms[22m[39m
+ [32m✓[39m test/wasm/bindings.test.ts [2m([22m[2m37 tests[22m[2m)[22m[33m 2751[2mms[22m[39m
+       [33m[2m✓[22m[39m should handle 1MB data [33m 2628[2mms[22m[39m
+ [32m✓[39m test/wasm/exports.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 293[2mms[22m[39m
+[90mstdout[2m | test/testsuite.ts[2m > [22m[2mXz[2m > [22m[2mshould compress and output[2m > [22m[2min threaded mode
+[22m[39mliblzma built with threads support.
+
+[90mstdout[2m | test/testsuite.ts[2m > [22m[2mUnXZ[2m > [22m[2mshould accept LZMA_FILTER_X86 with generated node addon[2m > [22m[2min async mode using promises, and compare output sizes
+[22m[39mCompressed size with X86 filter: 35764
+Compressed size without X86 filter: 42072
+
+ [32m✓[39m test/testsuite.ts [2m([22m[2m38 tests[22m[2m)[22m[33m 810[2mms[22m[39m
+ [32m✓[39m test/integration/robustness.test.ts [2m([22m[2m17 tests[22m[2m)[22m[33m 739[2mms[22m[39m
+       [33m[2m✓[22m[39m should not leak memory with repeated operations [33m 491[2mms[22m[39m
+ [32m✓[39m test/integration/pool.test.ts [2m([22m[2m27 tests[22m[2m)[22m[33m 313[2mms[22m[39m
+ [32m✓[39m test/wasm/decompress.test.ts [2m([22m[2m9 tests[22m[2m)[22m[33m 322[2mms[22m[39m
+ [32m✓[39m test/wasm/stream.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 240[2mms[22m[39m
+ [32m✓[39m test/integration/callbacks.test.ts [2m([22m[2m18 tests[22m[2m)[22m[32m 172[2mms[22m[39m
+ [32m✓[39m test/wasm/decompress-memlimit.test.ts [2m([22m[2m28 tests[22m[2m)[22m[32m 166[2mms[22m[39m
+ [32m✓[39m test/native/native_errors_simple.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 85[2mms[22m[39m
+ [32m✓[39m test/integration/concurrency.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 129[2mms[22m[39m
+ [32m✓[39m test/file-helpers.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 80[2mms[22m[39m
+ [32m✓[39m test/wasm/utils.test.ts [2m([22m[2m21 tests[22m[2m)[22m[32m 89[2mms[22m[39m
+ [32m✓[39m test/integration/error_recovery_and_state_transitions.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 71[2mms[22m[39m
+ [32m✓[39m test/integration/stream_lifecycle_operations.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 73[2mms[22m[39m
+ [32m✓[39m test/wasm/compress.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 87[2mms[22m[39m
+ [32m✓[39m test/native/native-fingerprint.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 66[2mms[22m[39m
+ [32m✓[39m test/integration/parameter_parsing_and_async_paths.test.ts [2m([22m[2m22 tests[22m[2m)[22m[32m 67[2mms[22m[39m
+ [32m✓[39m test/native/native_errors.test.ts [2m([22m[2m20 tests[22m[2m)[22m[32m 42[2mms[22m[39m
+ [32m✓[39m test/integration/constructor_and_sync_processing.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 55[2mms[22m[39m
+ [32m✓[39m test/unit/constants_and_buffer_operations.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 42[2mms[22m[39m
+ [32m✓[39m test/native/memlimit.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 42[2mms[22m[39m
+ [32m✓[39m test/integration/filter_validation_and_stream_states.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 26[2mms[22m[39m
+ [32m✓[39m test/unit/progress.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 46[2mms[22m[39m
+ [32m✓[39m test/integration/edge_cases_and_filter_processing.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m test/unit/deep_copy_options.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m test/unit/utils.test.ts [2m([22m[2m22 tests[22m[2m)[22m[32m 21[2mms[22m[39m
+ [32m✓[39m test/unit/errors.test.ts [2m([22m[2m34 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m test/exports/exports_and_conditional_paths.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m test/wasm/inline.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/integration/test_async_errors.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/exports/thread_support_and_exports.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/lzma_base.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m test/wasm/stream-directive-hygiene.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 3[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m35 passed[39m[22m[90m (35)[39m
+[2m      Tests [22m [1m[32m492 passed[39m[22m[90m (492)[39m
+[2mType Errors [22m [2mno errors[22m
+[2m   Start at [22m 20:34:58
+[2m   Duration [22m 16.32s[2m (transform 1.88s, setup 0ms, import 2.31s, tests 10.26s, environment 3ms)[22m
+
+Scope: 2 of 3 workspace projects
+packages/tar-xz test$ vitest run
+packages/tar-xz test: [1m[30m[46m RUN [49m[39m[22m [36mv4.1.11 [39m[90m/trial/builds/node-liblzma--wasm-inline-retry/packages/tar-xz[39m
+packages/tar-xz test:  [32m✓[39m test/to-async-iterable.spec.ts [2m([22m[2m35 tests[22m[2m)[22m[32m 17[2mms[22m[39m
+packages/tar-xz test:  [32m✓[39m test/tar-format.spec.ts [2m([22m[2m33 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+packages/tar-xz test:  [32m✓[39m test/tar-parser-stream.spec.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+packages/tar-xz test: [90mstdout[2m | test/memory-shape.spec.ts[2m > [22m[2mMemory shape gate (requires --expose-gc; skips otherwise)[2m > [22m[2mmemory shape tests SKIPPED — run with --expose-gc (vitest forks pool: execArgv)
+packages/tar-xz test: [22m[39m[memory-shape] SKIPPED: globalThis.gc is not a function. Ensure vitest.config.ts pool="forks" with execArgv=["--expose-gc"] and run via: pnpm test:memory
+packages/tar-xz test:  [32m✓[39m test/memory-shape.spec.ts [2m([22m[2m4 tests[22m[2m | [22m[33m3 skipped[39m[2m)[22m[32m 3[2mms[22m[39m
+packages/tar-xz test:  [32m✓[39m test/coverage-final.spec.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 74[2mms[22m[39m
+packages/tar-xz test:  [32m✓[39m test/security-win32.spec.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 84[2mms[22m[39m
+packages/tar-xz test:  [32m✓[39m test/coverage-trivial-branches.spec.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 86[2mms[22m[39m
+packages/tar-xz test: [90mstdout[2m | test/security.spec.ts[2m > [22m[2mSecurity regression gate[2m > [22m[2mS-14: Windows TOCTOU window policy[2m > [22m[2mS-14: on Windows, by-path extraction means TOCTOU window scales with entry size
+packages/tar-xz test: [22m[39mS-14 INFO (non-Windows): POSIX path uses O_NOFOLLOW — TOCTOU window minimal. Windows by-path fallback has extended window (see §12.2, TODO [Win32] handle-based extraction).
+packages/tar-xz test:  [32m✓[39m test/xz-helpers.spec.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 267[2mms[22m[39m
+packages/tar-xz test:  [32m✓[39m test/security.spec.ts [2m([22m[2m22 tests[22m[2m)[22m[32m 297[2mms[22m[39m
+packages/tar-xz test:  [32m✓[39m test/coverage.spec.ts [2m([22m[2m58 tests[22m[2m)[22m[33m 389[2mms[22m[39m
+packages/tar-xz test:  [32m✓[39m test/node-api.spec.ts [2m([22m[2m23 tests[22m[2m)[22m[33m 413[2mms[22m[39m
+packages/tar-xz test: [2m Test Files [22m [1m[32m11 passed[39m[22m[90m (11)[39m
+packages/tar-xz test: [2m      Tests [22m [1m[32m214 passed[39m[22m[2m | [22m[33m3 skipped[39m[90m (217)[39m
+packages/tar-xz test: [2m   Start at [22m 20:35:15
+packages/tar-xz test: [2m   Duration [22m 2.13s[2m (transform 6.98s, setup 0ms, import 14.44s, tests 1.65s, environment 1ms)[22m
+packages/tar-xz test: Done
+packages/nxz test$ vitest run
+packages/nxz test: [1m[30m[46m RUN [49m[39m[22m [36mv4.1.11 [39m[90m/trial/builds/node-liblzma--wasm-inline-retry/packages/nxz[39m
+packages/nxz test:  [32m✓[39m test/parse-memlimit.test.ts [2m([22m[2m29 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+packages/nxz test:  [31m❯[39m test/cli.test.ts [2m([22m[2m35 tests[22m[2m | [22m[31m35 failed[39m[2m)[22m[33m 1503[2mms[22m[39m
+packages/nxz test: [31m       [31m×[31m should display help with --help[39m[32m 39[2mms[22m[39m
+packages/nxz test: [31m       [31m×[31m should display help with -h[39m[32m 31[2mms[22m[39m
+packages/nxz test: [31m       [31m×[31m lists tar example with derived output name (regression: PR #134)[39m[32m 37[2mms[22m[39m
+packages/nxz test: [31m       [31m×[31m should display version with --version[39m[32m 35[2mms[22m[39m
+packages/nxz test: [31m       [31m×[31m should display version with -V[39m[32m 33[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then creates .xz file and deletes original[39m[32m 31[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then creates .xz file and keeps original[39m[32m 46[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then uses specified compression level[39m[32m 33[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then creates file at specified path[39m[32m 36[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then writes compressed data to stdout and keeps original[39m[32m 33[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then creates original file and deletes .xz[39m[32m 29[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then decompresses without -d flag[39m[32m 30[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then creates file at specified path[39m[32m 44[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then writes decompressed data to stdout[39m[32m 36[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then shows file information[39m[32m 42[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then shows detailed file information[39m[32m 33[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then fails with error message[39m[32m 39[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then skips with appropriate message[39m[32m 40[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then fails with error message[39m[32m 50[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then overwrites existing file[39m[32m 29[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then fails with format error[39m[32m 32[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then writes compressed data to stdout[39m[32m 38[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then writes decompressed data to stdout[39m[32m 38[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then suppresses error messages to stderr[39m[32m 48[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then suppresses format errors with -q[39m[32m 41[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then shows error messages to stderr[39m[32m 40[2mms[22m[39m
+packages/nxz test: [31m       [31m×[31m should benchmark native vs WASM on a file[39m[32m 36[2mms[22m[39m
+packages/nxz test: [31m       [31m×[31m should accept preset with benchmark[39m[32m 34[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then decompresses successfully (flag accepted)[39m[32m 40[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then parses to the same byte count as 268435456 and decompresses successfully[39m[32m 41[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then decompresses successfully (1 000 000 000 bytes limit)[39m[32m 35[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then treats as no limit and decompresses successfully[39m[32m 34[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then exits with code 1 and prints a TypeError message[39m[32m 226[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then fails with LZMAMemoryLimitError (exit 1, error message in stderr)[39m[32m 55[2mms[22m[39m
+packages/nxz test: [31m           [31m×[31m Then default behavior is preserved (decompresses without limit)[39m[32m 38[2mms[22m[39m
+packages/nxz test: [31m⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 35 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mHelp and Version[2m > [22mshould display help with --help
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m97:31[22m[39m
+packages/nxz test:     [90m 95|[39m
+packages/nxz test:     [90m 96|[39m       [90m// Assert[39m
+packages/nxz test:     [90m 97|[39m       [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                               [31m^[39m
+packages/nxz test:     [90m 98|[39m       expect(result.stdout).toContain('nxz - Node.js XZ compression CL…
+packages/nxz test:     [90m 99|[39m       [34mexpect[39m(result[33m.[39mstdout)[33m.[39m[34mtoContain[39m([32m'Usage:'[39m)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mHelp and Version[2m > [22mshould display help with -h
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m109:31[22m[39m
+packages/nxz test:     [90m107|[39m
+packages/nxz test:     [90m108|[39m       [90m// Assert[39m
+packages/nxz test:     [90m109|[39m       [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                               [31m^[39m
+packages/nxz test:     [90m110|[39m       expect(result.stdout).toContain('nxz - Node.js XZ compression CL…
+packages/nxz test:     [90m111|[39m     })[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mHelp and Version[2m > [22mlists tar example with derived output name (regression: PR #134)
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m119:31[22m[39m
+packages/nxz test:     [90m117|[39m       [35mconst[39m result [33m=[39m [34mrunNxz[39m([[32m'--help'[39m])[33m;[39m
+packages/nxz test:     [90m118|[39m
+packages/nxz test:     [90m119|[39m       [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                               [31m^[39m
+packages/nxz test:     [90m120|[39m       expect(result.stdout).toContain('nxz -T -z dir/            creat…
+packages/nxz test:     [90m121|[39m     })[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mHelp and Version[2m > [22mshould display version with --version
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m128:31[22m[39m
+packages/nxz test:     [90m126|[39m
+packages/nxz test:     [90m127|[39m       [90m// Assert[39m
+packages/nxz test:     [90m128|[39m       [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                               [31m^[39m
+packages/nxz test:     [90m129|[39m       [34mexpect[39m(result[33m.[39mstdout)[33m.[39m[34mtoMatch[39m([36m/nxz \d+\.\d+\.\d+/[39m)[33m;[39m
+packages/nxz test:     [90m130|[39m       [34mexpect[39m(result[33m.[39mstdout)[33m.[39m[34mtoContain[39m([32m'liblzma'[39m)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mHelp and Version[2m > [22mshould display version with -V
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m139:31[22m[39m
+packages/nxz test:     [90m137|[39m
+packages/nxz test:     [90m138|[39m       [90m// Assert[39m
+packages/nxz test:     [90m139|[39m       [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                               [31m^[39m
+packages/nxz test:     [90m140|[39m       [34mexpect[39m(result[33m.[39mstdout)[33m.[39m[34mtoMatch[39m([36m/nxz \d+\.\d+\.\d+/[39m)[33m;[39m
+packages/nxz test:     [90m141|[39m     })[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mCompression[2m > [22mGiven a text file[2m > [22mWhen compressing with default settings[2m > [22mThen creates .xz file and deletes original
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m156:35[22m[39m
+packages/nxz test:     [90m154|[39m
+packages/nxz test:     [90m155|[39m           [90m// Assert[39m
+packages/nxz test:     [90m156|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m157|[39m           [34mexpect[39m([34mexistsSync[39m([34mjoin[39m(tempDir[33m,[39m [32m'test.txt.xz'[39m)))[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+packages/nxz test:     [90m158|[39m           [34mexpect[39m([34mexistsSync[39m(inputPath))[33m.[39m[34mtoBe[39m([35mfalse[39m)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mCompression[2m > [22mGiven a text file[2m > [22mWhen compressing with -k (keep)[2m > [22mThen creates .xz file and keeps original
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m172:35[22m[39m
+packages/nxz test:     [90m170|[39m
+packages/nxz test:     [90m171|[39m           [90m// Assert[39m
+packages/nxz test:     [90m172|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m173|[39m           [34mexpect[39m([34mexistsSync[39m([34mjoin[39m(tempDir[33m,[39m [32m'test.txt.xz'[39m)))[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+packages/nxz test:     [90m174|[39m           [34mexpect[39m([34mexistsSync[39m(inputPath))[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mCompression[2m > [22mGiven a text file[2m > [22mWhen compressing with preset[2m > [22mThen uses specified compression level
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m189:35[22m[39m
+packages/nxz test:     [90m187|[39m
+packages/nxz test:     [90m188|[39m           [90m// Assert[39m
+packages/nxz test:     [90m189|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m190|[39m           [34mexpect[39m([34mexistsSync[39m([34mjoin[39m(tempDir[33m,[39m [32m'test.txt.xz'[39m)))[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+packages/nxz test:     [90m191|[39m         })[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mCompression[2m > [22mGiven a text file[2m > [22mWhen compressing with custom output (-o)[2m > [22mThen creates file at specified path
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m206:35[22m[39m
+packages/nxz test:     [90m204|[39m
+packages/nxz test:     [90m205|[39m           [90m// Assert[39m
+packages/nxz test:     [90m206|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m207|[39m           [34mexpect[39m([34mexistsSync[39m(outputPath))[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+packages/nxz test:     [90m208|[39m           [34mexpect[39m([34mexistsSync[39m(inputPath))[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mCompression[2m > [22mGiven a text file[2m > [22mWhen compressing to stdout with -c[2m > [22mThen writes compressed data to stdout and keeps original
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m222:35[22m[39m
+packages/nxz test:     [90m220|[39m
+packages/nxz test:     [90m221|[39m           [90m// Assert[39m
+packages/nxz test:     [90m222|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m223|[39m           [34mexpect[39m([34misXZ[39m(result[33m.[39mstdout))[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+packages/nxz test:     [90m224|[39m           [34mexpect[39m([34mexistsSync[39m(inputPath))[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mDecompression[2m > [22mGiven an XZ compressed file[2m > [22mWhen decompressing with -d[2m > [22mThen creates original file and deletes .xz
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m243:35[22m[39m
+packages/nxz test:     [90m241|[39m
+packages/nxz test:     [90m242|[39m           [90m// Assert[39m
+packages/nxz test:     [90m243|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m244|[39m           [34mexpect[39m([34mexistsSync[39m([34mjoin[39m(tempDir[33m,[39m [32m'test.txt'[39m)))[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+packages/nxz test:     [90m245|[39m           [34mexpect[39m([34mexistsSync[39m(xzPath))[33m.[39m[34mtoBe[39m([35mfalse[39m)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mDecompression[2m > [22mGiven an XZ compressed file[2m > [22mWhen auto-detecting mode from .xz extension[2m > [22mThen decompresses without -d flag
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m261:35[22m[39m
+packages/nxz test:     [90m259|[39m
+packages/nxz test:     [90m260|[39m           [90m// Assert[39m
+packages/nxz test:     [90m261|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m262|[39m           [34mexpect[39m([34mexistsSync[39m([34mjoin[39m(tempDir[33m,[39m [32m'auto.txt'[39m)))[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+packages/nxz test:     [90m263|[39m           expect(readFileSync(join(tempDir, 'auto.txt'), 'utf-8')).toB…
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mDecompression[2m > [22mGiven an XZ compressed file[2m > [22mWhen decompressing with custom output (-o)[2m > [22mThen creates file at specified path
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m279:35[22m[39m
+packages/nxz test:     [90m277|[39m
+packages/nxz test:     [90m278|[39m           [90m// Assert[39m
+packages/nxz test:     [90m279|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m280|[39m           [34mexpect[39m([34mexistsSync[39m(outputPath))[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+packages/nxz test:     [90m281|[39m           expect(readFileSync(outputPath, 'utf-8')).toBe(originalConte…
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[13/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mDecompression[2m > [22mGiven an XZ compressed file[2m > [22mWhen decompressing to stdout with -dc[2m > [22mThen writes decompressed data to stdout
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m296:35[22m[39m
+packages/nxz test:     [90m294|[39m
+packages/nxz test:     [90m295|[39m           [90m// Assert[39m
+packages/nxz test:     [90m296|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m297|[39m           [34mexpect[39m(result[33m.[39mstdout)[33m.[39m[34mtoBe[39m(originalContent)[33m;[39m
+packages/nxz test:     [90m298|[39m           [34mexpect[39m([34mexistsSync[39m(xzPath))[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[14/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mList[2m > [22mGiven an XZ file[2m > [22mWhen listing with -l[2m > [22mThen shows file information
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m317:35[22m[39m
+packages/nxz test:     [90m315|[39m
+packages/nxz test:     [90m316|[39m           [90m// Assert[39m
+packages/nxz test:     [90m317|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m318|[39m           [34mexpect[39m(result[33m.[39mstdout)[33m.[39m[34mtoContain[39m([32m'Strms'[39m)[33m;[39m
+packages/nxz test:     [90m319|[39m           [34mexpect[39m(result[33m.[39mstdout)[33m.[39m[34mtoContain[39m([32m'Compressed'[39m)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[15/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mList[2m > [22mGiven an XZ file[2m > [22mWhen listing with -lv (verbose)[2m > [22mThen shows detailed file information
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m336:35[22m[39m
+packages/nxz test:     [90m334|[39m
+packages/nxz test:     [90m335|[39m           [90m// Assert[39m
+packages/nxz test:     [90m336|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m337|[39m           [34mexpect[39m(result[33m.[39mstdout)[33m.[39m[34mtoContain[39m([32m'File:'[39m)[33m;[39m
+packages/nxz test:     [90m338|[39m           [34mexpect[39m(result[33m.[39mstdout)[33m.[39m[34mtoContain[39m([32m'Streams:'[39m)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[16/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mError Handling[2m > [22mGiven a non-existent file[2m > [22mWhen trying to compress[2m > [22mThen fails with error message
+packages/nxz test: [31m[1mAssertionError[22m: expected 'node:internal/modules/cjs/loader:1607…' to contain 'No such file'[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- No such file[39m
+packages/nxz test: [31m+ node:internal/modules/cjs/loader:1607[39m
+packages/nxz test: [31m+   throw err;[39m
+packages/nxz test: [31m+   ^[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Error: Cannot find module '/trial/builds/node-liblzma--wasm-inline-retry/packages/nxz/lib/nxz.js'[39m
+packages/nxz test: [31m+     at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)[39m
+packages/nxz test: [31m+     at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)[39m
+packages/nxz test: [31m+     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)[39m
+packages/nxz test: [31m+     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)[39m
+packages/nxz test: [31m+     at Module._load (node:internal/modules/cjs/loader:1370:5)[39m
+packages/nxz test: [31m+     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)[39m
+packages/nxz test: [31m+     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)[39m
+packages/nxz test: [31m+     at node:internal/main/run_main_module:33:47 {[39m
+packages/nxz test: [31m+   code: 'MODULE_NOT_FOUND',[39m
+packages/nxz test: [31m+   requireStack: [][39m
+packages/nxz test: [31m+ }[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Node.js v26.15.0[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m355:33[22m[39m
+packages/nxz test:     [90m353|[39m           [90m// Assert[39m
+packages/nxz test:     [90m354|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m1[39m)[33m;[39m
+packages/nxz test:     [90m355|[39m           [34mexpect[39m(result[33m.[39mstderr)[33m.[39m[34mtoContain[39m([32m'No such file'[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                 [31m^[39m
+packages/nxz test:     [90m356|[39m         })[33m;[39m
+packages/nxz test:     [90m357|[39m       })[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[17/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mError Handling[2m > [22mGiven a directory[2m > [22mWhen trying to compress[2m > [22mThen skips with appropriate message
+packages/nxz test: [31m[1mAssertionError[22m: expected 'node:internal/modules/cjs/loader:1607…' to contain 'Is a directory, skipping'[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- Is a directory, skipping[39m
+packages/nxz test: [31m+ node:internal/modules/cjs/loader:1607[39m
+packages/nxz test: [31m+   throw err;[39m
+packages/nxz test: [31m+   ^[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Error: Cannot find module '/trial/builds/node-liblzma--wasm-inline-retry/packages/nxz/lib/nxz.js'[39m
+packages/nxz test: [31m+     at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)[39m
+packages/nxz test: [31m+     at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)[39m
+packages/nxz test: [31m+     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)[39m
+packages/nxz test: [31m+     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)[39m
+packages/nxz test: [31m+     at Module._load (node:internal/modules/cjs/loader:1370:5)[39m
+packages/nxz test: [31m+     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)[39m
+packages/nxz test: [31m+     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)[39m
+packages/nxz test: [31m+     at node:internal/main/run_main_module:33:47 {[39m
+packages/nxz test: [31m+   code: 'MODULE_NOT_FOUND',[39m
+packages/nxz test: [31m+   requireStack: [][39m
+packages/nxz test: [31m+ }[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Node.js v26.15.0[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m371:33[22m[39m
+packages/nxz test:     [90m369|[39m           [90m// Assert[39m
+packages/nxz test:     [90m370|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m1[39m)[33m;[39m
+packages/nxz test:     [90m371|[39m           [34mexpect[39m(result[33m.[39mstderr)[33m.[39m[34mtoContain[39m([32m'Is a directory, skipping'[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                 [31m^[39m
+packages/nxz test:     [90m372|[39m         })[33m;[39m
+packages/nxz test:     [90m373|[39m       })[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[18/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mError Handling[2m > [22mGiven output file exists[2m > [22mWhen compressing without -f[2m > [22mThen fails with error message
+packages/nxz test: [31m[1mAssertionError[22m: expected 'node:internal/modules/cjs/loader:1607…' to contain 'already exists'[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- already exists[39m
+packages/nxz test: [31m+ node:internal/modules/cjs/loader:1607[39m
+packages/nxz test: [31m+   throw err;[39m
+packages/nxz test: [31m+   ^[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Error: Cannot find module '/trial/builds/node-liblzma--wasm-inline-retry/packages/nxz/lib/nxz.js'[39m
+packages/nxz test: [31m+     at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)[39m
+packages/nxz test: [31m+     at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)[39m
+packages/nxz test: [31m+     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)[39m
+packages/nxz test: [31m+     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)[39m
+packages/nxz test: [31m+     at Module._load (node:internal/modules/cjs/loader:1370:5)[39m
+packages/nxz test: [31m+     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)[39m
+packages/nxz test: [31m+     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)[39m
+packages/nxz test: [31m+     at node:internal/main/run_main_module:33:47 {[39m
+packages/nxz test: [31m+   code: 'MODULE_NOT_FOUND',[39m
+packages/nxz test: [31m+   requireStack: [][39m
+packages/nxz test: [31m+ }[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Node.js v26.15.0[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m390:33[22m[39m
+packages/nxz test:     [90m388|[39m           [90m// Assert[39m
+packages/nxz test:     [90m389|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m1[39m)[33m;[39m
+packages/nxz test:     [90m390|[39m           [34mexpect[39m(result[33m.[39mstderr)[33m.[39m[34mtoContain[39m([32m'already exists'[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                 [31m^[39m
+packages/nxz test:     [90m391|[39m         })[33m;[39m
+packages/nxz test:     [90m392|[39m       })[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[19/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mError Handling[2m > [22mGiven output file exists[2m > [22mWhen compressing with -f (force)[2m > [22mThen overwrites existing file
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m406:35[22m[39m
+packages/nxz test:     [90m404|[39m
+packages/nxz test:     [90m405|[39m           [90m// Assert[39m
+packages/nxz test:     [90m406|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m407|[39m           [35mconst[39m decompressed [33m=[39m [34munxzSync[39m([34mreadFileSync[39m(outputPath))[33m;[39m
+packages/nxz test:     [90m408|[39m           [34mexpect[39m(decompressed[33m.[39m[34mtoString[39m())[33m.[39m[34mtoBe[39m([32m'new content'[39m)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[20/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mError Handling[2m > [22mGiven an invalid XZ file[2m > [22mWhen trying to decompress[2m > [22mThen fails with format error
+packages/nxz test: [31m[1mAssertionError[22m: expected 'node:internal/modules/cjs/loader:1607…' to contain 'File format not recognized'[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- File format not recognized[39m
+packages/nxz test: [31m+ node:internal/modules/cjs/loader:1607[39m
+packages/nxz test: [31m+   throw err;[39m
+packages/nxz test: [31m+   ^[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Error: Cannot find module '/trial/builds/node-liblzma--wasm-inline-retry/packages/nxz/lib/nxz.js'[39m
+packages/nxz test: [31m+     at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)[39m
+packages/nxz test: [31m+     at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)[39m
+packages/nxz test: [31m+     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)[39m
+packages/nxz test: [31m+     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)[39m
+packages/nxz test: [31m+     at Module._load (node:internal/modules/cjs/loader:1370:5)[39m
+packages/nxz test: [31m+     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)[39m
+packages/nxz test: [31m+     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)[39m
+packages/nxz test: [31m+     at node:internal/main/run_main_module:33:47 {[39m
+packages/nxz test: [31m+   code: 'MODULE_NOT_FOUND',[39m
+packages/nxz test: [31m+   requireStack: [][39m
+packages/nxz test: [31m+ }[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Node.js v26.15.0[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m1 passed[39m[22m[90m (2)[39m
+packages/nxz test: [2m      Tests [22m [1m[31m35 failed[39m[22m[2m | [22m[1m[32m29 passed[39m[22m[90m (64)[39m
+packages/nxz test: [2m   Start at [22m 20:35:18
+packages/nxz test: [2m   Duration [22m 2.03s[2m (transform 434ms, setup 0ms, import 478ms, tests 1.51s, environment 0ms)[22m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m425:33[22m[39m
+packages/nxz test:     [90m423|[39m           [90m// Assert[39m
+packages/nxz test:     [90m424|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m1[39m)[33m;[39m
+packages/nxz test:     [90m425|[39m           expect(result.stderr).toContain('File format not recognized'…
+packages/nxz test:     [90m   |[39m                                 [31m^[39m
+packages/nxz test:     [90m426|[39m         })[33m;[39m
+packages/nxz test:     [90m427|[39m       })[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[21/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mStdin/Stdout[2m > [22mGiven stdin input[2m > [22mWhen compressing from stdin[2m > [22mThen writes compressed data to stdout
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m442:35[22m[39m
+packages/nxz test:     [90m440|[39m
+packages/nxz test:     [90m441|[39m           [90m// Assert[39m
+packages/nxz test:     [90m442|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m443|[39m           [34mexpect[39m([34misXZ[39m(result[33m.[39mstdout))[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+packages/nxz test:     [90m444|[39m           [35mconst[39m decompressed [33m=[39m [34munxzSync[39m(result[33m.[39mstdout)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[22/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mStdin/Stdout[2m > [22mGiven stdin input[2m > [22mWhen decompressing from stdin[2m > [22mThen writes decompressed data to stdout
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m459:35[22m[39m
+packages/nxz test:     [90m457|[39m
+packages/nxz test:     [90m458|[39m           [90m// Assert[39m
+packages/nxz test:     [90m459|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m460|[39m           [34mexpect[39m(result[33m.[39mstdout)[33m.[39m[34mtoBe[39m(original)[33m;[39m
+packages/nxz test:     [90m461|[39m         })[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[23/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mQuiet Mode[2m > [22mGiven an error condition[2m > [22mWhen using -q (quiet) flag[2m > [22mThen suppresses error messages to stderr
+packages/nxz test: [31m[1mAssertionError[22m: expected 'node:internal/modules/cjs/loader:1607…' to be '' // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [31m+ node:internal/modules/cjs/loader:1607[39m
+packages/nxz test: [31m+   throw err;[39m
+packages/nxz test: [31m+   ^[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Error: Cannot find module '/trial/builds/node-liblzma--wasm-inline-retry/packages/nxz/lib/nxz.js'[39m
+packages/nxz test: [31m+     at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)[39m
+packages/nxz test: [31m+     at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)[39m
+packages/nxz test: [31m+     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)[39m
+packages/nxz test: [31m+     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)[39m
+packages/nxz test: [31m+     at Module._load (node:internal/modules/cjs/loader:1370:5)[39m
+packages/nxz test: [31m+     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)[39m
+packages/nxz test: [31m+     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)[39m
+packages/nxz test: [31m+     at node:internal/main/run_main_module:33:47 {[39m
+packages/nxz test: [31m+   code: 'MODULE_NOT_FOUND',[39m
+packages/nxz test: [31m+   requireStack: [][39m
+packages/nxz test: [31m+ }[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Node.js v26.15.0[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m476:33[22m[39m
+packages/nxz test:     [90m474|[39m           [90m// Assert[39m
+packages/nxz test:     [90m475|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m1[39m)[33m;[39m
+packages/nxz test:     [90m476|[39m           expect(result.stderr).toBe(''); // stderr should be empty wi…
+packages/nxz test:     [90m   |[39m                                 [31m^[39m
+packages/nxz test:     [90m477|[39m         })[33m;[39m
+packages/nxz test:     [90m478|[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[24/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mQuiet Mode[2m > [22mGiven an error condition[2m > [22mWhen using -q (quiet) flag[2m > [22mThen suppresses format errors with -q
+packages/nxz test: [31m[1mAssertionError[22m: expected 'node:internal/modules/cjs/loader:1607…' to be '' // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [31m+ node:internal/modules/cjs/loader:1607[39m
+packages/nxz test: [31m+   throw err;[39m
+packages/nxz test: [31m+   ^[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Error: Cannot find module '/trial/builds/node-liblzma--wasm-inline-retry/packages/nxz/lib/nxz.js'[39m
+packages/nxz test: [31m+     at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)[39m
+packages/nxz test: [31m+     at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)[39m
+packages/nxz test: [31m+     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)[39m
+packages/nxz test: [31m+     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)[39m
+packages/nxz test: [31m+     at Module._load (node:internal/modules/cjs/loader:1370:5)[39m
+packages/nxz test: [31m+     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)[39m
+packages/nxz test: [31m+     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)[39m
+packages/nxz test: [31m+     at node:internal/main/run_main_module:33:47 {[39m
+packages/nxz test: [31m+   code: 'MODULE_NOT_FOUND',[39m
+packages/nxz test: [31m+   requireStack: [][39m
+packages/nxz test: [31m+ }[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Node.js v26.15.0[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m489:33[22m[39m
+packages/nxz test:     [90m487|[39m           [90m// Assert[39m
+packages/nxz test:     [90m488|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m1[39m)[33m;[39m
+packages/nxz test:     [90m489|[39m           expect(result.stderr).toBe(''); // stderr should be empty wi…
+packages/nxz test:     [90m   |[39m                                 [31m^[39m
+packages/nxz test:     [90m490|[39m         })[33m;[39m
+packages/nxz test:     [90m491|[39m       })[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[25/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mQuiet Mode[2m > [22mGiven an error condition[2m > [22mWhen NOT using -q flag[2m > [22mThen shows error messages to stderr
+packages/nxz test: [31m[1mAssertionError[22m: expected 'node:internal/modules/cjs/loader:1607…' to contain 'No such file'[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- No such file[39m
+packages/nxz test: [31m+ node:internal/modules/cjs/loader:1607[39m
+packages/nxz test: [31m+   throw err;[39m
+packages/nxz test: [31m+   ^[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Error: Cannot find module '/trial/builds/node-liblzma--wasm-inline-retry/packages/nxz/lib/nxz.js'[39m
+packages/nxz test: [31m+     at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)[39m
+packages/nxz test: [31m+     at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)[39m
+packages/nxz test: [31m+     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)[39m
+packages/nxz test: [31m+     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)[39m
+packages/nxz test: [31m+     at Module._load (node:internal/modules/cjs/loader:1370:5)[39m
+packages/nxz test: [31m+     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)[39m
+packages/nxz test: [31m+     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)[39m
+packages/nxz test: [31m+     at node:internal/main/run_main_module:33:47 {[39m
+packages/nxz test: [31m+   code: 'MODULE_NOT_FOUND',[39m
+packages/nxz test: [31m+   requireStack: [][39m
+packages/nxz test: [31m+ }[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Node.js v26.15.0[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m501:33[22m[39m
+packages/nxz test:     [90m499|[39m           [90m// Assert[39m
+packages/nxz test:     [90m500|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m1[39m)[33m;[39m
+packages/nxz test:     [90m501|[39m           expect(result.stderr).toContain('No such file'); // stderr s…
+packages/nxz test:     [90m   |[39m                                 [31m^[39m
+packages/nxz test:     [90m502|[39m         })[33m;[39m
+packages/nxz test:     [90m503|[39m       })[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[26/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mbenchmark mode[2m > [22mshould benchmark native vs WASM on a file
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m525:31[22m[39m
+packages/nxz test:     [90m523|[39m       [35mconst[39m result [33m=[39m [34mrunBenchmark[39m([[32m'--benchmark'[39m[33m,[39m inputFile][33m,[39m tempDir)[33m;[39m
+packages/nxz test:     [90m524|[39m
+packages/nxz test:     [90m525|[39m       [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                               [31m^[39m
+packages/nxz test:     [90m526|[39m       [34mexpect[39m(result[33m.[39mstderr)[33m.[39m[34mtoContain[39m([32m'Benchmark:'[39m)[33m;[39m
+packages/nxz test:     [90m527|[39m       [34mexpect[39m(result[33m.[39mstderr)[33m.[39m[34mtoContain[39m([32m'Native'[39m)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[27/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22mbenchmark mode[2m > [22mshould accept preset with benchmark
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m543:31[22m[39m
+packages/nxz test:     [90m541|[39m       [35mconst[39m result [33m=[39m [34mrunBenchmark[39m([[32m'-B'[39m[33m,[39m [32m'-3'[39m[33m,[39m inputFile][33m,[39m tempDir)[33m;[39m
+packages/nxz test:     [90m542|[39m
+packages/nxz test:     [90m543|[39m       [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                               [31m^[39m
+packages/nxz test:     [90m544|[39m       [34mexpect[39m(result[33m.[39mstderr)[33m.[39m[34mtoContain[39m([32m'preset 3'[39m)[33m;[39m
+packages/nxz test:     [90m545|[39m       [34mexpect[39m(result[33m.[39mstderr)[33m.[39m[34mtoContain[39m([32m'ALL PASS'[39m)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[28/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22m--memlimit-decompress[2m > [22mFlag parsing[2m > [22mGiven --memlimit-decompress 268435456 (plain bytes)[2m > [22mThen decompresses successfully (flag accepted)
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m572:35[22m[39m
+packages/nxz test:     [90m570|[39m
+packages/nxz test:     [90m571|[39m           // Assert — flag parsed (bigint 268435456 = 256 MiB exactly)…
+packages/nxz test:     [90m572|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m573|[39m           expect(existsSync(join(tempDir, 'plain-bytes.txt'))).toBe(tr…
+packages/nxz test:     [90m574|[39m           expect(readFileSync(join(tempDir, 'plain-bytes.txt'), 'utf-8…
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[29/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22m--memlimit-decompress[2m > [22mFlag parsing[2m > [22mGiven --memlimit-decompress 256MiB (IEC suffix)[2m > [22mThen parses to the same byte count as 268435456 and decompresses successfully
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m590:35[22m[39m
+packages/nxz test:     [90m588|[39m
+packages/nxz test:     [90m589|[39m           // Assert — 256MiB = 268435456 bytes; decompression must suc…
+packages/nxz test:     [90m590|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m591|[39m           expect(readFileSync(join(tempDir, 'iec-mib.txt'), 'utf-8')).…
+packages/nxz test:     [90m592|[39m           [34mexpect[39m([34mexistsSync[39m(xzPath))[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[30/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22m--memlimit-decompress[2m > [22mFlag parsing[2m > [22mGiven --memlimit-decompress 1GB (SI decimal suffix)[2m > [22mThen decompresses successfully (1 000 000 000 bytes limit)
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m607:35[22m[39m
+packages/nxz test:     [90m605|[39m
+packages/nxz test:     [90m606|[39m           // Assert — 1GB = 1_000_000_000 bytes, well above any small …
+packages/nxz test:     [90m607|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m608|[39m           expect(readFileSync(join(tempDir, 'si-gb.txt'), 'utf-8')).to…
+packages/nxz test:     [90m609|[39m           [34mexpect[39m([34mexistsSync[39m(xzPath))[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[31/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22m--memlimit-decompress[2m > [22mFlag parsing[2m > [22mGiven --memlimit-decompress max[2m > [22mThen treats as no limit and decompresses successfully
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m624:35[22m[39m
+packages/nxz test:     [90m622|[39m
+packages/nxz test:     [90m623|[39m           // Assert — "max" means undefined (no limit), identical to o…
+packages/nxz test:     [90m624|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m625|[39m           expect(readFileSync(join(tempDir, 'max-limit.txt'), 'utf-8')…
+packages/nxz test:     [90m626|[39m           [34mexpect[39m([34mexistsSync[39m(xzPath))[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[32/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22m--memlimit-decompress[2m > [22mFlag parsing[2m > [22mGiven --memlimit-decompress with malformed input[2m > [22mThen exits with code 1 and prints a TypeError message
+packages/nxz test: [31m[1mAssertionError[22m: expected 'node:internal/modules/cjs/loader:1607…' to contain '--memlimit-decompress'[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- --memlimit-decompress[39m
+packages/nxz test: [31m+ node:internal/modules/cjs/loader:1607[39m
+packages/nxz test: [31m+   throw err;[39m
+packages/nxz test: [31m+   ^[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Error: Cannot find module '/trial/builds/node-liblzma--wasm-inline-retry/packages/nxz/lib/nxz.js'[39m
+packages/nxz test: [31m+     at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)[39m
+packages/nxz test: [31m+     at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)[39m
+packages/nxz test: [31m+     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)[39m
+packages/nxz test: [31m+     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)[39m
+packages/nxz test: [31m+     at Module._load (node:internal/modules/cjs/loader:1370:5)[39m
+packages/nxz test: [31m+     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)[39m
+packages/nxz test: [31m+     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)[39m
+packages/nxz test: [31m+     at node:internal/main/run_main_module:33:47 {[39m
+packages/nxz test: [31m+   code: 'MODULE_NOT_FOUND',[39m
+packages/nxz test: [31m+   requireStack: [][39m
+packages/nxz test: [31m+ }[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Node.js v26.15.0[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m645:33[22m[39m
+packages/nxz test:     [90m643|[39m           [90m// Assert[39m
+packages/nxz test:     [90m644|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m1[39m)[33m;[39m
+packages/nxz test:     [90m645|[39m           [34mexpect[39m(result[33m.[39mstderr)[33m.[39m[34mtoContain[39m([32m'--memlimit-decompress'[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                 [31m^[39m
+packages/nxz test:     [90m646|[39m           [34mexpect[39m(result[33m.[39mstderr)[33m.[39m[34mtoContain[39m([32m'badinput'[39m)[33m;[39m
+packages/nxz test:     [90m647|[39m         })[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[33/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22m--memlimit-decompress[2m > [22mMemory limit enforcement[2m > [22mGiven a memlimit too low for the compressed data[2m > [22mThen fails with LZMAMemoryLimitError (exit 1, error message in stderr)
+packages/nxz test: [31m[1mAssertionError[22m: expected 'node:internal/modules/cjs/loader:1607…' to contain 'Memory usage limit was reached'[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- Memory usage limit was reached[39m
+packages/nxz test: [31m+ node:internal/modules/cjs/loader:1607[39m
+packages/nxz test: [31m+   throw err;[39m
+packages/nxz test: [31m+   ^[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Error: Cannot find module '/trial/builds/node-liblzma--wasm-inline-retry/packages/nxz/lib/nxz.js'[39m
+packages/nxz test: [31m+     at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)[39m
+packages/nxz test: [31m+     at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)[39m
+packages/nxz test: [31m+     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)[39m
+packages/nxz test: [31m+     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)[39m
+packages/nxz test: [31m+     at Module._load (node:internal/modules/cjs/loader:1370:5)[39m
+packages/nxz test: [31m+     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)[39m
+packages/nxz test: [31m+     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)[39m
+packages/nxz test: [31m+     at node:internal/main/run_main_module:33:47 {[39m
+packages/nxz test: [31m+   code: 'MODULE_NOT_FOUND',[39m
+packages/nxz test: [31m+   requireStack: [][39m
+packages/nxz test: [31m+ }[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [31m+ Node.js v26.15.0[39m
+packages/nxz test: [31m+[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m669:33[22m[39m
+packages/nxz test:     [90m667|[39m           [90m// Assert[39m
+packages/nxz test:     [90m668|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m1[39m)[33m;[39m
+packages/nxz test:     [90m669|[39m           expect(result.stderr).toContain('Memory usage limit was reac…
+packages/nxz test:     [90m   |[39m                                 [31m^[39m
+packages/nxz test:     [90m670|[39m         })[33m;[39m
+packages/nxz test:     [90m671|[39m       })[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[34/35]⎯[22m[39m
+packages/nxz test: [41m[1m FAIL [22m[49m test/cli.test.ts[2m > [22mnxz CLI[2m > [22m--memlimit-decompress[2m > [22mMemory limit enforcement[2m > [22mGiven no --memlimit-decompress flag[2m > [22mThen default behavior is preserved (decompresses without limit)
+packages/nxz test: [31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+packages/nxz test: [32m- Expected[39m
+packages/nxz test: [31m+ Received[39m
+packages/nxz test: [32m- 0[39m
+packages/nxz test: [31m+ 1[39m
+packages/nxz test: [36m [2m❯[22m test/cli.test.ts:[2m683:35[22m[39m
+packages/nxz test:     [90m681|[39m
+packages/nxz test:     [90m682|[39m           [90m// Assert — byte-identical to pre-flag behavior[39m
+packages/nxz test:     [90m683|[39m           [34mexpect[39m(result[33m.[39mexitCode)[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+packages/nxz test:     [90m   |[39m                                   [31m^[39m
+packages/nxz test:     [90m684|[39m           expect(readFileSync(join(tempDir, 'default-behavior.txt'), '…
+packages/nxz test:     [90m685|[39m           [34mexpect[39m([34mexistsSync[39m(xzPath))[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+packages/nxz test: [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[35/35]⎯[22m[39m
+packages/nxz test: Failed
+/trial/builds/node-liblzma--wasm-inline-retry/packages/nxz:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @oorabona/nxz@7.0.1 test: `vitest run`
+Exit status 1

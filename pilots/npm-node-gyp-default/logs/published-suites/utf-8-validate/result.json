@@ -1,0 +1,31 @@
+{
+  "name": "utf-8-validate",
+  "version": "6.1.0",
+  "cases": {
+    "lazy": {
+      "rc": 0,
+      "seconds": 0.12,
+      "log": "logs/published-suites/utf-8-validate/lazy-test.log",
+      "matched_loads": [
+        "build/Release/validation.node"
+      ],
+      "status": "pass"
+    },
+    "eager": {
+      "rc": 0,
+      "seconds": 0.12,
+      "log": "logs/published-suites/utf-8-validate/eager-test.log",
+      "matched_loads": [
+        "build/Release/validation.node"
+      ],
+      "status": "pass"
+    }
+  },
+  "install": {
+    "rc": 0,
+    "seconds": 8.11,
+    "log": "logs/published-suites/utf-8-validate/install.log"
+  },
+  "artifact": "https://registry.npmjs.org/utf-8-validate/-/utf-8-validate-6.1.0.tgz",
+  "sha256": "e1789c0348467209d361358d49b555788c11bf6f4bb448285f9b4731f16c56dc"
+}

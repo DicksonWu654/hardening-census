@@ -1,0 +1,192 @@
+$ bash -c 'npm run install-zstd'
+npm warn Unknown env config "jobs". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> @mongodb-js/zstd@7.0.1 install-zstd
+> bash etc/install-zstd.sh
+
++ set -o errexit
++ '[' -d deps/zstd/out ']'
++ clean_deps
++ rm -rf deps
++ download_zstd
++ mkdir -p deps/zstd
+++ node -p 'require('\''./package.json'\'')['\''mongodb:zstd_version'\'']'
++ ZSTD_VERSION=1.5.6
++ necessary_files='zstd-1.5.6/build zstd-1.5.6/lib zstd-1.5.6/programs'
+++ mktemp
++ TMPFILE=/trial/tmp/tmp.r224BDH9X6
++ trap 'rm -f "$TMPFILE"' EXIT
++ ATTEMPTS=0
++ curl -L --fail -o /trial/tmp/tmp.r224BDH9X6 https://github.com/facebook/zstd/releases/download/v1.5.6/zstd-1.5.6.tar.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100 2350k  100 2350k    0     0  3089k      0 --:--:-- --:--:-- --:--:-- 3089k
++ tar -zxf /trial/tmp/tmp.r224BDH9X6 -C deps/zstd --strip-components 1 zstd-1.5.6/build zstd-1.5.6/lib zstd-1.5.6/programs
++ build_zstd
++ export MACOSX_DEPLOYMENT_TARGET=11
++ MACOSX_DEPLOYMENT_TARGET=11
++ cd deps/zstd
++ mkdir out
++ cd out
+++ pwd
++ cmake -DCMAKE_RC_FLAGS=/trial/builds/@mongodb-js__zstd/deps/zstd/out/lib -DZSTD_MULTITHREAD_SUPPORT=OFF -DZSTD_BUILD_SHARED=OFF '-DCMAKE_OSX_ARCHITECTURES=x86_64;arm64' -DCMAKE_BUILD_TYPE=Release ../build/cmake
+CMake Deprecation Warning at CMakeLists.txt:10 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- The C compiler identification is GNU 14.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/cc
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- ZSTD VERSION: 1.5.6
+-- Performing Test C_FLAG_WALL
+-- Performing Test C_FLAG_WALL - Success
+-- Performing Test CXX_FLAG_WALL
+-- Performing Test CXX_FLAG_WALL - Success
+-- Performing Test C_FLAG_WEXTRA
+-- Performing Test C_FLAG_WEXTRA - Success
+-- Performing Test CXX_FLAG_WEXTRA
+-- Performing Test CXX_FLAG_WEXTRA - Success
+-- Performing Test C_FLAG_WUNDEF
+-- Performing Test C_FLAG_WUNDEF - Success
+-- Performing Test CXX_FLAG_WUNDEF
+-- Performing Test CXX_FLAG_WUNDEF - Success
+-- Performing Test C_FLAG_WSHADOW
+-- Performing Test C_FLAG_WSHADOW - Success
+-- Performing Test CXX_FLAG_WSHADOW
+-- Performing Test CXX_FLAG_WSHADOW - Success
+-- Performing Test C_FLAG_WCAST_ALIGN
+-- Performing Test C_FLAG_WCAST_ALIGN - Success
+-- Performing Test CXX_FLAG_WCAST_ALIGN
+-- Performing Test CXX_FLAG_WCAST_ALIGN - Success
+-- Performing Test C_FLAG_WCAST_QUAL
+-- Performing Test C_FLAG_WCAST_QUAL - Success
+-- Performing Test CXX_FLAG_WCAST_QUAL
+-- Performing Test CXX_FLAG_WCAST_QUAL - Success
+-- Performing Test C_FLAG_WSTRICT_PROTOTYPES
+-- Performing Test C_FLAG_WSTRICT_PROTOTYPES - Success
+-- Performing Test LD_FLAG_Z_NOEXECSTACK
+-- Performing Test LD_FLAG_Z_NOEXECSTACK - Success
+-- Performing Test C_FLAG_QUNUSED_ARGUMENTS
+-- Performing Test C_FLAG_QUNUSED_ARGUMENTS - Failed
+-- Performing Test CXX_FLAG_QUNUSED_ARGUMENTS
+-- Performing Test CXX_FLAG_QUNUSED_ARGUMENTS - Failed
+-- Performing Test C_FLAG_WA_NOEXECSTACK
+-- Performing Test C_FLAG_WA_NOEXECSTACK - Success
+-- Performing Test CXX_FLAG_WA_NOEXECSTACK
+-- Performing Test CXX_FLAG_WA_NOEXECSTACK - Success
+-- CMAKE_INSTALL_PREFIX: /usr/local
+-- CMAKE_INSTALL_LIBDIR: lib
+-- ZSTD_LEGACY_SUPPORT defined!
+-- ZSTD_MULTITHREAD_SUPPORT is disabled
+-- Configuring done (4.8s)
+-- Generating done (0.0s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_RC_FLAGS
+
+
+-- Build files have been written to: /trial/builds/@mongodb-js__zstd/deps/zstd/out
++ cmake --build . --target libzstd_static --config Release
+[  2%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/common/debug.c.o
+[  5%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/common/entropy_common.c.o
+[  7%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/common/error_private.c.o
+[ 10%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/common/fse_decompress.c.o
+[ 13%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/common/pool.c.o
+[ 15%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/common/threading.c.o
+[ 21%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/common/xxhash.c.o
+[ 21%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/common/zstd_common.c.o
+[ 23%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/compress/fse_compress.c.o
+[ 26%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/compress/hist.c.o
+[ 28%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/compress/huf_compress.c.o
+[ 31%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/compress/zstd_compress.c.o
+[ 34%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/compress/zstd_compress_literals.c.o
+[ 36%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/compress/zstd_compress_sequences.c.o
+[ 39%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/compress/zstd_compress_superblock.c.o
+[ 42%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/compress/zstd_double_fast.c.o
+[ 44%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/compress/zstd_fast.c.o
+[ 47%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/compress/zstd_lazy.c.o
+[ 50%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/compress/zstd_ldm.c.o
+[ 52%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/compress/zstd_opt.c.o
+[ 55%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/compress/zstdmt_compress.c.o
+[ 57%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/decompress/huf_decompress.c.o
+[ 60%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/decompress/zstd_ddict.c.o
+[ 63%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/decompress/zstd_decompress.c.o
+[ 65%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/decompress/zstd_decompress_block.c.o
+[ 68%] Building ASM object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/decompress/huf_decompress_amd64.S.o
+[ 71%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/dictBuilder/cover.c.o
+[ 73%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/dictBuilder/divsufsort.c.o
+[ 76%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/dictBuilder/fastcover.c.o
+[ 78%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/dictBuilder/zdict.c.o
+[ 81%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c.o
+[ 84%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v02.c.o
+/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c: In function 'ZSTD_decompressSequences':
+/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c:1850:35: warning: 'dumpsLength' may be used uninitialized [-Wmaybe-uninitialized]
+ 1850 |         seqState.dumpsEnd = dumps + dumpsLength;
+      |                             ~~~~~~^~~~~~~~~~~~~
+/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c:1826:23: note: 'dumpsLength' was declared here
+ 1826 |     size_t errorCode, dumpsLength;
+      |                       ^~~~~~~~~~~
+/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c:1850:35: warning: 'dumps' may be used uninitialized [-Wmaybe-uninitialized]
+ 1850 |         seqState.dumpsEnd = dumps + dumpsLength;
+      |                             ~~~~~~^~~~~~~~~~~~~
+/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c:1830:17: note: 'dumps' was declared here
+ 1830 |     const BYTE* dumps;
+      |                 ^~~~~
+/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c:1858:83: warning: 'nbSeq' may be used uninitialized [-Wmaybe-uninitialized]
+ 1858 |         for ( ; (FSE_reloadDStream(&(seqState.DStream)) <= FSE_DStream_completed) && (nbSeq>0) ; )
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c:1829:9: note: 'nbSeq' was declared here
+ 1829 |     int nbSeq;
+      |         ^~~~~
+In function 'ZSTDv01_decodeLiteralsBlock',
+    inlined from 'ZSTD_decompressBlock' at /trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c:1899:17:
+/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c:1505:20: warning: 'litbp.origSize' may be used uninitialized [-Wmaybe-uninitialized]
+ 1505 |             size_t rleSize = litbp.origSize;
+      |                    ^~~~~~~
+/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c: In function 'ZSTD_decompressBlock':
+/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c:1489:23: note: 'litbp.origSize' was declared here
+ 1489 |     blockProperties_t litbp;
+      |                       ^~~~~
+In function 'ZSTDv01_decodeLiteralsBlock',
+    inlined from 'ZSTD_decompressBlock' at /trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c:1899:17:
+/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c:1496:5: warning: '*(unsigned int *)((char *)&litbp + offsetof(blockProperties_t, blockType))' may be used uninitialized [-Wmaybe-uninitialized]
+ 1496 |     switch(litbp.blockType)
+      |     ^~~~~~
+/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c: In function 'ZSTD_decompressBlock':
+/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c:1489:23: note: '*(unsigned int *)((char *)&litbp + offsetof(blockProperties_t, blockType))' was declared here
+ 1489 |     blockProperties_t litbp;
+      |                       ^~~~~
+/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c: In function 'ZSTDv01_decompressDCtx':
+/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c:1936:9: warning: '*(unsigned int *)((char *)&blockProperties + offsetof(blockProperties_t, blockType))' may be used uninitialized [-Wmaybe-uninitialized]
+ 1936 |         switch(blockProperties.blockType)
+      |         ^~~~~~
+/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v01.c:1918:23: note: '*(unsigned int *)((char *)&blockProperties + offsetof(blockProperties_t, blockType))' was declared here
+ 1918 |     blockProperties_t blockProperties;
+      |                       ^~~~~~~~~~~~~~~
+[ 86%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v03.c.o
+[ 92%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v05.c.o
+[ 92%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v04.c.o
+[ 94%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v06.c.o
+[ 97%] Building C object lib/CMakeFiles/libzstd_static.dir/trial/builds/@mongodb-js__zstd/deps/zstd/lib/legacy/zstd_v07.c.o
+[100%] Linking C static library libzstd.a
+[100%] Built target libzstd_static
++ rm -f /trial/tmp/tmp.r224BDH9X6

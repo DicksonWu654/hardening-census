@@ -1,0 +1,2 @@
+$ /trial/node/node-v10.0.0-linux-x64/bin/node -e 'var a=require(process.argv[1]); console.log(JSON.stringify({node:process.version,napi:process.versions.napi,modules:process.versions.modules,exports:Object.keys(a)}))' /trial/builds/keytar--old-abi/build/Release/keytar.node
+{"node":"v10.0.0","napi":"3","modules":"64","exports":["getPassword","setPassword","deletePassword","findPassword","findCredentials"]}

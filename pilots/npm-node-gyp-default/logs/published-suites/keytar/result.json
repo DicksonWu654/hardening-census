@@ -1,0 +1,31 @@
+{
+  "name": "keytar",
+  "version": "7.9.0",
+  "cases": {
+    "lazy": {
+      "rc": 0,
+      "seconds": 5.16,
+      "log": "logs/published-suites/keytar/lazy-test.log",
+      "matched_loads": [
+        "build/Release/keytar.node"
+      ],
+      "status": "pass"
+    },
+    "eager": {
+      "rc": 0,
+      "seconds": 6.9,
+      "log": "logs/published-suites/keytar/eager-test.log",
+      "matched_loads": [
+        "build/Release/keytar.node"
+      ],
+      "status": "pass"
+    }
+  },
+  "install": {
+    "rc": 0,
+    "seconds": 12.84,
+    "log": "logs/published-suites/keytar/install.log"
+  },
+  "artifact": "https://github.com/atom/node-keytar/releases/download/v7.9.0/keytar-v7.9.0-napi-v3-linux-x64.tar.gz",
+  "sha256": "2d75753fabf9dceb49537ae231e1897de53727bc0fadbc2a01e6374a1443c67c"
+}

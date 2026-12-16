@@ -1,0 +1,106 @@
+$ node /trial/gyp-stock/bin/node-gyp.js rebuild --jobs=3 --verbose --nodedir=/trial/node/node-v22.0.0-linux-x64
+gyp info it worked if it ends with ok
+gyp verb cli [
+gyp verb cli '/trial/node/node-v26.15.0-linux-x64/bin/node',
+gyp verb cli '/trial/gyp-stock/bin/node-gyp.js',
+gyp verb cli 'rebuild',
+gyp verb cli '--jobs=3',
+gyp verb cli '--verbose',
+gyp verb cli '--nodedir=/trial/node/node-v22.0.0-linux-x64'
+gyp verb cli ]
+gyp info using node-gyp@13.2.0
+gyp info using node@26.15.0 | linux | x64
+gyp verb clean removing "build" directory
+gyp verb find Python --python was not set on the command line
+gyp verb find Python Python is not set from environment variable PYTHON
+gyp verb find Python checking if "python3" can be used
+gyp verb find Python - executing "python3" to get executable path
+gyp verb find Python - executable path is "/usr/bin/python3"
+gyp verb find Python - executing "/usr/bin/python3" to get version
+gyp verb find Python - version is "3.13.5"
+gyp info find Python using Python version 3.13.5 found at "/usr/bin/python3"
+gyp verb get node dir compiling against specified --nodedir dev files: /trial/node/node-v22.0.0-linux-x64
+gyp verb build dir attempting to create "build" dir: /trial/builds/better-sqlite3--old-abi/build
+gyp verb build dir "build" dir needed to be created? Yes
+gyp verb build/config.gypi creating config file
+gyp verb build/config.gypi writing out config file: /trial/builds/better-sqlite3--old-abi/build/config.gypi
+gyp verb config.gypi checking for gypi file: /trial/builds/better-sqlite3--old-abi/config.gypi
+gyp verb common.gypi checking for gypi file: /trial/builds/better-sqlite3--old-abi/common.gypi
+gyp verb gyp gyp format was not specified; forcing "make"
+gyp info spawn /usr/bin/python3
+gyp info spawn args [
+gyp info spawn args '/trial/gyp-stock/gyp/gyp_main.py',
+gyp info spawn args 'binding.gyp',
+gyp info spawn args '-f',
+gyp info spawn args 'make',
+gyp info spawn args '-I',
+gyp info spawn args '/trial/builds/better-sqlite3--old-abi/build/config.gypi',
+gyp info spawn args '-I',
+gyp info spawn args '/trial/gyp-stock/addon.gypi',
+gyp info spawn args '-I',
+gyp info spawn args '/trial/node/node-v22.0.0-linux-x64/include/node/common.gypi',
+gyp info spawn args '-Dlibrary=shared_library',
+gyp info spawn args '-Dvisibility=default',
+gyp info spawn args '-Dnode_root_dir=/trial/node/node-v22.0.0-linux-x64',
+gyp info spawn args '-Dnode_gyp_dir=/trial/gyp-stock',
+gyp info spawn args '-Dnode_lib_file=/trial/node/node-v22.0.0-linux-x64/$(Configuration)/node.lib',
+gyp info spawn args '-Dmodule_root_dir=/trial/builds/better-sqlite3--old-abi',
+gyp info spawn args '-Dnode_engine=v8',
+gyp info spawn args '--depth=.',
+gyp info spawn args '--no-parallel',
+gyp info spawn args '--generator-output',
+gyp info spawn args 'build',
+gyp info spawn args '-Goutput_dir=.'
+gyp info spawn args ]
+gyp verb build type Release
+gyp verb architecture x64
+gyp verb node dev dir /trial/node/node-v22.0.0-linux-x64
+gyp verb python /usr/bin/python3
+gyp verb `which` succeeded for `make` /usr/bin/make
+gyp verb bin symlinks created symlink to "/usr/bin/python3" in "/trial/builds/better-sqlite3--old-abi/build/node_gyp_bins" and added to PATH
+gyp info spawn make
+gyp info spawn args [ 'V=1', 'BUILDTYPE=Release', '-C', 'build', '--jobs', 3 ]
+make: Entering directory '/trial/builds/better-sqlite3--old-abi/build'
+  touch 4292fa9a667d77b27488aa109b010a85bce8e4e7a1c7aa0370cea902395c3866.intermediate
+  LD_LIBRARY_PATH=/trial/builds/better-sqlite3--old-abi/build/Release/lib.host:/trial/builds/better-sqlite3--old-abi/build/Release/lib.target:$LD_LIBRARY_PATH; export LD_LIBRARY_PATH; cd ../deps; mkdir -p /trial/builds/better-sqlite3--old-abi/build/Release/obj/gen/sqlite3; node copy.js "/trial/builds/better-sqlite3--old-abi/build/Release/obj/gen/sqlite3" ""
+  touch Release/obj.target/deps/locate_sqlite3.stamp
+  cc -o Release/obj.target/sqlite3/gen/sqlite3/sqlite3.o Release/obj/gen/sqlite3/sqlite3.c '-DNODE_GYP_MODULE_NAME=sqlite3' '-DUSING_UV_SHARED=1' '-DUSING_V8_SHARED=1' '-DV8_DEPRECATION_WARNINGS=1' '-D_GLIBCXX_USE_CXX11_ABI=1' '-D_LARGEFILE_SOURCE' '-D_FILE_OFFSET_BITS=64' '-D__STDC_FORMAT_MACROS' '-DOPENSSL_NO_PINSHARED' '-DOPENSSL_THREADS' '-DHAVE_INT16_T=1' '-DHAVE_INT32_T=1' '-DHAVE_INT8_T=1' '-DHAVE_STDINT_H=1' '-DHAVE_UINT16_T=1' '-DHAVE_UINT32_T=1' '-DHAVE_UINT8_T=1' '-DHAVE_USLEEP=1' '-DSQLITE_DEFAULT_CACHE_SIZE=-16000' '-DSQLITE_DEFAULT_FOREIGN_KEYS=1' '-DSQLITE_DEFAULT_MEMSTATUS=0' '-DSQLITE_DEFAULT_WAL_SYNCHRONOUS=1' '-DSQLITE_DQS=0' '-DSQLITE_ENABLE_COLUMN_METADATA' '-DSQLITE_ENABLE_DBSTAT_VTAB' '-DSQLITE_ENABLE_DESERIALIZE' '-DSQLITE_ENABLE_FTS3' '-DSQLITE_ENABLE_FTS3_PARENTHESIS' '-DSQLITE_ENABLE_FTS4' '-DSQLITE_ENABLE_FTS5' '-DSQLITE_ENABLE_GEOPOLY' '-DSQLITE_ENABLE_JSON1' '-DSQLITE_ENABLE_MATH_FUNCTIONS' '-DSQLITE_ENABLE_PERCENTILE' '-DSQLITE_ENABLE_RTREE' '-DSQLITE_ENABLE_STAT4' '-DSQLITE_ENABLE_UPDATE_DELETE_LIMIT' '-DSQLITE_LIKE_DOESNT_MATCH_BLOBS' '-DSQLITE_OMIT_DEPRECATED' '-DSQLITE_OMIT_PROGRESS_CALLBACK' '-DSQLITE_OMIT_SHARED_CACHE' '-DSQLITE_OMIT_TCL_VARIABLE' '-DSQLITE_SOUNDEX' '-DSQLITE_THREADSAFE=2' '-DSQLITE_TRACE_SIZE_LIMIT=32' '-DSQLITE_USE_URI=0' '-DNDEBUG' -I/trial/node/node-v22.0.0-linux-x64/include/node -I/trial/node/node-v22.0.0-linux-x64/src -I/trial/node/node-v22.0.0-linux-x64/deps/openssl/config -I/trial/node/node-v22.0.0-linux-x64/deps/openssl/openssl/include -I/trial/node/node-v22.0.0-linux-x64/deps/uv/include -I/trial/node/node-v22.0.0-linux-x64/deps/zlib -I/trial/node/node-v22.0.0-linux-x64/deps/v8/include -I./Release/obj/gen/sqlite3  -fPIC -pthread -Wall -Wextra -Wno-unused-parameter -std=c99 -w -m64 -O3 -O3 -fno-omit-frame-pointer  -MMD -MF ./Release/.deps/Release/obj.target/sqlite3/gen/sqlite3/sqlite3.o.d.raw   -c
+rm -f Release/obj.target/deps/sqlite3.a Release/obj.target/deps/sqlite3.a.ar-file-list; mkdir -p `dirname Release/obj.target/deps/sqlite3.a`
+ar crs Release/obj.target/deps/sqlite3.a @Release/obj.target/deps/sqlite3.a.ar-file-list
+  ln -f "Release/obj.target/deps/sqlite3.a" "Release/sqlite3.a" 2>/dev/null || (rm -rf "Release/sqlite3.a" && cp -af "Release/obj.target/deps/sqlite3.a" "Release/sqlite3.a")
+  g++ -o Release/obj.target/better_sqlite3/src/better_sqlite3.o ../src/better_sqlite3.cpp '-DNODE_GYP_MODULE_NAME=better_sqlite3' '-DUSING_UV_SHARED=1' '-DUSING_V8_SHARED=1' '-DV8_DEPRECATION_WARNINGS=1' '-D_GLIBCXX_USE_CXX11_ABI=1' '-D_LARGEFILE_SOURCE' '-D_FILE_OFFSET_BITS=64' '-D__STDC_FORMAT_MACROS' '-DOPENSSL_NO_PINSHARED' '-DOPENSSL_THREADS' '-DNAPI_VERSION=10' '-DNAPI_DISABLE_CPP_EXCEPTIONS' '-DNODE_API_SWALLOW_UNTHROWABLE_EXCEPTIONS' '-DBUILDING_NODE_EXTENSION' '-DNDEBUG' -I/trial/node/node-v22.0.0-linux-x64/include/node -I/trial/node/node-v22.0.0-linux-x64/src -I/trial/node/node-v22.0.0-linux-x64/deps/openssl/config -I/trial/node/node-v22.0.0-linux-x64/deps/openssl/openssl/include -I/trial/node/node-v22.0.0-linux-x64/deps/uv/include -I/trial/node/node-v22.0.0-linux-x64/deps/zlib -I/trial/node/node-v22.0.0-linux-x64/deps/v8/include -I/trial/builds/better-sqlite3--old-abi/node_modules/node-addon-api -I./Release/obj/gen/sqlite3  -fPIC -pthread -Wall -Wextra -Wno-unused-parameter -m64 -O3 -O3 -fno-omit-frame-pointer -fno-rtti -fno-exceptions -std=gnu++17 -std=c++20 -fvisibility=hidden -fvisibility-inlines-hidden -flto -MMD -MF ./Release/.deps/Release/obj.target/better_sqlite3/src/better_sqlite3.o.d.raw   -c
+  cc -o Release/obj.target/test_extension/deps/test_extension.o ../deps/test_extension.c '-DNODE_GYP_MODULE_NAME=test_extension' '-DUSING_UV_SHARED=1' '-DUSING_V8_SHARED=1' '-DV8_DEPRECATION_WARNINGS=1' '-D_GLIBCXX_USE_CXX11_ABI=1' '-D_LARGEFILE_SOURCE' '-D_FILE_OFFSET_BITS=64' '-D__STDC_FORMAT_MACROS' '-DOPENSSL_NO_PINSHARED' '-DOPENSSL_THREADS' '-DBUILDING_NODE_EXTENSION' '-DNDEBUG' -I/trial/node/node-v22.0.0-linux-x64/include/node -I/trial/node/node-v22.0.0-linux-x64/src -I/trial/node/node-v22.0.0-linux-x64/deps/openssl/config -I/trial/node/node-v22.0.0-linux-x64/deps/openssl/openssl/include -I/trial/node/node-v22.0.0-linux-x64/deps/uv/include -I/trial/node/node-v22.0.0-linux-x64/deps/zlib -I/trial/node/node-v22.0.0-linux-x64/deps/v8/include -I./Release/obj/gen/sqlite3  -fPIC -pthread -Wall -Wextra -Wno-unused-parameter -m64 -O3 -O3 -fno-omit-frame-pointer  -MMD -MF ./Release/.deps/Release/obj.target/test_extension/deps/test_extension.o.d.raw   -c
+  g++ -o Release/obj.target/test_extension.node -shared -pthread -rdynamic -m64  -Wl,-soname=test_extension.node -Wl,--start-group Release/obj.target/test_extension/deps/test_extension.o Release/obj.target/deps/sqlite3.a -Wl,--end-group 
+  ln -f "Release/obj.target/test_extension.node" "Release/test_extension.node" 2>/dev/null || (rm -rf "Release/test_extension.node" && cp -af "Release/obj.target/test_extension.node" "Release/test_extension.node")
+In file included from ../src/better_sqlite3.cpp:36:
+../src/util/data.cpp: In function 'Napi::Value Data::GetValueJS(Napi::Env, sqlite3_stmt*, int, bool)':
+../src/util/data.cpp:37:17: warning: this statement may fall through [-Wimplicit-fallthrough=]
+   37 |                 if (safe_ints) {                                                       \
+      |                 ^~
+../src/util/data.cpp:74:17: note: in expansion of macro 'SQLITE_VALUE_TO_JS'
+   74 |                 SQLITE_VALUE_TO_JS(column, env, safe_ints, handle, column);
+      |                 ^~~~~~~~~~~~~~~~~~
+../src/util/data.cpp:43:9: note: here
+   43 |         case SQLITE_FLOAT:                                                         \
+      |         ^~~~
+../src/util/data.cpp:74:17: note: in expansion of macro 'SQLITE_VALUE_TO_JS'
+   74 |                 SQLITE_VALUE_TO_JS(column, env, safe_ints, handle, column);
+      |                 ^~~~~~~~~~~~~~~~~~
+../src/util/data.cpp: In function 'Napi::Value Data::GetValueJS(Napi::Env, sqlite3_value*, bool)':
+../src/util/data.cpp:37:17: warning: this statement may fall through [-Wimplicit-fallthrough=]
+   37 |                 if (safe_ints) {                                                       \
+      |                 ^~
+../src/util/data.cpp:78:17: note: in expansion of macro 'SQLITE_VALUE_TO_JS'
+   78 |                 SQLITE_VALUE_TO_JS(value, env, safe_ints, value);
+      |                 ^~~~~~~~~~~~~~~~~~
+../src/util/data.cpp:43:9: note: here
+   43 |         case SQLITE_FLOAT:                                                         \
+      |         ^~~~
+../src/util/data.cpp:78:17: note: in expansion of macro 'SQLITE_VALUE_TO_JS'
+   78 |                 SQLITE_VALUE_TO_JS(value, env, safe_ints, value);
+      |                 ^~~~~~~~~~~~~~~~~~
+  g++ -o Release/obj.target/better_sqlite3.node -shared -pthread -rdynamic -flto -flto -Wl,-Bsymbolic -Wl,--exclude-libs,ALL -m64  -Wl,-soname=better_sqlite3.node -Wl,--start-group Release/obj.target/better_sqlite3/src/better_sqlite3.o Release/obj.target/deps/sqlite3.a -Wl,--end-group -ldl
+  ln -f "Release/obj.target/better_sqlite3.node" "Release/better_sqlite3.node" 2>/dev/null || (rm -rf "Release/better_sqlite3.node" && cp -af "Release/obj.target/better_sqlite3.node" "Release/better_sqlite3.node")
+rm 4292fa9a667d77b27488aa109b010a85bce8e4e7a1c7aa0370cea902395c3866.intermediate
+make: Leaving directory '/trial/builds/better-sqlite3--old-abi/build'
+gyp info ok 

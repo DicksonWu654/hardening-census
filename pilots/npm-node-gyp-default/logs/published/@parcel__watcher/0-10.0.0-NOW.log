@@ -1,0 +1,17 @@
+$ /trial/published/@parcel__watcher/node-v10.0.0-linux-x64/bin/node -e 'var fs=require('"'"'fs'"'"'), path=process.argv[1], mode=process.argv[2];
+var m=new (require('"'"'module'"'"'))(path,module);
+process.dlopen(m,path,require('"'"'os'"'"').constants.dlopen['"'"'RTLD_'"'"'+mode]);
+console.log(JSON.stringify({node:process.version,napi:process.versions.napi,modules:process.versions.modules,exports:Object.keys(m.exports)}));' /trial/published/@parcel__watcher/package/watcher.node NOW
+[eval]:3
+process.dlopen(m,path,require('os').constants.dlopen['RTLD_'+mode]);
+        ^
+
+Error: /trial/published/@parcel__watcher/package/watcher.node: undefined symbol: napi_call_threadsafe_function
+    at [eval]:3:9
+    at Script.runInThisContext (vm.js:91:20)
+    at Object.runInThisContext (vm.js:298:38)
+    at Object.<anonymous> ([eval]-wrapper:6:22)
+    at Module._compile (internal/modules/cjs/loader.js:678:30)
+    at evalScript (internal/bootstrap/node.js:542:27)
+    at startup (internal/bootstrap/node.js:204:9)
+    at bootstrapNodeJSCore (internal/bootstrap/node.js:575:3)

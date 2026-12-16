@@ -1,0 +1,31 @@
+{
+  "name": "secp256k1",
+  "version": "5.0.2",
+  "cases": {
+    "lazy": {
+      "rc": 0,
+      "seconds": 0.66,
+      "log": "logs/published-suites/secp256k1/lazy-test.log",
+      "matched_loads": [
+        "build/Release/addon.node"
+      ],
+      "status": "pass"
+    },
+    "eager": {
+      "rc": 0,
+      "seconds": 0.79,
+      "log": "logs/published-suites/secp256k1/eager-test.log",
+      "matched_loads": [
+        "build/Release/addon.node"
+      ],
+      "status": "pass"
+    }
+  },
+  "install": {
+    "rc": 0,
+    "seconds": 8.95,
+    "log": "logs/published-suites/secp256k1/install.log"
+  },
+  "artifact": "https://registry.npmjs.org/secp256k1/-/secp256k1-5.0.2.tgz",
+  "sha256": "06b47f284331838bffc67512d38b35230fc22d1b84798ecf5e00a2a4d18e88a0"
+}

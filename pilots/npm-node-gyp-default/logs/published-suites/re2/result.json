@@ -1,0 +1,31 @@
+{
+  "name": "re2",
+  "version": "1.27.2",
+  "cases": {
+    "lazy": {
+      "rc": 0,
+      "seconds": 1.26,
+      "log": "logs/published-suites/re2/lazy-test.log",
+      "matched_loads": [
+        "build/Release/re2.node"
+      ],
+      "status": "pass"
+    },
+    "eager": {
+      "rc": 0,
+      "seconds": 1.12,
+      "log": "logs/published-suites/re2/eager-test.log",
+      "matched_loads": [
+        "build/Release/re2.node"
+      ],
+      "status": "pass"
+    }
+  },
+  "install": {
+    "rc": 0,
+    "seconds": 1.8,
+    "log": "logs/published-suites/re2/install.log"
+  },
+  "artifact": "https://github.com/uhop/node-re2/releases/download/1.27.2/linux-x64-147.br",
+  "sha256": "c7b26cfbf0c00a061d37e3a2ae8b8940a5b938a994ffd57fc3ea3f080883bc79"
+}

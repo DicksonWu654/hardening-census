@@ -1,0 +1,2 @@
+$ /trial/node/node-v26.15.0-linux-x64/bin/node -e 'var a=require(process.argv[1]); console.log(JSON.stringify({node:process.version,napi:process.versions.napi,modules:process.versions.modules,exports:Object.keys(a)}))' /trial/builds/@datadog__pprof/build/Release/dd_pprof.node
+{"node":"v26.15.0","napi":"10","modules":"147","exports":["heapProfiler","TimeProfiler","constants","threadContext","otelThreadCtxStoreAls","otelThreadCtxGetStoredAlsHash","otelThreadCtxRecordSlotOffsetHolds","getNativeThreadId","cpedMapContains"]}
