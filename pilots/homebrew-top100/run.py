@@ -20,6 +20,9 @@ LOGS = ROOT / "logs/colo1"
 PINS = json.loads(SOURCE.read_text())["metadata"]["pins"]
 IMAGE = PINS["official_image"]
 LABEL = "org.homebrew.census=brew-top100-colo1"
+ROOT_FREE_GIB = 15
+WORK_FREE_GIB = 60
+MAX_PACKAGE_TEMP_C = 85
 SIDES = ("stock", "patched")
 STAGES = ("build", "test", "linkage")
 ACTIVE = set()
@@ -63,7 +66,7 @@ def ready(deadline):
     last_notice = 0
     while not STOP.is_set() and time.time() < deadline:
         root, work, temp = health()
-        if root >= 30 and work >= 60 and temp is not None and temp <= 85:
+        if root >= ROOT_FREE_GIB and work >= WORK_FREE_GIB and temp is not None and temp <= MAX_PACKAGE_TEMP_C:
             return True
         if time.monotonic() - last_notice > 60:
             note(f"Waiting to start: / {root:.2f} GiB, /work {work:.2f} GiB, CPU package {temp} C")
@@ -86,24 +89,19 @@ def docker_control(action, *names):
 def monitor(deadline):
     global STOP_REASON
     next_sample = 0
-    disk_low_since = None
+    disk_low = False
     while True:
         root, work, temp = health()
         sample_time = time.monotonic()
         if sample_time > next_sample:
             note(f"Host: / {root:.2f} GiB, /work {work:.2f} GiB, CPU package {temp} C")
             next_sample = sample_time + 60
-        if root < 30 or work < 60:
-            if disk_low_since is None:
-                disk_low_since = sample_time
-                note(f"Disk guard: / {root:.2f} GiB, /work {work:.2f} GiB. Holding new starts.")
-            elif sample_time - disk_low_since > 2 * 3600 and not STOP.is_set():
-                STOP_REASON = "disk_below_floor_for_two_hours"
-                note(f"Disk guard: / {root:.2f} GiB, /work {work:.2f} GiB. Below the free-space floor for over two hours.")
-                STOP.set()
-        elif disk_low_since is not None:
-            disk_low_since = None
+        below_floor = root < ROOT_FREE_GIB or work < WORK_FREE_GIB
+        if below_floor and not disk_low:
+            note(f"Disk guard: / {root:.2f} GiB, /work {work:.2f} GiB. Holding new starts.")
+        elif disk_low and not below_floor:
             note(f"Disk guard resumed starts at / {root:.2f} GiB and /work {work:.2f} GiB.")
+        disk_low = below_floor
         if time.time() >= deadline and not STOP.is_set():
             STOP_REASON = "deadline"
             note("Wall-clock deadline reached")
@@ -142,6 +140,7 @@ def discard(path):
             "docker", "run", "--rm", "--pull=never", "--read-only", "--network", "none", "--log-driver", "none",
             "--label", LABEL, "--cap-drop", "ALL", "--security-opt", "no-new-privileges",
             *mount(path, "/study-cleanup"), IMAGE, "/bin/bash", "-euc",
+            'find /study-cleanup -mindepth 1 -type d -uid "$(id -u)" -exec chmod u+rwx -- {} \\;\n'
             'find /study-cleanup -mindepth 1 -maxdepth 1 -exec rm -rf -- {} +',
         ], check=True)
         shutil.rmtree(path)
@@ -280,25 +279,45 @@ def invoke(row, tag, side, root, network, seeded, deadline):
     return result
 
 
-def attempt(row, tag, bridge, deadline):
+def save_attempt(row, result):
+    out = TMP / "attempts" / f"{row['sample_rank']}-{result['attempt']}.json"
+    partial = out.with_suffix(".tmp")
+    partial.write_text(json.dumps(result, indent=2) + "\n")
+    partial.replace(out)
+
+
+def reusable_stock(row):
+    for previous in reversed(row["attempts"]):
+        lane = previous.get("stock") or {}
+        if (previous["host"] == "colo1" and lane.get("brew_git_head") == PINS["brew_stock"]
+            and lane.get("core_git_head") == PINS["homebrew_core"]
+            and lane.get("complete_marker") and lane.get("relro") is not None
+            and all(status(lane, stage) == "ok" for stage in STAGES)
+            and (ROOT / lane["log"]).is_file()):
+            return {**lane, "reused_from_attempt": lane.get("reused_from_attempt", previous["attempt"])}
+    return None
+
+
+def attempt(row, tag, bridge, deadline, stock=None):
     root = TMP / f"{row['sample_rank']}-{tag}"
     root.mkdir(exist_ok=False)
     workspace(root)
-    result = dict(attempt=tag, host="colo1", fetch=None, stock=None, patched=None)
+    result = dict(attempt=tag, host="colo1", fetch=None, stock=stock, patched=None)
     try:
         result["fetch"] = invoke(row, tag, "fetch", root, "bridge", False, deadline)
         seeded = status(result["fetch"], "fetch") == "ok"
-        for side in SIDES:
+        save_attempt(row, result)
+        if stock:
+            note(f"{row['formula']} {tag}: reusing stock lane from {stock['reused_from_attempt']}")
+        for side in ("patched",) if stock else SIDES:
             if STOP.is_set() or (result["fetch"] or {}).get("stop_reason") or (result["stock"] or {}).get("stop_reason"):
                 break
             result[side] = invoke(row, tag, side, root, "bridge" if bridge or not seeded else "none", seeded, deadline)
+            save_attempt(row, result)
             if (root / side).is_dir():
                 discard(root / side)
     finally:
-        out = TMP / "attempts" / f"{row['sample_rank']}-{tag}.json"
-        partial = out.with_suffix(".tmp")
-        partial.write_text(json.dumps(result, indent=2) + "\n")
-        partial.replace(out)
+        save_attempt(row, result)
         discard(root)
     return result
 
@@ -317,11 +336,12 @@ def should_retry(result):
     return False
 
 
-def run_formula(row, first_tag, bridge, retries, deadline):
-    result = attempt(row, first_tag, bridge or row["formula"] in BRIDGE_FORMULAE, deadline)
+def run_formula(row, first_tag, bridge, retries, deadline, reuse_stock):
+    stock = reusable_stock(row) if reuse_stock else None
+    result = attempt(row, first_tag, bridge or row["formula"] in BRIDGE_FORMULAE, deadline, stock)
     if retries and not STOP.is_set() and should_retry(result):
         interruption = any(lane is None or lane.get("stop_reason") for lane in (result[side] for side in SIDES))
-        attempt(row, first_tag + "-retry", bridge or row["formula"] in BRIDGE_FORMULAE or not interruption, deadline)
+        attempt(row, first_tag + "-retry", bridge or row["formula"] in BRIDGE_FORMULAE or not interruption, deadline, stock)
 
 
 def pending(row):
@@ -345,6 +365,7 @@ def main():
     parser.add_argument("--small-first", action="store_true")
     parser.add_argument("--bridge", action="store_true")
     parser.add_argument("--no-retry", action="store_true")
+    parser.add_argument("--reuse-stock", action="store_true")
     args = parser.parse_args()
     if not re.fullmatch(r"[a-z0-9-]+", args.tag):
         parser.error("invalid tag")
@@ -394,7 +415,7 @@ def main():
                 if pos is None:
                     break
                 row = rows.pop(pos)
-                future = pool.submit(run_formula, row, args.tag, args.bridge, not args.no_retry, deadline)
+                future = pool.submit(run_formula, row, args.tag, args.bridge, not args.no_retry, deadline, args.reuse_stock)
                 outstanding[future] = row
             if rows or outstanding:
                 time.sleep(1)

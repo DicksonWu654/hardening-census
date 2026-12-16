@@ -51,6 +51,10 @@ def lane_of(attempt, side):
     return (attempt or {}).get(side) or {}
 
 
+def primary_attempt(row):
+    return next((a for a in row["attempts"] if a["attempt"] == row["primary_attempt"] and a["host"] == row["host"]), {})
+
+
 def errors(lane, stage):
     lines = lane.get("stages", {}).get(stage, {}).get("error_lines", [])
     if isinstance(lines, str):
@@ -206,13 +210,14 @@ def totals(rows):
     for row in rows:
         summary = by_host[row["host"] or "unassigned"]
         summary["formulae"] += 1
+        summary["paired_verdicts"] += row["verdict"] not in {"incomplete", "infrastructure", "unresolved"}
         for side in SIDES:
             for stage in STAGES:
                 stages[side][stage][row["status"][side][stage]] += 1
         builds = [row["status"][side]["build"] for side in SIDES]
         commands = [row["status"][side][stage] for side in SIDES for stage in STAGES]
         if all(s in TERMINAL for s in builds):
-            chosen = next(a for a in row["attempts"] if a["host"] == row["host"] and a["attempt"] == row["primary_attempt"])
+            chosen = primary_attempt(row)
             summary["terminal_build_pairs"] += 1
             summary["non_infrastructure_build_pairs"] += not infrastructure_build(chosen)
         summary["successful_build_pairs"] += builds == ["ok", "ok"]
@@ -279,8 +284,7 @@ def build_jobs(rows, host):
     return sorted({
         lane["make_jobs"]
         for row in rows if row["host"] == host
-        for attempt in row["attempts"] if attempt["attempt"] == row["primary_attempt"]
-        for side in SIDES if (lane := lane_of(attempt, side)).get("make_jobs")
+        for side in SIDES if (lane := lane_of(primary_attempt(row), side)).get("make_jobs")
         and status(lane, "build") in TERMINAL
     })
 
@@ -296,12 +300,27 @@ def build_report(data, final, end_reason):
     )
     pins = metadata["pins"]
     phase = "Final" if final else "In progress"
+    preparation_logs = [
+        ("pins.log.gz", "colo1 original revision checks"),
+        ("preparation.log.gz", "colo1 continuation revision checks"),
+        ("image-home.log.gz", "colo1 continuation image check"),
+        ("preparation-r3.log.gz", "colo1 final-round revision checks"),
+        ("image-home-r3.log.gz", "colo1 final-round image check"),
+    ]
+    pin_links = ["[Flag change](https://github.com/DicksonWu654/brew/commit/218654aac4988ff71a188f65fa060cd8844b52e6)"]
+    pin_links.extend(f"[{label}](logs/colo1/{path})" for path, label in preparation_logs if (ROOT / "logs/colo1" / path).is_file())
+    reused_stock = []
+    for row in rows:
+        selected = primary_attempt(row)
+        lane = lane_of(selected, "stock")
+        if lane.get("reused_from_attempt") and lane_of(selected, "patched"):
+            reused_stock.append(f"{code(row['formula'])} ({code(lane['reused_from_attempt'])})")
     parts = [
         "# Homebrew Linux shared-library immediate binding",
         "",
         f"**{phase} · {metadata['generated']}**",
         "",
-        f"**{counts['terminal_build_pairs']}/100** formulae reached a build-command verdict on both pins. "
+        f"**{counts['paired_verdicts']}/{len(rows)}** formulae reached a paired verdict. "
         f"**{counts['successful_build_pairs']}** built successfully on both and **{counts['all_six_commands_pass']}** "
         f"passed both builds, both recipe tests and both linkage checks. "
         f"**{len(regressions)}** formulae had a confirmed regression from the flag change.",
@@ -330,18 +349,14 @@ def build_report(data, final, end_reason):
         "The container uses Ubuntu 24.04.5, glibc 2.39, GCC 13.3.0 and binutils 2.42.",
         f"- Stock Brew {code(pins['brew_stock'])}. Patched Brew {code(pins['brew_patched'])}. "
         f"Pinned homebrew-core {code(pins['homebrew_core'])}. The patch prepends {code('-Wl,-z,now')} "
-        f"to Linux {code('-shared')} links through Brew’s C/C++ compiler shim. "
-        "[Flag change](https://github.com/DicksonWu654/brew/commit/218654aac4988ff71a188f65fa060cd8844b52e6) · "
-        "[colo1 original revision checks](logs/colo1/pins.log.gz) · "
-        "[colo1 continuation revision checks](logs/colo1/preparation.log.gz) · "
-        "[colo1 continuation image check](logs/colo1/image-home.log.gz)",
+        f"to Linux {code('-shared')} links through Brew’s C/C++ compiler shim. " + " · ".join(pin_links),
         f"- Each lane started with an empty Cellar. {code('brew install --formula --build-from-source --include-test --verbose FORMULA')} "
         f"built the target. Dependencies were eligible for bottles. Each successful build was followed by the keg inventory, "
         f"{code('brew test --verbose FORMULA')} and {code('brew linkage --test FORMULA')}. Brew auto-updates, analytics and API installation were disabled.",
         "The runner checked both Git revisions at setup. Target receipts identify source installs, and the setup pin verifies "
         "core provenance when an early receipt leaves the tap revision blank.",
         "- The original colo1 round ran up to four disposable Docker containers with three build jobs each. "
-        "The continuation ran up to three build containers, with four build jobs for heavy formulae and three for the others. "
+        "The continuation rounds ran up to three build containers, with four build jobs for heavy formulae and three for the others. "
         "Two slots were available for heavy formulae, leaving a third for lighter work. When prefetch succeeded, "
         "the lanes used a common read-only download seed and network-disabled containers. Bridged pairs were used for "
         "failed prefetches and public network requirements. Each attempt records host, network, exits, logs and available receipts.",
@@ -352,6 +367,10 @@ def build_report(data, final, end_reason):
         "when only the segment is present, and none when the segment is absent. The counts include loadable modules "
         "and private DSOs. A matching path identifies the same keg-relative filename on both sides.",
         "",
+    ]
+    if reused_stock:
+        parts += ["The final round reused complete colo1 stock lanes at the same pins for " + ", ".join(reused_stock) + ".", ""]
+    parts += [
         "## Totals",
         "",
         "| Primary host | Formulae | Both build verdicts | Both build | All six commands returned | All six pass | Paired RELRO inventories |",
@@ -394,7 +413,7 @@ def build_report(data, final, end_reason):
         gcc["relro"][side]["partial"] > 0 and gcc["relro"][side]["full"] == gcc["relro"][side]["none"] == 0
         for side in SIDES
     ):
-        gcc_attempt = next(a for a in gcc["attempts"] if a["attempt"] == gcc["primary_attempt"])
+        gcc_attempt = primary_attempt(gcc)
         parts += [
             "",
             f"GCC passed all six commands. All {gcc['relro']['patched']['partial']} shared objects had partial RELRO on both pins. "
@@ -431,7 +450,7 @@ def build_report(data, final, end_reason):
     for row in rows:
         commands = [" / ".join(STATUSES[row["status"][side][stage]] for stage in STAGES) for side in SIDES]
         scans = [" / ".join(str(row["relro"][side][k]) for k in RELRO) if row["relro"][side] is not None else "—" for side in SIDES]
-        attempt = next((a for a in row["attempts"] if a["attempt"] == row["primary_attempt"]), {})
+        attempt = primary_attempt(row)
         parts.append(f"| {row['sample_rank']} | {row['analytics_rank']} | {row['formula']} | {row['install_events_all_platforms']:,} | "
                      f"{row['host'] or '—'} | {VERDICTS[row['verdict']]} | {' | '.join(commands + scans)} | "
                      f"{' · '.join(links(attempt, ('fetch', *SIDES))) or '—'} |")
@@ -453,7 +472,7 @@ def build_report(data, final, end_reason):
                   + ". Both receipt sets are recorded in the JSON.", ""]
     non_bottled = []
     for row in rows:
-        attempt = next((a for a in row["attempts"] if a["attempt"] == row["primary_attempt"]), {})
+        attempt = primary_attempt(row)
         for side in SIDES:
             dependencies = lane_of(attempt, side).get("dependency_receipts", {})
             non_bottled.extend((row["formula"], side, path) for path, receipt in dependencies.items()
@@ -467,15 +486,20 @@ def build_report(data, final, end_reason):
     if guard:
         parts += [f"Colo1’s lowest logged free-space readings were {guard['minimum_sampled_root_gib']:.2f} GiB on / "
                   f"and {guard['minimum_sampled_work_gib']:.2f} GiB on /work. The runner logged "
-                  f"{guard['disk_guard_observations']} guard observations across all runner processes. The continuation held new builds below "
+                  f"{guard['disk_guard_observations']} guard observations across all runner processes. The earlier continuation held starts below "
                   "30 GiB on / or 60 GiB on /work, or above 85 °C CPU package temperature. It allowed up to two continuous "
-                  "hours for disk space to recover. After the early stops, the runner used a read-only Docker root and put the writable Homebrew "
+                  "hours for disk space to recover. The final round held starts below 15 GiB on / or 60 GiB on /work, or above "
+                  "85 °C CPU package temperature, and waited for recovery within the wall-clock budget. The runner used a read-only Docker root and put the writable Homebrew "
                   "prefix, bottle staging, kegs and temporary directories in disposable workspaces on /work.", ""]
     parts.append("The results cover the commands and load paths exercised by the pinned formula recipes. "
                  "The inventories include formulae that call other linkers and formulae that bundle prebuilt components.")
-    if final and (ROOT / "logs/colo1/cleanup-resume.log.gz").is_file():
+    if final and (ROOT / "logs/colo1/cleanup-r3.log.gz").is_file():
+        repair_log = ROOT / "logs/colo1/runner-r3-repair.log.gz"
+        repair_link = "[colo1 Ollama retry](logs/colo1/runner-r3-repair.log.gz) · " if repair_log.is_file() else ""
         parts += ["", "The study containers, image, kegs and build caches were removed from colo1 after their results and logs were saved.",
-                  "", "[colo1 continuation log](logs/colo1/runner-resume.log.gz) · "
+                  "", "[colo1 final-round log](logs/colo1/runner-r3.log.gz) · "
+                  + repair_link +
+                  "[colo1 final-round cleanup](logs/colo1/cleanup-r3.log.gz) · [colo1 continuation log](logs/colo1/runner-resume.log.gz) · "
                   "[colo1 continuation cleanup](logs/colo1/cleanup-resume.log.gz) · "
                   "[colo1 original runner log](logs/colo1/runner.log.gz) · [colo1 original cleanup](logs/colo1/cleanup.log.gz) · "
                   "[colo2 runner log](logs/colo2/supervisor.log.gz) · [colo2 cleanup verification](logs/colo2/cleanup.log.gz)"]
