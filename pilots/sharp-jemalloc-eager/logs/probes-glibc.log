@@ -1,0 +1,104 @@
+Node with direct jemalloc dependency
+ 0x0000000000000001 (NEEDED)             Shared library: [/job/runtime/libjemalloc.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+fontconfig match: /job/xdg/fonts/NotoSans-Regular.ttf
+    79: 0000000000023910   214 FUNC    GLOBAL DEFAULT   12 malloc
+   110: 0000000000031730   167 FUNC    GLOBAL DEFAULT   12 mallctl
+
+ELF linux-x64 stock
+c8a9908873e829960eb84769f8907173ca5dfe207f65d55d97e0254376c1c35f  node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node
+  GNU_RELRO      0x037a18 0x0000000000038a18 0x0000000000038a18 0x0005e8 0x0005e8 R   0x1
+ 0x0000000000000001 (NEEDED)             Shared library: [libvips-cpp.so.8.18.8]
+ 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+ 0x000000006ffffffb (FLAGS_1)            Flags: NODELETE
+Relocation section '.rela.dyn' at offset 0x80c0 contains 118 entries:
+0000000000038f08  0000000600000006 R_X86_64_GLOB_DAT      0000000000000000 mallctl + 0
+     6: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND mallctl
+
+Probe linux-x64 stock absent
+{"platform":"linux-x64","build":"stock","mode":"absent","node":"v22.21.1","preload":null,"jemalloc":null,"malloc":null,"detected":false,"concurrency":1,"availableParallelism":6,"load":"ok","image":"jpeg 4x2","addon":"/job/source/node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node","sha256":"c8a9908873e829960eb84769f8907173ca5dfe207f65d55d97e0254376c1c35f","vips":"/job/source/node_modules/@img/sharp-libvips-linux-x64/lib/libvips-cpp.so.8.18.8","vipsVersion":"8.18.8"}
+        28:	binding file node [0] to /lib/x86_64-linux-gnu/libc.so.6 [0]: normal symbol `malloc' [GLIBC_2.2.5]
+
+Probe linux-x64 stock preload
+{"platform":"linux-x64","build":"stock","mode":"preload","node":"v22.21.1","preload":"/job/runtime/libjemalloc.so.2","jemalloc":"/job/runtime/libjemalloc.so.2","malloc":null,"detected":true,"concurrency":6,"availableParallelism":6,"load":"ok","image":"jpeg 4x2","addon":"/job/source/node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node","sha256":"c8a9908873e829960eb84769f8907173ca5dfe207f65d55d97e0254376c1c35f","vips":"/job/source/node_modules/@img/sharp-libvips-linux-x64/lib/libvips-cpp.so.8.18.8","vipsVersion":"8.18.8"}
+        44:	binding file node [0] to /job/runtime/libjemalloc.so.2 [0]: normal symbol `malloc' [GLIBC_2.2.5]
+        44:	binding file /job/source/node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node [0] to /job/runtime/libjemalloc.so.2 [0]: normal symbol `mallctl'
+
+Probe linux-x64 stock linked
+{"platform":"linux-x64","build":"stock","mode":"linked","node":"v22.21.1","preload":null,"jemalloc":"/job/runtime/libjemalloc.so.2","malloc":null,"detected":true,"concurrency":6,"availableParallelism":6,"load":"ok","image":"jpeg 4x2","addon":"/job/source/node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node","sha256":"c8a9908873e829960eb84769f8907173ca5dfe207f65d55d97e0254376c1c35f","vips":"/job/source/node_modules/@img/sharp-libvips-linux-x64/lib/libvips-cpp.so.8.18.8","vipsVersion":"8.18.8"}
+        61:	binding file /job/runtime/node-linked [0] to /job/runtime/libjemalloc.so.2 [0]: normal symbol `malloc' [GLIBC_2.2.5]
+        61:	binding file /job/source/node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node [0] to /job/runtime/libjemalloc.so.2 [0]: normal symbol `mallctl'
+
+ELF linux-x64 patched
+4e8250d9a4aec494c6447ed494f07bc793611689c1ebad857e3a7e64b6c1a619  node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node
+  GNU_RELRO      0x037fc0 0x0000000000038fc0 0x0000000000038fc0 0x001040 0x001040 R   0x1
+ 0x0000000000000001 (NEEDED)             Shared library: [libvips-cpp.so.8.18.8]
+ 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW NODELETE
+Relocation section '.rela.dyn' at offset 0x80c0 contains 118 entries:
+0000000000039f20  0000000600000006 R_X86_64_GLOB_DAT      0000000000000000 mallctl + 0
+     6: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND mallctl
+
+Probe linux-x64 patched absent
+{"platform":"linux-x64","build":"patched","mode":"absent","node":"v22.21.1","preload":null,"jemalloc":null,"malloc":null,"detected":false,"concurrency":1,"availableParallelism":6,"load":"ok","image":"jpeg 4x2","addon":"/job/source/node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node","sha256":"4e8250d9a4aec494c6447ed494f07bc793611689c1ebad857e3a7e64b6c1a619","vips":"/job/source/node_modules/@img/sharp-libvips-linux-x64/lib/libvips-cpp.so.8.18.8","vipsVersion":"8.18.8"}
+        88:	binding file node [0] to /lib/x86_64-linux-gnu/libc.so.6 [0]: normal symbol `malloc' [GLIBC_2.2.5]
+
+Probe linux-x64 patched preload
+{"platform":"linux-x64","build":"patched","mode":"preload","node":"v22.21.1","preload":"/job/runtime/libjemalloc.so.2","jemalloc":"/job/runtime/libjemalloc.so.2","malloc":null,"detected":true,"concurrency":6,"availableParallelism":6,"load":"ok","image":"jpeg 4x2","addon":"/job/source/node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node","sha256":"4e8250d9a4aec494c6447ed494f07bc793611689c1ebad857e3a7e64b6c1a619","vips":"/job/source/node_modules/@img/sharp-libvips-linux-x64/lib/libvips-cpp.so.8.18.8","vipsVersion":"8.18.8"}
+       104:	binding file node [0] to /job/runtime/libjemalloc.so.2 [0]: normal symbol `malloc' [GLIBC_2.2.5]
+       104:	binding file /job/source/node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node [0] to /job/runtime/libjemalloc.so.2 [0]: normal symbol `mallctl'
+
+Probe linux-x64 patched linked
+{"platform":"linux-x64","build":"patched","mode":"linked","node":"v22.21.1","preload":null,"jemalloc":"/job/runtime/libjemalloc.so.2","malloc":null,"detected":true,"concurrency":6,"availableParallelism":6,"load":"ok","image":"jpeg 4x2","addon":"/job/source/node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node","sha256":"4e8250d9a4aec494c6447ed494f07bc793611689c1ebad857e3a7e64b6c1a619","vips":"/job/source/node_modules/@img/sharp-libvips-linux-x64/lib/libvips-cpp.so.8.18.8","vipsVersion":"8.18.8"}
+       121:	binding file /job/runtime/node-linked [0] to /job/runtime/libjemalloc.so.2 [0]: normal symbol `malloc' [GLIBC_2.2.5]
+       121:	binding file /job/source/node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node [0] to /job/runtime/libjemalloc.so.2 [0]: normal symbol `mallctl'
+
+ELF linux-x64 published
+17355ad40b4693e1a743b384211bb807309080d243fb59fd908fb92faab364ab  node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node
+  GNU_RELRO      0x0645e8 0x00000000000655e8 0x00000000000655e8 0x000a18 0x000a18 R   0x1
+ 0x0000000000000001 (NEEDED)             Shared library: [libvips-cpp.so.8.18.8]
+ 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+ 0x000000006ffffffb (FLAGS_1)            Flags: NODELETE
+Relocation section '.rela.dyn' at offset 0xd5e0 contains 219 entries:
+0000000000065e80  0000000700000006 R_X86_64_GLOB_DAT      0000000000000000 mallctl + 0
+     7: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND mallctl
+
+Probe linux-x64 published absent
+{"platform":"linux-x64","build":"published","mode":"absent","node":"v22.21.1","preload":null,"jemalloc":null,"malloc":null,"detected":false,"concurrency":1,"availableParallelism":6,"load":"ok","image":"jpeg 4x2","addon":"/job/source/node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node","sha256":"17355ad40b4693e1a743b384211bb807309080d243fb59fd908fb92faab364ab","vips":"/job/source/node_modules/@img/sharp-libvips-linux-x64/lib/libvips-cpp.so.8.18.8","vipsVersion":"8.18.8"}
+       148:	binding file node [0] to /lib/x86_64-linux-gnu/libc.so.6 [0]: normal symbol `malloc' [GLIBC_2.2.5]
+
+Probe linux-x64 published preload
+{"platform":"linux-x64","build":"published","mode":"preload","node":"v22.21.1","preload":"/job/runtime/libjemalloc.so.2","jemalloc":"/job/runtime/libjemalloc.so.2","malloc":null,"detected":true,"concurrency":6,"availableParallelism":6,"load":"ok","image":"jpeg 4x2","addon":"/job/source/node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node","sha256":"17355ad40b4693e1a743b384211bb807309080d243fb59fd908fb92faab364ab","vips":"/job/source/node_modules/@img/sharp-libvips-linux-x64/lib/libvips-cpp.so.8.18.8","vipsVersion":"8.18.8"}
+       164:	binding file node [0] to /job/runtime/libjemalloc.so.2 [0]: normal symbol `malloc' [GLIBC_2.2.5]
+       164:	binding file /job/source/node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node [0] to /job/runtime/libjemalloc.so.2 [0]: normal symbol `mallctl'
+
+Probe linux-x64 published linked
+{"platform":"linux-x64","build":"published","mode":"linked","node":"v22.21.1","preload":null,"jemalloc":"/job/runtime/libjemalloc.so.2","malloc":null,"detected":true,"concurrency":6,"availableParallelism":6,"load":"ok","image":"jpeg 4x2","addon":"/job/source/node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node","sha256":"17355ad40b4693e1a743b384211bb807309080d243fb59fd908fb92faab364ab","vips":"/job/source/node_modules/@img/sharp-libvips-linux-x64/lib/libvips-cpp.so.8.18.8","vipsVersion":"8.18.8"}
+       181:	binding file /job/runtime/node-linked [0] to /job/runtime/libjemalloc.so.2 [0]: normal symbol `malloc' [GLIBC_2.2.5]
+       181:	binding file /job/source/node_modules/@img/sharp-linux-x64/lib/sharp-linux-x64-0.35.6.node [0] to /job/runtime/libjemalloc.so.2 [0]: normal symbol `mallctl'
+
+readelf -Wd glibc stock dynamic binding tags
+ 0x000000006ffffffb (FLAGS_1)            Flags: NODELETE
+
+readelf -Wd glibc patched dynamic binding tags
+ 0x0000000000000018 (BIND_NOW)           
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW NODELETE

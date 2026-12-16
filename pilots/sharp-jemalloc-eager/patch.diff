@@ -1,0 +1,12 @@
+diff --git a/src/binding.gyp b/src/binding.gyp
+index c7b8803e..a156f237 100644
+--- a/src/binding.gyp
++++ b/src/binding.gyp
+@@ -183,6 +183,7 @@
+                 '-Wl,-s',
+                 '-Wl,--disable-new-dtags',
+                 '-Wl,-z,nodelete',
++                '-Wl,-z,relro,-z,now',
+                 '-Wl,-Bsymbolic-functions',
+                 '-Wl,-rpath=\'$$ORIGIN/../../sharp-libvips-<(platform_and_arch)/lib\'',
+                 '-Wl,-rpath=\'$$ORIGIN/../../../sharp-libvips-<(platform_and_arch)/<(sharp_libvips_version)/lib\'',

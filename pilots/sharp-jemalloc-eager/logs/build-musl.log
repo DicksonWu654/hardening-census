@@ -1,0 +1,314 @@
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.20/main/x86_64/APKINDEX.tar.gz
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.20/community/x86_64/APKINDEX.tar.gz
+(1/40) Upgrading musl (1.2.5-r1 -> 1.2.5-r4)
+(2/40) Installing jansson (2.14-r4)
+(3/40) Installing zstd-libs (1.5.6-r0)
+(4/40) Installing binutils (2.42-r1)
+(5/40) Installing libmagic (5.45-r1)
+(6/40) Installing file (5.45-r1)
+(7/40) Installing libgomp (13.2.1_git20240309-r1)
+(8/40) Installing libatomic (13.2.1_git20240309-r1)
+(9/40) Installing gmp (6.3.0-r1)
+(10/40) Installing isl26 (0.26-r1)
+(11/40) Installing mpfr4 (4.2.1-r0)
+(12/40) Installing mpc1 (1.3.1-r1)
+(13/40) Installing gcc (13.2.1_git20240309-r1)
+(14/40) Installing libstdc++-dev (13.2.1_git20240309-r1)
+(15/40) Installing musl-dev (1.2.5-r4)
+(16/40) Installing g++ (13.2.1_git20240309-r1)
+(17/40) Installing make (4.4.1-r2)
+(18/40) Installing fortify-headers (1.1-r3)
+(19/40) Installing patch (2.7.6-r10)
+(20/40) Installing build-base (0.5-r3)
+(21/40) Installing libexpat (2.8.1-r0)
+(22/40) Installing brotli-libs (1.1.0-r2)
+(23/40) Installing libbz2 (1.0.8-r6)
+(24/40) Installing libpng (1.6.57-r0)
+(25/40) Installing freetype (2.13.2-r0)
+(26/40) Installing fontconfig (2.15.0-r1)
+(27/40) Installing jemalloc (5.3.0-r4)
+(28/40) Installing libffi (3.4.6-r0)
+(29/40) Installing gdbm (1.23-r1)
+(30/40) Installing xz-libs (5.8.3-r0)
+(31/40) Installing mpdecimal (4.0.0-r0)
+(32/40) Installing ncurses-terminfo-base (6.4_p20240420-r2)
+(33/40) Installing libncursesw (6.4_p20240420-r2)
+(34/40) Installing libpanelw (6.4_p20240420-r2)
+(35/40) Installing readline (8.2.10-r0)
+(36/40) Installing sqlite-libs (3.45.3-r3)
+(37/40) Installing python3 (3.12.13-r0)
+(38/40) Installing python3-pycache-pyc0 (3.12.13-r0)
+(39/40) Installing pyc (3.12.13-r0)
+(40/40) Installing python3-pyc (3.12.13-r0)
+Executing busybox-1.36.1-r29.trigger
+OK: 266 MiB in 55 packages
+WARNING: opening from cache https://dl-cdn.alpinelinux.org/alpine/v3.20/main: No such file or directory
+WARNING: opening from cache https://dl-cdn.alpinelinux.org/alpine/v3.20/community: No such file or directory
+fontconfig: Library for configuring and customizing font access
+fontconfig: https://www.freedesktop.org/wiki/Software/fontconfig
+fontconfig: 756 KiB
+jemalloc: general purpose malloc(3) implementation that emphasizes fragmentation avoidance and scalable concurrency support
+jemalloc: http://jemalloc.net
+jemalloc: 600 KiB
+musl: the musl c library (libc) implementation
+musl: https://musl.libc.org/
+musl: 652 KiB
+v22.16.0
+10.9.2
+g++ (Alpine 13.2.1_git20240309) 13.2.1 20240309
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'cspell@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@cspell/cspell-json-reporter@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@cspell/cspell-performance-monitor@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@cspell/cspell-pipe@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@cspell/cspell-types@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@cspell/cspell-worker@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@cspell/dynamic-import@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@cspell/url@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@streetsidesoftware/unindent@1.0.1',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'cspell-config-lib@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'cspell-dictionary@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'cspell-gitignore@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'cspell-glob@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'cspell-io@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'cspell-lib@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@streetsidesoftware/auto-resolve-map@1.0.2',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'cspell-trie-lib@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@cspell/cspell-service-bus@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@cspell/cspell-bundled-dicts@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@cspell/cspell-resolver@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@cspell/filetypes@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@cspell/rpc@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'cspell-grammar@10.7.0',
+npm warn EBADENGINE   required: { node: '>=22.18.0' },
+npm warn EBADENGINE   current: { node: 'v22.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+
+added 294 packages in 16s
+npm notice
+npm notice New major version of npm available! 10.9.2 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+
+> sharp@0.35.6 build:dist
+> node scripts/build.mjs
+
+sharp@0.35.6 /job/source
++-- @img/sharp-libvips-linuxmusl-x64@1.3.5
++-- @img/sharp-linuxmusl-x64@0.35.6
++-- node-addon-api@8.9.2
+`-- node-gyp@12.4.0
+
+
+> sharp@0.35.6 build
+> node install/build.js
+
+sharp: Building from source
+sharp: See https://sharp.pixelplumbing.com/install#building-from-source
+sharp: Found node-addon-api 8.9.2
+sharp: Found node-gyp 12.4.0
+sharp: Detected SHARP_IGNORE_GLOBAL_LIBVIPS, skipping search for globally-installed libvips
+gyp info it worked if it ends with ok
+gyp info using node-gyp@12.4.0
+gyp info using node@22.16.0 | linux | x64
+gyp info chdir src
+gyp info find Python using Python version 3.12.13 found at "/usr/bin/python3"
+gyp info spawn /usr/bin/python3
+gyp info spawn args [
+gyp info spawn args '/job/source/node_modules/node-gyp/gyp/gyp_main.py',
+gyp info spawn args 'binding.gyp',
+gyp info spawn args '-f',
+gyp info spawn args 'make',
+gyp info spawn args '-I',
+gyp info spawn args '/job/source/src/build/config.gypi',
+gyp info spawn args '-I',
+gyp info spawn args '/job/source/node_modules/node-gyp/addon.gypi',
+gyp info spawn args '-I',
+gyp info spawn args '/usr/local/include/node/common.gypi',
+gyp info spawn args '-Dlibrary=shared_library',
+gyp info spawn args '-Dvisibility=default',
+gyp info spawn args '-Dnode_root_dir=/usr/local',
+gyp info spawn args '-Dnode_gyp_dir=/job/source/node_modules/node-gyp',
+gyp info spawn args '-Dnode_lib_file=/usr/local/$(Configuration)/node.lib',
+gyp info spawn args '-Dmodule_root_dir=/job/source/src',
+gyp info spawn args '-Dnode_engine=v8',
+gyp info spawn args '--depth=.',
+gyp info spawn args '--no-parallel',
+gyp info spawn args '--generator-output',
+gyp info spawn args 'build',
+gyp info spawn args '-Goutput_dir=.'
+gyp info spawn args ]
+gyp info spawn make
+gyp info spawn args [ 'BUILDTYPE=Release', '-C', 'build', '--jobs', 3 ]
+make: Entering directory '/job/source/src/build'
+  CC(target) Release/obj.target/nothing/../node_modules/node-addon-api/nothing.o
+  TOUCH Release/obj.target/libvips-cpp-8.18.8.stamp
+rm -f Release/obj.target/../node_modules/node-addon-api/nothing.a Release/obj.target/../node_modules/node-addon-api/nothing.a.ar-file-list; mkdir -p `dirname Release/obj.target/../node_modules/node-addon-api/nothing.a`
+ar crs Release/obj.target/../node_modules/node-addon-api/nothing.a @Release/obj.target/../node_modules/node-addon-api/nothing.a.ar-file-list
+  COPY Release/nothing.a
+  CXX(target) Release/obj.target/sharp-linuxmusl-x64-0.35.6/common.o
+  CXX(target) Release/obj.target/sharp-linuxmusl-x64-0.35.6/metadata.o
+  CXX(target) Release/obj.target/sharp-linuxmusl-x64-0.35.6/stats.o
+  CXX(target) Release/obj.target/sharp-linuxmusl-x64-0.35.6/operations.o
+  CXX(target) Release/obj.target/sharp-linuxmusl-x64-0.35.6/pipeline.o
+  CXX(target) Release/obj.target/sharp-linuxmusl-x64-0.35.6/utilities.o
+  CXX(target) Release/obj.target/sharp-linuxmusl-x64-0.35.6/sharp.o
+  SOLINK_MODULE(target) Release/obj.target/sharp-linuxmusl-x64-0.35.6.node
+  COPY Release/sharp-linuxmusl-x64-0.35.6.node
+  TOUCH Release/obj.target/copy-dll.stamp
+make: Leaving directory '/job/source/src/build'
+gyp info ok 
+patching file src/binding.gyp
+
+> sharp@0.35.6 build
+> node install/build.js
+
+sharp: Building from source
+sharp: See https://sharp.pixelplumbing.com/install#building-from-source
+sharp: Found node-addon-api 8.9.2
+sharp: Found node-gyp 12.4.0
+sharp: Detected SHARP_IGNORE_GLOBAL_LIBVIPS, skipping search for globally-installed libvips
+gyp info it worked if it ends with ok
+gyp info using node-gyp@12.4.0
+gyp info using node@22.16.0 | linux | x64
+gyp info chdir src
+gyp info find Python using Python version 3.12.13 found at "/usr/bin/python3"
+gyp info spawn /usr/bin/python3
+gyp info spawn args [
+gyp info spawn args '/job/source/node_modules/node-gyp/gyp/gyp_main.py',
+gyp info spawn args 'binding.gyp',
+gyp info spawn args '-f',
+gyp info spawn args 'make',
+gyp info spawn args '-I',
+gyp info spawn args '/job/source/src/build/config.gypi',
+gyp info spawn args '-I',
+gyp info spawn args '/job/source/node_modules/node-gyp/addon.gypi',
+gyp info spawn args '-I',
+gyp info spawn args '/usr/local/include/node/common.gypi',
+gyp info spawn args '-Dlibrary=shared_library',
+gyp info spawn args '-Dvisibility=default',
+gyp info spawn args '-Dnode_root_dir=/usr/local',
+gyp info spawn args '-Dnode_gyp_dir=/job/source/node_modules/node-gyp',
+gyp info spawn args '-Dnode_lib_file=/usr/local/$(Configuration)/node.lib',
+gyp info spawn args '-Dmodule_root_dir=/job/source/src',
+gyp info spawn args '-Dnode_engine=v8',
+gyp info spawn args '--depth=.',
+gyp info spawn args '--no-parallel',
+gyp info spawn args '--generator-output',
+gyp info spawn args 'build',
+gyp info spawn args '-Goutput_dir=.'
+gyp info spawn args ]
+gyp info spawn make
+gyp info spawn args [ 'BUILDTYPE=Release', '-C', 'build', '--jobs', 3 ]
+make: Entering directory '/job/source/src/build'
+  CC(target) Release/obj.target/nothing/../node_modules/node-addon-api/nothing.o
+  TOUCH Release/obj.target/libvips-cpp-8.18.8.stamp
+rm -f Release/obj.target/../node_modules/node-addon-api/nothing.a Release/obj.target/../node_modules/node-addon-api/nothing.a.ar-file-list; mkdir -p `dirname Release/obj.target/../node_modules/node-addon-api/nothing.a`
+ar crs Release/obj.target/../node_modules/node-addon-api/nothing.a @Release/obj.target/../node_modules/node-addon-api/nothing.a.ar-file-list
+  COPY Release/nothing.a
+  CXX(target) Release/obj.target/sharp-linuxmusl-x64-0.35.6/common.o
+  CXX(target) Release/obj.target/sharp-linuxmusl-x64-0.35.6/metadata.o
+  CXX(target) Release/obj.target/sharp-linuxmusl-x64-0.35.6/stats.o
+  CXX(target) Release/obj.target/sharp-linuxmusl-x64-0.35.6/operations.o
+  CXX(target) Release/obj.target/sharp-linuxmusl-x64-0.35.6/pipeline.o
+  CXX(target) Release/obj.target/sharp-linuxmusl-x64-0.35.6/utilities.o
+  CXX(target) Release/obj.target/sharp-linuxmusl-x64-0.35.6/sharp.o
+  SOLINK_MODULE(target) Release/obj.target/sharp-linuxmusl-x64-0.35.6.node
+  COPY Release/sharp-linuxmusl-x64-0.35.6.node
+  TOUCH Release/obj.target/copy-dll.stamp
+make: Leaving directory '/job/source/src/build'
+gyp info ok 
+bd53a1b6d739499ba9ec910c266406e954645cb53d159d09c795ac3b0426d76d  /job/addons/patched.node
+bd53a1b6d739499ba9ec910c266406e954645cb53d159d09c795ac3b0426d76d  /job/addons/published.node
+bd53a1b6d739499ba9ec910c266406e954645cb53d159d09c795ac3b0426d76d  /job/addons/stock.node
+1ab2bcc62a89a65eafc43b0aeb41a59719f57a238d2f904c1d102e708c0fe57a  node_modules/@img/sharp-libvips-linuxmusl-x64/lib/libvips-cpp.so.8.18.8
+540.6M	/job

@@ -1,0 +1,75 @@
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.20/main/x86_64/APKINDEX.tar.gz
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.20/community/x86_64/APKINDEX.tar.gz
+(1/19) Upgrading musl (1.2.5-r1 -> 1.2.5-r4)
+(2/19) Installing jansson (2.14-r4)
+(3/19) Installing zstd-libs (1.5.6-r0)
+(4/19) Installing binutils (2.42-r1)
+(5/19) Installing libexpat (2.8.1-r0)
+(6/19) Installing brotli-libs (1.1.0-r2)
+(7/19) Installing libbz2 (1.0.8-r6)
+(8/19) Installing libpng (1.6.57-r0)
+(9/19) Installing freetype (2.13.2-r0)
+(10/19) Installing fontconfig (2.15.0-r1)
+(11/19) Installing libgomp (13.2.1_git20240309-r1)
+(12/19) Installing libatomic (13.2.1_git20240309-r1)
+(13/19) Installing gmp (6.3.0-r1)
+(14/19) Installing isl26 (0.26-r1)
+(15/19) Installing mpfr4 (4.2.1-r0)
+(16/19) Installing mpc1 (1.3.1-r1)
+(17/19) Installing gcc (13.2.1_git20240309-r1)
+(18/19) Installing jemalloc (5.3.0-r4)
+(19/19) Installing musl-dev (1.2.5-r4)
+Executing busybox-1.36.1-r29.trigger
+OK: 161 MiB in 34 packages
+WARNING: opening from cache https://dl-cdn.alpinelinux.org/alpine/v3.20/main: No such file or directory
+WARNING: opening from cache https://dl-cdn.alpinelinux.org/alpine/v3.20/community: No such file or directory
+fontconfig-2.15.0-r1 x86_64 {fontconfig} (MIT) [installed]
+jemalloc-5.3.0-r4 x86_64 {jemalloc} (BSD-2-Clause) [installed]
+musl-1.2.5-r4 x86_64 {musl} (MIT) [installed]
+fontconfig match: /job/xdg/fonts/NotoSans-Regular.ttf
+    74: 0000000000017733   132 FUNC    GLOBAL DEFAULT   11 mallctl
+   104: 0000000000013043   163 FUNC    GLOBAL DEFAULT   11 malloc
+
+ELF linuxmusl-x64 stock
+bd53a1b6d739499ba9ec910c266406e954645cb53d159d09c795ac3b0426d76d  node_modules/@img/sharp-linuxmusl-x64/lib/sharp-linuxmusl-x64-0.35.6.node
+  GNU_RELRO      0x047f98 0x0000000000048f98 0x0000000000048f98 0x001068 0x001068 R   0x1
+ 0x0000000000000001 (NEEDED)             Shared library: [libvips-cpp.so.8.18.8]
+ 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.musl-x86_64.so.1]
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW NODELETE
+Relocation section '.rela.dyn' at offset 0xdf78 contains 123 entries:
+0000000000049f78  0000009700000006 R_X86_64_GLOB_DAT      0000000000000000 mallctl + 0
+   151: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND mallctl
+
+Probe linuxmusl-x64 stock absent
+{"platform":"linuxmusl-x64","build":"stock","mode":"absent","node":"v22.16.0","preload":null,"jemalloc":null,"malloc":"/lib/ld-musl-x86_64.so.1","detected":false,"concurrency":6,"availableParallelism":6,"load":"ok","image":"jpeg 4x2","addon":"/job/source/node_modules/@img/sharp-linuxmusl-x64/lib/sharp-linuxmusl-x64-0.35.6.node","sha256":"bd53a1b6d739499ba9ec910c266406e954645cb53d159d09c795ac3b0426d76d","vips":"/job/source/node_modules/@img/sharp-libvips-linuxmusl-x64/lib/libvips-cpp.so.8.18.8","vipsVersion":"8.18.8"}
+
+Probe linuxmusl-x64 stock preload
+{"platform":"linuxmusl-x64","build":"stock","mode":"preload","node":"v22.16.0","preload":"/usr/lib/libjemalloc.so.2","jemalloc":"/usr/lib/libjemalloc.so.2","malloc":"/usr/lib/libjemalloc.so.2","detected":true,"concurrency":6,"availableParallelism":6,"load":"ok","image":"jpeg 4x2","addon":"/job/source/node_modules/@img/sharp-linuxmusl-x64/lib/sharp-linuxmusl-x64-0.35.6.node","sha256":"bd53a1b6d739499ba9ec910c266406e954645cb53d159d09c795ac3b0426d76d","vips":"/job/source/node_modules/@img/sharp-libvips-linuxmusl-x64/lib/libvips-cpp.so.8.18.8","vipsVersion":"8.18.8"}
+
+ELF linuxmusl-x64 patched
+bd53a1b6d739499ba9ec910c266406e954645cb53d159d09c795ac3b0426d76d  node_modules/@img/sharp-linuxmusl-x64/lib/sharp-linuxmusl-x64-0.35.6.node
+  GNU_RELRO      0x047f98 0x0000000000048f98 0x0000000000048f98 0x001068 0x001068 R   0x1
+ 0x0000000000000001 (NEEDED)             Shared library: [libvips-cpp.so.8.18.8]
+ 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.musl-x86_64.so.1]
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW NODELETE
+Relocation section '.rela.dyn' at offset 0xdf78 contains 123 entries:
+0000000000049f78  0000009700000006 R_X86_64_GLOB_DAT      0000000000000000 mallctl + 0
+   151: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND mallctl
+
+Probe linuxmusl-x64 patched absent
+{"platform":"linuxmusl-x64","build":"patched","mode":"absent","node":"v22.16.0","preload":null,"jemalloc":null,"malloc":"/lib/ld-musl-x86_64.so.1","detected":false,"concurrency":6,"availableParallelism":6,"load":"ok","image":"jpeg 4x2","addon":"/job/source/node_modules/@img/sharp-linuxmusl-x64/lib/sharp-linuxmusl-x64-0.35.6.node","sha256":"bd53a1b6d739499ba9ec910c266406e954645cb53d159d09c795ac3b0426d76d","vips":"/job/source/node_modules/@img/sharp-libvips-linuxmusl-x64/lib/libvips-cpp.so.8.18.8","vipsVersion":"8.18.8"}
+
+Probe linuxmusl-x64 patched preload
+{"platform":"linuxmusl-x64","build":"patched","mode":"preload","node":"v22.16.0","preload":"/usr/lib/libjemalloc.so.2","jemalloc":"/usr/lib/libjemalloc.so.2","malloc":"/usr/lib/libjemalloc.so.2","detected":true,"concurrency":6,"availableParallelism":6,"load":"ok","image":"jpeg 4x2","addon":"/job/source/node_modules/@img/sharp-linuxmusl-x64/lib/sharp-linuxmusl-x64-0.35.6.node","sha256":"bd53a1b6d739499ba9ec910c266406e954645cb53d159d09c795ac3b0426d76d","vips":"/job/source/node_modules/@img/sharp-libvips-linuxmusl-x64/lib/libvips-cpp.so.8.18.8","vipsVersion":"8.18.8"}
+
+readelf -Wd musl stock dynamic binding tags
+ 0x0000000000000018 (BIND_NOW)           
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW NODELETE
+
+readelf -Wd musl patched dynamic binding tags
+ 0x0000000000000018 (BIND_NOW)           
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW NODELETE
