@@ -1,0 +1,27 @@
+From 2991c4e566101366d0e41fdcc52939c2c3a1e378 Mon Sep 17 00:00:00 2001
+From: Dickson <dickson.wu654@gmail.com>
+Date: Wed, 16 Dec 2026 19:45:41 +0000
+Subject: [PATCH] Enable full RELRO for Linux Magick.Native libraries
+
+---
+ src/Magick.Native/CMakeLists.txt | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+diff --git a/src/Magick.Native/CMakeLists.txt b/src/Magick.Native/CMakeLists.txt
+index 9b42a4b..74cdd78 100644
+--- a/src/Magick.Native/CMakeLists.txt
++++ b/src/Magick.Native/CMakeLists.txt
+@@ -113,6 +113,10 @@ endif()
+ 
+ set_target_properties(${LIBRARY_NAME} PROPERTIES LINKER_LANGUAGE CXX)
+ 
++if (PLATFORM STREQUAL "LINUX")
++    set_property(TARGET ${LIBRARY_NAME} APPEND_STRING PROPERTY LINK_FLAGS " -Wl,-z,relro,-z,now")
++endif()
++
+ target_link_libraries(
+     ${LIBRARY_NAME}
+ 
+-- 
+2.43.0
+

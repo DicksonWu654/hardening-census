@@ -1,0 +1,54 @@
+  Determining projects to restore...
+  Restored /trial/diffengine/src/DiffEngineViewer.Linux/DiffEngineViewer.Linux.csproj (in 2.09 sec).
+  Restored /trial/diffengine/src/DiffEngineViewer.Windows/DiffEngineViewer.Windows.csproj (in 475 ms).
+  Restored /trial/diffengine/src/DiffEngineTray.Core/DiffEngineTray.Core.csproj (in 3.89 sec).
+  Restored /trial/diffengine/src/DiffEngineViewer.Mac/DiffEngineViewer.Mac.csproj (in 6 ms).
+  Restored /trial/diffengine/src/DiffEngineViewer.Documents/DiffEngineViewer.Documents.csproj (in 43.83 sec).
+  Restored /trial/diffengine/src/DiffEngineViewer.Tests/DiffEngineViewer.Tests.csproj (in 45.12 sec).
+  Restored /trial/diffengine/src/DiffEngineViewer.Benchmarks/DiffEngineViewer.Benchmarks.csproj (in 13.21 sec).
+  Restored /trial/diffengine/src/DiffEngineTray.Mac/DiffEngineTray.Mac.csproj (in 18.07 sec).
+  Restored /trial/diffengine/src/DiffEngineTray.Core.Tests/DiffEngineTray.Core.Tests.csproj (in 7 ms).
+  Restored /trial/diffengine/src/DiffEngineTray.Linux/DiffEngineTray.Linux.csproj (in 17.07 sec).
+  Restored /trial/diffengine/src/DiffEngineViewer/DiffEngineViewer.csproj (in 1.33 min).
+  Restored /trial/diffengine/src/DiffEngine.Benchmarks/DiffEngine.Benchmarks.csproj (in 3 ms).
+  Restored /trial/diffengine/src/DiffEngine.Tests/DiffEngine.Tests.csproj (in 887 ms).
+  Restored /trial/diffengine/src/DiffEngine/DiffEngine.csproj (in 13.06 sec).
+  Restored /trial/diffengine/src/DiffEngine.AotTests/DiffEngine.AotTests.csproj (in 15 sec).
+/root/.nuget/packages/verify/33.8.0/buildTransitive/Verify.targets(188,5): SponsorCheck message SC031: Exemption claimed. Package 'Verify': Verify_SponsorshipExemption="OpenSource" property is set until 2027-08. Publisher's exemption criteria: Open source projects that do not generate revenue are exempt. Voluntary donations and sponsorships are not revenue. See: https://github.com/SimonCropp/SponsorCheck/blob/main/docs/VerifierDiagnosticCodes.md#sc031
+/root/.nuget/packages/morph/1.33.3/buildTransitive/Morph.targets(188,5): SponsorCheck message SC031: Exemption claimed. Package 'Morph': Papyrine_SponsorshipExemption="OpenSource" property is set until 2027-08. Publisher's exemption criteria: Open source projects that do not generate revenue are exempt. Voluntary donations and sponsorships are not revenue. See: https://github.com/SimonCropp/SponsorCheck/blob/main/docs/VerifierDiagnosticCodes.md#sc031
+  DiffEngineViewer.Documents -> /trial/diffengine/src/DiffEngineViewer.Documents/bin/Release/net11.0/DiffEngineViewer.Documents.dll
+  DiffEngineViewer -> /trial/diffengine/src/DiffEngineViewer/bin/Release/net11.0/DiffEngineViewer.Core.dll
+  DiffEngineViewer.Mac -> /trial/diffengine/src/DiffEngineViewer.Mac/bin/Release/net11.0/DiffEngineViewer.dll
+/root/.nuget/packages/squash/2.2.0/build/Squash.targets(175,5): Squash message Squash008: InternalsVisibleTo ignored. Internal types and members of 'DiffEngine' that only DiffEngine.Benchmarks, DiffEngine.Tests, DiffEngineTray, DiffEngineTray.Core, DiffEngineTray.Core.Tests, DiffEngineTray.Tests, DiffEngineViewer.Tests, VersionTests would use have been removed, except in DiffEngine, which Squash_InternalNamespacesToKeep keeps whole. Set Squash_InternalsVisibleTo to Honor to keep every internal. See: https://github.com/SimonCropp/Squash/blob/main/docs/DiagnosticCodes.md#squash008 [/trial/diffengine/src/DiffEngine/DiffEngine.csproj::TargetFramework=net6.0]
+  DiffEngine -> /trial/diffengine/src/DiffEngine/bin/Release/net6.0/DiffEngine.dll
+  DiffEngineViewer.Benchmarks -> /trial/diffengine/src/DiffEngineViewer.Benchmarks/bin/Release/net11.0/DiffEngineViewer.Benchmarks.dll
+  DiffEngineViewer.Windows -> /trial/diffengine/src/DiffEngineViewer.Windows/bin/Release/net11.0/DiffEngineViewer.dll
+  Successfully created package '/trial/diffengine/src/../nugets/DiffEngineViewer.Windows.21.2.2.nupkg'.
+/root/.nuget/packages/squash/2.2.0/build/Squash.targets(175,5): Squash message Squash008: InternalsVisibleTo ignored. Internal types and members of 'DiffEngine' that only DiffEngine.Benchmarks, DiffEngine.Tests, DiffEngineTray, DiffEngineTray.Core, DiffEngineTray.Core.Tests, DiffEngineTray.Tests, DiffEngineViewer.Tests, VersionTests would use have been removed, except in DiffEngine, which Squash_InternalNamespacesToKeep keeps whole. Set Squash_InternalsVisibleTo to Honor to keep every internal. See: https://github.com/SimonCropp/Squash/blob/main/docs/DiagnosticCodes.md#squash008 [/trial/diffengine/src/DiffEngine/DiffEngine.csproj::TargetFramework=net7.0]
+  DiffEngine -> /trial/diffengine/src/DiffEngine/bin/Release/net7.0/DiffEngine.dll
+  Successfully created package '/trial/diffengine/src/../nugets/DiffEngineViewer.Mac.21.2.2.nupkg'.
+  DiffEngineViewer.Linux -> /trial/diffengine/src/DiffEngineViewer.Linux/bin/Release/net11.0/DiffEngineViewer.dll
+/root/.nuget/packages/squash/2.2.0/build/Squash.targets(175,5): Squash message Squash008: InternalsVisibleTo ignored. Internal types and members of 'DiffEngine' that only DiffEngine.Benchmarks, DiffEngine.Tests, DiffEngineTray, DiffEngineTray.Core, DiffEngineTray.Core.Tests, DiffEngineTray.Tests, DiffEngineViewer.Tests, VersionTests would use have been removed, except in DiffEngine, which Squash_InternalNamespacesToKeep keeps whole. Set Squash_InternalsVisibleTo to Honor to keep every internal. See: https://github.com/SimonCropp/Squash/blob/main/docs/DiagnosticCodes.md#squash008 [/trial/diffengine/src/DiffEngine/DiffEngine.csproj::TargetFramework=net8.0]
+  DiffEngine -> /trial/diffengine/src/DiffEngine/bin/Release/net8.0/DiffEngine.dll
+  Successfully created package '/trial/diffengine/src/../nugets/DiffEngineViewer.Linux.21.2.2.nupkg'.
+/root/.nuget/packages/squash/2.2.0/build/Squash.targets(175,5): Squash message Squash008: InternalsVisibleTo ignored. Internal types and members of 'DiffEngine' that only DiffEngine.Benchmarks, DiffEngine.Tests, DiffEngineTray, DiffEngineTray.Core, DiffEngineTray.Core.Tests, DiffEngineTray.Tests, DiffEngineViewer.Tests, VersionTests would use have been removed, except in DiffEngine, which Squash_InternalNamespacesToKeep keeps whole. Set Squash_InternalsVisibleTo to Honor to keep every internal. See: https://github.com/SimonCropp/Squash/blob/main/docs/DiagnosticCodes.md#squash008 [/trial/diffengine/src/DiffEngine/DiffEngine.csproj::TargetFramework=net10.0]
+  DiffEngine -> /trial/diffengine/src/DiffEngine/bin/Release/net10.0/DiffEngine.dll
+/root/.nuget/packages/squash/2.2.0/build/Squash.targets(175,5): Squash message Squash008: InternalsVisibleTo ignored. Internal types and members of 'DiffEngine' that only DiffEngine.Benchmarks, DiffEngine.Tests, DiffEngineTray, DiffEngineTray.Core, DiffEngineTray.Core.Tests, DiffEngineTray.Tests, DiffEngineViewer.Tests, VersionTests would use have been removed, except in DiffEngine, which Squash_InternalNamespacesToKeep keeps whole. Set Squash_InternalsVisibleTo to Honor to keep every internal. See: https://github.com/SimonCropp/Squash/blob/main/docs/DiagnosticCodes.md#squash008 [/trial/diffengine/src/DiffEngine/DiffEngine.csproj::TargetFramework=net11.0]
+  DiffEngine -> /trial/diffengine/src/DiffEngine/bin/Release/net11.0/DiffEngine.dll
+  DiffEngine.Benchmarks -> /trial/diffengine/src/DiffEngine.Benchmarks/bin/Release/net11.0/DiffEngine.Benchmarks.dll
+  DiffEngine.Tests -> /trial/diffengine/src/DiffEngine.Tests/bin/Release/net11.0/DiffEngine.Tests.dll
+/root/.nuget/packages/squash/2.2.0/build/Squash.targets(175,5): Squash message Squash008: InternalsVisibleTo ignored. Internal types and members of 'DiffEngine' that only DiffEngine.Benchmarks, DiffEngine.Tests, DiffEngineTray, DiffEngineTray.Core, DiffEngineTray.Core.Tests, DiffEngineTray.Tests, DiffEngineViewer.Tests, VersionTests would use have been removed, except in DiffEngine, which Squash_InternalNamespacesToKeep keeps whole. Set Squash_InternalsVisibleTo to Honor to keep every internal. See: https://github.com/SimonCropp/Squash/blob/main/docs/DiagnosticCodes.md#squash008 [/trial/diffengine/src/DiffEngine/DiffEngine.csproj::TargetFramework=net9.0]
+  DiffEngine -> /trial/diffengine/src/DiffEngine/bin/Release/net9.0/DiffEngine.dll
+  DiffEngineViewer.Tests -> /trial/diffengine/src/DiffEngineViewer.Tests/bin/Release/net11.0/DiffEngineViewer.Tests.dll
+  DiffEngine.AotTests -> /trial/diffengine/src/DiffEngine.AotTests/bin/Release/net11.0/win-x64/DiffEngine.AotTests.dll
+  DiffEngineTray.Core -> /trial/diffengine/src/DiffEngineTray.Core/bin/Release/net11.0/DiffEngineTray.Core.dll
+  DiffEngineTray.Core.Tests -> /trial/diffengine/src/DiffEngineTray.Core.Tests/bin/Release/net11.0/DiffEngineTray.Core.Tests.dll
+  DiffEngineTray.Mac -> /trial/diffengine/src/DiffEngineTray.Mac/bin/Release/net11.0/DiffEngineTray.dll
+  DiffEngineTray.Linux -> /trial/diffengine/src/DiffEngineTray.Linux/bin/Release/net11.0/DiffEngineTray.dll
+  Successfully created package '/trial/diffengine/src/../nugets/DiffEngine.21.2.2.nupkg'.
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:02:49.31

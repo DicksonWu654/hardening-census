@@ -1,0 +1,369 @@
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           Advanced Micro Devices X86-64
+  Version:                           0x1
+  Entry point address:               0x18980
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          2042968 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         9
+  Size of section headers:           64 (bytes)
+  Number of section headers:         29
+  Section header string table index: 28
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x0152c0 0x0152c0 R   0x1000
+  LOAD           0x016000 0x0000000000016000 0x0000000000016000 0x13ee4d 0x13ee4d R E 0x1000
+  LOAD           0x155000 0x0000000000155000 0x0000000000155000 0x06c954 0x06c954 R   0x1000
+  LOAD           0x1c1bd0 0x00000000001c2bd0 0x00000000001c2bd0 0x006478 0x006cd0 RW  0x1000
+  DYNAMIC        0x1c2ce0 0x00000000001c3ce0 0x00000000001c3ce0 0x0001f0 0x0001f0 RW  0x8
+  NOTE           0x000238 0x0000000000000238 0x0000000000000238 0x000024 0x000024 R   0x4
+  GNU_EH_FRAME   0x193f48 0x0000000000193f48 0x0000000000193f48 0x0061f4 0x0061f4 R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x10
+  GNU_RELRO      0x1c1bd0 0x00000000001c2bd0 0x00000000001c2bd0 0x001430 0x001430 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .note.gnu.build-id .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rela.dyn .rela.plt 
+   01     .init .plt .plt.got .text .fini 
+   02     .rodata .eh_frame_hdr .eh_frame 
+   03     .init_array .fini_array .data.rel.ro .dynamic .got .got.plt .data .bss 
+   04     .dynamic 
+   05     .note.gnu.build-id 
+   06     .eh_frame_hdr 
+   07     
+   08     .init_array .fini_array .data.rel.ro .dynamic .got 
+
+Dynamic section at offset 0x1c2ce0 contains 27 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libgit2-5853918.so.1.8]
+ 0x000000000000000c (INIT)               0x16000
+ 0x000000000000000d (FINI)               0x154e44
+ 0x0000000000000019 (INIT_ARRAY)         0x1c2bd0
+ 0x000000000000001b (INIT_ARRAYSZ)       8 (bytes)
+ 0x000000000000001a (FINI_ARRAY)         0x1c2bd8
+ 0x000000000000001c (FINI_ARRAYSZ)       8 (bytes)
+ 0x000000006ffffef5 (GNU_HASH)           0x260
+ 0x0000000000000005 (STRTAB)             0x8388
+ 0x0000000000000006 (SYMTAB)             0x1d58
+ 0x000000000000000a (STRSZ)              22596 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x1c4000
+ 0x0000000000000002 (PLTRELSZ)           15816 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0x114f8
+ 0x0000000000000007 (RELA)               0xe510
+ 0x0000000000000008 (RELASZ)             12264 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000006ffffffe (VERNEED)            0xe450
+ 0x000000006fffffff (VERNEEDNUM)         3
+ 0x000000006ffffff0 (VERSYM)             0xdbcc
+ 0x000000006ffffff9 (RELACOUNT)          489
+ 0x0000000000000000 (NULL)               0x0
+
+Version symbols section '.gnu.version' contains 1090 entries:
+ Addr: 0x000000000000dbcc  Offset: 0x00dbcc  Link: 3 (.dynsym)
+  000:   0 (*local*)       2 (GLIBC_2.3)     3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  004:   4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)
+  008:   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  00c:   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   0 (*local*)    
+  010:   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  014:   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  018:   5 (GLIBC_2.17)    4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)
+  01c:   6 (GLIBC_2.3.2)   7 (GLIBC_2.25)    3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  020:   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  024:   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  028:   4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  02c:   4 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  030:   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)
+  034:   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  038:   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  03c:   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  040:   3 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  044:   6 (GLIBC_2.3.2)   4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)
+  048:   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  04c:   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   0 (*local*)       3 (GLIBC_2.2.5)
+  050:   3 (GLIBC_2.2.5)   2 (GLIBC_2.3)     8 (GLIBC_2.14)    3 (GLIBC_2.2.5)
+  054:   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   9 (GLIBC_2.8)     3 (GLIBC_2.2.5)
+  058:   6 (GLIBC_2.3.2)   3 (GLIBC_2.2.5)   a (GLIBC_2.2.5)   4 (GLIBC_2.2.5)
+  05c:   4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  060:   4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   a (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  064:   3 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  068:   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  06c:   3 (GLIBC_2.2.5)   6 (GLIBC_2.3.2)   4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  070:   3 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  074:   3 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)
+  078:   3 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  07c:   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  080:   0 (*local*)       3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  084:   a (GLIBC_2.2.5)   4 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)
+  088:   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   4 (GLIBC_2.2.5)
+  08c:   a (GLIBC_2.2.5)   2 (GLIBC_2.3)     2 (GLIBC_2.3)     3 (GLIBC_2.2.5)
+  090:   3 (GLIBC_2.2.5)   3 (GLIBC_2.2.5)   1 (*global*)      1 (*global*)   
+  094:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  098:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  09c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0a0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0a4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0a8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0ac:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0b0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0b4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0b8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0bc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0c0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0c4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0c8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0cc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0d0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0d4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0d8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0dc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0e0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0e4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0e8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0ec:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0f0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0f4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0f8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  0fc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  100:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  104:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  108:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  10c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  110:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  114:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  118:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  11c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  120:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  124:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  128:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  12c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  130:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  134:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  138:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  13c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  140:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  144:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  148:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  14c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  150:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  154:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  158:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  15c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  160:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  164:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  168:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  16c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  170:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  174:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  178:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  17c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  180:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  184:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  188:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  18c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  190:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  194:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  198:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  19c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1a0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1a4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1a8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1ac:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1b0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1b4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1b8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1bc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1c0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1c4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1c8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1cc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1d0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1d4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1d8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1dc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1e0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1e4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1e8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1ec:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1f0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1f4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1f8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  1fc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  200:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  204:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  208:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  20c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  210:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  214:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  218:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  21c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  220:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  224:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  228:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  22c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  230:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  234:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  238:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  23c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  240:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  244:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  248:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  24c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  250:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  254:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  258:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  25c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  260:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  264:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  268:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  26c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  270:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  274:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  278:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  27c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  280:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  284:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  288:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  28c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  290:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  294:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  298:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  29c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2a0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2a4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2a8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2ac:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2b0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2b4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2b8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2bc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2c0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2c4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2c8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2cc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2d0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2d4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2d8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2dc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2e0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2e4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2e8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2ec:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2f0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2f4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2f8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  2fc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  300:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  304:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  308:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  30c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  310:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  314:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  318:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  31c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  320:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  324:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  328:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  32c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  330:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  334:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  338:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  33c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  340:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  344:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  348:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  34c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  350:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  354:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  358:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  35c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  360:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  364:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  368:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  36c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  370:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  374:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  378:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  37c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  380:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  384:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  388:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  38c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  390:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  394:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  398:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  39c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3a0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3a4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3a8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3ac:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3b0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3b4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3b8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3bc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3c0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3c4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3c8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3cc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3d0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3d4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3d8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3dc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3e0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3e4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3e8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3ec:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3f0:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3f4:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3f8:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  3fc:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  400:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  404:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  408:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  40c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  410:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  414:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  418:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  41c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  420:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  424:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  428:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  42c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  430:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  434:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  438:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  43c:   1 (*global*)      1 (*global*)      1 (*global*)      1 (*global*)   
+  440:   1 (*global*)      1 (*global*)   
+
+Version needs section '.gnu.version_r' contains 3 entries:
+ Addr: 0x000000000000e450  Offset: 0x00e450  Link: 4 (.dynstr)
+  000000: Version: 1  File: libdl.so.2  Cnt: 1
+  0x0010:   Name: GLIBC_2.2.5  Flags: none  Version: 10
+  0x0020: Version: 1  File: libpthread.so.0  Cnt: 2
+  0x0030:   Name: GLIBC_2.3.2  Flags: none  Version: 6
+  0x0040:   Name: GLIBC_2.2.5  Flags: none  Version: 4
+  0x0050: Version: 1  File: libc.so.6  Cnt: 6
+  0x0060:   Name: GLIBC_2.8  Flags: none  Version: 9
+  0x0070:   Name: GLIBC_2.14  Flags: none  Version: 8
+  0x0080:   Name: GLIBC_2.25  Flags: none  Version: 7
+  0x0090:   Name: GLIBC_2.17  Flags: none  Version: 5
+  0x00a0:   Name: GLIBC_2.2.5  Flags: none  Version: 3
+  0x00b0:   Name: GLIBC_2.3  Flags: none  Version: 2
+
+String dump of section '.comment':
+  [     0]  GCC: (Debian 10.2.1-6) 10.2.1 20210110
+

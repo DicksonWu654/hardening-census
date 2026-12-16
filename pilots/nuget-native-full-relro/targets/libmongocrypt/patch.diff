@@ -1,0 +1,26 @@
+From 7b1b047d7ebd42580dbc0a1baa9e6505fbfac90a Mon Sep 17 00:00:00 2001
+From: Dickson <dickson.wu654@gmail.com>
+Date: Wed, 16 Dec 2026 19:45:40 +0000
+Subject: [PATCH] Enable full RELRO for libmongocrypt on Linux
+
+---
+ CMakeLists.txt | 3 +++
+ 1 file changed, 3 insertions(+)
+
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index ad7edbb..b3265a2 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -254,6 +254,9 @@ add_subdirectory (kms-message)
+ 
+ # Define mongocrypt library
+ add_library (mongocrypt SHARED ${MONGOCRYPT_SOURCES})
++if (CMAKE_SYSTEM_NAME STREQUAL "Linux")
++   target_link_options (mongocrypt PRIVATE "LINKER:-z,relro,-z,now")
++endif ()
+ target_include_directories (
+    mongocrypt
+    PRIVATE
+-- 
+2.43.0
+

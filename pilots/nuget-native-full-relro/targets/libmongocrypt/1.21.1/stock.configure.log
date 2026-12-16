@@ -1,0 +1,112 @@
+-- The C compiler identification is GNU 10.2.1
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- The CXX compiler identification is GNU 10.2.1
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Using [/trial/mongocrypt/mongo-c-driver-2.5.6] as a sub-project for libbson
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Check if compiler accepts -pthread
+-- Check if compiler accepts -pthread - yes
+-- Found Threads: TRUE
+-- Performing Test HAVE_LLD_LINKER_SUPPORT
+-- Performing Test HAVE_LLD_LINKER_SUPPORT - Failed
+-- Using bundled libbson
+-- Looking for snprintf
+-- Looking for snprintf - found
+-- Performing Test BSON_HAVE_TIMESPEC
+-- Performing Test BSON_HAVE_TIMESPEC - Success
+-- Looking for gmtime_r
+-- Looking for gmtime_r - found
+-- Looking for rand_r
+-- Looking for rand_r - found
+-- Looking for strings.h
+-- Looking for strings.h - found
+-- Looking for strlcpy
+-- Looking for strlcpy - not found
+-- Looking for stdbool.h
+-- Looking for stdbool.h - found
+-- Looking for clock_gettime
+-- Looking for clock_gettime - found
+-- Looking for strnlen
+-- Looking for strnlen - found
+-- Looking for aligned_alloc
+-- Looking for aligned_alloc - not found
+-- Looking for sched_getcpu
+-- Looking for sched_getcpu - not found
+-- libmongoc version (from VERSION_CURRENT file): 2.5.6
+-- Disabling zlib compression
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1w")
+-- libmongoc TLS : OpenSSL
+-- Looking for ASN1_STRING_get0_data
+-- Looking for ASN1_STRING_get0_data - found
+-- Could NOT find SASL2 (missing: SASL2_VERSION SASL2_INCLUDE_DIR SASL2_LIBRARY) (Required is at least version "2.0")
+-- Using SASL backend : NOTFOUND
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Check size of socklen_t
+-- Check size of socklen_t - done
+-- Looking for res_nsearch
+-- Looking for res_nsearch - found
+-- Looking for res_search
+-- Looking for res_search - found
+-- Looking for res_ndestroy
+-- Looking for res_ndestroy - not found
+-- Looking for res_nclose
+-- Looking for res_nclose - found
+-- Detected parameters: accept (int, struct sockaddr *, socklen_t *)
+-- Performing Test MONGOC_HAVE_SS_FAMILY
+-- Performing Test MONGOC_HAVE_SS_FAMILY - Success
+-- SASL disabled
+-- Enabling utf8proc (bundled)
+-- Adding -fPIC to compilation of mongoc_static components
+-- Build files generated for:
+-- 	build system: Unix Makefiles
+-- The following features have been enabled:
+
+ * TLS, for secure network communication (OpenSSL)
+ * Cryptography, cryptographic primitives (OpenSSL)
+
+-- The following features have been disabled:
+
+ * AWS Authentication, authenticate with MongoDB servers using credentials from AWS instance metadata. (Manually disabled)
+ * SASL Authentication, authenticate with MongoDB servers using SASL: “Simple Authentication and Security Layer” (NOTFOUND)
+
+-- Obtaining Intel Decimal FP library: /trial/mongocrypt/stock/third-party/IntelRDFPMathLib20U2.tar.xz
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - found
+Building with no native crypto, hooks MUST be supplied with mongocrypt_setopt_crypto_hooks
+-- Storing BUILD_VERSION 1.21.1 in file VERSION_CURRENT for later use
+-- Looking for strings.h
+-- Looking for strings.h - found
+-- Looking for gmtime_r
+-- Looking for gmtime_r - found
+Detected byte order: little endian
+Adding -fPIC to compilation of kms_message_static components
+test_kms_azure_online target disabled: Not building with native crypto.
+compiling with version map to version and hide bson symbols
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+Adding -fPIC to compilation of mongocrypt_static components
+-- Generating a stubbed crypt_shared dynamic library for use in testing.
+-- Provide a MONGOCRYPT_TESTING_CRYPT_SHARED_FILE=<filepath> to provide a crypt_shared for use in testing
+-- Configuring done (2.5s)
+-- Generating done (0.3s)
+-- Build files have been written to: /trial/mongocrypt/stock/build

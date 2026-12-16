@@ -1,0 +1,49 @@
+xUnit.net v3 In-Process Runner v4.0.4+bc682a7565 (64-bit .NET 10.0.16)
+[37m  Discovering: Magick.NET.Core.Tests
+[0m[37m  Discovered:  Magick.NET.Core.Tests
+[0m[37m  Starting:    Magick.NET.Core.Tests
+[0m[37m  Finished:    Magick.NET.Core.Tests (ID = '9d7a26c365e5991685b5e808580e27083b4ea9ba861664a11e4c9659544237f2')
+[0m[37m=== TEST EXECUTION SUMMARY ===
+[0m[37m   Magick.NET.Core.Tests  Total: 333, Errors: 0, Failed: 0, Skipped: 0, Not Run: 0, Time: 0.218s
+[0m[0mxUnit.net v3 In-Process Runner v4.0.4+bc682a7565 (64-bit .NET 10.0.16)
+[37m  Discovering: Magick.NET.Tests
+[0m[37m  Discovered:  Magick.NET.Tests
+[0m[37m  Starting:    Magick.NET.Tests
+[0m[93m    Magick.NET.Tests.MagickImageTests+TheReadMethod+WithFileName.ShouldReadAIFromNonSeekableStream [SKIP]
+[0m[37m      Ghostscript is not available
+[0m[93m    Magick.NET.Tests.ConfigurationFilesTests+TheNativeResources.ShouldBeEmbeddedInTheNativeLibrary [SKIP]
+[0m[37m      The embedded resources are only available on Windows.
+[0m[93m    Magick.NET.Tests.MagickImageTests+TheThresholdMethod.ShouldThrowExceptionOn32BitPlatformWhenChannelIsTooHigh [SKIP]
+[0m[37m      Runtime is not 32 bit
+[0m[93m    Magick.NET.Tests.PdfInfoTests+TheCreateMethod+WithFileName.ShouldThrowExceptionWhenFileIsPng [SKIP]
+[0m[37m      Ghostscript is not available
+[0m[93m    Magick.NET.Tests.TheTiffCoder.ShouldBeAbleToUseTheSpecifiedCompression(compression: WebP) [SKIP]
+[0m[37m      WebP compression is not yet supported on this platform.
+[0m[93m    Magick.NET.Tests.PdfInfoTests+ThePageCountProperty.ShouldReturnTheNumberOfPagesForPasswordProtectedFile [SKIP]
+[0m[37m      Ghostscript is not available
+[0m[93m    Magick.NET.Tests.PdfInfoTests+ThePageCountProperty.ShouldReturnTheNumberOfPages [SKIP]
+[0m[37m      Ghostscript is not available
+[0m[93m    Magick.NET.Tests.Coders.TheEmfCoder.ShouldDecodeTheImage [SKIP]
+[0m[37m      File can only be read on Windows.
+[0m[93m    Magick.NET.Tests.PdfReadDefinesTests+TheFitPageProperty.ShouldLimitTheDimensions [SKIP]
+[0m[37m      Ghostscript is not available
+[0m[93m    Magick.NET.Tests.ThePdfCoder.ShouldReturnTheCorrectFormatForAiFile [SKIP]
+[0m[37m      Ghostscript is not available
+[0m[93m    Magick.NET.Tests.ThePdfCoder.ShouldReadFileMultithreadedCorrectly [SKIP]
+[0m[37m      Ghostscript is not available
+[0m[93m    Magick.NET.Tests.TheEpsCoder.ShouldReadTwoImages [SKIP]
+[0m[37m      Ghostscript is not available
+[0m[93m    Magick.NET.Tests.TheEpsCoder.ShouldReadClipPathsInTiffPreview [SKIP]
+[0m[37m      Ghostscript is not available
+[0m[93m    Magick.NET.Tests.TheEpsCoder.ShouldReadMonoChromeImageWhenUseMonochromeIsTrue [SKIP]
+[0m[37m      Ghostscript is not available
+[0m[93m    Magick.NET.Tests.PdfReadDefinesTests+ThePasswordProperty.ShouldNotBeAbleToOpenFileWithNullPassword [SKIP]
+[0m[37m      Ghostscript is not available
+[0m[93m    Magick.NET.Tests.PdfReadDefinesTests+ThePasswordProperty.ShouldUseThePasswordToReadTheImage [SKIP]
+[0m[37m      Ghostscript is not available
+[0m[93m    Magick.NET.Tests.ResourceLimitsTests+TheTrimMemoryMethod.ShouldThrowExceptionOnWindows [SKIP]
+[0m[37m      Will only throw exception on Windows.
+[0m[37m  Finished:    Magick.NET.Tests (ID = '7263d013dc6121a1889a73b40c3103fb9801d56f9c6df7babfdb6025911a1b9d')
+[0m[37m=== TEST EXECUTION SUMMARY ===
+[0m[37m   Magick.NET.Tests  Total: 3724, Errors: 0, Failed: 0, Skipped: 17, Not Run: 0, Time: 11.646s
+[0m[0m

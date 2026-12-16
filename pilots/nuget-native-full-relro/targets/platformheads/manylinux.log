@@ -1,0 +1,211 @@
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  785G   91G  90% /
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  786G   90G  90% /
+gcc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11)
+GNU ld version 2.41-4.el8_10.1
+ldd (GNU libc) 2.28
+cmake version 4.5.1
+AlmaLinux 8 - BaseOS                             38 MB/s | 127 MB     00:03    
+AlmaLinux 8 - AppStream                          10 MB/s |  37 MB     00:03    
+AlmaLinux 8 - Extras                             37 kB/s |  24 kB     00:00    
+AlmaLinux 8 - PowerTools                        8.7 MB/s | 7.5 MB     00:00    
+Last metadata expiration check: 0:00:01 ago on Wed 16 Dec 2026 08:03:28 PM UTC.
+Package pkgconf-pkg-config-1.4.2-1.el8.x86_64 is already installed.
+Package libX11-devel-1.6.8-10.el8_10.x86_64 is already installed.
+Package libXext-devel-1.3.4-1.el8.x86_64 is already installed.
+Package mesa-libGL-devel-23.1.4-4.el8_10.alma.1.x86_64 is already installed.
+Dependencies resolved.
+================================================================================
+ Package               Arch      Version                    Repository     Size
+================================================================================
+Installing:
+ git                   x86_64    2.43.7-2.el8_10            appstream      92 k
+ libXcursor-devel      x86_64    1.1.15-3.el8               appstream      29 k
+ libXi-devel           x86_64    1.7.10-4.el8_10            appstream     111 k
+ libXinerama-devel     x86_64    1.1.4-1.el8                appstream      14 k
+ libXrandr-devel       x86_64    1.5.2-1.el8                appstream      26 k
+ libxkbcommon-devel    x86_64    0.9.1-1.el8                appstream      60 k
+ ninja-build           x86_64    1.8.2-1.el8                powertools    138 k
+ wayland-devel         x86_64    1.21.0-1.el8               appstream     155 k
+Installing dependencies:
+ git-core              x86_64    2.43.7-2.el8_10            appstream      11 M
+ git-core-doc          noarch    2.43.7-2.el8_10            appstream     3.1 M
+ libXcursor            x86_64    1.1.15-3.el8               appstream      36 k
+ libXfixes-devel       x86_64    5.0.3-7.el8                appstream      19 k
+ libXi                 x86_64    1.7.10-4.el8_10            appstream      48 k
+ libXinerama           x86_64    1.1.4-1.el8                appstream      15 k
+ libXrandr             x86_64    1.5.2-1.el8                appstream      33 k
+ libedit               x86_64    3.1-23.20170329cvs.el8     baseos        102 k
+ libffi-devel          x86_64    3.1-24.el8                 baseos         28 k
+ libwayland-cursor     x86_64    1.21.0-1.el8               appstream      25 k
+ libwayland-egl        x86_64    1.21.0-1.el8               appstream      18 k
+ openssh               x86_64    8.0p1-35.el8_10            baseos        530 k
+ openssh-clients       x86_64    8.0p1-35.el8_10            baseos        676 k
+ perl-Error            noarch    1:0.17025-2.el8            appstream      46 k
+ perl-Git              noarch    2.43.7-2.el8_10            appstream      78 k
+ perl-TermReadKey      x86_64    2.37-7.el8                 appstream      40 k
+ vim-filesystem        noarch    2:8.0.1763-34.el8_10       appstream      52 k
+
+Transaction Summary
+================================================================================
+Install  25 Packages
+
+Total download size: 16 M
+Installed size: 52 M
+Downloading Packages:
+(1/25): libffi-devel-3.1-24.el8.x86_64.rpm      147 kB/s |  28 kB     00:00    
+(2/25): libedit-3.1-23.20170329cvs.el8.x86_64.r 369 kB/s | 102 kB     00:00    
+(3/25): git-2.43.7-2.el8_10.x86_64.rpm          885 kB/s |  92 kB     00:00    
+(4/25): openssh-8.0p1-35.el8_10.x86_64.rpm      1.2 MB/s | 530 kB     00:00    
+(5/25): openssh-clients-8.0p1-35.el8_10.x86_64. 2.1 MB/s | 676 kB     00:00    
+(6/25): libXcursor-1.1.15-3.el8.x86_64.rpm      295 kB/s |  36 kB     00:00    
+(7/25): git-core-doc-2.43.7-2.el8_10.noarch.rpm 7.5 MB/s | 3.1 MB     00:00    
+(8/25): libXcursor-devel-1.1.15-3.el8.x86_64.rp 111 kB/s |  29 kB     00:00    
+(9/25): libXfixes-devel-5.0.3-7.el8.x86_64.rpm  151 kB/s |  19 kB     00:00    
+(10/25): libXi-1.7.10-4.el8_10.x86_64.rpm       279 kB/s |  48 kB     00:00    
+(11/25): libXi-devel-1.7.10-4.el8_10.x86_64.rpm 726 kB/s | 111 kB     00:00    
+(12/25): libXinerama-1.1.4-1.el8.x86_64.rpm     114 kB/s |  15 kB     00:00    
+(13/25): libXinerama-devel-1.1.4-1.el8.x86_64.r  75 kB/s |  14 kB     00:00    
+(14/25): libXrandr-1.5.2-1.el8.x86_64.rpm       126 kB/s |  33 kB     00:00    
+(15/25): libXrandr-devel-1.5.2-1.el8.x86_64.rpm  98 kB/s |  26 kB     00:00    
+(16/25): libwayland-cursor-1.21.0-1.el8.x86_64. 119 kB/s |  25 kB     00:00    
+(17/25): libwayland-egl-1.21.0-1.el8.x86_64.rpm  58 kB/s |  18 kB     00:00    
+(18/25): libxkbcommon-devel-0.9.1-1.el8.x86_64.  94 kB/s |  60 kB     00:00    
+(19/25): perl-Error-0.17025-2.el8.noarch.rpm    101 kB/s |  46 kB     00:00    
+(20/25): perl-TermReadKey-2.37-7.el8.x86_64.rpm 119 kB/s |  40 kB     00:00    
+(21/25): perl-Git-2.43.7-2.el8_10.noarch.rpm    158 kB/s |  78 kB     00:00    
+(22/25): vim-filesystem-8.0.1763-34.el8_10.noar 352 kB/s |  52 kB     00:00    
+(23/25): git-core-2.43.7-2.el8_10.x86_64.rpm    3.9 MB/s |  11 MB     00:02    
+(24/25): ninja-build-1.8.2-1.el8.x86_64.rpm     201 kB/s | 138 kB     00:00    
+(25/25): wayland-devel-1.21.0-1.el8.x86_64.rpm  133 kB/s | 155 kB     00:01    
+--------------------------------------------------------------------------------
+Total                                           3.8 MB/s |  16 MB     00:04     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Installing       : libXfixes-devel-5.0.3-7.el8.x86_64                    1/25 
+  Installing       : vim-filesystem-2:8.0.1763-34.el8_10.noarch            2/25 
+  Installing       : perl-TermReadKey-2.37-7.el8.x86_64                    3/25 
+  Installing       : perl-Error-1:0.17025-2.el8.noarch                     4/25 
+  Installing       : libwayland-egl-1.21.0-1.el8.x86_64                    5/25 
+  Installing       : libwayland-cursor-1.21.0-1.el8.x86_64                 6/25 
+  Installing       : libXrandr-1.5.2-1.el8.x86_64                          7/25 
+  Installing       : libXinerama-1.1.4-1.el8.x86_64                        8/25 
+  Installing       : libXi-1.7.10-4.el8_10.x86_64                          9/25 
+  Installing       : libXcursor-1.1.15-3.el8.x86_64                       10/25 
+  Running scriptlet: openssh-8.0p1-35.el8_10.x86_64                       11/25 
+  Installing       : openssh-8.0p1-35.el8_10.x86_64                       11/25 
+  Installing       : libffi-devel-3.1-24.el8.x86_64                       12/25 
+  Running scriptlet: libffi-devel-3.1-24.el8.x86_64                       12/25 
+install-info: No such file or directory for /usr/share/info/libffi.info.gz
+
+  Installing       : libedit-3.1-23.20170329cvs.el8.x86_64                13/25 
+  Installing       : openssh-clients-8.0p1-35.el8_10.x86_64               14/25 
+  Installing       : git-core-2.43.7-2.el8_10.x86_64                      15/25 
+  Installing       : git-core-doc-2.43.7-2.el8_10.noarch                  16/25 
+  Installing       : perl-Git-2.43.7-2.el8_10.noarch                      17/25 
+  Installing       : git-2.43.7-2.el8_10.x86_64                           18/25 
+  Installing       : wayland-devel-1.21.0-1.el8.x86_64                    19/25 
+  Installing       : libXcursor-devel-1.1.15-3.el8.x86_64                 20/25 
+  Installing       : libXi-devel-1.7.10-4.el8_10.x86_64                   21/25 
+  Installing       : libXinerama-devel-1.1.4-1.el8.x86_64                 22/25 
+  Installing       : libXrandr-devel-1.5.2-1.el8.x86_64                   23/25 
+  Installing       : ninja-build-1.8.2-1.el8.x86_64                       24/25 
+  Installing       : libxkbcommon-devel-0.9.1-1.el8.x86_64                25/25 
+  Running scriptlet: libxkbcommon-devel-0.9.1-1.el8.x86_64                25/25 
+  Verifying        : libedit-3.1-23.20170329cvs.el8.x86_64                 1/25 
+  Verifying        : libffi-devel-3.1-24.el8.x86_64                        2/25 
+  Verifying        : openssh-8.0p1-35.el8_10.x86_64                        3/25 
+  Verifying        : openssh-clients-8.0p1-35.el8_10.x86_64                4/25 
+  Verifying        : git-2.43.7-2.el8_10.x86_64                            5/25 
+  Verifying        : git-core-2.43.7-2.el8_10.x86_64                       6/25 
+  Verifying        : git-core-doc-2.43.7-2.el8_10.noarch                   7/25 
+  Verifying        : libXcursor-1.1.15-3.el8.x86_64                        8/25 
+  Verifying        : libXcursor-devel-1.1.15-3.el8.x86_64                  9/25 
+  Verifying        : libXfixes-devel-5.0.3-7.el8.x86_64                   10/25 
+  Verifying        : libXi-1.7.10-4.el8_10.x86_64                         11/25 
+  Verifying        : libXi-devel-1.7.10-4.el8_10.x86_64                   12/25 
+  Verifying        : libXinerama-1.1.4-1.el8.x86_64                       13/25 
+  Verifying        : libXinerama-devel-1.1.4-1.el8.x86_64                 14/25 
+  Verifying        : libXrandr-1.5.2-1.el8.x86_64                         15/25 
+  Verifying        : libXrandr-devel-1.5.2-1.el8.x86_64                   16/25 
+  Verifying        : libwayland-cursor-1.21.0-1.el8.x86_64                17/25 
+  Verifying        : libwayland-egl-1.21.0-1.el8.x86_64                   18/25 
+  Verifying        : libxkbcommon-devel-0.9.1-1.el8.x86_64                19/25 
+  Verifying        : perl-Error-1:0.17025-2.el8.noarch                    20/25 
+  Verifying        : perl-Git-2.43.7-2.el8_10.noarch                      21/25 
+  Verifying        : perl-TermReadKey-2.37-7.el8.x86_64                   22/25 
+  Verifying        : vim-filesystem-2:8.0.1763-34.el8_10.noarch           23/25 
+  Verifying        : wayland-devel-1.21.0-1.el8.x86_64                    24/25 
+  Verifying        : ninja-build-1.8.2-1.el8.x86_64                       25/25 
+
+Installed:
+  git-2.43.7-2.el8_10.x86_64                                                    
+  git-core-2.43.7-2.el8_10.x86_64                                               
+  git-core-doc-2.43.7-2.el8_10.noarch                                           
+  libXcursor-1.1.15-3.el8.x86_64                                                
+  libXcursor-devel-1.1.15-3.el8.x86_64                                          
+  libXfixes-devel-5.0.3-7.el8.x86_64                                            
+  libXi-1.7.10-4.el8_10.x86_64                                                  
+  libXi-devel-1.7.10-4.el8_10.x86_64                                            
+  libXinerama-1.1.4-1.el8.x86_64                                                
+  libXinerama-devel-1.1.4-1.el8.x86_64                                          
+  libXrandr-1.5.2-1.el8.x86_64                                                  
+  libXrandr-devel-1.5.2-1.el8.x86_64                                            
+  libedit-3.1-23.20170329cvs.el8.x86_64                                         
+  libffi-devel-3.1-24.el8.x86_64                                                
+  libwayland-cursor-1.21.0-1.el8.x86_64                                         
+  libwayland-egl-1.21.0-1.el8.x86_64                                            
+  libxkbcommon-devel-0.9.1-1.el8.x86_64                                         
+  ninja-build-1.8.2-1.el8.x86_64                                                
+  openssh-8.0p1-35.el8_10.x86_64                                                
+  openssh-clients-8.0p1-35.el8_10.x86_64                                        
+  perl-Error-1:0.17025-2.el8.noarch                                             
+  perl-Git-2.43.7-2.el8_10.noarch                                               
+  perl-TermReadKey-2.37-7.el8.x86_64                                            
+  vim-filesystem-2:8.0.1763-34.el8_10.noarch                                    
+  wayland-devel-1.21.0-1.el8.x86_64                                             
+
+Complete!
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  792G   85G  91% /
+Build deferred: 88219004 KiB free; minimum is 89128960 KiB.
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  794G   82G  91% /
+Build deferred: 85491852 KiB free; minimum is 89128960 KiB.
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  796G   80G  91% /
+Build deferred: 83793748 KiB free; minimum is 89128960 KiB.
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  795G   81G  91% /
+Build deferred: 84238064 KiB free; minimum is 89128960 KiB.
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  791G   85G  91% /
+Build deferred: 88402196 KiB free; minimum is 89128960 KiB.
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  792G   84G  91% /
+Build deferred: 87750000 KiB free; minimum is 89128960 KiB.
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  789G   87G  91% /
+RTLD_NOW: loaded /trial/stock/libdiffengine_viewer.so
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         914G  789G   87G  91% /
+RTLD_NOW: loaded /trial/patched/libdiffengine_viewer.so
+stock: 8c9cc59472ba70db7e424363997d4138eb6c7edc572dc3bd38a1a476fe813f6f  /trial/stock/libdiffengine_viewer.so
+  GNU_RELRO      0x256658 0x0000000000256658 0x0000000000256658 0x0019a8 0x0019a8 R   0x1
+Exports: 177
+glibc floor: GLIBC_2.27
+patched: 4c41c2f2567e0b67f5fa9c03118dffaaa2d21d8f8bcccce05cc077c0f041d786  /trial/patched/libdiffengine_viewer.so
+  GNU_RELRO      0x255cb8 0x0000000000256cb8 0x0000000000256cb8 0x002348 0x002348 R   0x1
+ 0x000000000000001e (FLAGS)              BIND_NOW
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW
+Exports: 177
+glibc floor: GLIBC_2.27
+published: 8c9cc59472ba70db7e424363997d4138eb6c7edc572dc3bd38a1a476fe813f6f  /job/scratch/packages/diffengine/21.2.2/8c9cc59472ba-libdiffengine_viewer.so
+  GNU_RELRO      0x256658 0x0000000000256658 0x0000000000256658 0x0019a8 0x0019a8 R   0x1
+Exports: 177
+glibc floor: GLIBC_2.27
