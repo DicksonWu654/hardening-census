@@ -1,0 +1,21 @@
+From 944a9ee5daceb6b258286d4081b4f81e16bfb50c Mon Sep 17 00:00:00 2001
+From: Dickson <dickson.wu654@gmail.com>
+Date: Wed, 16 Dec 2026 19:43:39 +0000
+Subject: [PATCH] Enable full RELRO for Linux JNI
+
+---
+ pom.xml | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/pom.xml b/pom.xml
+index 1dcfb52..22887e8 100644
+--- a/pom.xml
++++ b/pom.xml
+@@ -643,6 +643,7 @@
+                       <arg value="${project.build.directory}/native/${os.id}/${arch.id}/lz4hc.o"/>
+                       <arg value="${project.build.directory}/native/${os.id}/${arch.id}/xxhash.o"/>
+                       <arg line="${native.ldflags}"/>
++                      <arg value="-Wl,-z,relro,-z,now"/>
+                       <arg value="-o"/>
+                       <arg value="${project.build.outputDirectory}/net/jpountz/util/${os.id}/${arch.id}/liblz4-java.${lib.ext}"/>
+                     </exec>

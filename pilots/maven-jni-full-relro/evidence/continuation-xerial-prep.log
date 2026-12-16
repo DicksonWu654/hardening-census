@@ -1,0 +1,352 @@
+Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
+Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [395 kB]
+Fetched 9434 kB in 3s (3579 kB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+unzip is already the newest version (6.0-28+deb12u1).
+The following additional packages will be installed:
+  libtcl8.6 tcl8.6
+Suggested packages:
+  tcl-tclreadline
+The following NEW packages will be installed:
+  libtcl8.6 tcl tcl8.6 zip
+0 upgraded, 4 newly installed, 0 to remove and 23 not upgraded.
+Need to get 1389 kB of archives.
+After this operation, 5183 kB of additional disk space will be used.
+Get:1 http://deb.debian.org/debian bookworm/main amd64 libtcl8.6 amd64 8.6.13+dfsg-2 [1035 kB]
+Get:2 http://deb.debian.org/debian bookworm/main amd64 tcl8.6 amd64 8.6.13+dfsg-2 [120 kB]
+Get:3 http://deb.debian.org/debian bookworm/main amd64 tcl amd64 8.6.13 [4016 B]
+Get:4 http://deb.debian.org/debian-security bookworm-security/main amd64 zip amd64 3.0-13+deb12u1 [230 kB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 1389 kB in 1s (2647 kB/s)
+Selecting previously unselected package libtcl8.6:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 23260 files and directories currently installed.)
+Preparing to unpack .../libtcl8.6_8.6.13+dfsg-2_amd64.deb ...
+Unpacking libtcl8.6:amd64 (8.6.13+dfsg-2) ...
+Selecting previously unselected package tcl8.6.
+Preparing to unpack .../tcl8.6_8.6.13+dfsg-2_amd64.deb ...
+Unpacking tcl8.6 (8.6.13+dfsg-2) ...
+Selecting previously unselected package tcl.
+Preparing to unpack .../archives/tcl_8.6.13_amd64.deb ...
+Unpacking tcl (8.6.13) ...
+Selecting previously unselected package zip.
+Preparing to unpack .../zip_3.0-13+deb12u1_amd64.deb ...
+Unpacking zip (3.0-13+deb12u1) ...
+Setting up zip (3.0-13+deb12u1) ...
+Setting up libtcl8.6:amd64 (8.6.13+dfsg-2) ...
+Setting up tcl8.6 (8.6.13+dfsg-2) ...
+Setting up tcl (8.6.13) ...
+Processing triggers for libc-bin (2.36-9+deb12u14) ...
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  764G  112G  88% /job
+Building OSInfo tool
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Will build using target: Linux-x86_64 (detected os: Linux, arch: x86_64)
+unzip -qo target/sqlite-3.55.0-src.zip -d target/tmp-src.3.55.0
+"$JAVA_HOME/bin/javac"  -cp target/classpath/slf4j-api.jar -d target/common-lib -sourcepath src/main/java -h target/common-lib src/main/java/org/sqlite/core/NativeDB.java
+src/main/java/org/sqlite/core/CoreDatabaseMetaData.java:190: warning: [removal] finalize() in Object has been deprecated and marked for removal
+    protected void finalize() throws Throwable {
+                   ^
+((cd target/tmp-src.3.55.0/sqlite-src-3550000 && ./configure --update-limit && make sqlite3.c) | tee target/sqlite-src.log)
+Configuring SQLite version 3.55.0
+src/main/java/org/sqlite/jdbc3/JDBC3ResultSet.java:526: warning: [removal] Long(long) in Long has been deprecated and marked for removal
+                    return new Long(val);
+                           ^
+src/main/java/org/sqlite/jdbc3/JDBC3ResultSet.java:528: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+                    return new Integer((int) val);
+                           ^
+src/main/java/org/sqlite/jdbc3/JDBC3ResultSet.java:531: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+                return new Double(getDouble(col));
+                       ^
+src/main/java/org/sqlite/core/CorePreparedStatement.java:123: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+                batch(pos, new Double((value / 86400000.0) + 2440587.5));
+                           ^
+src/main/java/org/sqlite/core/CorePreparedStatement.java:127: warning: [removal] Long(long) in Long has been deprecated and marked for removal
+                batch(pos, new Long(value / config.getDateMultiplier()));
+                           ^
+src/main/java/org/sqlite/jdbc3/JDBC3PreparedStatement.java:319: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+        batch(pos, new Double(value));
+                   ^
+src/main/java/org/sqlite/jdbc3/JDBC3PreparedStatement.java:324: warning: [removal] Float(float) in Float has been deprecated and marked for removal
+        batch(pos, new Float(value));
+                   ^
+src/main/java/org/sqlite/jdbc3/JDBC3PreparedStatement.java:329: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+        batch(pos, new Integer(value));
+                   ^
+src/main/java/org/sqlite/jdbc3/JDBC3PreparedStatement.java:334: warning: [removal] Long(long) in Long has been deprecated and marked for removal
+        batch(pos, new Long(value));
+                   ^
+src/main/java/org/sqlite/jdbc3/JDBC3PreparedStatement.java:358: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+            batch(pos, new Integer(((Short) value).intValue()));
+                       ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: src/main/java/org/sqlite/jdbc3/JDBC3Connection.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+11 warnings
+mv target/common-lib/org_sqlite_core_NativeDB.h target/common-lib/NativeDB.h
+Host System...x86_64-pc-linux-gnu
+Build System...x86_64-pc-linux-gnu
+Source dir = /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000
+Build dir  = /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000
+C compiler... cc  
+C++ compiler... c++  
+Build C compiler...cc
+Checking for stdlib.h...ok
+Checking for sys/types.h...ok
+Checking if -D_FILE_OFFSET_BITS=64 is needed...no
+SQLITE_DEBUG build? no
+Looking for install ... /usr/bin/install
+Checking for int8_t...ok
+Checking for int16_t...ok
+Checking for int32_t...ok
+Checking for int64_t...ok
+Checking for intptr_t...ok
+Checking for uint8_t...ok
+Checking for uint16_t...ok
+Checking for uint32_t...ok
+Checking for uint64_t...ok
+Checking for uintptr_t...ok
+Checking for gmtime_r...ok
+Checking for isnan...ok
+Checking for localtime_r...ok
+Checking for localtime_s...not found
+Checking for usleep...ok
+Checking for utime...ok
+Checking for pread...ok
+Checking for pread64...ok
+Checking for pwrite...ok
+Checking for pwrite64...ok
+Checking libs for fdatasync...none needed
+Checking libs for nanosleep...none needed
+Checking for sys/types.h...(cached) ok
+Checking for sys/stat.h...ok
+Checking for dlfcn.h...ok
+Checking for unistd.h...ok
+Checking for stdlib.h...ok
+Checking for malloc.h...ok
+Checking for memory.h...ok
+Checking for string.h...ok
+Checking for strings.h...ok
+Checking for inttypes.h...ok
+Checking for zlib.h...ok
+Checking libs for deflate...-lz
+Use amalgamation for builds? yes
+Use gcov? no
+test-runner flags: no
+Use #line macros in the amalgamation: no
+Checking whether the C compiler accepts -fsanitize=address...yes
+Checking whether the C compiler accepts -fsanitize=bounds-strict...yes
+Checking for a suitable tcl... 
+Checking for tclsh9.1...no
+Checking for tclsh9.0...no
+Checking for tclsh8.6.../usr/bin/tclsh8.6
+WARNING: [ sqlite-check-tcl ]: /usr/bin/tclsh8.6 is unable to recommend a tclConfig.sh
+WARNING: [ sqlite-check-tcl ]: Found tclsh (/usr/bin/tclsh8.6) but no tclConfig.sh.
+Using tclsh: /usr/bin/tclsh8.6
+
+    WARNING: Cannot find a usable tclConfig.sh file.  Use
+    --with-tcl=DIR to specify a directory where tclConfig.sh can be
+    found.  SQLite does not use Tcl internally, but some optional
+    components require Tcl, including tests and sqlite3_analyzer.
+
+Checking for Tcl to use for code generation... 
+Checking for dirent.h...ok
+Checking for sys/time.h...ok
+Checking for realpath...ok
+Tcl for code generation: jimsh
+Emscripten SDK? not found
+Statically link tclsqlite3? no
+Statically link CLI shell? no
+Checking for AVX2 flags for vec1... -mavx2 -mfma
+Checking whether the C compiler accepts -rpath /usr/local/lib...no
+Checking whether the C compiler accepts -Wl,-rpath,/usr/local/lib...yes
+Support threadsafe operation? Checking for libs...
+Checking libs for pthread_create...none needed
+Checking libs for pthread_mutexattr_init...none needed
+Checking libs for dlopen...none needed
+Loadable extension support enabled. 
+Checking libs for ceil...-lm
+Enabling math SQL functions
+ICU support is disabled.
+Checking for line-editing capability...
+Checking libs for tgetent...-lncurses
+Checking libs for readline...-lreadline
+Using readline flags: -I/usr/include -lreadline -lncurses
+Line-editing support for the sqlite3 shell: readline
+Build shared library? yes
+Build static library? yes
+Feature flags...
+  - fts3
+  - fts4
+  - fts5
+  - geopoly
+  - rtree
+  - rbu
+  - session
+  + update-limit
+  - memsys5
+  - memsys3
+  - scanstatus
+  - column-metadata
+  - dbpage
+  - dbstat
+  - carray
+  + json
+Library feature flags: -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_ENABLE_PERCENTILE -DSQLITE_ENABLE_UPDATE_DELETE_LIMIT -DSQLITE_HAVE_ZLIB=1 -DSQLITE_THREADSAFE=1
+Shell options: -DHAVE_READLINE=1 -DSQLITE_DQS=0 -DSQLITE_ENABLE_BYTECODE_VTAB -DSQLITE_ENABLE_DBPAGE_VTAB -DSQLITE_ENABLE_DBSTAT_VTAB -DSQLITE_ENABLE_EXPLAIN_COMMENTS -DSQLITE_ENABLE_FTS4 -DSQLITE_ENABLE_OFFSET_SQL_FUNC -DSQLITE_ENABLE_PERCENTILE -DSQLITE_ENABLE_RTREE -DSQLITE_ENABLE_STMTVTAB -DSQLITE_ENABLE_UNKNOWN_SQL_FUNCTION -DSQLITE_HAVE_ZLIB=1 -DSQLITE_STRICT_SUBTYPE=1
+Created Makefile from Makefile.in
+Created sqlite3.pc from sqlite3.pc.in
+Created sqlite_cfg.h
+make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+make[1]: Entering directory '/job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000'
+touch .main.mk.checks
+cc -g -o jimsh -O1 -DHAVE_REALPATH /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/autosetup/jimsh0.c
+./jimsh /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mkctimec.tcl
+Overwriting ctime.c...
+./jimsh /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mkpragmatab.tcl
+Overwriting pragma.h with new pragma table...
+./jimsh /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mkcombo.tcl /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/qrf/qrf.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/qrf/qrf.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/tclsqlite.c -o tclsqlite-ex.c
+cc -g -o mkkeywordhash -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_ENABLE_PERCENTILE -DSQLITE_ENABLE_UPDATE_DELETE_LIMIT -DSQLITE_HAVE_ZLIB=1 -DSQLITE_THREADSAFE=1   /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mkkeywordhash.c
+./mkkeywordhash > keywordhash.h
+cc -g -o lemon /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/tool/lemon.c
+cp /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/tool/lempar.c .
+cp /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/parse.y .
+./lemon -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_ENABLE_PERCENTILE -DSQLITE_ENABLE_UPDATE_DELETE_LIMIT -DSQLITE_HAVE_ZLIB=1 -DSQLITE_THREADSAFE=1   -S parse.y
+cat parse.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbe.c | ./jimsh /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mkopcodeh.tcl >opcodes.h
+./jimsh /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mkopcodec.tcl opcodes.h >opcodes.c
+./jimsh /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mkshellc.tcl shell.c
+cc -g -o mksourceid /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mksourceid.c
+./jimsh /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mksqlite3h.tcl /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000 -o sqlite3.h
+cp /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts5/fts5parse.y .
+rm -f fts5parse.h
+./lemon  -S fts5parse.y
+./jimsh /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts5/tool/mkfts5c.tcl
+cp /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts5/fts5.h .
+rm -rf tsrc
+mkdir tsrc
+cp -f /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/alter.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/analyze.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/attach.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/auth.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/backup.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/bitvec.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/btmutex.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/btree.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/btree.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/btreeInt.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/build.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/callback.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/carray.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/complete.c ctime.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/date.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/dbpage.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/dbstat.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/delete.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/expr.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/fault.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/fkey.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/func.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/global.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/hash.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/hash.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/hwtime.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/insert.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/json.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/legacy.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/loadext.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/main.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/malloc.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/mem0.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/mem1.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/mem2.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/mem3.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/mem5.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/memdb.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/memjournal.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/msvc.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/mutex.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/mutex.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/mutex_noop.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/mutex_unix.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/mutex_w32.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/notify.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/os.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/os.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/os_common.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/os_setup.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/os_kv.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/os_unix.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/os_win.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/os_win.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/pager.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/pager.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/parse.y /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/pcache.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/pcache.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/pcache1.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/pragma.c pragma.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/prepare.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/printf.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/random.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/resolve.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/rowset.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/select.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/status.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/shell.c.in /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/sqlite.h.in /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/sqlite3ext.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/sqliteInt.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/sqliteLimit.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/table.c tclsqlite-ex.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/threads.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/tokenize.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/treeview.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/trigger.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/utf.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/update.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/upsert.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/util.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/vacuum.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbe.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbe.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbeapi.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbeaux.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbeblob.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbemem.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbesort.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbetrace.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbevtab.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbeInt.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/vtab.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/vxworks.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/wal.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/wal.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/walker.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/where.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/wherecode.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/whereexpr.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/whereInt.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/src/window.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3Int.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_aux.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_expr.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_hash.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_hash.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_icu.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_porter.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_snippet.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_tokenizer.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_tokenizer.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_tokenizer1.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_tokenize_vtab.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_unicode.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_unicode2.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_write.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/icu/sqliteicu.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/icu/icu.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/rtree/rtree.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/rtree/rtree.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/rtree/geopoly.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/session/sqlite3session.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/session/sqlite3session.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/rbu/sqlite3rbu.h /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/rbu/sqlite3rbu.c /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/misc/stmt.c keywordhash.h opcodes.c opcodes.h parse.c parse.h sqlite_cfg.h shell.c sqlite3.h tsrc
+rm -f tsrc/sqlite.h.in tsrc/parse.y
+./jimsh /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/tool/vdbe-compress.tcl  <tsrc/vdbe.c >vdbe.new
+mv -f vdbe.new tsrc/vdbe.c
+cp fts5.c fts5.h tsrc
+touch .target_source
+cc -g -o src-verify /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/tool/src-verify.c
+./jimsh /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mksqlite3c.tcl --linemacros=0 
+cp tsrc/sqlite3ext.h .
+cp /job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000/ext/session/sqlite3session.h .
+make[1]: Leaving directory '/job/build/src/sqlite-jdbc/target/tmp-src.3.55.0/sqlite-src-3550000'
+mkdir -p target/tmp-src.3.55.0/sqlite-amalgamation-3550000
+cp target/tmp-src.3.55.0/sqlite-src-3550000/sqlite3.c target/tmp-src.3.55.0/sqlite-src-3550000/sqlite3.h target/tmp-src.3.55.0/sqlite-src-3550000/sqlite3ext.h target/tmp-src.3.55.0/sqlite-amalgamation-3550000/
+(cd target/tmp-src.3.55.0/sqlite-amalgamation-3550000/.. && zip -r sqlite-amalgamation-3550000.zip sqlite-amalgamation-3550000)
+  adding: sqlite-amalgamation-3550000/ (stored 0%)
+  adding: sqlite-amalgamation-3550000/sqlite3ext.h (deflated 83%)
+  adding: sqlite-amalgamation-3550000/sqlite3.c (deflated 74%)
+  adding: sqlite-amalgamation-3550000/sqlite3.h (deflated 74%)
+cp -v target/tmp-src.3.55.0/sqlite-amalgamation-3550000.zip target/sqlite-3.55.0-amal.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/2026/sqlite-amalgamation-3550000.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/2025/sqlite-amalgamation-3550000.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/2024/sqlite-amalgamation-3550000.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/2023/sqlite-amalgamation-3550000.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/2022/sqlite-amalgamation-3550000.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/2021/sqlite-amalgamation-3550000.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/2020/sqlite-amalgamation-3550000.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/sqlite-amalgamation-3550000.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/sqlite-amalgamation-3_55_0.zip
+'target/tmp-src.3.55.0/sqlite-amalgamation-3550000.zip' -> 'target/sqlite-3.55.0-amal.zip'
+unzip -qo target/sqlite-3.55.0-amal.zip -d target/tmp.3.55.0
+(mv target/tmp.3.55.0/sqlite-amalgamation-3550000 target && rmdir target/tmp.3.55.0) || mv target/tmp.3.55.0/ target/sqlite-amalgamation-3550000
+touch target/sqlite-unpack.log
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  764G  112G  88% /job
+OS_NAME:Linux, OS_ARCH:x86_64
+fatal: detected dubious ownership in repository at '/job/build/src/snappy-java'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /job/build/src/snappy-java
+fatal: detected dubious ownership in repository at '/job/build/src/snappy-java'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /job/build/src/snappy-java
+./script/dynver.sh: 11: [: -eq: unexpected operator
+tar xvfz target/bitshuffle-0.3.4.tar.gz -C target
+"$JAVA_HOME/bin/javac" -source 8 -target 8 -h src/main/java/org/xerial/snappy/ -d target/jni-classes -sourcepath src/main/java src/main/java/org/xerial/snappy/SnappyNative.java
+"$JAVA_HOME/bin/javac" -source 8 -target 8 -h src/main/java/org/xerial/snappy/ -d target/jni-classes -sourcepath src/main/java src/main/java/org/xerial/snappy/BitShuffleNative.java
+bitshuffle-0.3.4/
+bitshuffle-0.3.4/.gitignore
+bitshuffle-0.3.4/.travis.yml
+bitshuffle-0.3.4/LICENSE
+bitshuffle-0.3.4/MANIFEST.in
+bitshuffle-0.3.4/README.rst
+bitshuffle-0.3.4/bitshuffle/
+bitshuffle-0.3.4/bitshuffle/__init__.py
+bitshuffle-0.3.4/bitshuffle/ext.pyx
+bitshuffle-0.3.4/bitshuffle/h5.pyx
+bitshuffle-0.3.4/bitshuffle/tests/
+bitshuffle-0.3.4/bitshuffle/tests/__init__.py
+bitshuffle-0.3.4/bitshuffle/tests/data/
+bitshuffle-0.3.4/bitshuffle/tests/data/regression_0.1.3.h5
+bitshuffle-0.3.4/bitshuffle/tests/make_regression_tdata.py
+bitshuffle-0.3.4/bitshuffle/tests/test_ext.py
+bitshuffle-0.3.4/bitshuffle/tests/test_h5filter.py
+bitshuffle-0.3.4/bitshuffle/tests/test_h5plugin.py
+bitshuffle-0.3.4/bitshuffle/tests/test_regression.py
+bitshuffle-0.3.4/conda-recipe/
+bitshuffle-0.3.4/conda-recipe/bld.bat
+bitshuffle-0.3.4/conda-recipe/build.sh
+bitshuffle-0.3.4/conda-recipe/meta.yaml
+bitshuffle-0.3.4/conda-recipe/setup.py.patch
+bitshuffle-0.3.4/lz4/
+bitshuffle-0.3.4/lz4/LICENSE
+bitshuffle-0.3.4/lz4/README.md
+bitshuffle-0.3.4/lz4/lz4.c
+bitshuffle-0.3.4/lz4/lz4.h
+bitshuffle-0.3.4/lzf/
+bitshuffle-0.3.4/lzf/LICENSE.txt
+bitshuffle-0.3.4/lzf/README.txt
+bitshuffle-0.3.4/lzf/README_bitshuffle.txt
+bitshuffle-0.3.4/lzf/example.c
+bitshuffle-0.3.4/lzf/lzf/
+bitshuffle-0.3.4/lzf/lzf/lzf.h
+bitshuffle-0.3.4/lzf/lzf/lzfP.h
+bitshuffle-0.3.4/lzf/lzf/lzf_c.c
+bitshuffle-0.3.4/lzf/lzf/lzf_d.c
+bitshuffle-0.3.4/lzf/lzf_filter.c
+bitshuffle-0.3.4/lzf/lzf_filter.h
+bitshuffle-0.3.4/requirements.txt
+bitshuffle-0.3.4/setup.cfg.example
+bitshuffle-0.3.4/setup.py
+bitshuffle-0.3.4/src/
+bitshuffle-0.3.4/src/bitshuffle.c
+bitshuffle-0.3.4/src/bitshuffle.h
+bitshuffle-0.3.4/src/bitshuffle_core.c
+bitshuffle-0.3.4/src/bitshuffle_core.h
+bitshuffle-0.3.4/src/bitshuffle_internals.h
+bitshuffle-0.3.4/src/bshuf_h5filter.c
+bitshuffle-0.3.4/src/bshuf_h5filter.h
+bitshuffle-0.3.4/src/bshuf_h5plugin.c
+bitshuffle-0.3.4/src/iochain.c
+bitshuffle-0.3.4/src/iochain.h
+bitshuffle-0.3.4/src/lzf_h5plugin.c
+touch target/bitshuffle-extracted.log
+warning: [options] bootstrap class path is not set in conjunction with -source 8
+  not setting the bootstrap class path may lead to class files that cannot run on JDK 8
+    --release 8 is recommended instead of -source 8 -target 8 because it sets the bootstrap class path automatically
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+warning: [options] bootstrap class path is not set in conjunction with -source 8
+  not setting the bootstrap class path may lead to class files that cannot run on JDK 8
+    --release 8 is recommended instead of -source 8 -target 8 because it sets the bootstrap class path automatically
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+4 warnings
+4 warnings

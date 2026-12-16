@@ -1,0 +1,546 @@
+Loaded plugins: fastestmirror, ovl
+Setting up Install Process
+Package 1:make-3.81-23.el6.x86_64 already installed and latest version
+Package bzip2-1.0.5-7.el6_0.x86_64 already installed and latest version
+Package 2:tar-1.23-15.el6_8.x86_64 already installed and latest version
+Package which-2.19-6.el6.x86_64 already installed and latest version
+Resolving Dependencies
+--> Running transaction check
+---> Package apr-devel.x86_64 0:1.3.9-5.el6_9.1 will be installed
+--> Processing Dependency: apr = 1.3.9-5.el6_9.1 for package: apr-devel-1.3.9-5.el6_9.1.x86_64
+--> Processing Dependency: libapr-1.so.0()(64bit) for package: apr-devel-1.3.9-5.el6_9.1.x86_64
+---> Package autoconf.noarch 0:2.63-5.1.el6 will be installed
+--> Processing Dependency: m4 >= 1.4.7 for package: autoconf-2.63-5.1.el6.noarch
+---> Package automake.noarch 0:1.11.1-4.el6 will be installed
+---> Package devtoolset-9-gcc.x86_64 0:9.1.1-2.5.el6 will be installed
+--> Processing Dependency: devtoolset-9-binutils >= 2.22.52.0.1 for package: devtoolset-9-gcc-9.1.1-2.5.el6.x86_64
+--> Processing Dependency: libgomp >= 4.4.4-13 for package: devtoolset-9-gcc-9.1.1-2.5.el6.x86_64
+--> Processing Dependency: devtoolset-9-runtime for package: devtoolset-9-gcc-9.1.1-2.5.el6.x86_64
+--> Processing Dependency: libmpfr.so.1()(64bit) for package: devtoolset-9-gcc-9.1.1-2.5.el6.x86_64
+---> Package devtoolset-9-gcc-c++.x86_64 0:9.1.1-2.5.el6 will be installed
+--> Processing Dependency: devtoolset-9-libstdc++-devel = 9.1.1-2.5.el6 for package: devtoolset-9-gcc-c++-9.1.1-2.5.el6.x86_64
+---> Package gcc.x86_64 0:4.4.7-23.el6 will be installed
+--> Processing Dependency: cpp = 4.4.7-23.el6 for package: gcc-4.4.7-23.el6.x86_64
+--> Processing Dependency: cloog-ppl >= 0.15 for package: gcc-4.4.7-23.el6.x86_64
+---> Package gcc-c++.x86_64 0:4.4.7-23.el6 will be installed
+--> Processing Dependency: libstdc++-devel = 4.4.7-23.el6 for package: gcc-c++-4.4.7-23.el6.x86_64
+---> Package git.x86_64 0:1.7.1-9.el6_9 will be installed
+--> Processing Dependency: perl-Git = 1.7.1-9.el6_9 for package: git-1.7.1-9.el6_9.x86_64
+--> Processing Dependency: rsync for package: git-1.7.1-9.el6_9.x86_64
+--> Processing Dependency: perl(Git) for package: git-1.7.1-9.el6_9.x86_64
+--> Processing Dependency: perl(Error) for package: git-1.7.1-9.el6_9.x86_64
+--> Processing Dependency: openssh-clients for package: git-1.7.1-9.el6_9.x86_64
+---> Package glibc-devel.x86_64 0:2.12-1.212.el6 will be installed
+--> Processing Dependency: glibc-headers = 2.12-1.212.el6 for package: glibc-devel-2.12-1.212.el6.x86_64
+--> Processing Dependency: glibc-headers for package: glibc-devel-2.12-1.212.el6.x86_64
+---> Package libtool.x86_64 0:2.2.6-15.5.el6 will be installed
+---> Package patch.x86_64 0:2.6-8.el6_9 will be installed
+---> Package perl.x86_64 4:5.10.1-144.el6 will be installed
+--> Processing Dependency: perl-libs = 4:5.10.1-144.el6 for package: 4:perl-5.10.1-144.el6.x86_64
+--> Processing Dependency: perl-libs for package: 4:perl-5.10.1-144.el6.x86_64
+--> Processing Dependency: perl(version) for package: 4:perl-5.10.1-144.el6.x86_64
+--> Processing Dependency: perl(Pod::Simple) for package: 4:perl-5.10.1-144.el6.x86_64
+--> Processing Dependency: perl(Module::Pluggable) for package: 4:perl-5.10.1-144.el6.x86_64
+--> Processing Dependency: libperl.so()(64bit) for package: 4:perl-5.10.1-144.el6.x86_64
+---> Package perl-IPC-Cmd.x86_64 1:0.56-144.el6 will be installed
+--> Processing Dependency: perl(Params::Check) for package: 1:perl-IPC-Cmd-0.56-144.el6.x86_64
+--> Processing Dependency: perl(Module::Load::Conditional) for package: 1:perl-IPC-Cmd-0.56-144.el6.x86_64
+--> Processing Dependency: perl(Locale::Maketext::Simple) for package: 1:perl-IPC-Cmd-0.56-144.el6.x86_64
+--> Processing Dependency: perl(ExtUtils::MakeMaker) for package: 1:perl-IPC-Cmd-0.56-144.el6.x86_64
+---> Package perl-Time-Piece.x86_64 0:1.15-144.el6 will be installed
+---> Package perl-devel.x86_64 4:5.10.1-144.el6 will be installed
+--> Processing Dependency: perl(ExtUtils::ParseXS) for package: 4:perl-devel-5.10.1-144.el6.x86_64
+--> Processing Dependency: gdbm-devel for package: 4:perl-devel-5.10.1-144.el6.x86_64
+--> Processing Dependency: db4-devel for package: 4:perl-devel-5.10.1-144.el6.x86_64
+---> Package perl-parent.x86_64 1:0.221-144.el6 will be installed
+---> Package unzip.x86_64 0:6.0-5.el6 will be installed
+---> Package wget.x86_64 0:1.12-10.el6 will be installed
+---> Package zip.x86_64 0:3.0-1.el6_7.1 will be installed
+--> Running transaction check
+---> Package apr.x86_64 0:1.3.9-5.el6_9.1 will be installed
+---> Package cloog-ppl.x86_64 0:0.15.7-1.2.el6 will be installed
+--> Processing Dependency: libppl_c.so.2()(64bit) for package: cloog-ppl-0.15.7-1.2.el6.x86_64
+--> Processing Dependency: libppl.so.7()(64bit) for package: cloog-ppl-0.15.7-1.2.el6.x86_64
+---> Package cpp.x86_64 0:4.4.7-23.el6 will be installed
+---> Package db4-devel.x86_64 0:4.7.25-22.el6 will be installed
+--> Processing Dependency: db4-cxx = 4.7.25-22.el6 for package: db4-devel-4.7.25-22.el6.x86_64
+--> Processing Dependency: libdb_cxx-4.7.so()(64bit) for package: db4-devel-4.7.25-22.el6.x86_64
+---> Package devtoolset-9-binutils.x86_64 0:2.32-14.el6 will be installed
+---> Package devtoolset-9-libstdc++-devel.x86_64 0:9.1.1-2.5.el6 will be installed
+---> Package devtoolset-9-runtime.x86_64 0:9.0-1.el6 will be installed
+--> Processing Dependency: scl-utils >= 20120927-11 for package: devtoolset-9-runtime-9.0-1.el6.x86_64
+--> Processing Dependency: policycoreutils-python for package: devtoolset-9-runtime-9.0-1.el6.x86_64
+--> Processing Dependency: policycoreutils-python for package: devtoolset-9-runtime-9.0-1.el6.x86_64
+---> Package gdbm-devel.x86_64 0:1.8.0-39.el6 will be installed
+---> Package glibc-headers.x86_64 0:2.12-1.212.el6 will be installed
+--> Processing Dependency: kernel-headers >= 2.2.1 for package: glibc-headers-2.12-1.212.el6.x86_64
+--> Processing Dependency: kernel-headers for package: glibc-headers-2.12-1.212.el6.x86_64
+---> Package libgomp.x86_64 0:4.4.7-23.el6 will be installed
+---> Package libstdc++-devel.x86_64 0:4.4.7-23.el6 will be installed
+---> Package m4.x86_64 0:1.4.13-5.el6 will be installed
+---> Package mpfr.x86_64 0:2.4.1-6.el6 will be installed
+---> Package openssh-clients.x86_64 0:5.3p1-123.el6_9 will be installed
+--> Processing Dependency: openssh = 5.3p1-123.el6_9 for package: openssh-clients-5.3p1-123.el6_9.x86_64
+--> Processing Dependency: libfipscheck.so.1()(64bit) for package: openssh-clients-5.3p1-123.el6_9.x86_64
+--> Processing Dependency: libedit.so.0()(64bit) for package: openssh-clients-5.3p1-123.el6_9.x86_64
+---> Package perl-Error.noarch 1:0.17015-4.el6 will be installed
+---> Package perl-ExtUtils-MakeMaker.x86_64 0:6.55-144.el6 will be installed
+--> Processing Dependency: perl(Test::Harness) for package: perl-ExtUtils-MakeMaker-6.55-144.el6.x86_64
+---> Package perl-ExtUtils-ParseXS.x86_64 1:2.2003.0-144.el6 will be installed
+---> Package perl-Git.noarch 0:1.7.1-9.el6_9 will be installed
+---> Package perl-Locale-Maketext-Simple.x86_64 1:0.18-144.el6 will be installed
+---> Package perl-Module-Load-Conditional.x86_64 0:0.30-144.el6 will be installed
+--> Processing Dependency: perl(Module::Load) for package: perl-Module-Load-Conditional-0.30-144.el6.x86_64
+---> Package perl-Module-Pluggable.x86_64 1:3.90-144.el6 will be installed
+---> Package perl-Params-Check.x86_64 1:0.26-144.el6 will be installed
+---> Package perl-Pod-Simple.x86_64 1:3.13-144.el6 will be installed
+--> Processing Dependency: perl(Pod::Escapes) >= 1.04 for package: 1:perl-Pod-Simple-3.13-144.el6.x86_64
+---> Package perl-libs.x86_64 4:5.10.1-144.el6 will be installed
+---> Package perl-version.x86_64 3:0.77-144.el6 will be installed
+---> Package rsync.x86_64 0:3.0.6-12.el6 will be installed
+--> Running transaction check
+---> Package db4-cxx.x86_64 0:4.7.25-22.el6 will be installed
+---> Package fipscheck-lib.x86_64 0:1.2.0-7.el6 will be installed
+--> Processing Dependency: /usr/bin/fipscheck for package: fipscheck-lib-1.2.0-7.el6.x86_64
+---> Package kernel-headers.x86_64 0:2.6.32-754.el6 will be installed
+---> Package libedit.x86_64 0:2.11-4.20080712cvs.1.el6 will be installed
+---> Package openssh.x86_64 0:5.3p1-123.el6_9 will be installed
+--> Processing Dependency: initscripts >= 5.20 for package: openssh-5.3p1-123.el6_9.x86_64
+--> Processing Dependency: /sbin/nologin for package: openssh-5.3p1-123.el6_9.x86_64
+---> Package perl-Module-Load.x86_64 1:0.16-144.el6 will be installed
+---> Package perl-Pod-Escapes.x86_64 1:1.04-144.el6 will be installed
+---> Package perl-Test-Harness.x86_64 0:3.17-144.el6 will be installed
+---> Package policycoreutils-python.x86_64 0:2.0.83-30.1.el6_8 will be installed
+--> Processing Dependency: policycoreutils = 2.0.83-30.1.el6_8 for package: policycoreutils-python-2.0.83-30.1.el6_8.x86_64
+--> Processing Dependency: libsemanage-python >= 2.0.43-4 for package: policycoreutils-python-2.0.83-30.1.el6_8.x86_64
+--> Processing Dependency: audit-libs-python >= 1.4.2-1 for package: policycoreutils-python-2.0.83-30.1.el6_8.x86_64
+--> Processing Dependency: setools-libs-python for package: policycoreutils-python-2.0.83-30.1.el6_8.x86_64
+--> Processing Dependency: libselinux-python for package: policycoreutils-python-2.0.83-30.1.el6_8.x86_64
+--> Processing Dependency: libcgroup for package: policycoreutils-python-2.0.83-30.1.el6_8.x86_64
+---> Package ppl.x86_64 0:0.10.2-11.el6 will be installed
+---> Package scl-utils.x86_64 0:20120927-29.el6_9 will be installed
+--> Running transaction check
+---> Package audit-libs-python.x86_64 0:2.4.5-6.el6 will be installed
+---> Package fipscheck.x86_64 0:1.2.0-7.el6 will be installed
+---> Package initscripts.x86_64 0:9.03.61-1.el6.centos will be installed
+--> Processing Dependency: upstart >= 0.6.5-11 for package: initscripts-9.03.61-1.el6.centos.x86_64
+--> Processing Dependency: udev >= 125-1 for package: initscripts-9.03.61-1.el6.centos.x86_64
+--> Processing Dependency: sysvinit-tools >= 2.87-6 for package: initscripts-9.03.61-1.el6.centos.x86_64
+--> Processing Dependency: plymouth for package: initscripts-9.03.61-1.el6.centos.x86_64
+--> Processing Dependency: /sbin/pidof for package: initscripts-9.03.61-1.el6.centos.x86_64
+--> Processing Dependency: /sbin/ip for package: initscripts-9.03.61-1.el6.centos.x86_64
+--> Processing Dependency: /sbin/arping for package: initscripts-9.03.61-1.el6.centos.x86_64
+---> Package libcgroup.x86_64 0:0.40.rc1-26.el6 will be installed
+---> Package libselinux-python.x86_64 0:2.0.94-7.el6 will be installed
+---> Package libsemanage-python.x86_64 0:2.0.43-5.1.el6 will be installed
+---> Package policycoreutils.x86_64 0:2.0.83-30.1.el6_8 will be installed
+--> Processing Dependency: libdbus-glib-1.so.2()(64bit) for package: policycoreutils-2.0.83-30.1.el6_8.x86_64
+---> Package setools-libs-python.x86_64 0:3.3.7-4.el6 will be installed
+--> Processing Dependency: setools-libs = 3.3.7-4.el6 for package: setools-libs-python-3.3.7-4.el6.x86_64
+--> Processing Dependency: libsefs.so.4(VERS_4.0)(64bit) for package: setools-libs-python-3.3.7-4.el6.x86_64
+--> Processing Dependency: libseaudit.so.4(VERS_4.2)(64bit) for package: setools-libs-python-3.3.7-4.el6.x86_64
+--> Processing Dependency: libseaudit.so.4(VERS_4.1)(64bit) for package: setools-libs-python-3.3.7-4.el6.x86_64
+--> Processing Dependency: libqpol.so.1(VERS_1.4)(64bit) for package: setools-libs-python-3.3.7-4.el6.x86_64
+--> Processing Dependency: libqpol.so.1(VERS_1.3)(64bit) for package: setools-libs-python-3.3.7-4.el6.x86_64
+--> Processing Dependency: libqpol.so.1(VERS_1.2)(64bit) for package: setools-libs-python-3.3.7-4.el6.x86_64
+--> Processing Dependency: libpoldiff.so.1(VERS_1.3)(64bit) for package: setools-libs-python-3.3.7-4.el6.x86_64
+--> Processing Dependency: libpoldiff.so.1(VERS_1.2)(64bit) for package: setools-libs-python-3.3.7-4.el6.x86_64
+--> Processing Dependency: libapol.so.4(VERS_4.1)(64bit) for package: setools-libs-python-3.3.7-4.el6.x86_64
+--> Processing Dependency: libapol.so.4(VERS_4.0)(64bit) for package: setools-libs-python-3.3.7-4.el6.x86_64
+--> Processing Dependency: libsefs.so.4()(64bit) for package: setools-libs-python-3.3.7-4.el6.x86_64
+--> Processing Dependency: libseaudit.so.4()(64bit) for package: setools-libs-python-3.3.7-4.el6.x86_64
+--> Processing Dependency: libqpol.so.1()(64bit) for package: setools-libs-python-3.3.7-4.el6.x86_64
+--> Processing Dependency: libpoldiff.so.1()(64bit) for package: setools-libs-python-3.3.7-4.el6.x86_64
+--> Processing Dependency: libapol.so.4()(64bit) for package: setools-libs-python-3.3.7-4.el6.x86_64
+---> Package util-linux-ng.x86_64 0:2.17.2-12.28.el6_9.2 will be installed
+--> Running transaction check
+---> Package dbus-glib.x86_64 0:0.86-6.el6 will be installed
+---> Package iproute.x86_64 0:2.6.32-57.el6 will be installed
+--> Processing Dependency: iptables >= 1.4.5 for package: iproute-2.6.32-57.el6.x86_64
+--> Processing Dependency: libxtables.so.4()(64bit) for package: iproute-2.6.32-57.el6.x86_64
+---> Package iputils.x86_64 0:20071127-24.el6 will be installed
+---> Package plymouth.x86_64 0:0.8.3-29.el6.centos will be installed
+--> Processing Dependency: system-logos for package: plymouth-0.8.3-29.el6.centos.x86_64
+--> Processing Dependency: libdrm_radeon.so.1()(64bit) for package: plymouth-0.8.3-29.el6.centos.x86_64
+--> Processing Dependency: libdrm_nouveau.so.1()(64bit) for package: plymouth-0.8.3-29.el6.centos.x86_64
+--> Processing Dependency: libdrm_intel.so.1()(64bit) for package: plymouth-0.8.3-29.el6.centos.x86_64
+--> Processing Dependency: libdrm.so.2()(64bit) for package: plymouth-0.8.3-29.el6.centos.x86_64
+---> Package setools-libs.x86_64 0:3.3.7-4.el6 will be installed
+---> Package sysvinit-tools.x86_64 0:2.87-6.dsf.el6 will be installed
+---> Package udev.x86_64 0:147-2.73.el6_8.2 will be installed
+--> Processing Dependency: hwdata for package: udev-147-2.73.el6_8.2.x86_64
+---> Package upstart.x86_64 0:0.6.5-17.el6 will be installed
+--> Running transaction check
+---> Package hwdata.noarch 0:0.233-20.1.el6 will be installed
+---> Package iptables.x86_64 0:1.4.7-19.el6 will be installed
+---> Package libdrm.x86_64 0:2.4.65-2.el6 will be installed
+--> Processing Dependency: libpciaccess.so.0()(64bit) for package: libdrm-2.4.65-2.el6.x86_64
+---> Package redhat-logos.noarch 0:60.0.14-12.el6.centos will be installed
+--> Running transaction check
+---> Package libpciaccess.x86_64 0:0.13.4-1.el6 will be installed
+--> Finished Dependency Resolution
+
+Dependencies Resolved
+
+================================================================================
+ Package                      Arch   Version                     Repository
+                                                                           Size
+================================================================================
+Installing:
+ apr-devel                    x86_64 1.3.9-5.el6_9.1             job-base 176 k
+ autoconf                     noarch 2.63-5.1.el6                job-base 781 k
+ automake                     noarch 1.11.1-4.el6                job-base 550 k
+ devtoolset-9-gcc             x86_64 9.1.1-2.5.el6               job-scl   33 M
+ devtoolset-9-gcc-c++         x86_64 9.1.1-2.5.el6               job-scl   12 M
+ gcc                          x86_64 4.4.7-23.el6                job-base  10 M
+ gcc-c++                      x86_64 4.4.7-23.el6                job-base 4.7 M
+ git                          x86_64 1.7.1-9.el6_9               job-base 4.6 M
+ glibc-devel                  x86_64 2.12-1.212.el6              job-base 991 k
+ libtool                      x86_64 2.2.6-15.5.el6              job-base 564 k
+ patch                        x86_64 2.6-8.el6_9                 job-base  91 k
+ perl                         x86_64 4:5.10.1-144.el6            job-base  10 M
+ perl-IPC-Cmd                 x86_64 1:0.56-144.el6              job-base  47 k
+ perl-Time-Piece              x86_64 1.15-144.el6                job-base  47 k
+ perl-devel                   x86_64 4:5.10.1-144.el6            job-base 424 k
+ perl-parent                  x86_64 1:0.221-144.el6             job-base  28 k
+ unzip                        x86_64 6.0-5.el6                   job-base 152 k
+ wget                         x86_64 1.12-10.el6                 job-base 484 k
+ zip                          x86_64 3.0-1.el6_7.1               job-base 259 k
+Installing for dependencies:
+ apr                          x86_64 1.3.9-5.el6_9.1             job-base 124 k
+ audit-libs-python            x86_64 2.4.5-6.el6                 job-base  64 k
+ cloog-ppl                    x86_64 0.15.7-1.2.el6              job-base  93 k
+ cpp                          x86_64 4.4.7-23.el6                job-base 3.7 M
+ db4-cxx                      x86_64 4.7.25-22.el6               job-base 589 k
+ db4-devel                    x86_64 4.7.25-22.el6               job-base 6.6 M
+ dbus-glib                    x86_64 0.86-6.el6                  job-base 170 k
+ devtoolset-9-binutils        x86_64 2.32-14.el6                 job-scl  6.5 M
+ devtoolset-9-libstdc++-devel x86_64 9.1.1-2.5.el6               job-scl  3.2 M
+ devtoolset-9-runtime         x86_64 9.0-1.el6                   job-scl  1.0 M
+ fipscheck                    x86_64 1.2.0-7.el6                 job-base  14 k
+ fipscheck-lib                x86_64 1.2.0-7.el6                 job-base 8.3 k
+ gdbm-devel                   x86_64 1.8.0-39.el6                job-base  26 k
+ glibc-headers                x86_64 2.12-1.212.el6              job-base 620 k
+ hwdata                       noarch 0.233-20.1.el6              job-base 1.4 M
+ initscripts                  x86_64 9.03.61-1.el6.centos        job-base 949 k
+ iproute                      x86_64 2.6.32-57.el6               job-base 386 k
+ iptables                     x86_64 1.4.7-19.el6                job-base 255 k
+ iputils                      x86_64 20071127-24.el6             job-base 121 k
+ kernel-headers               x86_64 2.6.32-754.el6              job-base 4.5 M
+ libcgroup                    x86_64 0.40.rc1-26.el6             job-base 131 k
+ libdrm                       x86_64 2.4.65-2.el6                job-base 136 k
+ libedit                      x86_64 2.11-4.20080712cvs.1.el6    job-base  74 k
+ libgomp                      x86_64 4.4.7-23.el6                job-base 135 k
+ libpciaccess                 x86_64 0.13.4-1.el6                job-base  24 k
+ libselinux-python            x86_64 2.0.94-7.el6                job-base 203 k
+ libsemanage-python           x86_64 2.0.43-5.1.el6              job-base  81 k
+ libstdc++-devel              x86_64 4.4.7-23.el6                job-base 1.6 M
+ m4                           x86_64 1.4.13-5.el6                job-base 278 k
+ mpfr                         x86_64 2.4.1-6.el6                 job-base 157 k
+ openssh                      x86_64 5.3p1-123.el6_9             job-base 277 k
+ openssh-clients              x86_64 5.3p1-123.el6_9             job-base 444 k
+ perl-Error                   noarch 1:0.17015-4.el6             job-base  29 k
+ perl-ExtUtils-MakeMaker      x86_64 6.55-144.el6                job-base 294 k
+ perl-ExtUtils-ParseXS        x86_64 1:2.2003.0-144.el6          job-base  46 k
+ perl-Git                     noarch 1.7.1-9.el6_9               job-base  29 k
+ perl-Locale-Maketext-Simple  x86_64 1:0.18-144.el6              job-base  32 k
+ perl-Module-Load             x86_64 1:0.16-144.el6              job-base  29 k
+ perl-Module-Load-Conditional x86_64 0.30-144.el6                job-base  35 k
+ perl-Module-Pluggable        x86_64 1:3.90-144.el6              job-base  41 k
+ perl-Params-Check            x86_64 1:0.26-144.el6              job-base  36 k
+ perl-Pod-Escapes             x86_64 1:1.04-144.el6              job-base  33 k
+ perl-Pod-Simple              x86_64 1:3.13-144.el6              job-base 213 k
+ perl-Test-Harness            x86_64 3.17-144.el6                job-base 232 k
+ perl-libs                    x86_64 4:5.10.1-144.el6            job-base 579 k
+ perl-version                 x86_64 3:0.77-144.el6              job-base  52 k
+ plymouth                     x86_64 0.8.3-29.el6.centos         job-base  89 k
+ policycoreutils              x86_64 2.0.83-30.1.el6_8           job-base 663 k
+ policycoreutils-python       x86_64 2.0.83-30.1.el6_8           job-base 437 k
+ ppl                          x86_64 0.10.2-11.el6               job-base 1.3 M
+ redhat-logos                 noarch 60.0.14-12.el6.centos       job-base  15 M
+ rsync                        x86_64 3.0.6-12.el6                job-base 335 k
+ scl-utils                    x86_64 20120927-29.el6_9           job-base  23 k
+ setools-libs                 x86_64 3.3.7-4.el6                 job-base 400 k
+ setools-libs-python          x86_64 3.3.7-4.el6                 job-base 222 k
+ sysvinit-tools               x86_64 2.87-6.dsf.el6              job-base  60 k
+ udev                         x86_64 147-2.73.el6_8.2            job-base 358 k
+ upstart                      x86_64 0.6.5-17.el6                job-base 177 k
+ util-linux-ng                x86_64 2.17.2-12.28.el6_9.2        job-base 1.6 M
+
+Transaction Summary
+================================================================================
+Install      78 Package(s)
+
+Total download size: 135 M
+Installed size: 347 M
+Downloading Packages:
+--------------------------------------------------------------------------------
+Total                                           4.7 MB/s | 135 MB     00:28     
+warning: rpmts_HdrFromFdno: Header V3 RSA/SHA1 Signature, key ID c105b9de: NOKEY
+Retrieving key from file:///etc/pki/rpm-gpg/RPM-GPG-KEY-CentOS-6
+Importing GPG key 0xC105B9DE:
+ Userid : CentOS-6 Key (CentOS 6 Official Signing Key) <centos-6-key@centos.org>
+ Package: centos-release-6-10.el6.centos.12.3.x86_64 (@CentOS/6.10)
+ From   : /etc/pki/rpm-gpg/RPM-GPG-KEY-CentOS-6
+Running rpm_check_debug
+Running Transaction Test
+Transaction Test Succeeded
+Running Transaction
+  Installing : mpfr-2.4.1-6.el6.x86_64                                     1/78 
+  Installing : 1:perl-Pod-Escapes-1.04-144.el6.x86_64                      2/78 
+  Installing : 4:perl-libs-5.10.1-144.el6.x86_64                           3/78 
+  Installing : 1:perl-Module-Pluggable-3.90-144.el6.x86_64                 4/78 
+  Installing : 1:perl-Pod-Simple-3.13-144.el6.x86_64                       5/78 
+  Installing : 3:perl-version-0.77-144.el6.x86_64                          6/78 
+  Installing : 4:perl-5.10.1-144.el6.x86_64                                7/78 
+  Installing : 1:perl-Locale-Maketext-Simple-0.18-144.el6.x86_64           8/78 
+  Installing : 1:perl-Params-Check-0.26-144.el6.x86_64                     9/78 
+  Installing : 1:perl-Error-0.17015-4.el6.noarch                          10/78 
+  Installing : sysvinit-tools-2.87-6.dsf.el6.x86_64                       11/78 
+  Installing : hwdata-0.233-20.1.el6.noarch                               12/78 
+  Installing : libgomp-4.4.7-23.el6.x86_64                                13/78 
+  Installing : libpciaccess-0.13.4-1.el6.x86_64                           14/78 
+  Installing : 1:perl-Module-Load-0.16-144.el6.x86_64                     15/78 
+  Installing : perl-Module-Load-Conditional-0.30-144.el6.x86_64           16/78 
+  Installing : cpp-4.4.7-23.el6.x86_64                                    17/78 
+  Installing : fipscheck-lib-1.2.0-7.el6.x86_64                           18/78 
+  Installing : fipscheck-1.2.0-7.el6.x86_64                               19/78 
+  Installing : audit-libs-python-2.4.5-6.el6.x86_64                       20/78 
+  Installing : rsync-3.0.6-12.el6.x86_64                                  21/78 
+  Installing : upstart-0.6.5-17.el6.x86_64                                22/78 
+  Installing : libedit-2.11-4.20080712cvs.1.el6.x86_64                    23/78 
+  Installing : libselinux-python-2.0.94-7.el6.x86_64                      24/78 
+  Installing : ppl-0.10.2-11.el6.x86_64                                   25/78 
+  Installing : cloog-ppl-0.15.7-1.2.el6.x86_64                            26/78 
+  Installing : setools-libs-3.3.7-4.el6.x86_64                            27/78 
+  Installing : setools-libs-python-3.3.7-4.el6.x86_64                     28/78 
+  Installing : db4-cxx-4.7.25-22.el6.x86_64                               29/78 
+  Installing : db4-devel-4.7.25-22.el6.x86_64                             30/78 
+  Installing : redhat-logos-60.0.14-12.el6.centos.noarch                  31/78 
+  Installing : kernel-headers-2.6.32-754.el6.x86_64                       32/78 
+  Installing : glibc-headers-2.12-1.212.el6.x86_64                        33/78 
+  Installing : glibc-devel-2.12-1.212.el6.x86_64                          34/78 
+  Installing : gcc-4.4.7-23.el6.x86_64                                    35/78 
+  Installing : gdbm-devel-1.8.0-39.el6.x86_64                             36/78 
+install-info: No such file or directory for /usr/share/info/gdbm.info.gz
+  Installing : perl-ExtUtils-MakeMaker-6.55-144.el6.x86_64                37/78 
+  Installing : perl-Test-Harness-3.17-144.el6.x86_64                      38/78 
+  Installing : 1:perl-ExtUtils-ParseXS-2.2003.0-144.el6.x86_64            39/78 
+  Installing : 4:perl-devel-5.10.1-144.el6.x86_64                         40/78 
+  Installing : devtoolset-9-libstdc++-devel-9.1.1-2.5.el6.x86_64          41/78 
+  Installing : dbus-glib-0.86-6.el6.x86_64                                42/78 
+  Installing : policycoreutils-2.0.83-30.1.el6_8.x86_64                   43/78 
+  Installing : iptables-1.4.7-19.el6.x86_64                               44/78 
+  Installing : iproute-2.6.32-57.el6.x86_64                               45/78 
+  Installing : libdrm-2.4.65-2.el6.x86_64                                 46/78 
+  Installing : plymouth-0.8.3-29.el6.centos.x86_64                        47/78 
+  Installing : iputils-20071127-24.el6.x86_64                             48/78 
+  Installing : initscripts-9.03.61-1.el6.centos.x86_64                    49/78 
+  Installing : util-linux-ng-2.17.2-12.28.el6_9.2.x86_64                  50/78 
+install-info: No such file or directory for /usr/share/info/ipc.info
+  Installing : udev-147-2.73.el6_8.2.x86_64                               51/78 
+  Installing : openssh-5.3p1-123.el6_9.x86_64                             52/78 
+  Installing : openssh-clients-5.3p1-123.el6_9.x86_64                     53/78 
+  Installing : perl-Git-1.7.1-9.el6_9.noarch                              54/78 
+  Installing : git-1.7.1-9.el6_9.x86_64                                   55/78 
+  Installing : libcgroup-0.40.rc1-26.el6.x86_64                           56/78 
+  Installing : scl-utils-20120927-29.el6_9.x86_64                         57/78 
+  Installing : libsemanage-python-2.0.43-5.1.el6.x86_64                   58/78 
+  Installing : policycoreutils-python-2.0.83-30.1.el6_8.x86_64            59/78 
+  Installing : devtoolset-9-runtime-9.0-1.el6.x86_64                      60/78 
+/usr/sbin/semanage: SELinux policy is not managed or store cannot be accessed.
+  Installing : devtoolset-9-binutils-2.32-14.el6.x86_64                   61/78 
+install-info: No such file or directory for /opt/rh/devtoolset-9/root/usr/share/info/as.info.gz
+install-info: No such file or directory for /opt/rh/devtoolset-9/root/usr/share/info/binutils.info.gz
+install-info: No such file or directory for /opt/rh/devtoolset-9/root/usr/share/info/gprof.info.gz
+install-info: No such file or directory for /opt/rh/devtoolset-9/root/usr/share/info/ld.info.gz
+install-info: No such file or directory for /opt/rh/devtoolset-9/root/usr/share/info/standards.info.gz
+  Installing : devtoolset-9-gcc-9.1.1-2.5.el6.x86_64                      62/78 
+  Installing : libstdc++-devel-4.4.7-23.el6.x86_64                        63/78 
+  Installing : apr-1.3.9-5.el6_9.1.x86_64                                 64/78 
+  Installing : m4-1.4.13-5.el6.x86_64                                     65/78 
+  Installing : autoconf-2.63-5.1.el6.noarch                               66/78 
+install-info: No such file or directory for /usr/share/info/autoconf.info
+  Installing : automake-1.11.1-4.el6.noarch                               67/78 
+install-info: No such file or directory for /usr/share/info/automake.info.gz
+  Installing : libtool-2.2.6-15.5.el6.x86_64                              68/78 
+install-info: No such file or directory for /usr/share/info/libtool.info.gz
+  Installing : apr-devel-1.3.9-5.el6_9.1.x86_64                           69/78 
+  Installing : gcc-c++-4.4.7-23.el6.x86_64                                70/78 
+  Installing : devtoolset-9-gcc-c++-9.1.1-2.5.el6.x86_64                  71/78 
+  Installing : 1:perl-IPC-Cmd-0.56-144.el6.x86_64                         72/78 
+  Installing : perl-Time-Piece-1.15-144.el6.x86_64                        73/78 
+  Installing : 1:perl-parent-0.221-144.el6.x86_64                         74/78 
+  Installing : patch-2.6-8.el6_9.x86_64                                   75/78 
+  Installing : zip-3.0-1.el6_7.1.x86_64                                   76/78 
+  Installing : unzip-6.0-5.el6.x86_64                                     77/78 
+  Installing : wget-1.12-10.el6.x86_64                                    78/78 
+install-info: No such file or directory for /usr/share/info/wget.info.gz
+  Verifying  : 3:perl-version-0.77-144.el6.x86_64                          1/78 
+  Verifying  : openssh-clients-5.3p1-123.el6_9.x86_64                      2/78 
+  Verifying  : fipscheck-1.2.0-7.el6.x86_64                                3/78 
+  Verifying  : 4:perl-5.10.1-144.el6.x86_64                                4/78 
+  Verifying  : gcc-4.4.7-23.el6.x86_64                                     5/78 
+  Verifying  : udev-147-2.73.el6_8.2.x86_64                                6/78 
+  Verifying  : perl-ExtUtils-MakeMaker-6.55-144.el6.x86_64                 7/78 
+  Verifying  : glibc-headers-2.12-1.212.el6.x86_64                         8/78 
+  Verifying  : m4-1.4.13-5.el6.x86_64                                      9/78 
+  Verifying  : libpciaccess-0.13.4-1.el6.x86_64                           10/78 
+  Verifying  : setools-libs-python-3.3.7-4.el6.x86_64                     11/78 
+  Verifying  : perl-Test-Harness-3.17-144.el6.x86_64                      12/78 
+  Verifying  : devtoolset-9-binutils-2.32-14.el6.x86_64                   13/78 
+  Verifying  : apr-1.3.9-5.el6_9.1.x86_64                                 14/78 
+  Verifying  : libstdc++-devel-4.4.7-23.el6.x86_64                        15/78 
+  Verifying  : libsemanage-python-2.0.43-5.1.el6.x86_64                   16/78 
+  Verifying  : 1:perl-Locale-Maketext-Simple-0.18-144.el6.x86_64          17/78 
+  Verifying  : automake-1.11.1-4.el6.noarch                               18/78 
+  Verifying  : wget-1.12-10.el6.x86_64                                    19/78 
+  Verifying  : 1:perl-Error-0.17015-4.el6.noarch                          20/78 
+  Verifying  : scl-utils-20120927-29.el6_9.x86_64                         21/78 
+  Verifying  : 4:perl-libs-5.10.1-144.el6.x86_64                          22/78 
+  Verifying  : perl-Git-1.7.1-9.el6_9.noarch                              23/78 
+  Verifying  : perl-Time-Piece-1.15-144.el6.x86_64                        24/78 
+  Verifying  : perl-Module-Load-Conditional-0.30-144.el6.x86_64           25/78 
+  Verifying  : glibc-devel-2.12-1.212.el6.x86_64                          26/78 
+  Verifying  : mpfr-2.4.1-6.el6.x86_64                                    27/78 
+  Verifying  : 1:perl-Params-Check-0.26-144.el6.x86_64                    28/78 
+  Verifying  : devtoolset-9-gcc-c++-9.1.1-2.5.el6.x86_64                  29/78 
+  Verifying  : autoconf-2.63-5.1.el6.noarch                               30/78 
+  Verifying  : libcgroup-0.40.rc1-26.el6.x86_64                           31/78 
+  Verifying  : dbus-glib-0.86-6.el6.x86_64                                32/78 
+  Verifying  : devtoolset-9-libstdc++-devel-9.1.1-2.5.el6.x86_64          33/78 
+  Verifying  : 1:perl-Pod-Simple-3.13-144.el6.x86_64                      34/78 
+  Verifying  : unzip-6.0-5.el6.x86_64                                     35/78 
+  Verifying  : zip-3.0-1.el6_7.1.x86_64                                   36/78 
+  Verifying  : fipscheck-lib-1.2.0-7.el6.x86_64                           37/78 
+  Verifying  : iproute-2.6.32-57.el6.x86_64                               38/78 
+  Verifying  : devtoolset-9-runtime-9.0-1.el6.x86_64                      39/78 
+  Verifying  : libgomp-4.4.7-23.el6.x86_64                                40/78 
+  Verifying  : gdbm-devel-1.8.0-39.el6.x86_64                             41/78 
+  Verifying  : 1:perl-ExtUtils-ParseXS-2.2003.0-144.el6.x86_64            42/78 
+  Verifying  : gcc-c++-4.4.7-23.el6.x86_64                                43/78 
+  Verifying  : libdrm-2.4.65-2.el6.x86_64                                 44/78 
+  Verifying  : kernel-headers-2.6.32-754.el6.x86_64                       45/78 
+  Verifying  : 4:perl-devel-5.10.1-144.el6.x86_64                         46/78 
+  Verifying  : openssh-5.3p1-123.el6_9.x86_64                             47/78 
+  Verifying  : plymouth-0.8.3-29.el6.centos.x86_64                        48/78 
+  Verifying  : redhat-logos-60.0.14-12.el6.centos.noarch                  49/78 
+  Verifying  : apr-devel-1.3.9-5.el6_9.1.x86_64                           50/78 
+  Verifying  : db4-cxx-4.7.25-22.el6.x86_64                               51/78 
+  Verifying  : 1:perl-Module-Load-0.16-144.el6.x86_64                     52/78 
+  Verifying  : setools-libs-3.3.7-4.el6.x86_64                            53/78 
+  Verifying  : db4-devel-4.7.25-22.el6.x86_64                             54/78 
+  Verifying  : 1:perl-Module-Pluggable-3.90-144.el6.x86_64                55/78 
+  Verifying  : iptables-1.4.7-19.el6.x86_64                               56/78 
+  Verifying  : ppl-0.10.2-11.el6.x86_64                                   57/78 
+  Verifying  : 1:perl-IPC-Cmd-0.56-144.el6.x86_64                         58/78 
+  Verifying  : 1:perl-Pod-Escapes-1.04-144.el6.x86_64                     59/78 
+  Verifying  : libselinux-python-2.0.94-7.el6.x86_64                      60/78 
+  Verifying  : 1:perl-parent-0.221-144.el6.x86_64                         61/78 
+  Verifying  : devtoolset-9-gcc-9.1.1-2.5.el6.x86_64                      62/78 
+  Verifying  : libedit-2.11-4.20080712cvs.1.el6.x86_64                    63/78 
+  Verifying  : upstart-0.6.5-17.el6.x86_64                                64/78 
+  Verifying  : rsync-3.0.6-12.el6.x86_64                                  65/78 
+  Verifying  : initscripts-9.03.61-1.el6.centos.x86_64                    66/78 
+  Verifying  : policycoreutils-2.0.83-30.1.el6_8.x86_64                   67/78 
+  Verifying  : policycoreutils-python-2.0.83-30.1.el6_8.x86_64            68/78 
+  Verifying  : cloog-ppl-0.15.7-1.2.el6.x86_64                            69/78 
+  Verifying  : hwdata-0.233-20.1.el6.noarch                               70/78 
+  Verifying  : sysvinit-tools-2.87-6.dsf.el6.x86_64                       71/78 
+  Verifying  : iputils-20071127-24.el6.x86_64                             72/78 
+  Verifying  : patch-2.6-8.el6_9.x86_64                                   73/78 
+  Verifying  : cpp-4.4.7-23.el6.x86_64                                    74/78 
+  Verifying  : libtool-2.2.6-15.5.el6.x86_64                              75/78 
+  Verifying  : git-1.7.1-9.el6_9.x86_64                                   76/78 
+  Verifying  : util-linux-ng-2.17.2-12.28.el6_9.2.x86_64                  77/78 
+  Verifying  : audit-libs-python-2.4.5-6.el6.x86_64                       78/78 
+
+Installed:
+  apr-devel.x86_64 0:1.3.9-5.el6_9.1                                            
+  autoconf.noarch 0:2.63-5.1.el6                                                
+  automake.noarch 0:1.11.1-4.el6                                                
+  devtoolset-9-gcc.x86_64 0:9.1.1-2.5.el6                                       
+  devtoolset-9-gcc-c++.x86_64 0:9.1.1-2.5.el6                                   
+  gcc.x86_64 0:4.4.7-23.el6                                                     
+  gcc-c++.x86_64 0:4.4.7-23.el6                                                 
+  git.x86_64 0:1.7.1-9.el6_9                                                    
+  glibc-devel.x86_64 0:2.12-1.212.el6                                           
+  libtool.x86_64 0:2.2.6-15.5.el6                                               
+  patch.x86_64 0:2.6-8.el6_9                                                    
+  perl.x86_64 4:5.10.1-144.el6                                                  
+  perl-IPC-Cmd.x86_64 1:0.56-144.el6                                            
+  perl-Time-Piece.x86_64 0:1.15-144.el6                                         
+  perl-devel.x86_64 4:5.10.1-144.el6                                            
+  perl-parent.x86_64 1:0.221-144.el6                                            
+  unzip.x86_64 0:6.0-5.el6                                                      
+  wget.x86_64 0:1.12-10.el6                                                     
+  zip.x86_64 0:3.0-1.el6_7.1                                                    
+
+Dependency Installed:
+  apr.x86_64 0:1.3.9-5.el6_9.1                                                  
+  audit-libs-python.x86_64 0:2.4.5-6.el6                                        
+  cloog-ppl.x86_64 0:0.15.7-1.2.el6                                             
+  cpp.x86_64 0:4.4.7-23.el6                                                     
+  db4-cxx.x86_64 0:4.7.25-22.el6                                                
+  db4-devel.x86_64 0:4.7.25-22.el6                                              
+  dbus-glib.x86_64 0:0.86-6.el6                                                 
+  devtoolset-9-binutils.x86_64 0:2.32-14.el6                                    
+  devtoolset-9-libstdc++-devel.x86_64 0:9.1.1-2.5.el6                           
+  devtoolset-9-runtime.x86_64 0:9.0-1.el6                                       
+  fipscheck.x86_64 0:1.2.0-7.el6                                                
+  fipscheck-lib.x86_64 0:1.2.0-7.el6                                            
+  gdbm-devel.x86_64 0:1.8.0-39.el6                                              
+  glibc-headers.x86_64 0:2.12-1.212.el6                                         
+  hwdata.noarch 0:0.233-20.1.el6                                                
+  initscripts.x86_64 0:9.03.61-1.el6.centos                                     
+  iproute.x86_64 0:2.6.32-57.el6                                                
+  iptables.x86_64 0:1.4.7-19.el6                                                
+  iputils.x86_64 0:20071127-24.el6                                              
+  kernel-headers.x86_64 0:2.6.32-754.el6                                        
+  libcgroup.x86_64 0:0.40.rc1-26.el6                                            
+  libdrm.x86_64 0:2.4.65-2.el6                                                  
+  libedit.x86_64 0:2.11-4.20080712cvs.1.el6                                     
+  libgomp.x86_64 0:4.4.7-23.el6                                                 
+  libpciaccess.x86_64 0:0.13.4-1.el6                                            
+  libselinux-python.x86_64 0:2.0.94-7.el6                                       
+  libsemanage-python.x86_64 0:2.0.43-5.1.el6                                    
+  libstdc++-devel.x86_64 0:4.4.7-23.el6                                         
+  m4.x86_64 0:1.4.13-5.el6                                                      
+  mpfr.x86_64 0:2.4.1-6.el6                                                     
+  openssh.x86_64 0:5.3p1-123.el6_9                                              
+  openssh-clients.x86_64 0:5.3p1-123.el6_9                                      
+  perl-Error.noarch 1:0.17015-4.el6                                             
+  perl-ExtUtils-MakeMaker.x86_64 0:6.55-144.el6                                 
+  perl-ExtUtils-ParseXS.x86_64 1:2.2003.0-144.el6                               
+  perl-Git.noarch 0:1.7.1-9.el6_9                                               
+  perl-Locale-Maketext-Simple.x86_64 1:0.18-144.el6                             
+  perl-Module-Load.x86_64 1:0.16-144.el6                                        
+  perl-Module-Load-Conditional.x86_64 0:0.30-144.el6                            
+  perl-Module-Pluggable.x86_64 1:3.90-144.el6                                   
+  perl-Params-Check.x86_64 1:0.26-144.el6                                       
+  perl-Pod-Escapes.x86_64 1:1.04-144.el6                                        
+  perl-Pod-Simple.x86_64 1:3.13-144.el6                                         
+  perl-Test-Harness.x86_64 0:3.17-144.el6                                       
+  perl-libs.x86_64 4:5.10.1-144.el6                                             
+  perl-version.x86_64 3:0.77-144.el6                                            
+  plymouth.x86_64 0:0.8.3-29.el6.centos                                         
+  policycoreutils.x86_64 0:2.0.83-30.1.el6_8                                    
+  policycoreutils-python.x86_64 0:2.0.83-30.1.el6_8                             
+  ppl.x86_64 0:0.10.2-11.el6                                                    
+  redhat-logos.noarch 0:60.0.14-12.el6.centos                                   
+  rsync.x86_64 0:3.0.6-12.el6                                                   
+  scl-utils.x86_64 0:20120927-29.el6_9                                          
+  setools-libs.x86_64 0:3.3.7-4.el6                                             
+  setools-libs-python.x86_64 0:3.3.7-4.el6                                      
+  sysvinit-tools.x86_64 0:2.87-6.dsf.el6                                        
+  udev.x86_64 0:147-2.73.el6_8.2                                                
+  upstart.x86_64 0:0.6.5-17.el6                                                 
+  util-linux-ng.x86_64 0:2.17.2-12.28.el6_9.2                                   
+
+Complete!
+Loaded plugins: fastestmirror, ovl
+Cleaning repos: base extras job-base job-scl updates
+Cleaning up Everything
+gcc (GCC) 4.4.7 20120313 (Red Hat 4.4.7-23)
+GNU ld version 2.20.51.0.2-5.48.el6 20100205
+ldd (GNU libc) 2.12

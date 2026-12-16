@@ -1,0 +1,276 @@
+libc-bin	2.13-38+deb7u12
+libc6:amd64	2.13-38+deb7u12
+libuuid1:amd64	2.20.1-5.3
+perl-base	5.14.2-21+deb7u6
+uuid-runtime	
+Get:1 http://archive.debian.org wheezy Release.gpg [2373 B]
+Get:2 http://archive.debian.org wheezy/updates Release.gpg [1601 B]
+Get:3 http://archive.debian.org wheezy Release [191 kB]
+Get:4 http://archive.debian.org wheezy/updates Release [52.3 kB]
+Get:5 http://archive.debian.org wheezy/main amd64 Packages [7634 kB]
+Get:6 http://archive.debian.org wheezy/updates/main amd64 Packages [743 kB]
+Fetched 8624 kB in 0s (10.4 MB/s)
+Reading package lists...
+libc6:
+  Installed: 2.13-38+deb7u12
+  Candidate: 2.13-38+deb7u12
+  Version table:
+ *** 2.13-38+deb7u12 0
+        500 http://archive.debian.org/debian-security/ wheezy/updates/main amd64 Packages
+        100 /var/lib/dpkg/status
+     2.13-38+deb7u10 0
+        500 http://archive.debian.org/debian/ wheezy/main amd64 Packages
+libc6-dev:
+  Installed: (none)
+  Candidate: 2.13-38+deb7u12
+  Version table:
+     2.13-38+deb7u12 0
+        500 http://archive.debian.org/debian-security/ wheezy/updates/main amd64 Packages
+     2.13-38+deb7u10 0
+        500 http://archive.debian.org/debian/ wheezy/main amd64 Packages
+perl:
+  Installed: (none)
+  Candidate: 5.14.2-21+deb7u6
+  Version table:
+     5.14.2-21+deb7u6 0
+        500 http://archive.debian.org/debian-security/ wheezy/updates/main amd64 Packages
+     5.14.2-21+deb7u3 0
+        500 http://archive.debian.org/debian/ wheezy/main amd64 Packages
+perl-base:
+  Installed: 5.14.2-21+deb7u6
+  Candidate: 5.14.2-21+deb7u6
+  Version table:
+ *** 5.14.2-21+deb7u6 0
+        500 http://archive.debian.org/debian-security/ wheezy/updates/main amd64 Packages
+        100 /var/lib/dpkg/status
+     5.14.2-21+deb7u3 0
+        500 http://archive.debian.org/debian/ wheezy/main amd64 Packages
+libuuid1:
+  Installed: 2.20.1-5.3
+  Candidate: 2.20.1-5.3
+  Version table:
+ *** 2.20.1-5.3 0
+        500 http://archive.debian.org/debian/ wheezy/main amd64 Packages
+        100 /var/lib/dpkg/status
+uuid-dev:
+  Installed: (none)
+  Candidate: 2.20.1-5.3
+  Version table:
+     2.20.1-5.3 0
+        500 http://archive.debian.org/debian/ wheezy/main amd64 Packages
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Starting
+Starting 2
+Done
+The following extra packages will be installed:
+  adduser autotools-dev binutils ca-certificates cpp cpp-4.7 file g++-4.7
+  gcc-4.7 git-man ifupdown krb5-locales less libapr1 libbsd0 libc-dev-bin
+  libc6-dev libclass-isa-perl libcurl3-gnutls libedit2 liberror-perl libexpat1
+  libgcrypt11 libgdbm3 libgmp10 libgnutls26 libgomp1 libgpg-error0
+  libgssapi-krb5-2 libidn11 libitm1 libk5crypto3 libkeyutils1 libkrb5-3
+  libkrb5support0 libldap-2.4-2 libltdl-dev libltdl7 libmagic1 libmpc2
+  libmpfr4 libp11-kit0 libpopt0 libquadmath0 librtmp0 libsasl2-2
+  libsasl2-modules libssh2-1 libstdc++6-4.7-dev libswitch-perl libtasn1-3
+  libx11-6 libx11-data libxau6 libxcb1 libxdmcp6 libxext6 libxmuu1
+  linux-libc-dev m4 manpages manpages-dev netbase openssh-blacklist
+  openssh-blacklist-extra openssh-client openssl perl perl-modules rsync
+  uuid-dev xauth
+Suggested packages:
+  autoconf2.13 autoconf-archive gnu-standards autoconf-doc gettext
+  binutils-doc cpp-doc gcc-4.7-locales g++-multilib g++-4.7-multilib
+  gcc-4.7-doc libstdc++6-4.7-dbg gcc-multilib automake1.9 flex bison gdb
+  gcc-doc gcc-4.7-multilib libmudflap0-4.7-dev libgcc1-dbg libgomp1-dbg
+  libitm1-dbg libquadmath0-dbg libmudflap0-dbg libcloog-ppl0 libppl-c2 libppl7
+  binutils-gold gettext-base git-daemon-run git-daemon-sysvinit git-doc git-el
+  git-arch git-cvs git-svn git-email git-gui gitk gitweb isc-dhcp-client
+  dhcp-client ppp rdnssd net-tools python glibc-doc rng-tools krb5-doc
+  krb5-user libtool-doc libsasl2-modules-otp libsasl2-modules-ldap
+  libsasl2-modules-sql libsasl2-modules-gssapi-mit
+  libsasl2-modules-gssapi-heimdal libstdc++6-4.7-doc automaken gfortran
+  fortran95-compiler gcj make-doc man-browser ssh-askpass libpam-ssh keychain
+  monkeysphere ed diffutils-doc perl-doc libterm-readline-gnu-perl
+  libterm-readline-perl-perl libpod-plainer-perl openssh-server
+Recommended packages:
+  ssh-client
+The following NEW packages will be installed:
+  adduser autoconf automake autotools-dev binutils ca-certificates cpp cpp-4.7
+  file g++ g++-4.7 gcc gcc-4.7 git git-man ifupdown krb5-locales less libapr1
+  libapr1-dev libbsd0 libc-dev-bin libc6-dev libclass-isa-perl libcurl3-gnutls
+  libedit2 liberror-perl libexpat1 libgcrypt11 libgdbm3 libgmp10 libgnutls26
+  libgomp1 libgpg-error0 libgssapi-krb5-2 libidn11 libitm1 libk5crypto3
+  libkeyutils1 libkrb5-3 libkrb5support0 libldap-2.4-2 libltdl-dev libltdl7
+  libmagic1 libmpc2 libmpfr4 libp11-kit0 libpopt0 libquadmath0 librtmp0
+  libsasl2-2 libsasl2-modules libssh2-1 libstdc++6-4.7-dev libswitch-perl
+  libtasn1-3 libtool libx11-6 libx11-data libxau6 libxcb1 libxdmcp6 libxext6
+  libxmuu1 linux-libc-dev m4 make manpages manpages-dev netbase
+  openssh-blacklist openssh-blacklist-extra openssh-client openssl patch perl
+  perl-modules rsync unzip uuid-dev xauth zip
+0 upgraded, 83 newly installed, 0 to remove and 0 not upgraded.
+Inst ifupdown (0.7.8 Debian:7.11/oldoldstable [amd64])
+Inst libgpg-error0 (1.10-3.1 Debian:7.11/oldoldstable [amd64])
+Inst libgcrypt11 (1.5.0-5+deb7u6 Debian-Security:7.0/oldoldstable [amd64])
+Inst libgdbm3 (1.8.3-11 Debian:7.11/oldoldstable [amd64])
+Inst libpopt0 (1.16-7 Debian:7.11/oldoldstable [amd64])
+Inst libtasn1-3 (2.13-2+deb7u5 Debian-Security:7.0/oldoldstable [amd64])
+Inst libbsd0 (0.4.2-1 Debian:7.11/oldoldstable [amd64])
+Inst libedit2 (2.11-20080614-5 Debian:7.11/oldoldstable [amd64])
+Inst libp11-kit0 (0.12-3 Debian:7.11/oldoldstable [amd64])
+Inst libgnutls26 (2.12.20-8+deb7u5 Debian:7.11/oldoldstable, Debian-Security:7.0/oldoldstable [amd64])
+Inst libkeyutils1 (1.5.5-3+deb7u1 Debian:7.11/oldoldstable [amd64])
+Inst libkrb5support0 (1.10.1+dfsg-5+deb7u9 Debian-Security:7.0/oldoldstable [amd64])
+Inst libk5crypto3 (1.10.1+dfsg-5+deb7u9 Debian-Security:7.0/oldoldstable [amd64])
+Inst libkrb5-3 (1.10.1+dfsg-5+deb7u9 Debian-Security:7.0/oldoldstable [amd64])
+Inst libgssapi-krb5-2 (1.10.1+dfsg-5+deb7u9 Debian-Security:7.0/oldoldstable [amd64])
+Inst libidn11 (1.25-2+deb7u3 Debian-Security:7.0/oldoldstable [amd64])
+Inst libmagic1 (5.11-2+deb7u9 Debian-Security:7.0/oldoldstable [amd64])
+Inst libsasl2-2 (2.1.25.dfsg1-6+deb7u1 Debian:7.11/oldoldstable [amd64])
+Inst libldap-2.4-2 (2.4.31-2+deb7u3 Debian-Security:7.0/oldoldstable [amd64])
+Inst librtmp0 (2.4+20111222.git4e06e21-1+deb7u1 Debian-Security:7.0/oldoldstable [amd64])
+Inst libssh2-1 (1.4.2-1.1+deb7u2 Debian:7.11/oldoldstable, Debian-Security:7.0/oldoldstable [amd64])
+Inst libcurl3-gnutls (7.26.0-1+wheezy25+deb7u1 Debian-Security:7.0/oldoldstable [amd64])
+Inst libexpat1 (2.1.0-1+deb7u5 Debian-Security:7.0/oldoldstable [amd64])
+Inst libgmp10 (2:5.0.5+dfsg-2 Debian:7.11/oldoldstable [amd64])
+Inst libgomp1 (4.7.2-5 Debian:7.11/oldoldstable [amd64])
+Inst libitm1 (4.7.2-5 Debian:7.11/oldoldstable [amd64])
+Inst libltdl7 (2.4.2-1.1 Debian:7.11/oldoldstable [amd64])
+Inst libmpfr4 (3.1.0-5 Debian:7.11/oldoldstable [amd64])
+Inst libquadmath0 (4.7.2-5 Debian:7.11/oldoldstable [amd64])
+Inst libxau6 (1:1.0.7-1 Debian:7.11/oldoldstable [amd64])
+Inst libxdmcp6 (1:1.1.1-1 Debian:7.11/oldoldstable [amd64])
+Inst libxcb1 (1.8.1-2+deb7u1 Debian:7.11/oldoldstable, Debian-Security:7.0/oldoldstable [amd64])
+Inst libx11-data (2:1.5.0-1+deb7u4 Debian-Security:7.0/oldoldstable [all])
+Inst libx11-6 (2:1.5.0-1+deb7u4 Debian-Security:7.0/oldoldstable [amd64])
+Inst libxext6 (2:1.3.1-2+deb7u1 Debian:7.11/oldoldstable, Debian-Security:7.0/oldoldstable [amd64])
+Inst libxmuu1 (2:1.1.1-1 Debian:7.11/oldoldstable [amd64])
+Inst openssh-blacklist (0.4.1+nmu1 Debian:7.11/oldoldstable [all])
+Inst openssh-blacklist-extra (0.4.1+nmu1 Debian:7.11/oldoldstable [all])
+Inst libmpc2 (0.9-4 Debian:7.11/oldoldstable [amd64])
+Inst adduser (3.113+nmu3 Debian:7.11/oldoldstable [all])
+Inst manpages (3.44-1 Debian:7.11/oldoldstable [all])
+Inst netbase (5.0 Debian:7.11/oldoldstable [all])
+Inst file (5.11-2+deb7u9 Debian-Security:7.0/oldoldstable [amd64])
+Inst krb5-locales (1.10.1+dfsg-5+deb7u9 Debian-Security:7.0/oldoldstable [all])
+Inst less (444-4 Debian:7.11/oldoldstable [amd64])
+Inst libclass-isa-perl (0.36-3 Debian:7.11/oldoldstable [all])
+Inst perl-modules (5.14.2-21+deb7u6 Debian-Security:7.0/oldoldstable [all]) []
+Inst perl (5.14.2-21+deb7u6 Debian-Security:7.0/oldoldstable [amd64]) []
+Inst libswitch-perl (2.16-2 Debian:7.11/oldoldstable [all])
+Inst m4 (1.4.16-3 Debian:7.11/oldoldstable [amd64])
+Inst openssh-client (1:6.0p1-4+deb7u7 Debian-Security:7.0/oldoldstable [amd64])
+Inst patch (2.6.1-3+deb7u1 Debian-Security:7.0/oldoldstable [amd64])
+Inst autoconf (2.69-1 Debian:7.11/oldoldstable [all])
+Inst autotools-dev (20120608.1 Debian:7.11/oldoldstable [all])
+Inst automake (1:1.11.6-1 Debian:7.11/oldoldstable [all])
+Inst binutils (2.22-8+deb7u3 Debian-Security:7.0/oldoldstable [amd64])
+Inst openssl (1.0.1t-1+deb7u4 Debian-Security:7.0/oldoldstable [amd64])
+Inst ca-certificates (20130119+deb7u3 Debian-Security:7.0/oldoldstable [all])
+Inst cpp-4.7 (4.7.2-5 Debian:7.11/oldoldstable [amd64])
+Inst cpp (4:4.7.2-1 Debian:7.11/oldoldstable [amd64])
+Inst gcc-4.7 (4.7.2-5 Debian:7.11/oldoldstable [amd64])
+Inst gcc (4:4.7.2-1 Debian:7.11/oldoldstable [amd64])
+Inst libc-dev-bin (2.13-38+deb7u12 Debian-Security:7.0/oldoldstable [amd64])
+Inst linux-libc-dev (3.2.102-1 Debian-Security:7.0/oldoldstable [amd64])
+Inst libc6-dev (2.13-38+deb7u12 Debian-Security:7.0/oldoldstable [amd64])
+Inst libstdc++6-4.7-dev (4.7.2-5 Debian:7.11/oldoldstable [amd64]) []
+Inst g++-4.7 (4.7.2-5 Debian:7.11/oldoldstable [amd64])
+Inst g++ (4:4.7.2-1 Debian:7.11/oldoldstable [amd64])
+Inst liberror-perl (0.17-1 Debian:7.11/oldoldstable [all])
+Inst git-man (1:1.7.10.4-1+wheezy6 Debian-Security:7.0/oldoldstable [all])
+Inst git (1:1.7.10.4-1+wheezy6 Debian-Security:7.0/oldoldstable [amd64])
+Inst libapr1 (1.4.6-3+deb7u2 Debian-Security:7.0/oldoldstable [amd64])
+Inst uuid-dev (2.20.1-5.3 Debian:7.11/oldoldstable [amd64])
+Inst libapr1-dev (1.4.6-3+deb7u2 Debian-Security:7.0/oldoldstable [amd64])
+Inst libltdl-dev (2.4.2-1.1 Debian:7.11/oldoldstable [amd64])
+Inst libsasl2-modules (2.1.25.dfsg1-6+deb7u1 Debian:7.11/oldoldstable [amd64])
+Inst libtool (2.4.2-1.1 Debian:7.11/oldoldstable [amd64])
+Inst make (3.81-8.2 Debian:7.11/oldoldstable [amd64])
+Inst manpages-dev (3.44-1 Debian:7.11/oldoldstable [all])
+Inst rsync (3.0.9-4+deb7u2 Debian-Security:7.0/oldoldstable [amd64])
+Inst unzip (6.0-8+deb7u6 Debian-Security:7.0/oldoldstable [amd64])
+Inst xauth (1:1.0.7-1 Debian:7.11/oldoldstable [amd64])
+Inst zip (3.0-6 Debian:7.11/oldoldstable [amd64])
+Conf ifupdown (0.7.8 Debian:7.11/oldoldstable [amd64])
+Conf libgpg-error0 (1.10-3.1 Debian:7.11/oldoldstable [amd64])
+Conf libgcrypt11 (1.5.0-5+deb7u6 Debian-Security:7.0/oldoldstable [amd64])
+Conf libgdbm3 (1.8.3-11 Debian:7.11/oldoldstable [amd64])
+Conf libpopt0 (1.16-7 Debian:7.11/oldoldstable [amd64])
+Conf libtasn1-3 (2.13-2+deb7u5 Debian-Security:7.0/oldoldstable [amd64])
+Conf libbsd0 (0.4.2-1 Debian:7.11/oldoldstable [amd64])
+Conf libedit2 (2.11-20080614-5 Debian:7.11/oldoldstable [amd64])
+Conf libp11-kit0 (0.12-3 Debian:7.11/oldoldstable [amd64])
+Conf libgnutls26 (2.12.20-8+deb7u5 Debian:7.11/oldoldstable, Debian-Security:7.0/oldoldstable [amd64])
+Conf libkeyutils1 (1.5.5-3+deb7u1 Debian:7.11/oldoldstable [amd64])
+Conf libkrb5support0 (1.10.1+dfsg-5+deb7u9 Debian-Security:7.0/oldoldstable [amd64])
+Conf libk5crypto3 (1.10.1+dfsg-5+deb7u9 Debian-Security:7.0/oldoldstable [amd64])
+Conf libkrb5-3 (1.10.1+dfsg-5+deb7u9 Debian-Security:7.0/oldoldstable [amd64])
+Conf libgssapi-krb5-2 (1.10.1+dfsg-5+deb7u9 Debian-Security:7.0/oldoldstable [amd64])
+Conf libidn11 (1.25-2+deb7u3 Debian-Security:7.0/oldoldstable [amd64])
+Conf libmagic1 (5.11-2+deb7u9 Debian-Security:7.0/oldoldstable [amd64])
+Conf libsasl2-2 (2.1.25.dfsg1-6+deb7u1 Debian:7.11/oldoldstable [amd64])
+Conf libldap-2.4-2 (2.4.31-2+deb7u3 Debian-Security:7.0/oldoldstable [amd64])
+Conf librtmp0 (2.4+20111222.git4e06e21-1+deb7u1 Debian-Security:7.0/oldoldstable [amd64])
+Conf libssh2-1 (1.4.2-1.1+deb7u2 Debian:7.11/oldoldstable, Debian-Security:7.0/oldoldstable [amd64])
+Conf libcurl3-gnutls (7.26.0-1+wheezy25+deb7u1 Debian-Security:7.0/oldoldstable [amd64])
+Conf libexpat1 (2.1.0-1+deb7u5 Debian-Security:7.0/oldoldstable [amd64])
+Conf libgmp10 (2:5.0.5+dfsg-2 Debian:7.11/oldoldstable [amd64])
+Conf libgomp1 (4.7.2-5 Debian:7.11/oldoldstable [amd64])
+Conf libitm1 (4.7.2-5 Debian:7.11/oldoldstable [amd64])
+Conf libltdl7 (2.4.2-1.1 Debian:7.11/oldoldstable [amd64])
+Conf libmpfr4 (3.1.0-5 Debian:7.11/oldoldstable [amd64])
+Conf libquadmath0 (4.7.2-5 Debian:7.11/oldoldstable [amd64])
+Conf libxau6 (1:1.0.7-1 Debian:7.11/oldoldstable [amd64])
+Conf libxdmcp6 (1:1.1.1-1 Debian:7.11/oldoldstable [amd64])
+Conf libxcb1 (1.8.1-2+deb7u1 Debian:7.11/oldoldstable, Debian-Security:7.0/oldoldstable [amd64])
+Conf libx11-data (2:1.5.0-1+deb7u4 Debian-Security:7.0/oldoldstable [all])
+Conf libx11-6 (2:1.5.0-1+deb7u4 Debian-Security:7.0/oldoldstable [amd64])
+Conf libxext6 (2:1.3.1-2+deb7u1 Debian:7.11/oldoldstable, Debian-Security:7.0/oldoldstable [amd64])
+Conf libxmuu1 (2:1.1.1-1 Debian:7.11/oldoldstable [amd64])
+Conf openssh-blacklist (0.4.1+nmu1 Debian:7.11/oldoldstable [all])
+Conf openssh-blacklist-extra (0.4.1+nmu1 Debian:7.11/oldoldstable [all])
+Conf libmpc2 (0.9-4 Debian:7.11/oldoldstable [amd64])
+Conf adduser (3.113+nmu3 Debian:7.11/oldoldstable [all])
+Conf manpages (3.44-1 Debian:7.11/oldoldstable [all])
+Conf netbase (5.0 Debian:7.11/oldoldstable [all])
+Conf file (5.11-2+deb7u9 Debian-Security:7.0/oldoldstable [amd64])
+Conf krb5-locales (1.10.1+dfsg-5+deb7u9 Debian-Security:7.0/oldoldstable [all])
+Conf less (444-4 Debian:7.11/oldoldstable [amd64])
+Conf libclass-isa-perl (0.36-3 Debian:7.11/oldoldstable [all])
+Conf libswitch-perl (2.16-2 Debian:7.11/oldoldstable [all])
+Conf perl-modules (5.14.2-21+deb7u6 Debian-Security:7.0/oldoldstable [all])
+Conf perl (5.14.2-21+deb7u6 Debian-Security:7.0/oldoldstable [amd64])
+Conf m4 (1.4.16-3 Debian:7.11/oldoldstable [amd64])
+Conf openssh-client (1:6.0p1-4+deb7u7 Debian-Security:7.0/oldoldstable [amd64])
+Conf patch (2.6.1-3+deb7u1 Debian-Security:7.0/oldoldstable [amd64])
+Conf autoconf (2.69-1 Debian:7.11/oldoldstable [all])
+Conf autotools-dev (20120608.1 Debian:7.11/oldoldstable [all])
+Conf automake (1:1.11.6-1 Debian:7.11/oldoldstable [all])
+Conf binutils (2.22-8+deb7u3 Debian-Security:7.0/oldoldstable [amd64])
+Conf openssl (1.0.1t-1+deb7u4 Debian-Security:7.0/oldoldstable [amd64])
+Conf ca-certificates (20130119+deb7u3 Debian-Security:7.0/oldoldstable [all])
+Conf cpp-4.7 (4.7.2-5 Debian:7.11/oldoldstable [amd64])
+Conf cpp (4:4.7.2-1 Debian:7.11/oldoldstable [amd64])
+Conf gcc-4.7 (4.7.2-5 Debian:7.11/oldoldstable [amd64])
+Conf gcc (4:4.7.2-1 Debian:7.11/oldoldstable [amd64])
+Conf libc-dev-bin (2.13-38+deb7u12 Debian-Security:7.0/oldoldstable [amd64])
+Conf linux-libc-dev (3.2.102-1 Debian-Security:7.0/oldoldstable [amd64])
+Conf libc6-dev (2.13-38+deb7u12 Debian-Security:7.0/oldoldstable [amd64])
+Conf libstdc++6-4.7-dev (4.7.2-5 Debian:7.11/oldoldstable [amd64])
+Conf g++-4.7 (4.7.2-5 Debian:7.11/oldoldstable [amd64])
+Conf g++ (4:4.7.2-1 Debian:7.11/oldoldstable [amd64])
+Conf liberror-perl (0.17-1 Debian:7.11/oldoldstable [all])
+Conf git-man (1:1.7.10.4-1+wheezy6 Debian-Security:7.0/oldoldstable [all])
+Conf git (1:1.7.10.4-1+wheezy6 Debian-Security:7.0/oldoldstable [amd64])
+Conf libapr1 (1.4.6-3+deb7u2 Debian-Security:7.0/oldoldstable [amd64])
+Conf uuid-dev (2.20.1-5.3 Debian:7.11/oldoldstable [amd64])
+Conf libapr1-dev (1.4.6-3+deb7u2 Debian-Security:7.0/oldoldstable [amd64])
+Conf libltdl-dev (2.4.2-1.1 Debian:7.11/oldoldstable [amd64])
+Conf libsasl2-modules (2.1.25.dfsg1-6+deb7u1 Debian:7.11/oldoldstable [amd64])
+Conf libtool (2.4.2-1.1 Debian:7.11/oldoldstable [amd64])
+Conf make (3.81-8.2 Debian:7.11/oldoldstable [amd64])
+Conf manpages-dev (3.44-1 Debian:7.11/oldoldstable [all])
+Conf rsync (3.0.9-4+deb7u2 Debian-Security:7.0/oldoldstable [amd64])
+Conf unzip (6.0-8+deb7u6 Debian-Security:7.0/oldoldstable [amd64])
+Conf xauth (1:1.0.7-1 Debian:7.11/oldoldstable [amd64])
+Conf zip (3.0-6 Debian:7.11/oldoldstable [amd64])

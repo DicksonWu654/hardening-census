@@ -1,0 +1,17 @@
+Exact pre-provisioned amd64 LZ4 verification command
+<toolchains><toolchain><type>jdk</type><provides><version>7</version></provides><configuration><jdkHome>/jdk7</jdkHome></configuration></toolchain></toolchains>
+XML
+export JAVA_HOME=/jdk25 PATH=/jdk25/bin:$PATH
+cd /job/build/lz4
+cp pom.xml /tmp/lz4-patched.xml
+git -c safe.directory=/job/build/lz4 restore pom.xml
+flags='-O2 -fno-omit-frame-pointer -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -mno-omit-leaf-frame-pointer -fcf-protection'
+for lane in stock patched; do
+  df -h /job
+  test "$(df -B1 --output=avail /job | tail -1)" -ge 91268055040
+  if [ "$lane" = patched ]; then cp /tmp/lz4-patched.xml pom.xml; fi
+  printf '\nLANE %s\n' "$lane"
+  status=0
+  JDK_JAVA_OPTIONS=-Xlog:library=debug ./mvnw -B -C -ntp -V -Darch.id=amd64 -Dnative.cc=gcc "-Dnative.cflags=$flags" "-Dnative.xxhash.cflags=$flags -fno-tree-vectorize" -Dnative.ldflags= clean verify || status=$?
+  printf 'LANE %s VERIFY_STATUS %s\n' "$lane" "$status"
+  if [ -f target/classes/net/jpountz/util/linux/amd64/liblz4-java.so ]; then

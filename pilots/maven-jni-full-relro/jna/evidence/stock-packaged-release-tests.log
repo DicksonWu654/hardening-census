@@ -1,0 +1,523 @@
+NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+Buildfile: /job/build/src/jna/build.xml
+
+-enable-native:
+
+-prepare-anttools:
+
+default:
+    [mkdir] Created dir: /job/build/src/jna/build/ant-tools
+    [javac] Compiling 8 source files to /job/build/src/jna/build/ant-tools
+    [javac] warning: [options] source value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] target value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+    [javac] Note: /job/build/src/jna/src/com/sun/jna/ELFAnalyser.java uses unchecked or unsafe operations.
+    [javac] Note: Recompile with -Xlint:unchecked for details.
+    [javac] 3 warnings
+
+-dynamic-properties:
+     [copy] Copying 1 file to /job/build/src/jna/build
+     [copy] Copying 1 file to /job/build/src/jna/build
+     [copy] Copying 1 file to /job/build/src/jna/build
+     [copy] Copying 1 file to /job/build/src/jna/build
+    [mkdir] Created dir: /job/build/src/jna/build/headers
+    [mkdir] Created dir: /job/build/src/jna/build/test-classes
+    [mkdir] Created dir: /job/build/src/jna/build/reports
+    [mkdir] Created dir: /job/build/src/jna/build/aar
+     [echo] Java version 25.0.5.1, compatibility: 8, ant: 25
+     [echo] JNA version 5.19.1-SNAPSHOT, native 7.0.4, android 5190100
+     [echo] OpenJDK 64-Bit Server VM (Eclipse Adoptium, 25.0.5.1+2-LTS)
+     [echo] java.home=/jdk25
+     [echo] java.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+     [echo] os.prefix=linux-x86-64
+     [echo] os.name=Linux
+     [echo] os.arch=amd64 (little)
+     [echo] build=build
+     [echo] build.native=/job/build/src/jna/build/native-linux-x86-64
+     [echo] build.headers=/job/build/src/jna/build/headers
+     [echo] build.aar=/job/build/src/jna/build/aar
+
+-setup:
+
+compile:
+    [mkdir] Created dir: /job/build/src/jna/build/jna-src/com/sun/jna
+     [copy] Copying 1 file to /job/build/src/jna/build/jna-src/com/sun/jna
+    [javac] Compiling 1 source file to /job/build/src/jna/build/classes
+    [javac] warning: [options] source value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] target value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+    [javac] 3 warnings
+    [javac] Compiling 65 source files to /job/build/src/jna/build/classes
+    [javac] warning: [options] source value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] target value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+    [javac] Note: Some input files use unchecked or unsafe operations.
+    [javac] Note: Recompile with -Xlint:unchecked for details.
+    [javac] 3 warnings
+
+javah:
+
+-native-api-check:
+
+:rsrc:
+
+rsrc:
+
+-prepare-native:
+
+native:
+
+:jar:
+
+jar:
+    [mkdir] Created dir: /job/build/src/jna/build/manifest
+[ModuleGenerator] ModuleGenerator{name=com.sun.jna, version=5.19.1, open=false, mainClass=com.sun.jna.Native, targetFile=/job/build/src/jna/build/manifest/module-info.class, exports=[Export{package=com.sun.jna, to=null}, Export{package=com.sun.jna.ptr, to=null}, Export{package=com.sun.jna.win32, to=null}, Export{package=com.sun.jna.internal, to=com.sun.jna.platform}], opens=[], requires=[Requires{module=java.logging, transitive=false}, Requires{module=java.desktop, transitive=false}], packages=[]}
+      [jar] Building jar: /job/build/src/jna/build/jna.jar
+      [jar] com/sun/jna/linux-x86-64/libjnidispatch.so already added, skipping
+      [zip] Building zip: /job/build/src/jna/build/jna-min.jar
+      [jar] Building jar: /job/build/src/jna/build/jna-jpms.jar
+
+compile-tests:
+    [javac] Compiling 54 source files to /job/build/src/jna/build/test-classes
+    [javac] warning: [options] source value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] target value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+    [javac] Note: Some input files use unchecked or unsafe operations.
+    [javac] Note: Recompile with -Xlint:unchecked for details.
+    [javac] 3 warnings
+    [mkdir] Created dir: /job/build/src/jna/build/test-classes/linux-x86-64
+     [copy] Copying 1 file to /job/build/src/jna/build/test-classes
+     [copy] Copying 1 file to /job/build/src/jna/build/test-classes/linux-x86-64
+     [copy] Copying 5 files to /job/build/src/jna/build/test-classes
+      [jar] Building jar: /job/build/src/jna/build/jna-test.jar
+      [jar] Building jar: /job/build/src/jna/build/jna-test2.jar
+     [move] Moving 1 file to /job/build/src/jna/build/test-classes
+      [jar] Building jar: /job/build/src/jna/build/jna-test3.jar
+    [mkdir] Created dir: /job/build/src/jna/build/jws
+     [copy] Copying 1 file to /job/build/src/jna/build/jws
+     [copy] Copying 1 file to /job/build/src/jna/build/jws
+     [copy] Copying 1 file to /job/build/src/jna/build/jws
+     [copy] Copying 1 file to /job/build/src/jna/build/jws
+      [jar] Building jar: /job/build/src/jna/build/jws/jnidispatch.jar
+
+test:
+    [mkdir] Created dir: /job/build/src/jna/build/junit-results/linux-x86-64
+     [echo] Saving test results in /job/build/src/jna/build/junit-results/linux-x86-64
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.AnnotatedLibraryTest
+    [junit] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.125 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.ArgumentsMarshalNullableTest
+    [junit] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.487 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.ArgumentsMarshalTest
+    [junit] Tests run: 41, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.619 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.ArgumentsWrappersMarshalTest
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.15 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.BufferArgumentsMarshalTest
+    [junit] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.229 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.ByReferenceArgumentsTest
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.114 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.ByReferenceToStringTest
+    [junit] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.087 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.CallbacksTest
+    [junit] JNA: Can't attach native thread to VM for callback: -1 (check stacksize for callbacks)
+    [junit] Tests run: 53, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.307 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.DefaultMethodInvocationTest
+    [junit] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.03 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.DirectArgumentsMarshalNullableTest
+    [junit] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.144 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.DirectArgumentsMarshalTest
+    [junit] Tests run: 41, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.296 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.DirectArgumentsWrappersMarshalTest
+    [junit] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.143 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.DirectBufferArgumentsMarshalTest
+    [junit] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.176 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.DirectByReferenceArgumentsTest
+    [junit] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.164 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.DirectCallbacksTest
+    [junit] JNA: Can't attach native thread to VM for callback: -1 (check stacksize for callbacks)
+    [junit] Tests run: 53, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.606 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.DirectReturnTypesTest
+    [junit] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.138 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.DirectStructureByValueTest
+    [junit] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.621 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.DirectTest
+    [junit] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.799 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.DirectTypeMapperTest
+    [junit] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.957 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.ELFAnalyserTest
+    [junit] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.378 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.FunctionTest
+    [junit] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.209 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.HeadlessLoadLibraryTest
+    [junit] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.254 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.IntegerTypeTest
+    [junit] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.672 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.JNALoadTest
+    [junit] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.086 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.LastErrorTest
+    [junit] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.558 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.LibraryLoadTest
+    [junit] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.725 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.MemoryTest
+    [junit] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.685 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.NativeCustomSymbolProviderTest
+    [junit] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.226 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.NativeGetNativeLibraryTest
+    [junit] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.111 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.NativeLibraryTest
+    [junit] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.166 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.NativeTest
+    [junit] Tests run: 33, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.21 sec
+    [junit] 
+    [junit] ------------- Standard Error -----------------
+    [junit] Dec 16, 2026 9:07:13 PM com.sun.jna.Native getCharset
+    [junit] WARNING: JNA Warning: Encoding 'unsupported' is unsupported (unsupported)
+    [junit] Dec 16, 2026 9:07:13 PM com.sun.jna.Native getCharset
+    [junit] WARNING: JNA Warning: Using fallback encoding UTF-8
+    [junit] ------------- ---------------- ---------------
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.NativedMappedTest
+    [junit] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.113 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.PerformanceTest
+    [junit] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.052 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.PlatformTest
+    [junit] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.07 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.PointerBufferTest
+    [junit] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.137 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.PointerTest
+    [junit] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.149 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.PrematureGCTest
+    [junit] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.125 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.ReturnTypesTest
+    [junit] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.148 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.StructureBufferFieldTest
+    [junit] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.333 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.StructureByValueTest
+    [junit] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.572 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.StructureFieldOrderInspectorTest
+    [junit] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.393 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.StructureTest
+    [junit] Tests run: 90, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.323 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.TypeMapperTest
+    [junit] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.118 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.UnionTest
+    [junit] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.117 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.VMCrashProtectionTest
+    [junit] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.073 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.VarArgsCheckerTest
+    [junit] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.073 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.VarArgsTest
+    [junit] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.106 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.different_package.PrivateDirectCallbacksTest
+    [junit] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.105 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.different_package.PrivateLibraryInfoTest
+    [junit] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.092 sec
+    [junit] 
+[junitreport] Processing /job/build/src/jna/build/junit-results/linux-x86-64/TESTS-TestSuites.xml to /tmp/null545678753
+[junitreport] Loading stylesheet ile:/ant/lib/ant-junit.jar!/org/apache/tools/ant/taskdefs/optional/junit/xsl/junit-frames.xsl
+[junitreport] Transform time: 494ms
+[junitreport] Deleting: /tmp/null545678753
+     [echo] View test report in file:///job/build/src/jna/build/reports/junit/linux-x86-64/index.html
+
+-prepare-anttools:
+
+default:
+
+-dynamic-properties:
+     [echo] Java version 25.0.5.1, compatibility: 8, ant: 25
+     [echo] JNA version 5.19.1-SNAPSHOT, native 7.0.4, android 5190100
+     [echo] OpenJDK 64-Bit Server VM (Eclipse Adoptium, 25.0.5.1+2-LTS)
+     [echo] java.home=/jdk25
+     [echo] java.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+     [echo] os.prefix=linux-x86-64
+     [echo] os.name=Linux
+     [echo] os.arch=amd64 (little)
+     [echo] build=build
+     [echo] build.native=/job/build/src/jna/build/native-linux-x86-64
+     [echo] build.headers=/job/build/src/jna/build/headers
+     [echo] build.aar=/job/build/src/jna/build/aar
+
+-setup:
+
+compile:
+   [delete] Deleting directory /job/build/src/jna/build/jna-src
+    [mkdir] Created dir: /job/build/src/jna/build/jna-src/com/sun/jna
+     [copy] Copying 1 file to /job/build/src/jna/build/jna-src/com/sun/jna
+    [javac] Compiling 1 source file to /job/build/src/jna/build/classes
+    [javac] warning: [options] source value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] target value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+    [javac] 3 warnings
+
+-enable-native:
+
+javah:
+
+-native-api-check:
+
+:rsrc:
+
+rsrc:
+
+-prepare-native:
+
+native:
+
+:jar:
+
+jar:
+   [delete] Deleting directory /job/build/src/jna/build/manifest
+    [mkdir] Created dir: /job/build/src/jna/build/manifest
+[ModuleGenerator] ModuleGenerator{name=com.sun.jna, version=5.19.1, open=false, mainClass=com.sun.jna.Native, targetFile=/job/build/src/jna/build/manifest/module-info.class, exports=[Export{package=com.sun.jna, to=null}, Export{package=com.sun.jna.ptr, to=null}, Export{package=com.sun.jna.win32, to=null}, Export{package=com.sun.jna.internal, to=com.sun.jna.platform}], opens=[], requires=[Requires{module=java.logging, transitive=false}, Requires{module=java.desktop, transitive=false}], packages=[]}
+      [jar] Building jar: /job/build/src/jna/build/jna.jar
+      [jar] com/sun/jna/linux-x86-64/libjnidispatch.so already added, skipping
+      [zip] Building zip: /job/build/src/jna/build/jna-min.jar
+      [jar] Building jar: /job/build/src/jna/build/jna-jpms.jar
+
+compile-some-tests:
+
+platform-jar:
+Trying to override old definition of task build-manifest
+
+-prepare-anttools:
+
+default:
+Trying to override old definition of task BuildArmSoftFloatDetector
+
+compile:
+    [mkdir] Created dir: /job/build/src/jna/contrib/platform/build/classes
+    [javac] Compiling 246 source files to /job/build/src/jna/contrib/platform/build/classes
+    [javac] warning: [options] source value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] target value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+    [javac] /job/build/src/jna/contrib/platform/src/com/sun/jna/platform/win32/COM/util/CallbackProxy.java:54: warning: [deprecation] ComEventCallback in com.sun.jna.platform.win32.COM.util.annotation has been deprecated
+    [javac] import com.sun.jna.platform.win32.COM.util.annotation.ComEventCallback;
+    [javac]                                                      ^
+    [javac] /job/build/src/jna/contrib/platform/src/com/sun/jna/platform/win32/COM/util/CallbackProxy.java:137: warning: [deprecation] ComEventCallback in com.sun.jna.platform.win32.COM.util.annotation has been deprecated
+    [javac]     private int fetchDispIdFromName(ComEventCallback annotation) {
+    [javac]                                     ^
+    [javac] Note: Some input files use unchecked or unsafe operations.
+    [javac] Note: Recompile with -Xlint:unchecked for details.
+    [javac] 5 warnings
+
+-pre-jar:
+    [mkdir] Created dir: /job/build/src/jna/contrib/platform/build/classes/META-INF
+     [copy] Copying 3 files to /job/build/src/jna/contrib/platform/build/classes/META-INF
+
+-build-jar:
+      [jar] Building jar: /job/build/src/jna/contrib/platform/build/jna-platform-base.jar
+
+-post-jar:
+    [mkdir] Created dir: /job/build/src/jna/contrib/platform/build/manifest
+[ModuleGenerator] ModuleGenerator{name=com.sun.jna.platform, version=5.19.1, open=false, mainClass=null, targetFile=/job/build/src/jna/contrib/platform/build/manifest/module-info.class, exports=[Export{package=com.sun.jna.platform, to=null}, Export{package=com.sun.jna.platform.dnd, to=null}, Export{package=com.sun.jna.platform.linux, to=null}, Export{package=com.sun.jna.platform.mac, to=null}, Export{package=com.sun.jna.platform.unix, to=null}, Export{package=com.sun.jna.platform.unix.aix, to=null}, Export{package=com.sun.jna.platform.unix.solaris, to=null}, Export{package=com.sun.jna.platform.win32, to=null}, Export{package=com.sun.jna.platform.win32.COM, to=null}, Export{package=com.sun.jna.platform.win32.COM.tlb, to=null}, Export{package=com.sun.jna.platform.win32.COM.tlb.imp, to=null}, Export{package=com.sun.jna.platform.win32.COM.util, to=null}, Export{package=com.sun.jna.platform.win32.COM.util.annotation, to=null}, Export{package=com.sun.jna.platform.wince, to=null}], opens=[], requires=[Requires{module=java.logging, transitive=false}, Requires{module=java.desktop, transitive=true}, Requires{module=java.datatransfer, transitive=true}, Requires{module=com.sun.jna, transitive=true}], packages=[]}
+      [jar] Building jar: /job/build/src/jna/contrib/platform/dist/jna-platform.jar
+      [jar] Building jar: /job/build/src/jna/contrib/platform/dist/jna-platform-jpms.jar
+
+jar:
+      [zip] Building zip: /job/build/src/jna/dist/platform-5.19.1-SNAPSHOT-sources.jar
+
+test-platform:
+Trying to override old definition of task build-manifest
+
+compile:
+
+compile-tests:
+    [mkdir] Created dir: /job/build/src/jna/contrib/platform/build/test-classes
+    [javac] Compiling 128 source files to /job/build/src/jna/contrib/platform/build/test-classes
+    [javac] warning: [options] source value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] target value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+    [javac] /job/build/src/jna/contrib/platform/test/com/sun/jna/platform/mac/SystemBTest.java:107: warning: [deprecation] host_page_size(int,LongByReference) in SystemB has been deprecated
+    [javac]         int ret = SystemB.INSTANCE.host_page_size(hostPort, pPageSize);
+    [javac]                                   ^
+    [javac] /job/build/src/jna/contrib/platform/test/com/sun/jna/platform/mac/XAttrUtilTest.java:78: warning: [deprecation] setxattr(String,String,Pointer,long,int,int) in XAttr has been deprecated
+    [javac]         XAttr.INSTANCE.setxattr(testPath, "JNA.empty", Pointer.NULL, 0, 0, 0);
+    [javac]                       ^
+    [javac] Note: Some input files use unchecked or unsafe operations.
+    [javac] Note: Recompile with -Xlint:unchecked for details.
+    [javac] 5 warnings
+      [jar] Building jar: /job/build/src/jna/contrib/platform/build/jna-platform-test.jar
+
+test:
+     [echo] Running platform tests: /job/build/src/jna/contrib/platform/test
+    [mkdir] Created dir: /job/build/src/jna/contrib/platform/build/junit-results/linux-x86-64
+     [echo] Saving test results in /job/build/src/jna/contrib/platform/build/junit-results/linux-x86-64
+     [echo] tests.include=com/sun/jna/platform/*Test.java
+     [echo] tests.platform.mac=
+     [echo] tests.platform.windows=
+     [echo] tests.platform.linux=**/linux/**/*Test.java
+     [echo] tests.platform.unix=**/unix/**/*Test.java
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.platform.ByReferencePlatformToStringTest
+    [junit] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.276 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.platform.CupsTest
+    [junit] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.961 sec
+    [junit] 
+    [junit] ------------- Standard Output ---------------
+    [junit] No default destination configured
+    [junit] Number of CUPS destinations: 0
+    [junit] CUPS server: localhost
+    [junit] CUPS scheduler not running, skipping job test
+    [junit] CUPS user: root
+    [junit] Default printer: null
+    [junit] ------------- ---------------- ---------------
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.platform.FileUtilsTest
+    [junit] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.242 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.platform.KeyboardUtilsTest
+    [junit] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.066 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.platform.RasterRangesUtilsTest
+    [junit] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.357 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.platform.WindowUtilsTest
+    [junit] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.088 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.platform.linux.LibCTest
+    [junit] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.324 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.platform.linux.LibRTTest
+    [junit] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.161 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.platform.linux.UdevTest
+    [junit] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.323 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.platform.linux.XAttrUtilTest
+    [junit] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.415 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.platform.unix.LibCTest
+    [junit] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.163 sec
+    [junit] 
+    [junit] ------------- Standard Output ---------------
+    [junit] Hostname: f7a3d59b661b
+    [junit] Domainname: (none)
+    [junit] ------------- ---------------- ---------------
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.platform.unix.X11Test
+    [junit] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.466 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.platform.unix.aix.PerfstatTest
+    [junit] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.679 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.platform.unix.solaris.Kstat2Test
+    [junit] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.312 sec
+    [junit] 
+    [junit] NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/out/jna-stock-loader/native-%p.log
+    [junit] Testsuite: com.sun.jna.platform.unix.solaris.LibKstatTest
+    [junit] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.076 sec
+    [junit] 
+[junitreport] Processing /job/build/src/jna/contrib/platform/build/junit-results/linux-x86-64/TESTS-TestSuites.xml to /tmp/null728769226
+[junitreport] Loading stylesheet ile:/ant/lib/ant-junit.jar!/org/apache/tools/ant/taskdefs/optional/junit/xsl/junit-frames.xsl
+[junitreport] Transform time: 88ms
+[junitreport] Deleting: /tmp/null728769226
+     [echo] View test report in file:///job/build/src/jna/contrib/platform/build/reports/junit/linux-x86-64/index.html
+
+BUILD SUCCESSFUL
+Total time: 1 minute 13 seconds

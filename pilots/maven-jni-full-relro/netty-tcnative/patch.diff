@@ -1,0 +1,21 @@
+From 4ea436e556180bb5651ee8a063a94b2fc2f70b77 Mon Sep 17 00:00:00 2001
+From: Dickson <dickson.wu654@gmail.com>
+Date: Wed, 16 Dec 2026 19:43:39 +0000
+Subject: [PATCH] Enable full RELRO for Linux native libraries
+
+---
+ openssl-dynamic/src/main/native-package/configure.ac | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/openssl-dynamic/src/main/native-package/configure.ac b/openssl-dynamic/src/main/native-package/configure.ac
+index cdb97c4..95fbd35 100644
+--- a/openssl-dynamic/src/main/native-package/configure.ac
++++ b/openssl-dynamic/src/main/native-package/configure.ac
+@@ -54,6 +54,7 @@ AC_SUBST(CFLAGS)
+ CXXFLAGS="$CXXFLAGS $JNI_EXTRA_CFLAGS"
+ AC_SUBST(CXXFLAGS)
+ LDFLAGS="$LDFLAGS $JNI_EXTRA_LDFLAGS -release @VERSION@"
++AS_CASE([$host_os], [linux*], [LDFLAGS="$LDFLAGS -Wl,-z,relro,-z,now"])
+ AC_SUBST(LDFLAGS)
+ 
+ ## -----------------------------------------------------

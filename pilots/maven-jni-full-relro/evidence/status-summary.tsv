@@ -1,0 +1,7 @@
+Producer	Published x64	Patched x64	Verdict	Validation status
+JNA	none	full	HOLD	Paired Squeeze x86 and x86-64 ELF and load checks passed. x86-64 Ant suites passed. Nine other Linux ports unverified.
+Netty tcnative	partial	full	READY	Five paired Linux classifiers, TLS suites and glibc and musl checks passed with pthread-enabled APR for Arm OpenSSL.
+Snappy Java	none	full	READY	Pinned stock builder reproduced Central. Paired testFull and CentOS 5 JNI checks passed.
+LZ4 Java	partial	full	READY	Six paired release architectures, eager loads, full amd64 verify and selected project suites on five other architectures passed.
+SQLite JDBC	none	full	READY	Pinned stock builder reproduced Central. Paired non-root tests and CentOS 5 shared extension checks passed.
+JLine	partial	full	READY	Pinned stock builder reproduced Central. Paired Maven reactors, JNI loads and native and Jansi package hashes passed.

@@ -1,0 +1,287 @@
+Retained suite, launcher and artifact output from 3375 lines.
+
+LZ4 i386
+    os.arch = i386
+openjdk version "21.0.13.1" 2026-11-17
+LZ4 i386 stock
+f9799f82089dd0abb8636fcbd98f1cf27cdaa3509a617a4e2b2fecc2e910e9e7  target/classes/net/jpountz/util/linux/i386/liblz4-java.so
+[INFO] Running net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Tests run: 106, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.632 s -- in net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 10.52 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 17.10 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.057 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.201 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3353, Failures: 0, Errors: 0, Skipped: 2
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 7.106 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 14.50 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.077 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.466 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3247, Failures: 0, Errors: 0, Skipped: 2
+[INFO] BUILD SUCCESS
+LZ4 i386 stock VERIFY STATUS 0
+[0.737s][info][library] Loaded library /tmp/liblz4-java-10927852777848963840.so, handle 0x91406320
+[0.821s][info][library] Loaded library /tmp/liblz4-java-15710756806837739964.so, handle 0x92d6f000
+packaged JNI f9799f82089dd0abb8636fcbd98f1cf27cdaa3509a617a4e2b2fecc2e910e9e7  -
+LZ4 i386 patched
+92c12f11d5a4222066f63e499960070c07882f30dff3b3db17e4d0cd3efc250f  target/classes/net/jpountz/util/linux/i386/liblz4-java.so
+[INFO] Running net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Tests run: 106, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.510 s -- in net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 10.77 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 18.58 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.078 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.328 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3353, Failures: 0, Errors: 0, Skipped: 2
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 9.263 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 10.79 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.070 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.053 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3247, Failures: 0, Errors: 0, Skipped: 2
+[INFO] BUILD SUCCESS
+LZ4 i386 patched VERIFY STATUS 0
+[0.790s][info][library] Loaded library /tmp/liblz4-java-9289706502591628923.so, handle 0x952a51d0
+[0.666s][info][library] Loaded library /tmp/liblz4-java-14399516011319823447.so, handle 0x94176d90
+packaged JNI 92c12f11d5a4222066f63e499960070c07882f30dff3b3db17e4d0cd3efc250f  -
+LZ4 ppc64le
+    os.arch = ppc64le
+openjdk version "25.0.5.1" 2026-11-17 LTS
+LZ4 ppc64le stock
+cda642d96302b1aed0179eae9d87e64bc45309d5c876d417e9d03b95aa5a6995  target/classes/net/jpountz/util/linux/ppc64le/liblz4-java.so
+[INFO] Running net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Tests run: 106, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 49.48 s -- in net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 33.70 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 34.88 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.600 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 21.39 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3353, Failures: 0, Errors: 0, Skipped: 2
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 46.37 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 39.41 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.940 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 21.80 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3247, Failures: 0, Errors: 0, Skipped: 2
+[INFO] BUILD SUCCESS
+LZ4 ppc64le stock VERIFY STATUS 0
+[9.364s][info][library] Loaded library /tmp/liblz4-java-8361786486119662465.so, handle 0x000071019c0160e0
+[10.654s][info][library] Loaded library /tmp/liblz4-java-17816221913712953483.so, handle 0x00007e60f802de70
+packaged JNI cda642d96302b1aed0179eae9d87e64bc45309d5c876d417e9d03b95aa5a6995  -
+LZ4 ppc64le patched
+1fcc87c7481de32e4c084d449e2f58940559dfd233eed5dbd4d4bf0206e1eabc  target/classes/net/jpountz/util/linux/ppc64le/liblz4-java.so
+[INFO] Running net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Tests run: 106, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 52.02 s -- in net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 68.32 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 22.01 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.687 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 22.97 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3353, Failures: 0, Errors: 0, Skipped: 2
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 30.13 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 51.76 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.244 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 24.45 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3247, Failures: 0, Errors: 0, Skipped: 2
+[INFO] BUILD SUCCESS
+LZ4 ppc64le patched VERIFY STATUS 0
+[10.885s][info][library] Loaded library /tmp/liblz4-java-12492736489244948223.so, handle 0x00007c961803a0f0
+[9.804s][info][library] Loaded library /tmp/liblz4-java-9098642817051567663.so, handle 0x000072f0b8035ee0
+packaged JNI 1fcc87c7481de32e4c084d449e2f58940559dfd233eed5dbd4d4bf0206e1eabc  -
+LZ4 s390x
+    os.arch = s390x
+openjdk version "25.0.5.1" 2026-11-17 LTS
+LZ4 s390x stock
+8c12d160372ce9578975391f807c966223e783ab1fec34178b45b1fa115c9b1a  target/classes/net/jpountz/util/linux/s390x/liblz4-java.so
+[INFO] Running net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Tests run: 106, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 70.93 s -- in net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 65.07 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 25.58 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.317 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 19.27 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3353, Failures: 0, Errors: 0, Skipped: 2
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 74.44 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 42.07 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.530 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 26.70 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3247, Failures: 0, Errors: 0, Skipped: 2
+[INFO] BUILD SUCCESS
+LZ4 s390x stock VERIFY STATUS 0
+[8.779s][info][library] Loaded library /tmp/liblz4-java-17517576378201535273.so, handle 0x0000747060067400
+[11.436s][info][library] Loaded library /tmp/liblz4-java-4146021283710545162.so, handle 0x0000795e8801f970
+packaged JNI 8c12d160372ce9578975391f807c966223e783ab1fec34178b45b1fa115c9b1a  -
+LZ4 s390x patched
+7361d81f02c5b3c2c9af4d527f19669376bba86e79dfdd4e129b2dc88b40ad01  target/classes/net/jpountz/util/linux/s390x/liblz4-java.so
+[INFO] Running net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Tests run: 106, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 74.16 s -- in net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 86.99 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 61.72 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.750 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 22.59 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3353, Failures: 0, Errors: 0, Skipped: 2
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 56.11 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 45.50 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.848 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 19.53 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3247, Failures: 0, Errors: 0, Skipped: 2
+[INFO] BUILD SUCCESS
+LZ4 s390x patched VERIFY STATUS 0
+[11.771s][info][library] Loaded library /tmp/liblz4-java-12713803557714368881.so, handle 0x000075d6dc045390
+[8.924s][info][library] Loaded library /tmp/liblz4-java-6828331561732706660.so, handle 0x00007849dc01f390
+packaged JNI 7361d81f02c5b3c2c9af4d527f19669376bba86e79dfdd4e129b2dc88b40ad01  -
+LZ4 riscv64
+    os.arch = riscv64
+openjdk version "25.0.5.1" 2026-11-17 LTS
+LZ4 riscv64 stock
+50e4c159fbe64ea1177204cd4fb46071edfd2491c830eca6ba5e54d5ffac3c7b  target/classes/net/jpountz/util/linux/riscv64/liblz4-java.so
+[INFO] Running net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Tests run: 106, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 69.34 s -- in net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 104.6 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 96.73 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.786 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 29.00 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3353, Failures: 0, Errors: 0, Skipped: 2
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 100.3 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 100.3 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.051 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 28.57 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3247, Failures: 0, Errors: 0, Skipped: 2
+[INFO] BUILD SUCCESS
+LZ4 riscv64 stock VERIFY STATUS 0
+[8.843s][info][library] Loaded library /tmp/liblz4-java-17214321994323569176.so, handle 0x000076554801fb30
+[12.984s][info][library] Loaded library /tmp/liblz4-java-15316049650040689168.so, handle 0x000071ed0c0378e0
+packaged JNI 50e4c159fbe64ea1177204cd4fb46071edfd2491c830eca6ba5e54d5ffac3c7b  -
+LZ4 riscv64 patched
+ce2f8f9e969bb4695b2255be5057e8196007a72ed9ab31f97e17b1bac8113ea4  target/classes/net/jpountz/util/linux/riscv64/liblz4-java.so
+[INFO] Running net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Tests run: 106, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 76.84 s -- in net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 127.4 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 99.30 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.840 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 32.88 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3353, Failures: 0, Errors: 0, Skipped: 2
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 88.93 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 113.8 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.398 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 33.32 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3247, Failures: 0, Errors: 0, Skipped: 2
+[INFO] BUILD SUCCESS
+LZ4 riscv64 patched VERIFY STATUS 0
+[12.076s][info][library] Loaded library /tmp/liblz4-java-11471718647681104069.so, handle 0x0000738b8c02df70
+[8.020s][info][library] Loaded library /tmp/liblz4-java-3168338347557835211.so, handle 0x000076d32c01fb20
+packaged JNI ce2f8f9e969bb4695b2255be5057e8196007a72ed9ab31f97e17b1bac8113ea4  -
+LZ4 aarch64
+    os.arch = aarch64
+openjdk version "25.0.5.1" 2026-11-17 LTS
+LZ4 aarch64 stock
+52fa15519e0193703e715aaa4f5fdef1e2aee948e546661143edf808b59b71b1  target/classes/net/jpountz/util/linux/aarch64/liblz4-java.so
+[INFO] Running net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Tests run: 106, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 60.12 s -- in net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 79.78 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 31.13 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.734 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 21.53 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3353, Failures: 0, Errors: 0, Skipped: 2
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 77.02 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 45.58 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.394 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 23.63 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3247, Failures: 0, Errors: 0, Skipped: 2
+[INFO] BUILD SUCCESS
+LZ4 aarch64 stock VERIFY STATUS 0
+[10.127s][info][library] Loaded library /tmp/liblz4-java-5835235302064924960.so, handle 0x000075422c01f8f0
+[13.429s][info][library] Loaded library /tmp/liblz4-java-5038645090487917614.so, handle 0x0000724f70037630
+packaged JNI 52fa15519e0193703e715aaa4f5fdef1e2aee948e546661143edf808b59b71b1  -
+LZ4 aarch64 patched
+b4e9aaa8412416ce29a7c8674570fd3820c3d50a7f3a11664f66b57d8d09e5aa  target/classes/net/jpountz/util/linux/aarch64/liblz4-java.so
+[INFO] Running net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Tests run: 106, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 61.01 s -- in net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 37.89 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 29.26 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.855 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 23.01 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3353, Failures: 0, Errors: 0, Skipped: 2
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 28.59 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 53.40 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.225 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 22.38 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3247, Failures: 0, Errors: 0, Skipped: 2
+[INFO] BUILD SUCCESS
+LZ4 aarch64 patched VERIFY STATUS 0
+[10.934s][info][library] Loaded library /tmp/liblz4-java-14729434069348186394.so, handle 0x000072a6c804d960
+[12.170s][info][library] Loaded library /tmp/liblz4-java-3411892425272450196.so, handle 0x000072d6bc0556b0
+packaged JNI b4e9aaa8412416ce29a7c8674570fd3820c3d50a7f3a11664f66b57d8d09e5aa  -

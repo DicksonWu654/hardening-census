@@ -1,0 +1,591 @@
+Get:1 http://deb.debian.org/debian trixie InRelease [140 kB]
+Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1108 B]
+Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [331 kB]
+Fetched 10.2 MB in 1s (13.6 MB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  binutils binutils-common binutils-x86-64-linux-gnu cpp cpp-14
+  cpp-14-x86-64-linux-gnu cpp-x86-64-linux-gnu gcc-14 gcc-14-x86-64-linux-gnu
+  gcc-x86-64-linux-gnu libasan8 libatomic1 libbinutils libcc1-0 libctf-nobfd0
+  libctf0 libgcc-14-dev libgomp1 libgprofng0 libhwasan0 libisl23 libitm1
+  libjansson4 liblsan0 libmpc3 libmpfr6 libquadmath0 libsframe1 libtsan2
+  libubsan1
+Suggested packages:
+  binutils-doc gprofng-gui binutils-gold cpp-doc gcc-14-locales cpp-14-doc
+  gcc-multilib manpages-dev autoconf automake libtool flex bison gdb gcc-doc
+  gcc-14-multilib gcc-14-doc gdb-x86-64-linux-gnu make-doc zip
+Recommended packages:
+  libc6-dev | libc-dev libc6-dev libc-dev qemu-user-binfmt
+The following NEW packages will be installed:
+  binutils binutils-common binutils-x86-64-linux-gnu cpp cpp-14
+  cpp-14-x86-64-linux-gnu cpp-x86-64-linux-gnu gcc gcc-14
+  gcc-14-x86-64-linux-gnu gcc-x86-64-linux-gnu libasan8 libatomic1 libbinutils
+  libcc1-0 libctf-nobfd0 libctf0 libgcc-14-dev libgomp1 libgprofng0 libhwasan0
+  libisl23 libitm1 libjansson4 liblsan0 libmpc3 libmpfr6 libquadmath0
+  libsframe1 libtsan2 libubsan1 make qemu-user unzip xz-utils
+0 upgraded, 35 newly installed, 0 to remove and 7 not upgraded.
+Need to get 124 MB of archives.
+After this operation, 672 MB of additional disk space will be used.
+Get:1 http://deb.debian.org/debian trixie/main amd64 xz-utils amd64 5.8.1-1+deb13u2 [660 kB]
+Get:2 http://deb.debian.org/debian trixie/main amd64 libsframe1 amd64 2.44-3 [78.4 kB]
+Get:3 http://deb.debian.org/debian trixie/main amd64 binutils-common amd64 2.44-3 [2509 kB]
+Get:4 http://deb.debian.org/debian trixie/main amd64 libbinutils amd64 2.44-3 [534 kB]
+Get:5 http://deb.debian.org/debian trixie/main amd64 libgprofng0 amd64 2.44-3 [808 kB]
+Get:6 http://deb.debian.org/debian trixie/main amd64 libctf-nobfd0 amd64 2.44-3 [156 kB]
+Get:7 http://deb.debian.org/debian trixie/main amd64 libctf0 amd64 2.44-3 [88.6 kB]
+Get:8 http://deb.debian.org/debian trixie/main amd64 libjansson4 amd64 2.14-2+b3 [39.8 kB]
+Get:9 http://deb.debian.org/debian trixie/main amd64 binutils-x86-64-linux-gnu amd64 2.44-3 [1014 kB]
+Get:10 http://deb.debian.org/debian trixie/main amd64 binutils amd64 2.44-3 [265 kB]
+Get:11 http://deb.debian.org/debian trixie/main amd64 libisl23 amd64 0.27-1 [659 kB]
+Get:12 http://deb.debian.org/debian trixie/main amd64 libmpfr6 amd64 4.2.2-1 [729 kB]
+Get:13 http://deb.debian.org/debian trixie/main amd64 libmpc3 amd64 1.3.1-1+b3 [52.2 kB]
+Get:14 http://deb.debian.org/debian trixie/main amd64 cpp-14-x86-64-linux-gnu amd64 14.2.0-19 [11.0 MB]
+Get:15 http://deb.debian.org/debian trixie/main amd64 cpp-14 amd64 14.2.0-19 [1280 B]
+Get:16 http://deb.debian.org/debian trixie/main amd64 cpp-x86-64-linux-gnu amd64 4:14.2.0-1 [4840 B]
+Get:17 http://deb.debian.org/debian trixie/main amd64 cpp amd64 4:14.2.0-1 [1568 B]
+Get:18 http://deb.debian.org/debian trixie/main amd64 libcc1-0 amd64 14.2.0-19 [42.8 kB]
+Get:19 http://deb.debian.org/debian trixie/main amd64 libgomp1 amd64 14.2.0-19 [137 kB]
+Get:20 http://deb.debian.org/debian trixie/main amd64 libitm1 amd64 14.2.0-19 [26.0 kB]
+Get:21 http://deb.debian.org/debian trixie/main amd64 libatomic1 amd64 14.2.0-19 [9308 B]
+Get:22 http://deb.debian.org/debian trixie/main amd64 libasan8 amd64 14.2.0-19 [2725 kB]
+Get:23 http://deb.debian.org/debian trixie/main amd64 liblsan0 amd64 14.2.0-19 [1204 kB]
+Get:24 http://deb.debian.org/debian trixie/main amd64 libtsan2 amd64 14.2.0-19 [2460 kB]
+Get:25 http://deb.debian.org/debian trixie/main amd64 libubsan1 amd64 14.2.0-19 [1074 kB]
+Get:26 http://deb.debian.org/debian trixie/main amd64 libhwasan0 amd64 14.2.0-19 [1488 kB]
+Get:27 http://deb.debian.org/debian trixie/main amd64 libquadmath0 amd64 14.2.0-19 [145 kB]
+Get:28 http://deb.debian.org/debian trixie/main amd64 libgcc-14-dev amd64 14.2.0-19 [2672 kB]
+Get:29 http://deb.debian.org/debian trixie/main amd64 gcc-14-x86-64-linux-gnu amd64 14.2.0-19 [21.4 MB]
+Get:30 http://deb.debian.org/debian trixie/main amd64 gcc-14 amd64 14.2.0-19 [540 kB]
+Get:31 http://deb.debian.org/debian trixie/main amd64 gcc-x86-64-linux-gnu amd64 4:14.2.0-1 [1436 B]
+Get:32 http://deb.debian.org/debian trixie/main amd64 gcc amd64 4:14.2.0-1 [5136 B]
+Get:33 http://deb.debian.org/debian trixie/main amd64 make amd64 4.4.1-2 [463 kB]
+Get:34 http://deb.debian.org/debian trixie/main amd64 qemu-user amd64 1:10.0.13+ds-0+deb13u1 [71.1 MB]
+Get:35 http://deb.debian.org/debian trixie/main amd64 unzip amd64 6.0-29+deb13u1 [173 kB]
+Fetched 124 MB in 3s (48.1 MB/s)
+Selecting previously unselected package xz-utils.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 4950 files and directories currently installed.)
+Preparing to unpack .../00-xz-utils_5.8.1-1+deb13u2_amd64.deb ...
+Unpacking xz-utils (5.8.1-1+deb13u2) ...
+Selecting previously unselected package libsframe1:amd64.
+Preparing to unpack .../01-libsframe1_2.44-3_amd64.deb ...
+Unpacking libsframe1:amd64 (2.44-3) ...
+Selecting previously unselected package binutils-common:amd64.
+Preparing to unpack .../02-binutils-common_2.44-3_amd64.deb ...
+Unpacking binutils-common:amd64 (2.44-3) ...
+Selecting previously unselected package libbinutils:amd64.
+Preparing to unpack .../03-libbinutils_2.44-3_amd64.deb ...
+Unpacking libbinutils:amd64 (2.44-3) ...
+Selecting previously unselected package libgprofng0:amd64.
+Preparing to unpack .../04-libgprofng0_2.44-3_amd64.deb ...
+Unpacking libgprofng0:amd64 (2.44-3) ...
+Selecting previously unselected package libctf-nobfd0:amd64.
+Preparing to unpack .../05-libctf-nobfd0_2.44-3_amd64.deb ...
+Unpacking libctf-nobfd0:amd64 (2.44-3) ...
+Selecting previously unselected package libctf0:amd64.
+Preparing to unpack .../06-libctf0_2.44-3_amd64.deb ...
+Unpacking libctf0:amd64 (2.44-3) ...
+Selecting previously unselected package libjansson4:amd64.
+Preparing to unpack .../07-libjansson4_2.14-2+b3_amd64.deb ...
+Unpacking libjansson4:amd64 (2.14-2+b3) ...
+Selecting previously unselected package binutils-x86-64-linux-gnu.
+Preparing to unpack .../08-binutils-x86-64-linux-gnu_2.44-3_amd64.deb ...
+Unpacking binutils-x86-64-linux-gnu (2.44-3) ...
+Selecting previously unselected package binutils.
+Preparing to unpack .../09-binutils_2.44-3_amd64.deb ...
+Unpacking binutils (2.44-3) ...
+Selecting previously unselected package libisl23:amd64.
+Preparing to unpack .../10-libisl23_0.27-1_amd64.deb ...
+Unpacking libisl23:amd64 (0.27-1) ...
+Selecting previously unselected package libmpfr6:amd64.
+Preparing to unpack .../11-libmpfr6_4.2.2-1_amd64.deb ...
+Unpacking libmpfr6:amd64 (4.2.2-1) ...
+Selecting previously unselected package libmpc3:amd64.
+Preparing to unpack .../12-libmpc3_1.3.1-1+b3_amd64.deb ...
+Unpacking libmpc3:amd64 (1.3.1-1+b3) ...
+Selecting previously unselected package cpp-14-x86-64-linux-gnu.
+Preparing to unpack .../13-cpp-14-x86-64-linux-gnu_14.2.0-19_amd64.deb ...
+Unpacking cpp-14-x86-64-linux-gnu (14.2.0-19) ...
+Selecting previously unselected package cpp-14.
+Preparing to unpack .../14-cpp-14_14.2.0-19_amd64.deb ...
+Unpacking cpp-14 (14.2.0-19) ...
+Selecting previously unselected package cpp-x86-64-linux-gnu.
+Preparing to unpack .../15-cpp-x86-64-linux-gnu_4%3a14.2.0-1_amd64.deb ...
+Unpacking cpp-x86-64-linux-gnu (4:14.2.0-1) ...
+Selecting previously unselected package cpp.
+Preparing to unpack .../16-cpp_4%3a14.2.0-1_amd64.deb ...
+Unpacking cpp (4:14.2.0-1) ...
+Selecting previously unselected package libcc1-0:amd64.
+Preparing to unpack .../17-libcc1-0_14.2.0-19_amd64.deb ...
+Unpacking libcc1-0:amd64 (14.2.0-19) ...
+Selecting previously unselected package libgomp1:amd64.
+Preparing to unpack .../18-libgomp1_14.2.0-19_amd64.deb ...
+Unpacking libgomp1:amd64 (14.2.0-19) ...
+Selecting previously unselected package libitm1:amd64.
+Preparing to unpack .../19-libitm1_14.2.0-19_amd64.deb ...
+Unpacking libitm1:amd64 (14.2.0-19) ...
+Selecting previously unselected package libatomic1:amd64.
+Preparing to unpack .../20-libatomic1_14.2.0-19_amd64.deb ...
+Unpacking libatomic1:amd64 (14.2.0-19) ...
+Selecting previously unselected package libasan8:amd64.
+Preparing to unpack .../21-libasan8_14.2.0-19_amd64.deb ...
+Unpacking libasan8:amd64 (14.2.0-19) ...
+Selecting previously unselected package liblsan0:amd64.
+Preparing to unpack .../22-liblsan0_14.2.0-19_amd64.deb ...
+Unpacking liblsan0:amd64 (14.2.0-19) ...
+Selecting previously unselected package libtsan2:amd64.
+Preparing to unpack .../23-libtsan2_14.2.0-19_amd64.deb ...
+Unpacking libtsan2:amd64 (14.2.0-19) ...
+Selecting previously unselected package libubsan1:amd64.
+Preparing to unpack .../24-libubsan1_14.2.0-19_amd64.deb ...
+Unpacking libubsan1:amd64 (14.2.0-19) ...
+Selecting previously unselected package libhwasan0:amd64.
+Preparing to unpack .../25-libhwasan0_14.2.0-19_amd64.deb ...
+Unpacking libhwasan0:amd64 (14.2.0-19) ...
+Selecting previously unselected package libquadmath0:amd64.
+Preparing to unpack .../26-libquadmath0_14.2.0-19_amd64.deb ...
+Unpacking libquadmath0:amd64 (14.2.0-19) ...
+Selecting previously unselected package libgcc-14-dev:amd64.
+Preparing to unpack .../27-libgcc-14-dev_14.2.0-19_amd64.deb ...
+Unpacking libgcc-14-dev:amd64 (14.2.0-19) ...
+Selecting previously unselected package gcc-14-x86-64-linux-gnu.
+Preparing to unpack .../28-gcc-14-x86-64-linux-gnu_14.2.0-19_amd64.deb ...
+Unpacking gcc-14-x86-64-linux-gnu (14.2.0-19) ...
+Selecting previously unselected package gcc-14.
+Preparing to unpack .../29-gcc-14_14.2.0-19_amd64.deb ...
+Unpacking gcc-14 (14.2.0-19) ...
+Selecting previously unselected package gcc-x86-64-linux-gnu.
+Preparing to unpack .../30-gcc-x86-64-linux-gnu_4%3a14.2.0-1_amd64.deb ...
+Unpacking gcc-x86-64-linux-gnu (4:14.2.0-1) ...
+Selecting previously unselected package gcc.
+Preparing to unpack .../31-gcc_4%3a14.2.0-1_amd64.deb ...
+Unpacking gcc (4:14.2.0-1) ...
+Selecting previously unselected package make.
+Preparing to unpack .../32-make_4.4.1-2_amd64.deb ...
+Unpacking make (4.4.1-2) ...
+Selecting previously unselected package qemu-user.
+Preparing to unpack .../33-qemu-user_1%3a10.0.13+ds-0+deb13u1_amd64.deb ...
+Unpacking qemu-user (1:10.0.13+ds-0+deb13u1) ...
+Selecting previously unselected package unzip.
+Preparing to unpack .../34-unzip_6.0-29+deb13u1_amd64.deb ...
+Unpacking unzip (6.0-29+deb13u1) ...
+Setting up unzip (6.0-29+deb13u1) ...
+Setting up binutils-common:amd64 (2.44-3) ...
+Setting up libctf-nobfd0:amd64 (2.44-3) ...
+Setting up libgomp1:amd64 (14.2.0-19) ...
+Setting up libsframe1:amd64 (2.44-3) ...
+Setting up libjansson4:amd64 (2.14-2+b3) ...
+Setting up make (4.4.1-2) ...
+Setting up libmpfr6:amd64 (4.2.2-1) ...
+Setting up qemu-user (1:10.0.13+ds-0+deb13u1) ...
+Setting up xz-utils (5.8.1-1+deb13u2) ...
+update-alternatives: using /usr/bin/xz to provide /usr/bin/lzma (lzma) in auto mode
+Setting up libquadmath0:amd64 (14.2.0-19) ...
+Setting up libmpc3:amd64 (1.3.1-1+b3) ...
+Setting up libatomic1:amd64 (14.2.0-19) ...
+Setting up libubsan1:amd64 (14.2.0-19) ...
+Setting up libhwasan0:amd64 (14.2.0-19) ...
+Setting up libasan8:amd64 (14.2.0-19) ...
+Setting up libtsan2:amd64 (14.2.0-19) ...
+Setting up libbinutils:amd64 (2.44-3) ...
+Setting up libisl23:amd64 (0.27-1) ...
+Setting up libcc1-0:amd64 (14.2.0-19) ...
+Setting up liblsan0:amd64 (14.2.0-19) ...
+Setting up libitm1:amd64 (14.2.0-19) ...
+Setting up libctf0:amd64 (2.44-3) ...
+Setting up libgprofng0:amd64 (2.44-3) ...
+Setting up cpp-14-x86-64-linux-gnu (14.2.0-19) ...
+Setting up cpp-14 (14.2.0-19) ...
+Setting up libgcc-14-dev:amd64 (14.2.0-19) ...
+Setting up binutils-x86-64-linux-gnu (2.44-3) ...
+Setting up cpp-x86-64-linux-gnu (4:14.2.0-1) ...
+Setting up binutils (2.44-3) ...
+Setting up cpp (4:14.2.0-1) ...
+Setting up gcc-14-x86-64-linux-gnu (14.2.0-19) ...
+Setting up gcc-x86-64-linux-gnu (4:14.2.0-1) ...
+Setting up gcc-14 (14.2.0-19) ...
+Setting up gcc (4:14.2.0-1) ...
+Processing triggers for libc-bin (2.41-12+deb13u5) ...
+qemu-aarch64 version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... aarch64-none-linux-gnu
+checking target system type... aarch64-none-linux-gnu
+Configuring APR library
+Platform: aarch64-none-linux-gnu
+checking for working mkdir -p... yes
+APR Version: 1.7.6
+checking for chosen layout... apr
+checking for aarch64-none-linux-gnu-gcc... aarch64-none-linux-gnu-gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... yes
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether aarch64-none-linux-gnu-gcc accepts -g... yes
+checking for aarch64-none-linux-gnu-gcc option to enable C11 features... none needed
+checking how to run the C preprocessor... aarch64-none-linux-gnu-gcc -E
+checking for gcc... gcc
+checking whether the compiler supports GNU C... (cached) yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... (cached) none needed
+checking how to run the C preprocessor... gcc -E
+checking for a sed that does not truncate output... /usr/bin/sed
+Applying APR hints file rules for aarch64-none-linux-gnu
+  setting CPPFLAGS to "-DLINUX -D_REENTRANT -D_GNU_SOURCE"
+(Default will be unix)
+checking whether make sets $(MAKE)... yes
+checking how to run the C preprocessor... aarch64-none-linux-gnu-gcc -E
+checking for gawk... no
+checking for mawk... mawk
+checking whether ln -s works... yes
+checking for aarch64-none-linux-gnu-ranlib... aarch64-none-linux-gnu-ranlib
+checking for a BSD-compatible install... /usr/bin/install -c
+checking for rm... rm
+checking for as... as
+checking for cpp... cpp
+checking for aarch64-none-linux-gnu-ar... aarch64-none-linux-gnu-ar
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for wchar.h... yes
+checking for minix/config.h... no
+checking whether it is safe to define __EXTENSIONS__... yes
+checking whether _XOPEN_SOURCE should be defined... no
+checking for library containing strerror... none required
+checking whether system uses EBCDIC... no
+performing libtool configuration...
+checking how to print strings... printf
+checking for a sed that does not truncate output... (cached) /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by aarch64-none-linux-gnu-gcc... /runner/arm-tools/aarch64-none-linux-gnu/bin/ld
+checking if the linker (/runner/arm-tools/aarch64-none-linux-gnu/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /runner/arm-tools/bin/aarch64-none-linux-gnu-nm -B
+checking the name lister (/runner/arm-tools/bin/aarch64-none-linux-gnu-nm -B) interface... BSD nm
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to aarch64-none-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /runner/arm-tools/aarch64-none-linux-gnu/bin/ld option to reload object files... -r
+checking for file... :
+checking for aarch64-none-linux-gnu-objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for aarch64-none-linux-gnu-dlltool... dlltool
+checking how to associate runtime and link libraries... printf %s\n
+checking for aarch64-none-linux-gnu-ar... (cached) aarch64-none-linux-gnu-ar
+checking for archiver @FILE support... @
+checking for aarch64-none-linux-gnu-strip... aarch64-none-linux-gnu-strip
+checking command to parse /runner/arm-tools/bin/aarch64-none-linux-gnu-nm -B output from aarch64-none-linux-gnu-gcc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for aarch64-none-linux-gnu-mt... no
+checking for mt... no
+checking if : is a manifest tool... no
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if aarch64-none-linux-gnu-gcc supports -fno-rtti -fno-exceptions... no
+checking for aarch64-none-linux-gnu-gcc option to produce PIC... -fPIC -DPIC
+checking if aarch64-none-linux-gnu-gcc PIC flag -fPIC -DPIC works... yes
+checking if aarch64-none-linux-gnu-gcc static flag -static works... yes
+checking if aarch64-none-linux-gnu-gcc supports -c -o file.o... rm: cannot remove 'conftest*': No such file or directory
+yes
+checking if aarch64-none-linux-gnu-gcc supports -c -o file.o... (cached) yes
+checking whether the aarch64-none-linux-gnu-gcc linker (/runner/arm-tools/aarch64-none-linux-gnu/bin/ld) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... rm: cannot remove 'conftest*': No such file or directory
+no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... yes
+
+Check for compiler flags...
+checking whether the compiler provides 32bit atomic builtins... no
+checking whether the compiler provides 32bit __atomic builtins... no
+checking whether the compiler provides 64bit atomic builtins... no
+checking whether the compiler provides 64bit __atomic builtins... no
+checking whether to enable -D_LARGEFILE64_SOURCE... no
+checking size of void*... 8
+configure: Configured for Linux 6.8
+
+Checking for libraries...
+checking for library containing gethostbyname... none required
+checking for library containing gethostname... none required
+checking for library containing socket... none required
+checking for library containing crypt... (cached) no
+checking for main in -ltruerand... no
+checking for library containing modf... none required
+
+Checking for Threads...
+checking for pthread.h... yes
+checking for CFLAGS needed for pthreads... 
+checking for LIBS needed for pthreads... 
+checking for pthread.h... (cached) yes
+checking whether pthread_getspecific takes two arguments... no
+checking whether pthread_attr_getdetachstate takes one argument... no
+checking for recursive mutex support... no
+checking for pthread_key_delete... yes
+checking for pthread_rwlock_init... yes
+checking for pthread_attr_setguardsize... yes
+checking for pthread_yield... yes
+checking for pthread_rwlock_t... yes
+APR will use threads
+checking for gethostbyname in -lc_r... no
+checking for gethostbyaddr in -lc_r... no
+checking for getservbyname in -lc_r... no
+checking for gethostbyname_r... yes
+checking for gethostbyaddr_r... yes
+checking for getservbyname_r... yes
+checking for sigsuspend... yes
+checking for sigwait... yes
+checking for poll... yes
+checking for kqueue... no
+checking for port_create... no
+checking for epoll support... no
+checking for epoll_create1 support... no
+checking whether epoll_wait has a reliable timeout (min)... no
+checking for dup3 support... no
+checking for accept4 support... no
+checking for SOCK_CLOEXEC support... no
+checking for fdatasync... yes
+checking for epoll_create1 support... (cached) no
+checking for asio -> message queue support... no
+checking for dup3 support... (cached) no
+checking for accept4 support... (cached) no
+checking for SOCK_CLOEXEC support... (cached) no
+checking for getpwnam_r... yes
+checking for getpwuid_r... yes
+checking for getgrnam_r... yes
+checking for getgrgid_r... yes
+
+Checking for Shared Memory Support...
+checking for library containing shm_open... -lrt
+checking for sys/types.h... (cached) yes
+checking for sys/mman.h... yes
+checking for sys/ipc.h... yes
+checking for sys/mutex.h... no
+checking for sys/shm.h... yes
+checking for sys/file.h... yes
+checking for sys/socket.h... yes
+checking for kernel/OS.h... no
+checking for os2.h... no
+checking for windows.h... no
+checking for net/if.h... yes
+checking for mmap... yes
+checking for munmap... yes
+checking for shm_open... yes
+checking for shm_unlink... yes
+checking for shmget... yes
+checking for shmat... yes
+checking for shmdt... yes
+checking for shmctl... yes
+checking for create_area... no
+checking for mprotect... yes
+checking for MAP_ANON in sys/mman.h... yes
+checking for /dev/zero... (cached) yes
+checking for mmap that can map /dev/zero... 
+decision on anonymous shared memory allocation method... 4.4BSD-style mmap() via MAP_ANON
+decision on namebased memory allocation method... mmap() via POSIX.1 shm_open() on temporary file
+checking for size_t... yes
+checking for working alloca.h... yes
+checking for alloca... yes
+checking for calloc... yes
+checking for setsid... yes
+checking for isinf... yes
+checking for isnan... yes
+checking for getenv... yes
+checking for putenv... yes
+checking for setenv... yes
+checking for unsetenv... yes
+checking for writev... yes
+checking for getifaddrs... yes
+checking for utime... yes
+checking for utimes... yes
+checking for setrlimit... yes
+checking for getrlimit... yes
+checking for sendfilev in -lsendfile... no
+checking for sendfile... yes
+checking for send_file... no
+checking for sendfilev... no
+checking for sigaction... yes
+checking for aarch64-none-linux-gnu-gcc options needed to detect all undeclared functions... none needed
+checking whether sys_siglist is declared... (cached) no
+checking for fork... yes
+checking for _getch... no
+checking for strerror_r... yes
+checking whether return code from strerror_r has type int... no
+checking for mmap... (cached) yes
+checking for memmove... yes
+checking for getpass... yes
+checking for getpassphrase... no
+checking for gmtime_r... yes
+checking for localtime_r... yes
+checking for mkstemp... yes
+checking whether sigwait takes one argument... no
+checking for egrep... (cached) /usr/bin/grep -E
+checking for ByteOrder.h... no
+checking for conio.h... no
+checking for crypt.h... yes
+checking for ctype.h... yes
+checking for dir.h... no
+checking for dirent.h... yes
+checking for dl.h... no
+checking for dlfcn.h... (cached) yes
+checking for errno.h... yes
+checking for fcntl.h... yes
+checking for grp.h... yes
+checking for inttypes.h... (cached) yes
+checking for io.h... no
+checking for limits.h... yes
+checking for mach-o/dyld.h... no
+checking for malloc.h... yes
+checking for memory.h... yes
+checking for netdb.h... yes
+checking for osreldate.h... no
+checking for poll.h... yes
+checking for process.h... no
+checking for pwd.h... yes
+checking for semaphore.h... yes
+checking for signal.h... yes
+checking for stdarg.h... yes
+checking for stddef.h... yes
+checking for stdio.h... (cached) yes
+checking for stdlib.h... (cached) yes
+checking for string.h... (cached) yes
+checking for strings.h... (cached) yes
+checking for sysapi.h... no
+checking for sysgtime.h... no
+checking for termios.h... yes
+checking for time.h... yes
+checking for tpfeq.h... no
+checking for tpfio.h... no
+checking for unistd.h... (cached) yes
+checking for unix.h... no
+checking for windows.h... (cached) no
+checking for winsock2.h... no
+checking for arpa/inet.h... yes
+checking for kernel/OS.h... (cached) no
+checking for net/errno.h... no
+checking for netinet/in.h... yes
+checking for netinet/sctp.h... no
+checking for netinet/sctp_uio.h... no
+checking for sys/file.h... (cached) yes
+checking for sys/ioctl.h... yes
+checking for sys/mman.h... (cached) yes
+checking for sys/param.h... yes
+checking for sys/poll.h... yes
+checking for sys/resource.h... yes
+checking for sys/select.h... yes
+checking for sys/sem.h... yes
+checking for sys/sendfile.h... yes
+checking for sys/signal.h... yes
+checking for sys/socket.h... (cached) yes
+checking for sys/sockio.h... no
+checking for sys/stat.h... (cached) yes
+checking for sys/sysctl.h... yes
+checking for sys/syslimits.h... no
+checking for sys/time.h... yes
+checking for sys/types.h... (cached) yes
+checking for sys/uio.h... yes
+checking for sys/un.h... yes
+checking for sys/wait.h... yes
+checking for inet_addr... yes
+checking for inet_network... yes
+checking for netinet/tcp.h... yes
+checking for h_errno in netdb.h... yes
+checking for off_t... yes
+checking for pid_t... yes
+checking for size_t... (cached) yes
+checking for uid_t... yes
+checking for gid_t... yes
+checking for ssize_t... yes
+checking for inline... inline
+checking for an ANSI C-conforming const... yes
+checking whether setpgrp requires zero arguments... (cached) yes
+checking for socklen_t... yes
+checking size of void*... (cached) 8
+checking size of char... 1
+checking size of short... 2
+checking size of int... 4
+checking size of long... 8
+checking size of long long... 8
+checking whether int64_t and int use fmt %d... no
+checking whether int64_t and long use fmt %ld... yes
+checking for INT64_C... yes
+checking size of pid_t... 4
+checking whether ssize_t and long use fmt %ld... yes
+checking whether size_t and unsigned long use fmt %lu... yes
+checking size of ssize_t... 8
+checking which format to use for apr_ssize_t... %ld
+checking size of size_t... 8
+checking which format to use for apr_size_t... %lu
+checking size of off_t... 8
+checking which type to use for apr_off_t... checking whether off_t and long use fmt %ld... yes
+off_t
+checking size of ino_t... 8
+configure: using ino_t for ino_t
+checking whether byte ordering is bigendian... no
+checking size of struct iovec... (cached) 8
+checking for strnicmp... no
+checking for strncasecmp... yes
+checking for stricmp... no
+checking for strcasecmp... yes
+checking for strdup... yes
+checking for strstr... yes
+checking for memchr... yes
+checking for strtol... yes
+
+Checking for DSO...
+checking for dlopen... no
+checking for dlopen in -ldl... yes
+  adding "-ldl" to LIBS
+checking for dlsym... yes
+
+Checking for Processes...
+checking for waitpid... yes
+checking for Variable Length Arrays... yes
+checking struct rlimit... no
+
+Checking for Locking...
+checking for semget... yes
+checking for semctl... yes
+checking for semop... yes
+checking for semtimedop... yes
+checking for flock... yes
+checking for semaphore.h... (cached) yes
+checking for library containing sem_open... none required
+checking for sem_close... yes
+checking for sem_unlink... yes
+checking for sem_post... yes
+checking for sem_wait... yes
+checking for sem_timedwait... yes
+checking for OS.h... no
+checking for create_sem... no
+checking for acquire_sem... no
+checking for acquire_sem_etc... no
+checking for working sem_open... no
+checking for union semun in sys/sem.h... no
+checking for LOCK_EX in sys/file.h... yes
+checking for F_SETLK in fcntl.h... yes
+checking for SEM_UNDO in sys/sem.h... yes
+checking for POLLIN in poll.h sys/poll.h... yes
+checking for PTHREAD_PROCESS_SHARED in pthread.h... yes
+checking for pthread_mutex_timedlock... yes
+checking for pthread_mutexattr_setpshared... yes
+checking for working PROCESS_SHARED locks... configure: error: in '/runner/apr-source':
+configure: error: cannot run test program while cross compiling
+See 'config.log' for more details

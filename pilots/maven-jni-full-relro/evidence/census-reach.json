@@ -1,0 +1,1047 @@
+[
+  {
+    "coordinate": "org.lz4:lz4-java",
+    "release": "1.8.1",
+    "direct_snapshot": 1000,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 128,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.lz4%3Alz4-java/versions/1.7.1:dependents",
+        "version": "1.7.1"
+      },
+      {
+        "available": true,
+        "count": 1000,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.lz4%3Alz4-java/versions/1.8.0:dependents",
+        "version": "1.8.0"
+      },
+      {
+        "available": true,
+        "count": 63,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.lz4%3Alz4-java/versions/1.8.1:dependents",
+        "version": "1.8.1"
+      }
+    ],
+    "linux_amd64": [],
+    "live_reference": "1.8.0",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.lz4%3Alz4-java/versions/1.8.0:dependents",
+    "live_counts": {
+      "dependentCount": 10969,
+      "directDependentCount": 1000,
+      "indirectDependentCount": 10069
+    }
+  },
+  {
+    "coordinate": "io.grpc:grpc-netty-shaded",
+    "release": "1.86.0",
+    "direct_snapshot": 337,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 313,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.grpc%3Agrpc-netty-shaded/versions/1.80.0:dependents",
+        "version": "1.80.0"
+      },
+      {
+        "available": true,
+        "count": 337,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.grpc%3Agrpc-netty-shaded/versions/1.81.0:dependents",
+        "version": "1.81.0"
+      },
+      {
+        "available": true,
+        "count": 14,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.grpc%3Agrpc-netty-shaded/versions/1.82.0:dependents",
+        "version": "1.82.0"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "META-INF/native/libio_grpc_netty_shaded_netty_tcnative_linux_x86_64.so",
+        "artifact": "grpc-netty-shaded-1.86.0.jar",
+        "relro": "partial",
+        "bind_now": false,
+        "sha256": "38d45774777b30c1059fdfd2291fb0323ac9a37edb0900aefc594b7a2cdbe915"
+      },
+      {
+        "path": "META-INF/native/libio_grpc_netty_shaded_netty_transport_native_epoll_x86_64.so",
+        "artifact": "grpc-netty-shaded-1.86.0.jar",
+        "relro": "full",
+        "bind_now": true,
+        "sha256": "2e37cf5f75a64759e9ae88afb6bcfff7c5fc14bab8ee51c6c026b9235c9331b5"
+      }
+    ],
+    "live_reference": "1.81.0",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.grpc%3Agrpc-netty-shaded/versions/1.81.0:dependents",
+    "live_counts": {
+      "dependentCount": 1013,
+      "directDependentCount": 337,
+      "indirectDependentCount": 678
+    }
+  },
+  {
+    "coordinate": "com.github.luben:zstd-jni",
+    "release": "1.6.0-1",
+    "direct_snapshot": 332,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 21,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/com.github.luben%3Azstd-jni/versions/1.5.7-9:dependents",
+        "version": "1.5.7-9"
+      },
+      {
+        "available": true,
+        "count": 15,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/com.github.luben%3Azstd-jni/versions/1.5.7-10:dependents",
+        "version": "1.5.7-10"
+      },
+      {
+        "available": true,
+        "count": 332,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/com.github.luben%3Azstd-jni/versions/1.5.7-11:dependents",
+        "version": "1.5.7-11"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "linux/amd64/libzstd-jni-1.6.0-1.so",
+        "artifact": "zstd-jni-1.6.0-1-linux_amd64.jar",
+        "relro": "full",
+        "bind_now": true,
+        "sha256": "9de4b2443fbba20eea122f82bb68d07ced788108cd348014c4fc9134ed10aac8"
+      },
+      {
+        "path": "linux/amd64/libzstd-jni-1.6.0-1.so",
+        "artifact": "zstd-jni-1.6.0-1.jar",
+        "relro": "full",
+        "bind_now": true,
+        "sha256": "9de4b2443fbba20eea122f82bb68d07ced788108cd348014c4fc9134ed10aac8"
+      }
+    ],
+    "live_reference": "1.5.7-11",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/com.github.luben%3Azstd-jni/versions/1.5.7-11:dependents",
+    "live_counts": {
+      "dependentCount": 851,
+      "directDependentCount": 332,
+      "indirectDependentCount": 521
+    }
+  },
+  {
+    "coordinate": "net.jpountz.lz4:lz4",
+    "release": "1.3",
+    "direct_snapshot": 300,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 66,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/net.jpountz.lz4%3Alz4/versions/1.2.0:dependents",
+        "version": "1.2.0"
+      },
+      {
+        "available": true,
+        "count": 6,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/net.jpountz.lz4%3Alz4/versions/1.3:dependents",
+        "version": "1.3"
+      },
+      {
+        "available": true,
+        "count": 300,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/net.jpountz.lz4%3Alz4/versions/1.3.0:dependents",
+        "version": "1.3.0"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "linux/amd64/liblz4-java.so",
+        "artifact": "lz4-1.3.jar",
+        "relro": "none",
+        "bind_now": false,
+        "sha256": "ff8b46ae9d2829b4e6ad834e859b47845736f6cada0bb4e483e294dba7e8f35d"
+      }
+    ],
+    "live_reference": "1.3.0",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/net.jpountz.lz4%3Alz4/versions/1.3.0:dependents",
+    "live_counts": {
+      "dependentCount": 4807,
+      "directDependentCount": 300,
+      "indirectDependentCount": 4599
+    }
+  },
+  {
+    "coordinate": "org.eclipse.platform:org.eclipse.swt.gtk.linux.x86_64",
+    "release": "3.136.0",
+    "direct_snapshot": 300,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 300,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.eclipse.platform%3Aorg.eclipse.swt.gtk.linux.x86_64/versions/3.132.0:dependents",
+        "version": "3.132.0"
+      },
+      {
+        "available": true,
+        "count": 1,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.eclipse.platform%3Aorg.eclipse.swt.gtk.linux.x86_64/versions/3.133.0:dependents",
+        "version": "3.133.0"
+      },
+      {
+        "available": true,
+        "count": 291,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.eclipse.platform%3Aorg.eclipse.swt.gtk.linux.x86_64/versions/3.134.0:dependents",
+        "version": "3.134.0"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "libswt-atk-gtk-4975r23.so",
+        "artifact": "org.eclipse.swt.gtk.linux.x86_64-3.136.0.jar",
+        "relro": "partial",
+        "bind_now": false,
+        "sha256": "48f1829a98ba5eda89cd78e2707be4d53de13ecaff4d5db087b8b7e2c427fa53"
+      },
+      {
+        "path": "libswt-cairo-gtk-4975r23.so",
+        "artifact": "org.eclipse.swt.gtk.linux.x86_64-3.136.0.jar",
+        "relro": "partial",
+        "bind_now": false,
+        "sha256": "6a766e5e9b335715ad68c58ceab461e9f9a6aa050dca0e04dc5dc766f8855e2d"
+      },
+      {
+        "path": "libswt-glx-gtk-4975r23.so",
+        "artifact": "org.eclipse.swt.gtk.linux.x86_64-3.136.0.jar",
+        "relro": "partial",
+        "bind_now": false,
+        "sha256": "4aff8227b1d2f87f60ac99b9c9dc06d5336c1fe3354cbb767d41b93f839b3699"
+      },
+      {
+        "path": "libswt-gtk-4975r23.so",
+        "artifact": "org.eclipse.swt.gtk.linux.x86_64-3.136.0.jar",
+        "relro": "partial",
+        "bind_now": false,
+        "sha256": "f268f3c348603c0b5ffbecf880120a664025b1f7382dfb1f08210f84dfa207a8"
+      },
+      {
+        "path": "libswt-pi3-gtk-4975r23.so",
+        "artifact": "org.eclipse.swt.gtk.linux.x86_64-3.136.0.jar",
+        "relro": "partial",
+        "bind_now": false,
+        "sha256": "09e1aa50fd14b45e243142fcfa2396b841b12b97b0d450a7f20c95d5d470641a"
+      },
+      {
+        "path": "libswt-pi4-gtk-4975r23.so",
+        "artifact": "org.eclipse.swt.gtk.linux.x86_64-3.136.0.jar",
+        "relro": "partial",
+        "bind_now": false,
+        "sha256": "27bd5af9a8ea863d3d4450f203aa56917ec6a4550a610d30e65c18c848046828"
+      },
+      {
+        "path": "libswt-webkit-gtk-4975r23.so",
+        "artifact": "org.eclipse.swt.gtk.linux.x86_64-3.136.0.jar",
+        "relro": "partial",
+        "bind_now": false,
+        "sha256": "f85985f6fc3bbf0bc6e7150011df066ef73629874935b09fc067771a01697d32"
+      }
+    ],
+    "live_reference": "3.132.0",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.eclipse.platform%3Aorg.eclipse.swt.gtk.linux.x86_64/versions/3.132.0:dependents",
+    "live_counts": {
+      "dependentCount": 302,
+      "directDependentCount": 300,
+      "indirectDependentCount": 3
+    }
+  },
+  {
+    "coordinate": "net.java.dev.jna:jna",
+    "release": "5.19.1",
+    "direct_snapshot": 273,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 221,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/net.java.dev.jna%3Ajna/versions/5.18.1:dependents",
+        "version": "5.18.1"
+      },
+      {
+        "available": true,
+        "count": 32,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/net.java.dev.jna%3Ajna/versions/5.19.0:dependents",
+        "version": "5.19.0"
+      },
+      {
+        "available": true,
+        "count": 273,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/net.java.dev.jna%3Ajna/versions/5.19.1:dependents",
+        "version": "5.19.1"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "com/sun/jna/linux-x86-64/libjnidispatch.so",
+        "artifact": "jna-5.19.1.jar",
+        "relro": "none",
+        "bind_now": false,
+        "sha256": "ca07953d595210082339753d9e818a1fdb40509a17a41914d9a2cb0d2df6b6af"
+      }
+    ],
+    "live_reference": "5.19.1",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/net.java.dev.jna%3Ajna/versions/5.19.1:dependents",
+    "live_counts": {
+      "dependentCount": 2665,
+      "directDependentCount": 273,
+      "indirectDependentCount": 2397
+    }
+  },
+  {
+    "coordinate": "org.fusesource.jansi:jansi",
+    "release": "2.4.3",
+    "direct_snapshot": 203,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 203,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.fusesource.jansi%3Ajansi/versions/2.4.1:dependents",
+        "version": "2.4.1"
+      },
+      {
+        "available": true,
+        "count": 133,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.fusesource.jansi%3Ajansi/versions/2.4.2:dependents",
+        "version": "2.4.2"
+      },
+      {
+        "available": true,
+        "count": 78,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.fusesource.jansi%3Ajansi/versions/2.4.3:dependents",
+        "version": "2.4.3"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "org/fusesource/jansi/internal/native/Linux/x86_64/libjansi.so",
+        "artifact": "jansi-2.4.3.jar",
+        "relro": "partial",
+        "bind_now": false,
+        "sha256": "249095f2a73e3d2ab348d9f1de659947d253c18cf6a2049f75296b5a0d6ee079"
+      }
+    ],
+    "live_reference": "2.4.1",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.fusesource.jansi%3Ajansi/versions/2.4.1:dependents",
+    "live_counts": {
+      "dependentCount": 2708,
+      "directDependentCount": 203,
+      "indirectDependentCount": 2510
+    }
+  },
+  {
+    "coordinate": "org.fusesource.leveldbjni:leveldbjni-all",
+    "release": "1.8",
+    "direct_snapshot": 171,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 0,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.fusesource.leveldbjni%3Aleveldbjni-all/versions/1.6.1:dependents",
+        "version": "1.6.1"
+      },
+      {
+        "available": true,
+        "count": 14,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.fusesource.leveldbjni%3Aleveldbjni-all/versions/1.7:dependents",
+        "version": "1.7"
+      },
+      {
+        "available": true,
+        "count": 171,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.fusesource.leveldbjni%3Aleveldbjni-all/versions/1.8:dependents",
+        "version": "1.8"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "META-INF/native/linux64/libleveldbjni.so",
+        "artifact": "leveldbjni-all-1.8.jar",
+        "relro": "none",
+        "bind_now": false,
+        "sha256": "8572a7b6fc43d16e8d367ab7f336e71a497c2d8374eb44b1f11cf23e3b4491c0"
+      }
+    ],
+    "live_reference": "1.8",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.fusesource.leveldbjni%3Aleveldbjni-all/versions/1.8:dependents",
+    "live_counts": {
+      "dependentCount": 8935,
+      "directDependentCount": 171,
+      "indirectDependentCount": 8775
+    }
+  },
+  {
+    "coordinate": "org.xerial.snappy:snappy-java",
+    "release": "1.1.10.12",
+    "direct_snapshot": 147,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 28,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.xerial.snappy%3Asnappy-java/versions/1.1.10.6:dependents",
+        "version": "1.1.10.6"
+      },
+      {
+        "available": true,
+        "count": 123,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.xerial.snappy%3Asnappy-java/versions/1.1.10.7:dependents",
+        "version": "1.1.10.7"
+      },
+      {
+        "available": true,
+        "count": 147,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.xerial.snappy%3Asnappy-java/versions/1.1.10.8:dependents",
+        "version": "1.1.10.8"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "org/xerial/snappy/native/Linux/x86_64/libsnappyjava.so",
+        "artifact": "snappy-java-1.1.10.12.jar",
+        "relro": "none",
+        "bind_now": false,
+        "sha256": "1b6b9db29b2603be5bb69bf76af473731499a92db3defab605ef98d4656583e4"
+      }
+    ],
+    "live_reference": "1.1.10.8",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.xerial.snappy%3Asnappy-java/versions/1.1.10.8:dependents",
+    "live_counts": {
+      "dependentCount": 2008,
+      "directDependentCount": 147,
+      "indirectDependentCount": 1862
+    }
+  },
+  {
+    "coordinate": "at.yawk.lz4:lz4-java",
+    "release": "1.15.0",
+    "direct_snapshot": 97,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 51,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/at.yawk.lz4%3Alz4-java/versions/1.10.3:dependents",
+        "version": "1.10.3"
+      },
+      {
+        "available": true,
+        "count": 73,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/at.yawk.lz4%3Alz4-java/versions/1.10.4:dependents",
+        "version": "1.10.4"
+      },
+      {
+        "available": true,
+        "count": 97,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/at.yawk.lz4%3Alz4-java/versions/1.11.0:dependents",
+        "version": "1.11.0"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "net/jpountz/util/linux/amd64/liblz4-java.so",
+        "artifact": "lz4-java-1.15.0.jar",
+        "relro": "partial",
+        "bind_now": false,
+        "sha256": "f7392cc24b6636cfcd2a3d1fd0ec7b8001045d5de810b83502ef00964099b0dc"
+      }
+    ],
+    "live_reference": "1.11.0",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/at.yawk.lz4%3Alz4-java/versions/1.11.0:dependents",
+    "live_counts": {
+      "dependentCount": 1062,
+      "directDependentCount": 97,
+      "indirectDependentCount": 965
+    }
+  },
+  {
+    "coordinate": "net.java.dev.jna:jna-platform",
+    "release": "5.19.1",
+    "direct_snapshot": 88,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 88,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/net.java.dev.jna%3Ajna-platform/versions/5.18.1:dependents",
+        "version": "5.18.1"
+      },
+      {
+        "available": true,
+        "count": 12,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/net.java.dev.jna%3Ajna-platform/versions/5.19.0:dependents",
+        "version": "5.19.0"
+      },
+      {
+        "available": true,
+        "count": 67,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/net.java.dev.jna%3Ajna-platform/versions/5.19.1:dependents",
+        "version": "5.19.1"
+      }
+    ],
+    "linux_amd64": [],
+    "live_reference": "5.18.1",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/net.java.dev.jna%3Ajna-platform/versions/5.18.1:dependents",
+    "live_counts": {
+      "dependentCount": 1844,
+      "directDependentCount": 88,
+      "indirectDependentCount": 1759
+    }
+  },
+  {
+    "coordinate": "io.netty:netty-transport-native-epoll",
+    "release": "4.2.22.Final",
+    "direct_snapshot": 64,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 16,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty%3Anetty-transport-native-epoll/versions/4.1.134.Final:dependents",
+        "version": "4.1.134.Final"
+      },
+      {
+        "available": true,
+        "count": 64,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty%3Anetty-transport-native-epoll/versions/4.2.15.Final:dependents",
+        "version": "4.2.15.Final"
+      },
+      {
+        "available": true,
+        "count": 43,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty%3Anetty-transport-native-epoll/versions/4.1.135.Final:dependents",
+        "version": "4.1.135.Final"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "META-INF/native/libnetty_transport_native_epoll_x86_64.so",
+        "artifact": "netty-transport-native-epoll-4.2.22.Final-linux-x86_64.jar",
+        "relro": "full",
+        "bind_now": true,
+        "sha256": "88a9d0a21cfbaff0a8370b0f300011cc473291d79f6849313b14922897e099b4"
+      }
+    ],
+    "live_reference": "4.2.15.Final",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty%3Anetty-transport-native-epoll/versions/4.2.15.Final:dependents",
+    "live_counts": {
+      "dependentCount": 1731,
+      "directDependentCount": 64,
+      "indirectDependentCount": 1667
+    }
+  },
+  {
+    "coordinate": "org.xerial:sqlite-jdbc",
+    "release": "3.55.0.0",
+    "direct_snapshot": 55,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 36,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.xerial%3Asqlite-jdbc/versions/3.53.0.0:dependents",
+        "version": "3.53.0.0"
+      },
+      {
+        "available": true,
+        "count": 25,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.xerial%3Asqlite-jdbc/versions/3.53.1.0:dependents",
+        "version": "3.53.1.0"
+      },
+      {
+        "available": true,
+        "count": 55,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.xerial%3Asqlite-jdbc/versions/3.53.2.0:dependents",
+        "version": "3.53.2.0"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "org/sqlite/native/Linux/x86_64/libsqlitejdbc.so",
+        "artifact": "sqlite-jdbc-3.55.0.0-natives-all.jar",
+        "relro": "none",
+        "bind_now": false,
+        "sha256": "9c9632b418440d1018e217b8637229453d4337db3a69f2c0523d37dab537d88a"
+      },
+      {
+        "path": "org/sqlite/native/Linux/x86_64/libsqlitejdbc.so",
+        "artifact": "sqlite-jdbc-3.55.0.0-natives-linux.jar",
+        "relro": "none",
+        "bind_now": false,
+        "sha256": "9c9632b418440d1018e217b8637229453d4337db3a69f2c0523d37dab537d88a"
+      },
+      {
+        "path": "org/sqlite/native/Linux/x86_64/libsqlitejdbc.so",
+        "artifact": "sqlite-jdbc-3.55.0.0.jar",
+        "relro": "none",
+        "bind_now": false,
+        "sha256": "9c9632b418440d1018e217b8637229453d4337db3a69f2c0523d37dab537d88a"
+      }
+    ],
+    "live_reference": "3.53.2.0",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.xerial%3Asqlite-jdbc/versions/3.53.2.0:dependents",
+    "live_counts": {
+      "dependentCount": 212,
+      "directDependentCount": 55,
+      "indirectDependentCount": 157
+    }
+  },
+  {
+    "coordinate": "io.netty:netty-tcnative-boringssl-static",
+    "release": "2.0.87.Final",
+    "direct_snapshot": 54,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 54,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty%3Anetty-tcnative-boringssl-static/versions/2.0.77.Final:dependents",
+        "version": "2.0.77.Final"
+      },
+      {
+        "available": true,
+        "count": 31,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty%3Anetty-tcnative-boringssl-static/versions/2.0.78.Final:dependents",
+        "version": "2.0.78.Final"
+      },
+      {
+        "available": true,
+        "count": 5,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty%3Anetty-tcnative-boringssl-static/versions/2.0.79.Final:dependents",
+        "version": "2.0.79.Final"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "META-INF/native/libnetty_tcnative_linux_x86_64.so",
+        "artifact": "netty-tcnative-boringssl-static-2.0.87.Final-linux-x86_64.jar",
+        "relro": "partial",
+        "bind_now": false,
+        "sha256": "e2fe9738fc610b2e7385a247a2a5fd3118c3a3d471174206588ebb6b76b11d3b"
+      }
+    ],
+    "live_reference": "2.0.77.Final",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty%3Anetty-tcnative-boringssl-static/versions/2.0.77.Final:dependents",
+    "live_counts": {
+      "dependentCount": 1093,
+      "directDependentCount": 54,
+      "indirectDependentCount": 1039
+    }
+  },
+  {
+    "coordinate": "io.netty.incubator:netty-incubator-transport-native-io_uring",
+    "release": "0.0.26.Final",
+    "direct_snapshot": 49,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 21,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty.incubator%3Anetty-incubator-transport-native-io_uring/versions/0.0.24.Final:dependents",
+        "version": "0.0.24.Final"
+      },
+      {
+        "available": true,
+        "count": 49,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty.incubator%3Anetty-incubator-transport-native-io_uring/versions/0.0.25.Final:dependents",
+        "version": "0.0.25.Final"
+      },
+      {
+        "available": true,
+        "count": 48,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty.incubator%3Anetty-incubator-transport-native-io_uring/versions/0.0.26.Final:dependents",
+        "version": "0.0.26.Final"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "META-INF/native/libnetty_transport_native_io_uring_x86_64.so",
+        "artifact": "netty-incubator-transport-native-io_uring-0.0.26.Final-linux-x86_64.jar",
+        "relro": "none",
+        "bind_now": false,
+        "sha256": "4e625dd9a87fdd404379d3a14d536dcb13bca462e912e415d1b9d29cb4e38817"
+      }
+    ],
+    "live_reference": "0.0.25.Final",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty.incubator%3Anetty-incubator-transport-native-io_uring/versions/0.0.25.Final:dependents",
+    "live_counts": {
+      "dependentCount": 380,
+      "directDependentCount": 49,
+      "indirectDependentCount": 331
+    }
+  },
+  {
+    "coordinate": "com.aayushatharva.brotli4j:brotli4j",
+    "release": "1.24.0",
+    "direct_snapshot": 37,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 0,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/com.aayushatharva.brotli4j%3Abrotli4j/versions/1.21.0:dependents",
+        "version": "1.21.0"
+      },
+      {
+        "available": true,
+        "count": 15,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/com.aayushatharva.brotli4j%3Abrotli4j/versions/1.22.0:dependents",
+        "version": "1.22.0"
+      },
+      {
+        "available": true,
+        "count": 37,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/com.aayushatharva.brotli4j%3Abrotli4j/versions/1.23.0:dependents",
+        "version": "1.23.0"
+      }
+    ],
+    "linux_amd64": [],
+    "live_reference": "1.23.0",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/com.aayushatharva.brotli4j%3Abrotli4j/versions/1.23.0:dependents",
+    "live_counts": {
+      "dependentCount": 1847,
+      "directDependentCount": 37,
+      "indirectDependentCount": 1812
+    }
+  },
+  {
+    "coordinate": "org.apache.commons:commons-crypto",
+    "release": "1.2.0",
+    "direct_snapshot": 35,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 35,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.apache.commons%3Acommons-crypto/versions/1.0.0:dependents",
+        "version": "1.0.0"
+      },
+      {
+        "available": true,
+        "count": 26,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.apache.commons%3Acommons-crypto/versions/1.1.0:dependents",
+        "version": "1.1.0"
+      },
+      {
+        "available": true,
+        "count": 6,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.apache.commons%3Acommons-crypto/versions/1.2.0:dependents",
+        "version": "1.2.0"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "org/apache/commons/crypto/native/Linux/x86_64/libcommons-crypto.so",
+        "artifact": "commons-crypto-1.2.0.jar",
+        "relro": "partial",
+        "bind_now": false,
+        "sha256": "c7c312085c2a7bfe802b7ef3b2c6bde984afe7a0af7cfedae7fdbe80816adf7d"
+      }
+    ],
+    "live_reference": "1.0.0",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.apache.commons%3Acommons-crypto/versions/1.0.0:dependents",
+    "live_counts": {
+      "dependentCount": 3219,
+      "directDependentCount": 35,
+      "indirectDependentCount": 3187
+    }
+  },
+  {
+    "coordinate": "io.netty:netty-tcnative-classes",
+    "release": "2.0.87.Final",
+    "direct_snapshot": 22,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 22,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty%3Anetty-tcnative-classes/versions/2.0.77.Final:dependents",
+        "version": "2.0.77.Final"
+      },
+      {
+        "available": true,
+        "count": 10,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty%3Anetty-tcnative-classes/versions/2.0.78.Final:dependents",
+        "version": "2.0.78.Final"
+      },
+      {
+        "available": true,
+        "count": 3,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty%3Anetty-tcnative-classes/versions/2.0.79.Final:dependents",
+        "version": "2.0.79.Final"
+      }
+    ],
+    "linux_amd64": [],
+    "live_reference": "2.0.77.Final",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty%3Anetty-tcnative-classes/versions/2.0.77.Final:dependents",
+    "live_counts": {
+      "dependentCount": 3151,
+      "directDependentCount": 22,
+      "indirectDependentCount": 3129
+    }
+  },
+  {
+    "coordinate": "org.rocksdb:rocksdbjni",
+    "release": "11.14.0",
+    "direct_snapshot": 20,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 0,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.rocksdb%3Arocksdbjni/versions/8.11.5:dependents",
+        "version": "8.11.5"
+      },
+      {
+        "available": true,
+        "count": 4,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.rocksdb%3Arocksdbjni/versions/10.10.1:dependents",
+        "version": "10.10.1"
+      },
+      {
+        "available": true,
+        "count": 20,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.rocksdb%3Arocksdbjni/versions/10.10.1.1:dependents",
+        "version": "10.10.1.1"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "librocksdbjni-linux64.so",
+        "artifact": "rocksdbjni-11.14.0-linux64.jar",
+        "relro": "partial",
+        "bind_now": false,
+        "sha256": "0d14658d8e552cdf0e271a00615d884040df71740a40e7dc08c4681507f1e237"
+      },
+      {
+        "path": "librocksdbjni-linux64.so",
+        "artifact": "rocksdbjni-11.14.0.jar",
+        "relro": "partial",
+        "bind_now": false,
+        "sha256": "0d14658d8e552cdf0e271a00615d884040df71740a40e7dc08c4681507f1e237"
+      }
+    ],
+    "live_reference": "10.10.1.1",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.rocksdb%3Arocksdbjni/versions/10.10.1.1:dependents",
+    "live_counts": {
+      "dependentCount": 131,
+      "directDependentCount": 20,
+      "indirectDependentCount": 111
+    }
+  },
+  {
+    "coordinate": "io.netty:netty-transport-native-io_uring",
+    "release": "4.2.22.Final",
+    "direct_snapshot": 18,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 14,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty%3Anetty-transport-native-io_uring/versions/4.2.13.Final:dependents",
+        "version": "4.2.13.Final"
+      },
+      {
+        "available": true,
+        "count": 17,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty%3Anetty-transport-native-io_uring/versions/4.2.14.Final:dependents",
+        "version": "4.2.14.Final"
+      },
+      {
+        "available": true,
+        "count": 18,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty%3Anetty-transport-native-io_uring/versions/4.2.15.Final:dependents",
+        "version": "4.2.15.Final"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "META-INF/native/libnetty_transport_native_io_uring42_x86_64.so",
+        "artifact": "netty-transport-native-io_uring-4.2.22.Final-linux-x86_64.jar",
+        "relro": "partial",
+        "bind_now": false,
+        "sha256": "58187d424d25e5b10aa8f990410d94e4ea5878a1a7e9d6e7b15e663ac760e6f8"
+      }
+    ],
+    "live_reference": "4.2.15.Final",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/io.netty%3Anetty-transport-native-io_uring/versions/4.2.15.Final:dependents",
+    "live_counts": {
+      "dependentCount": 383,
+      "directDependentCount": 18,
+      "indirectDependentCount": 365
+    }
+  },
+  {
+    "coordinate": "com.aayushatharva.brotli4j:native-linux-x86_64",
+    "release": "1.24.0",
+    "direct_snapshot": 13,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 0,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/com.aayushatharva.brotli4j%3Anative-linux-x86_64/versions/1.21.0:dependents",
+        "version": "1.21.0"
+      },
+      {
+        "available": true,
+        "count": 1,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/com.aayushatharva.brotli4j%3Anative-linux-x86_64/versions/1.22.0:dependents",
+        "version": "1.22.0"
+      },
+      {
+        "available": true,
+        "count": 13,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/com.aayushatharva.brotli4j%3Anative-linux-x86_64/versions/1.23.0:dependents",
+        "version": "1.23.0"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "lib/linux-x86_64/libbrotli.so",
+        "artifact": "native-linux-x86_64-1.24.0.jar",
+        "relro": "none",
+        "bind_now": false,
+        "sha256": "b09cfa703dd40f89994fe51c951bbcf3f8f8a4f22179ac32f88290f8111ddff1"
+      }
+    ],
+    "live_reference": "1.23.0",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/com.aayushatharva.brotli4j%3Anative-linux-x86_64/versions/1.23.0:dependents",
+    "live_counts": {
+      "dependentCount": 128,
+      "directDependentCount": 13,
+      "indirectDependentCount": 117
+    }
+  },
+  {
+    "coordinate": "com.ververica:frocksdbjni",
+    "release": "8.10.0-ververica-1.0",
+    "direct_snapshot": 5,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 4,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/com.ververica%3Afrocksdbjni/versions/6.20.3-ververica-1.0:dependents",
+        "version": "6.20.3-ververica-1.0"
+      },
+      {
+        "available": true,
+        "count": 5,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/com.ververica%3Afrocksdbjni/versions/6.20.3-ververica-2.0:dependents",
+        "version": "6.20.3-ververica-2.0"
+      },
+      {
+        "available": true,
+        "count": 1,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/com.ververica%3Afrocksdbjni/versions/8.10.0-ververica-1.0:dependents",
+        "version": "8.10.0-ververica-1.0"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "librocksdbjni-linux64.so",
+        "artifact": "frocksdbjni-8.10.0-ververica-1.0.jar",
+        "relro": "partial",
+        "bind_now": false,
+        "sha256": "a042b1d888000a77298eac21cf18da9fa06d8043a59b0c69129d566c9e270bff"
+      }
+    ],
+    "live_reference": "6.20.3-ververica-2.0",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/com.ververica%3Afrocksdbjni/versions/6.20.3-ververica-2.0:dependents",
+    "live_counts": {
+      "dependentCount": 96,
+      "directDependentCount": 5,
+      "indirectDependentCount": 91
+    }
+  },
+  {
+    "coordinate": "org.jline:jline-terminal-jni",
+    "release": "4.7.1",
+    "direct_snapshot": 3,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 1,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.jline%3Ajline-terminal-jni/versions/4.1.1:dependents",
+        "version": "4.1.1"
+      },
+      {
+        "available": true,
+        "count": 2,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.jline%3Ajline-terminal-jni/versions/4.1.2:dependents",
+        "version": "4.1.2"
+      },
+      {
+        "available": true,
+        "count": 3,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.jline%3Ajline-terminal-jni/versions/4.1.3:dependents",
+        "version": "4.1.3"
+      }
+    ],
+    "linux_amd64": [],
+    "live_reference": "4.1.3",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.jline%3Ajline-terminal-jni/versions/4.1.3:dependents",
+    "live_counts": {
+      "dependentCount": 4,
+      "directDependentCount": 3,
+      "indirectDependentCount": 1
+    }
+  },
+  {
+    "coordinate": "org.jline:jline-native",
+    "release": "4.7.1",
+    "direct_snapshot": 2,
+    "snapshot_date": "2026-12-11T03:51:46+00:00",
+    "snapshot_refs": [
+      {
+        "available": true,
+        "count": 2,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.jline%3Ajline-native/versions/4.1.1:dependents",
+        "version": "4.1.1"
+      },
+      {
+        "available": true,
+        "count": 2,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.jline%3Ajline-native/versions/4.1.2:dependents",
+        "version": "4.1.2"
+      },
+      {
+        "available": true,
+        "count": 2,
+        "source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.jline%3Ajline-native/versions/4.1.3:dependents",
+        "version": "4.1.3"
+      }
+    ],
+    "linux_amd64": [
+      {
+        "path": "org/jline/nativ/Linux/x86_64/libjlinenative.so",
+        "artifact": "jline-native-4.7.1.jar",
+        "relro": "partial",
+        "bind_now": false,
+        "sha256": "3bea2bb20f676ecf679724201a2b2f0b2b155c01bcac473724b4a9343222927b"
+      }
+    ],
+    "live_reference": "4.1.1",
+    "live_source": "https://api.deps.dev/v3alpha/systems/maven/packages/org.jline%3Ajline-native/versions/4.1.1:dependents",
+    "live_counts": {
+      "dependentCount": 17,
+      "directDependentCount": 2,
+      "indirectDependentCount": 15
+    }
+  }
+]

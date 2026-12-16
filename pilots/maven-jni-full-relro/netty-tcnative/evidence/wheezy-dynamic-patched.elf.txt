@@ -1,0 +1,16 @@
+45e8b61eba798ff50220064f214895bd9113b6c7e2c87b8ec4ace89c94075717  build/out/netty-elf/wheezy-dynamic-patched.so
+  Class:                             ELF64
+  Type:                              DYN (Shared object file)
+  Machine:                           Advanced Micro Devices X86-64
+  GNU_RELRO      0x020970 0x0000000000220970 0x0000000000220970 0x002690 0x002690 R   0x1
+ 0x0000000000000018 (BIND_NOW)           
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW
+ 0x0000000000000001 (NEEDED)             Shared library: [libssl.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libapr-1.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libnetty_tcnative-@VERSION@.so]
+ 0x000000000000000f (RPATH)              Library rpath: [/opt/openssl-3.6.1/lib]
+GLIBC_2.2.5
+GCC: (GNU) 4.9.4

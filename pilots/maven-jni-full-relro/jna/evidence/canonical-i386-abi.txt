@@ -1,0 +1,20 @@
+exports identical across published, stock and patched (149)
+imports identical across published, stock and patched (59)
+546ec7cc6548de411cc52a1069295301308437080be014cda2346ccd0f99bf55  build/out/jna-published-i386.so
+GNU_RELRO absent
+BIND_NOW absent
+ 0x00000001 (NEEDED)                     Shared library: [libc.so.6]
+ 0x0000000e (SONAME)                     Library soname: [../build/libjnidispatch.so]
+GLIBC_2.0 GLIBC_2.1 GLIBC_2.1.3 GLIBC_2.3.4 GLIBC_2.7
+051057c55d1c4baaedab6084774ce0f46688516c71ec4a4ed466f58d391422ec  build/out/jna-canonical-i386-stock/libjnidispatch.so
+GNU_RELRO absent
+BIND_NOW absent
+ 0x00000001 (NEEDED)                     Shared library: [libc.so.6]
+ 0x0000000e (SONAME)                     Library soname: [../build/libjnidispatch.so]
+GLIBC_2.0 GLIBC_2.1 GLIBC_2.1.3 GLIBC_2.3.4 GLIBC_2.7
+550199165614e9dcdc3aa53f6c1545e0f0bf8695828f03d62cbe49ce4e8bed53  build/out/jna-canonical-i386-patched/libjnidispatch.so
+  GNU_RELRO      0x01bc5c 0x0001cc5c 0x0001cc5c 0x003a4 0x003a4 R   0x1
+ 0x00000018 (BIND_NOW)                   
+ 0x00000001 (NEEDED)                     Shared library: [libc.so.6]
+ 0x0000000e (SONAME)                     Library soname: [../build/libjnidispatch.so]
+GLIBC_2.0 GLIBC_2.1 GLIBC_2.1.3 GLIBC_2.3.4 GLIBC_2.7

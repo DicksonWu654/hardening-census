@@ -1,0 +1,158 @@
+gcc (GCC) 4.1.2 20080704 (Red Hat 4.1.2-55)
+/run-build.sh: line 5: g++: command not found
+GNU ld version 2.17.50.0.6-26.el5 20061020
+ldd (GNU libc) 2.5
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv
+                      914G  764G  113G  88% /work
+
+LANE stock
+Will build using target: Linux-x86_64 (detected os: Linux, arch: x86_64)
+rm -rf target/sqlite-3.55.0-Linux-x86_64
+Will build using target: Linux-x86_64 (detected os: Linux, arch: x86_64)
+perl -p -e "s/sqlite3_api;/sqlite3_api = 0;/g" \
+	    target/sqlite-amalgamation-3550000/sqlite3ext.h > target/sqlite-3.55.0-Linux-x86_64/sqlite3ext.h
+perl -p -e "s/^opendb_out:/  if(!db->mallocFailed && rc==SQLITE_OK){ rc = RegisterExtensionFunctions(db); }\nopendb_out:/;" \
+	    target/sqlite-amalgamation-3550000/sqlite3.c > target/sqlite-3.55.0-Linux-x86_64/sqlite3.c.tmp
+perl -p -e "s/^(static const char \* const sqlite3azCompileOpt.+)$/\1\n\n\/* This has been automatically added by sqlite-jdbc *\/\n  \"JDBC_EXTENSIONS\",/;" \
+	    target/sqlite-3.55.0-Linux-x86_64/sqlite3.c.tmp > target/sqlite-3.55.0-Linux-x86_64/sqlite3.c
+cat src/main/ext/*.c >> target/sqlite-3.55.0-Linux-x86_64/sqlite3.c
+gcc -o target/sqlite-3.55.0-Linux-x86_64/sqlite3.o -c -Itarget/sqlite-3.55.0-Linux-x86_64 -Itarget/sqlite-amalgamation-3550000 -Ilib/inc_linux -I/work/target/jdk/include -Os -fPIC -m64 -fvisibility=hidden   -I"/work/target/jdk/include" -I"/work/target/jdk/include/linux" \
+	    -DSQLITE_ENABLE_LOAD_EXTENSION=1 \
+	    -DSQLITE_HAVE_ISNAN \
+	    -DHAVE_USLEEP=1 \
+	    -DSQLITE_ENABLE_COLUMN_METADATA \
+	    -DSQLITE_CORE \
+	    -DSQLITE_ENABLE_FTS3 \
+	    -DSQLITE_ENABLE_FTS3_PARENTHESIS \
+	    -DSQLITE_ENABLE_FTS5 \
+	    -DSQLITE_ENABLE_RTREE \
+	    -DSQLITE_ENABLE_PERCENTILE \
+	    -DSQLITE_ENABLE_STAT4 \
+	    -DSQLITE_ENABLE_DBSTAT_VTAB \
+	    -DSQLITE_ENABLE_MATH_FUNCTIONS \
+	    -DSQLITE_THREADSAFE=1 \
+	    -DSQLITE_DEFAULT_MEMSTATUS=0 \
+	    -DSQLITE_DEFAULT_FILE_PERMISSIONS=0666 \
+	    -DSQLITE_MAX_VARIABLE_NUMBER=250000 \
+	    -DSQLITE_MAX_MMAP_SIZE=1099511627776 \
+	    -DSQLITE_MAX_LENGTH=2147483647 \
+	    -DSQLITE_MAX_COLUMN=32767 \
+	    -DSQLITE_MAX_SQL_LENGTH=1073741824 \
+	    -DSQLITE_MAX_FUNCTION_ARG=127 \
+	    -DSQLITE_MAX_ATTACHED=125 \
+	    -DSQLITE_MAX_PAGE_COUNT=4294967294 \
+	    -DSQLITE_DISABLE_PAGECACHE_OVERFLOW_STATS \
+	    -DSQLITE_ENABLE_UPDATE_DELETE_LIMIT \
+	     \
+	    target/sqlite-3.55.0-Linux-x86_64/sqlite3.c
+gcc -Itarget/sqlite-3.55.0-Linux-x86_64 -Itarget/sqlite-amalgamation-3550000 -Ilib/inc_linux -I/work/target/jdk/include -Os -fPIC -m64 -fvisibility=hidden   -I"/work/target/jdk/include" -I"/work/target/jdk/include/linux" -I target/common-lib -c -o target/sqlite-3.55.0-Linux-x86_64/NativeDB.o src/main/java/org/sqlite/core/NativeDB.c
+gcc -Itarget/sqlite-3.55.0-Linux-x86_64 -Itarget/sqlite-amalgamation-3550000 -Ilib/inc_linux -I/work/target/jdk/include -Os -fPIC -m64 -fvisibility=hidden   -I"/work/target/jdk/include" -I"/work/target/jdk/include/linux" -o target/sqlite-3.55.0-Linux-x86_64/libsqlitejdbc.so target/sqlite-3.55.0-Linux-x86_64/NativeDB.o target/sqlite-3.55.0-Linux-x86_64/sqlite3.o -shared -static-libgcc -pthread -lm 
+cp target/sqlite-3.55.0-Linux-x86_64/libsqlitejdbc.so /tmp/libsqlitejdbc.so
+strip /tmp/libsqlitejdbc.so
+cp /tmp/libsqlitejdbc.so target/sqlite-3.55.0-Linux-x86_64/libsqlitejdbc.so
+cp target/sqlite-3.55.0-Linux-x86_64/libsqlitejdbc.so src/main/resources/org/sqlite/native/Linux/x86_64/libsqlitejdbc.so
+cp target/sqlite-3.55.0-Linux-x86_64/libsqlitejdbc.so target/classes/org/sqlite/native/Linux/x86_64/libsqlitejdbc.so
+
+Dynamic section at offset 0x10f598 contains 22 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000c (INIT)               0xde58
+ 0x000000000000000d (FINI)               0xd8248
+ 0x000000006ffffef5 (GNU_HASH)           0x158
+ 0x0000000000000005 (STRTAB)             0x1388
+ 0x0000000000000006 (SYMTAB)             0x3c8
+ 0x000000000000000a (STRSZ)              3711 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x30f750
+ 0x0000000000000002 (PLTRELSZ)           1512 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0xd870
+ 0x0000000000000007 (RELA)               0x23c8
+ 0x0000000000000008 (RELASZ)             46248 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000006ffffffe (VERNEED)            0x2358
+ 0x000000006fffffff (VERNEEDNUM)         3
+ 0x000000006ffffff0 (VERSYM)             0x2208
+ 0x000000006ffffff9 (RELACOUNT)          1886
+ 0x0000000000000000 (NULL)               0x0
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv
+                      914G  764G  112G  88% /work
+
+LANE patched
+Will build using target: Linux-x86_64 (detected os: Linux, arch: x86_64)
+rm -rf target/sqlite-3.55.0-Linux-x86_64
+Will build using target: Linux-x86_64 (detected os: Linux, arch: x86_64)
+perl -p -e "s/sqlite3_api;/sqlite3_api = 0;/g" \
+	    target/sqlite-amalgamation-3550000/sqlite3ext.h > target/sqlite-3.55.0-Linux-x86_64/sqlite3ext.h
+perl -p -e "s/^opendb_out:/  if(!db->mallocFailed && rc==SQLITE_OK){ rc = RegisterExtensionFunctions(db); }\nopendb_out:/;" \
+	    target/sqlite-amalgamation-3550000/sqlite3.c > target/sqlite-3.55.0-Linux-x86_64/sqlite3.c.tmp
+perl -p -e "s/^(static const char \* const sqlite3azCompileOpt.+)$/\1\n\n\/* This has been automatically added by sqlite-jdbc *\/\n  \"JDBC_EXTENSIONS\",/;" \
+	    target/sqlite-3.55.0-Linux-x86_64/sqlite3.c.tmp > target/sqlite-3.55.0-Linux-x86_64/sqlite3.c
+cat src/main/ext/*.c >> target/sqlite-3.55.0-Linux-x86_64/sqlite3.c
+gcc -o target/sqlite-3.55.0-Linux-x86_64/sqlite3.o -c -Itarget/sqlite-3.55.0-Linux-x86_64 -Itarget/sqlite-amalgamation-3550000 -Ilib/inc_linux -I/work/target/jdk/include -Os -fPIC -m64 -fvisibility=hidden   -I"/work/target/jdk/include" -I"/work/target/jdk/include/linux" \
+	    -DSQLITE_ENABLE_LOAD_EXTENSION=1 \
+	    -DSQLITE_HAVE_ISNAN \
+	    -DHAVE_USLEEP=1 \
+	    -DSQLITE_ENABLE_COLUMN_METADATA \
+	    -DSQLITE_CORE \
+	    -DSQLITE_ENABLE_FTS3 \
+	    -DSQLITE_ENABLE_FTS3_PARENTHESIS \
+	    -DSQLITE_ENABLE_FTS5 \
+	    -DSQLITE_ENABLE_RTREE \
+	    -DSQLITE_ENABLE_PERCENTILE \
+	    -DSQLITE_ENABLE_STAT4 \
+	    -DSQLITE_ENABLE_DBSTAT_VTAB \
+	    -DSQLITE_ENABLE_MATH_FUNCTIONS \
+	    -DSQLITE_THREADSAFE=1 \
+	    -DSQLITE_DEFAULT_MEMSTATUS=0 \
+	    -DSQLITE_DEFAULT_FILE_PERMISSIONS=0666 \
+	    -DSQLITE_MAX_VARIABLE_NUMBER=250000 \
+	    -DSQLITE_MAX_MMAP_SIZE=1099511627776 \
+	    -DSQLITE_MAX_LENGTH=2147483647 \
+	    -DSQLITE_MAX_COLUMN=32767 \
+	    -DSQLITE_MAX_SQL_LENGTH=1073741824 \
+	    -DSQLITE_MAX_FUNCTION_ARG=127 \
+	    -DSQLITE_MAX_ATTACHED=125 \
+	    -DSQLITE_MAX_PAGE_COUNT=4294967294 \
+	    -DSQLITE_DISABLE_PAGECACHE_OVERFLOW_STATS \
+	    -DSQLITE_ENABLE_UPDATE_DELETE_LIMIT \
+	     \
+	    target/sqlite-3.55.0-Linux-x86_64/sqlite3.c
+gcc -Itarget/sqlite-3.55.0-Linux-x86_64 -Itarget/sqlite-amalgamation-3550000 -Ilib/inc_linux -I/work/target/jdk/include -Os -fPIC -m64 -fvisibility=hidden   -I"/work/target/jdk/include" -I"/work/target/jdk/include/linux" -I target/common-lib -c -o target/sqlite-3.55.0-Linux-x86_64/NativeDB.o src/main/java/org/sqlite/core/NativeDB.c
+gcc -Itarget/sqlite-3.55.0-Linux-x86_64 -Itarget/sqlite-amalgamation-3550000 -Ilib/inc_linux -I/work/target/jdk/include -Os -fPIC -m64 -fvisibility=hidden   -I"/work/target/jdk/include" -I"/work/target/jdk/include/linux" -o target/sqlite-3.55.0-Linux-x86_64/libsqlitejdbc.so target/sqlite-3.55.0-Linux-x86_64/NativeDB.o target/sqlite-3.55.0-Linux-x86_64/sqlite3.o -shared -static-libgcc -pthread -lm -Wl,-z,relro,-z,now 
+cp target/sqlite-3.55.0-Linux-x86_64/libsqlitejdbc.so /tmp/libsqlitejdbc.so
+strip /tmp/libsqlitejdbc.so
+cp /tmp/libsqlitejdbc.so target/sqlite-3.55.0-Linux-x86_64/libsqlitejdbc.so
+cp target/sqlite-3.55.0-Linux-x86_64/libsqlitejdbc.so src/main/resources/org/sqlite/native/Linux/x86_64/libsqlitejdbc.so
+cp target/sqlite-3.55.0-Linux-x86_64/libsqlitejdbc.so target/classes/org/sqlite/native/Linux/x86_64/libsqlitejdbc.so
+
+Dynamic section at offset 0x10fc18 contains 24 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000c (INIT)               0xde90
+ 0x000000000000000d (FINI)               0xd8288
+ 0x000000006ffffef5 (GNU_HASH)           0x190
+ 0x0000000000000005 (STRTAB)             0x13c0
+ 0x0000000000000006 (SYMTAB)             0x400
+ 0x000000000000000a (STRSZ)              3711 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x30fdd8
+ 0x0000000000000002 (PLTRELSZ)           1512 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0xd8a8
+ 0x0000000000000007 (RELA)               0x2400
+ 0x0000000000000008 (RELASZ)             46248 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x0000000000000018 (BIND_NOW)           
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW
+ 0x000000006ffffffe (VERNEED)            0x2390
+ 0x000000006fffffff (VERNEEDNUM)         3
+ 0x000000006ffffff0 (VERSYM)             0x2240
+ 0x000000006ffffff9 (RELACOUNT)          1886
+ 0x0000000000000000 (NULL)               0x0

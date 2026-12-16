@@ -1,0 +1,32 @@
+stock META-INF/native/libnetty_tcnative_linux_aarch_64.so
+bd5fcbe3d680415027d064ef4df1d2592ec5452f1f6ad0fa9973a71ac454addb  build/out/netty-arm64-stock/netty-tcnative-boringssl-static-2.0.87.Final-linux-aarch_64.jar
+patched META-INF/native/libnetty_tcnative_linux_aarch_64.so
+69ccb608953f6cc2a279b9c83c6b0a167a221b97eac0023f8c043d9776c9a290  build/out/netty-arm64-patched/netty-tcnative-boringssl-static-2.0.87.Final-linux-aarch_64.jar
+exports identical across published, stock and patched (9)
+imports identical across published, stock and patched (165)
+1928ce4f347a5483a493fb67b3ae380862cc8ebcba4a9e219a986d4ea4079f0d  build/published/netty-arm.so
+  GNU_RELRO      0x291190 0x00000000002a1190 0x00000000002a1190 0x013e70 0x013e70 R   0x1
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libnetty_tcnative-@VERSION@.so]
+GLIBC_2.17
+190de2d54ad958a6bf86f8697b8ff23921099920a2b1ea8820d5435017e0fc76  build/out/netty-elf/centos7-boringssl-static-stock.so
+  GNU_RELRO      0x292190 0x00000000002a2190 0x00000000002a2190 0x013e70 0x013e70 R   0x1
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libnetty_tcnative-@VERSION@.so]
+GLIBC_2.17
+ae70df98eb11173a4282df73139ff2b13654d33fd6cbaf0ba3800e9084dd0311  build/out/netty-elf/centos7-boringssl-static-patched.so
+  GNU_RELRO      0x291c80 0x00000000002a1c80 0x00000000002a1c80 0x014380 0x014380 R   0x1
+ 0x0000000000000018 (BIND_NOW)           
+ 0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libnetty_tcnative-@VERSION@.so]
+GLIBC_2.17
+Paired exports identical (9)
+Paired imports identical (165)

@@ -1,0 +1,17 @@
+exports identical between stock and patched (142 entries)
+imports identical between stock and patched (62 entries)
+DT_NEEDED and complete GLIBC requirement set match stock.
+--- jna/evidence/published-amd64.exports.txt	2026-12-16 19:44:00.487245044 +0000
++++ jna/evidence/stock-amd64.exports.txt	2026-12-16 20:14:48.657083951 +0000
+@@ -74,11 +74,6 @@
+ Java_com_sun_jna_Native_write__Lcom_sun_jna_Pointer_2JJ_3III FUNC GLOBAL DEFAULT -
+ Java_com_sun_jna_Native_write__Lcom_sun_jna_Pointer_2JJ_3JII FUNC GLOBAL DEFAULT -
+ Java_com_sun_jna_Native_write__Lcom_sun_jna_Pointer_2JJ_3SII FUNC GLOBAL DEFAULT -
+-__bss_start NOTYPE GLOBAL DEFAULT -
+-_edata NOTYPE GLOBAL DEFAULT -
+-_end NOTYPE GLOBAL DEFAULT -
+-_fini FUNC GLOBAL DEFAULT -
+-_init FUNC GLOBAL DEFAULT -
+ create_callback FUNC GLOBAL DEFAULT -
+ encodingString FUNC GLOBAL DEFAULT -
+ extract_value FUNC GLOBAL DEFAULT -

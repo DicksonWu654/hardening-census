@@ -1,0 +1,79 @@
+Retained suite, launcher and artifact output from 5609 lines.
+
+LZ4 aarch64
+    os.arch = aarch64
+openjdk version "25.0.5.1" 2026-11-17 LTS
+LZ4 aarch64 stock
+52fa15519e0193703e715aaa4f5fdef1e2aee948e546661143edf808b59b71b1  target/classes/net/jpountz/util/linux/aarch64/liblz4-java.so
+[INFO] Running net.jpountz.lz4.LZ4FrameIOStreamTest
+[WARNING] Tests run: 578, Failures: 0, Errors: 0, Skipped: 146, Time elapsed: 180.0 s -- in net.jpountz.lz4.LZ4FrameIOStreamTest
+[INFO] Running net.jpountz.lz4.LZ4FactoryTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.440 s -- in net.jpountz.lz4.LZ4FactoryTest
+[INFO] Running net.jpountz.lz4.LZ4Test
+[INFO] Tests run: 82, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 433.7 s -- in net.jpountz.lz4.LZ4Test
+[INFO] Running net.jpountz.lz4.LZ4FastResetTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.071 s -- in net.jpountz.lz4.LZ4FastResetTest
+[INFO] Running net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Tests run: 106, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 41.03 s -- in net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Running net.jpountz.xxhash.XXHashFactoryTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.146 s -- in net.jpountz.xxhash.XXHashFactoryTest
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 33.68 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 63.22 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.LZ4JNIErrorTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.971 s -- in net.jpountz.lz4.LZ4JNIErrorTest
+[INFO] Running net.jpountz.lz4.UtilsTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 25.00 s -- in net.jpountz.lz4.UtilsTest
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.322 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.LZ4FrameLinkedBlocksTest
+[WARNING] Tests run: 27, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 9.545 s -- in net.jpountz.lz4.LZ4FrameLinkedBlocksTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 23.79 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Running net.jpountz.util.MultiReleaseJarTest
+[WARNING] Tests run: 3, Failures: 0, Errors: 0, Skipped: 3, Time elapsed: 0.004 s -- in net.jpountz.util.MultiReleaseJarTest
+[INFO] Running net.jpountz.util.NativeTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.195 s -- in net.jpountz.util.NativeTest
+[INFO] Running net.jpountz.fuzz.LZ4CompressorTest
+[ERROR] Tests run: 38, Failures: 0, Errors: 38, Skipped: 0, Time elapsed: 2.298 s <<< FAILURE! -- in net.jpountz.fuzz.LZ4CompressorTest
+Caused by: java.lang.IllegalStateException: Could not self-attach to current VM using external process - set a property net.bytebuddy.agent.attacher.dump to dump the process output to a file at the specified location
+[INFO] Running net.jpountz.fuzz.LZ4DecompressorTest
+[ERROR] Tests run: 15, Failures: 0, Errors: 15, Skipped: 0, Time elapsed: 0.111 s <<< FAILURE! -- in net.jpountz.fuzz.LZ4DecompressorTest
+[INFO] Running net.jpountz.fuzz.LZ4InputStreamTest
+[ERROR] Tests run: 10, Failures: 0, Errors: 10, Skipped: 0, Time elapsed: 0.532 s <<< FAILURE! -- in net.jpountz.fuzz.LZ4InputStreamTest
+[INFO] Running net.jpountz.fuzz.XXHash32Test
+[ERROR] Tests run: 6, Failures: 0, Errors: 6, Skipped: 0, Time elapsed: 0.090 s <<< FAILURE! -- in net.jpountz.fuzz.XXHash32Test
+[INFO] Running net.jpountz.fuzz.XXHash64Test
+[ERROR] Tests run: 6, Failures: 0, Errors: 6, Skipped: 0, Time elapsed: 0.084 s <<< FAILURE! -- in net.jpountz.fuzz.XXHash64Test
+[ERROR] Tests run: 4149, Failures: 0, Errors: 75, Skipped: 152
+[ERROR] BUILD FAILURE
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.6.1:test (default-test) on project lz4-java: 
+LZ4 aarch64 stock VERIFY STATUS 1
+LZ4 aarch64 patched
+b4e9aaa8412416ce29a7c8674570fd3820c3d50a7f3a11664f66b57d8d09e5aa  target/classes/net/jpountz/util/linux/aarch64/liblz4-java.so
+[WARNING] Tests run: 578, Failures: 0, Errors: 0, Skipped: 146, Time elapsed: 182.2 s -- in net.jpountz.lz4.LZ4FrameIOStreamTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.477 s -- in net.jpountz.lz4.LZ4FactoryTest
+[INFO] Tests run: 82, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1167 s -- in net.jpountz.lz4.LZ4Test
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.110 s -- in net.jpountz.lz4.LZ4FastResetTest
+[INFO] Tests run: 106, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 51.58 s -- in net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.377 s -- in net.jpountz.xxhash.XXHashFactoryTest
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 53.49 s -- in net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 45.42 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.447 s -- in net.jpountz.lz4.LZ4JNIErrorTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 21.37 s -- in net.jpountz.lz4.UtilsTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.244 s -- in net.jpountz.lz4.OverlappingMatchTest
+[WARNING] Tests run: 27, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 7.613 s -- in net.jpountz.lz4.LZ4FrameLinkedBlocksTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 20.97 s -- in net.jpountz.lz4.OutOfBoundsTest
+[WARNING] Tests run: 3, Failures: 0, Errors: 0, Skipped: 3, Time elapsed: 0.006 s -- in net.jpountz.util.MultiReleaseJarTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.203 s -- in net.jpountz.util.NativeTest
+[ERROR] Tests run: 38, Failures: 0, Errors: 38, Skipped: 0, Time elapsed: 2.555 s <<< FAILURE! -- in net.jpountz.fuzz.LZ4CompressorTest
+[ERROR] Tests run: 15, Failures: 0, Errors: 15, Skipped: 0, Time elapsed: 0.189 s <<< FAILURE! -- in net.jpountz.fuzz.LZ4DecompressorTest
+[ERROR] Tests run: 10, Failures: 0, Errors: 10, Skipped: 0, Time elapsed: 0.530 s <<< FAILURE! -- in net.jpountz.fuzz.LZ4InputStreamTest
+[ERROR] Tests run: 6, Failures: 0, Errors: 6, Skipped: 0, Time elapsed: 0.048 s <<< FAILURE! -- in net.jpountz.fuzz.XXHash32Test
+[ERROR] Tests run: 6, Failures: 0, Errors: 6, Skipped: 0, Time elapsed: 0.037 s <<< FAILURE! -- in net.jpountz.fuzz.XXHash64Test
+LZ4 aarch64 patched VERIFY STATUS 1
+LZ4 riscv64
+    os.arch = riscv64
+LZ4 riscv64 stock
+50e4c159fbe64ea1177204cd4fb46071edfd2491c830eca6ba5e54d5ffac3c7b  target/classes/net/jpountz/util/linux/riscv64/liblz4-java.so

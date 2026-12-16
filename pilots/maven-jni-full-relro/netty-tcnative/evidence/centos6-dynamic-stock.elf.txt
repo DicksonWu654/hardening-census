@@ -1,0 +1,16 @@
+cd9b60aab8a991a27d3868cbc727172b74bd90e4bb84dddb6614a6b466e34c4e  build/out/netty-elf/centos6-dynamic-stock.so
+  Class:                             ELF64
+  Type:                              DYN (Shared object file)
+  Machine:                           Advanced Micro Devices X86-64
+  GNU_RELRO      0x01e190 0x000000000001f190 0x000000000001f190 0x001e70 0x001e70 R   0x1
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [libssl.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libapr-1.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libnetty_tcnative-@VERSION@.so]
+ 0x000000000000000f (RPATH)              Library rpath: [/job/build/netty-centos6/openssl/lib]
+GLIBC_2.2.5
+GCC: (GNU) 4.4.7 20120313 (Red Hat 4.4.7-23)
+GCC: (GNU) 9.1.1 20190605 (Red Hat 9.1.1-2)

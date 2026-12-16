@@ -1,0 +1,204 @@
+Downloading sbt launcher for 2.0.10:
+  From  https://repo1.maven.org/maven2/org/scala-sbt/sbt-launch/2.0.10/sbt-launch-2.0.10.jar
+    To  /root/.sbt/launchers/2.0.10/sbt-launch.jar
+Downloading sbt launcher 2.0.10 md5 hash:
+  From  https://repo1.maven.org/maven2/org/scala-sbt/sbt-launch/2.0.10/sbt-launch-2.0.10.jar.md5
+    To  /root/.sbt/launchers/2.0.10/sbt-launch.jar.md5
+/root/.sbt/launchers/2.0.10/sbt-launch.jar: OK
+NOTE: Picked up JDK_JAVA_OPTIONS: -XX:ActiveProcessorCount=3 -Xlog:library=info:file=/job/build/out/snappy-java/stock/loader-%p.log
+[info] [launcher] getting org.scala-sbt sbt 2.0.10  (this may take some time)...
+[info] [launcher] getting Scala 3.8.4 (for sbt)...
+[info] welcome to sbt 2.0.10 (Eclipse Adoptium Java 22.0.2)
+[info] loading project definition from /job/build/src/snappy-java/project
+[info] set current project to snappy-java (in build file:/job/build/src/snappy-java/)
+[info] compiling 31 Java sources to /job/build/src/snappy-java/target/out/jvm/u/snappy-java/classes ...
+[warn] source value 8 is obsolete and will be removed in a future release
+[warn] target value 8 is obsolete and will be removed in a future release
+[warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[info] done compiling
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+[warn] bnd: Unused -privatepackage instructions , no such package(s) on the class path: [org.xerial.snappy.snappy-java.*]
+[warn] bnd: Split package, multiple jars provide the same package:org/xerial/snappy
+[warn] Use Import/Export Package directive -split-package:=(merge-first|merge-last|error|first) to get rid of this warning
+[warn] Package found in   [Jar:classes, Jar:resources]
+[warn] Class path         [Jar:org.osgi.core-6.0.0, Jar:classes, Jar:resources]
+[info] compiling 13 Java sources to /job/build/src/snappy-java/target/out/jvm/u/snappy-java/test-classes ...
+[warn] source value 8 is obsolete and will be removed in a future release
+[warn] target value 8 is obsolete and will be removed in a future release
+[warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[info] done compiling
+NOTE: Picked up JDK_JAVA_OPTIONS: -XX:ActiveProcessorCount=3 -Xlog:library=info:file=/job/build/out/snappy-java/stock/loader-%p.log
+[info] Test run org.xerial.snappy.pool.CachingBufferPoolTest started
+[info] Test org.xerial.snappy.pool.CachingBufferPoolTest.testDirectByteBuffers started
+[info] Test org.xerial.snappy.pool.CachingBufferPoolTest.testSoftReferences started
+[info] Test org.xerial.snappy.pool.CachingBufferPoolTest.testArrays started
+[info] Test org.xerial.snappy.pool.CachingBufferPoolTest.testAdjustSize started
+[info] Test run org.xerial.snappy.pool.CachingBufferPoolTest finished: 0 failed, 0 ignored, 4 total, 6.268s
+[info] Test run org.xerial.snappy.SnappyTest started
+[info] Test org.xerial.snappy.SnappyTest.rangeCheck started
+[info] Test org.xerial.snappy.SnappyTest.isInvalidChunkLengthForSnappyInputStreamOutOfMemory started
+[info] Test org.xerial.snappy.SnappyTest.doubleArray started
+[info] Test org.xerial.snappy.SnappyTest.isValidArrayInputLengthForBitShuffleShuffle started
+[info] Test org.xerial.snappy.SnappyTest.isInvalidChunkLengthForSnappyInputStream started
+[info] Test org.xerial.snappy.SnappyTest.isValidChunkLengthForSnappyInputStreamIn started
+[info] Test org.xerial.snappy.SnappyTest.simpleUsage started
+[info] Test org.xerial.snappy.SnappyTest.isTooLargeDoubleArrayInputLength started
+[info] Test org.xerial.snappy.SnappyTest.isTooLargeShortArrayInputLengthForBitShuffleShuffle started
+[info] Test org.xerial.snappy.SnappyTest.floatArray started
+[info] Test org.xerial.snappy.SnappyTest.string started
+[info] Test org.xerial.snappy.SnappyTest.isValidCompressedData started
+[info] Test org.xerial.snappy.SnappyTest.isValidArrayInputLength started
+[info] Test org.xerial.snappy.SnappyTest.isTooLargeLongArrayInputLengthForBitShuffleShuffle started
+[info] Test org.xerial.snappy.SnappyTest.directBuffer started
+[info] Test org.xerial.snappy.SnappyTest.isTooLargeFloatArrayInputLength started
+[info] Test org.xerial.snappy.SnappyTest.directBufferCheck started
+[info] Test org.xerial.snappy.SnappyTest.longArray started
+[info] Test org.xerial.snappy.SnappyTest.isTooLargeShortArrayInputLength started
+[info] Test org.xerial.snappy.SnappyTest.isTooLargeCharArrayInputLength started
+[info] Test org.xerial.snappy.SnappyTest.intArray started
+[info] Test org.xerial.snappy.SnappyTest.byteArrayCompress started
+[info] Test org.xerial.snappy.SnappyTest.isTooLargeIntArrayInputLength started
+[info] Test org.xerial.snappy.SnappyTest.lowLevelAPI started
+[info] Test org.xerial.snappy.SnappyTest.highLevelAPI started
+[info] Test org.xerial.snappy.SnappyTest.getVersion started
+[info] Test org.xerial.snappy.SnappyTest.isTooLargeDoubleArrayInputLengthForBitShuffleShuffle started
+[info] Test org.xerial.snappy.SnappyTest.charArray started
+[info] Test org.xerial.snappy.SnappyTest.shortArray started
+[info] Test org.xerial.snappy.SnappyTest.isTooLargeLongArrayInputLength started
+[info] Test org.xerial.snappy.SnappyTest.isInvalidChunkLengthForSnappyInputStreamInNegative started
+[info] Test org.xerial.snappy.SnappyTest.isTooLargeIntArrayInputLengthForBitShuffleShuffle started
+[info] Test org.xerial.snappy.SnappyTest.bufferOffset started
+[info] Test org.xerial.snappy.SnappyTest.isTooLargeFloatArrayInputLengthForBitShuffleShuffle started
+[info] Test run org.xerial.snappy.SnappyTest finished: 0 failed, 0 ignored, 34 total, 1.355s
+[info] Test run org.xerial.snappy.BitShuffleTest started
+[info] Test org.xerial.snappy.BitShuffleTest.shuffleDirectIntArray started
+[info] Test org.xerial.snappy.BitShuffleTest.shuffleDoubleArray started
+[info] Test org.xerial.snappy.BitShuffleTest.shuffleShortArray started
+[info] Test org.xerial.snappy.BitShuffleTest.shuffleDirectFloatArray started
+[info] Test org.xerial.snappy.BitShuffleTest.shuffleLongArray started
+[info] Test org.xerial.snappy.BitShuffleTest.directBufferCheck started
+[info] Test org.xerial.snappy.BitShuffleTest.inputBufferSizeCheck started
+[info] Test org.xerial.snappy.BitShuffleTest.shuffleFloatArray started
+[info] Test org.xerial.snappy.BitShuffleTest.outputBufferSizeCheck started
+[info] Test org.xerial.snappy.BitShuffleTest.shuffleIntArray started
+[info] Test org.xerial.snappy.BitShuffleTest.shuffleDirectLongArray started
+[info] Test org.xerial.snappy.BitShuffleTest.shuffleDirectDoubleArray started
+[info] Test org.xerial.snappy.BitShuffleTest.shuffleDirectShortArray started
+[info] Test run org.xerial.snappy.BitShuffleTest finished: 0 failed, 0 ignored, 13 total, 0.007s
+[info] Test run org.xerial.snappy.CalgaryTest started
+[info] Test org.xerial.snappy.CalgaryTest.streamFramedNoCRCVerify started
+[info] Test org.xerial.snappy.CalgaryTest.streamFramed started
+[info] Test org.xerial.snappy.CalgaryTest.stream started
+[info] Test org.xerial.snappy.CalgaryTest.block started
+[info] Test org.xerial.snappy.CalgaryTest.streamFramedToFile started
+[info] Test org.xerial.snappy.CalgaryTest.byteWiseRead started
+[info] Test run org.xerial.snappy.CalgaryTest finished: 0 failed, 0 ignored, 6 total, 0.372s
+[info] Test run org.xerial.snappy.OSInfoTest started
+[info] Test org.xerial.snappy.OSInfoTest.archName started
+[info] Test org.xerial.snappy.OSInfoTest.testMainForOSName started
+[info] Test org.xerial.snappy.OSInfoTest.osName started
+[info] Test org.xerial.snappy.OSInfoTest.folderPath started
+[info] Test org.xerial.snappy.OSInfoTest.detectMuslFromProcessMaps started
+[info] Test org.xerial.snappy.OSInfoTest.testMainForArchName started
+[info] Test run org.xerial.snappy.OSInfoTest finished: 0 failed, 0 ignored, 6 total, 0.007s
+[info] Test run org.xerial.snappy.SnappyOutputStreamTest started
+[info] Test org.xerial.snappy.SnappyOutputStreamTest.closeShouldBeIdempotent started
+[info] Test org.xerial.snappy.SnappyOutputStreamTest.writeDoubleArray started
+[info] Test org.xerial.snappy.SnappyOutputStreamTest.writeFloatArray started
+[info] Test org.xerial.snappy.SnappyOutputStreamTest.writeIntArray started
+[info] Test org.xerial.snappy.SnappyOutputStreamTest.flushingClosedStreamShouldThrowIOException started
+[info] Test org.xerial.snappy.SnappyOutputStreamTest.closingStreamShouldMakeBuffersEligibleForGarbageCollection started
+[info] Test org.xerial.snappy.SnappyOutputStreamTest.smallWrites started
+[info] Test org.xerial.snappy.SnappyOutputStreamTest.test started
+[info] Test org.xerial.snappy.SnappyOutputStreamTest.invalidBlockSize started
+[info] Test org.xerial.snappy.SnappyOutputStreamTest.batchingOfWritesShouldNotAffectCompressedDataSize started
+[info] Test org.xerial.snappy.SnappyOutputStreamTest.longArrayCompress started
+[info] Test org.xerial.snappy.SnappyOutputStreamTest.writeShortArray started
+[info] Test org.xerial.snappy.SnappyOutputStreamTest.writingToClosedStreamShouldThrowIOException started
+[info] Test org.xerial.snappy.SnappyOutputStreamTest.bufferSize started
+[info] Test run org.xerial.snappy.SnappyOutputStreamTest finished: 0 failed, 0 ignored, 14 total, 0.051s
+[info] Test run org.xerial.snappy.SnappyFramedStreamTest started
+[info] Test org.xerial.snappy.SnappyFramedStreamTest.testLargerFrames_compressed_smaller_raw_larger started
+[info] Test org.xerial.snappy.SnappyFramedStreamTest.testShortBlockHeader started
+[info] Test org.xerial.snappy.SnappyFramedStreamTest.testTransferTo_OutputStream started
+[info] Test org.xerial.snappy.SnappyFramedStreamTest.testUncompressable started
+[info] Test org.xerial.snappy.SnappyFramedStreamTest.testTransferFrom_ReadableByteChannel started
+[info] Test org.xerial.snappy.SnappyFramedStreamTest.testUnskippableChunkFlags started
+[info] Test org.xerial.snappy.SnappyFramedStreamTest.testLargerFrames_raw_ started
+[info] Test org.xerial.snappy.SnappyFramedStreamTest.testInvalidChecksum started
+[info] Test org.xerial.snappy.SnappyFramedStreamTest.testInvalidChecksumIgnoredWhenVerificationDisabled started
+[info] Test org.xerial.snappy.SnappyFramedStreamTest.testShortBlockData started
+[info] Test org.xerial.snappy.SnappyFramedStreamTest.testLargerFrames_compressed_ started
+[info] Test org.xerial.snappy.SnappyFramedStreamTest.testSkippableChunkFlags started
+[info] Test org.xerial.snappy.SnappyFramedStreamTest.testEmptyCompression started
+[info] Test org.xerial.snappy.SnappyFramedStreamTest.testInvalidBlockSizeZero started
+[info] Test org.xerial.snappy.SnappyFramedStreamTest.testSimple started
+[info] Test org.xerial.snappy.SnappyFramedStreamTest.testTransferFrom_InputStream started
+[info] Test org.xerial.snappy.SnappyFramedStreamTest.testTransferTo_WritableByteChannel started
+[info] Test run org.xerial.snappy.SnappyFramedStreamTest finished: 0 failed, 0 ignored, 17 total, 0.095s
+[info] Test run org.xerial.snappy.SnappyInputStreamTest started
+[info] Test org.xerial.snappy.SnappyInputStreamTest.available started
+[info] Test org.xerial.snappy.SnappyInputStreamTest.checkMagicHeader started
+[info] Test org.xerial.snappy.SnappyInputStreamTest.biteWiseRead started
+[info] Test org.xerial.snappy.SnappyInputStreamTest.read started
+[info] Test org.xerial.snappy.SnappyInputStreamTest.readSnappyCompressResult started
+[info] Test org.xerial.snappy.SnappyInputStreamTest.emptyStream started
+[info] Test org.xerial.snappy.SnappyInputStreamTest.readBlockCompressedData started
+[info] Test org.xerial.snappy.SnappyInputStreamTest.chunkRead started
+[info] Test run org.xerial.snappy.SnappyInputStreamTest finished: 0 failed, 0 ignored, 8 total, 0.026s
+[info] Test run org.xerial.snappy.SnappyLoaderTest started
+[info] Test org.xerial.snappy.SnappyLoaderTest.loadSnappyByDiffentClassloadersInTheSameJVM started
+[info] Test org.xerial.snappy.SnappyLoaderTest.load started
+[info] Test org.xerial.snappy.SnappyLoaderTest.autoLoad started
+[info] Test run org.xerial.snappy.SnappyLoaderTest finished: 0 failed, 0 ignored, 3 total, 0.076s
+[info] Test run org.xerial.snappy.SnappyHadoopCompatibleOutputStreamTest started
+[info] Test org.xerial.snappy.SnappyHadoopCompatibleOutputStreamTest.testXerialCompressionHadoopDecompressionCodec ignored
+[info] Test run org.xerial.snappy.SnappyHadoopCompatibleOutputStreamTest finished: 0 failed, 1 ignored, 0 total, 0.0s
+[info] Test run org.xerial.snappy.SnappyBoundsCheckTest started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.framedStreamWithHugeDeclaredUncompressedLength started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.uncompressByteArrayAtOffset started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.maxCompressedLengthOfNegativeSize started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.uncompressByteBufferToUndersizedOutput started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.uncompressByteArrayToUndersizedOutput started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.uncompressWithNegativeDeclaredLength started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.compressByteBufferToUndersizedOutput started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.framedStreamWithManySkippableChunks started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.compressByteBufferToMaxCompressedLengthOutput started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.compressByteArrayToUndersizedOutput started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.compressByteBufferWithEmptyOutputLimit started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.uncompressByteArrayWithOutOfRangeOutputOffset started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.arrayCopyOutOfRange started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.outputStreamClosesUnderlyingStreamWhenFlushFails started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.compressByteBufferWithInsufficientCapacityAfterPosition started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.uncompressWithHugeDeclaredLength started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.outputStreamWriteBytesOutOfRange started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.uncompressedLengthWithOutOfRangeInput started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.rawUncompressToUndersizedTypedArray started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.outputStreamWriteTypedArrayOutOfRange started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.rawCompressWithTooLargeByteSize started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.compressByteBufferWithEmptyOutputSliceLimit started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.compressByteBufferToUndersizedOutputSlice started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.uncompressByteArrayWithOutOfRangeInput started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.framedStreamDoesNotReleaseBuffersTwiceWhenAllocationFails started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.inputStreamReadTypedArrayOutOfRange started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.framedOutputStreamClosesUnderlyingStreamWhenFlushFails started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.compressByteArrayWithOutOfRangeInput started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.uncompressedLengthAcceptsHighlyCompressibleData started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.inputStreamWithTruncatedLargeChunk started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.inputStreamRawReadOutOfRange started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.maxCompressedLengthOverflow started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.compressByteArrayWithNegativeOutputOffset started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.inputStreamWithManyConcatenatedHeaders started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.isValidCompressedBufferWithOutOfRangeInput started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.uncompressTypedArrayWithMisalignedLength started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.elementRangeWithOverflowingByteSize started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.outputStreamRawWriteOutOfRange started
+[info] Test org.xerial.snappy.SnappyBoundsCheckTest.compressByteBufferWithEmptyOutputLimitAtOffset started
+[info] Test run org.xerial.snappy.SnappyBoundsCheckTest finished: 0 failed, 0 ignored, 39 total, 0.245s
+[info] Test run org.xerial.snappy.SnappyHadoopCompatibleOutputStreamBlockTest started
+[info] Test org.xerial.snappy.SnappyHadoopCompatibleOutputStreamBlockTest.incompressibleTrailingBlock started
+[info] Test run org.xerial.snappy.SnappyHadoopCompatibleOutputStreamBlockTest finished: 0 failed, 0 ignored, 1 total, 1.548s
+[info] Passed: Total 145, Failed 0, Errors 0, Passed 145, Ignored 1
+[success] elapsed time: 20 s, cache 14%, 6 disk cache hits, 36 onsite tasks

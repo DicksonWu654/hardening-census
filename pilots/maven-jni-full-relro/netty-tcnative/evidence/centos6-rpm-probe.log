@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/srv/maven-jni/build/deptool-netty.py", line 27, in <module>
+    buf = fetch(base + "/" + item)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/maven-jni/build/deptool-netty.py", line 13, in fetch
+    return result.read()
+           ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 500, in read
+    s = self._safe_read(self.length)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 663, in _safe_read
+    raise IncompleteRead(data.getvalue(), amt - data.tell())
+http.client.IncompleteRead: IncompleteRead(27183863 bytes read, 7875597 more expected)

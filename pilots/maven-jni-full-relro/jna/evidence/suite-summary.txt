@@ -1,0 +1,8 @@
+lane	suite	tests	failures	errors	skipped
+stock	core	635	0	0	0
+stock	platform	44	0	7	0
+patched	core	635	0	0	0
+patched	platform	44	0	7	0
+
+Both test-platform lanes reported NoClassDefFoundError or UnsatisfiedLinkError loading libcups.so in CupsTest.
+The first patched test (without C.UTF-8) failed the Unicode library filename case. Both UTF-8 core runs passed.

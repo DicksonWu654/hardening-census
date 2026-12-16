@@ -1,0 +1,334 @@
+gcc (Debian 14.2.0-19) 14.2.0
+GNU ld (GNU Binutils for Debian) 2.44
+/usr/bin/autoconf
+/usr/bin/automake
+/usr/bin/libtoolize
+/usr/bin/make
+/usr/bin/git
+/usr/bin/patch
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  790G   86G  91% /job
+
+LANE stock
+Buildfile: /job/build/jna/build.xml
+
+-enable-native:
+
+-prepare-anttools:
+
+default:
+    [mkdir] Created dir: /job/build/jna/build/ant-tools
+    [javac] Compiling 8 source files to /job/build/jna/build/ant-tools
+    [javac] warning: [options] source value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] target value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+    [javac] Note: /job/build/jna/src/com/sun/jna/ELFAnalyser.java uses unchecked or unsafe operations.
+    [javac] Note: Recompile with -Xlint:unchecked for details.
+    [javac] 3 warnings
+
+-dynamic-properties:
+     [copy] Copying 1 file to /job/build/jna/build
+     [copy] Copying 1 file to /job/build/jna/build
+     [copy] Copying 1 file to /job/build/jna/build
+     [copy] Copying 1 file to /job/build/jna/build
+    [mkdir] Created dir: /job/build/jna/build/native-linux-x86-64
+    [mkdir] Created dir: /job/build/jna/build/headers
+    [mkdir] Created dir: /job/build/jna/build/classes
+    [mkdir] Created dir: /job/build/jna/build/test-classes
+    [mkdir] Created dir: /job/build/jna/build/reports
+    [mkdir] Created dir: /job/build/jna/doc
+    [mkdir] Created dir: /job/build/jna/build/aar
+     [echo] Java version 25.0.5.1, compatibility: 8, ant: 25
+     [echo] JNA version 5.19.1-SNAPSHOT, native 7.0.4, android 5190100
+     [echo] OpenJDK 64-Bit Server VM (Eclipse Adoptium, 25.0.5.1+2-LTS)
+     [echo] java.home=/jdk25
+     [echo] java.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+     [echo] os.prefix=linux-x86-64
+     [echo] os.name=Linux
+     [echo] os.arch=amd64 (little)
+     [echo] build=build
+     [echo] build.native=/job/build/jna/build/native-linux-x86-64
+     [echo] build.headers=/job/build/jna/build/headers
+     [echo] build.aar=/job/build/jna/build/aar
+
+-setup:
+
+compile:
+    [mkdir] Created dir: /job/build/jna/build/jna-src/com/sun/jna
+     [copy] Copying 1 file to /job/build/jna/build/jna-src/com/sun/jna
+    [javac] Compiling 1 source file to /job/build/jna/build/classes
+    [javac] warning: [options] source value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] target value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+    [javac] 3 warnings
+    [javac] Compiling 65 source files to /job/build/jna/build/classes
+    [javac] warning: [options] source value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] target value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+    [javac] Note: Some input files use unchecked or unsafe operations.
+    [javac] Note: Recompile with -Xlint:unchecked for details.
+    [javac] 3 warnings
+
+javah:
+[propertyfile] Creating new property file: /job/build/jna/build/headers/jni.properties
+
+-native-api-check:
+
+:rsrc:
+
+rsrc:
+
+-prepare-native:
+
+native:
+     [exec] Generating configure
+     [exec] autoreconf: export WARNINGS=
+     [exec] autoreconf: Entering directory '.'
+     [exec] autoreconf: configure.ac: not using Gettext
+     [exec] autoreconf: running: aclocal -I m4
+     [exec] autoreconf: configure.ac: tracing
+     [exec] autoreconf: running: libtoolize --copy
+     [exec] libtoolize: putting auxiliary files in '.'.
+     [exec] libtoolize: copying file './ltmain.sh'
+     [exec] libtoolize: putting macros in AC_CONFIG_MACRO_DIRS, 'm4'.
+     [exec] libtoolize: copying file 'm4/libtool.m4'
+     [exec] libtoolize: copying file 'm4/ltoptions.m4'
+     [exec] libtoolize: copying file 'm4/ltsugar.m4'
+     [exec] libtoolize: copying file 'm4/ltversion.m4'
+     [exec] autoreconf: configure.ac: not using Intltool
+     [exec] autoreconf: configure.ac: not using Gtkdoc
+     [exec] autoreconf: running: aclocal -I m4
+     [exec] libtoolize: copying file 'm4/lt~obsolete.m4'
+     [exec] autoreconf: running: /usr/bin/autoconf
+     [exec] configure.ac:92: warning: The preprocessor macro `STDC_HEADERS' is obsolete.
+     [exec] configure.ac:92:   Except in unusual embedded environments, you can safely include all
+     [exec] configure.ac:92:   ISO C90 headers unconditionally.
+     [exec] configure.ac:127: warning: The macro 'AC_TRY_COMPILE' is obsolete.
+     [exec] configure.ac:127: You should run autoupdate.
+     [exec] ./lib/autoconf/general.m4:2845: AC_TRY_COMPILE is expanded from...
+     [exec] lib/m4sugar/m4sh.m4:690: _AS_IF_ELSE is expanded from...
+     [exec] lib/m4sugar/m4sh.m4:697: AS_IF is expanded from...
+     [exec] ./lib/autoconf/general.m4:2249: AC_CACHE_VAL is expanded from...
+     [exec] ./lib/autoconf/general.m4:2270: AC_CACHE_CHECK is expanded from...
+     [exec] m4/asmcfi.m4:1: GCC_AS_CFI_PSEUDO_OP is expanded from...
+     [exec] configure.ac:127: the top level
+     [exec] autoreconf: running: /usr/bin/autoheader
+     [exec] autoreconf: running: automake --add-missing --copy --no-force
+     [exec] configure.ac:31: installing './compile'
+     [exec] configure.ac:19: installing './install-sh'
+     [exec] configure.ac:19: installing './missing'
+     [exec] Makefile.am: installing './depcomp'
+     [exec] doc/Makefile.am:3: installing 'doc/mdate-sh'
+     [exec] doc/Makefile.am:3: installing 'doc/texinfo.tex'
+     [exec] Configuring libffi (amd64)
+     [exec] autoreconf: Leaving directory '.'
+     [exec] checking build system type... x86_64-pc-linux-gnu
+     [exec] checking host system type... x86_64-pc-linux-gnu
+     [exec] checking target system type... x86_64-pc-linux-gnu
+     [exec] checking for gsed... sed
+     [exec] checking for a BSD-compatible install... /usr/bin/install -c
+     [exec] checking whether sleep supports fractional seconds... yes
+     [exec] checking filesystem timestamp resolution... 0.01
+     [exec] checking whether build environment is sane... yes
+     [exec] checking for a race-free mkdir -p... /usr/bin/mkdir -p
+     [exec] checking for gawk... no
+     [exec] checking for mawk... mawk
+     [exec] checking whether make sets $(MAKE)... yes
+     [exec] checking whether make supports nested variables... yes
+     [exec] checking xargs -n works... yes
+     [exec] checking for gcc... gcc -m64
+     [exec] checking whether the C compiler works... yes
+     [exec] checking for C compiler default output file name... a.out
+     [exec] checking for suffix of executables... 
+     [exec] checking whether we are cross compiling... no
+     [exec] checking for suffix of object files... o
+     [exec] checking whether the compiler supports GNU C... yes
+     [exec] checking whether gcc -m64 accepts -g... yes
+     [exec] checking for gcc -m64 option to enable C11 features... none needed
+     [exec] checking whether gcc -m64 understands -c and -o together... yes
+     [exec] checking whether make supports the include directive... yes (GNU style)
+     [exec] checking dependency style of gcc -m64... gcc3
+     [exec] checking for g++... g++
+     [exec] checking whether the compiler supports GNU C++... yes
+     [exec] checking whether g++ accepts -g... yes
+     [exec] checking for g++ option to enable C++11 features... none needed
+     [exec] checking dependency style of g++... gcc3
+     [exec] checking dependency style of gcc -m64... gcc3
+     [exec] checking for grep that handles long lines and -e... /usr/bin/grep
+     [exec] checking for egrep... /usr/bin/grep -E
+     [exec] checking how to print strings... printf
+     [exec] checking for a sed that does not truncate output... /usr/bin/sed
+     [exec] checking for fgrep... /usr/bin/grep -F
+     [exec] checking for ld used by gcc -m64... /usr/bin/ld
+     [exec] checking if the linker (/usr/bin/ld) is GNU ld... yes
+     [exec] checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+     [exec] checking the name lister (/usr/bin/nm -B) interface... BSD nm
+     [exec] checking whether ln -s works... yes
+     [exec] checking the maximum length of command line arguments... 1572864
+     [exec] checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+     [exec] checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+     [exec] checking for /usr/bin/ld option to reload object files... -r
+     [exec] checking for file... file
+     [exec] checking for objdump... objdump
+     [exec] checking how to recognize dependent libraries... pass_all
+     [exec] checking for dlltool... no
+     [exec] checking how to associate runtime and link libraries... printf %s\n
+     [exec] checking for ranlib... ranlib
+     [exec] checking for ar... ar
+     [exec] checking for archiver @FILE support... @
+     [exec] checking for strip... strip
+     [exec] checking command to parse /usr/bin/nm -B output from gcc -m64 object... ok
+     [exec] checking for sysroot... no
+     [exec] checking for a working dd... /usr/bin/dd
+     [exec] checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+     [exec] checking for mt... no
+     [exec] checking if : is a manifest tool... no
+     [exec] checking for stdio.h... yes
+     [exec] checking for stdlib.h... yes
+     [exec] checking for string.h... yes
+     [exec] checking for inttypes.h... yes
+     [exec] checking for stdint.h... yes
+     [exec] checking for strings.h... yes
+     [exec] checking for sys/stat.h... yes
+     [exec] checking for sys/types.h... yes
+     [exec] checking for unistd.h... yes
+     [exec] checking for dlfcn.h... yes
+     [exec] checking for objdir... .libs
+     [exec] checking if gcc -m64 supports -fno-rtti -fno-exceptions... no
+     [exec] checking for gcc -m64 option to produce PIC... -fPIC -DPIC
+     [exec] checking if gcc -m64 PIC flag -fPIC -DPIC works... yes
+     [exec] checking if gcc -m64 static flag -static works... yes
+     [exec] checking if gcc -m64 supports -c -o file.o... yes
+     [exec] checking if gcc -m64 supports -c -o file.o... (cached) yes
+     [exec] checking whether the gcc -m64 linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+     [exec] checking dynamic linker characteristics... GNU/Linux ld.so
+     [exec] checking how to hardcode library paths into programs... immediate
+     [exec] checking whether stripping libraries is possible... yes
+     [exec] checking if libtool supports shared libraries... yes
+     [exec] checking whether to build shared libraries... no
+     [exec] checking whether to build static libraries... yes
+     [exec] checking how to run the C++ preprocessor... g++ -E
+     [exec] checking for ld used by g++... /usr/bin/ld -m elf_x86_64
+     [exec] checking if the linker (/usr/bin/ld -m elf_x86_64) is GNU ld... yes
+     [exec] checking whether the g++ linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+     [exec] checking for g++ option to produce PIC... -fPIC -DPIC
+     [exec] checking if g++ PIC flag -fPIC -DPIC works... yes
+     [exec] checking if g++ static flag -static works... yes
+     [exec] checking if g++ supports -c -o file.o... yes
+     [exec] checking if g++ supports -c -o file.o... (cached) yes
+     [exec] checking whether the g++ linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+     [exec] checking dynamic linker characteristics... (cached) GNU/Linux ld.so
+     [exec] checking how to hardcode library paths into programs... immediate
+     [exec] checking for readelf... readelf
+     [exec] checking size of size_t... 8
+     [exec] checking for C compiler vendor... gnu
+     [exec] checking CFLAGS for most reasonable warnings... -Wall
+     [exec] checking whether to enable maintainer-specific portions of Makefiles... no
+     [exec] checking for sys/memfd.h... no
+     [exec] checking for memfd_create... yes
+     [exec] checking for sys/mman.h... yes
+     [exec] checking for mmap... yes
+     [exec] checking for mkostemp... yes
+     [exec] checking for mkstemp... yes
+     [exec] checking for sys/mman.h... (cached) yes
+     [exec] checking for mmap... (cached) yes
+     [exec] checking whether read-only mmap of a plain file works... yes
+     [exec] checking whether mmap from /dev/zero works... yes
+     [exec] checking for MAP_ANON(YMOUS)... yes
+     [exec] checking whether mmap with MAP_ANON(YMOUS) works... yes
+     [exec] checking for egrep... (cached) /usr/bin/grep -E
+     [exec] checking for memcpy... yes
+     [exec] checking for size_t... yes
+     [exec] checking for working alloca.h... yes
+     [exec] checking for alloca... yes
+     [exec] checking size of double... 8
+     [exec] checking size of long double... 16
+     [exec] checking whether byte ordering is bigendian... no
+     [exec] checking assembler .cfi pseudo-op support... yes
+     [exec] checking assembler supports pc related relocs... yes
+     [exec] checking whether compiler supports pointer authentication... no
+     [exec] checking for _ prefix in compiled symbols... no
+     [exec] checking toolchain supports unwind section type... yes
+     [exec] checking whether C compiler accepts -fno-lto... yes
+     [exec] checking whether .eh_frame section should be read-only... yes
+     [exec] checking for __attribute__((visibility("hidden")))... yes
+     [exec] configure: versioning on shared library symbols is no
+     [exec] checking that generated files are newer than configure... done
+     [exec] configure: creating ./config.status
+     [exec] config.status: creating include/Makefile
+     [exec] config.status: creating include/ffi.h
+     [exec] config.status: creating Makefile
+     [exec] config.status: creating testsuite/Makefile
+     [exec] config.status: creating man/Makefile
+     [exec] config.status: creating doc/Makefile
+     [exec] config.status: creating libffi.pc
+     [exec] config.status: creating fficonfig.h
+     [exec] config.status: executing buildir commands
+     [exec] config.status: skipping top_srcdir/Makefile - not created
+     [exec] config.status: executing depfiles commands
+     [exec] config.status: executing libtool commands
+     [exec] config.status: executing include commands
+     [exec] config.status: executing src commands
+     [exec] /job/build/jna/native/libffi/missing: line 85: makeinfo: command not found
+     [exec] WARNING: 'makeinfo' is missing on your system.
+     [exec]          You should only need it if you modified a '.texi' file, or
+     [exec]          any other file indirectly affecting the aspect of the manual.
+     [exec]          You might want to install the Texinfo package:
+     [exec]          <https://www.gnu.org/software/texinfo/>
+     [exec]          The spurious makeinfo call might also be the consequence of
+     [exec]          using a buggy 'make' (AIX, DU, IRIX), in which case you might
+     [exec]          want to install GNU make:
+     [exec]          <https://www.gnu.org/software/make/>
+     [exec] make -C /job/build/jna/build/native-linux-x86-64/libffi
+     [exec] make[1]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi'
+     [exec] make  all-recursive
+     [exec] make[2]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi'
+     [exec] Making all in include
+     [exec] make[3]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi/include'
+     [exec] make[3]: Nothing to be done for 'all'.
+     [exec] make[3]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi/include'
+     [exec] Making all in testsuite
+     [exec] make[3]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi/testsuite'
+     [exec] make[3]: Nothing to be done for 'all'.
+     [exec] make[3]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi/testsuite'
+     [exec] Making all in man
+     [exec] make[3]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi/man'
+     [exec] make[3]: Nothing to be done for 'all'.
+     [exec] make[3]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi/man'
+     [exec] Making all in doc
+     [exec] make[3]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi/doc'
+     [exec] restore=: && backupdir=".am$$" && \
+     [exec] am__cwd=`pwd` && CDPATH="${ZSH_VERSION+.}:" && cd /job/build/jna/native/libffi/doc && \
+     [exec] rm -rf $backupdir && mkdir $backupdir && \
+     [exec] if (/bin/bash '/job/build/jna/native/libffi/missing' makeinfo --version) >/dev/null 2>&1; then \
+     [exec]   for f in /job/build/jna/native/libffi/doc/libffi.info /job/build/jna/native/libffi/doc/libffi.info-[0-9] /job/build/jna/native/libffi/doc/libffi.info-[0-9][0-9] /job/build/jna/native/libffi/doc/libffi.i[0-9] /job/build/jna/native/libffi/doc/libffi.i[0-9][0-9]; do \
+     [exec]     if test -f $f; then mv $f $backupdir; restore=mv; else :; fi; \
+     [exec]   done; \
+     [exec] else :; fi && \
+     [exec] cd "$am__cwd"; \
+     [exec] if /bin/bash '/job/build/jna/native/libffi/missing' makeinfo   -I /job/build/jna/native/libffi/doc \
+     [exec]  -o /job/build/jna/native/libffi/doc/libffi.info /job/build/jna/native/libffi/doc/libffi.texi; \
+     [exec] then \
+     [exec]   rc=0; \
+     [exec]   CDPATH="${ZSH_VERSION+.}:" && cd /job/build/jna/native/libffi/doc; \
+     [exec] else \
+     [exec]   rc=$?; \
+     [exec]   CDPATH="${ZSH_VERSION+.}:" && cd /job/build/jna/native/libffi/doc && \
+     [exec]   $restore $backupdir/* `echo ".//job/build/jna/native/libffi/doc/libffi.info" | sed 's|[^/]*$||'`; \
+     [exec] fi; \
+     [exec] rm -rf $backupdir; exit $rc
+     [exec] make[3]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi/doc'
+     [exec] make[2]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi'
+     [exec] make[1]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi'
+     [exec] make[3]: *** [Makefile:401: /job/build/jna/native/libffi/doc/libffi.info] Error 127
+     [exec] make[2]: *** [Makefile:1398: all-recursive] Error 1
+     [exec] make[1]: *** [Makefile:630: all] Error 2
+     [exec] make: *** [Makefile:520: /job/build/jna/build/native-linux-x86-64/libffi/.libs/libffi.a] Error 2
+
+BUILD FAILED
+/job/build/jna/build.xml:1016: exec returned: 2
+
+Total time: 26 seconds
+LANE stock BUILD_STATUS 1
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  792G   84G  91% /job

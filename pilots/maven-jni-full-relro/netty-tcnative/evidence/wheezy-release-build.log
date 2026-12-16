@@ -1,0 +1,43 @@
+Retained 41 build and test lines from 4797 lines of output.
+
+gcc (GCC) 4.9.4
+GNU ld (GNU Binutils for Debian) 2.22
+ldd (Debian EGLIBC 2.13-38+deb7u10) 2.13
+openjdk version "1.8.0_302"
+libapr1	1.4.6-3+deb7u2
+libc6:amd64	2.13-38+deb7u10
+perl	5.14.2-21+deb7u3
+Filesystem                         Size  Used Avail Use% Mounted on
+NETTY WHEEZY stock
+[INFO] Building Netty/TomcatNative [Parent] 2.0.87.Final                  [1/3]
+[INFO] Building Netty/TomcatNative [OpenSSL - Classes] 2.0.87.Final       [2/3]
+[INFO] Building jar: /job/build/src/netty-wheezy/openssl-classes/target/netty-tcnative-classes-2.0.87.Final.jar
+[INFO] Building jar: /job/build/src/netty-wheezy/openssl-classes/target/netty-tcnative-classes-2.0.87.Final-sources.jar
+[INFO] Building Netty/TomcatNative [OpenSSL - Dynamic] 2.0.87.Final       [3/3]
+[INFO] executing: /bin/sh -c './configure' '--disable-ccache' '--prefix=/job/build/src/netty-wheezy/openssl-dynamic/target/native-build/target' '--libdir=/job/build/src/netty-wheezy/openssl-dynamic/target/native-build/target/lib' '--libdir=/job/build/src/netty-wheezy/openssl-dynamic/target/native-build/target/lib' '--with-ssl=/opt/openssl-3.6.1'
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.072 s - in io.netty.internal.tcnative.AlpnProtosTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in io.netty.internal.tcnative.ParseX509ChainTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in io.netty.internal.tcnative.CertificateVerifierTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 s - in io.netty.internal.tcnative.KeyLogCallbackTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Building jar: /job/build/src/netty-wheezy/openssl-dynamic/target/netty-tcnative-2.0.87.Final.jar
+[INFO] Building jar: /job/build/src/netty-wheezy/openssl-dynamic/target/netty-tcnative-2.0.87.Final-javadoc.jar
+[INFO] Building jar: /job/build/src/netty-wheezy/openssl-dynamic/target/netty-tcnative-2.0.87.Final-sources.jar
+[INFO] BUILD SUCCESS
+Filesystem                         Size  Used Avail Use% Mounted on
+NETTY WHEEZY patched
+[INFO] Building Netty/TomcatNative [Parent] 2.0.87.Final                  [1/3]
+[INFO] Building Netty/TomcatNative [OpenSSL - Classes] 2.0.87.Final       [2/3]
+[INFO] Building jar: /job/build/src/netty-wheezy/openssl-classes/target/netty-tcnative-classes-2.0.87.Final.jar
+[INFO] Building jar: /job/build/src/netty-wheezy/openssl-classes/target/netty-tcnative-classes-2.0.87.Final-sources.jar
+[INFO] Building Netty/TomcatNative [OpenSSL - Dynamic] 2.0.87.Final       [3/3]
+[INFO] executing: /bin/sh -c './configure' '--disable-ccache' '--prefix=/job/build/src/netty-wheezy/openssl-dynamic/target/native-build/target' '--libdir=/job/build/src/netty-wheezy/openssl-dynamic/target/native-build/target/lib' '--libdir=/job/build/src/netty-wheezy/openssl-dynamic/target/native-build/target/lib' '--with-ssl=/opt/openssl-3.6.1'
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.095 s - in io.netty.internal.tcnative.ParseX509ChainTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in io.netty.internal.tcnative.CertificateVerifierTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in io.netty.internal.tcnative.AlpnProtosTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s - in io.netty.internal.tcnative.KeyLogCallbackTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Building jar: /job/build/src/netty-wheezy/openssl-dynamic/target/netty-tcnative-2.0.87.Final.jar
+[INFO] Building jar: /job/build/src/netty-wheezy/openssl-dynamic/target/netty-tcnative-2.0.87.Final-javadoc.jar
+[INFO] Building jar: /job/build/src/netty-wheezy/openssl-dynamic/target/netty-tcnative-2.0.87.Final-sources.jar
+[INFO] BUILD SUCCESS

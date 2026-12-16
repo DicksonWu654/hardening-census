@@ -1,0 +1,39 @@
+autoconf-2.71 installed
+automake-1.16.5 installed
+libtool-2.4.7 installed
+gcc (Debian 4.4.5-8) 4.4.5
+GNU ld (GNU Binutils for Debian) 2.20.1-system.20100303
+ldd (Debian EGLIBC 2.11.3-4+deb6u11) 2.11.3
+431075ad0bf529ef13cb41e9042c542381103e80015686222b8a9d4abef42a1c  /job/build/download/jna-autotools/autoconf-2.71.tar.gz
+07bd24ad08a64bc17250ce09ec56e921d6343903943e99ccf63bbf0705e34605  /job/build/download/jna-autotools/automake-1.16.5.tar.gz
+04e96c2404ea70c590c546eba4202a4e12722c640016c12b9b2f1ce3d481e9a8  /job/build/download/jna-autotools/libtool-2.4.7.tar.gz
+JNA x86-64 stock
+d7d07cf1e8f9bfa92e2f1f1354b5fa048c5372adcb7663795fa3442aaf0b2137  /job/build/out/jna-canonical-x86-64-stock/libjnidispatch.so
+     12403:	calling init: /lib/libpthread.so.0
+     12403:	calling init: /lib/libdl.so.2
+     12403:	calling init: /job/build/out/jna-canonical-x86-64-stock/libjnidispatch.so
+Java Native Access (JNA) API Version 5
+Version: 5.19.1 (b0)
+JNA x86-64 patched
+f098b854b3133f705a59258dc78d05f66466a29c04a7028534248ed198b3a859  /job/build/out/jna-canonical-x86-64-patched/libjnidispatch.so
+     15902:	calling init: /lib/libpthread.so.0
+     15902:	calling init: /lib/libdl.so.2
+     15902:	calling init: /job/build/out/jna-canonical-x86-64-patched/libjnidispatch.so
+Java Native Access (JNA) API Version 5
+Version: 5.19.1 (b0)
+JNA i386 stock
+gcc -m32 -o ../build/libjnidispatch.so -shared -static-libgcc -Wl,-soname,../build/libjnidispatch.so,-Bsymbolic ../build/dispatch.o ../build/callback.o  ../build/libffi/.libs/libffi.a 
+051057c55d1c4baaedab6084774ce0f46688516c71ec4a4ed466f58d391422ec  /job/build/out/jna-canonical-i386-stock/libjnidispatch.so
+     19269:	calling init: /lib32/libpthread.so.0
+     19269:	calling init: /lib32/libdl.so.2
+     19269:	calling init: /job/build/out/jna-canonical-i386-stock/libjnidispatch.so
+Java Native Access (JNA) API Version 5
+Version: 5.19.1 (b0)
+JNA i386 patched
+gcc -m32 -o ../build/libjnidispatch.so -shared -static-libgcc -Wl,-soname,../build/libjnidispatch.so,-Bsymbolic -Wl,-z,relro,-z,now ../build/dispatch.o ../build/callback.o  ../build/libffi/.libs/libffi.a 
+550199165614e9dcdc3aa53f6c1545e0f0bf8695828f03d62cbe49ce4e8bed53  /job/build/out/jna-canonical-i386-patched/libjnidispatch.so
+     22636:	calling init: /lib32/libpthread.so.0
+     22636:	calling init: /lib32/libdl.so.2
+     22636:	calling init: /job/build/out/jna-canonical-i386-patched/libjnidispatch.so
+Java Native Access (JNA) API Version 5
+Version: 5.19.1 (b0)

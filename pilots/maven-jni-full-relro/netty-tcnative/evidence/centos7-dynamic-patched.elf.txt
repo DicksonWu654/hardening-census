@@ -1,0 +1,17 @@
+1749f8e60ed1e2227ceba1d16f1d25cba55cd70bbf345c4f0b0f423908e4344d  build/out/netty-elf/centos7-dynamic-patched.so
+  Class:                             ELF64
+  Type:                              DYN (Shared object file)
+  Machine:                           AArch64
+  GNU_RELRO      0x01ea18 0x000000000002ea18 0x000000000002ea18 0x0025e8 0x0025e8 R   0x1
+ 0x0000000000000018 (BIND_NOW)           
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW
+ 0x0000000000000001 (NEEDED)             Shared library: [libssl.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libapr-1.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libnetty_tcnative-@VERSION@.so]
+ 0x000000000000000f (RPATH)              Library rpath: [/job/build/netty-arm/apr/lib:/job/build/netty-arm/openssl/lib]
+GLIBC_2.17
+GCC: (GNU Toolchain for the A-profile Architecture 10.2-2020.11 (arm-10.16)) 10.2.1 20201103

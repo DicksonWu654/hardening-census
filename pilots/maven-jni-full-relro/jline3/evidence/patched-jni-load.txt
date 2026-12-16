@@ -1,0 +1,10 @@
+Dec 16, 2026 8:22:40 PM java.util.prefs.FileSystemPreferences$1 run
+INFO: Created user preferences directory.
+|  Welcome to JShell -- Version 22.0.2
+|  For an introduction type: /help intro
+
+jshell> if (!org.jline.nativ.JLineNativeLoader.initialize()) throw new IllegalStateException("JLine JNI did not load")
+jshell> System.out.println(org.jline.nativ.JLineLibrary.newRedirectPipe(org.jline.nativ.JLineLibrary.newFileDescriptor(1)))PIPE
+
+jshell> |  Goodbye
+8cdddfc6a22efead79c6d78fa49347081b10b5620e5cfeb94555976166c48dce  /job/build/jline-patched.so

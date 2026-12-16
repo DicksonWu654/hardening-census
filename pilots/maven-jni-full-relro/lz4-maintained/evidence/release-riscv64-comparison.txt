@@ -1,0 +1,20 @@
+exports identical across published, stock and patched (128)
+imports identical across published, stock and patched (11)
+50e4c159fbe64ea1177204cd4fb46071edfd2491c830eca6ba5e54d5ffac3c7b  build/out/lz4-riscv64-published.so
+  GNU_RELRO      0x026e00 0x0000000000027e00 0x0000000000027e00 0x000200 0x000200 R   0x1
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-riscv64-lp64d.so.1]
+GLIBC_2.27
+50e4c159fbe64ea1177204cd4fb46071edfd2491c830eca6ba5e54d5ffac3c7b  build/out/lz4-riscv64-stock.so
+  GNU_RELRO      0x026e00 0x0000000000027e00 0x0000000000027e00 0x000200 0x000200 R   0x1
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-riscv64-lp64d.so.1]
+GLIBC_2.27
+ce2f8f9e969bb4695b2255be5057e8196007a72ed9ab31f97e17b1bac8113ea4  build/out/lz4-riscv64-patched.so
+  GNU_RELRO      0x027c70 0x0000000000027c70 0x0000000000027c70 0x000390 0x000390 R   0x1
+ 0x000000000000001e (FLAGS)              BIND_NOW
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-riscv64-lp64d.so.1]
+GLIBC_2.27

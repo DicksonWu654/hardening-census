@@ -1,0 +1,17 @@
+exports identical across published, stock and patched (128)
+imports identical across published, stock and patched (11)
+cda642d96302b1aed0179eae9d87e64bc45309d5c876d417e9d03b95aa5a6995  build/out/lz4-ppc64le-published.so
+  GNU_RELRO      0x02fd10 0x000000000003fd10 0x000000000003fd10 0x0002f0 0x0002f0 R   0x1
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GLIBC_2.17
+cda642d96302b1aed0179eae9d87e64bc45309d5c876d417e9d03b95aa5a6995  build/out/lz4-ppc64le-stock.so
+  GNU_RELRO      0x02fd10 0x000000000003fd10 0x000000000003fd10 0x0002f0 0x0002f0 R   0x1
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GLIBC_2.17
+1fcc87c7481de32e4c084d449e2f58940559dfd233eed5dbd4d4bf0206e1eabc  build/out/lz4-ppc64le-patched.so
+  GNU_RELRO      0x02fb60 0x000000000003fb60 0x000000000003fb60 0x0004a0 0x0004a0 R   0x1
+ 0x000000000000001e (FLAGS)              BIND_NOW
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GLIBC_2.17

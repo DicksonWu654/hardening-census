@@ -1,0 +1,15 @@
+JLine modern amd64 stock and patched ABI
+exports identical (14 entries)
+imports identical (19 entries)
+DT_NEEDED and complete GLIBC requirement set match stock.
+--- jline3/evidence/published-amd64.exports.txt	2026-12-16 19:44:00.603247354 +0000
++++ jline3/evidence/stock-amd64.exports.txt	2026-12-16 20:18:46.074736364 +0000
+@@ -12,8 +12,3 @@
+ Java_org_jline_nativ_CLibrary_ttyname FUNC GLOBAL DEFAULT -
+ Java_org_jline_nativ_JLineLibrary_newFileDescriptor FUNC GLOBAL DEFAULT -
+ Java_org_jline_nativ_JLineLibrary_newRedirectPipe FUNC GLOBAL DEFAULT -
+-__bss_start NOTYPE GLOBAL DEFAULT -
+-_edata NOTYPE GLOBAL DEFAULT -
+-_end NOTYPE GLOBAL DEFAULT -
+-_fini FUNC GLOBAL DEFAULT -
+-_init FUNC GLOBAL DEFAULT -

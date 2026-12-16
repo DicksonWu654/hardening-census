@@ -1,0 +1,15 @@
+de63962d5f2c9637c6678de3dc82b0385cfc9f29c91b70b3d86e92d1fdf0a4e6  build/out/netty-elf/wheezy-dynamic-stock.so
+  Class:                             ELF64
+  Type:                              DYN (Shared object file)
+  Machine:                           Advanced Micro Devices X86-64
+GNU_RELRO absent
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [libssl.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libapr-1.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libnetty_tcnative-@VERSION@.so]
+ 0x000000000000000f (RPATH)              Library rpath: [/opt/openssl-3.6.1/lib]
+GLIBC_2.2.5
+GCC: (GNU) 4.9.4

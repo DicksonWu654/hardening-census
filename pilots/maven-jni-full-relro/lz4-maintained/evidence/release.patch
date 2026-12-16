@@ -1,0 +1,12 @@
+diff --git a/pom.xml b/pom.xml
+index e32522c..92709be 100644
+--- a/pom.xml
++++ b/pom.xml
+@@ -643,6 +643,7 @@
+                       <arg value="${project.build.directory}/native/${os.id}/${arch.id}/lz4hc.o"/>
+                       <arg value="${project.build.directory}/native/${os.id}/${arch.id}/xxhash.o"/>
+                       <arg line="${native.ldflags}"/>
++                      <arg value="-Wl,-z,relro,-z,now"/>
+                       <arg value="-o"/>
+                       <arg value="${project.build.outputDirectory}/net/jpountz/util/${os.id}/${arch.id}/liblz4-java.${lib.ext}"/>
+                     </exec>

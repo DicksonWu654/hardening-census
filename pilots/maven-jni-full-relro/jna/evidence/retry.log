@@ -1,0 +1,134 @@
+Get:1 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]
+Get:2 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+Get:4 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2,442 kB]
+Get:5 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+Get:6 http://archive.ubuntu.com/ubuntu noble/restricted amd64 Packages [117 kB]
+Get:7 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [19.3 MB]
+Get:8 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1,639 kB]
+Get:9 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1,618 kB]
+Get:10 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [68.4 kB]
+Get:11 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages [331 kB]
+Get:12 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages [1,808 kB]
+Get:13 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2,234 kB]
+Get:14 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [61.2 kB]
+Get:15 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2,565 kB]
+Get:16 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1,915 kB]
+Get:17 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [36.3 kB]
+Get:18 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [49.0 kB]
+Get:19 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Packages [669 B]
+Fetched 34.8 MB in 2min 5s (278 kB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  autotools-dev binutils binutils-common binutils-x86-64-linux-gnu
+  ca-certificates ca-certificates-java cpp cpp-13 cpp-13-x86-64-linux-gnu
+  cpp-x86-64-linux-gnu default-jre-headless file gcc-13 gcc-13-base
+  gcc-13-x86-64-linux-gnu gcc-14-base gcc-x86-64-linux-gnu java-common
+  libasan8 libatomic1 libbinutils libc-bin libc-dev-bin libc6 libc6-dev
+  libcc1-0 libcrypt-dev libctf-nobfd0 libctf0 libgcc-13-dev libgcc-s1 libgomp1
+  libgprofng0 libhwasan0 libice-dev libice6 libicu74 libisl23 libitm1
+  libjansson4 libjpeg-turbo8 libjpeg8 liblcms2-2 liblsan0 libmagic-mgc
+  libmagic1t64 libmpc3 libmpfr6 libnspr4 libnss3 libpcsclite1 libpkgconf3
+  libpthread-stubs0-dev libquadmath0 libsframe1 libsm-dev libsm6 libstdc++6
+  libtext-unidecode-perl libtsan2 libubsan1 libx11-6 libx11-data libxau-dev
+  libxau6 libxcb1 libxcb1-dev libxdmcp-dev libxdmcp6 libxml-libxml-perl
+  libxml-namespacesupport-perl libxml-sax-base-perl libxml-sax-perl libxml2
+  libxt6t64 linux-libc-dev locales m4 openjdk-21-jre-headless pkgconf
+  pkgconf-bin rpcsvc-proto tex-common texinfo-lib ucf x11-common x11proto-dev
+  xorg-sgml-doctools xtrans-dev
+Suggested packages:
+  ant-doc default-jdk | java-compiler | java-sdk antlr javacc junit junit4
+  jython libactivation-java libbcel-java libbsf-java libcommons-logging-java
+  libcommons-net-java libmail-java libjaxp1.3-java libjdepend-java
+  libjsch-java liblog4j1.2-java liboro-java libregexp-java libxalan2-java
+  libxml-commons-resolver1.1-java libxz-java autoconf-archive gnu-standards
+  autoconf-doc gettext binutils-doc gprofng-gui cpp-doc gcc-13-locales
+  cpp-13-doc default-jre gcc-multilib manpages-dev flex bison gdb gcc-doc
+  gcc-13-multilib gcc-13-doc gdb-x86-64-linux-gnu manpages glibc-doc
+  libnss-nis libnss-nisplus libice-doc liblcms2-utils pcscd libsm-doc
+  libtool-doc gfortran | fortran95-compiler gcj-jdk libx11-doc libxcb-doc
+  libxt-doc m4-doc make-doc libnss-mdns fonts-dejavu-extra
+  fonts-ipafont-gothic fonts-ipafont-mincho fonts-wqy-microhei
+  | fonts-wqy-zenhei fonts-indic ed diffutils-doc debhelper texlive-base
+  texlive-latex-base texlive-plain-generic texlive-fonts-recommended zip
+Recommended packages:
+  manpages manpages-dev libc-devtools libltdl-dev libwww-perl
+  libxml-sax-expat-perl libcups2t64 libharfbuzz0b libasound2t64
+The following NEW packages will be installed:
+  ant ant-optional autoconf automake autotools-dev binutils binutils-common
+  binutils-x86-64-linux-gnu ca-certificates-java cpp cpp-13
+  cpp-13-x86-64-linux-gnu cpp-x86-64-linux-gnu default-jre-headless file gcc
+  gcc-13 gcc-13-base gcc-13-x86-64-linux-gnu gcc-x86-64-linux-gnu java-common
+  libasan8 libatomic1 libbinutils libc-dev-bin libc6-dev libcc1-0 libcrypt-dev
+  libctf-nobfd0 libctf0 libgcc-13-dev libgomp1 libgprofng0 libhwasan0
+  libice-dev libice6 libicu74 libisl23 libitm1 libjansson4 libjpeg-turbo8
+  libjpeg8 liblcms2-2 liblsan0 libmagic-mgc libmagic1t64 libmpc3 libmpfr6
+  libnspr4 libnss3 libpcsclite1 libpkgconf3 libpthread-stubs0-dev libquadmath0
+  libsframe1 libsm-dev libsm6 libtext-unidecode-perl libtool libtsan2
+  libubsan1 libx11-6 libx11-data libx11-dev libxau-dev libxau6 libxcb1
+  libxcb1-dev libxdmcp-dev libxdmcp6 libxml-libxml-perl
+  libxml-namespacesupport-perl libxml-sax-base-perl libxml-sax-perl libxml2
+  libxt-dev libxt6t64 linux-libc-dev m4 make openjdk-21-jre-headless patch
+  pkg-config pkgconf pkgconf-bin rpcsvc-proto tex-common texinfo texinfo-lib
+  ucf unzip x11-common x11proto-dev xorg-sgml-doctools xtrans-dev
+The following packages will be upgraded:
+  ca-certificates gcc-14-base libc-bin libc6 libgcc-s1 libstdc++6 locales
+7 upgraded, 95 newly installed, 0 to remove and 80 not upgraded.
+Need to get 134 MB of archives.
+After this operation, 480 MB of additional disk space will be used.
+Get:1 http://security.ubuntu.com/ubuntu noble-security/main amd64 gcc-14-base amd64 14.2.0-4ubuntu2~24.04.2 [51.1 kB]
+Get:2 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libc6 amd64 2.39-0ubuntu8.13 [3,265 kB]
+Get:3 http://security.ubuntu.com/ubuntu noble-security/main amd64 libgcc-s1 amd64 14.2.0-4ubuntu2~24.04.2 [78.4 kB]
+Get:4 http://security.ubuntu.com/ubuntu noble-security/main amd64 libstdc++6 amd64 14.2.0-4ubuntu2~24.04.2 [792 kB]
+Get:5 http://security.ubuntu.com/ubuntu noble-security/main amd64 binutils-common amd64 2.42-4ubuntu2.12 [241 kB]
+Get:6 http://security.ubuntu.com/ubuntu noble-security/main amd64 libsframe1 amd64 2.42-4ubuntu2.12 [16.6 kB]
+Get:7 http://security.ubuntu.com/ubuntu noble-security/main amd64 libbinutils amd64 2.42-4ubuntu2.12 [578 kB]
+Get:8 http://security.ubuntu.com/ubuntu noble-security/main amd64 libctf-nobfd0 amd64 2.42-4ubuntu2.12 [98.9 kB]
+Get:9 http://security.ubuntu.com/ubuntu noble-security/main amd64 libctf0 amd64 2.42-4ubuntu2.12 [94.5 kB]
+Get:10 http://security.ubuntu.com/ubuntu noble-security/main amd64 libgprofng0 amd64 2.42-4ubuntu2.12 [849 kB]
+Get:11 http://security.ubuntu.com/ubuntu noble-security/main amd64 binutils-x86-64-linux-gnu amd64 2.42-4ubuntu2.12 [2,463 kB]
+Get:12 http://security.ubuntu.com/ubuntu noble-security/main amd64 binutils amd64 2.42-4ubuntu2.12 [18.1 kB]
+Get:13 http://security.ubuntu.com/ubuntu noble-security/main amd64 gcc-13-base amd64 13.3.0-6ubuntu2~24.04.2 [51.8 kB]
+Get:14 http://security.ubuntu.com/ubuntu noble-security/main amd64 cpp-13-x86-64-linux-gnu amd64 13.3.0-6ubuntu2~24.04.2 [10.7 MB]
+Get:15 http://security.ubuntu.com/ubuntu noble-security/main amd64 cpp-13 amd64 13.3.0-6ubuntu2~24.04.2 [1,042 B]
+Get:16 http://security.ubuntu.com/ubuntu noble-security/main amd64 libcc1-0 amd64 14.2.0-4ubuntu2~24.04.2 [48.1 kB]
+Get:17 http://security.ubuntu.com/ubuntu noble-security/main amd64 libgomp1 amd64 14.2.0-4ubuntu2~24.04.2 [148 kB]
+Get:18 http://security.ubuntu.com/ubuntu noble-security/main amd64 libitm1 amd64 14.2.0-4ubuntu2~24.04.2 [29.7 kB]
+Get:19 http://security.ubuntu.com/ubuntu noble-security/main amd64 libatomic1 amd64 14.2.0-4ubuntu2~24.04.2 [10.5 kB]
+Get:20 http://security.ubuntu.com/ubuntu noble-security/main amd64 libasan8 amd64 14.2.0-4ubuntu2~24.04.2 [3,027 kB]
+Get:21 http://security.ubuntu.com/ubuntu noble-security/main amd64 liblsan0 amd64 14.2.0-4ubuntu2~24.04.2 [1,322 kB]
+Get:22 http://security.ubuntu.com/ubuntu noble-security/main amd64 libtsan2 amd64 14.2.0-4ubuntu2~24.04.2 [2,772 kB]
+Get:23 http://security.ubuntu.com/ubuntu noble-security/main amd64 libubsan1 amd64 14.2.0-4ubuntu2~24.04.2 [1,184 kB]
+Get:24 http://security.ubuntu.com/ubuntu noble-security/main amd64 libhwasan0 amd64 14.2.0-4ubuntu2~24.04.2 [1,641 kB]
+Get:25 http://security.ubuntu.com/ubuntu noble-security/main amd64 libquadmath0 amd64 14.2.0-4ubuntu2~24.04.2 [153 kB]
+Get:26 http://security.ubuntu.com/ubuntu noble-security/main amd64 libgcc-13-dev amd64 13.3.0-6ubuntu2~24.04.2 [2,681 kB]
+Get:27 http://security.ubuntu.com/ubuntu noble-security/main amd64 gcc-13-x86-64-linux-gnu amd64 13.3.0-6ubuntu2~24.04.2 [21.1 MB]
+Get:28 http://security.ubuntu.com/ubuntu noble-security/main amd64 gcc-13 amd64 13.3.0-6ubuntu2~24.04.2 [494 kB]
+Get:29 http://security.ubuntu.com/ubuntu noble-security/main amd64 patch amd64 2.7.6-7ubuntu0.24.04.2 [104 kB]
+Get:30 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libc-bin amd64 2.39-0ubuntu8.13 [682 kB]
+Get:31 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 ca-certificates all 20261130ubuntu0.24.04.1 [131 kB]
+Get:32 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libicu74 amd64 74.2-1ubuntu3.3 [10.9 MB]
+Get:33 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libxml2 amd64 2.9.14+dfsg-1.3ubuntu3.10 [764 kB]
+Get:34 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 locales all 2.39-0ubuntu8.13 [4,232 kB]
+Get:35 http://archive.ubuntu.com/ubuntu noble/main amd64 ucf all 3.0043+nmu1 [56.5 kB]
+Get:36 http://archive.ubuntu.com/ubuntu noble/main amd64 libmagic-mgc amd64 1:5.45-3build1 [307 kB]
+Get:37 http://archive.ubuntu.com/ubuntu noble/main amd64 libmagic1t64 amd64 1:5.45-3build1 [87.2 kB]
+Get:38 http://archive.ubuntu.com/ubuntu noble/main amd64 file amd64 1:5.45-3build1 [22.0 kB]
+Get:39 http://archive.ubuntu.com/ubuntu noble/main amd64 libjansson4 amd64 2.14-2build2 [32.8 kB]
+Get:40 http://archive.ubuntu.com/ubuntu noble/main amd64 libxau6 amd64 1:1.0.9-1build6 [7,160 B]
+Get:41 http://archive.ubuntu.com/ubuntu noble/main amd64 libxdmcp6 amd64 1:1.1.3-0ubuntu6 [10.3 kB]
+Get:42 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb1 amd64 1.15-1ubuntu2 [47.7 kB]
+Get:43 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libx11-data all 2:1.8.7-1ubuntu0.1 [116 kB]
+Get:44 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libx11-6 amd64 2:1.8.7-1ubuntu0.1 [653 kB]
+Get:45 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 ca-certificates-java all 20240118ubuntu0.24.04.2 [12.4 kB]
+Get:46 http://archive.ubuntu.com/ubuntu noble/main amd64 java-common all 0.75+exp1 [6,798 B]
+Get:47 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 liblcms2-2 amd64 2.14-2ubuntu0.1 [161 kB]
+Get:48 http://archive.ubuntu.com/ubuntu noble/main amd64 libjpeg-turbo8 amd64 2.1.5-2ubuntu2 [150 kB]
+Get:49 http://archive.ubuntu.com/ubuntu noble/main amd64 libjpeg8 amd64 8c-2ubuntu11 [2,148 B]
+Get:50 http://archive.ubuntu.com/ubuntu noble/main amd64 libnspr4 amd64 2:4.35-1.1build1 [117 kB]
+Get:51 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libnss3 amd64 2:3.98-1ubuntu0.3 [1,445 kB]
+Get:52 http://archive.ubuntu.com/ubuntu noble/main amd64 libpcsclite1 amd64 2.0.3-1build1 [21.4 kB]
+Get:53 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 openjdk-21-jre-headless amd64 21.0.13.1+2-1~24.04.1 [46.7 MB]

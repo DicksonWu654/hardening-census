@@ -1,0 +1,17 @@
+exports identical across published, stock and patched (128)
+imports identical across published, stock and patched (10)
+8c12d160372ce9578975391f807c966223e783ab1fec34178b45b1fa115c9b1a  build/out/lz4-s390x-published.so
+  GNU_RELRO      0x028df8 0x0000000000029df8 0x0000000000029df8 0x000208 0x000208 R   0x1
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GLIBC_2.2 GLIBC_2.4
+8c12d160372ce9578975391f807c966223e783ab1fec34178b45b1fa115c9b1a  build/out/lz4-s390x-stock.so
+  GNU_RELRO      0x028df8 0x0000000000029df8 0x0000000000029df8 0x000208 0x000208 R   0x1
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GLIBC_2.2 GLIBC_2.4
+7361d81f02c5b3c2c9af4d527f19669376bba86e79dfdd4e129b2dc88b40ad01  build/out/lz4-s390x-patched.so
+  GNU_RELRO      0x028c68 0x0000000000029c68 0x0000000000029c68 0x000398 0x000398 R   0x1
+ 0x000000000000001e (FLAGS)              BIND_NOW
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+GLIBC_2.2 GLIBC_2.4

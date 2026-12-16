@@ -1,0 +1,396 @@
+
+NETTY glibc-control stock
+e75299015035b0e4f1006c9770b2085be755d1303f93b2bbc01070ec3baeaacc  /job/build/out/netty-amd64-stock/netty-tcnative-boringssl-static-2.0.87.Final-linux-x86_64.jar
+==================================================================
+ arch     : x86_64  (linux-x86_64)
+ variant  : glibc-control
+ libc     : 
+ compat   : 
+ java     : openjdk version "22.0.2" 2024-07-16
+ jar      : netty-tcnative-boringssl-static-2.0.87.Final-linux-x86_64.jar
+==================================================================
+-- ldd
+   	linux-vdso.so.1 (0x00007fff43991000)
+   	librt.so.1 => /lib/x86_64-linux-gnu/librt.so.1 (0x000076f5d7dc8000)
+   	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x000076f5d7dc3000)
+   	libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x000076f5d7dbe000)
+   	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x000076f5d7bdc000)
+   	/lib64/ld-linux-x86-64.so.2 (0x000076f5d80df000)
+-- DT_NEEDED
+   ok        librt.so.1
+   ok        libpthread.so.0
+   ok        libdl.so.2
+   ok        libc.so.6
+-- undefined GLOBAL symbols not exported by anything installed
+   WARN __assert_fail
+   WARN __ctype_b_loc
+   WARN __errno_location
+   WARN __h_errno_location
+   WARN __stack_chk_fail
+   WARN __tls_get_addr
+   WARN _exit
+   WARN abort
+   WARN access
+   WARN bsearch
+   WARN calloc
+   WARN chdir
+   WARN close
+   WARN dl_iterate_phdr
+   WARN dladdr
+   WARN dup
+   WARN dup2
+   WARN dup3
+   WARN execv
+   WARN execve
+   WARN execvp
+   WARN exit
+   WARN fchown
+   WARN fclose
+   WARN fcntl
+   WARN fdatasync
+   WARN feof
+   WARN ferror
+   WARN fflush
+   WARN fgets
+   WARN flock
+   WARN fopen
+   WARN fork
+   WARN fprintf
+   WARN fputc
+   WARN fputs
+   WARN fread
+   WARN free
+   WARN freeaddrinfo
+   WARN freopen
+   WARN fseek
+   WARN fsync
+   WARN ftell
+   WARN fwrite
+   WARN gai_strerror
+   WARN getaddrinfo
+   WARN getenv
+   WARN geteuid
+   WARN getgid
+   WARN getgrgid_r
+   WARN getgrnam_r
+   WARN getnameinfo
+   WARN getpeername
+   WARN getpid
+   WARN getpwnam_r
+   WARN getpwuid_r
+   WARN getservbyname_r
+   WARN getsockname
+   WARN getsockopt
+   WARN gettext
+   WARN gettimeofday
+   WARN getuid
+   WARN gmtime_r
+   WARN if_indextoname
+   WARN if_nametoindex
+   WARN kill
+   WARN link
+   WARN localtime_r
+   WARN lseek
+   WARN madvise
+   WARN malloc
+   WARN memchr
+   WARN memcmp
+   WARN memcpy
+   WARN memmove
+   WARN memset
+   WARN mkfifo
+   WARN mkstemp
+   WARN mmap
+   WARN modf
+   WARN munmap
+   WARN open
+   WARN perror
+   WARN pipe
+   WARN poll
+   WARN pthread_getspecific
+   WARN pthread_key_create
+   WARN pthread_mutex_consistent
+   WARN pthread_mutex_destroy
+   WARN pthread_mutex_init
+   WARN pthread_mutex_lock
+   WARN pthread_mutex_timedlock
+   WARN pthread_mutex_trylock
+   WARN pthread_mutex_unlock
+   WARN pthread_mutexattr_destroy
+   WARN pthread_mutexattr_init
+   WARN pthread_mutexattr_setprotocol
+   WARN pthread_mutexattr_setpshared
+   WARN pthread_mutexattr_setrobust
+   WARN pthread_mutexattr_settype
+   WARN pthread_once
+   WARN pthread_rwlock_destroy
+   WARN pthread_rwlock_init
+   WARN pthread_rwlock_rdlock
+   WARN pthread_rwlock_tryrdlock
+   WARN pthread_rwlock_trywrlock
+   WARN pthread_rwlock_unlock
+   WARN pthread_rwlock_wrlock
+   WARN pthread_setspecific
+   WARN pthread_sigmask
+   WARN read
+   WARN realloc
+   WARN rename
+   WARN select
+   WARN sem_close
+   WARN sem_open
+   WARN sem_post
+   WARN sem_timedwait
+   WARN sem_trywait
+   WARN sem_unlink
+   WARN sem_wait
+   WARN semctl
+   WARN semget
+   WARN semop
+   WARN semtimedop
+   WARN setgid
+   WARN setrlimit
+   WARN setsid
+   WARN setuid
+   WARN sigaction
+   WARN sigaddset
+   WARN sigdelset
+   WARN sigemptyset
+   WARN sigfillset
+   WARN sigwait
+   WARN snprintf
+   WARN socket
+   WARN sprintf
+   WARN stderr
+   WARN stdin
+   WARN stdout
+   WARN strchr
+   WARN strcmp
+   WARN strcpy
+   WARN strdup
+   WARN strerror
+   WARN strerror_r
+   WARN strlen
+   WARN strncmp
+   WARN strncpy
+   WARN strnlen
+   WARN strrchr
+   WARN strstr
+   WARN strtol
+   WARN strtoul
+   WARN strtoull
+   WARN syscall
+   WARN sysconf
+   WARN time
+   WARN unlink
+   WARN vsnprintf
+   WARN waitpid
+   WARN write
+   WARN writev
+-- load and initialize
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	init	PASS	ssl=BoringSSL
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	init	PASS	ssl=BoringSSL
+   RESULT	context	PASS	SSLContext and memory BIO constructed
+------------------------------------------------------------------
+musl-verify: PASS on x86_64/glibc-control
+NETTY glibc-control stock LOAD STATUS 0
+
+NETTY glibc-control patched
+86af4d8b7be78a24523d11e7616b709ed4bd741f9e9a3f41483c2d821eb23edc  /job/build/out/netty-amd64-patched/netty-tcnative-boringssl-static-2.0.87.Final-linux-x86_64.jar
+==================================================================
+ arch     : x86_64  (linux-x86_64)
+ variant  : glibc-control
+ libc     : 
+ compat   : 
+ java     : openjdk version "22.0.2" 2024-07-16
+ jar      : netty-tcnative-boringssl-static-2.0.87.Final-linux-x86_64.jar
+==================================================================
+-- ldd
+   	linux-vdso.so.1 (0x00007ffde751f000)
+   	librt.so.1 => /lib/x86_64-linux-gnu/librt.so.1 (0x000070997550e000)
+   	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x0000709975509000)
+   	libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x0000709975504000)
+   	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x0000709975322000)
+   	/lib64/ld-linux-x86-64.so.2 (0x0000709975825000)
+-- DT_NEEDED
+   ok        librt.so.1
+   ok        libpthread.so.0
+   ok        libdl.so.2
+   ok        libc.so.6
+-- undefined GLOBAL symbols not exported by anything installed
+   WARN __assert_fail
+   WARN __ctype_b_loc
+   WARN __errno_location
+   WARN __h_errno_location
+   WARN __stack_chk_fail
+   WARN __tls_get_addr
+   WARN _exit
+   WARN abort
+   WARN access
+   WARN bsearch
+   WARN calloc
+   WARN chdir
+   WARN close
+   WARN dl_iterate_phdr
+   WARN dladdr
+   WARN dup
+   WARN dup2
+   WARN dup3
+   WARN execv
+   WARN execve
+   WARN execvp
+   WARN exit
+   WARN fchown
+   WARN fclose
+   WARN fcntl
+   WARN fdatasync
+   WARN feof
+   WARN ferror
+   WARN fflush
+   WARN fgets
+   WARN flock
+   WARN fopen
+   WARN fork
+   WARN fprintf
+   WARN fputc
+   WARN fputs
+   WARN fread
+   WARN free
+   WARN freeaddrinfo
+   WARN freopen
+   WARN fseek
+   WARN fsync
+   WARN ftell
+   WARN fwrite
+   WARN gai_strerror
+   WARN getaddrinfo
+   WARN getenv
+   WARN geteuid
+   WARN getgid
+   WARN getgrgid_r
+   WARN getgrnam_r
+   WARN getnameinfo
+   WARN getpeername
+   WARN getpid
+   WARN getpwnam_r
+   WARN getpwuid_r
+   WARN getservbyname_r
+   WARN getsockname
+   WARN getsockopt
+   WARN gettext
+   WARN gettimeofday
+   WARN getuid
+   WARN gmtime_r
+   WARN if_indextoname
+   WARN if_nametoindex
+   WARN kill
+   WARN link
+   WARN localtime_r
+   WARN lseek
+   WARN madvise
+   WARN malloc
+   WARN memchr
+   WARN memcmp
+   WARN memcpy
+   WARN memmove
+   WARN memset
+   WARN mkfifo
+   WARN mkstemp
+   WARN mmap
+   WARN modf
+   WARN munmap
+   WARN open
+   WARN perror
+   WARN pipe
+   WARN poll
+   WARN pthread_getspecific
+   WARN pthread_key_create
+   WARN pthread_mutex_consistent
+   WARN pthread_mutex_destroy
+   WARN pthread_mutex_init
+   WARN pthread_mutex_lock
+   WARN pthread_mutex_timedlock
+   WARN pthread_mutex_trylock
+   WARN pthread_mutex_unlock
+   WARN pthread_mutexattr_destroy
+   WARN pthread_mutexattr_init
+   WARN pthread_mutexattr_setprotocol
+   WARN pthread_mutexattr_setpshared
+   WARN pthread_mutexattr_setrobust
+   WARN pthread_mutexattr_settype
+   WARN pthread_once
+   WARN pthread_rwlock_destroy
+   WARN pthread_rwlock_init
+   WARN pthread_rwlock_rdlock
+   WARN pthread_rwlock_tryrdlock
+   WARN pthread_rwlock_trywrlock
+   WARN pthread_rwlock_unlock
+   WARN pthread_rwlock_wrlock
+   WARN pthread_setspecific
+   WARN pthread_sigmask
+   WARN read
+   WARN realloc
+   WARN rename
+   WARN select
+   WARN sem_close
+   WARN sem_open
+   WARN sem_post
+   WARN sem_timedwait
+   WARN sem_trywait
+   WARN sem_unlink
+   WARN sem_wait
+   WARN semctl
+   WARN semget
+   WARN semop
+   WARN semtimedop
+   WARN setgid
+   WARN setrlimit
+   WARN setsid
+   WARN setuid
+   WARN sigaction
+   WARN sigaddset
+   WARN sigdelset
+   WARN sigemptyset
+   WARN sigfillset
+   WARN sigwait
+   WARN snprintf
+   WARN socket
+   WARN sprintf
+   WARN stderr
+   WARN stdin
+   WARN stdout
+   WARN strchr
+   WARN strcmp
+   WARN strcpy
+   WARN strdup
+   WARN strerror
+   WARN strerror_r
+   WARN strlen
+   WARN strncmp
+   WARN strncpy
+   WARN strnlen
+   WARN strrchr
+   WARN strstr
+   WARN strtol
+   WARN strtoul
+   WARN strtoull
+   WARN syscall
+   WARN sysconf
+   WARN time
+   WARN unlink
+   WARN vsnprintf
+   WARN waitpid
+   WARN write
+   WARN writev
+-- load and initialize
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	init	PASS	ssl=BoringSSL
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	init	PASS	ssl=BoringSSL
+   RESULT	context	PASS	SSLContext and memory BIO constructed
+------------------------------------------------------------------
+musl-verify: PASS on x86_64/glibc-control
+NETTY glibc-control patched LOAD STATUS 0

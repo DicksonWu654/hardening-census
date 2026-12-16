@@ -1,0 +1,35 @@
+stock META-INF/native/libnetty_tcnative_linux_x86_64.so
+e75299015035b0e4f1006c9770b2085be755d1303f93b2bbc01070ec3baeaacc  build/out/netty-amd64-stock/netty-tcnative-boringssl-static-2.0.87.Final-linux-x86_64.jar
+patched META-INF/native/libnetty_tcnative_linux_x86_64.so
+86af4d8b7be78a24523d11e7616b709ed4bd741f9e9a3f41483c2d821eb23edc  build/out/netty-amd64-patched/netty-tcnative-boringssl-static-2.0.87.Final-linux-x86_64.jar
+exports identical across published, stock and patched (11)
+imports identical across published, stock and patched (179)
+e2fe9738fc610b2e7385a247a2a5fd3118c3a3d471174206588ebb6b76b11d3b  build/netty-tcnative-published.so
+  GNU_RELRO      0x2ef668 0x00000000002f0668 0x00000000002f0668 0x014998 0x014998 R   0x1
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libnetty_tcnative-@VERSION@.so]
+GLIBC_2.2.5 GLIBC_2.3 GLIBC_2.3.3 GLIBC_2.4 GLIBC_2.9 GLIBC_2.12
+b4a5c670d70917511522179bf0ee3fa6c7de754c6098a68063e74c9f4aaf5091  build/out/netty-elf/centos6-boringssl-static-stock.so
+  GNU_RELRO      0x2f1668 0x00000000002f2668 0x00000000002f2668 0x014998 0x014998 R   0x1
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libnetty_tcnative-@VERSION@.so]
+GLIBC_2.2.5 GLIBC_2.3 GLIBC_2.3.3 GLIBC_2.4 GLIBC_2.9 GLIBC_2.12
+142bb1179e674dc2bd16c82783fc34a5b1b3aaa1e6c8fcc719e3fd92e57efb65  build/out/netty-elf/centos6-boringssl-static-patched.so
+  GNU_RELRO      0x2f10a8 0x00000000002f20a8 0x00000000002f20a8 0x014f58 0x014f58 R   0x1
+ 0x0000000000000018 (BIND_NOW)           
+ 0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libnetty_tcnative-@VERSION@.so]
+GLIBC_2.2.5 GLIBC_2.3 GLIBC_2.3.3 GLIBC_2.4 GLIBC_2.9 GLIBC_2.12
+Paired exports identical (11)
+Paired imports identical (179)

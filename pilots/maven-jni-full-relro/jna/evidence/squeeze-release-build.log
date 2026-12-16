@@ -1,0 +1,17 @@
+Get:1 http://archive.debian.org squeeze Release.gpg [1655 B]
+Get:2 http://archive.debian.org squeeze Release [96.0 kB]
+Get:3 http://archive.debian.org squeeze/main amd64 Packages [8370 kB]
+Fetched 8468 kB in 0s (13.9 MB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Some packages could not be installed. This may mean that you have
+requested an impossible situation or if you are using the unstable
+distribution that some required packages have not yet been created
+or been moved out of Incoming.
+The following information may help to resolve the situation:
+
+The following packages have unmet dependencies:
+ libc6-dev : Depends: libc6 (= 2.11.3-4) but 2.11.3-4+deb6u11 is to be installed
+E: Broken packages

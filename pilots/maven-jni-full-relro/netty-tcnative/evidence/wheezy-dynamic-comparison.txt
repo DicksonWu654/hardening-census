@@ -1,0 +1,38 @@
+stock META-INF/native/libnetty_tcnative_linux_x86_64.so
+f857d5333f6262fcf1c7c856b61c4b29238d292c10c0c58e4d4d2344247a4805  build/out/netty-wheezy-stock/netty-tcnative-2.0.87.Final-linux-x86_64.jar
+patched META-INF/native/libnetty_tcnative_linux_x86_64.so
+b06718146c87443bcf16461115be4a0254c9bcd8dafadbd8433d3430050853a2  build/out/netty-wheezy-patched/netty-tcnative-2.0.87.Final-linux-x86_64.jar
+exports identical across published, stock and patched (14)
+imports identical across published, stock and patched (238)
+1a9ff8d8839001f701b0f59e9331f5bd75b6e3eddd4cc4754fe9158a0892c10b  build/out/netty-published/linux-x86_64.so
+GNU_RELRO absent
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [libssl.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libapr-1.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libnetty_tcnative-@VERSION@.so]
+GLIBC_2.2.5
+de63962d5f2c9637c6678de3dc82b0385cfc9f29c91b70b3d86e92d1fdf0a4e6  build/out/netty-elf/wheezy-dynamic-stock.so
+GNU_RELRO absent
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [libssl.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libapr-1.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libnetty_tcnative-@VERSION@.so]
+GLIBC_2.2.5
+45e8b61eba798ff50220064f214895bd9113b6c7e2c87b8ec4ace89c94075717  build/out/netty-elf/wheezy-dynamic-patched.so
+  GNU_RELRO      0x020970 0x0000000000220970 0x0000000000220970 0x002690 0x002690 R   0x1
+ 0x0000000000000018 (BIND_NOW)           
+ 0x0000000000000001 (NEEDED)             Shared library: [libssl.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libapr-1.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libnetty_tcnative-@VERSION@.so]
+GLIBC_2.2.5
+Paired exports identical (14)
+Paired imports identical (238)

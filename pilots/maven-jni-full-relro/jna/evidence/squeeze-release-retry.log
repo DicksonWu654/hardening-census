@@ -1,0 +1,770 @@
+Get:1 http://archive.debian.org squeeze Release.gpg [1655 B]
+Get:2 http://archive.debian.org squeeze Release [96.0 kB]
+Get:3 http://archive.debian.org squeeze/main amd64 Packages [8370 kB]
+Fetched 8468 kB in 0s (11.6 MB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following NEW packages will be installed:
+  linux-libc-dev
+0 upgraded, 1 newly installed, 0 to remove and 0 not upgraded.
+Need to get 857 kB of archives.
+After this operation, 4186 kB of additional disk space will be used.
+WARNING: The following packages cannot be authenticated!
+  linux-libc-dev
+Authentication warning overridden.
+Get:1 http://archive.debian.org/debian/ squeeze/main linux-libc-dev amd64 2.6.32-48squeeze6 [857 kB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 857 kB in 0s (7434 kB/s)
+Selecting previously deselected package linux-libc-dev.
+(Reading database ... 6233 files and directories currently installed.)
+Unpacking linux-libc-dev (from .../linux-libc-dev_2.6.32-48squeeze6_amd64.deb) ...
+Setting up linux-libc-dev (2.6.32-48squeeze6) ...
+Selecting previously deselected package libc-dev-bin.
+(Reading database ... 6872 files and directories currently installed.)
+Unpacking libc-dev-bin (from .../libc-dev-bin-squeeze.deb) ...
+Selecting previously deselected package libc6-dev.
+Unpacking libc6-dev (from .../download/libc6-dev-squeeze.deb) ...
+Setting up libc-dev-bin (2.11.3-4+deb6u11) ...
+Setting up libc6-dev (2.11.3-4+deb6u11) ...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following extra packages will be installed:
+  cpp cpp-4.4 g++-4.4 gcc-4.4 libgmp3c2 libgomp1 libice-dev libice6 libmpfr4
+  libpthread-stubs0 libpthread-stubs0-dev libsm-dev libsm6 libstdc++6-4.4-dev
+  libx11-6 libx11-data libxau-dev libxau6 libxcb1 libxcb1-dev libxdmcp-dev
+  libxdmcp6 libxt6 x11-common x11proto-core-dev x11proto-input-dev
+  x11proto-kb-dev xtrans-dev
+Suggested packages:
+  binutils-doc cpp-doc gcc-4.4-locales g++-multilib g++-4.4-multilib
+  gcc-4.4-doc libstdc++6-4.4-dbg gcc-multilib manpages-dev autoconf
+  automake1.9 libtool flex bison gdb gcc-doc gcc-4.4-multilib
+  libmudflap0-4.4-dev libgcc1-dbg libgomp1-dbg libmudflap0-dbg libcloog-ppl0
+  libppl-c2 libppl7 libstdc++6-4.4-doc make-doc ed diffutils-doc texlive-base
+  texlive-latex-base texlive-generic-recommended texinfo-doc-nonfree
+The following NEW packages will be installed:
+  binutils cpp cpp-4.4 g++ g++-4.4 gcc gcc-4.4 libgmp3c2 libgomp1 libice-dev
+  libice6 libmpfr4 libpthread-stubs0 libpthread-stubs0-dev libsm-dev libsm6
+  libstdc++6-4.4-dev libx11-6 libx11-data libx11-dev libxau-dev libxau6
+  libxcb1 libxcb1-dev libxdmcp-dev libxdmcp6 libxt-dev libxt6 make patch
+  texinfo x11-common x11proto-core-dev x11proto-input-dev x11proto-kb-dev
+  xtrans-dev
+0 upgraded, 36 newly installed, 0 to remove and 0 not upgraded.
+Need to get 26.1 MB of archives.
+After this operation, 70.5 MB of additional disk space will be used.
+WARNING: The following packages cannot be authenticated!
+  x11-common libice6 x11proto-core-dev libice-dev libxau6 libxdmcp6 libxcb1
+  libx11-data libx11-6 libxau-dev libxdmcp-dev x11proto-input-dev
+  x11proto-kb-dev xtrans-dev libpthread-stubs0 libpthread-stubs0-dev
+  libxcb1-dev libx11-dev patch texinfo binutils libgmp3c2 libmpfr4 cpp-4.4 cpp
+  libgomp1 gcc-4.4 gcc libstdc++6-4.4-dev g++-4.4 g++ libsm6 libsm-dev libxt6
+  libxt-dev make
+Authentication warning overridden.
+Get:1 http://archive.debian.org/debian/ squeeze/main x11-common all 1:7.5+8+squeeze1 [279 kB]
+Get:2 http://archive.debian.org/debian/ squeeze/main libice6 amd64 2:1.0.6-2 [53.8 kB]
+Get:3 http://archive.debian.org/debian/ squeeze/main x11proto-core-dev all 7.0.16-1 [92.2 kB]
+Get:4 http://archive.debian.org/debian/ squeeze/main libice-dev amd64 2:1.0.6-2 [65.8 kB]
+Get:5 http://archive.debian.org/debian/ squeeze/main libxau6 amd64 1:1.0.6-1 [16.8 kB]
+Get:6 http://archive.debian.org/debian/ squeeze/main libxdmcp6 amd64 1:1.0.3-2 [19.3 kB]
+Get:7 http://archive.debian.org/debian/ squeeze/main libxcb1 amd64 1.6-1+squeeze1 [44.3 kB]
+Get:8 http://archive.debian.org/debian/ squeeze/main libx11-data all 2:1.3.3-4+squeeze1 [184 kB]
+Get:9 http://archive.debian.org/debian/ squeeze/main libx11-6 amd64 2:1.3.3-4+squeeze1 [847 kB]
+Get:10 http://archive.debian.org/debian/ squeeze/main libxau-dev amd64 1:1.0.6-1 [20.2 kB]
+Get:11 http://archive.debian.org/debian/ squeeze/main libxdmcp-dev amd64 1:1.0.3-2 [22.9 kB]
+Get:12 http://archive.debian.org/debian/ squeeze/main x11proto-input-dev all 2.0-2 [63.1 kB]
+Get:13 http://archive.debian.org/debian/ squeeze/main x11proto-kb-dev all 1.0.4-1 [27.3 kB]
+Get:14 http://archive.debian.org/debian/ squeeze/main xtrans-dev all 1.2.5-1 [68.4 kB]
+Get:15 http://archive.debian.org/debian/ squeeze/main libpthread-stubs0 amd64 0.3-2 [3172 B]
+Get:16 http://archive.debian.org/debian/ squeeze/main libpthread-stubs0-dev amd64 0.3-2 [3504 B]
+Get:17 http://archive.debian.org/debian/ squeeze/main libxcb1-dev amd64 1.6-1+squeeze1 [80.9 kB]
+Get:18 http://archive.debian.org/debian/ squeeze/main libx11-dev amd64 2:1.3.3-4+squeeze1 [3516 kB]
+Get:19 http://archive.debian.org/debian/ squeeze/main patch amd64 2.6-2 [120 kB]
+Get:20 http://archive.debian.org/debian/ squeeze/main texinfo amd64 4.13a.dfsg.1-6 [982 kB]
+Get:21 http://archive.debian.org/debian/ squeeze/main binutils amd64 2.20.1-16 [3993 kB]
+Get:22 http://archive.debian.org/debian/ squeeze/main libgmp3c2 amd64 2:4.3.2+dfsg-1 [313 kB]
+Get:23 http://archive.debian.org/debian/ squeeze/main libmpfr4 amd64 3.0.0-2 [474 kB]
+Get:24 http://archive.debian.org/debian/ squeeze/main cpp-4.4 amd64 4.4.5-8 [3873 kB]
+Get:25 http://archive.debian.org/debian/ squeeze/main cpp amd64 4:4.4.5-1 [15.0 kB]
+Get:26 http://archive.debian.org/debian/ squeeze/main libgomp1 amd64 4.4.5-8 [25.3 kB]
+Get:27 http://archive.debian.org/debian/ squeeze/main gcc-4.4 amd64 4.4.5-8 [2688 kB]
+Get:28 http://archive.debian.org/debian/ squeeze/main gcc amd64 4:4.4.5-1 [4970 B]
+Get:29 http://archive.debian.org/debian/ squeeze/main libstdc++6-4.4-dev amd64 4.4.5-8 [1526 kB]
+Get:30 http://archive.debian.org/debian/ squeeze/main g++-4.4 amd64 4.4.5-8 [5515 kB]
+Get:31 http://archive.debian.org/debian/ squeeze/main g++ amd64 4:4.4.5-1 [1376 B]
+Get:32 http://archive.debian.org/debian/ squeeze/main libsm6 amd64 2:1.1.1-1 [25.0 kB]
+Get:33 http://archive.debian.org/debian/ squeeze/main libsm-dev amd64 2:1.1.1-1 [27.9 kB]
+Get:34 http://archive.debian.org/debian/ squeeze/main libxt6 amd64 1:1.0.7-1+squeeze1 [195 kB]
+Get:35 http://archive.debian.org/debian/ squeeze/main libxt-dev amd64 1:1.0.7-1+squeeze1 [524 kB]
+Get:36 http://archive.debian.org/debian/ squeeze/main make amd64 3.81-8 [398 kB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 26.1 MB in 1s (17.5 MB/s)
+Selecting previously deselected package x11-common.
+(Reading database ... 7360 files and directories currently installed.)
+Unpacking x11-common (from .../x11-common_1%3a7.5+8+squeeze1_all.deb) ...
+debconf: unable to initialize frontend: Dialog
+debconf: (TERM is not set, so the dialog frontend is not usable.)
+debconf: falling back to frontend: Readline
+debconf: unable to initialize frontend: Readline
+debconf: (Can't locate Term/ReadLine.pm in @INC (@INC contains: /etc/perl /usr/local/lib/perl/5.10.1 /usr/local/share/perl/5.10.1 /usr/lib/perl5 /usr/share/perl5 /usr/lib/perl/5.10 /usr/share/perl/5.10 /usr/local/lib/site_perl .) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 7.)
+debconf: falling back to frontend: Teletype
+Selecting previously deselected package libice6.
+Unpacking libice6 (from .../libice6_2%3a1.0.6-2_amd64.deb) ...
+Selecting previously deselected package x11proto-core-dev.
+Unpacking x11proto-core-dev (from .../x11proto-core-dev_7.0.16-1_all.deb) ...
+Setting up x11-common (1:7.5+8+squeeze1) ...
+debconf: unable to initialize frontend: Dialog
+debconf: (TERM is not set, so the dialog frontend is not usable.)
+debconf: falling back to frontend: Readline
+debconf: unable to initialize frontend: Readline
+debconf: (Can't locate Term/ReadLine.pm in @INC (@INC contains: /etc/perl /usr/local/lib/perl/5.10.1 /usr/local/share/perl/5.10.1 /usr/lib/perl5 /usr/share/perl5 /usr/lib/perl/5.10 /usr/share/perl/5.10 /usr/local/lib/site_perl .) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 7.)
+debconf: falling back to frontend: Teletype
+invoke-rc.d: policy-rc.d denied execution of start.
+Selecting previously deselected package libice-dev.
+(Reading database ... 7430 files and directories currently installed.)
+Unpacking libice-dev (from .../libice-dev_2%3a1.0.6-2_amd64.deb) ...
+Selecting previously deselected package libxau6.
+Unpacking libxau6 (from .../libxau6_1%3a1.0.6-1_amd64.deb) ...
+Selecting previously deselected package libxdmcp6.
+Unpacking libxdmcp6 (from .../libxdmcp6_1%3a1.0.3-2_amd64.deb) ...
+Selecting previously deselected package libxcb1.
+Unpacking libxcb1 (from .../libxcb1_1.6-1+squeeze1_amd64.deb) ...
+Selecting previously deselected package libx11-data.
+Unpacking libx11-data (from .../libx11-data_2%3a1.3.3-4+squeeze1_all.deb) ...
+Selecting previously deselected package libx11-6.
+Unpacking libx11-6 (from .../libx11-6_2%3a1.3.3-4+squeeze1_amd64.deb) ...
+Selecting previously deselected package libxau-dev.
+Unpacking libxau-dev (from .../libxau-dev_1%3a1.0.6-1_amd64.deb) ...
+Selecting previously deselected package libxdmcp-dev.
+Unpacking libxdmcp-dev (from .../libxdmcp-dev_1%3a1.0.3-2_amd64.deb) ...
+Selecting previously deselected package x11proto-input-dev.
+Unpacking x11proto-input-dev (from .../x11proto-input-dev_2.0-2_all.deb) ...
+Selecting previously deselected package x11proto-kb-dev.
+Unpacking x11proto-kb-dev (from .../x11proto-kb-dev_1.0.4-1_all.deb) ...
+Selecting previously deselected package xtrans-dev.
+Unpacking xtrans-dev (from .../xtrans-dev_1.2.5-1_all.deb) ...
+Selecting previously deselected package libpthread-stubs0.
+Unpacking libpthread-stubs0 (from .../libpthread-stubs0_0.3-2_amd64.deb) ...
+Selecting previously deselected package libpthread-stubs0-dev.
+Unpacking libpthread-stubs0-dev (from .../libpthread-stubs0-dev_0.3-2_amd64.deb) ...
+Selecting previously deselected package libxcb1-dev.
+Unpacking libxcb1-dev (from .../libxcb1-dev_1.6-1+squeeze1_amd64.deb) ...
+Selecting previously deselected package libx11-dev.
+Unpacking libx11-dev (from .../libx11-dev_2%3a1.3.3-4+squeeze1_amd64.deb) ...
+Selecting previously deselected package patch.
+Unpacking patch (from .../archives/patch_2.6-2_amd64.deb) ...
+Selecting previously deselected package texinfo.
+Unpacking texinfo (from .../texinfo_4.13a.dfsg.1-6_amd64.deb) ...
+Selecting previously deselected package binutils.
+Unpacking binutils (from .../binutils_2.20.1-16_amd64.deb) ...
+Selecting previously deselected package libgmp3c2.
+Unpacking libgmp3c2 (from .../libgmp3c2_2%3a4.3.2+dfsg-1_amd64.deb) ...
+Selecting previously deselected package libmpfr4.
+Unpacking libmpfr4 (from .../libmpfr4_3.0.0-2_amd64.deb) ...
+Selecting previously deselected package cpp-4.4.
+Unpacking cpp-4.4 (from .../cpp-4.4_4.4.5-8_amd64.deb) ...
+Selecting previously deselected package cpp.
+Unpacking cpp (from .../cpp_4%3a4.4.5-1_amd64.deb) ...
+Selecting previously deselected package libgomp1.
+Unpacking libgomp1 (from .../libgomp1_4.4.5-8_amd64.deb) ...
+Selecting previously deselected package gcc-4.4.
+Unpacking gcc-4.4 (from .../gcc-4.4_4.4.5-8_amd64.deb) ...
+Selecting previously deselected package gcc.
+Unpacking gcc (from .../gcc_4%3a4.4.5-1_amd64.deb) ...
+Selecting previously deselected package libstdc++6-4.4-dev.
+Unpacking libstdc++6-4.4-dev (from .../libstdc++6-4.4-dev_4.4.5-8_amd64.deb) ...
+Selecting previously deselected package g++-4.4.
+Unpacking g++-4.4 (from .../g++-4.4_4.4.5-8_amd64.deb) ...
+Selecting previously deselected package g++.
+Unpacking g++ (from .../g++_4%3a4.4.5-1_amd64.deb) ...
+Selecting previously deselected package libsm6.
+Unpacking libsm6 (from .../libsm6_2%3a1.1.1-1_amd64.deb) ...
+Selecting previously deselected package libsm-dev.
+Unpacking libsm-dev (from .../libsm-dev_2%3a1.1.1-1_amd64.deb) ...
+Selecting previously deselected package libxt6.
+Unpacking libxt6 (from .../libxt6_1%3a1.0.7-1+squeeze1_amd64.deb) ...
+Selecting previously deselected package libxt-dev.
+Unpacking libxt-dev (from .../libxt-dev_1%3a1.0.7-1+squeeze1_amd64.deb) ...
+Selecting previously deselected package make.
+Unpacking make (from .../archives/make_3.81-8_amd64.deb) ...
+Setting up libice6 (2:1.0.6-2) ...
+Setting up x11proto-core-dev (7.0.16-1) ...
+Setting up libice-dev (2:1.0.6-2) ...
+Setting up libxau6 (1:1.0.6-1) ...
+Setting up libxdmcp6 (1:1.0.3-2) ...
+Setting up libxcb1 (1.6-1+squeeze1) ...
+Setting up libx11-data (2:1.3.3-4+squeeze1) ...
+Setting up libx11-6 (2:1.3.3-4+squeeze1) ...
+Setting up libxau-dev (1:1.0.6-1) ...
+Setting up libxdmcp-dev (1:1.0.3-2) ...
+Setting up x11proto-input-dev (2.0-2) ...
+Setting up x11proto-kb-dev (1.0.4-1) ...
+Setting up xtrans-dev (1.2.5-1) ...
+Setting up libpthread-stubs0 (0.3-2) ...
+Setting up libpthread-stubs0-dev (0.3-2) ...
+Setting up libxcb1-dev (1.6-1+squeeze1) ...
+Setting up libx11-dev (2:1.3.3-4+squeeze1) ...
+Setting up patch (2.6-2) ...
+Setting up texinfo (4.13a.dfsg.1-6) ...
+Setting up binutils (2.20.1-16) ...
+Setting up libgmp3c2 (2:4.3.2+dfsg-1) ...
+Setting up libmpfr4 (3.0.0-2) ...
+Setting up cpp-4.4 (4.4.5-8) ...
+Setting up cpp (4:4.4.5-1) ...
+Setting up libgomp1 (4.4.5-8) ...
+Setting up gcc-4.4 (4.4.5-8) ...
+Setting up gcc (4:4.4.5-1) ...
+Setting up libsm6 (2:1.1.1-1) ...
+Setting up libsm-dev (2:1.1.1-1) ...
+Setting up libxt6 (1:1.0.7-1+squeeze1) ...
+Setting up libxt-dev (1:1.0.7-1+squeeze1) ...
+Setting up make (3.81-8) ...
+Setting up g++-4.4 (4.4.5-8) ...
+Setting up libstdc++6-4.4-dev (4.4.5-8) ...
+Setting up g++ (4:4.4.5-1) ...
+update-alternatives: using /usr/bin/g++ to provide /usr/bin/c++ (c++) in auto mode.
+gcc (Debian 4.4.5-8) 4.4.5
+GNU ld (GNU Binutils for Debian) 2.20.1-system.20100303
+ldd (Debian EGLIBC 2.11.3-4+deb6u11) 2.11.3
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv
+                      914G  761G  116G  87% /job
+
+LANE stock
+make: Entering directory `/job/build/src/jna/native'
+Configuring libffi (x86-64)
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking target system type... x86_64-pc-linux-gnu
+checking for gsed... sed
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /bin/mkdir -p
+checking for gawk... no
+checking for mawk... mawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... unsupported
+checking for gcc option to enable C99 features... -std=gnu99
+checking whether gcc -std=gnu99 understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc -std=gnu99... gcc3
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking for g++ option to enable C++11 features... unsupported
+checking for g++ option to enable C++98 features... unsupported
+checking dependency style of g++... gcc3
+checking dependency style of gcc -std=gnu99... gcc3
+checking for grep that handles long lines and -e... /bin/grep
+checking for egrep... /bin/grep -E
+checking how to print strings... printf
+checking for a sed that does not truncate output... /bin/sed
+checking for fgrep... /bin/grep -F
+checking for ld used by gcc -std=gnu99... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 3458764513820540925
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for file... no
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking for ranlib... ranlib
+checking command to parse /usr/bin/nm -B output from gcc -std=gnu99 object... ok
+checking for sysroot... no
+checking for a working dd... /bin/dd
+checking how to truncate binary pipes... /bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if gcc -std=gnu99 supports -fno-rtti -fno-exceptions... no
+checking for gcc -std=gnu99 option to produce PIC... -fPIC -DPIC
+checking if gcc -std=gnu99 PIC flag -fPIC -DPIC works... yes
+checking if gcc -std=gnu99 static flag -static works... yes
+checking if gcc -std=gnu99 supports -c -o file.o... yes
+checking if gcc -std=gnu99 supports -c -o file.o... (cached) yes
+checking whether the gcc -std=gnu99 linker (/usr/bin/ld) supports shared libraries... yes
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... no
+checking whether to build static libraries... yes
+checking how to run the C++ preprocessor... g++ -E
+checking for ld used by g++... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking whether the g++ linker (/usr/bin/ld) supports shared libraries... yes
+checking for g++ option to produce PIC... -fPIC -DPIC
+checking if g++ PIC flag -fPIC -DPIC works... yes
+checking if g++ static flag -static works... yes
+checking if g++ supports -c -o file.o... yes
+checking if g++ supports -c -o file.o... (cached) yes
+checking whether the g++ linker (/usr/bin/ld) supports shared libraries... yes
+checking dynamic linker characteristics... (cached) GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking for readelf... readelf
+checking size of size_t... 8
+checking for C compiler vendor... gnu
+checking CFLAGS for most reasonable warnings... -Wall
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking for sys/memfd.h... no
+checking for memfd_create... no
+checking for sys/mman.h... yes
+checking for mmap... yes
+checking for mkostemp... yes
+checking for mkstemp... yes
+checking for sys/mman.h... (cached) yes
+checking for mmap... (cached) yes
+checking whether read-only mmap of a plain file works... yes
+checking whether mmap from /dev/zero works... yes
+checking for MAP_ANON(YMOUS)... yes
+checking whether mmap with MAP_ANON(YMOUS) works... yes
+checking for egrep... (cached) /bin/grep -E
+checking for memcpy... yes
+checking for size_t... yes
+checking for working alloca.h... yes
+checking for alloca... yes
+checking size of double... 8
+checking size of long double... 16
+checking whether byte ordering is bigendian... no
+checking assembler .cfi pseudo-op support... yes
+checking assembler supports pc related relocs... yes
+checking whether compiler supports pointer authentication... no
+checking for _ prefix in compiled symbols... no
+checking toolchain supports unwind section type... yes
+checking whether C compiler accepts -fno-lto... no
+checking whether .eh_frame section should be read-only... yes
+checking for __attribute__((visibility("hidden")))... yes
+configure: versioning on shared library symbols is no
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating include/Makefile
+config.status: creating include/ffi.h
+config.status: creating Makefile
+config.status: creating testsuite/Makefile
+config.status: creating man/Makefile
+config.status: creating doc/Makefile
+config.status: creating libffi.pc
+config.status: creating fficonfig.h
+config.status: executing buildir commands
+config.status: skipping top_srcdir/Makefile - not created
+config.status: executing depfiles commands
+config.status: executing libtool commands
+config.status: executing include commands
+config.status: executing src commands
+make -C /job/build/src/jna/build/stock/libffi
+make[1]: Entering directory `/job/build/src/jna/build/stock/libffi'
+make  all-recursive
+make[2]: Entering directory `/job/build/src/jna/build/stock/libffi'
+Making all in include
+make[3]: Entering directory `/job/build/src/jna/build/stock/libffi/include'
+make[3]: Nothing to be done for `all'.
+make[3]: Leaving directory `/job/build/src/jna/build/stock/libffi/include'
+Making all in testsuite
+make[3]: Entering directory `/job/build/src/jna/build/stock/libffi/testsuite'
+make[3]: Nothing to be done for `all'.
+make[3]: Leaving directory `/job/build/src/jna/build/stock/libffi/testsuite'
+Making all in man
+make[3]: Entering directory `/job/build/src/jna/build/stock/libffi/man'
+make[3]: Nothing to be done for `all'.
+make[3]: Leaving directory `/job/build/src/jna/build/stock/libffi/man'
+Making all in doc
+make[3]: Entering directory `/job/build/src/jna/build/stock/libffi/doc'
+restore=: && backupdir=".am$$" && \
+	am__cwd=`pwd` && CDPATH="${ZSH_VERSION+.}:" && cd /job/build/src/jna/native/libffi/doc && \
+	rm -rf $backupdir && mkdir $backupdir && \
+	if (true --version) >/dev/null 2>&1; then \
+	  for f in /job/build/src/jna/native/libffi/doc/libffi.info /job/build/src/jna/native/libffi/doc/libffi.info-[0-9] /job/build/src/jna/native/libffi/doc/libffi.info-[0-9][0-9] /job/build/src/jna/native/libffi/doc/libffi.i[0-9] /job/build/src/jna/native/libffi/doc/libffi.i[0-9][0-9]; do \
+	    if test -f $f; then mv $f $backupdir; restore=mv; else :; fi; \
+	  done; \
+	else :; fi && \
+	cd "$am__cwd"; \
+	if true   -I /job/build/src/jna/native/libffi/doc \
+	 -o /job/build/src/jna/native/libffi/doc/libffi.info /job/build/src/jna/native/libffi/doc/libffi.texi; \
+	then \
+	  rc=0; \
+	  CDPATH="${ZSH_VERSION+.}:" && cd /job/build/src/jna/native/libffi/doc; \
+	else \
+	  rc=$?; \
+	  CDPATH="${ZSH_VERSION+.}:" && cd /job/build/src/jna/native/libffi/doc && \
+	  $restore $backupdir/* `echo ".//job/build/src/jna/native/libffi/doc/libffi.info" | sed 's|[^/]*$||'`; \
+	fi; \
+	rm -rf $backupdir; exit $rc
+make[3]: Leaving directory `/job/build/src/jna/build/stock/libffi/doc'
+make[3]: Entering directory `/job/build/src/jna/build/stock/libffi'
+depbase=`echo src/prep_cif.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/prep_cif.lo -MD -MP -MF $depbase.Tpo -c -o src/prep_cif.lo /job/build/src/jna/native/libffi/src/prep_cif.c &&\
+	mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo src/types.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/types.lo -MD -MP -MF $depbase.Tpo -c -o src/types.lo /job/build/src/jna/native/libffi/src/types.c &&\
+	mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo src/raw_api.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/raw_api.lo -MD -MP -MF $depbase.Tpo -c -o src/raw_api.lo /job/build/src/jna/native/libffi/src/raw_api.c &&\
+	mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/types.lo -MD -MP -MF src/.deps/types.Tpo -c /job/build/src/jna/native/libffi/src/types.c  -fPIC -DPIC -o src/types.o
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/prep_cif.lo -MD -MP -MF src/.deps/prep_cif.Tpo -c /job/build/src/jna/native/libffi/src/prep_cif.c  -fPIC -DPIC -o src/prep_cif.o
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/raw_api.lo -MD -MP -MF src/.deps/raw_api.Tpo -c /job/build/src/jna/native/libffi/src/raw_api.c  -fPIC -DPIC -o src/raw_api.o
+depbase=`echo src/java_raw_api.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/java_raw_api.lo -MD -MP -MF $depbase.Tpo -c -o src/java_raw_api.lo /job/build/src/jna/native/libffi/src/java_raw_api.c &&\
+	mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo src/closures.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/closures.lo -MD -MP -MF $depbase.Tpo -c -o src/closures.lo /job/build/src/jna/native/libffi/src/closures.c &&\
+	mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo src/tramp.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/tramp.lo -MD -MP -MF $depbase.Tpo -c -o src/tramp.lo /job/build/src/jna/native/libffi/src/tramp.c &&\
+	mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/java_raw_api.lo -MD -MP -MF src/.deps/java_raw_api.Tpo -c /job/build/src/jna/native/libffi/src/java_raw_api.c  -fPIC -DPIC -o src/java_raw_api.o
+/job/build/src/jna/native/libffi/src/java_raw_api.c: In function 'ffi_java_raw_call':
+/job/build/src/jna/native/libffi/src/java_raw_api.c:317: warning: 'ffi_java_raw_to_ptrarray' is deprecated (declared at /job/build/src/jna/native/libffi/src/java_raw_api.c:76)
+/job/build/src/jna/native/libffi/src/java_raw_api.c: In function 'ffi_java_translate_args':
+/job/build/src/jna/native/libffi/src/java_raw_api.c:328: warning: 'ffi_java_raw_size' is deprecated (declared at /job/build/src/jna/native/libffi/src/java_raw_api.c:45)
+/job/build/src/jna/native/libffi/src/java_raw_api.c:331: warning: 'ffi_java_ptrarray_to_raw' is deprecated (declared at /job/build/src/jna/native/libffi/src/java_raw_api.c:157)
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/closures.lo -MD -MP -MF src/.deps/closures.Tpo -c /job/build/src/jna/native/libffi/src/closures.c  -fPIC -DPIC -o src/closures.o
+/job/build/src/jna/native/libffi/src/java_raw_api.c: In function 'ffi_prep_java_raw_closure':
+/job/build/src/jna/native/libffi/src/java_raw_api.c:369: warning: 'ffi_prep_java_raw_closure_loc' is deprecated (declared at /job/build/src/jna/native/libffi/src/java_raw_api.c:337)
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/tramp.lo -MD -MP -MF src/.deps/tramp.Tpo -c /job/build/src/jna/native/libffi/src/tramp.c  -fPIC -DPIC -o src/tramp.o
+depbase=`echo src/x86/ffi64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/x86/ffi64.lo -MD -MP -MF $depbase.Tpo -c -o src/x86/ffi64.lo /job/build/src/jna/native/libffi/src/x86/ffi64.c &&\
+	mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/x86/ffi64.lo -MD -MP -MF src/x86/.deps/ffi64.Tpo -c /job/build/src/jna/native/libffi/src/x86/ffi64.c  -fPIC -DPIC -o src/x86/ffi64.o
+depbase=`echo src/x86/unix64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -MT src/x86/unix64.lo -MD -MP -MF $depbase.Tpo -c -o src/x86/unix64.lo /job/build/src/jna/native/libffi/src/x86/unix64.S &&\
+	mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -MT src/x86/unix64.lo -MD -MP -MF src/x86/.deps/unix64.Tpo -c /job/build/src/jna/native/libffi/src/x86/unix64.S  -fPIC -DPIC -o src/x86/unix64.o
+depbase=`echo src/x86/ffiw64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/x86/ffiw64.lo -MD -MP -MF $depbase.Tpo -c -o src/x86/ffiw64.lo /job/build/src/jna/native/libffi/src/x86/ffiw64.c &&\
+	mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo src/x86/win64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -MT src/x86/win64.lo -MD -MP -MF $depbase.Tpo -c -o src/x86/win64.lo /job/build/src/jna/native/libffi/src/x86/win64.S &&\
+	mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/x86/ffiw64.lo -MD -MP -MF src/x86/.deps/ffiw64.Tpo -c /job/build/src/jna/native/libffi/src/x86/ffiw64.c  -fPIC -DPIC -o src/x86/ffiw64.o
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -MT src/x86/win64.lo -MD -MP -MF src/x86/.deps/win64.Tpo -c /job/build/src/jna/native/libffi/src/x86/win64.S  -fPIC -DPIC -o src/x86/win64.o
+/bin/bash ./libtool  --tag=CC   --mode=link gcc -std=gnu99  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions   -o libffi_convenience.la  src/prep_cif.lo src/types.lo src/raw_api.lo src/java_raw_api.lo src/closures.lo src/tramp.lo   src/x86/ffi64.lo src/x86/unix64.lo src/x86/ffiw64.lo src/x86/win64.lo 
+/bin/bash ./libtool  --tag=CC   --mode=link gcc -std=gnu99  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -no-undefined -version-info `grep -v '^#' /job/build/src/jna/native/libffi/libtool-version`     -o libffi.la -rpath /usr/local/lib/../lib src/prep_cif.lo src/types.lo src/raw_api.lo src/java_raw_api.lo src/closures.lo src/tramp.lo  src/x86/ffi64.lo src/x86/unix64.lo src/x86/ffiw64.lo src/x86/win64.lo 
+libtool: link: ar cr .libs/libffi.a  src/prep_cif.o src/types.o src/raw_api.o src/java_raw_api.o src/closures.o src/tramp.o src/x86/ffi64.o src/x86/unix64.o src/x86/ffiw64.o src/x86/win64.o
+libtool: link: ar cr .libs/libffi_convenience.a  src/prep_cif.o src/types.o src/raw_api.o src/java_raw_api.o src/closures.o src/tramp.o src/x86/ffi64.o src/x86/unix64.o src/x86/ffiw64.o src/x86/win64.o
+libtool: link: ranlib .libs/libffi.a
+libtool: link: ranlib .libs/libffi_convenience.a
+libtool: link: ( cd ".libs" && rm -f "libffi.la" && ln -s "../libffi.la" "libffi.la" )
+libtool: link: ( cd ".libs" && rm -f "libffi_convenience.la" && ln -s "../libffi_convenience.la" "libffi_convenience.la" )
+make[3]: Leaving directory `/job/build/src/jna/build/stock/libffi'
+make[2]: Leaving directory `/job/build/src/jna/build/stock/libffi'
+make[1]: Leaving directory `/job/build/src/jna/build/stock/libffi'
+gcc -W -Wall -Wno-unused -Wno-parentheses -fPIC  -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -D_REENTRANT -DHAVE_PROTECTION -I"/job/build/jna-jdk/include" -I"/job/build/jna-jdk/include/linux" -I"/job/build/src/jna/build/headers" -I/job/build/src/jna/build/stock/libffi/include -DJNA_JNI_VERSION='"7.0.4"' -DCHECKSUM='"5fb98531302accd485c534c452dd952a"'  -c dispatch.c -o /job/build/src/jna/build/stock/dispatch.o
+gcc -W -Wall -Wno-unused -Wno-parentheses -fPIC  -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -D_REENTRANT -DHAVE_PROTECTION -I"/job/build/jna-jdk/include" -I"/job/build/jna-jdk/include/linux" -I"/job/build/src/jna/build/headers" -I/job/build/src/jna/build/stock/libffi/include -DJNA_JNI_VERSION='"7.0.4"' -DCHECKSUM='"5fb98531302accd485c534c452dd952a"'  -c callback.c -o /job/build/src/jna/build/stock/callback.o
+gcc -W -Wall -Wno-unused -Wno-parentheses -fPIC  -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -D_REENTRANT -DHAVE_PROTECTION -I"/job/build/jna-jdk/include" -I"/job/build/jna-jdk/include/linux" -I"/job/build/src/jna/build/headers" -I/job/build/src/jna/build/stock/libffi/include -DJNA_JNI_VERSION='"7.0.4"' -DCHECKSUM='"5fb98531302accd485c534c452dd952a"'  -c testlib.c -o /job/build/src/jna/build/stock/testlib.o
+gcc -W -Wall -Wno-unused -Wno-parentheses -fPIC  -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -D_REENTRANT -DHAVE_PROTECTION -I"/job/build/jna-jdk/include" -I"/job/build/jna-jdk/include/linux" -I"/job/build/src/jna/build/headers" -I/job/build/src/jna/build/stock/libffi/include -DJNA_JNI_VERSION='"7.0.4"' -DCHECKSUM='"5fb98531302accd485c534c452dd952a"'  -c testlib2.c -o /job/build/src/jna/build/stock/testlib2.o
+testlib.c: In function 'returnLastElementOfComponentsDSDAL':
+testlib.c:1094: warning: 'result.t3[3u]' is used uninitialized in this function
+testlib.c:1094: warning: 'result.t3[2u]' is used uninitialized in this function
+testlib.c:1094: warning: 'result.t3[1u]' is used uninitialized in this function
+testlib.c:1094: warning: 'result.t3[0u]' is used uninitialized in this function
+testlib.c:1094: warning: 'result.t2[2u]' is used uninitialized in this function
+testlib.c:1094: warning: 'result.t2[1u]' is used uninitialized in this function
+testlib.c:1094: warning: 'result.t2[0u]' is used uninitialized in this function
+testlib.c:1094: warning: 'result.t1[1u]' is used uninitialized in this function
+testlib.c:1094: warning: 'result.t1[0u]' is used uninitialized in this function
+gcc -o /job/build/src/jna/build/stock/libtestlib.so -shared -static-libgcc -Wl,-soname,/job/build/src/jna/build/stock/libtestlib.so,-Bsymbolic /job/build/src/jna/build/stock/testlib.o 
+gcc -o /job/build/src/jna/build/stock/libtestlib2.so -shared -static-libgcc -Wl,-soname,/job/build/src/jna/build/stock/libtestlib2.so,-Bsymbolic /job/build/src/jna/build/stock/testlib2.o /job/build/src/jna/build/stock/libtestlib.so 
+gcc -o /job/build/src/jna/build/stock/libjnidispatch.so -shared -static-libgcc -Wl,-soname,/job/build/src/jna/build/stock/libjnidispatch.so,-Bsymbolic /job/build/src/jna/build/stock/dispatch.o /job/build/src/jna/build/stock/callback.o  /job/build/src/jna/build/stock/libffi/.libs/libffi.a 
+strip -x /job/build/src/jna/build/stock/libjnidispatch.so
+make: Leaving directory `/job/build/src/jna/native'
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv
+                      914G  761G  116G  87% /job
+
+LANE patched
+patching file native/Makefile
+make: Entering directory `/job/build/src/jna/native'
+Configuring libffi (x86-64)
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking target system type... x86_64-pc-linux-gnu
+checking for gsed... sed
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /bin/mkdir -p
+checking for gawk... no
+checking for mawk... mawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... unsupported
+checking for gcc option to enable C99 features... -std=gnu99
+checking whether gcc -std=gnu99 understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc -std=gnu99... gcc3
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking for g++ option to enable C++11 features... unsupported
+checking for g++ option to enable C++98 features... unsupported
+checking dependency style of g++... gcc3
+checking dependency style of gcc -std=gnu99... gcc3
+checking for grep that handles long lines and -e... /bin/grep
+checking for egrep... /bin/grep -E
+checking how to print strings... printf
+checking for a sed that does not truncate output... /bin/sed
+checking for fgrep... /bin/grep -F
+checking for ld used by gcc -std=gnu99... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 3458764513820540925
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for file... no
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking for ranlib... ranlib
+checking command to parse /usr/bin/nm -B output from gcc -std=gnu99 object... ok
+checking for sysroot... no
+checking for a working dd... /bin/dd
+checking how to truncate binary pipes... /bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if gcc -std=gnu99 supports -fno-rtti -fno-exceptions... no
+checking for gcc -std=gnu99 option to produce PIC... -fPIC -DPIC
+checking if gcc -std=gnu99 PIC flag -fPIC -DPIC works... yes
+checking if gcc -std=gnu99 static flag -static works... yes
+checking if gcc -std=gnu99 supports -c -o file.o... yes
+checking if gcc -std=gnu99 supports -c -o file.o... (cached) yes
+checking whether the gcc -std=gnu99 linker (/usr/bin/ld) supports shared libraries... yes
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... no
+checking whether to build static libraries... yes
+checking how to run the C++ preprocessor... g++ -E
+checking for ld used by g++... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking whether the g++ linker (/usr/bin/ld) supports shared libraries... yes
+checking for g++ option to produce PIC... -fPIC -DPIC
+checking if g++ PIC flag -fPIC -DPIC works... yes
+checking if g++ static flag -static works... yes
+checking if g++ supports -c -o file.o... yes
+checking if g++ supports -c -o file.o... (cached) yes
+checking whether the g++ linker (/usr/bin/ld) supports shared libraries... yes
+checking dynamic linker characteristics... (cached) GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking for readelf... readelf
+checking size of size_t... 8
+checking for C compiler vendor... gnu
+checking CFLAGS for most reasonable warnings... -Wall
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking for sys/memfd.h... no
+checking for memfd_create... no
+checking for sys/mman.h... yes
+checking for mmap... yes
+checking for mkostemp... yes
+checking for mkstemp... yes
+checking for sys/mman.h... (cached) yes
+checking for mmap... (cached) yes
+checking whether read-only mmap of a plain file works... yes
+checking whether mmap from /dev/zero works... yes
+checking for MAP_ANON(YMOUS)... yes
+checking whether mmap with MAP_ANON(YMOUS) works... yes
+checking for egrep... (cached) /bin/grep -E
+checking for memcpy... yes
+checking for size_t... yes
+checking for working alloca.h... yes
+checking for alloca... yes
+checking size of double... 8
+checking size of long double... 16
+checking whether byte ordering is bigendian... no
+checking assembler .cfi pseudo-op support... yes
+checking assembler supports pc related relocs... yes
+checking whether compiler supports pointer authentication... no
+checking for _ prefix in compiled symbols... no
+checking toolchain supports unwind section type... yes
+checking whether C compiler accepts -fno-lto... no
+checking whether .eh_frame section should be read-only... yes
+checking for __attribute__((visibility("hidden")))... yes
+configure: versioning on shared library symbols is no
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating include/Makefile
+config.status: creating include/ffi.h
+config.status: creating Makefile
+config.status: creating testsuite/Makefile
+config.status: creating man/Makefile
+config.status: creating doc/Makefile
+config.status: creating libffi.pc
+config.status: creating fficonfig.h
+config.status: executing buildir commands
+config.status: skipping top_srcdir/Makefile - not created
+config.status: executing depfiles commands
+config.status: executing libtool commands
+config.status: executing include commands
+config.status: executing src commands
+make -C /job/build/src/jna/build/patched/libffi
+make[1]: Entering directory `/job/build/src/jna/build/patched/libffi'
+make  all-recursive
+make[2]: Entering directory `/job/build/src/jna/build/patched/libffi'
+Making all in include
+make[3]: Entering directory `/job/build/src/jna/build/patched/libffi/include'
+make[3]: Nothing to be done for `all'.
+make[3]: Leaving directory `/job/build/src/jna/build/patched/libffi/include'
+Making all in testsuite
+make[3]: Entering directory `/job/build/src/jna/build/patched/libffi/testsuite'
+make[3]: Nothing to be done for `all'.
+make[3]: Leaving directory `/job/build/src/jna/build/patched/libffi/testsuite'
+Making all in man
+make[3]: Entering directory `/job/build/src/jna/build/patched/libffi/man'
+make[3]: Nothing to be done for `all'.
+make[3]: Leaving directory `/job/build/src/jna/build/patched/libffi/man'
+Making all in doc
+make[3]: Entering directory `/job/build/src/jna/build/patched/libffi/doc'
+restore=: && backupdir=".am$$" && \
+	am__cwd=`pwd` && CDPATH="${ZSH_VERSION+.}:" && cd /job/build/src/jna/native/libffi/doc && \
+	rm -rf $backupdir && mkdir $backupdir && \
+	if (true --version) >/dev/null 2>&1; then \
+	  for f in /job/build/src/jna/native/libffi/doc/libffi.info /job/build/src/jna/native/libffi/doc/libffi.info-[0-9] /job/build/src/jna/native/libffi/doc/libffi.info-[0-9][0-9] /job/build/src/jna/native/libffi/doc/libffi.i[0-9] /job/build/src/jna/native/libffi/doc/libffi.i[0-9][0-9]; do \
+	    if test -f $f; then mv $f $backupdir; restore=mv; else :; fi; \
+	  done; \
+	else :; fi && \
+	cd "$am__cwd"; \
+	if true   -I /job/build/src/jna/native/libffi/doc \
+	 -o /job/build/src/jna/native/libffi/doc/libffi.info /job/build/src/jna/native/libffi/doc/libffi.texi; \
+	then \
+	  rc=0; \
+	  CDPATH="${ZSH_VERSION+.}:" && cd /job/build/src/jna/native/libffi/doc; \
+	else \
+	  rc=$?; \
+	  CDPATH="${ZSH_VERSION+.}:" && cd /job/build/src/jna/native/libffi/doc && \
+	  $restore $backupdir/* `echo ".//job/build/src/jna/native/libffi/doc/libffi.info" | sed 's|[^/]*$||'`; \
+	fi; \
+	rm -rf $backupdir; exit $rc
+make[3]: Leaving directory `/job/build/src/jna/build/patched/libffi/doc'
+make[3]: Entering directory `/job/build/src/jna/build/patched/libffi'
+depbase=`echo src/prep_cif.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/prep_cif.lo -MD -MP -MF $depbase.Tpo -c -o src/prep_cif.lo /job/build/src/jna/native/libffi/src/prep_cif.c &&\
+	mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo src/types.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/types.lo -MD -MP -MF $depbase.Tpo -c -o src/types.lo /job/build/src/jna/native/libffi/src/types.c &&\
+	mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo src/raw_api.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/raw_api.lo -MD -MP -MF $depbase.Tpo -c -o src/raw_api.lo /job/build/src/jna/native/libffi/src/raw_api.c &&\
+	mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/types.lo -MD -MP -MF src/.deps/types.Tpo -c /job/build/src/jna/native/libffi/src/types.c  -fPIC -DPIC -o src/types.o
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/prep_cif.lo -MD -MP -MF src/.deps/prep_cif.Tpo -c /job/build/src/jna/native/libffi/src/prep_cif.c  -fPIC -DPIC -o src/prep_cif.o
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/raw_api.lo -MD -MP -MF src/.deps/raw_api.Tpo -c /job/build/src/jna/native/libffi/src/raw_api.c  -fPIC -DPIC -o src/raw_api.o
+depbase=`echo src/java_raw_api.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/java_raw_api.lo -MD -MP -MF $depbase.Tpo -c -o src/java_raw_api.lo /job/build/src/jna/native/libffi/src/java_raw_api.c &&\
+	mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo src/closures.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/closures.lo -MD -MP -MF $depbase.Tpo -c -o src/closures.lo /job/build/src/jna/native/libffi/src/closures.c &&\
+	mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo src/tramp.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/tramp.lo -MD -MP -MF $depbase.Tpo -c -o src/tramp.lo /job/build/src/jna/native/libffi/src/tramp.c &&\
+	mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/java_raw_api.lo -MD -MP -MF src/.deps/java_raw_api.Tpo -c /job/build/src/jna/native/libffi/src/java_raw_api.c  -fPIC -DPIC -o src/java_raw_api.o
+/job/build/src/jna/native/libffi/src/java_raw_api.c: In function 'ffi_java_raw_call':
+/job/build/src/jna/native/libffi/src/java_raw_api.c:317: warning: 'ffi_java_raw_to_ptrarray' is deprecated (declared at /job/build/src/jna/native/libffi/src/java_raw_api.c:76)
+/job/build/src/jna/native/libffi/src/java_raw_api.c: In function 'ffi_java_translate_args':
+/job/build/src/jna/native/libffi/src/java_raw_api.c:328: warning: 'ffi_java_raw_size' is deprecated (declared at /job/build/src/jna/native/libffi/src/java_raw_api.c:45)
+/job/build/src/jna/native/libffi/src/java_raw_api.c:331: warning: 'ffi_java_ptrarray_to_raw' is deprecated (declared at /job/build/src/jna/native/libffi/src/java_raw_api.c:157)
+/job/build/src/jna/native/libffi/src/java_raw_api.c: In function 'ffi_prep_java_raw_closure':
+/job/build/src/jna/native/libffi/src/java_raw_api.c:369: warning: 'ffi_prep_java_raw_closure_loc' is deprecated (declared at /job/build/src/jna/native/libffi/src/java_raw_api.c:337)
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/closures.lo -MD -MP -MF src/.deps/closures.Tpo -c /job/build/src/jna/native/libffi/src/closures.c  -fPIC -DPIC -o src/closures.o
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/tramp.lo -MD -MP -MF src/.deps/tramp.Tpo -c /job/build/src/jna/native/libffi/src/tramp.c  -fPIC -DPIC -o src/tramp.o
+depbase=`echo src/x86/ffi64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/x86/ffi64.lo -MD -MP -MF $depbase.Tpo -c -o src/x86/ffi64.lo /job/build/src/jna/native/libffi/src/x86/ffi64.c &&\
+	mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/x86/ffi64.lo -MD -MP -MF src/x86/.deps/ffi64.Tpo -c /job/build/src/jna/native/libffi/src/x86/ffi64.c  -fPIC -DPIC -o src/x86/ffi64.o
+depbase=`echo src/x86/unix64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -MT src/x86/unix64.lo -MD -MP -MF $depbase.Tpo -c -o src/x86/unix64.lo /job/build/src/jna/native/libffi/src/x86/unix64.S &&\
+	mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -MT src/x86/unix64.lo -MD -MP -MF src/x86/.deps/unix64.Tpo -c /job/build/src/jna/native/libffi/src/x86/unix64.S  -fPIC -DPIC -o src/x86/unix64.o
+depbase=`echo src/x86/ffiw64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/x86/ffiw64.lo -MD -MP -MF $depbase.Tpo -c -o src/x86/ffiw64.lo /job/build/src/jna/native/libffi/src/x86/ffiw64.c &&\
+	mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo src/x86/win64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+	/bin/bash ./libtool  --tag=CC   --mode=compile gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi  -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -MT src/x86/win64.lo -MD -MP -MF $depbase.Tpo -c -o src/x86/win64.lo /job/build/src/jna/native/libffi/src/x86/win64.S &&\
+	mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/x86/ffiw64.lo -MD -MP -MF src/x86/.deps/ffiw64.Tpo -c /job/build/src/jna/native/libffi/src/x86/ffiw64.c  -fPIC -DPIC -o src/x86/ffiw64.o
+libtool: compile:  gcc -std=gnu99 -DHAVE_CONFIG_H -I. -I/job/build/src/jna/native/libffi -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -I. -I/job/build/src/jna/native/libffi/include -Iinclude -I/job/build/src/jna/native/libffi/src -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -MT src/x86/win64.lo -MD -MP -MF src/x86/.deps/win64.Tpo -c /job/build/src/jna/native/libffi/src/x86/win64.S  -fPIC -DPIC -o src/x86/win64.o
+/bin/bash ./libtool  --tag=CC   --mode=link gcc -std=gnu99  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions   -o libffi_convenience.la  src/prep_cif.lo src/types.lo src/raw_api.lo src/java_raw_api.lo src/closures.lo src/tramp.lo   src/x86/ffi64.lo src/x86/unix64.lo src/x86/ffiw64.lo src/x86/win64.lo 
+/bin/bash ./libtool  --tag=CC   --mode=link gcc -std=gnu99  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -no-undefined -version-info `grep -v '^#' /job/build/src/jna/native/libffi/libtool-version`     -o libffi.la -rpath /usr/local/lib/../lib src/prep_cif.lo src/types.lo src/raw_api.lo src/java_raw_api.lo src/closures.lo src/tramp.lo  src/x86/ffi64.lo src/x86/unix64.lo src/x86/ffiw64.lo src/x86/win64.lo 
+libtool: link: ar cr .libs/libffi_convenience.a  src/prep_cif.o src/types.o src/raw_api.o src/java_raw_api.o src/closures.o src/tramp.o src/x86/ffi64.o src/x86/unix64.o src/x86/ffiw64.o src/x86/win64.o
+libtool: link: ar cr .libs/libffi.a  src/prep_cif.o src/types.o src/raw_api.o src/java_raw_api.o src/closures.o src/tramp.o src/x86/ffi64.o src/x86/unix64.o src/x86/ffiw64.o src/x86/win64.o
+libtool: link: ranlib .libs/libffi.a
+libtool: link: ranlib .libs/libffi_convenience.a
+libtool: link: ( cd ".libs" && rm -f "libffi_convenience.la" && ln -s "../libffi_convenience.la" "libffi_convenience.la" )
+libtool: link: ( cd ".libs" && rm -f "libffi.la" && ln -s "../libffi.la" "libffi.la" )
+make[3]: Leaving directory `/job/build/src/jna/build/patched/libffi'
+make[2]: Leaving directory `/job/build/src/jna/build/patched/libffi'
+make[1]: Leaving directory `/job/build/src/jna/build/patched/libffi'
+gcc -W -Wall -Wno-unused -Wno-parentheses -fPIC  -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -D_REENTRANT -DHAVE_PROTECTION -I"/job/build/jna-jdk/include" -I"/job/build/jna-jdk/include/linux" -I"/job/build/src/jna/build/headers" -I/job/build/src/jna/build/patched/libffi/include -DJNA_JNI_VERSION='"7.0.4"' -DCHECKSUM='"5fb98531302accd485c534c452dd952a"'  -c dispatch.c -o /job/build/src/jna/build/patched/dispatch.o
+gcc -W -Wall -Wno-unused -Wno-parentheses -fPIC  -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -D_REENTRANT -DHAVE_PROTECTION -I"/job/build/jna-jdk/include" -I"/job/build/jna-jdk/include/linux" -I"/job/build/src/jna/build/headers" -I/job/build/src/jna/build/patched/libffi/include -DJNA_JNI_VERSION='"7.0.4"' -DCHECKSUM='"5fb98531302accd485c534c452dd952a"'  -c callback.c -o /job/build/src/jna/build/patched/callback.o
+gcc -W -Wall -Wno-unused -Wno-parentheses -fPIC  -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -D_REENTRANT -DHAVE_PROTECTION -I"/job/build/jna-jdk/include" -I"/job/build/jna-jdk/include/linux" -I"/job/build/src/jna/build/headers" -I/job/build/src/jna/build/patched/libffi/include -DJNA_JNI_VERSION='"7.0.4"' -DCHECKSUM='"5fb98531302accd485c534c452dd952a"'  -c testlib.c -o /job/build/src/jna/build/patched/testlib.o
+testlib.c: In function 'returnLastElementOfComponentsDSDAL':
+testlib.c:1094: warning: 'result.t3[3u]' is used uninitialized in this function
+testlib.c:1094: warning: 'result.t3[2u]' is used uninitialized in this function
+testlib.c:1094: warning: 'result.t3[1u]' is used uninitialized in this function
+testlib.c:1094: warning: 'result.t3[0u]' is used uninitialized in this function
+testlib.c:1094: warning: 'result.t2[2u]' is used uninitialized in this function
+testlib.c:1094: warning: 'result.t2[1u]' is used uninitialized in this function
+testlib.c:1094: warning: 'result.t2[0u]' is used uninitialized in this function
+testlib.c:1094: warning: 'result.t1[1u]' is used uninitialized in this function
+testlib.c:1094: warning: 'result.t1[0u]' is used uninitialized in this function
+gcc -W -Wall -Wno-unused -Wno-parentheses -fPIC  -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -D_REENTRANT -DHAVE_PROTECTION -I"/job/build/jna-jdk/include" -I"/job/build/jna-jdk/include/linux" -I"/job/build/src/jna/build/headers" -I/job/build/src/jna/build/patched/libffi/include -DJNA_JNI_VERSION='"7.0.4"' -DCHECKSUM='"5fb98531302accd485c534c452dd952a"'  -c testlib2.c -o /job/build/src/jna/build/patched/testlib2.o
+gcc -o /job/build/src/jna/build/patched/libtestlib.so -shared -static-libgcc -Wl,-soname,/job/build/src/jna/build/patched/libtestlib.so,-Bsymbolic /job/build/src/jna/build/patched/testlib.o 
+gcc -o /job/build/src/jna/build/patched/libtestlib2.so -shared -static-libgcc -Wl,-soname,/job/build/src/jna/build/patched/libtestlib2.so,-Bsymbolic /job/build/src/jna/build/patched/testlib2.o /job/build/src/jna/build/patched/libtestlib.so 
+gcc -o /job/build/src/jna/build/patched/libjnidispatch.so -shared -static-libgcc -Wl,-soname,/job/build/src/jna/build/patched/libjnidispatch.so,-Bsymbolic -Wl,-z,relro,-z,now /job/build/src/jna/build/patched/dispatch.o /job/build/src/jna/build/patched/callback.o  /job/build/src/jna/build/patched/libffi/.libs/libffi.a 
+strip -x /job/build/src/jna/build/patched/libjnidispatch.so
+make: Leaving directory `/job/build/src/jna/native'

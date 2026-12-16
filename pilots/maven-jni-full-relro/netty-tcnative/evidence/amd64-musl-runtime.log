@@ -1,0 +1,174 @@
+(1/6) Installing libgcc (15.2.0-r5)
+(2/6) Installing jansson (2.15.0-r0)
+(3/6) Installing libstdc++ (15.2.0-r5)
+(4/6) Installing zstd-libs (1.6.0-r1)
+(5/6) Installing binutils (2.45.1-r1)
+(6/6) Installing .elftools (20261216.212013)
+Executing busybox-1.37.0-r31.trigger
+OK: 375.1 MiB in 35 packages
+
+NETTY alpine-nolibgcc stock
+e75299015035b0e4f1006c9770b2085be755d1303f93b2bbc01070ec3baeaacc  /job/build/out/netty-amd64-stock/netty-tcnative-boringssl-static-2.0.87.Final-linux-x86_64.jar
+==================================================================
+ arch     : x86_64  (linux-x86_64)
+ variant  : alpine-nolibgcc
+ libc     : musl: the musl c library (libc) implementation
+ compat   : libgcc libstdc++ 
+ java     : openjdk version "21.0.13.1" 2026-11-17 LTS
+ jar      : netty-tcnative-boringssl-static-2.0.87.Final-linux-x86_64.jar
+==================================================================
+-- ldd
+   	/lib/ld-musl-x86_64.so.1 (0x7932ddc2c000)
+   	librt.so.1 => /lib/ld-musl-x86_64.so.1 (0x7932ddc2c000)
+   	libpthread.so.0 => /lib/ld-musl-x86_64.so.1 (0x7932ddc2c000)
+   	libdl.so.2 => /lib/ld-musl-x86_64.so.1 (0x7932ddc2c000)
+   	libc.so.6 => /lib/ld-musl-x86_64.so.1 (0x7932ddc2c000)
+-- DT_NEEDED
+   ok        librt.so.1 (musl-reserved)
+   ok        libpthread.so.0 (musl-reserved)
+   ok        libdl.so.2 (musl-reserved)
+   ok        libc.so.6 (musl-reserved)
+-- undefined GLOBAL symbols not exported by anything installed
+   none
+-- dropping ELF tools so the runtime checks see no libgcc
+   compat now: 
+   ok: /usr/lib/libgcc_s.so.1 is absent
+   ok: /usr/lib/libstdc++.so.6 is absent
+-- load and initialize
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	init	PASS	ssl=BoringSSL
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	init	PASS	ssl=BoringSSL
+   RESULT	context	PASS	SSLContext and memory BIO constructed
+------------------------------------------------------------------
+musl-verify: PASS on x86_64/alpine-nolibgcc
+NETTY alpine-nolibgcc stock LOAD STATUS 0
+(1/6) Installing libgcc (15.2.0-r5)
+(2/6) Installing jansson (2.15.0-r0)
+(3/6) Installing libstdc++ (15.2.0-r5)
+(4/6) Installing zstd-libs (1.6.0-r1)
+(5/6) Installing binutils (2.45.1-r1)
+(6/6) Installing .elftools (20261216.212016)
+Executing busybox-1.37.0-r31.trigger
+OK: 375.1 MiB in 35 packages
+
+NETTY alpine-nolibgcc patched
+86af4d8b7be78a24523d11e7616b709ed4bd741f9e9a3f41483c2d821eb23edc  /job/build/out/netty-amd64-patched/netty-tcnative-boringssl-static-2.0.87.Final-linux-x86_64.jar
+==================================================================
+ arch     : x86_64  (linux-x86_64)
+ variant  : alpine-nolibgcc
+ libc     : musl: the musl c library (libc) implementation
+ compat   : libgcc libstdc++ 
+ java     : openjdk version "21.0.13.1" 2026-11-17 LTS
+ jar      : netty-tcnative-boringssl-static-2.0.87.Final-linux-x86_64.jar
+==================================================================
+-- ldd
+   	/lib/ld-musl-x86_64.so.1 (0x76be74ae0000)
+   	librt.so.1 => /lib/ld-musl-x86_64.so.1 (0x76be74ae0000)
+   	libpthread.so.0 => /lib/ld-musl-x86_64.so.1 (0x76be74ae0000)
+   	libdl.so.2 => /lib/ld-musl-x86_64.so.1 (0x76be74ae0000)
+   	libc.so.6 => /lib/ld-musl-x86_64.so.1 (0x76be74ae0000)
+-- DT_NEEDED
+   ok        librt.so.1 (musl-reserved)
+   ok        libpthread.so.0 (musl-reserved)
+   ok        libdl.so.2 (musl-reserved)
+   ok        libc.so.6 (musl-reserved)
+-- undefined GLOBAL symbols not exported by anything installed
+   none
+-- dropping ELF tools so the runtime checks see no libgcc
+   compat now: 
+   ok: /usr/lib/libgcc_s.so.1 is absent
+   ok: /usr/lib/libstdc++.so.6 is absent
+-- load and initialize
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	init	PASS	ssl=BoringSSL
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	init	PASS	ssl=BoringSSL
+   RESULT	context	PASS	SSLContext and memory BIO constructed
+------------------------------------------------------------------
+musl-verify: PASS on x86_64/alpine-nolibgcc
+NETTY alpine-nolibgcc patched LOAD STATUS 0
+(1/3) Installing musl-obstack (1.2.3-r2)
+(2/3) Installing libucontext (1.5.1-r0)
+(3/3) Installing gcompat (1.1.0-r4)
+OK: 361.6 MiB in 32 packages
+(1/6) Installing libgcc (15.2.0-r5)
+(2/6) Installing jansson (2.15.0-r0)
+(3/6) Installing libstdc++ (15.2.0-r5)
+(4/6) Installing zstd-libs (1.6.0-r1)
+(5/6) Installing binutils (2.45.1-r1)
+(6/6) Installing .elftools (20261216.212020)
+Executing busybox-1.37.0-r31.trigger
+OK: 375.3 MiB in 38 packages
+
+NETTY alpine-gcompat stock
+e75299015035b0e4f1006c9770b2085be755d1303f93b2bbc01070ec3baeaacc  /job/build/out/netty-amd64-stock/netty-tcnative-boringssl-static-2.0.87.Final-linux-x86_64.jar
+==================================================================
+ arch     : x86_64  (linux-x86_64)
+ variant  : alpine-gcompat
+ libc     : musl: the musl c library (libc) implementation
+ compat   : gcompat libgcc libstdc++ 
+ java     : openjdk version "21.0.13.1" 2026-11-17 LTS
+ jar      : netty-tcnative-boringssl-static-2.0.87.Final-linux-x86_64.jar
+==================================================================
+-- ldd
+   	/lib/ld-musl-x86_64.so.1 (0x75bcdeaac000)
+   	librt.so.1 => /lib/ld-musl-x86_64.so.1 (0x75bcdeaac000)
+   	libpthread.so.0 => /lib/ld-musl-x86_64.so.1 (0x75bcdeaac000)
+   	libdl.so.2 => /lib/ld-musl-x86_64.so.1 (0x75bcdeaac000)
+   	libc.so.6 => /lib/ld-musl-x86_64.so.1 (0x75bcdeaac000)
+-- DT_NEEDED
+   ok        librt.so.1 (musl-reserved)
+   ok        libpthread.so.0 (musl-reserved)
+   ok        libdl.so.2 (musl-reserved)
+   ok        libc.so.6 (musl-reserved)
+-- undefined GLOBAL symbols not exported by anything installed
+   none
+-- load and initialize
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	init	PASS	ssl=BoringSSL
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	init	PASS	ssl=BoringSSL
+   RESULT	context	PASS	SSLContext and memory BIO constructed
+------------------------------------------------------------------
+musl-verify: PASS on x86_64/alpine-gcompat
+NETTY alpine-gcompat stock LOAD STATUS 0
+(1/1) Upgrading .elftools (20261216.212020 -> 20261216.212023)
+OK: 375.3 MiB in 38 packages
+
+NETTY alpine-gcompat patched
+86af4d8b7be78a24523d11e7616b709ed4bd741f9e9a3f41483c2d821eb23edc  /job/build/out/netty-amd64-patched/netty-tcnative-boringssl-static-2.0.87.Final-linux-x86_64.jar
+==================================================================
+ arch     : x86_64  (linux-x86_64)
+ variant  : alpine-gcompat
+ libc     : musl: the musl c library (libc) implementation
+ compat   : gcompat libgcc libstdc++ 
+ java     : openjdk version "21.0.13.1" 2026-11-17 LTS
+ jar      : netty-tcnative-boringssl-static-2.0.87.Final-linux-x86_64.jar
+==================================================================
+-- ldd
+   	/lib/ld-musl-x86_64.so.1 (0x73d2e9a93000)
+   	librt.so.1 => /lib/ld-musl-x86_64.so.1 (0x73d2e9a93000)
+   	libpthread.so.0 => /lib/ld-musl-x86_64.so.1 (0x73d2e9a93000)
+   	libdl.so.2 => /lib/ld-musl-x86_64.so.1 (0x73d2e9a93000)
+   	libc.so.6 => /lib/ld-musl-x86_64.so.1 (0x73d2e9a93000)
+-- DT_NEEDED
+   ok        librt.so.1 (musl-reserved)
+   ok        libpthread.so.0 (musl-reserved)
+   ok        libdl.so.2 (musl-reserved)
+   ok        libc.so.6 (musl-reserved)
+-- undefined GLOBAL symbols not exported by anything installed
+   none
+-- load and initialize
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	init	PASS	ssl=BoringSSL
+   RESULT	load	PASS	System.load ok: libnetty_tcnative_linux_x86_64.so
+   RESULT	init	PASS	ssl=BoringSSL
+   RESULT	context	PASS	SSLContext and memory BIO constructed
+------------------------------------------------------------------
+musl-verify: PASS on x86_64/alpine-gcompat
+NETTY alpine-gcompat patched LOAD STATUS 0

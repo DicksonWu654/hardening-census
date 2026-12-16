@@ -1,0 +1,20 @@
+exports identical across published, stock and patched (128)
+imports identical across published, stock and patched (12)
+52fa15519e0193703e715aaa4f5fdef1e2aee948e546661143edf808b59b71b1  build/out/lz4-aarch64-published.so
+  GNU_RELRO      0x01fdd8 0x000000000002fdd8 0x000000000002fdd8 0x000228 0x000228 R   0x1
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-aarch64.so.1]
+GLIBC_2.17
+52fa15519e0193703e715aaa4f5fdef1e2aee948e546661143edf808b59b71b1  build/out/lz4-aarch64-stock.so
+  GNU_RELRO      0x01fdd8 0x000000000002fdd8 0x000000000002fdd8 0x000228 0x000228 R   0x1
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-aarch64.so.1]
+GLIBC_2.17
+b4e9aaa8412416ce29a7c8674570fd3820c3d50a7f3a11664f66b57d8d09e5aa  build/out/lz4-aarch64-patched.so
+  GNU_RELRO      0x01fc38 0x000000000002fc38 0x000000000002fc38 0x0003c8 0x0003c8 R   0x1
+ 0x000000000000001e (FLAGS)              BIND_NOW
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-aarch64.so.1]
+GLIBC_2.17

@@ -1,0 +1,13 @@
+APR 1.7.6 configure result in the CentOS 7 Arm cross-build
+ac_cv_func_pthread_rwlock_init=no
+/* #undef HAVE_PTHREAD_RWLOCKS */
+APR 1.7.6 runtime behavior when read-write locks are disabled
+#else  /* HAVE_PTHREAD_RWLOCKS */
+
+APR_DECLARE(apr_status_t) apr_thread_rwlock_create(apr_thread_rwlock_t **rwlock,
+                                                   apr_pool_t *pool)
+{
+    return APR_ENOTIMPL;
+}
+
+APR_DECLARE(apr_status_t) apr_thread_rwlock_rdlock(apr_thread_rwlock_t *rwlock)

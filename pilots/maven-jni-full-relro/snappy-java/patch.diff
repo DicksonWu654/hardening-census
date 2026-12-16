@@ -1,0 +1,22 @@
+From e248d94ba0b2e2a6baf5f19c72eeeb0b936e36c3 Mon Sep 17 00:00:00 2001
+From: Dickson <dickson.wu654@gmail.com>
+Date: Wed, 16 Dec 2026 19:43:39 +0000
+Subject: [PATCH] Enable full RELRO for Linux x86_64 JNI
+
+---
+ Makefile.common | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/Makefile.common b/Makefile.common
+index e0c7011..eef28cf 100755
+--- a/Makefile.common
++++ b/Makefile.common
+@@ -98,7 +98,7 @@ ifeq ($(IBM_JDK_7),)
+ else
+   Linux-x86_64_CXXFLAGS  := -include $(IBM_JDK_LIB)/jni_md.h -include $(IBM_JDK_LIB)/jniport.h -I$(JAVA_HOME)/include -O2 -fPIC -fvisibility=hidden -m64 -std=c++11
+ endif
+-Linux-x86_64_LINKFLAGS := -shared -static-libgcc -static-libstdc++
++Linux-x86_64_LINKFLAGS := -shared -static-libgcc -static-libstdc++ -Wl,-z,relro,-z,now
+ Linux-x86_64_LIBNAME   := libsnappyjava.so
+ Linux-x86_64_SNAPPY_FLAGS  :=
+ 

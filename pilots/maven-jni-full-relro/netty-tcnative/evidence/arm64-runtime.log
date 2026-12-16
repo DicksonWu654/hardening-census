@@ -1,0 +1,635 @@
+Get:1 http://deb.debian.org/debian trixie InRelease [140 kB]
+Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1108 B]
+Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [331 kB]
+Fetched 10.2 MB in 1s (11.9 MB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Suggested packages:
+  zip
+Recommended packages:
+  qemu-user-binfmt
+The following NEW packages will be installed:
+  qemu-user unzip xz-utils
+0 upgraded, 3 newly installed, 0 to remove and 7 not upgraded.
+Need to get 71.9 MB of archives.
+After this operation, 478 MB of additional disk space will be used.
+Get:1 http://deb.debian.org/debian trixie/main amd64 xz-utils amd64 5.8.1-1+deb13u2 [660 kB]
+Get:2 http://deb.debian.org/debian trixie/main amd64 qemu-user amd64 1:10.0.13+ds-0+deb13u1 [71.1 MB]
+Get:3 http://deb.debian.org/debian trixie/main amd64 unzip amd64 6.0-29+deb13u1 [173 kB]
+Fetched 71.9 MB in 1s (52.2 MB/s)
+Selecting previously unselected package xz-utils.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 4950 files and directories currently installed.)
+Preparing to unpack .../xz-utils_5.8.1-1+deb13u2_amd64.deb ...
+Unpacking xz-utils (5.8.1-1+deb13u2) ...
+Selecting previously unselected package qemu-user.
+Preparing to unpack .../qemu-user_1%3a10.0.13+ds-0+deb13u1_amd64.deb ...
+Unpacking qemu-user (1:10.0.13+ds-0+deb13u1) ...
+Selecting previously unselected package unzip.
+Preparing to unpack .../unzip_6.0-29+deb13u1_amd64.deb ...
+Unpacking unzip (6.0-29+deb13u1) ...
+Setting up unzip (6.0-29+deb13u1) ...
+Setting up qemu-user (1:10.0.13+ds-0+deb13u1) ...
+Setting up xz-utils (5.8.1-1+deb13u2) ...
+update-alternatives: using /usr/bin/xz to provide /usr/bin/lzma (lzma) in auto mode
+qemu-aarch64 version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+
+RUNTIME glibc
+openjdk version "1.8.0_514"
+OpenJDK Runtime Environment (Zulu 8.98.0.201-CA-linux-aarch64) (build 1.8.0_514-b01)
+OpenJDK 64-Bit Server VM (Zulu 8.98.0.201-CA-linux-aarch64) (build 25.514-b01, mixed mode)
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+
+ARM64 glibc stock boringssl-static
+bd5fcbe3d680415027d064ef4df1d2592ec5452f1f6ad0fa9973a71ac454addb  /job/build/out/netty-arm64-stock/netty-tcnative-boringssl-static-2.0.87.Final-linux-aarch_64.jar
+190de2d54ad958a6bf86f8697b8ff23921099920a2b1ea8820d5435017e0fc76  /runner/stock-boringssl-static/classes/META-INF/native/linux64/libnetty_tcnative.so
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	context	PASS	SSLContext and memory BIO constructed
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+
+Thanks for using JUnit! Support its development at https://junit.org/sponsoring
+
+
+Test run finished after 1899 ms
+[         7 containers found      ]
+[         0 containers skipped    ]
+[         7 containers started    ]
+[         0 containers aborted    ]
+[         7 containers successful ]
+[         0 containers failed     ]
+[        13 tests found           ]
+[         0 tests skipped         ]
+[        13 tests started         ]
+[         0 tests aborted         ]
+[        13 tests successful      ]
+[         0 tests failed          ]
+
+
+ARM64 glibc stock openssl-dynamic
+a8bba82b3611ae39ca9e39d89bc90c962a15fd8a53cf2ac1e1d17e47a1c5d10a  /job/build/out/netty-arm64-stock/netty-tcnative-2.0.87.Final-linux-aarch_64.jar
+3d5dc97be57d0cbef979354700d99acf45500db7b419246e3d351ecb7560a571  /runner/stock-openssl-dynamic/classes/META-INF/native/linux64/libnetty_tcnative.so
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=OpenSSL 3.6.1 27 Jan 2026
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=OpenSSL 3.6.1 27 Jan 2026
+RESULT	context	FAIL	Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+
+Thanks for using JUnit! Support its development at https://junit.org/sponsoring
+
+
+Failures (12):
+  JUnit Jupiter:ParseX509ChainTest:testNonCertificateBlocksAreNotAddedToTheChain()
+    MethodSource [className = 'io.netty.internal.tcnative.ParseX509ChainTest', methodName = 'testNonCertificateBlocksAreNotAddedToTheChain', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.ParseX509ChainTest.handshakeAndGetPeerCertChain(ParseX509ChainTest.java:99)
+       io.netty.internal.tcnative.ParseX509ChainTest.testNonCertificateBlocksAreNotAddedToTheChain(ParseX509ChainTest.java:88)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:AlpnProtosTest:testOversizedNpnProtocolIsSkipped()
+    MethodSource [className = 'io.netty.internal.tcnative.AlpnProtosTest', methodName = 'testOversizedNpnProtocolIsSkipped', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.AlpnProtosTest.newServerContext(AlpnProtosTest.java:165)
+       io.netty.internal.tcnative.AlpnProtosTest.testOversizedNpnProtocolIsSkipped(AlpnProtosTest.java:149)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:AlpnProtosTest:testOversizedAlpnProtocolIsSkipped()
+    MethodSource [className = 'io.netty.internal.tcnative.AlpnProtosTest', methodName = 'testOversizedAlpnProtocolIsSkipped', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.AlpnProtosTest.newServerContext(AlpnProtosTest.java:165)
+       io.netty.internal.tcnative.AlpnProtosTest.testOversizedAlpnProtocolIsSkipped(AlpnProtosTest.java:89)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:AlpnProtosTest:testEmptyAlpnProtocolIsSkipped()
+    MethodSource [className = 'io.netty.internal.tcnative.AlpnProtosTest', methodName = 'testEmptyAlpnProtocolIsSkipped', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.AlpnProtosTest.newServerContext(AlpnProtosTest.java:165)
+       io.netty.internal.tcnative.AlpnProtosTest.testEmptyAlpnProtocolIsSkipped(AlpnProtosTest.java:110)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:AlpnProtosTest:testMaxLengthAlpnProtocolIsNegotiated()
+    MethodSource [className = 'io.netty.internal.tcnative.AlpnProtosTest', methodName = 'testMaxLengthAlpnProtocolIsNegotiated', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.AlpnProtosTest.newServerContext(AlpnProtosTest.java:165)
+       io.netty.internal.tcnative.AlpnProtosTest.testMaxLengthAlpnProtocolIsNegotiated(AlpnProtosTest.java:130)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:KeyLogCallbackTest:testExceptionInKeyLogCallbackIsIgnored()
+    MethodSource [className = 'io.netty.internal.tcnative.KeyLogCallbackTest', methodName = 'testExceptionInKeyLogCallbackIsIgnored', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.KeyLogCallbackTest.newServerContext(KeyLogCallbackTest.java:259)
+       io.netty.internal.tcnative.KeyLogCallbackTest.testExceptionInKeyLogCallbackIsIgnored(KeyLogCallbackTest.java:220)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:KeyLogCallbackTest:testReplaceKeyLogCallback()
+    MethodSource [className = 'io.netty.internal.tcnative.KeyLogCallbackTest', methodName = 'testReplaceKeyLogCallback', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.KeyLogCallbackTest.newServerContext(KeyLogCallbackTest.java:259)
+       io.netty.internal.tcnative.KeyLogCallbackTest.testReplaceKeyLogCallback(KeyLogCallbackTest.java:138)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:KeyLogCallbackTest:testKeyLogTls12()
+    MethodSource [className = 'io.netty.internal.tcnative.KeyLogCallbackTest', methodName = 'testKeyLogTls12', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.KeyLogCallbackTest.newServerContext(KeyLogCallbackTest.java:259)
+       io.netty.internal.tcnative.KeyLogCallbackTest.testKeyLogTls12(KeyLogCallbackTest.java:170)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:KeyLogCallbackTest:testKeyLogTls13()
+    MethodSource [className = 'io.netty.internal.tcnative.KeyLogCallbackTest', methodName = 'testKeyLogTls13', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.KeyLogCallbackTest.newServerContext(KeyLogCallbackTest.java:259)
+       io.netty.internal.tcnative.KeyLogCallbackTest.testKeyLogTls13(KeyLogCallbackTest.java:194)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:KeyLogCallbackTest:testClearKeyLogCallback()
+    MethodSource [className = 'io.netty.internal.tcnative.KeyLogCallbackTest', methodName = 'testClearKeyLogCallback', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.KeyLogCallbackTest.testClearKeyLogCallback(KeyLogCallbackTest.java:105)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+       [...]
+  JUnit Jupiter:KeyLogCallbackTest:testSetKeyLogCallback()
+    MethodSource [className = 'io.netty.internal.tcnative.KeyLogCallbackTest', methodName = 'testSetKeyLogCallback', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.KeyLogCallbackTest.testSetKeyLogCallback(KeyLogCallbackTest.java:95)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+       [...]
+  JUnit Jupiter:KeyLogCallbackTest:testClearedKeyLogCallbackIsNotCalled()
+    MethodSource [className = 'io.netty.internal.tcnative.KeyLogCallbackTest', methodName = 'testClearedKeyLogCallbackIsNotCalled', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.KeyLogCallbackTest.newServerContext(KeyLogCallbackTest.java:259)
+       io.netty.internal.tcnative.KeyLogCallbackTest.testClearedKeyLogCallbackIsNotCalled(KeyLogCallbackTest.java:119)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+
+Test run finished after 1791 ms
+[         7 containers found      ]
+[         0 containers skipped    ]
+[         7 containers started    ]
+[         0 containers aborted    ]
+[         7 containers successful ]
+[         0 containers failed     ]
+[        14 tests found           ]
+[         0 tests skipped         ]
+[        14 tests started         ]
+[         0 tests aborted         ]
+[         2 tests successful      ]
+[        12 tests failed          ]
+
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+
+ARM64 glibc patched boringssl-static
+69ccb608953f6cc2a279b9c83c6b0a167a221b97eac0023f8c043d9776c9a290  /job/build/out/netty-arm64-patched/netty-tcnative-boringssl-static-2.0.87.Final-linux-aarch_64.jar
+ae70df98eb11173a4282df73139ff2b13654d33fd6cbaf0ba3800e9084dd0311  /runner/patched-boringssl-static/classes/META-INF/native/linux64/libnetty_tcnative.so
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	context	PASS	SSLContext and memory BIO constructed
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+
+Thanks for using JUnit! Support its development at https://junit.org/sponsoring
+
+
+Test run finished after 2127 ms
+[         7 containers found      ]
+[         0 containers skipped    ]
+[         7 containers started    ]
+[         0 containers aborted    ]
+[         7 containers successful ]
+[         0 containers failed     ]
+[        13 tests found           ]
+[         0 tests skipped         ]
+[        13 tests started         ]
+[         0 tests aborted         ]
+[        13 tests successful      ]
+[         0 tests failed          ]
+
+
+ARM64 glibc patched openssl-dynamic
+c04b86409b0a5f52683d2d16791a924d09d195cfe1edb8274ded7233c1869bf5  /job/build/out/netty-arm64-patched/netty-tcnative-2.0.87.Final-linux-aarch_64.jar
+1749f8e60ed1e2227ceba1d16f1d25cba55cd70bbf345c4f0b0f423908e4344d  /runner/patched-openssl-dynamic/classes/META-INF/native/linux64/libnetty_tcnative.so
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=OpenSSL 3.6.1 27 Jan 2026
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=OpenSSL 3.6.1 27 Jan 2026
+RESULT	context	FAIL	Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+
+Thanks for using JUnit! Support its development at https://junit.org/sponsoring
+
+
+Failures (12):
+  JUnit Jupiter:ParseX509ChainTest:testNonCertificateBlocksAreNotAddedToTheChain()
+    MethodSource [className = 'io.netty.internal.tcnative.ParseX509ChainTest', methodName = 'testNonCertificateBlocksAreNotAddedToTheChain', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.ParseX509ChainTest.handshakeAndGetPeerCertChain(ParseX509ChainTest.java:99)
+       io.netty.internal.tcnative.ParseX509ChainTest.testNonCertificateBlocksAreNotAddedToTheChain(ParseX509ChainTest.java:88)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:AlpnProtosTest:testOversizedNpnProtocolIsSkipped()
+    MethodSource [className = 'io.netty.internal.tcnative.AlpnProtosTest', methodName = 'testOversizedNpnProtocolIsSkipped', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.AlpnProtosTest.newServerContext(AlpnProtosTest.java:165)
+       io.netty.internal.tcnative.AlpnProtosTest.testOversizedNpnProtocolIsSkipped(AlpnProtosTest.java:149)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:AlpnProtosTest:testOversizedAlpnProtocolIsSkipped()
+    MethodSource [className = 'io.netty.internal.tcnative.AlpnProtosTest', methodName = 'testOversizedAlpnProtocolIsSkipped', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.AlpnProtosTest.newServerContext(AlpnProtosTest.java:165)
+       io.netty.internal.tcnative.AlpnProtosTest.testOversizedAlpnProtocolIsSkipped(AlpnProtosTest.java:89)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:AlpnProtosTest:testEmptyAlpnProtocolIsSkipped()
+    MethodSource [className = 'io.netty.internal.tcnative.AlpnProtosTest', methodName = 'testEmptyAlpnProtocolIsSkipped', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.AlpnProtosTest.newServerContext(AlpnProtosTest.java:165)
+       io.netty.internal.tcnative.AlpnProtosTest.testEmptyAlpnProtocolIsSkipped(AlpnProtosTest.java:110)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:AlpnProtosTest:testMaxLengthAlpnProtocolIsNegotiated()
+    MethodSource [className = 'io.netty.internal.tcnative.AlpnProtosTest', methodName = 'testMaxLengthAlpnProtocolIsNegotiated', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.AlpnProtosTest.newServerContext(AlpnProtosTest.java:165)
+       io.netty.internal.tcnative.AlpnProtosTest.testMaxLengthAlpnProtocolIsNegotiated(AlpnProtosTest.java:130)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:KeyLogCallbackTest:testExceptionInKeyLogCallbackIsIgnored()
+    MethodSource [className = 'io.netty.internal.tcnative.KeyLogCallbackTest', methodName = 'testExceptionInKeyLogCallbackIsIgnored', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.KeyLogCallbackTest.newServerContext(KeyLogCallbackTest.java:259)
+       io.netty.internal.tcnative.KeyLogCallbackTest.testExceptionInKeyLogCallbackIsIgnored(KeyLogCallbackTest.java:220)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:KeyLogCallbackTest:testReplaceKeyLogCallback()
+    MethodSource [className = 'io.netty.internal.tcnative.KeyLogCallbackTest', methodName = 'testReplaceKeyLogCallback', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.KeyLogCallbackTest.newServerContext(KeyLogCallbackTest.java:259)
+       io.netty.internal.tcnative.KeyLogCallbackTest.testReplaceKeyLogCallback(KeyLogCallbackTest.java:138)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:KeyLogCallbackTest:testKeyLogTls12()
+    MethodSource [className = 'io.netty.internal.tcnative.KeyLogCallbackTest', methodName = 'testKeyLogTls12', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.KeyLogCallbackTest.newServerContext(KeyLogCallbackTest.java:259)
+       io.netty.internal.tcnative.KeyLogCallbackTest.testKeyLogTls12(KeyLogCallbackTest.java:170)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:KeyLogCallbackTest:testKeyLogTls13()
+    MethodSource [className = 'io.netty.internal.tcnative.KeyLogCallbackTest', methodName = 'testKeyLogTls13', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.KeyLogCallbackTest.newServerContext(KeyLogCallbackTest.java:259)
+       io.netty.internal.tcnative.KeyLogCallbackTest.testKeyLogTls13(KeyLogCallbackTest.java:194)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+  JUnit Jupiter:KeyLogCallbackTest:testClearKeyLogCallback()
+    MethodSource [className = 'io.netty.internal.tcnative.KeyLogCallbackTest', methodName = 'testClearKeyLogCallback', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.KeyLogCallbackTest.testClearKeyLogCallback(KeyLogCallbackTest.java:105)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+       [...]
+  JUnit Jupiter:KeyLogCallbackTest:testSetKeyLogCallback()
+    MethodSource [className = 'io.netty.internal.tcnative.KeyLogCallbackTest', methodName = 'testSetKeyLogCallback', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.KeyLogCallbackTest.testSetKeyLogCallback(KeyLogCallbackTest.java:95)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+       [...]
+  JUnit Jupiter:KeyLogCallbackTest:testClearedKeyLogCallbackIsNotCalled()
+    MethodSource [className = 'io.netty.internal.tcnative.KeyLogCallbackTest', methodName = 'testClearedKeyLogCallbackIsNotCalled', methodParameterTypes = '']
+    => java.lang.Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+       io.netty.internal.tcnative.SSLContext.make(Native Method)
+       io.netty.internal.tcnative.KeyLogCallbackTest.newServerContext(KeyLogCallbackTest.java:259)
+       io.netty.internal.tcnative.KeyLogCallbackTest.testClearedKeyLogCallbackIsNotCalled(KeyLogCallbackTest.java:119)
+       sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+       sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+       sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+       java.lang.reflect.Method.invoke(Method.java:498)
+       org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+       org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+       org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+       [...]
+
+Test run finished after 1977 ms
+[         7 containers found      ]
+[         0 containers skipped    ]
+[         7 containers started    ]
+[         0 containers aborted    ]
+[         7 containers successful ]
+[         0 containers failed     ]
+[        14 tests found           ]
+[         0 tests skipped         ]
+[        14 tests started         ]
+[         0 tests aborted         ]
+[         2 tests successful      ]
+[        12 tests failed          ]
+
+
+RUNTIME bare
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Corretto-21.0.13.1.2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Corretto-21.0.13.1.2 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+
+ARM64 bare stock boringssl-static
+bd5fcbe3d680415027d064ef4df1d2592ec5452f1f6ad0fa9973a71ac454addb  /job/build/out/netty-arm64-stock/netty-tcnative-boringssl-static-2.0.87.Final-linux-aarch_64.jar
+190de2d54ad958a6bf86f8697b8ff23921099920a2b1ea8820d5435017e0fc76  /runner/stock-boringssl-static/classes/META-INF/native/linux64/libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	context	PASS	SSLContext and memory BIO constructed
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+
+ARM64 bare patched boringssl-static
+69ccb608953f6cc2a279b9c83c6b0a167a221b97eac0023f8c043d9776c9a290  /job/build/out/netty-arm64-patched/netty-tcnative-boringssl-static-2.0.87.Final-linux-aarch_64.jar
+ae70df98eb11173a4282df73139ff2b13654d33fd6cbaf0ba3800e9084dd0311  /runner/patched-boringssl-static/classes/META-INF/native/linux64/libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	context	PASS	SSLContext and memory BIO constructed
+
+RUNTIME gcompat
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Corretto-21.0.13.1.2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Corretto-21.0.13.1.2 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+/runner/alpine/lib/libgcompat.so.0
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+
+ARM64 gcompat stock boringssl-static
+bd5fcbe3d680415027d064ef4df1d2592ec5452f1f6ad0fa9973a71ac454addb  /job/build/out/netty-arm64-stock/netty-tcnative-boringssl-static-2.0.87.Final-linux-aarch_64.jar
+190de2d54ad958a6bf86f8697b8ff23921099920a2b1ea8820d5435017e0fc76  /runner/stock-boringssl-static/classes/META-INF/native/linux64/libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	context	PASS	SSLContext and memory BIO constructed
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+
+ARM64 gcompat patched boringssl-static
+69ccb608953f6cc2a279b9c83c6b0a167a221b97eac0023f8c043d9776c9a290  /job/build/out/netty-arm64-patched/netty-tcnative-boringssl-static-2.0.87.Final-linux-aarch_64.jar
+ae70df98eb11173a4282df73139ff2b13654d33fd6cbaf0ba3800e9084dd0311  /runner/patched-boringssl-static/classes/META-INF/native/linux64/libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	context	PASS	SSLContext and memory BIO constructed

@@ -1,0 +1,32 @@
+qemu-aarch64 version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+#define HAVE_PTHREAD_RWLOCKS 1
+#define HAVE_PTHREAD_RWLOCK_INIT 1
+e0ff35ccece71bdceee0e43a3c3c612f86a1c3258425872305f92660fc461dce  /runner/apr/lib/libapr-1.so.0
+RUNTIME glibc
+openjdk version "1.8.0_514"
+ARM64 glibc stock openssl-dynamic
+a8bba82b3611ae39ca9e39d89bc90c962a15fd8a53cf2ac1e1d17e47a1c5d10a  /job/build/out/netty-arm64-stock/netty-tcnative-2.0.87.Final-linux-aarch_64.jar
+3d5dc97be57d0cbef979354700d99acf45500db7b419246e3d351ecb7560a571  /runner/stock-openssl-dynamic/classes/META-INF/native/linux64/libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=OpenSSL 3.6.1 27 Jan 2026
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=OpenSSL 3.6.1 27 Jan 2026
+RESULT	context	PASS	SSLContext and memory BIO constructed
+[        14 tests found           ]
+[         0 tests skipped         ]
+[        14 tests successful      ]
+[         0 tests failed          ]
+ARM64 glibc patched openssl-dynamic
+c04b86409b0a5f52683d2d16791a924d09d195cfe1edb8274ded7233c1869bf5  /job/build/out/netty-arm64-patched/netty-tcnative-2.0.87.Final-linux-aarch_64.jar
+1749f8e60ed1e2227ceba1d16f1d25cba55cd70bbf345c4f0b0f423908e4344d  /runner/patched-openssl-dynamic/classes/META-INF/native/linux64/libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=OpenSSL 3.6.1 27 Jan 2026
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=OpenSSL 3.6.1 27 Jan 2026
+RESULT	context	PASS	SSLContext and memory BIO constructed
+[        14 tests found           ]
+[         0 tests skipped         ]
+[        14 tests successful      ]
+[         0 tests failed          ]

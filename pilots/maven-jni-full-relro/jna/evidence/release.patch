@@ -1,0 +1,21 @@
+diff --git a/native/Makefile b/native/Makefile
+index cc01b25..cabf9b7 100644
+--- a/native/Makefile
++++ b/native/Makefile
+@@ -284,6 +284,7 @@ ifeq ($(OS),linux)
+ ARCH=$(shell uname -m | sed 's/i.86/i386/g')
+ PCFLAGS+=-fPIC
+ CDEFINES+=-DHAVE_PROTECTION
++JNIDISPATCH_LDFLAGS+=-Wl,-z,relro,-z,now
+ ifeq ($(DYNAMIC_LIBFFI),true)
+ LDFLAGS+=-Wl,-soname,$@
+ else
+@@ -493,7 +494,7 @@ $(BUILD)/$(JNA_JNI_VERSION).stamp:
+ 	@touch $@
+ 
+ $(LIBRARY): $(JNIDISPATCH_OBJS) $(FFI_LIB)
+-	$(LD) $(LDFLAGS) $(JNIDISPATCH_OBJS) $(FFI_LIB) $(LIBS)
++	$(LD) $(LDFLAGS) $(JNIDISPATCH_LDFLAGS) $(JNIDISPATCH_OBJS) $(FFI_LIB) $(LIBS)
+ 	$(STRIP) $@
+ 
+ $(TESTLIB): $(BUILD)/testlib.o

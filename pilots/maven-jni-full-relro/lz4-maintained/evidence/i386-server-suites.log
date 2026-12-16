@@ -1,0 +1,556 @@
+
+LZ4 i386 stock
+f9799f82089dd0abb8636fcbd98f1cf27cdaa3509a617a4e2b2fecc2e910e9e7  target/classes/net/jpountz/util/linux/i386/liblz4-java.so
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+[INFO] Loaded 24919 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --- me.qoomon:maven-git-versioning-extension:9.12.3 [core extension] ---
+[INFO] matching ref: TAG - v1.15.0
+[INFO] ref configuration: TAG - pattern: v(?<version>.*)
+[INFO]   describeTagPattern: v(\d+\.\d+\.\d+)
+[INFO]   describeTagFirstParent: true
+[INFO]   version: ${ref.version}
+[INFO] 
+[INFO] at.yawk.lz4:lz4-java
+[INFO] set version to 1.15.0
+[INFO] 
+[INFO] 
+[INFO] ------------------------< at.yawk.lz4:lz4-java >------------------------
+[INFO] Building LZ4 Java Compression 1.15.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24919 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] --- Maven Git Versioning Extension:9.12.3:git-versioning (git-versioning) @ lz4-java ---
+[INFO] 
+[INFO] --- build-helper:3.8.0:add-source (add-extra-source-roots) @ lz4-java ---
+[INFO] Source directory: /lz4-suite/source-i386-21/src/java-unsafe added.
+[INFO] Source directory: /lz4-suite/source-i386-21/target/generated-sources/mvel added.
+[INFO] 
+[INFO] --- antrun:3.2.0:run (mvel-generate-sources) @ lz4-java ---
+[INFO] Executing tasks
+[INFO]      [java] Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+[INFO]      [java] Generating /lz4-suite/source-i386-21/target/generated-sources/mvel/net/jpountz/lz4/LZ4JavaSafeFastDecompressor.java
+[INFO]      [java] Generating /lz4-suite/source-i386-21/target/generated-sources/mvel/net/jpountz/lz4/LZ4JavaSafeSafeDecompressor.java
+[INFO]      [java] Generating /lz4-suite/source-i386-21/target/generated-sources/mvel/net/jpountz/lz4/LZ4JavaUnsafeFastDecompressor.java
+[INFO]      [java] Generating /lz4-suite/source-i386-21/target/generated-sources/mvel/net/jpountz/lz4/LZ4JavaUnsafeSafeDecompressor.java
+[INFO]      [java] Generating /lz4-suite/source-i386-21/target/generated-sources/mvel/net/jpountz/lz4/LZ4JavaSafeCompressor.java
+[INFO]      [java] Generating /lz4-suite/source-i386-21/target/generated-sources/mvel/net/jpountz/lz4/LZ4JavaUnsafeCompressor.java
+[INFO]      [java] Generating /lz4-suite/source-i386-21/target/generated-sources/mvel/net/jpountz/lz4/LZ4HCJavaSafeCompressor.java
+[INFO]      [java] Generating /lz4-suite/source-i386-21/target/generated-sources/mvel/net/jpountz/lz4/LZ4HCJavaUnsafeCompressor.java
+[INFO]      [java] Generating /lz4-suite/source-i386-21/target/generated-sources/mvel/net/jpountz/xxhash/XXHash32JavaSafe.java
+[INFO]      [java] Generating /lz4-suite/source-i386-21/target/generated-sources/mvel/net/jpountz/xxhash/XXHash32JavaUnsafe.java
+[INFO]      [java] Generating /lz4-suite/source-i386-21/target/generated-sources/mvel/net/jpountz/xxhash/XXHash64JavaSafe.java
+[INFO]      [java] Generating /lz4-suite/source-i386-21/target/generated-sources/mvel/net/jpountz/xxhash/XXHash64JavaUnsafe.java
+[INFO]      [java] Generating /lz4-suite/source-i386-21/target/generated-sources/mvel/net/jpountz/xxhash/StreamingXXHash32JavaSafe.java
+[INFO]      [java] Generating /lz4-suite/source-i386-21/target/generated-sources/mvel/net/jpountz/xxhash/StreamingXXHash32JavaUnsafe.java
+[INFO]      [java] Generating /lz4-suite/source-i386-21/target/generated-sources/mvel/net/jpountz/xxhash/StreamingXXHash64JavaSafe.java
+[INFO]      [java] Generating /lz4-suite/source-i386-21/target/generated-sources/mvel/net/jpountz/xxhash/StreamingXXHash64JavaUnsafe.java
+[INFO] Executed tasks
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ lz4-java ---
+[INFO] skip non existing resourceDirectory /lz4-suite/source-i386-21/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ lz4-java ---
+[INFO] Toolchain in maven-compiler-plugin: JDK[/lz4-suite/jdk7]
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 62 source files with javac [forked debug target 1.7] to target/classes
+[WARNING] Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+/lz4-suite/source-i386-21/src/java-unsafe/net/jpountz/util/UnsafeUtils.java:[24,16] Unsafe is internal proprietary API and may be removed in a future release
+[WARNING] /lz4-suite/source-i386-21/src/java-unsafe/net/jpountz/util/UnsafeUtils.java:[29,24] Unsafe is internal proprietary API and may be removed in a future release
+[WARNING] /lz4-suite/source-i386-21/src/java-unsafe/net/jpountz/util/UnsafeUtils.java:[39,25] Unsafe is internal proprietary API and may be removed in a future release
+[WARNING] /lz4-suite/source-i386-21/src/java-unsafe/net/jpountz/util/UnsafeUtils.java:[41,17] Unsafe is internal proprietary API and may be removed in a future release
+[INFO] /lz4-suite/source-i386-21/src/java/net/jpountz/lz4/LZ4BlockInputStream.java uses or overrides a deprecated API.
+[INFO] Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (compile-java9) @ lz4-java ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [forked debug release 9] to target/classes/META-INF/versions/9
+[INFO] 
+[INFO] --- bnd:7.5.0:bnd-process (default) @ lz4-java ---
+[WARNING] /lz4-suite/source-i386-21/lz4-java.bnd [1:0]: Unknown directive 'version:' for namespace 'net.jpountz.lz4' in 'Export-Package'. Allowed directives are [uses:,mandatory:,include:,exclude:,-import:], and 'x-*'.
+[WARNING] /lz4-suite/source-i386-21/lz4-java.bnd [1:0]: Unknown directive 'version:' for namespace 'net.jpountz.util' in 'Export-Package'. Allowed directives are [uses:,mandatory:,include:,exclude:,-import:], and 'x-*'.
+[WARNING] /lz4-suite/source-i386-21/lz4-java.bnd [1:0]: Unknown directive 'version:' for namespace 'net.jpountz.util.linux.i386' in 'Export-Package'. Allowed directives are [uses:,mandatory:,include:,exclude:,-import:], and 'x-*'.
+[WARNING] /lz4-suite/source-i386-21/lz4-java.bnd [1:0]: Unknown directive 'version:' for namespace 'net.jpountz.xxhash' in 'Export-Package'. Allowed directives are [uses:,mandatory:,include:,exclude:,-import:], and 'x-*'.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ lz4-java ---
+[INFO] Copying 16 resources from src/test-resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ lz4-java ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 25 source files with javac [forked debug release 21] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ lz4-java ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+[INFO] Running net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Tests run: 106, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 17.72 s -- in net.jpountz.lz4.LZ4BlockStreamingTest
+[INFO] Running net.jpountz.xxhash.XXHash32Test
+[WARNING] Tests run: 107, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 9.162 s -- in net.jpountz.xxhash.XXHash32Test
+[INFO] Running net.jpountz.xxhash.XXHash64Test
+[WARNING] Tests run: 87, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 18.20 s -- in net.jpountz.xxhash.XXHash64Test
+[INFO] Running net.jpountz.lz4.OverlappingMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.103 s -- in net.jpountz.lz4.OverlappingMatchTest
+[INFO] Running net.jpountz.lz4.OutOfBoundsTest
+[INFO] Tests run: 3052, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.206 s -- in net.jpountz.lz4.OutOfBoundsTest
+[INFO] Running net.jpountz.fuzz.XXHash32Test
+OpenJDK Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/tmp/byteBuddyAgent6843146744409864371.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+INFO: Loaded 771 hooks from com.code_intelligence.jazzer.runtime.TraceCmpHooks
+INFO: Loaded 5 hooks from com.code_intelligence.jazzer.runtime.TraceDivHooks
+INFO: Loaded 2 hooks from com.code_intelligence.jazzer.runtime.TraceIndirHooks
+INFO: Loaded 4 hooks from com.code_intelligence.jazzer.runtime.NativeLibHooks
+INFO: Loaded 5 hooks from com.code_intelligence.jazzer.runtime.JazzerApiHooks
+INFO: Loaded 1 hooks from com.code_intelligence.jazzer.sanitizers.BigDecimal
+INFO: Loaded 2 hooks from com.code_intelligence.jazzer.sanitizers.ClojureLangHooks
+INFO: Loaded 5 hooks from com.code_intelligence.jazzer.sanitizers.Deserialization
+INFO: Loaded 24 hooks from com.code_intelligence.jazzer.sanitizers.ExpressionLanguageInjection
+INFO: Loaded 31 hooks from com.code_intelligence.jazzer.sanitizers.FilePathTraversal
+INFO: Loaded 70 hooks from com.code_intelligence.jazzer.sanitizers.LdapInjection
+INFO: Loaded 46 hooks from com.code_intelligence.jazzer.sanitizers.NamingContextLookup
+INFO: Loaded 1 hooks from com.code_intelligence.jazzer.sanitizers.OsCommandInjection
+INFO: Loaded 48 hooks from com.code_intelligence.jazzer.sanitizers.ReflectiveCall
+INFO: Loaded 8 hooks from com.code_intelligence.jazzer.sanitizers.RegexInjection
+INFO: Loaded 16 hooks from com.code_intelligence.jazzer.sanitizers.RegexRoadblocks
+INFO: Loaded 12 hooks from com.code_intelligence.jazzer.sanitizers.ScriptEngineInjection
+[ERROR] Tests run: 6, Failures: 0, Errors: 6, Skipped: 0, Time elapsed: 2.175 s <<< FAILURE! -- in net.jpountz.fuzz.XXHash32Test
+[ERROR] net.jpountz.fuzz.XXHash32Test.native_array(FuzzedDataProvider) -- Time elapsed: 2.003 s <<< ERROR!
+org.junit.platform.commons.JUnitException: ArgumentsProvider does not override the provideArguments(ParameterDeclarations, ExtensionContext) method. Please report this issue to the maintainers of com.code_intelligence.jazzer.junit.AgentConfiguringArgumentsProvider.
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:273)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:722)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.IllegalStateException: Failed to run Agent.install
+	at com.code_intelligence.jazzer.agent.AgentInstaller.install(AgentInstaller.java:59)
+	at com.code_intelligence.jazzer.junit.FuzzTestExecutor.configureAndInstallAgent(FuzzTestExecutor.java:279)
+	at com.code_intelligence.jazzer.junit.AgentConfiguringArgumentsProvider.provideArguments(AgentConfiguringArgumentsProvider.java:46)
+	... 13 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.code_intelligence.jazzer.agent.AgentInstaller.install(AgentInstaller.java:54)
+	... 15 more
+Caused by: java.lang.UnsatisfiedLinkError: Failed to find native library 'jazzer_driver' for OS 'linux' ("Linux") and CPU 'x86_32' ("i386")
+	at com.code_intelligence.jazzer.bootstrap.com.github.fmeum.rules_jni.RulesJni.failOnNullResource(RulesJni.java:226)
+	at com.code_intelligence.jazzer.bootstrap.com.github.fmeum.rules_jni.RulesJni.loadLibrary(RulesJni.java:94)
+	at com.code_intelligence.jazzer.runtime.TraceDataFlowNativeCallbacks.<clinit>(TraceDataFlowNativeCallbacks.java:37)
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:423)
+	at java.base/java.lang.Class.forName(Class.java:414)
+	at com.code_intelligence.jazzer.api.Jazzer.<clinit>(Jazzer.java:69)
+	at com.code_intelligence.jazzer.sanitizers.ServerSideRequestForgery.<clinit>(ServerSideRequestForgery.java:43)
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:536)
+	at java.base/java.lang.Class.forName(Class.java:515)
+	at com.code_intelligence.jazzer.instrumentor.Hooks$Companion$HooksLoader.loadHooks(Hooks.kt:93)
+	at com.code_intelligence.jazzer.instrumentor.Hooks$Companion$HooksLoader.load(Hooks.kt:76)
+	at com.code_intelligence.jazzer.instrumentor.Hooks$Companion.loadHooks(Hooks.kt:68)
+	at com.code_intelligence.jazzer.agent.Agent.installInternal(Agent.kt:128)
+	at com.code_intelligence.jazzer.agent.Agent.installInternal$default(Agent.kt:38)
+	at com.code_intelligence.jazzer.agent.Agent.install(Agent.kt:35)
+	... 17 more
+
+[ERROR] net.jpountz.fuzz.XXHash32Test.safe_array(FuzzedDataProvider) -- Time elapsed: 2.008 s <<< ERROR!
+java.lang.UnsatisfiedLinkError: Failed to find native library 'jazzer_fuzzed_data_provider' for OS 'linux' ("Linux") and CPU 'x86_32' ("i386")
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.failOnNullResource(RulesJni.java:226)
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.loadLibrary(RulesJni.java:94)
+	at com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl.<clinit>(FuzzedDataProviderImpl.java:26)
+	at com.code_intelligence.jazzer.junit.SeedSerializer$FuzzedDataProviderSeedSerializer.read(SeedSerializer.java:77)
+	at com.code_intelligence.jazzer.junit.SeedArgumentsProvider.lambda$provideArguments$0(SeedArgumentsProvider.java:83)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.Streams$StreamBuilderImpl.forEachRemaining(Streams.java:411)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:734)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:722)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] net.jpountz.fuzz.XXHash32Test.native_bytebuffer(FuzzedDataProvider) -- Time elapsed: 2.010 s <<< ERROR!
+java.lang.NoClassDefFoundError: Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+	at com.code_intelligence.jazzer.junit.SeedSerializer$FuzzedDataProviderSeedSerializer.read(SeedSerializer.java:77)
+	at com.code_intelligence.jazzer.junit.SeedArgumentsProvider.lambda$provideArguments$0(SeedArgumentsProvider.java:83)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.Streams$StreamBuilderImpl.forEachRemaining(Streams.java:411)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:734)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:722)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.UnsatisfiedLinkError: Failed to find native library 'jazzer_fuzzed_data_provider' for OS 'linux' ("Linux") and CPU 'x86_32' ("i386") [in thread "main"]
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.failOnNullResource(RulesJni.java:226)
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.loadLibrary(RulesJni.java:94)
+	at com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl.<clinit>(FuzzedDataProviderImpl.java:26)
+	... 24 more
+
+[ERROR] net.jpountz.fuzz.XXHash32Test.unsafe_bytebuffer(FuzzedDataProvider) -- Time elapsed: 2.011 s <<< ERROR!
+java.lang.NoClassDefFoundError: Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+	at com.code_intelligence.jazzer.junit.SeedSerializer$FuzzedDataProviderSeedSerializer.read(SeedSerializer.java:77)
+	at com.code_intelligence.jazzer.junit.SeedArgumentsProvider.lambda$provideArguments$0(SeedArgumentsProvider.java:83)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.Streams$StreamBuilderImpl.forEachRemaining(Streams.java:411)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:734)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:722)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.UnsatisfiedLinkError: Failed to find native library 'jazzer_fuzzed_data_provider' for OS 'linux' ("Linux") and CPU 'x86_32' ("i386") [in thread "main"]
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.failOnNullResource(RulesJni.java:226)
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.loadLibrary(RulesJni.java:94)
+	at com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl.<clinit>(FuzzedDataProviderImpl.java:26)
+	... 24 more
+
+[ERROR] net.jpountz.fuzz.XXHash32Test.unsafe_array(FuzzedDataProvider) -- Time elapsed: 2.011 s <<< ERROR!
+java.lang.NoClassDefFoundError: Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+	at com.code_intelligence.jazzer.junit.SeedSerializer$FuzzedDataProviderSeedSerializer.read(SeedSerializer.java:77)
+	at com.code_intelligence.jazzer.junit.SeedArgumentsProvider.lambda$provideArguments$0(SeedArgumentsProvider.java:83)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.Streams$StreamBuilderImpl.forEachRemaining(Streams.java:411)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:734)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:722)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.UnsatisfiedLinkError: Failed to find native library 'jazzer_fuzzed_data_provider' for OS 'linux' ("Linux") and CPU 'x86_32' ("i386") [in thread "main"]
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.failOnNullResource(RulesJni.java:226)
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.loadLibrary(RulesJni.java:94)
+	at com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl.<clinit>(FuzzedDataProviderImpl.java:26)
+	... 24 more
+
+[ERROR] net.jpountz.fuzz.XXHash32Test.safe_bytebuffer(FuzzedDataProvider) -- Time elapsed: 2.012 s <<< ERROR!
+java.lang.NoClassDefFoundError: Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+	at com.code_intelligence.jazzer.junit.SeedSerializer$FuzzedDataProviderSeedSerializer.read(SeedSerializer.java:77)
+	at com.code_intelligence.jazzer.junit.SeedArgumentsProvider.lambda$provideArguments$0(SeedArgumentsProvider.java:83)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.Streams$StreamBuilderImpl.forEachRemaining(Streams.java:411)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:734)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:722)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.UnsatisfiedLinkError: Failed to find native library 'jazzer_fuzzed_data_provider' for OS 'linux' ("Linux") and CPU 'x86_32' ("i386") [in thread "main"]
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.failOnNullResource(RulesJni.java:226)
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.loadLibrary(RulesJni.java:94)
+	at com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl.<clinit>(FuzzedDataProviderImpl.java:26)
+	... 24 more
+
+[INFO] Running net.jpountz.fuzz.XXHash64Test
+[ERROR] Tests run: 6, Failures: 0, Errors: 6, Skipped: 0, Time elapsed: 0.005 s <<< FAILURE! -- in net.jpountz.fuzz.XXHash64Test
+[ERROR] net.jpountz.fuzz.XXHash64Test.native_array(FuzzedDataProvider) -- Time elapsed: 0 s <<< ERROR!
+java.lang.NoClassDefFoundError: Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+	at com.code_intelligence.jazzer.junit.SeedSerializer$FuzzedDataProviderSeedSerializer.read(SeedSerializer.java:77)
+	at com.code_intelligence.jazzer.junit.SeedArgumentsProvider.lambda$provideArguments$0(SeedArgumentsProvider.java:83)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.Streams$StreamBuilderImpl.forEachRemaining(Streams.java:411)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:734)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:722)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.UnsatisfiedLinkError: Failed to find native library 'jazzer_fuzzed_data_provider' for OS 'linux' ("Linux") and CPU 'x86_32' ("i386") [in thread "main"]
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.failOnNullResource(RulesJni.java:226)
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.loadLibrary(RulesJni.java:94)
+	at com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl.<clinit>(FuzzedDataProviderImpl.java:26)
+	... 24 more
+
+[ERROR] net.jpountz.fuzz.XXHash64Test.safe_array(FuzzedDataProvider) -- Time elapsed: 0 s <<< ERROR!
+java.lang.NoClassDefFoundError: Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+	at com.code_intelligence.jazzer.junit.SeedSerializer$FuzzedDataProviderSeedSerializer.read(SeedSerializer.java:77)
+	at com.code_intelligence.jazzer.junit.SeedArgumentsProvider.lambda$provideArguments$0(SeedArgumentsProvider.java:83)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.Streams$StreamBuilderImpl.forEachRemaining(Streams.java:411)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:734)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:722)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.UnsatisfiedLinkError: Failed to find native library 'jazzer_fuzzed_data_provider' for OS 'linux' ("Linux") and CPU 'x86_32' ("i386") [in thread "main"]
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.failOnNullResource(RulesJni.java:226)
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.loadLibrary(RulesJni.java:94)
+	at com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl.<clinit>(FuzzedDataProviderImpl.java:26)
+	... 24 more
+
+[ERROR] net.jpountz.fuzz.XXHash64Test.native_bytebuffer(FuzzedDataProvider) -- Time elapsed: 0 s <<< ERROR!
+java.lang.NoClassDefFoundError: Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+	at com.code_intelligence.jazzer.junit.SeedSerializer$FuzzedDataProviderSeedSerializer.read(SeedSerializer.java:77)
+	at com.code_intelligence.jazzer.junit.SeedArgumentsProvider.lambda$provideArguments$0(SeedArgumentsProvider.java:83)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.Streams$StreamBuilderImpl.forEachRemaining(Streams.java:411)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:734)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:722)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.UnsatisfiedLinkError: Failed to find native library 'jazzer_fuzzed_data_provider' for OS 'linux' ("Linux") and CPU 'x86_32' ("i386") [in thread "main"]
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.failOnNullResource(RulesJni.java:226)
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.loadLibrary(RulesJni.java:94)
+	at com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl.<clinit>(FuzzedDataProviderImpl.java:26)
+	... 24 more
+
+[ERROR] net.jpountz.fuzz.XXHash64Test.unsafe_bytebuffer(FuzzedDataProvider) -- Time elapsed: 0 s <<< ERROR!
+java.lang.NoClassDefFoundError: Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+	at com.code_intelligence.jazzer.junit.SeedSerializer$FuzzedDataProviderSeedSerializer.read(SeedSerializer.java:77)
+	at com.code_intelligence.jazzer.junit.SeedArgumentsProvider.lambda$provideArguments$0(SeedArgumentsProvider.java:83)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.Streams$StreamBuilderImpl.forEachRemaining(Streams.java:411)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:734)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:722)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.UnsatisfiedLinkError: Failed to find native library 'jazzer_fuzzed_data_provider' for OS 'linux' ("Linux") and CPU 'x86_32' ("i386") [in thread "main"]
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.failOnNullResource(RulesJni.java:226)
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.loadLibrary(RulesJni.java:94)
+	at com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl.<clinit>(FuzzedDataProviderImpl.java:26)
+	... 24 more
+
+[ERROR] net.jpountz.fuzz.XXHash64Test.unsafe_array(FuzzedDataProvider) -- Time elapsed: 0 s <<< ERROR!
+java.lang.NoClassDefFoundError: Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+	at com.code_intelligence.jazzer.junit.SeedSerializer$FuzzedDataProviderSeedSerializer.read(SeedSerializer.java:77)
+	at com.code_intelligence.jazzer.junit.SeedArgumentsProvider.lambda$provideArguments$0(SeedArgumentsProvider.java:83)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.Streams$StreamBuilderImpl.forEachRemaining(Streams.java:411)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:734)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:722)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.UnsatisfiedLinkError: Failed to find native library 'jazzer_fuzzed_data_provider' for OS 'linux' ("Linux") and CPU 'x86_32' ("i386") [in thread "main"]
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.failOnNullResource(RulesJni.java:226)
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.loadLibrary(RulesJni.java:94)
+	at com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl.<clinit>(FuzzedDataProviderImpl.java:26)
+	... 24 more
+
+[ERROR] net.jpountz.fuzz.XXHash64Test.safe_bytebuffer(FuzzedDataProvider) -- Time elapsed: 0 s <<< ERROR!
+java.lang.NoClassDefFoundError: Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+	at com.code_intelligence.jazzer.junit.SeedSerializer$FuzzedDataProviderSeedSerializer.read(SeedSerializer.java:77)
+	at com.code_intelligence.jazzer.junit.SeedArgumentsProvider.lambda$provideArguments$0(SeedArgumentsProvider.java:83)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.Streams$StreamBuilderImpl.forEachRemaining(Streams.java:411)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:734)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:722)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.UnsatisfiedLinkError: Failed to find native library 'jazzer_fuzzed_data_provider' for OS 'linux' ("Linux") and CPU 'x86_32' ("i386") [in thread "main"]
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.failOnNullResource(RulesJni.java:226)
+	at com.code_intelligence.jazzer.third_party.com.github.fmeum.rules_jni.RulesJni.loadLibrary(RulesJni.java:94)
+	at com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl.<clinit>(FuzzedDataProviderImpl.java:26)
+	... 24 more
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Errors: 
+[ERROR]   XXHash32Test.native_array(FuzzedDataProvider) ? JUnit ArgumentsProvider does not override the provideArguments(ParameterDeclarations, ExtensionContext) method. Please report this issue to the maintainers of com.code_intelligence.jazzer.junit.AgentConfiguringArgumentsProvider.
+[ERROR]   XXHash32Test.native_bytebuffer(FuzzedDataProvider) ? NoClassDefFound Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+[ERROR]   XXHash32Test.safe_array(FuzzedDataProvider) ? UnsatisfiedLink Failed to find native library 'jazzer_fuzzed_data_provider' for OS 'linux' ("Linux") and CPU 'x86_32' ("i386")
+[ERROR]   XXHash32Test.safe_bytebuffer(FuzzedDataProvider) ? NoClassDefFound Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+[ERROR]   XXHash32Test.unsafe_array(FuzzedDataProvider) ? NoClassDefFound Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+[ERROR]   XXHash32Test.unsafe_bytebuffer(FuzzedDataProvider) ? NoClassDefFound Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+[ERROR]   XXHash64Test.native_array(FuzzedDataProvider) ? NoClassDefFound Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+[ERROR]   XXHash64Test.native_bytebuffer(FuzzedDataProvider) ? NoClassDefFound Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+[ERROR]   XXHash64Test.safe_array(FuzzedDataProvider) ? NoClassDefFound Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+[ERROR]   XXHash64Test.safe_bytebuffer(FuzzedDataProvider) ? NoClassDefFound Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+[ERROR]   XXHash64Test.unsafe_array(FuzzedDataProvider) ? NoClassDefFound Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+[ERROR]   XXHash64Test.unsafe_bytebuffer(FuzzedDataProvider) ? NoClassDefFound Could not initialize class com.code_intelligence.jazzer.driver.FuzzedDataProviderImpl
+[INFO] 
+[ERROR] Tests run: 3365, Failures: 0, Errors: 12, Skipped: 2
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  57.248 s
+[INFO] Finished at: 2026-12-16T21:52:23Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.6.1:test (default-test) on project lz4-java: 
+[ERROR] 
+[ERROR] See /lz4-suite/source-i386-21/target/surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

@@ -1,0 +1,16 @@
+674b9881c54e4850ed247efa4be8846903a95f8960b7d302df261a63a9277633  build/out/netty-published/linux-aarch_64-fedora.so
+  Class:                             ELF64
+  Type:                              DYN (Shared object file)
+  Machine:                           AArch64
+  GNU_RELRO      0x01e188 0x000000000002e188 0x000000000002e188 0x001e78 0x001e78 R   0x1
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [libssl.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libapr-1.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libnetty_tcnative-@VERSION@.so]
+ 0x000000000000000f (RPATH)              Library rpath: [/opt/apr-1.7.6-share/lib:/opt/openssl-3.6.1-share/lib]
+GLIBC_2.17
+GCC: (GNU Toolchain for the A-profile Architecture 10.2-2020.11 (arm-10.16)) 10.2.1 20201103

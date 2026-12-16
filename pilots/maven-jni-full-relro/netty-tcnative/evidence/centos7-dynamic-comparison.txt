@@ -1,0 +1,41 @@
+stock META-INF/native/libnetty_tcnative_linux_aarch_64.so
+a8bba82b3611ae39ca9e39d89bc90c962a15fd8a53cf2ac1e1d17e47a1c5d10a  build/out/netty-arm64-stock/netty-tcnative-2.0.87.Final-linux-aarch_64.jar
+patched META-INF/native/libnetty_tcnative_linux_aarch_64.so
+c04b86409b0a5f52683d2d16791a924d09d195cfe1edb8274ded7233c1869bf5  build/out/netty-arm64-patched/netty-tcnative-2.0.87.Final-linux-aarch_64.jar
+exports identical across published, stock and patched (9)
+imports identical across published, stock and patched (238)
+674b9881c54e4850ed247efa4be8846903a95f8960b7d302df261a63a9277633  build/out/netty-published/linux-aarch_64-fedora.so
+  GNU_RELRO      0x01e188 0x000000000002e188 0x000000000002e188 0x001e78 0x001e78 R   0x1
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [libssl.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libapr-1.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libnetty_tcnative-@VERSION@.so]
+GLIBC_2.17
+3d5dc97be57d0cbef979354700d99acf45500db7b419246e3d351ecb7560a571  build/out/netty-elf/centos7-dynamic-stock.so
+  GNU_RELRO      0x01e188 0x000000000002e188 0x000000000002e188 0x001e78 0x001e78 R   0x1
+BIND_NOW absent
+ 0x0000000000000001 (NEEDED)             Shared library: [libssl.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libapr-1.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libnetty_tcnative-@VERSION@.so]
+GLIBC_2.17
+1749f8e60ed1e2227ceba1d16f1d25cba55cd70bbf345c4f0b0f423908e4344d  build/out/netty-elf/centos7-dynamic-patched.so
+  GNU_RELRO      0x01ea18 0x000000000002ea18 0x000000000002ea18 0x0025e8 0x0025e8 R   0x1
+ 0x0000000000000018 (BIND_NOW)           
+ 0x0000000000000001 (NEEDED)             Shared library: [libssl.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]
+ 0x0000000000000001 (NEEDED)             Shared library: [libapr-1.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000000e (SONAME)             Library soname: [libnetty_tcnative-@VERSION@.so]
+GLIBC_2.17
+Paired exports identical (9)
+Paired imports identical (238)

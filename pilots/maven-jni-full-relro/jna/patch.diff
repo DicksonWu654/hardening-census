@@ -1,0 +1,30 @@
+From c95cc009f93e41948e2c825c37fe213dcd3b5e12 Mon Sep 17 00:00:00 2001
+From: Dickson <dickson.wu654@gmail.com>
+Date: Wed, 16 Dec 2026 19:43:39 +0000
+Subject: [PATCH] Enable full RELRO for Linux jnidispatch
+
+---
+ native/Makefile | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+diff --git a/native/Makefile b/native/Makefile
+index 52840e8..7a75b18 100644
+--- a/native/Makefile
++++ b/native/Makefile
+@@ -326,6 +326,7 @@ ifeq ($(OS),linux)
+ ARCH=$(shell uname -m | sed 's/i.86/i386/g')
+ PCFLAGS+=-fPIC
+ CDEFINES+=-DHAVE_PROTECTION
++JNIDISPATCH_LDFLAGS+=-Wl,-z,relro,-z,now
+ ifeq ($(DYNAMIC_LIBFFI),true)
+ LDFLAGS+=-Wl,-soname,$@
+ else
+@@ -535,7 +536,7 @@ $(BUILD)/$(JNA_JNI_VERSION).stamp:
+ 	@touch $@
+ 
+ $(LIBRARY): $(JNIDISPATCH_OBJS) $(FFI_LIB)
+-	$(LD) $(LDFLAGS) $(JNIDISPATCH_OBJS) $(FFI_LIB) $(LIBS)
++	$(LD) $(LDFLAGS) $(JNIDISPATCH_LDFLAGS) $(JNIDISPATCH_OBJS) $(FFI_LIB) $(LIBS)
+ 	$(STRIP) $@
+ 
+ $(TESTLIB): $(BUILD)/testlib.o

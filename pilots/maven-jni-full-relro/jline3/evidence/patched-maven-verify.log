@@ -1,0 +1,482 @@
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  790G   86G  91% /job
+Downloading mvx 0.13.0 for linux-amd64...
+Downloading from: https://github.com/gnodet/mvx/releases/download/v0.13.0/mvx-linux-amd64
+🔧 Auto-installing 3 missing tool(s)...
+📦 Ensuring 3 tools are installed (max 3 concurrent)...
+  ⏳ Downloading Node 20.20.2...
+  🌐 [node] Connecting to server...
+  📡 [node] Server responded, starting download...
+  🔍 Attempting to find checksum for file: node-v20.20.2-linux-x64.tar.gz
+  🔍 Fetching Node.js checksum from SHASUMS256.txt...
+  ✅ Found Node.js checksum from SHASUMS256.txt
+  ✅ Checksum verified successfully
+  📦 Downloaded 47175721 bytes from https://nodejs.org/dist/v20.20.2/node-v20.20.2-linux-x64.tar.gz
+  ✅ node 20.20.2 installation verification successful
+  ✅ node is ready (1/3 tools)
+  ⏳ Downloading Java 22.0.2...
+  🌐 [java] Connecting to server...
+  📡 [java] Server responded, starting download...
+  ✅ Checksum verified successfully
+  📦 Downloaded 205853101 bytes from github.com/.../releases/OpenJDK22U-jdk_x64_linux_hotspot_22.0.2_9.tar.gz
+  ✅ java 22.0.2 installation verification successful
+  ✅ java is ready (2/3 tools)
+  ⏳ Downloading Maven 3.9.14...
+  🌐 [maven] Connecting to server...
+  📡 [maven] Server responded, starting download...
+  ⚠️  [maven] Download attempt 1 failed: HTTP 404: 404 Not Found
+  🔄 [maven] Retry attempt 1/1 after 2s...
+  🌐 [maven] Connecting to server...
+  📡 [maven] Server responded, starting download...
+  ⚠️  [maven] Download attempt 2 failed: HTTP 404: 404 Not Found
+  ⚠️  Download from primary URL failed: download failed after 2 attempts: HTTP 404: 404 Not Found
+  🔄 Switching to archive URL...
+  🌐 [maven] Connecting to server...
+  📡 [maven] Server responded, starting download...
+  🔍 Attempting to find checksum for file: apache-maven-3.9.14-bin.zip
+  🔍 Fetching Maven checksum from Apache archive...
+  ✅ Found Maven checksum from Apache archive
+  ✅ Checksum verified successfully
+  ✅ Successfully downloaded from archive URL
+  ✅ Maven 3.9.14 installation verification successful
+  ✅ maven is ready (3/3 tools)
+✅ All 3 tools are ready
+NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/jline-patched-%p.log
+[INFO] Maveniverse Nisse 0.10.0 loaded
+[INFO] Nisse injecting 28 properties into User Properties
+[INFO] Scanning for projects...
+[INFO] Nisse inlining following properties:
+[INFO]  * ${nisse.jgit.dynamicVersion}=4.7.1
+[INFO] Checking POMs for inlining:
+[INFO]  * org.jline:jline-parent needs inlining
+[INFO]  * org.jline:jline-native needs inlining
+[INFO]  * org.jline:jline-terminal needs inlining
+[INFO]  * org.jline:jline-terminal-jni needs inlining
+[INFO]  * org.jline:jansi-core needs inlining
+[INFO]  * org.jline:jansi needs inlining
+[INFO] Njord 0.7.5 session created
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] JLine                                                              [pom]
+[INFO] JLine Native Library                                               [jar]
+[INFO] JLine Terminal                                                     [jar]
+[INFO] JLine JNI Terminal                                                 [jar]
+[INFO] Jansi Core                                                         [jar]
+[INFO] Jansi Bundle                                                       [jar]
+[INFO] 
+[INFO] -----------------------< org.jline:jline-parent >-----------------------
+[INFO] Building JLine 4.7.1                                               [1/6]
+[INFO]   from .inlined-pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:3.7.0:enforce (enforce-maven) @ jline-parent ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] Rule 1: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[INFO] --- spotless:3.12.0:check (default) @ jline-parent ---
+[INFO] Spotless.Pom is keeping 1 files clean - 0 needs changes to be clean, 0 were already clean, 1 were skipped because caching determined they were already clean
+[INFO] 
+[INFO] --- bundle:6.2.0:manifest (default) @ jline-parent ---
+[WARNING] Ignoring project type pom - supportedProjectTypes = [jar, bundle]
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ jline-parent ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- source:3.4.0:jar-no-fork (source-jar) @ jline-parent ---
+[INFO] 
+[INFO] -----------------------< org.jline:jline-native >-----------------------
+[INFO] Building JLine Native Library 4.7.1                                [2/6]
+[INFO]   from native/.inlined-pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:3.7.0:enforce (enforce-maven) @ jline-native ---
+[INFO] 
+[INFO] --- spotless:3.12.0:check (default) @ jline-native ---
+[INFO] Spotless.Java is keeping 8 files clean - 0 needs changes to be clean, 0 were already clean, 8 were skipped because caching determined they were already clean
+[INFO] Spotless.Pom is keeping 1 files clean - 0 needs changes to be clean, 0 were already clean, 1 were skipped because caching determined they were already clean
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ jline-native ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] Copying 21 resources from src/main/resources to target/classes
+[INFO] The encoding used to copy filtered properties files has not been set. This means that the same encoding will be used to copy filtered properties files as when copying other filtered resources. This might not be what you want! Run your build with --debug to see which files might be affected. Read more at https://maven.apache.org/plugins/maven-resources-plugin/examples/filtering-properties-files.html
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ jline-native ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- exec:3.7.0:java (generate-graalvm-info) @ jline-native ---
+[INFO] 
+[INFO] --- bundle:6.2.0:manifest (default) @ jline-native ---
+[INFO] Writing manifest: /job/build/jline/native/target/classes/META-INF/MANIFEST.MF
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ jline-native ---
+[INFO] skip non existing resourceDirectory /job/build/jline/native/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ jline-native ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ jline-native ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/jline-patched-%p.log
+WARNING: Unknown module: org.jline.terminal specified to --add-opens
+[INFO] Running org.jline.nativ.JLineLibraryTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.076 s -- in org.jline.nativ.JLineLibraryTest
+[INFO] Running org.jline.nativ.JLineNativeLoaderTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.034 s -- in org.jline.nativ.JLineNativeLoaderTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ jline-native ---
+[INFO] Building jar: /job/build/jline/native/target/jline-native-4.7.1.jar
+[INFO] 
+[INFO] --- source:3.4.0:jar-no-fork (source-jar) @ jline-native ---
+[INFO] Building jar: /job/build/jline/native/target/jline-native-4.7.1-sources.jar
+[INFO] 
+[INFO] ----------------------< org.jline:jline-terminal >----------------------
+[INFO] Building JLine Terminal 4.7.1                                      [3/6]
+[INFO]   from terminal/.inlined-pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:3.7.0:enforce (enforce-maven) @ jline-terminal ---
+[INFO] 
+[INFO] --- spotless:3.12.0:check (default) @ jline-terminal ---
+[INFO] Spotless.Java is keeping 154 files clean - 0 needs changes to be clean, 0 were already clean, 154 were skipped because caching determined they were already clean
+[INFO] Spotless.Pom is keeping 1 files clean - 0 needs changes to be clean, 0 were already clean, 1 were skipped because caching determined they were already clean
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ jline-terminal ---
+[INFO] Copying 24 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ jline-terminal ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 95 source files with javac [forked debug release 11 module-path] to target/classes
+[INFO] JDK-8318913 workaround: patched module-info.class requires version from [11] to [11] on 2 JDK modules [java.base, java.desktop]
+[INFO] 
+[INFO] --- bundle:6.2.0:manifest (default) @ jline-terminal ---
+[INFO] Writing manifest: /job/build/jline/terminal/target/classes/META-INF/MANIFEST.MF
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ jline-terminal ---
+[INFO] skip non existing resourceDirectory /job/build/jline/terminal/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ jline-terminal ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 59 source files with javac [forked debug release 11 module-path] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ jline-terminal ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/jline-patched-%p.log
+[INFO] Running org.jline.utils.PumpThreadTimedLoopTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.471 s -- in org.jline.utils.PumpThreadTimedLoopTest
+[INFO] Running org.jline.utils.ByteArrayBuilderTest
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in org.jline.utils.ByteArrayBuilderTest
+[INFO] Running org.jline.utils.NonBlockingTest
+[INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.867 s -- in org.jline.utils.NonBlockingTest
+[INFO] Running org.jline.utils.AttributedStringTest
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.131 s -- in org.jline.utils.AttributedStringTest
+[INFO] Running org.jline.utils.ColorsTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in org.jline.utils.ColorsTest
+[INFO] Running org.jline.utils.ColorPaletteTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.441 s -- in org.jline.utils.ColorPaletteTest
+[INFO] Running org.jline.utils.NonBlockingEncodingTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.083 s -- in org.jline.utils.NonBlockingEncodingTest
+[INFO] Running org.jline.utils.WCWidthTest
+[INFO] Tests run: 55, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.325 s -- in org.jline.utils.WCWidthTest
+[INFO] Running org.jline.utils.WriterOutputStreamTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.086 s -- in org.jline.utils.WriterOutputStreamTest
+[INFO] Running org.jline.utils.AttributedCharSequenceTest
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.623 s -- in org.jline.utils.AttributedCharSequenceTest
+[INFO] Running org.jline.utils.PumpReaderTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in org.jline.utils.PumpReaderTest
+[INFO] Running org.jline.utils.InfoCmpTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.441 s -- in org.jline.utils.InfoCmpTest
+[INFO] Running org.jline.utils.DisplayTest
+[INFO] Tests run: 33, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.480 s -- in org.jline.utils.DisplayTest
+[INFO] Running org.jline.utils.NonBlockingReaderTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in org.jline.utils.NonBlockingReaderTest
+[INFO] Running org.jline.utils.ShutdownHooksTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in org.jline.utils.ShutdownHooksTest
+[INFO] Running org.jline.utils.ScreenTerminalTest
+[INFO] Tests run: 55, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.539 s -- in org.jline.utils.ScreenTerminalTest
+[INFO] Running org.jline.utils.AttributedStyleTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in org.jline.utils.AttributedStyleTest
+[INFO] Running org.jline.utils.AttributedStringBuilderTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.021 s -- in org.jline.utils.AttributedStringBuilderTest
+[INFO] Running org.jline.utils.DisplayBenchmarkTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.512 s -- in org.jline.utils.DisplayBenchmarkTest
+[INFO] Running org.jline.utils.InfoCmpConcurrencyTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.134 s -- in org.jline.utils.InfoCmpConcurrencyTest
+[INFO] Running org.jline.utils.StatusTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.658 s -- in org.jline.utils.StatusTest
+[INFO] Running org.jline.utils.CursesTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in org.jline.utils.CursesTest
+[INFO] Running org.jline.utils.OSUtilsTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in org.jline.utils.OSUtilsTest
+[INFO] Running org.jline.utils.NonCloseableStreamTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in org.jline.utils.NonCloseableStreamTest
+[INFO] Running org.jline.terminal.spi.TerminalProviderLoaderTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in org.jline.terminal.spi.TerminalProviderLoaderTest
+[INFO] Running org.jline.terminal.SystemOutCloseTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.060 s -- in org.jline.terminal.SystemOutCloseTest
+[INFO] Running org.jline.terminal.KeyParserKittyTest
+[INFO] Tests run: 75, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 s -- in org.jline.terminal.KeyParserKittyTest
+[INFO] Running org.jline.terminal.MultiEncodingTerminalTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.144 s -- in org.jline.terminal.MultiEncodingTerminalTest
+[INFO] Running org.jline.terminal.DumbTerminalWarningTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.123 s -- in org.jline.terminal.DumbTerminalWarningTest
+[INFO] Running org.jline.terminal.EncodingTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.435 s -- in org.jline.terminal.EncodingTest
+[INFO] Running org.jline.terminal.impl.NullOutputCloseTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.105 s -- in org.jline.terminal.impl.NullOutputCloseTest
+[INFO] Running org.jline.terminal.impl.DeferredTerminalTest
+[INFO] Tests run: 34, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.129 s -- in org.jline.terminal.impl.DeferredTerminalTest
+[INFO] Running org.jline.terminal.impl.AbstractWindowsTerminalTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.063 s -- in org.jline.terminal.impl.AbstractWindowsTerminalTest
+[INFO] Running org.jline.terminal.impl.TerminalGraphicsTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.771 s -- in org.jline.terminal.impl.TerminalGraphicsTest
+[INFO] Running org.jline.terminal.impl.InBandResizeTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.744 s -- in org.jline.terminal.impl.InBandResizeTest
+[INFO] Running org.jline.terminal.impl.PtyInputStreamPollTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.104 s -- in org.jline.terminal.impl.PtyInputStreamPollTest
+[INFO] Running org.jline.terminal.impl.TerminalProbeResponseLeakTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.135 s -- in org.jline.terminal.impl.TerminalProbeResponseLeakTest
+[INFO] Running org.jline.terminal.impl.PtyInputStreamTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.jline.terminal.impl.PtyInputStreamTest
+[INFO] Running org.jline.terminal.impl.WindowsSoftwareSignalTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.463 s -- in org.jline.terminal.impl.WindowsSoftwareSignalTest
+[INFO] Running org.jline.terminal.impl.PosixSysTerminalTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.439 s -- in org.jline.terminal.impl.PosixSysTerminalTest
+[INFO] Running org.jline.terminal.impl.GraphemeClusterModeTest
+[INFO] Tests run: 33, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.517 s -- in org.jline.terminal.impl.GraphemeClusterModeTest
+[INFO] Running org.jline.terminal.impl.ColorParsingTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in org.jline.terminal.impl.ColorParsingTest
+[INFO] Running org.jline.terminal.impl.StrictCloseTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.131 s -- in org.jline.terminal.impl.StrictCloseTest
+[INFO] Running org.jline.terminal.impl.HeldStreamReferenceTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.263 s -- in org.jline.terminal.impl.HeldStreamReferenceTest
+[INFO] Running org.jline.terminal.impl.DumbTerminalProviderTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 s -- in org.jline.terminal.impl.DumbTerminalProviderTest
+[INFO] Running org.jline.terminal.impl.DecModeProbeTest
+[INFO] Tests run: 43, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.365 s -- in org.jline.terminal.impl.DecModeProbeTest
+[INFO] Running org.jline.terminal.impl.KittyKeyboardSupportTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in org.jline.terminal.impl.KittyKeyboardSupportTest
+[INFO] Running org.jline.terminal.impl.DoubleSizeCharactersTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.747 s -- in org.jline.terminal.impl.DoubleSizeCharactersTest
+[INFO] Running org.jline.terminal.impl.SignalInterceptionTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.226 s -- in org.jline.terminal.impl.SignalInterceptionTest
+[INFO] Running org.jline.terminal.impl.TermiosMappingRoundtripTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in org.jline.terminal.impl.TermiosMappingRoundtripTest
+[INFO] Running org.jline.terminal.impl.LineDisciplineTerminalTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.907 s -- in org.jline.terminal.impl.LineDisciplineTerminalTest
+[INFO] Running org.jline.terminal.impl.MouseSupportTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in org.jline.terminal.impl.MouseSupportTest
+[INFO] Running org.jline.terminal.impl.SixelGraphicsTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.189 s -- in org.jline.terminal.impl.SixelGraphicsTest
+[INFO] Running org.jline.terminal.impl.AbstractPtyTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in org.jline.terminal.impl.AbstractPtyTest
+[INFO] Running org.jline.terminal.impl.TerminalProbeTimeoutTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.310 s -- in org.jline.terminal.impl.TerminalProbeTimeoutTest
+[INFO] Running org.jline.terminal.impl.exec.ExecPtyTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in org.jline.terminal.impl.exec.ExecPtyTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 696, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[WARNING] Corrupted channel by directly writing to native stream in forked JVM 1. See FAQ web page and the dump file /job/build/jline/terminal/target/surefire-reports/2026-12-16T20-23-33_834-jvmRun1.dumpstream
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ jline-terminal ---
+[INFO] Building jar: /job/build/jline/terminal/target/jline-terminal-4.7.1.jar
+[INFO] 
+[INFO] --- jar:3.5.1:test-jar (default) @ jline-terminal ---
+[INFO] Building jar: /job/build/jline/terminal/target/jline-terminal-4.7.1-tests.jar
+[INFO] 
+[INFO] --- source:3.4.0:jar-no-fork (source-jar) @ jline-terminal ---
+[INFO] Building jar: /job/build/jline/terminal/target/jline-terminal-4.7.1-sources.jar
+[INFO] 
+[INFO] --------------------< org.jline:jline-terminal-jni >--------------------
+[INFO] Building JLine JNI Terminal 4.7.1                                  [4/6]
+[INFO]   from terminal-jni/.inlined-pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:3.7.0:enforce (enforce-maven) @ jline-terminal-jni ---
+[INFO] 
+[INFO] --- spotless:3.12.0:check (default) @ jline-terminal-jni ---
+[INFO] Spotless.Java is keeping 14 files clean - 0 needs changes to be clean, 0 were already clean, 14 were skipped because caching determined they were already clean
+[INFO] Spotless.Pom is keeping 1 files clean - 0 needs changes to be clean, 0 were already clean, 1 were skipped because caching determined they were already clean
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ jline-terminal-jni ---
+[INFO] Copying 5 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ jline-terminal-jni ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 11 source files with javac [forked debug release 11 module-path] to target/classes
+[INFO] JDK-8318913 workaround: patched module-info.class requires version from [11] to [11] on 1 JDK modules [java.base]
+[INFO] 
+[INFO] --- bundle:6.2.0:manifest (default) @ jline-terminal-jni ---
+[INFO] Writing manifest: /job/build/jline/terminal-jni/target/classes/META-INF/MANIFEST.MF
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ jline-terminal-jni ---
+[INFO] skip non existing resourceDirectory /job/build/jline/terminal-jni/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ jline-terminal-jni ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 3 source files with javac [forked debug release 11 module-path] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ jline-terminal-jni ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/jline-patched-%p.log
+[INFO] Running org.jline.terminal.impl.jni.win.NativeWinSysTerminalTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.027 s -- in org.jline.terminal.impl.jni.win.NativeWinSysTerminalTest
+[INFO] Running org.jline.terminal.impl.jni.JniTerminalProviderTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.141 s -- in org.jline.terminal.impl.jni.JniTerminalProviderTest
+[INFO] Running org.jline.terminal.impl.jni.JniNativePtyTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in org.jline.terminal.impl.jni.JniNativePtyTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 1
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ jline-terminal-jni ---
+[INFO] Building jar: /job/build/jline/terminal-jni/target/jline-terminal-jni-4.7.1.jar
+[INFO] 
+[INFO] --- source:3.4.0:jar-no-fork (source-jar) @ jline-terminal-jni ---
+[INFO] Building jar: /job/build/jline/terminal-jni/target/jline-terminal-jni-4.7.1-sources.jar
+[INFO] 
+[INFO] ------------------------< org.jline:jansi-core >------------------------
+[INFO] Building Jansi Core 4.7.1                                          [5/6]
+[INFO]   from jansi-core/.inlined-pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:3.7.0:enforce (enforce-maven) @ jansi-core ---
+[INFO] 
+[INFO] --- spotless:3.12.0:check (default) @ jansi-core ---
+[INFO] Spotless.Java is keeping 23 files clean - 0 needs changes to be clean, 0 were already clean, 23 were skipped because caching determined they were already clean
+[INFO] Spotless.Pom is keeping 1 files clean - 0 needs changes to be clean, 0 were already clean, 1 were skipped because caching determined they were already clean
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ jansi-core ---
+[INFO] Copying 4 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ jansi-core ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 15 source files with javac [forked debug release 11 module-path] to target/classes
+[INFO] JDK-8318913 workaround: patched module-info.class requires version from [11] to [11] on 1 JDK modules [java.base]
+[INFO] 
+[INFO] --- bundle:6.2.0:manifest (default) @ jansi-core ---
+[INFO] Writing manifest: /job/build/jline/jansi-core/target/classes/META-INF/MANIFEST.MF
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ jansi-core ---
+[INFO] Copying 1 resource from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ jansi-core ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 8 source files with javac [forked debug release 11 module-path] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ jansi-core ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+NOTE: Picked up JDK_JAVA_OPTIONS: -Xlog:library=info:file=/job/build/jline-patched-%p.log
+[INFO] Running org.jline.jansi.AnsiTest
+[WARNING] Tests run: 90, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.208 s -- in org.jline.jansi.AnsiTest
+[INFO] Running org.jline.jansi.AnsiStringTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in org.jline.jansi.AnsiStringTest
+[INFO] Running org.jline.jansi.io.AnsiOutputStreamTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in org.jline.jansi.io.AnsiOutputStreamTest
+[INFO] Running org.jline.jansi.AnsiRendererTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in org.jline.jansi.AnsiRendererTest
+[INFO] Running org.jline.jansi.EncodingTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in org.jline.jansi.EncodingTest
+[INFO] Running org.jline.jansi.InstallUninstallTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.100 s -- in org.jline.jansi.InstallUninstallTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 109, Failures: 0, Errors: 0, Skipped: 1
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ jansi-core ---
+[INFO] Building jar: /job/build/jline/jansi-core/target/jansi-core-4.7.1.jar
+[INFO] 
+[INFO] --- source:3.4.0:jar-no-fork (source-jar) @ jansi-core ---
+[INFO] Building jar: /job/build/jline/jansi-core/target/jansi-core-4.7.1-sources.jar
+[INFO] 
+[INFO] --------------------------< org.jline:jansi >---------------------------
+[INFO] Building Jansi Bundle 4.7.1                                        [6/6]
+[INFO]   from jansi/.inlined-pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:3.7.0:enforce (enforce-maven) @ jansi ---
+[INFO] 
+[INFO] --- build-helper:3.8.0:add-source (add-source) @ jansi ---
+[INFO] Source directory: /job/build/jline/jansi/target/generated-sources added.
+[INFO] 
+[INFO] --- dependency:3.11.0:unpack (default) @ jansi ---
+[INFO] jline-terminal-4.7.1-sources.jar already unpacked.
+[INFO] jline-terminal-jni-4.7.1-sources.jar already unpacked.
+[INFO] jansi-core-4.7.1-sources.jar already unpacked.
+[INFO] 
+[INFO] --- spotless:3.12.0:check (default) @ jansi ---
+[INFO] Spotless.Pom is keeping 1 files clean - 0 needs changes to be clean, 0 were already clean, 1 were skipped because caching determined they were already clean
+[INFO] 
+[INFO] --- build-helper:3.8.0:add-resource (add-resource) @ jansi ---
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ jansi ---
+[INFO] skip non existing resourceDirectory /job/build/jline/jansi/src/main/resources
+[INFO] Copying 64 resources from target/generated-resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ jansi ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- bundle:6.2.0:manifest (default) @ jansi ---
+[WARNING] Manifest org.jline:jansi:jar:4.7.1 : Invalid package name: 'org.jline.nativ.Linux-musl.arm64' in Export-Package
+[WARNING] Manifest org.jline:jansi:jar:4.7.1 : Invalid package name: 'org.jline.nativ.Linux-musl.x86_64' in Export-Package
+[INFO] Writing manifest: /job/build/jline/jansi/target/classes/META-INF/MANIFEST.MF
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ jansi ---
+[INFO] skip non existing resourceDirectory /job/build/jline/jansi/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ jansi ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ jansi ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ jansi ---
+[INFO] Building jar: /job/build/jline/jansi/target/jansi-4.7.1.jar
+[INFO] 
+[INFO] --- source:3.4.0:jar-no-fork (source-jar) @ jansi ---
+[INFO] Building jar: /job/build/jline/jansi/target/jansi-4.7.1-sources.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for JLine 4.7.1:
+[INFO] 
+[INFO] JLine .............................................. SUCCESS [ 15.389 s]
+[INFO] JLine Native Library ............................... SUCCESS [  6.628 s]
+[INFO] JLine Terminal ..................................... SUCCESS [ 41.962 s]
+[INFO] JLine JNI Terminal ................................. SUCCESS [  3.057 s]
+[INFO] Jansi Core ......................................... SUCCESS [  3.353 s]
+[INFO] Jansi Bundle ....................................... SUCCESS [  4.658 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:15 min
+[INFO] Finished at: 2026-12-16T20:24:29Z
+[INFO] ------------------------------------------------------------------------
+[INFO] Nisse property inliner cleanup of 6 inlined POMs
+[INFO] Njord session closed

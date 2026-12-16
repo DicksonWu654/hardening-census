@@ -1,0 +1,75 @@
+RUNTIME glibc
+ARM64 glibc stock boringssl-static
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	context	PASS	SSLContext and memory BIO constructed
+[        13 tests found           ]
+[         0 tests skipped         ]
+[        13 tests successful      ]
+[         0 tests failed          ]
+ARM64 glibc stock openssl-dynamic
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=OpenSSL 3.6.1 27 Jan 2026
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=OpenSSL 3.6.1 27 Jan 2026
+RESULT	context	FAIL	Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+[        14 tests found           ]
+[         0 tests skipped         ]
+[         2 tests successful      ]
+[        12 tests failed          ]
+ARM64 glibc patched boringssl-static
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	context	PASS	SSLContext and memory BIO constructed
+[        13 tests found           ]
+[         0 tests skipped         ]
+[        13 tests successful      ]
+[         0 tests failed          ]
+ARM64 glibc patched openssl-dynamic
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=OpenSSL 3.6.1 27 Jan 2026
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=OpenSSL 3.6.1 27 Jan 2026
+RESULT	context	FAIL	Exception: Unable to create lock via to apr_thread_rwlock_create(...) (No such file or directory)
+[        14 tests found           ]
+[         0 tests skipped         ]
+[         2 tests successful      ]
+[        12 tests failed          ]
+RUNTIME bare
+ARM64 bare stock boringssl-static
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	context	PASS	SSLContext and memory BIO constructed
+ARM64 bare patched boringssl-static
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	context	PASS	SSLContext and memory BIO constructed
+RUNTIME gcompat
+ARM64 gcompat stock boringssl-static
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	context	PASS	SSLContext and memory BIO constructed
+ARM64 gcompat patched boringssl-static
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	load	PASS	System.load ok: libnetty_tcnative.so
+RESULT	init	PASS	ssl=BoringSSL
+RESULT	context	PASS	SSLContext and memory BIO constructed

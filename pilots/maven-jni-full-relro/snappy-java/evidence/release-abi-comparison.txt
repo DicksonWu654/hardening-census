@@ -1,0 +1,11 @@
+exports identical across published, stock and patched (701)
+imports identical across published, stock and patched (35)
+Complete glibc version requirements and DT_NEEDED match the published member.
+==> snappy-java/evidence/published-amd64.elf.txt <==
+1b6b9db29b2603be5bb69bf76af473731499a92db3defab605ef98d4656583e4  build/snappy-java-published.so
+
+==> snappy-java/evidence/release-stock-amd64.elf.txt <==
+1b6b9db29b2603be5bb69bf76af473731499a92db3defab605ef98d4656583e4  build/src/snappy-java/stock.so
+
+==> snappy-java/evidence/release-patched-amd64.elf.txt <==
+9ca9575d3249416a71bab17bbcc0904f0debf18b418074d63f4d7e1dc9a41b98  build/src/snappy-java/patched.so

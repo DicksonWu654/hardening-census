@@ -1,0 +1,104 @@
+time	available_bytes	status
+2026-12-16T19:40:23Z		JNA request passed gate (95 GiB available)
+2026-12-16T19:42:26Z		LZ4 request passed gate (88 GiB available)
+2026-12-16T19:48:57Z		Canceled both pending requests (68 GiB available)
+2026-12-16T19:53:05Z	83753742336	Gate recheck
+2026-12-16T19:53:42Z	81670279168	Gate recheck
+2026-12-16T19:55:15Z	80751439872	Gate recheck
+2026-12-16T19:56:08Z	94893555712	JNA retry gate
+2026-12-16T19:56:08Z	94893559808	LZ4 retry gate
+2026-12-16T19:56:27Z	93352517632	Repull xerial/centos5-linux-x86_64 gate
+2026-12-16T19:56:47Z	92223512576	Repull xerial/centos5-linux-x86_64-pic gate
+2026-12-16T19:59:36Z	83685761024	Retry during dependency setup
+2026-12-16T20:00:32Z	93746626560	After cleanup
+2026-12-16T20:01:32Z	90650120192	LZ4 pre-provisioned retry gate
+2026-12-16T20:02:02Z	91411779584	Pre-provisioned builder capacity recheck
+2026-12-16T20:02:24Z	98245316608	LZ4 corrected pre-provisioned gate
+2026-12-16T20:03:08Z	95403950080	JNA pre-provisioned retry gate
+2026-12-16T20:03:39Z	93657886720	Paired-build pull xerial/centos5-linux-x86_64
+2026-12-16T20:04:00Z	92637196288	Paired-build pull xerial/centos5-linux-x86_64-pic
+2026-12-16T20:04:33Z	89705353216	Pre-provisioned native builds
+2026-12-16T20:07:34Z	89716215808	JNA stock build recovery gate
+2026-12-16T20:08:09Z	89853460480	JNA stock build recovery gate
+2026-12-16T20:08:44Z	93604806656	JNA stock build recovery gate
+2026-12-16T20:11:06Z	91390885888	JNA locale-controlled pair gate
+2026-12-16T20:11:51Z	96023920640	JNA staged JDK pair gate
+2026-12-16T20:12:18Z	97338400768	JLine release-builder pull gate
+2026-12-16T20:15:38Z	89440477184	JLine release-builder launch gate
+2026-12-16T20:16:10Z	91139919872	Sequential validation capacity observation
+2026-12-16T20:16:13Z	91104063488	JLine release-builder launch gate
+2026-12-16T20:16:39Z	91119792128	JLine release-builder immediate gate
+2026-12-16T20:16:48Z	91016417280	JLine release-builder launch gate
+2026-12-16T20:16:58Z	91206565888	JLine release-builder final gate
+2026-12-16T20:17:28Z	90985267200	JLine release-builder final gate
+2026-12-16T20:17:58Z	90629890048	JLine release-builder final gate
+2026-12-16T20:18:24Z	94944931840	JLine modern build gate
+2026-12-16T20:18:57Z	94310731776	JLine Maven verification gate
+2026-12-16T20:19:11Z	93457760256	SQLite JDBC modern build gate
+2026-12-16T20:19:46Z	92090814464	SQLite CentOS amd64 release image pull gate
+2026-12-16T20:20:27Z	90251390976	SQLite release preparation gate
+2026-12-16T20:21:07Z	88601931776	SQLite release preparation gate
+2026-12-16T20:21:47Z	90469191680	SQLite release preparation gate
+2026-12-16T20:21:51Z	90773393408	JLine patched Maven gate
+2026-12-16T20:22:39Z	91693162496	JLine patched reactor retry gate
+2026-12-16T20:25:32Z	98738569216	Final capacity recheck after cleanup
+2026-12-16T20:25:57Z	99098456064	Xerial release pull xerial/centos5-linux-x86_64
+2026-12-16T20:26:26Z	97323040768	Xerial shared preparation launch
+2026-12-16T20:26:28Z	97322868736	Xerial release pull xerial/centos5-linux-x86_64-pic
+2026-12-16T20:28:20Z	92395364352	LZ4 i386 validation gate
+2026-12-16T20:28:46Z	90277830656	Xerial and LZ4 i386 launch observation
+2026-12-16T20:28:59Z	89009049600	Stopped pending Xerial and LZ4 i386 requests after gate dropped
+2026-12-16T20:29:47Z	89777106944	After late retry cleanup
+2026-12-16T20:48:38Z	136280403968	pull xerial/centos5-linux-x86_64
+2026-12-16T20:48:46Z	135379623936	pull xerial/centos5-linux-x86_64-pic
+2026-12-16T20:48:59Z	133579010048	pull debian/eol:squeeze
+2026-12-16T20:49:10Z	132385271808	pull centos:6.10
+2026-12-16T20:49:22Z	131026214912	LZ4 release cross builders
+2026-12-16T20:49:23Z	130951028736	pull centos:7.9.2009
+2026-12-16T20:49:34Z	129897742336	xerial SQLite and Snappy release source preparation
+2026-12-16T20:49:44Z	129258192896	pull alpine:3.22
+2026-12-16T20:50:41Z	124903002112	pull multiarch/crossbuild@sha256:8dbaa86462270db93ae1b1b319bdd88d89272faf3a68632daf4fa36b414a326e
+2026-12-16T20:53:11Z	120387911680	sqlite-jdbc paired release links
+2026-12-16T20:53:36Z	120007811072	snappy-java paired release links
+2026-12-16T20:53:52Z	119401189376	xerial paired JNI test suites
+2026-12-16T20:56:16Z	123365052416	JNA release header and libffi preparation
+2026-12-16T20:56:30Z	123145068544	JNA Debian squeeze paired release links
+2026-12-16T20:56:32Z	124568670208	JLine pinned release image paired links
+2026-12-16T20:56:34Z	124566835200	JLine release paired verification
+2026-12-16T20:57:39Z	123756474368	Netty CentOS 6 release paired build
+2026-12-16T20:59:26Z	124381757440	Netty CentOS 6 release paired retry
+2026-12-16T20:59:51Z	124778246144	JNA Debian squeeze matching libc dev retry
+2026-12-16T21:00:43Z	123566362624	JNA release paired verification
+2026-12-16T21:02:51Z	120857358336	SQLite release paired non-root test suites
+2026-12-16T21:05:21Z	117086969856	Netty CentOS 6 with verified local archived packages
+2026-12-16T21:05:51Z	118399610880	LZ4 other Linux release cross builds with multiarch objdump
+2026-12-16T21:05:52Z	118342578176	JNA core and platform paired release tests with normal loader
+2026-12-16T21:08:44Z	110696931328	Netty CentOS 7 and Arm 10.2 release build
+2026-12-16T21:10:44Z	115722629120	pull amazoncorretto:21-alpine
+2026-12-16T21:11:52Z	115114639360	Netty CentOS 6 serial OpenSSL install recovery
+2026-12-16T21:12:56Z	115317571584	Netty Arm release toolchain compile
+2026-12-16T21:14:23Z	114932514816	Netty Arm 10.2 CentOS 7 with verified local archived packages
+2026-12-16T21:16:54Z	122637676544	pull debian/eol:wheezy
+2026-12-16T21:19:49Z	124643086336	SQLite CentOS 5 external extension load check
+2026-12-16T21:19:57Z	124499914752	JNA Squeeze canonical SONAME comparison
+2026-12-16T21:20:00Z	124499165184	JNA Squeeze i386 release compiler replay
+2026-12-16T21:20:02Z	124489732096	Netty CentOS 6 package glibc control and Corretto 21 musl runtime checks
+2026-12-16T21:20:41Z	123772080128	JNA Squeeze canonical relative SONAME replay
+2026-12-16T21:21:05Z	123516968960	JNA Squeeze i386 release GCC multilib replay
+2026-12-16T21:22:37Z	122940612608	JNA paired Squeeze release x86-64 and i386 with pinned Autotools
+2026-12-16T21:23:35Z	123590066176	JNA exact x86-64 and i386 Squeeze Autotools and JNI replay
+2026-12-16T21:25:47Z	121394495488	Netty Debian Wheezy release dynamic pairs and suites
+2026-12-16T21:26:59Z	119822872576	Netty Wheezy release package pairs with archived pinned GCC, libc and Perl
+2026-12-16T21:33:02Z	117302382592	Netty aarch64 packaged glibc and musl loaders and project suites under QEMU
+2026-12-16T21:33:59Z	119206158336	LZ4 paired foreign-architecture Maven verify
+2026-12-16T21:37:16Z	118348578816	Netty Arm JNI and test retry with xz support
+2026-12-16T21:38:41Z	113061789696	JNA canonical x86-64 packaged pair and Ant suites
+2026-12-16T21:39:28Z	115388149760	Netty Arm runtime with JDK 8 options and Corretto musl library path
+2026-12-16T21:41:21Z	116597796864	LZ4 foreign paired Maven suites with Surefire bin/java launcher
+2026-12-16T21:41:43Z	116251164672	Netty Arm packaged OpenSSL tests with thread-enabled release APR
+2026-12-16T21:44:03Z	110880260096	Netty Arm OpenSSL test with cross-configured pthread APR
+2026-12-16T21:46:07Z	113883455488	LZ4 paired JNI project suites on i386, PowerPC, IBM Z and RISC-V
+2026-12-16T21:53:10Z	138658299904	LZ4 paired JNI suites with fully qualified release test classes and i386 HotSpot Server VM
+2026-12-16T21:53:59Z	140972539904	LZ4 final paired JNI suites after prior container removal
+2026-12-16T21:58:01Z	130476974080	LZ4 Arm existing Jazzer tests with same-process JVM attach
+2026-12-16T22:23:44Z	133593382912	Netty Arm runtime with pinned GCC and APR pthread configuration

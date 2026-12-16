@@ -1,0 +1,125 @@
+Get:1 http://deb.debian.org/debian trixie InRelease [140 kB]
+Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+Get:5 http://deb.debian.org/debian trixie/main arm64 Packages [9615 kB]
+Get:6 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1108 B]
+Get:7 http://deb.debian.org/debian trixie-updates/main arm64 Packages [1108 B]
+Get:8 http://deb.debian.org/debian-security trixie-security/main arm64 Packages [332 kB]
+Get:9 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [331 kB]
+Fetched 20.2 MB in 2s (12.7 MB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  gcc-14-cross-base libgcc-s1-arm64-cross
+Suggested packages:
+  zip
+Recommended packages:
+  qemu-user-binfmt
+The following NEW packages will be installed:
+  gcc-14-cross-base libc6-arm64-cross libgcc-s1-arm64-cross
+  libstdc++6-arm64-cross qemu-user unzip
+0 upgraded, 6 newly installed, 0 to remove and 7 not upgraded.
+Need to get 73.1 MB of archives.
+After this operation, 480 MB of additional disk space will be used.
+Get:1 http://deb.debian.org/debian trixie/main amd64 gcc-14-cross-base all 14.2.0-19cross1 [44.9 kB]
+Get:2 http://deb.debian.org/debian trixie/main amd64 libc6-arm64-cross all 2.41-11cross1 [1168 kB]
+Get:3 http://deb.debian.org/debian trixie/main amd64 libgcc-s1-arm64-cross all 14.2.0-19cross1 [54.1 kB]
+Get:4 http://deb.debian.org/debian trixie/main amd64 libstdc++6-arm64-cross all 14.2.0-19cross1 [546 kB]
+Get:5 http://deb.debian.org/debian trixie/main amd64 qemu-user amd64 1:10.0.13+ds-0+deb13u1 [71.1 MB]
+Get:6 http://deb.debian.org/debian trixie/main amd64 unzip amd64 6.0-29+deb13u1 [173 kB]
+Fetched 73.1 MB in 2s (31.7 MB/s)
+Selecting previously unselected package gcc-14-cross-base.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 4950 files and directories currently installed.)
+Preparing to unpack .../0-gcc-14-cross-base_14.2.0-19cross1_all.deb ...
+Unpacking gcc-14-cross-base (14.2.0-19cross1) ...
+Selecting previously unselected package libc6-arm64-cross.
+Preparing to unpack .../1-libc6-arm64-cross_2.41-11cross1_all.deb ...
+Unpacking libc6-arm64-cross (2.41-11cross1) ...
+Selecting previously unselected package libgcc-s1-arm64-cross.
+Preparing to unpack .../2-libgcc-s1-arm64-cross_14.2.0-19cross1_all.deb ...
+Unpacking libgcc-s1-arm64-cross (14.2.0-19cross1) ...
+Selecting previously unselected package libstdc++6-arm64-cross.
+Preparing to unpack .../3-libstdc++6-arm64-cross_14.2.0-19cross1_all.deb ...
+Unpacking libstdc++6-arm64-cross (14.2.0-19cross1) ...
+Selecting previously unselected package qemu-user.
+Preparing to unpack .../4-qemu-user_1%3a10.0.13+ds-0+deb13u1_amd64.deb ...
+Unpacking qemu-user (1:10.0.13+ds-0+deb13u1) ...
+Selecting previously unselected package unzip.
+Preparing to unpack .../5-unzip_6.0-29+deb13u1_amd64.deb ...
+Unpacking unzip (6.0-29+deb13u1) ...
+Setting up unzip (6.0-29+deb13u1) ...
+Setting up gcc-14-cross-base (14.2.0-19cross1) ...
+Setting up qemu-user (1:10.0.13+ds-0+deb13u1) ...
+Setting up libc6-arm64-cross (2.41-11cross1) ...
+Setting up libgcc-s1-arm64-cross (14.2.0-19cross1) ...
+Setting up libstdc++6-arm64-cross (14.2.0-19cross1) ...
+Get:1 http://deb.debian.org/debian trixie/main arm64 libuuid1 arm64 2.41.5-0+deb13u1 [37.6 kB]
+W: Download is performed unsandboxed as root as file '/runner/uuid/libuuid1_2.41.5-0+deb13u1_arm64.deb' couldn't be accessed by user '_apt'. - pkgAcquire::Run (13: Permission denied)
+Fetched 37.6 kB in 0s (442 kB/s)
+qemu-aarch64 version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+libc6-arm64-cross	2.41-11cross1
+Package: libapr1t64
+Version: 1.7.6-3+b1
+Architecture: arm64
+Depends: libc6 (>= 2.38), libuuid1 (>= 2.16)
+e33c45333d46e301dbaf80f85b681a44047e0d62707a361df1b8507f28d8c980  /job/build/download/arm-runtime/debian-apr/libapr1t64.deb
+76dc959dc152a48bc00b63fd3ae9f102289d2ff0e88863a129fd9dc34709fe2e  /job/build/download/arm-runtime/debian-apr/extract/usr/lib/aarch64-linux-gnu/libapr-1.so.0
+
+ARM64 stock OpenSSL with distro APR
+a8bba82b3611ae39ca9e39d89bc90c962a15fd8a53cf2ac1e1d17e47a1c5d10a  /job/build/out/netty-arm64-stock/netty-tcnative-2.0.87.Final-linux-aarch_64.jar
+3d5dc97be57d0cbef979354700d99acf45500db7b419246e3d351ecb7560a571  /runner/stock/META-INF/native/linux64/libnetty_tcnative.so
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+
+Thanks for using JUnit! Support its development at https://junit.org/sponsoring
+
+
+Test run finished after 3196 ms
+[         7 containers found      ]
+[         0 containers skipped    ]
+[         7 containers started    ]
+[         0 containers aborted    ]
+[         7 containers successful ]
+[         0 containers failed     ]
+[        14 tests found           ]
+[         0 tests skipped         ]
+[        14 tests started         ]
+[         0 tests aborted         ]
+[        14 tests successful      ]
+[         0 tests failed          ]
+
+
+ARM64 patched OpenSSL with distro APR
+c04b86409b0a5f52683d2d16791a924d09d195cfe1edb8274ded7233c1869bf5  /job/build/out/netty-arm64-patched/netty-tcnative-2.0.87.Final-linux-aarch_64.jar
+1749f8e60ed1e2227ceba1d16f1d25cba55cd70bbf345c4f0b0f423908e4344d  /runner/patched/META-INF/native/linux64/libnetty_tcnative.so
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+WARNING in native method: JNI call made without checking exceptions when required to from CallStaticObjectMethod
+
+Thanks for using JUnit! Support its development at https://junit.org/sponsoring
+
+
+Test run finished after 3587 ms
+[         7 containers found      ]
+[         0 containers skipped    ]
+[         7 containers started    ]
+[         0 containers aborted    ]
+[         7 containers successful ]
+[         0 containers failed     ]
+[        14 tests found           ]
+[         0 tests skipped         ]
+[        14 tests started         ]
+[         0 tests aborted         ]
+[        14 tests successful      ]
+[         0 tests failed          ]
+

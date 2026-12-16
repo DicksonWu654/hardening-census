@@ -1,0 +1,55 @@
+Get:1 http://deb.debian.org/debian trixie InRelease [140 kB]
+Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1108 B]
+Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [331 kB]
+Fetched 10.2 MB in 1s (10.5 MB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Suggested packages:
+  zip
+Recommended packages:
+  qemu-user-binfmt
+The following NEW packages will be installed:
+  qemu-user unzip xz-utils
+0 upgraded, 3 newly installed, 0 to remove and 7 not upgraded.
+Need to get 71.9 MB of archives.
+After this operation, 478 MB of additional disk space will be used.
+Get:1 http://deb.debian.org/debian trixie/main amd64 xz-utils amd64 5.8.1-1+deb13u2 [660 kB]
+Get:2 http://deb.debian.org/debian trixie/main amd64 qemu-user amd64 1:10.0.13+ds-0+deb13u1 [71.1 MB]
+Get:3 http://deb.debian.org/debian trixie/main amd64 unzip amd64 6.0-29+deb13u1 [173 kB]
+Fetched 71.9 MB in 1s (49.1 MB/s)
+Selecting previously unselected package xz-utils.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 4950 files and directories currently installed.)
+Preparing to unpack .../xz-utils_5.8.1-1+deb13u2_amd64.deb ...
+Unpacking xz-utils (5.8.1-1+deb13u2) ...
+Selecting previously unselected package qemu-user.
+Preparing to unpack .../qemu-user_1%3a10.0.13+ds-0+deb13u1_amd64.deb ...
+Unpacking qemu-user (1:10.0.13+ds-0+deb13u1) ...
+Selecting previously unselected package unzip.
+Preparing to unpack .../unzip_6.0-29+deb13u1_amd64.deb ...
+Unpacking unzip (6.0-29+deb13u1) ...
+Setting up unzip (6.0-29+deb13u1) ...
+Setting up qemu-user (1:10.0.13+ds-0+deb13u1) ...
+Setting up xz-utils (5.8.1-1+deb13u2) ...
+update-alternatives: using /usr/bin/xz to provide /usr/bin/lzma (lzma) in auto mode
+qemu-aarch64 version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+
+RUNTIME glibc
+Unrecognized VM option 'CreateCoredumpOnCrash'
+Did you mean '(+/-)CreateMinidumpOnCrash'?
+Error: Could not create the Java Virtual Machine.
+Error: A fatal exception has occurred. Program will exit.
+
+RUNTIME bare
+Exec format error
+Error: trying to exec /runner/corretto/bin/java.
+Check if file exists and permissions are set correctly.
+
+RUNTIME gcompat
+Exec format error
+Error: trying to exec /runner/corretto/bin/java.
+Check if file exists and permissions are set correctly.

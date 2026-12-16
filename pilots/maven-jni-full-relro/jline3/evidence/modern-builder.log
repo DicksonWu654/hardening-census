@@ -1,0 +1,26 @@
+gcc (Debian 14.2.0-19) 14.2.0
+GNU ld (GNU Binutils for Debian) 2.44
+
+LANE stock
+rm -rf target/native-Linux-x86_64
+running: gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-x86_64/jlinenative.o
+running: gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-x86_64/clibrary.o
+running: gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-x86_64/kernel32.o
+gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-x86_64/jlinenative.o
+gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-x86_64/clibrary.o
+gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-x86_64/kernel32.o
+gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -o target/native-Linux-x86_64/libjlinenative.so target/native-Linux-x86_64/jlinenative.o target/native-Linux-x86_64/clibrary.o target/native-Linux-x86_64/kernel32.o -shared -static-libgcc -lutil 
+cp target/native-Linux-x86_64/libjlinenative.so src/main/resources/org/jline/nativ/Linux/x86_64/libjlinenative.so
+cp target/native-Linux-x86_64/libjlinenative.so target/classes/org/jline/nativ/Linux/x86_64/libjlinenative.so
+
+LANE patched
+rm -rf target/native-Linux-x86_64
+running: gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-x86_64/jlinenative.o
+running: gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-x86_64/clibrary.o
+running: gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-x86_64/kernel32.o
+gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/jlinenative.c -o target/native-Linux-x86_64/jlinenative.o
+gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/clibrary.c -o target/native-Linux-x86_64/clibrary.o
+gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -c src/main/native/kernel32.c -o target/native-Linux-x86_64/kernel32.o
+gcc -Itarget/native-Linux-x86_64 -I/include -Itarget/inc -Itarget/inc/unix -Os -fPIC -m64 -fvisibility=hidden  -o target/native-Linux-x86_64/libjlinenative.so target/native-Linux-x86_64/jlinenative.o target/native-Linux-x86_64/clibrary.o target/native-Linux-x86_64/kernel32.o -shared -static-libgcc -lutil -Wl,-z,relro,-z,now 
+cp target/native-Linux-x86_64/libjlinenative.so src/main/resources/org/jline/nativ/Linux/x86_64/libjlinenative.so
+cp target/native-Linux-x86_64/libjlinenative.so target/classes/org/jline/nativ/Linux/x86_64/libjlinenative.so

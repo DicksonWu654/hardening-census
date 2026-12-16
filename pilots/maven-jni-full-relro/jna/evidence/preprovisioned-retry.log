@@ -1,0 +1,848 @@
+gcc (Debian 14.2.0-19) 14.2.0
+GNU ld (GNU Binutils for Debian) 2.44
+/usr/bin/autoconf
+/usr/bin/automake
+/usr/bin/libtoolize
+/usr/bin/make
+/usr/bin/git
+/usr/bin/patch
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  789G   87G  91% /job
+
+LANE stock
+Buildfile: /job/build/jna/build.xml
+
+-enable-native:
+
+-prepare-anttools:
+
+default:
+
+-dynamic-properties:
+     [echo] Java version 25.0.5.1, compatibility: 8, ant: 25
+     [echo] JNA version 5.19.1-SNAPSHOT, native 7.0.4, android 5190100
+     [echo] OpenJDK 64-Bit Server VM (Eclipse Adoptium, 25.0.5.1+2-LTS)
+     [echo] java.home=/jdk25
+     [echo] java.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+     [echo] os.prefix=linux-x86-64
+     [echo] os.name=Linux
+     [echo] os.arch=amd64 (little)
+     [echo] build=build
+     [echo] build.native=/job/build/jna/build/native-linux-x86-64
+     [echo] build.headers=/job/build/jna/build/headers
+     [echo] build.aar=/job/build/jna/build/aar
+
+-setup:
+
+compile:
+   [delete] Deleting directory /job/build/jna/build/jna-src
+    [mkdir] Created dir: /job/build/jna/build/jna-src/com/sun/jna
+     [copy] Copying 1 file to /job/build/jna/build/jna-src/com/sun/jna
+    [javac] Compiling 1 source file to /job/build/jna/build/classes
+    [javac] warning: [options] source value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] target value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+    [javac] 3 warnings
+
+javah:
+[propertyfile] Updating property file: /job/build/jna/build/headers/jni.properties
+
+-native-api-check:
+
+:rsrc:
+
+rsrc:
+
+-prepare-native:
+
+native:
+     [exec] make -C /job/build/jna/build/native-linux-x86-64/libffi
+     [exec] make[1]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi'
+     [exec] make  all-recursive
+     [exec] make[2]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi'
+     [exec] Making all in include
+     [exec] make[3]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi/include'
+     [exec] make[3]: Nothing to be done for 'all'.
+     [exec] make[3]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi/include'
+     [exec] Making all in testsuite
+     [exec] make[3]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi/testsuite'
+     [exec] make[3]: Nothing to be done for 'all'.
+     [exec] make[3]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi/testsuite'
+     [exec] Making all in man
+     [exec] make[3]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi/man'
+     [exec] make[3]: Nothing to be done for 'all'.
+     [exec] make[3]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi/man'
+     [exec] Making all in doc
+     [exec] make[3]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi/doc'
+     [exec] restore=: && backupdir=".am$$" && \
+     [exec] am__cwd=`pwd` && CDPATH="${ZSH_VERSION+.}:" && cd /job/build/jna/native/libffi/doc && \
+     [exec] rm -rf $backupdir && mkdir $backupdir && \
+     [exec] if (/bin/bash '/job/build/jna/native/libffi/missing' makeinfo --version) >/dev/null 2>&1; then \
+     [exec]   for f in /job/build/jna/native/libffi/doc/libffi.info /job/build/jna/native/libffi/doc/libffi.info-[0-9] /job/build/jna/native/libffi/doc/libffi.info-[0-9][0-9] /job/build/jna/native/libffi/doc/libffi.i[0-9] /job/build/jna/native/libffi/doc/libffi.i[0-9][0-9]; do \
+     [exec]     if test -f $f; then mv $f $backupdir; restore=mv; else :; fi; \
+     [exec]   done; \
+     [exec] else :; fi && \
+     [exec] cd "$am__cwd"; \
+     [exec] if /bin/bash '/job/build/jna/native/libffi/missing' makeinfo   -I /job/build/jna/native/libffi/doc \
+     [exec]  -o /job/build/jna/native/libffi/doc/libffi.info /job/build/jna/native/libffi/doc/libffi.texi; \
+     [exec] then \
+     [exec]   rc=0; \
+     [exec]   CDPATH="${ZSH_VERSION+.}:" && cd /job/build/jna/native/libffi/doc; \
+     [exec] else \
+     [exec]   rc=$?; \
+     [exec]   CDPATH="${ZSH_VERSION+.}:" && cd /job/build/jna/native/libffi/doc && \
+     [exec]   $restore $backupdir/* `echo ".//job/build/jna/native/libffi/doc/libffi.info" | sed 's|[^/]*$||'`; \
+     [exec] fi; \
+     [exec] rm -rf $backupdir; exit $rc
+     [exec] make[3]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi/doc'
+     [exec] make[2]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi'
+     [exec] make[1]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi'
+     [exec] /job/build/jna/native/libffi/missing: line 85: makeinfo: command not found
+     [exec] WARNING: 'makeinfo' is missing on your system.
+     [exec]          You should only need it if you modified a '.texi' file, or
+     [exec]          any other file indirectly affecting the aspect of the manual.
+     [exec]          You might want to install the Texinfo package:
+     [exec]          <https://www.gnu.org/software/texinfo/>
+     [exec]          The spurious makeinfo call might also be the consequence of
+     [exec]          using a buggy 'make' (AIX, DU, IRIX), in which case you might
+     [exec]          want to install GNU make:
+     [exec]          <https://www.gnu.org/software/make/>
+     [exec] make[3]: *** [Makefile:401: /job/build/jna/native/libffi/doc/libffi.info] Error 127
+     [exec] make[2]: *** [Makefile:1398: all-recursive] Error 1
+     [exec] make[1]: *** [Makefile:630: all] Error 2
+     [exec] make: *** [Makefile:520: /job/build/jna/build/native-linux-x86-64/libffi/.libs/libffi.a] Error 2
+
+BUILD FAILED
+/job/build/jna/build.xml:1016: exec returned: 2
+
+Total time: 1 second
+LANE stock BUILD_STATUS 1
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  789G   87G  91% /job
+
+LANE patched
+Buildfile: /job/build/jna/build.xml
+
+-prepare-anttools:
+
+default:
+
+-dynamic-properties:
+     [echo] Java version 25.0.5.1, compatibility: 8, ant: 25
+     [echo] JNA version 5.19.1-SNAPSHOT, native 7.0.4, android 5190100
+     [echo] OpenJDK 64-Bit Server VM (Eclipse Adoptium, 25.0.5.1+2-LTS)
+     [echo] java.home=/jdk25
+     [echo] java.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+     [echo] os.prefix=linux-x86-64
+     [echo] os.name=Linux
+     [echo] os.arch=amd64 (little)
+     [echo] build=build
+     [echo] build.native=/job/build/jna/build/native-linux-x86-64
+     [echo] build.headers=/job/build/jna/build/headers
+     [echo] build.aar=/job/build/jna/build/aar
+
+clean:
+
+clean:
+
+clean:
+
+clean:
+
+clean:
+
+clean:
+
+clean:
+
+clean:
+
+-pre-init:
+
+-init-private:
+
+-init-user:
+
+-init-project:
+
+-init-macrodef-property:
+
+-do-init:
+
+-post-init:
+
+-init-check:
+
+-init-macrodef-javac:
+
+-init-macrodef-junit:
+
+-init-macrodef-nbjpda:
+
+-init-macrodef-debug:
+
+-init-macrodef-java:
+
+-init-presetdef-jar:
+
+init:
+
+deps-clean:
+
+-do-clean:
+
+-post-clean:
+
+clean:
+
+clean:
+
+clean:
+
+clean:
+
+clean:
+
+clean:
+
+BUILD SUCCESSFUL
+Total time: 0 seconds
+patching file native/Makefile
+Buildfile: /job/build/jna/build.xml
+
+-enable-native:
+
+-prepare-anttools:
+
+default:
+    [mkdir] Created dir: /job/build/jna/build/ant-tools
+    [javac] Compiling 8 source files to /job/build/jna/build/ant-tools
+    [javac] warning: [options] source value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] target value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+    [javac] Note: /job/build/jna/src/com/sun/jna/ELFAnalyser.java uses unchecked or unsafe operations.
+    [javac] Note: Recompile with -Xlint:unchecked for details.
+    [javac] 3 warnings
+
+-dynamic-properties:
+     [copy] Copying 1 file to /job/build/jna/build
+     [copy] Copying 1 file to /job/build/jna/build
+     [copy] Copying 1 file to /job/build/jna/build
+     [copy] Copying 1 file to /job/build/jna/build
+    [mkdir] Created dir: /job/build/jna/build/native-linux-x86-64
+    [mkdir] Created dir: /job/build/jna/build/headers
+    [mkdir] Created dir: /job/build/jna/build/classes
+    [mkdir] Created dir: /job/build/jna/build/test-classes
+    [mkdir] Created dir: /job/build/jna/build/reports
+    [mkdir] Created dir: /job/build/jna/build/aar
+     [echo] Java version 25.0.5.1, compatibility: 8, ant: 25
+     [echo] JNA version 5.19.1-SNAPSHOT, native 7.0.4, android 5190100
+     [echo] OpenJDK 64-Bit Server VM (Eclipse Adoptium, 25.0.5.1+2-LTS)
+     [echo] java.home=/jdk25
+     [echo] java.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+     [echo] os.prefix=linux-x86-64
+     [echo] os.name=Linux
+     [echo] os.arch=amd64 (little)
+     [echo] build=build
+     [echo] build.native=/job/build/jna/build/native-linux-x86-64
+     [echo] build.headers=/job/build/jna/build/headers
+     [echo] build.aar=/job/build/jna/build/aar
+
+-setup:
+
+compile:
+    [mkdir] Created dir: /job/build/jna/build/jna-src/com/sun/jna
+     [copy] Copying 1 file to /job/build/jna/build/jna-src/com/sun/jna
+    [javac] Compiling 1 source file to /job/build/jna/build/classes
+    [javac] warning: [options] source value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] target value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+    [javac] 3 warnings
+    [javac] Compiling 65 source files to /job/build/jna/build/classes
+    [javac] warning: [options] source value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] target value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+    [javac] Note: Some input files use unchecked or unsafe operations.
+    [javac] Note: Recompile with -Xlint:unchecked for details.
+    [javac] 3 warnings
+
+javah:
+[propertyfile] Creating new property file: /job/build/jna/build/headers/jni.properties
+
+-native-api-check:
+
+:rsrc:
+
+rsrc:
+
+-prepare-native:
+
+native:
+     [exec] Generating configure
+     [exec] autoreconf: export WARNINGS=
+     [exec] autoreconf: Entering directory '.'
+     [exec] autoreconf: configure.ac: not using Gettext
+     [exec] autoreconf: running: aclocal -I m4
+     [exec] autoreconf: configure.ac: tracing
+     [exec] autoreconf: running: libtoolize --copy
+     [exec] autoreconf: configure.ac: not using Intltool
+     [exec] autoreconf: configure.ac: not using Gtkdoc
+     [exec] autoreconf: running: aclocal -I m4
+     [exec] autoreconf: running: /usr/bin/autoconf
+     [exec] configure.ac:92: warning: The preprocessor macro `STDC_HEADERS' is obsolete.
+     [exec] configure.ac:92:   Except in unusual embedded environments, you can safely include all
+     [exec] configure.ac:92:   ISO C90 headers unconditionally.
+     [exec] configure.ac:127: warning: The macro 'AC_TRY_COMPILE' is obsolete.
+     [exec] configure.ac:127: You should run autoupdate.
+     [exec] ./lib/autoconf/general.m4:2845: AC_TRY_COMPILE is expanded from...
+     [exec] lib/m4sugar/m4sh.m4:690: _AS_IF_ELSE is expanded from...
+     [exec] lib/m4sugar/m4sh.m4:697: AS_IF is expanded from...
+     [exec] ./lib/autoconf/general.m4:2249: AC_CACHE_VAL is expanded from...
+     [exec] ./lib/autoconf/general.m4:2270: AC_CACHE_CHECK is expanded from...
+     [exec] m4/asmcfi.m4:1: GCC_AS_CFI_PSEUDO_OP is expanded from...
+     [exec] configure.ac:127: the top level
+     [exec] autoreconf: running: /usr/bin/autoheader
+     [exec] autoreconf: running: automake --add-missing --copy --no-force
+     [exec] Configuring libffi (amd64)
+     [exec] autoreconf: Leaving directory '.'
+     [exec] checking build system type... x86_64-pc-linux-gnu
+     [exec] checking host system type... x86_64-pc-linux-gnu
+     [exec] checking target system type... x86_64-pc-linux-gnu
+     [exec] checking for gsed... sed
+     [exec] checking for a BSD-compatible install... /usr/bin/install -c
+     [exec] checking whether sleep supports fractional seconds... yes
+     [exec] checking filesystem timestamp resolution... 0.01
+     [exec] checking whether build environment is sane... yes
+     [exec] checking for a race-free mkdir -p... /usr/bin/mkdir -p
+     [exec] checking for gawk... no
+     [exec] checking for mawk... mawk
+     [exec] checking whether make sets $(MAKE)... yes
+     [exec] checking whether make supports nested variables... yes
+     [exec] checking xargs -n works... yes
+     [exec] checking for gcc... gcc -m64
+     [exec] checking whether the C compiler works... yes
+     [exec] checking for C compiler default output file name... a.out
+     [exec] checking for suffix of executables... 
+     [exec] checking whether we are cross compiling... no
+     [exec] checking for suffix of object files... o
+     [exec] checking whether the compiler supports GNU C... yes
+     [exec] checking whether gcc -m64 accepts -g... yes
+     [exec] checking for gcc -m64 option to enable C11 features... none needed
+     [exec] checking whether gcc -m64 understands -c and -o together... yes
+     [exec] checking whether make supports the include directive... yes (GNU style)
+     [exec] checking dependency style of gcc -m64... gcc3
+     [exec] checking for g++... g++
+     [exec] checking whether the compiler supports GNU C++... yes
+     [exec] checking whether g++ accepts -g... yes
+     [exec] checking for g++ option to enable C++11 features... none needed
+     [exec] checking dependency style of g++... gcc3
+     [exec] checking dependency style of gcc -m64... gcc3
+     [exec] checking for grep that handles long lines and -e... /usr/bin/grep
+     [exec] checking for egrep... /usr/bin/grep -E
+     [exec] checking how to print strings... printf
+     [exec] checking for a sed that does not truncate output... /usr/bin/sed
+     [exec] checking for fgrep... /usr/bin/grep -F
+     [exec] checking for ld used by gcc -m64... /usr/bin/ld
+     [exec] checking if the linker (/usr/bin/ld) is GNU ld... yes
+     [exec] checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+     [exec] checking the name lister (/usr/bin/nm -B) interface... BSD nm
+     [exec] checking whether ln -s works... yes
+     [exec] checking the maximum length of command line arguments... 1572864
+     [exec] checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+     [exec] checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+     [exec] checking for /usr/bin/ld option to reload object files... -r
+     [exec] checking for file... file
+     [exec] checking for objdump... objdump
+     [exec] checking how to recognize dependent libraries... pass_all
+     [exec] checking for dlltool... no
+     [exec] checking how to associate runtime and link libraries... printf %s\n
+     [exec] checking for ranlib... ranlib
+     [exec] checking for ar... ar
+     [exec] checking for archiver @FILE support... @
+     [exec] checking for strip... strip
+     [exec] checking command to parse /usr/bin/nm -B output from gcc -m64 object... ok
+     [exec] checking for sysroot... no
+     [exec] checking for a working dd... /usr/bin/dd
+     [exec] checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+     [exec] checking for mt... no
+     [exec] checking if : is a manifest tool... no
+     [exec] checking for stdio.h... yes
+     [exec] checking for stdlib.h... yes
+     [exec] checking for string.h... yes
+     [exec] checking for inttypes.h... yes
+     [exec] checking for stdint.h... yes
+     [exec] checking for strings.h... yes
+     [exec] checking for sys/stat.h... yes
+     [exec] checking for sys/types.h... yes
+     [exec] checking for unistd.h... yes
+     [exec] checking for dlfcn.h... yes
+     [exec] checking for objdir... .libs
+     [exec] checking if gcc -m64 supports -fno-rtti -fno-exceptions... no
+     [exec] checking for gcc -m64 option to produce PIC... -fPIC -DPIC
+     [exec] checking if gcc -m64 PIC flag -fPIC -DPIC works... yes
+     [exec] checking if gcc -m64 static flag -static works... yes
+     [exec] checking if gcc -m64 supports -c -o file.o... yes
+     [exec] checking if gcc -m64 supports -c -o file.o... (cached) yes
+     [exec] checking whether the gcc -m64 linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+     [exec] checking dynamic linker characteristics... GNU/Linux ld.so
+     [exec] checking how to hardcode library paths into programs... immediate
+     [exec] checking whether stripping libraries is possible... yes
+     [exec] checking if libtool supports shared libraries... yes
+     [exec] checking whether to build shared libraries... no
+     [exec] checking whether to build static libraries... yes
+     [exec] checking how to run the C++ preprocessor... g++ -E
+     [exec] checking for ld used by g++... /usr/bin/ld -m elf_x86_64
+     [exec] checking if the linker (/usr/bin/ld -m elf_x86_64) is GNU ld... yes
+     [exec] checking whether the g++ linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+     [exec] checking for g++ option to produce PIC... -fPIC -DPIC
+     [exec] checking if g++ PIC flag -fPIC -DPIC works... yes
+     [exec] checking if g++ static flag -static works... yes
+     [exec] checking if g++ supports -c -o file.o... yes
+     [exec] checking if g++ supports -c -o file.o... (cached) yes
+     [exec] checking whether the g++ linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+     [exec] checking dynamic linker characteristics... (cached) GNU/Linux ld.so
+     [exec] checking how to hardcode library paths into programs... immediate
+     [exec] checking for readelf... readelf
+     [exec] checking size of size_t... 8
+     [exec] checking for C compiler vendor... gnu
+     [exec] checking CFLAGS for most reasonable warnings... -Wall
+     [exec] checking whether to enable maintainer-specific portions of Makefiles... no
+     [exec] checking for sys/memfd.h... no
+     [exec] checking for memfd_create... yes
+     [exec] checking for sys/mman.h... yes
+     [exec] checking for mmap... yes
+     [exec] checking for mkostemp... yes
+     [exec] checking for mkstemp... yes
+     [exec] checking for sys/mman.h... (cached) yes
+     [exec] checking for mmap... (cached) yes
+     [exec] checking whether read-only mmap of a plain file works... yes
+     [exec] checking whether mmap from /dev/zero works... yes
+     [exec] checking for MAP_ANON(YMOUS)... yes
+     [exec] checking whether mmap with MAP_ANON(YMOUS) works... yes
+     [exec] checking for egrep... (cached) /usr/bin/grep -E
+     [exec] checking for memcpy... yes
+     [exec] checking for size_t... yes
+     [exec] checking for working alloca.h... yes
+     [exec] checking for alloca... yes
+     [exec] checking size of double... 8
+     [exec] checking size of long double... 16
+     [exec] checking whether byte ordering is bigendian... no
+     [exec] checking assembler .cfi pseudo-op support... yes
+     [exec] checking assembler supports pc related relocs... yes
+     [exec] checking whether compiler supports pointer authentication... no
+     [exec] checking for _ prefix in compiled symbols... no
+     [exec] checking toolchain supports unwind section type... yes
+     [exec] checking whether C compiler accepts -fno-lto... yes
+     [exec] checking whether .eh_frame section should be read-only... yes
+     [exec] checking for __attribute__((visibility("hidden")))... yes
+     [exec] configure: versioning on shared library symbols is no
+     [exec] checking that generated files are newer than configure... done
+     [exec] configure: creating ./config.status
+     [exec] config.status: creating include/Makefile
+     [exec] config.status: creating include/ffi.h
+     [exec] config.status: creating Makefile
+     [exec] config.status: creating testsuite/Makefile
+     [exec] config.status: creating man/Makefile
+     [exec] config.status: creating doc/Makefile
+     [exec] config.status: creating libffi.pc
+     [exec] config.status: creating fficonfig.h
+     [exec] config.status: executing buildir commands
+     [exec] config.status: skipping top_srcdir/Makefile - not created
+     [exec] config.status: executing depfiles commands
+     [exec] config.status: executing libtool commands
+     [exec] config.status: executing include commands
+     [exec] config.status: executing src commands
+     [exec] make -C /job/build/jna/build/native-linux-x86-64/libffi
+     [exec] make[1]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi'
+     [exec] make  all-recursive
+     [exec] make[2]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi'
+     [exec] Making all in include
+     [exec] make[3]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi/include'
+     [exec] make[3]: Nothing to be done for 'all'.
+     [exec] make[3]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi/include'
+     [exec] Making all in testsuite
+     [exec] make[3]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi/testsuite'
+     [exec] make[3]: Nothing to be done for 'all'.
+     [exec] make[3]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi/testsuite'
+     [exec] Making all in man
+     [exec] make[3]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi/man'
+     [exec] make[3]: Nothing to be done for 'all'.
+     [exec] make[3]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi/man'
+     [exec] Making all in doc
+     [exec] make[3]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi/doc'
+     [exec] restore=: && backupdir=".am$$" && \
+     [exec] am__cwd=`pwd` && CDPATH="${ZSH_VERSION+.}:" && cd /job/build/jna/native/libffi/doc && \
+     [exec] rm -rf $backupdir && mkdir $backupdir && \
+     [exec] if (true --version) >/dev/null 2>&1; then \
+     [exec]   for f in /job/build/jna/native/libffi/doc/libffi.info /job/build/jna/native/libffi/doc/libffi.info-[0-9] /job/build/jna/native/libffi/doc/libffi.info-[0-9][0-9] /job/build/jna/native/libffi/doc/libffi.i[0-9] /job/build/jna/native/libffi/doc/libffi.i[0-9][0-9]; do \
+     [exec]     if test -f $f; then mv $f $backupdir; restore=mv; else :; fi; \
+     [exec]   done; \
+     [exec] else :; fi && \
+     [exec] cd "$am__cwd"; \
+     [exec] if true   -I /job/build/jna/native/libffi/doc \
+     [exec]  -o /job/build/jna/native/libffi/doc/libffi.info /job/build/jna/native/libffi/doc/libffi.texi; \
+     [exec] then \
+     [exec]   rc=0; \
+     [exec]   CDPATH="${ZSH_VERSION+.}:" && cd /job/build/jna/native/libffi/doc; \
+     [exec] else \
+     [exec]   rc=$?; \
+     [exec]   CDPATH="${ZSH_VERSION+.}:" && cd /job/build/jna/native/libffi/doc && \
+     [exec]   $restore $backupdir/* `echo ".//job/build/jna/native/libffi/doc/libffi.info" | sed 's|[^/]*$||'`; \
+     [exec] fi; \
+     [exec] rm -rf $backupdir; exit $rc
+     [exec] make[3]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi/doc'
+     [exec] make[3]: Entering directory '/job/build/jna/build/native-linux-x86-64/libffi'
+     [exec] depbase=`echo src/prep_cif.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+     [exec] /bin/bash ./libtool  --tag=CC   --mode=compile gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi  -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/prep_cif.lo -MD -MP -MF $depbase.Tpo -c -o src/prep_cif.lo /job/build/jna/native/libffi/src/prep_cif.c &&\
+     [exec] mv -f $depbase.Tpo $depbase.Plo
+     [exec] depbase=`echo src/types.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+     [exec] /bin/bash ./libtool  --tag=CC   --mode=compile gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi  -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/types.lo -MD -MP -MF $depbase.Tpo -c -o src/types.lo /job/build/jna/native/libffi/src/types.c &&\
+     [exec] mv -f $depbase.Tpo $depbase.Plo
+     [exec] depbase=`echo src/raw_api.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+     [exec] /bin/bash ./libtool  --tag=CC   --mode=compile gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi  -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/raw_api.lo -MD -MP -MF $depbase.Tpo -c -o src/raw_api.lo /job/build/jna/native/libffi/src/raw_api.c &&\
+     [exec] mv -f $depbase.Tpo $depbase.Plo
+     [exec] libtool: compile:  gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/raw_api.lo -MD -MP -MF src/.deps/raw_api.Tpo -c /job/build/jna/native/libffi/src/raw_api.c  -fPIC -DPIC -o src/raw_api.o
+     [exec] libtool: compile:  gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/types.lo -MD -MP -MF src/.deps/types.Tpo -c /job/build/jna/native/libffi/src/types.c  -fPIC -DPIC -o src/types.o
+     [exec] libtool: compile:  gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/prep_cif.lo -MD -MP -MF src/.deps/prep_cif.Tpo -c /job/build/jna/native/libffi/src/prep_cif.c  -fPIC -DPIC -o src/prep_cif.o
+     [exec] depbase=`echo src/java_raw_api.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+     [exec] /bin/bash ./libtool  --tag=CC   --mode=compile gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi  -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/java_raw_api.lo -MD -MP -MF $depbase.Tpo -c -o src/java_raw_api.lo /job/build/jna/native/libffi/src/java_raw_api.c &&\
+     [exec] mv -f $depbase.Tpo $depbase.Plo
+     [exec] depbase=`echo src/closures.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+     [exec] /bin/bash ./libtool  --tag=CC   --mode=compile gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi  -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/closures.lo -MD -MP -MF $depbase.Tpo -c -o src/closures.lo /job/build/jna/native/libffi/src/closures.c &&\
+     [exec] mv -f $depbase.Tpo $depbase.Plo
+     [exec] depbase=`echo src/tramp.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+     [exec] /bin/bash ./libtool  --tag=CC   --mode=compile gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi  -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/tramp.lo -MD -MP -MF $depbase.Tpo -c -o src/tramp.lo /job/build/jna/native/libffi/src/tramp.c &&\
+     [exec] mv -f $depbase.Tpo $depbase.Plo
+     [exec] libtool: compile:  gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/java_raw_api.lo -MD -MP -MF src/.deps/java_raw_api.Tpo -c /job/build/jna/native/libffi/src/java_raw_api.c  -fPIC -DPIC -o src/java_raw_api.o
+     [exec] libtool: compile:  gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/closures.lo -MD -MP -MF src/.deps/closures.Tpo -c /job/build/jna/native/libffi/src/closures.c  -fPIC -DPIC -o src/closures.o
+     [exec] /job/build/jna/native/libffi/src/java_raw_api.c: In function 'ffi_java_raw_call':
+     [exec] /job/build/jna/native/libffi/src/java_raw_api.c:317:3: warning: 'ffi_java_raw_to_ptrarray' is deprecated [-Wdeprecated-declarations]
+     [exec]   317 |   ffi_java_raw_to_ptrarray (cif, raw, avalue);
+     [exec]       |   ^~~~~~~~~~~~~~~~~~~~~~~~
+     [exec] /job/build/jna/native/libffi/src/java_raw_api.c:76:1: note: declared here
+     [exec]    76 | ffi_java_raw_to_ptrarray (ffi_cif *cif, ffi_java_raw *raw, void **args)
+     [exec]       | ^~~~~~~~~~~~~~~~~~~~~~~~
+     [exec] /job/build/jna/native/libffi/src/java_raw_api.c: In function 'ffi_java_translate_args':
+     [exec] /job/build/jna/native/libffi/src/java_raw_api.c:328:3: warning: 'ffi_java_raw_size' is deprecated [-Wdeprecated-declarations]
+     [exec]   328 |   ffi_java_raw *raw = (ffi_java_raw*)alloca (ffi_java_raw_size (cif));
+     [exec]       |   ^~~~~~~~~~~~
+     [exec] /job/build/jna/native/libffi/src/java_raw_api.c:45:1: note: declared here
+     [exec]    45 | ffi_java_raw_size (ffi_cif *cif)
+     [exec]       | ^~~~~~~~~~~~~~~~~
+     [exec] /job/build/jna/native/libffi/src/java_raw_api.c:331:3: warning: 'ffi_java_ptrarray_to_raw' is deprecated [-Wdeprecated-declarations]
+     [exec]   331 |   ffi_java_ptrarray_to_raw (cif, avalue, raw);
+     [exec]       |   ^~~~~~~~~~~~~~~~~~~~~~~~
+     [exec] /job/build/jna/native/libffi/src/java_raw_api.c:157:1: note: declared here
+     [exec]   157 | ffi_java_ptrarray_to_raw (ffi_cif *cif, void **args, ffi_java_raw *raw)
+     [exec]       | ^~~~~~~~~~~~~~~~~~~~~~~~
+     [exec] /job/build/jna/native/libffi/src/java_raw_api.c: In function 'ffi_prep_java_raw_closure':
+     [exec] /job/build/jna/native/libffi/src/java_raw_api.c:369:3: warning: 'ffi_prep_java_raw_closure_loc' is deprecated [-Wdeprecated-declarations]
+     [exec]   369 |   return ffi_prep_java_raw_closure_loc (cl, cif, fun, user_data, cl);
+     [exec]       |   ^~~~~~
+     [exec] /job/build/jna/native/libffi/src/java_raw_api.c:337:1: note: declared here
+     [exec]   337 | ffi_prep_java_raw_closure_loc (ffi_java_raw_closure* cl,
+     [exec]       | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     [exec] libtool: compile:  gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/tramp.lo -MD -MP -MF src/.deps/tramp.Tpo -c /job/build/jna/native/libffi/src/tramp.c  -fPIC -DPIC -o src/tramp.o
+     [exec] depbase=`echo src/x86/ffi64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+     [exec] /bin/bash ./libtool  --tag=CC   --mode=compile gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi  -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/x86/ffi64.lo -MD -MP -MF $depbase.Tpo -c -o src/x86/ffi64.lo /job/build/jna/native/libffi/src/x86/ffi64.c &&\
+     [exec] mv -f $depbase.Tpo $depbase.Plo
+     [exec] libtool: compile:  gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/x86/ffi64.lo -MD -MP -MF src/x86/.deps/ffi64.Tpo -c /job/build/jna/native/libffi/src/x86/ffi64.c  -fPIC -DPIC -o src/x86/ffi64.o
+     [exec] depbase=`echo src/x86/unix64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+     [exec] /bin/bash ./libtool  --tag=CC   --mode=compile gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi  -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -MT src/x86/unix64.lo -MD -MP -MF $depbase.Tpo -c -o src/x86/unix64.lo /job/build/jna/native/libffi/src/x86/unix64.S &&\
+     [exec] mv -f $depbase.Tpo $depbase.Plo
+     [exec] libtool: compile:  gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -MT src/x86/unix64.lo -MD -MP -MF src/x86/.deps/unix64.Tpo -c /job/build/jna/native/libffi/src/x86/unix64.S  -fPIC -DPIC -o src/x86/unix64.o
+     [exec] depbase=`echo src/x86/ffiw64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+     [exec] /bin/bash ./libtool  --tag=CC   --mode=compile gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi  -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -MT src/x86/ffiw64.lo -MD -MP -MF $depbase.Tpo -c -o src/x86/ffiw64.lo /job/build/jna/native/libffi/src/x86/ffiw64.c &&\
+     [exec] mv -f $depbase.Tpo $depbase.Plo
+     [exec] libtool: compile:  gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -fexceptions -MT src/x86/ffiw64.lo -MD -MP -MF src/x86/.deps/ffiw64.Tpo -c /job/build/jna/native/libffi/src/x86/ffiw64.c  -fPIC -DPIC -o src/x86/ffiw64.o
+     [exec] depbase=`echo src/x86/win64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+     [exec] /bin/bash ./libtool  --tag=CC   --mode=compile gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi  -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -MT src/x86/win64.lo -MD -MP -MF $depbase.Tpo -c -o src/x86/win64.lo /job/build/jna/native/libffi/src/x86/win64.S &&\
+     [exec] mv -f $depbase.Tpo $depbase.Plo
+     [exec] libtool: compile:  gcc -m64 -DHAVE_CONFIG_H -I. -I/job/build/jna/native/libffi -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -D_REENTRANT -DHAVE_PROTECTION -DFFI_STATIC_BUILD -I. -I/job/build/jna/native/libffi/include -Iinclude -I/job/build/jna/native/libffi/src -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration -DFFI_STATIC_BUILD -MT src/x86/win64.lo -MD -MP -MF src/x86/.deps/win64.Tpo -c /job/build/jna/native/libffi/src/x86/win64.S  -fPIC -DPIC -o src/x86/win64.o
+     [exec] /bin/bash ./libtool  --tag=CC   --mode=link gcc -m64  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions   -o libffi_convenience.la  src/prep_cif.lo src/types.lo src/raw_api.lo src/java_raw_api.lo src/closures.lo src/tramp.lo   src/x86/ffi64.lo src/x86/unix64.lo src/x86/ffiw64.lo src/x86/win64.lo 
+     [exec] /bin/bash ./libtool  --tag=CC   --mode=link gcc -m64  -Wall -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -DFFI_STATIC_BUILD -fexceptions -no-undefined -version-info `grep -v '^#' /job/build/jna/native/libffi/libtool-version`     -o libffi.la -rpath /usr/local/lib/../lib src/prep_cif.lo src/types.lo src/raw_api.lo src/java_raw_api.lo src/closures.lo src/tramp.lo  src/x86/ffi64.lo src/x86/unix64.lo src/x86/ffiw64.lo src/x86/win64.lo 
+     [exec] libtool: link: ar cr .libs/libffi_convenience.a  src/prep_cif.o src/types.o src/raw_api.o src/java_raw_api.o src/closures.o src/tramp.o src/x86/ffi64.o src/x86/unix64.o src/x86/ffiw64.o src/x86/win64.o
+     [exec] libtool: link: ranlib .libs/libffi_convenience.a
+     [exec] libtool: link: ( cd ".libs" && rm -f "libffi_convenience.la" && ln -s "../libffi_convenience.la" "libffi_convenience.la" )
+     [exec] libtool: link: ar cr .libs/libffi.a  src/prep_cif.o src/types.o src/raw_api.o src/java_raw_api.o src/closures.o src/tramp.o src/x86/ffi64.o src/x86/unix64.o src/x86/ffiw64.o src/x86/win64.o
+     [exec] libtool: link: ranlib .libs/libffi.a
+     [exec] libtool: link: ( cd ".libs" && rm -f "libffi.la" && ln -s "../libffi.la" "libffi.la" )
+     [exec] make[3]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi'
+     [exec] make[2]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi'
+     [exec] make[1]: Leaving directory '/job/build/jna/build/native-linux-x86-64/libffi'
+     [exec] gcc -m64 -W -Wall -Wno-unused -Wno-parentheses -fPIC  -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -D_REENTRANT -DHAVE_PROTECTION -I"/jdk25/include" -I"/jdk25/include/linux" -I"/job/build/jna/build/headers" -I/job/build/jna/build/native-linux-x86-64/libffi/include -DJNA_JNI_VERSION='"7.0.4"' -DCHECKSUM='"5fb98531302accd485c534c452dd952a"' -Wno-unknown-warning-option -Werror -Wno-clobbered -Wno-unused-variable -Wno-alloca-larger-than -c dispatch.c -o /job/build/jna/build/native-linux-x86-64/dispatch.o
+     [exec] gcc -m64 -W -Wall -Wno-unused -Wno-parentheses -fPIC  -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -D_REENTRANT -DHAVE_PROTECTION -I"/jdk25/include" -I"/jdk25/include/linux" -I"/job/build/jna/build/headers" -I/job/build/jna/build/native-linux-x86-64/libffi/include -DJNA_JNI_VERSION='"7.0.4"' -DCHECKSUM='"5fb98531302accd485c534c452dd952a"' -Wno-unknown-warning-option -Werror -Wno-clobbered -Wno-unused-variable -Wno-alloca-larger-than -c callback.c -o /job/build/jna/build/native-linux-x86-64/callback.o
+     [exec] gcc -m64 -W -Wall -Wno-unused -Wno-parentheses -fPIC  -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -D_REENTRANT -DHAVE_PROTECTION -I"/jdk25/include" -I"/jdk25/include/linux" -I"/job/build/jna/build/headers" -I/job/build/jna/build/native-linux-x86-64/libffi/include -DJNA_JNI_VERSION='"7.0.4"' -DCHECKSUM='"5fb98531302accd485c534c452dd952a"' -Wno-unknown-warning-option -Werror -Wno-clobbered -Wno-unused-variable -Wno-alloca-larger-than -c testlib.c -o /job/build/jna/build/native-linux-x86-64/testlib.o
+     [exec] gcc -m64 -W -Wall -Wno-unused -Wno-parentheses -fPIC  -O2 -fno-omit-frame-pointer -fno-strict-aliasing -Wno-implicit-function-declaration  -D_REENTRANT -DHAVE_PROTECTION -I"/jdk25/include" -I"/jdk25/include/linux" -I"/job/build/jna/build/headers" -I/job/build/jna/build/native-linux-x86-64/libffi/include -DJNA_JNI_VERSION='"7.0.4"' -DCHECKSUM='"5fb98531302accd485c534c452dd952a"' -Wno-unknown-warning-option -Werror -Wno-clobbered -Wno-unused-variable -Wno-alloca-larger-than -c testlib2.c -o /job/build/jna/build/native-linux-x86-64/testlib2.o
+     [exec] gcc -m64 -m64 -o /job/build/jna/build/native-linux-x86-64/libtestlib.so -shared -static-libgcc -Wl,-soname,/job/build/jna/build/native-linux-x86-64/libtestlib.so,-Bsymbolic /job/build/jna/build/native-linux-x86-64/testlib.o 
+     [exec] gcc -m64 -m64 -o /job/build/jna/build/native-linux-x86-64/libtestlib2.so -shared -static-libgcc -Wl,-soname,/job/build/jna/build/native-linux-x86-64/libtestlib2.so,-Bsymbolic /job/build/jna/build/native-linux-x86-64/testlib2.o /job/build/jna/build/native-linux-x86-64/libtestlib.so 
+     [exec] gcc -m64 -m64 -o /job/build/jna/build/native-linux-x86-64/libjnidispatch.so -shared -static-libgcc -Wl,-soname,/job/build/jna/build/native-linux-x86-64/libjnidispatch.so,-Bsymbolic -Wl,-z,relro,-z,now /job/build/jna/build/native-linux-x86-64/dispatch.o /job/build/jna/build/native-linux-x86-64/callback.o  /job/build/jna/build/native-linux-x86-64/libffi/.libs/libffi.a 
+     [exec] strip -x /job/build/jna/build/native-linux-x86-64/libjnidispatch.so
+    [mkdir] Created dir: /job/build/jna/build/classes/com/sun/jna/linux-x86-64
+     [copy] Copying 1 file to /job/build/jna/build/classes/com/sun/jna/linux-x86-64
+    [mkdir] Created dir: /job/build/jna/build.eclipse/classes/com/sun/jna/linux-x86-64
+     [copy] Copying 1 file to /job/build/jna/build.eclipse/classes/com/sun/jna/linux-x86-64
+      [jar] Building jar: /job/build/jna/build/linux-x86-64.jar
+     [copy] Copying 1 file to /job/build/jna/lib/native
+
+BUILD SUCCESSFUL
+Total time: 19 seconds
+LANE patched BUILD_STATUS 0
+Buildfile: /job/build/jna/build.xml
+
+-enable-native:
+
+-prepare-anttools:
+
+default:
+
+-dynamic-properties:
+     [echo] Java version 25.0.5.1, compatibility: 8, ant: 25
+     [echo] JNA version 5.19.1-SNAPSHOT, native 7.0.4, android 5190100
+     [echo] OpenJDK 64-Bit Server VM (Eclipse Adoptium, 25.0.5.1+2-LTS)
+     [echo] java.home=/jdk25
+     [echo] java.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+     [echo] os.prefix=linux-x86-64
+     [echo] os.name=Linux
+     [echo] os.arch=amd64 (little)
+     [echo] build=build
+     [echo] build.native=/job/build/jna/build/native-linux-x86-64
+     [echo] build.headers=/job/build/jna/build/headers
+     [echo] build.aar=/job/build/jna/build/aar
+
+-setup:
+
+compile:
+   [delete] Deleting directory /job/build/jna/build/jna-src
+    [mkdir] Created dir: /job/build/jna/build/jna-src/com/sun/jna
+     [copy] Copying 1 file to /job/build/jna/build/jna-src/com/sun/jna
+    [javac] Compiling 1 source file to /job/build/jna/build/classes
+    [javac] warning: [options] source value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] target value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+    [javac] 3 warnings
+
+javah:
+[propertyfile] Updating property file: /job/build/jna/build/headers/jni.properties
+
+-native-api-check:
+
+:rsrc:
+
+rsrc:
+
+-prepare-native:
+
+native:
+     [exec] make: Nothing to be done for 'all'.
+
+:jar:
+
+jar:
+    [mkdir] Created dir: /job/build/jna/build/manifest
+[ModuleGenerator] ModuleGenerator{name=com.sun.jna, version=5.19.1, open=false, mainClass=com.sun.jna.Native, targetFile=/job/build/jna/build/manifest/module-info.class, exports=[Export{package=com.sun.jna, to=null}, Export{package=com.sun.jna.ptr, to=null}, Export{package=com.sun.jna.win32, to=null}, Export{package=com.sun.jna.internal, to=com.sun.jna.platform}], opens=[], requires=[Requires{module=java.logging, transitive=false}, Requires{module=java.desktop, transitive=false}], packages=[]}
+      [jar] Building jar: /job/build/jna/build/jna.jar
+      [jar] com/sun/jna/linux-x86-64/libjnidispatch.so already added, skipping
+      [zip] Building zip: /job/build/jna/build/jna-min.jar
+      [jar] Building jar: /job/build/jna/build/jna-jpms.jar
+
+compile-tests:
+    [javac] Compiling 54 source files to /job/build/jna/build/test-classes
+    [javac] warning: [options] source value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] target value 8 is obsolete and will be removed in a future release
+    [javac] warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+    [javac] Note: Some input files use unchecked or unsafe operations.
+    [javac] Note: Recompile with -Xlint:unchecked for details.
+    [javac] 3 warnings
+    [mkdir] Created dir: /job/build/jna/build/test-classes/linux-x86-64
+     [copy] Copying 1 file to /job/build/jna/build/test-classes
+     [copy] Copying 1 file to /job/build/jna/build/test-classes/linux-x86-64
+     [copy] Copying 5 files to /job/build/jna/build/test-classes
+      [jar] Building jar: /job/build/jna/build/jna-test.jar
+      [jar] Building jar: /job/build/jna/build/jna-test2.jar
+     [move] Moving 1 file to /job/build/jna/build/test-classes
+      [jar] Building jar: /job/build/jna/build/jna-test3.jar
+    [mkdir] Created dir: /job/build/jna/build/jws
+     [copy] Copying 1 file to /job/build/jna/build/jws
+     [copy] Copying 1 file to /job/build/jna/build/jws
+     [copy] Copying 1 file to /job/build/jna/build/jws
+     [copy] Copying 1 file to /job/build/jna/build/jws
+      [jar] Building jar: /job/build/jna/build/jws/jnidispatch.jar
+
+test:
+    [mkdir] Created dir: /job/build/jna/build/junit-results/linux-x86-64
+     [echo] Saving test results in /job/build/jna/build/junit-results/linux-x86-64
+    [junit] Testsuite: com.sun.jna.AnnotatedLibraryTest
+    [junit] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.205 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.ArgumentsMarshalNullableTest
+    [junit] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.018 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.ArgumentsMarshalTest
+    [junit] Tests run: 41, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.67 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.ArgumentsWrappersMarshalTest
+    [junit] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.218 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.BufferArgumentsMarshalTest
+    [junit] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.986 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.ByReferenceArgumentsTest
+    [junit] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.177 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.ByReferenceToStringTest
+    [junit] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.123 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.CallbacksTest
+    [junit] JNA: Can't attach native thread to VM for callback: -1 (check stacksize for callbacks)
+    [junit] Tests run: 53, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.825 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.DefaultMethodInvocationTest
+    [junit] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.218 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.DirectArgumentsMarshalNullableTest
+    [junit] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.345 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.DirectArgumentsMarshalTest
+    [junit] Tests run: 41, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.24 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.DirectArgumentsWrappersMarshalTest
+    [junit] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.289 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.DirectBufferArgumentsMarshalTest
+    [junit] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.323 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.DirectByReferenceArgumentsTest
+    [junit] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.361 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.DirectCallbacksTest
+    [junit] JNA: Can't attach native thread to VM for callback: -1 (check stacksize for callbacks)
+    [junit] Tests run: 53, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.069 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.DirectReturnTypesTest
+    [junit] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.253 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.DirectStructureByValueTest
+    [junit] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.203 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.DirectTest
+    [junit] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.537 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.DirectTypeMapperTest
+    [junit] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.598 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.ELFAnalyserTest
+    [junit] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.157 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.FunctionTest
+    [junit] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.187 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.HeadlessLoadLibraryTest
+    [junit] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.103 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.IntegerTypeTest
+    [junit] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.159 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.JNALoadTest
+    [junit] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.343 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.LastErrorTest
+    [junit] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.162 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.LibraryLoadTest
+    [junit] Tests run: 23, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.279 sec
+    [junit] 
+    [junit] Testcase: testLoadLibraryWithUnicodeName(com.sun.jna.LibraryLoadTest):	FAILED
+    [junit] Library 'lib?????.so' at /root/.cache/JNA/temp/lib?????.so could not be loaded: java.lang.UnsatisfiedLinkError: /root/.cache/JNA/temp/lib?????.so: cannot open shared object file: No such file or directory
+    [junit] junit.framework.AssertionFailedError: Library 'lib?????.so' at /root/.cache/JNA/temp/lib?????.so could not be loaded: java.lang.UnsatisfiedLinkError: /root/.cache/JNA/temp/lib?????.so: cannot open shared object file: No such file or directory
+    [junit] 	at com.sun.jna.LibraryLoadTest.testLoadLibraryWithUnicodeName(LibraryLoadTest.java:175)
+    [junit] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+    [junit] 
+    [junit] 
+    [junit] Test com.sun.jna.LibraryLoadTest FAILED
+    [junit] Testsuite: com.sun.jna.MemoryTest
+    [junit] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 12.203 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.NativeCustomSymbolProviderTest
+    [junit] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.256 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.NativeGetNativeLibraryTest
+    [junit] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.577 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.NativeLibraryTest
+    [junit] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.441 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.NativeTest
+    [junit] Tests run: 33, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.444 sec
+    [junit] 
+    [junit] ------------- Standard Error -----------------
+    [junit] Dec 16, 2026 8:10:08 PM com.sun.jna.Native getCharset
+    [junit] WARNING: JNA Warning: Encoding 'unsupported' is unsupported (unsupported)
+    [junit] Dec 16, 2026 8:10:08 PM com.sun.jna.Native getCharset
+    [junit] WARNING: JNA Warning: Using fallback encoding US-ASCII
+    [junit] ------------- ---------------- ---------------
+    [junit] Testsuite: com.sun.jna.NativedMappedTest
+    [junit] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.13 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.PerformanceTest
+    [junit] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.067 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.PlatformTest
+    [junit] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.083 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.PointerBufferTest
+    [junit] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.132 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.PointerTest
+    [junit] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.2 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.PrematureGCTest
+    [junit] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.133 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.ReturnTypesTest
+    [junit] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.224 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.StructureBufferFieldTest
+    [junit] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.132 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.StructureByValueTest
+    [junit] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.164 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.StructureFieldOrderInspectorTest
+    [junit] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.593 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.StructureTest
+    [junit] Tests run: 90, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.248 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.TypeMapperTest
+    [junit] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.132 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.UnionTest
+    [junit] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.107 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.VMCrashProtectionTest
+    [junit] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.091 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.VarArgsCheckerTest
+    [junit] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.048 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.VarArgsTest
+    [junit] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.113 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.different_package.PrivateDirectCallbacksTest
+    [junit] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.126 sec
+    [junit] 
+    [junit] Testsuite: com.sun.jna.different_package.PrivateLibraryInfoTest
+    [junit] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.095 sec
+    [junit] 
+[junitreport] Processing /job/build/jna/build/junit-results/linux-x86-64/TESTS-TestSuites.xml to /tmp/null1854193354
+[junitreport] Loading stylesheet ile:/ant/lib/ant-junit.jar!/org/apache/tools/ant/taskdefs/optional/junit/xsl/junit-frames.xsl
+[junitreport] Transform time: 519ms
+[junitreport] Deleting: /tmp/null1854193354
+     [echo] View test report in file:///job/build/jna/build/reports/junit/linux-x86-64/index.html
+
+BUILD FAILED
+/job/build/jna/build.xml:1283: One or more tests failed
+
+Total time: 59 seconds
+LANE patched TEST_STATUS 1
