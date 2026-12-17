@@ -1,0 +1,55 @@
+[
+  {
+    "package": "libnss-wrapper-dbgsym",
+    "version": "1.1.16-5+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libnss-wrapper-dbgsym_1.1.16-5+bindnowtrial1_amd64.deb",
+    "sha256": "f49d119cea2edb05c9c21d64ded8f3c37b926d7233198de072b94cf4c033cd3a",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/13/958af00e524b24f0783982338d1c45c46e6280.debug",
+        "sha256": "d17a01965fc8663b8527c360177a5071cc8676f76a8a98d1efa63529e6468f1c",
+        "bytes": 85040,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000b40 0x0000000000011b40 0x0000000000011b40 0x000000 0x0004c0 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libnss-wrapper",
+    "version": "1.1.16-5+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libnss-wrapper_1.1.16-5+bindnowtrial1_amd64.deb",
+    "sha256": "796a671e1cd8d427fc323c4778b8d5e172038de749b039b1b191862373a50e41",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libnss_wrapper.so",
+        "sha256": "f2dd7164dcd9984ea88bc31f5e3b97ac393619117568589d26d05b485e8d01e1",
+        "bytes": 72008,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 68,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x010b40 0x0000000000011b40 0x0000000000011b40 0x0004c0 0x0004c0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

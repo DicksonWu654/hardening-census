@@ -1,0 +1,54 @@
+Format: 1.8
+Date: Sun, 06 Sep 2026 01:58:14 +0800
+Source: libxml2
+Binary: libxml2-16 libxml2-16-dbgsym libxml2-dev libxml2-doc libxml2-source libxml2-utils libxml2-utils-dbgsym python3-libxml2 python3-libxml2-dbgsym
+Architecture: amd64 all
+Version: 2.15.4+dfsg-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libxml2-16 - GNOME XML library
+ libxml2-dev - GNOME XML library - development files
+ libxml2-doc - GNOME XML library - documentation
+ libxml2-source - GNOME XML library - source code
+ libxml2-utils - GNOME XML library - utilities
+ python3-libxml2 - GNOME XML library - Python3 bindings
+Changes:
+ libxml2 (2.15.4+dfsg-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 077bde8a23938415d50b4ddb243e0ffbe32adca2 1716924 libxml2-16-dbgsym_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ a63239d0ac8ad2f26065e8da2bc62de61c4b5b85 683108 libxml2-16_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ d9c10a46e249c82e9be2c14ac2a68246c03a822d 793576 libxml2-dev_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ 8936ece1aa49c6fb5c76196ab2ff67b7070c19bc 462000 libxml2-doc_2.15.4+dfsg-1+bindnowtrial1_all.deb
+ 6513e795dc5782adffaedaf2ef44fbd32817b6b1 2461632 libxml2-source_2.15.4+dfsg-1+bindnowtrial1_all.deb
+ 5144a86d860e278802422f80ad27eea0437b8cb6 113916 libxml2-utils-dbgsym_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ 7a7aa73dc937ce7e163d1cdbf8c6e653ea751589 125084 libxml2-utils_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ e05398d11ac3baba0022f25142d327bb6c7e7b95 9135 libxml2_2.15.4+dfsg-1+bindnowtrial1_amd64.buildinfo
+ 9e9e9b87fae0a349f70f68775d28544836941b31 409556 python3-libxml2-dbgsym_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ 81d682d0ff32fc2ee1edbbae00d74ab0ebcf4319 196560 python3-libxml2_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+Checksums-Sha256:
+ b759694e6803679d2776cc8fe51dbe103fec53b5d346d20b401d668ce2317eb5 1716924 libxml2-16-dbgsym_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ a8b2a82e9aeb1f0131be53b63bed88e8bf67866e2dcb69fe718304768b9de934 683108 libxml2-16_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ cbf7a8cdd175a48e31d00abe10947672da1661dacd940a53337036da4c70d0c0 793576 libxml2-dev_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ 808bd096ba149dedec3c541296c818b4bfe97f88f340dfcf4766195c8eb2d085 462000 libxml2-doc_2.15.4+dfsg-1+bindnowtrial1_all.deb
+ c68627fe38908ad00da40ebbdf5b6b1239bbf87459f64adc33f72cd35a9fc91f 2461632 libxml2-source_2.15.4+dfsg-1+bindnowtrial1_all.deb
+ c2f4431c424d7e00368f560bef899b396e27912a718ab29ac4be1ba3503fbbb2 113916 libxml2-utils-dbgsym_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ 8984a7ac403ac1ab612abb2751bcb4e72b56e6f99c69935fdef1c6415f4a1d16 125084 libxml2-utils_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ 7a8c6c276d15b3d8c96d5d588fdd858405f93c076baf7de0adca4c17771288f3 9135 libxml2_2.15.4+dfsg-1+bindnowtrial1_amd64.buildinfo
+ 2542c3802229edf171385e2aa26bce1e8c6f6cbadd562cdf4e7fa4e0b6c3611b 409556 python3-libxml2-dbgsym_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ a5b12eca8d326080f648a71416db89589d82f7d13f669f55f785f52eddb4b243 196560 python3-libxml2_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+Files:
+ 3a7dd6a2d96bfe920a148aa578a31228 1716924 debug optional libxml2-16-dbgsym_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ e070994dcf0bc38ecf89b4e3c8050ed2 683108 libs optional libxml2-16_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ 4bc599a4286378a88883bda468fce7da 793576 libdevel optional libxml2-dev_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ 1df13469e8fd78cce8dd2812b3cca16e 462000 doc optional libxml2-doc_2.15.4+dfsg-1+bindnowtrial1_all.deb
+ 8a8025dbf4b466133790e323f65e8d99 2461632 devel optional libxml2-source_2.15.4+dfsg-1+bindnowtrial1_all.deb
+ b1c94066ddc58636e53336915053b47e 113916 debug optional libxml2-utils-dbgsym_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ abe9c1aa64571e44bbb274d18965e47a 125084 text optional libxml2-utils_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ a304ab3b66c87a44774942aed29435be 9135 libs optional libxml2_2.15.4+dfsg-1+bindnowtrial1_amd64.buildinfo
+ 2d8f7610f95dc346f2747bfd924da6c8 409556 debug optional python3-libxml2-dbgsym_2.15.4+dfsg-1+bindnowtrial1_amd64.deb
+ 2c45e83747ba7d923fb53783c992a2b3 196560 python optional python3-libxml2_2.15.4+dfsg-1+bindnowtrial1_amd64.deb

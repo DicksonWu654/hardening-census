@@ -1,0 +1,50 @@
+Format: 1.8
+Date: Sun, 15 Nov 2026 14:14:00 +0100
+Source: p11-kit
+Binary: libp11-kit-dev libp11-kit0 libp11-kit0-dbgsym p11-kit p11-kit-dbgsym p11-kit-doc p11-kit-modules p11-kit-modules-dbgsym
+Architecture: amd64 all
+Version: 0.26.6-2+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libp11-kit-dev - library for loading and coordinating access to PKCS#11 modules -
+ libp11-kit0 - library for loading and coordinating access to PKCS#11 modules -
+ p11-kit    - p11-glue utilities
+ p11-kit-doc - library for loading and coordinating access to PKCS#11 modules -
+ p11-kit-modules - p11-glue proxy and trust modules
+Changes:
+ p11-kit (0.26.6-2+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 15ea5153f2e8da3a75ed20b641653b262e543d7c 232484 libp11-kit-dev_0.26.6-2+bindnowtrial1_amd64.deb
+ da6f5d9275f3fc2e54fafa53b43c5c40e66c3d37 1639384 libp11-kit0-dbgsym_0.26.6-2+bindnowtrial1_amd64.deb
+ a4231cb24ed4fdcd5b02f9557380ca6ccf6aefcb 498080 libp11-kit0_0.26.6-2+bindnowtrial1_amd64.deb
+ 040f538bfca74c5d29bc014954b2cf1116be0cee 460756 p11-kit-dbgsym_0.26.6-2+bindnowtrial1_amd64.deb
+ 7269f6174d7be3bff4db6105cc8d60f46f9ad74d 258068 p11-kit-doc_0.26.6-2+bindnowtrial1_all.deb
+ 6a9cf8c9a61085d04edc2717e6c468dc0acf7882 1761932 p11-kit-modules-dbgsym_0.26.6-2+bindnowtrial1_amd64.deb
+ fee77a3b6ea54b7098814eca6f310988133fc7c2 331368 p11-kit-modules_0.26.6-2+bindnowtrial1_amd64.deb
+ 7893947dd951a0dc5bd25d80b0251b6fd211c1b8 7918 p11-kit_0.26.6-2+bindnowtrial1_amd64.buildinfo
+ 72e2afad4c81e99bea87dd1d6cc5f24e8e17a3a8 467148 p11-kit_0.26.6-2+bindnowtrial1_amd64.deb
+Checksums-Sha256:
+ 800dd8350a400339935ae7cf037ed8b7eb3ee4b5335cf92e077bd3d06e0120ab 232484 libp11-kit-dev_0.26.6-2+bindnowtrial1_amd64.deb
+ c095b71101f155f35a7246d85bd8e7bf3e697e282a137ee6676e62f2c17cc20e 1639384 libp11-kit0-dbgsym_0.26.6-2+bindnowtrial1_amd64.deb
+ b7b0128e25fec3e4268ae50fb60055968a3a2b8b26b10e989fa4b86b20265733 498080 libp11-kit0_0.26.6-2+bindnowtrial1_amd64.deb
+ d60b170e2669f2ede3390a177ceb4103121c72c7c5bc82e2a0a8f1341be87e04 460756 p11-kit-dbgsym_0.26.6-2+bindnowtrial1_amd64.deb
+ 234104a5fffeda1ec894f8d3a1a8dddbb1a6c8253d4f912b515735eeec0d9470 258068 p11-kit-doc_0.26.6-2+bindnowtrial1_all.deb
+ aaf7418b9ebff97214a24e4bc92210a6b992292b1612aab8e5d8e1f7b87bbb0f 1761932 p11-kit-modules-dbgsym_0.26.6-2+bindnowtrial1_amd64.deb
+ 1317240e0a49d9c772ba68171d019d694ea6f817384993c42c3ffa9f91550d28 331368 p11-kit-modules_0.26.6-2+bindnowtrial1_amd64.deb
+ abe43ef2a3bdf2d7abf2aaa2d5c964ad05faaec7ab384e28ee4642b0caf6e545 7918 p11-kit_0.26.6-2+bindnowtrial1_amd64.buildinfo
+ c9df6501b744db89698ffe3a237732f9d7e315c3f7a8c83a73cfb8dda29ec64a 467148 p11-kit_0.26.6-2+bindnowtrial1_amd64.deb
+Files:
+ dcca9de17becc0dce9ab5d2e8b9293e5 232484 libdevel optional libp11-kit-dev_0.26.6-2+bindnowtrial1_amd64.deb
+ 729e4881d054f35dfb9f67d37e3c17f2 1639384 debug optional libp11-kit0-dbgsym_0.26.6-2+bindnowtrial1_amd64.deb
+ 65611cfe310f2b115e35f3c0a244193a 498080 libs optional libp11-kit0_0.26.6-2+bindnowtrial1_amd64.deb
+ 23e5cd3f5913c783bab827937942cc13 460756 debug optional p11-kit-dbgsym_0.26.6-2+bindnowtrial1_amd64.deb
+ 76f335ee4ce184043a8f71f001d422ac 258068 doc optional p11-kit-doc_0.26.6-2+bindnowtrial1_all.deb
+ d89a6094d6a42637c1a8c1eeef925141 1761932 debug optional p11-kit-modules-dbgsym_0.26.6-2+bindnowtrial1_amd64.deb
+ 29c7f8ef6ecf63c35a11aa0df92c32d2 331368 misc optional p11-kit-modules_0.26.6-2+bindnowtrial1_amd64.deb
+ 9e7306f45ec5e2b30df7b89488c1d719 7918 libs optional p11-kit_0.26.6-2+bindnowtrial1_amd64.buildinfo
+ 1896a00d2a303ac8c795a0a6d6d5613c 467148 misc optional p11-kit_0.26.6-2+bindnowtrial1_amd64.deb

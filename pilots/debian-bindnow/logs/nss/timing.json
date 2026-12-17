@@ -1,0 +1,371 @@
+[
+  {
+    "package": "libnss3",
+    "path": "/usr/lib/x86_64-linux-gnu/libnss3.so",
+    "cpu": 0,
+    "elf": {
+      "stock": {
+        "path": "/usr/lib/x86_64-linux-gnu/libnss3.so",
+        "sha256": "df665f24a0c2ac63d8a1246df5806d64dfb8f8e4c13f661a674c7404456c5f2c",
+        "bytes": 1516912,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 674,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x169db0 0x000000000016adb0 0x000000000016adb0 0x007250 0x007250 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libnssutil3.so]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libplc4.so]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libplds4.so]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libnspr4.so]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libnss3.so]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      "now": {
+        "path": "/usr/lib/x86_64-linux-gnu/libnss3.so",
+        "sha256": "df665f24a0c2ac63d8a1246df5806d64dfb8f8e4c13f661a674c7404456c5f2c",
+        "bytes": 1516912,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 674,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x169db0 0x000000000016adb0 0x000000000016adb0 0x007250 0x007250 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libnssutil3.so]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libplc4.so]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libplds4.so]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libnspr4.so]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libnss3.so]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    },
+    "pairs": [
+      {
+        "stock": {
+          "dlopen_ns": 396946,
+          "process_ns": 898761
+        },
+        "now": {
+          "dlopen_ns": 399331,
+          "process_ns": 946170
+        }
+      },
+      {
+        "now": {
+          "dlopen_ns": 528364,
+          "process_ns": 1163080
+        },
+        "stock": {
+          "dlopen_ns": 391476,
+          "process_ns": 1090073
+        }
+      },
+      {
+        "stock": {
+          "dlopen_ns": 385565,
+          "process_ns": 1010392
+        },
+        "now": {
+          "dlopen_ns": 388100,
+          "process_ns": 895364
+        }
+      },
+      {
+        "now": {
+          "dlopen_ns": 385445,
+          "process_ns": 911224
+        },
+        "stock": {
+          "dlopen_ns": 385495,
+          "process_ns": 1040298
+        }
+      },
+      {
+        "stock": {
+          "dlopen_ns": 399070,
+          "process_ns": 914701
+        },
+        "now": {
+          "dlopen_ns": 393780,
+          "process_ns": 905874
+        }
+      },
+      {
+        "now": {
+          "dlopen_ns": 416253,
+          "process_ns": 941431
+        },
+        "stock": {
+          "dlopen_ns": 633481,
+          "process_ns": 920452
+        }
+      },
+      {
+        "stock": {
+          "dlopen_ns": 393821,
+          "process_ns": 925100
+        },
+        "now": {
+          "dlopen_ns": 411094,
+          "process_ns": 915032
+        }
+      },
+      {
+        "now": {
+          "dlopen_ns": 405442,
+          "process_ns": 911885
+        },
+        "stock": {
+          "dlopen_ns": 407236,
+          "process_ns": 1154024
+        }
+      },
+      {
+        "stock": {
+          "dlopen_ns": 405012,
+          "process_ns": 1018788
+        },
+        "now": {
+          "dlopen_ns": 397949,
+          "process_ns": 907798
+        }
+      },
+      {
+        "now": {
+          "dlopen_ns": 395854,
+          "process_ns": 949406
+        },
+        "stock": {
+          "dlopen_ns": 394933,
+          "process_ns": 915041
+        }
+      },
+      {
+        "stock": {
+          "dlopen_ns": 402948,
+          "process_ns": 922365
+        },
+        "now": {
+          "dlopen_ns": 396025,
+          "process_ns": 917246
+        }
+      },
+      {
+        "now": {
+          "dlopen_ns": 401234,
+          "process_ns": 917486
+        },
+        "stock": {
+          "dlopen_ns": 384763,
+          "process_ns": 900725
+        }
+      },
+      {
+        "stock": {
+          "dlopen_ns": 396616,
+          "process_ns": 1047512
+        },
+        "now": {
+          "dlopen_ns": 404330,
+          "process_ns": 961871
+        }
+      },
+      {
+        "now": {
+          "dlopen_ns": 379714,
+          "process_ns": 887710
+        },
+        "stock": {
+          "dlopen_ns": 399351,
+          "process_ns": 902698
+        }
+      },
+      {
+        "stock": {
+          "dlopen_ns": 398580,
+          "process_ns": 895765
+        },
+        "now": {
+          "dlopen_ns": 396856,
+          "process_ns": 1007837
+        }
+      },
+      {
+        "now": {
+          "dlopen_ns": 430931,
+          "process_ns": 903479
+        },
+        "stock": {
+          "dlopen_ns": 396295,
+          "process_ns": 896466
+        }
+      },
+      {
+        "stock": {
+          "dlopen_ns": 389262,
+          "process_ns": 896005
+        },
+        "now": {
+          "dlopen_ns": 388721,
+          "process_ns": 942293
+        }
+      },
+      {
+        "now": {
+          "dlopen_ns": 396796,
+          "process_ns": 907387
+        },
+        "stock": {
+          "dlopen_ns": 385555,
+          "process_ns": 1106132
+        }
+      },
+      {
+        "stock": {
+          "dlopen_ns": 383381,
+          "process_ns": 915042
+        },
+        "now": {
+          "dlopen_ns": 390264,
+          "process_ns": 895585
+        }
+      },
+      {
+        "now": {
+          "dlopen_ns": 391887,
+          "process_ns": 894964
+        },
+        "stock": {
+          "dlopen_ns": 392148,
+          "process_ns": 916194
+        }
+      },
+      {
+        "stock": {
+          "dlopen_ns": 399542,
+          "process_ns": 892128
+        },
+        "now": {
+          "dlopen_ns": 386166,
+          "process_ns": 896877
+        }
+      },
+      {
+        "now": {
+          "dlopen_ns": 388190,
+          "process_ns": 910041
+        },
+        "stock": {
+          "dlopen_ns": 390013,
+          "process_ns": 895274
+        }
+      },
+      {
+        "stock": {
+          "dlopen_ns": 389974,
+          "process_ns": 1132613
+        },
+        "now": {
+          "dlopen_ns": 496253,
+          "process_ns": 1029699
+        }
+      },
+      {
+        "now": {
+          "dlopen_ns": 390835,
+          "process_ns": 898500
+        },
+        "stock": {
+          "dlopen_ns": 390034,
+          "process_ns": 909301
+        }
+      },
+      {
+        "stock": {
+          "dlopen_ns": 398660,
+          "process_ns": 924209
+        },
+        "now": {
+          "dlopen_ns": 385144,
+          "process_ns": 895744
+        }
+      },
+      {
+        "now": {
+          "dlopen_ns": 484732,
+          "process_ns": 1310520
+        },
+        "stock": {
+          "dlopen_ns": 401916,
+          "process_ns": 883932
+        }
+      },
+      {
+        "stock": {
+          "dlopen_ns": 385705,
+          "process_ns": 897649
+        },
+        "now": {
+          "dlopen_ns": 384774,
+          "process_ns": 886147
+        }
+      },
+      {
+        "now": {
+          "dlopen_ns": 380285,
+          "process_ns": 896998
+        },
+        "stock": {
+          "dlopen_ns": 381899,
+          "process_ns": 879765
+        }
+      },
+      {
+        "stock": {
+          "dlopen_ns": 384914,
+          "process_ns": 898510
+        },
+        "now": {
+          "dlopen_ns": 391847,
+          "process_ns": 1110802
+        }
+      },
+      {
+        "now": {
+          "dlopen_ns": 382289,
+          "process_ns": 902618
+        },
+        "stock": {
+          "dlopen_ns": 389372,
+          "process_ns": 904151
+        }
+      },
+      {
+        "stock": {
+          "dlopen_ns": 389312,
+          "process_ns": 898570
+        },
+        "now": {
+          "dlopen_ns": 562027,
+          "process_ns": 901947
+        }
+      }
+    ],
+    "median_paired_delta_ns": {
+      "dlopen_ns": -50,
+      "process_ns": -5119
+    }
+  }
+]

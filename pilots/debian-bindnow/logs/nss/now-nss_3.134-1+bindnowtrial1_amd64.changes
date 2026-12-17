@@ -1,0 +1,39 @@
+Format: 1.8
+Date: Wed, 25 Nov 2026 09:15:34 +0900
+Source: nss
+Binary: libnss3 libnss3-dbgsym libnss3-dev libnss3-tools libnss3-tools-dbgsym
+Architecture: amd64
+Version: 2:3.134-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Maintainers of Mozilla-related packages <team+pkg-mozilla@tracker.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libnss3    - Network Security Service libraries
+ libnss3-dev - Development files for the Network Security Service libraries
+ libnss3-tools - Network Security Service tools
+Changes:
+ nss (2:3.134-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ b2db5a22e57839b5466e5a35ae28aa3827943f57 5870088 libnss3-dbgsym_3.134-1+bindnowtrial1_amd64.deb
+ 87e25691f85e3f5342a5aae52a84f74d5638db6c 206088 libnss3-dev_3.134-1+bindnowtrial1_amd64.deb
+ 5ff17ccb2b0b8f7faf3559b27294bafcd9023ca6 5824420 libnss3-tools-dbgsym_3.134-1+bindnowtrial1_amd64.deb
+ 826add33decae293498e6225bee45710c7d00ecb 1099368 libnss3-tools_3.134-1+bindnowtrial1_amd64.deb
+ fb8795c82fca1c14f4b40693b928a4f0390525ab 1553932 libnss3_3.134-1+bindnowtrial1_amd64.deb
+ 1a0a353fde9fd7d867a6b9d41955f315040c4dea 6024 nss_3.134-1+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ ff113146e2f3d2d2fe02869738c5557a5315846338508f91f0dd1141d44bfbe5 5870088 libnss3-dbgsym_3.134-1+bindnowtrial1_amd64.deb
+ 0b6e16d718dd66b957ef8a7e9d302de35b018356458fc3ebcc2eb2bbf8981b20 206088 libnss3-dev_3.134-1+bindnowtrial1_amd64.deb
+ 0c337df0a29cbe6bfbafbffee25aeb9669dcc65e48e70c3f3564c51eb4de7b0f 5824420 libnss3-tools-dbgsym_3.134-1+bindnowtrial1_amd64.deb
+ 941976ed2ccb0a5812dd9a897858421f3804778bcd9ec2c933dc4c5dfb744da6 1099368 libnss3-tools_3.134-1+bindnowtrial1_amd64.deb
+ ccc213cf851e0dae5804dfc9976290d023a3c3bd0245e0eb2664a45c721fa462 1553932 libnss3_3.134-1+bindnowtrial1_amd64.deb
+ 400c722a105fcafbd9c4ddd0ede32a7dd4b4ffdb87b544686d1b57a3e250b979 6024 nss_3.134-1+bindnowtrial1_amd64.buildinfo
+Files:
+ 02491cba642ce34b8d021c2efe731da1 5870088 debug optional libnss3-dbgsym_3.134-1+bindnowtrial1_amd64.deb
+ 34f8392f209acce0fa74fa4a4d6695d9 206088 libdevel optional libnss3-dev_3.134-1+bindnowtrial1_amd64.deb
+ d89e3fa4be5c30b3a2cc844271fe6786 5824420 debug optional libnss3-tools-dbgsym_3.134-1+bindnowtrial1_amd64.deb
+ f9ebf84669870f9f613ae3d7f002f8bf 1099368 admin optional libnss3-tools_3.134-1+bindnowtrial1_amd64.deb
+ e8b0715518777e9debbb2100d12ba60e 1553932 libs optional libnss3_3.134-1+bindnowtrial1_amd64.deb
+ a93d9ab78ab7e99d46aecbe23f8da33c 6024 libs optional nss_3.134-1+bindnowtrial1_amd64.buildinfo

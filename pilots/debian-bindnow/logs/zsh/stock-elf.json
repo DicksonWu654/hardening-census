@@ -1,0 +1,1414 @@
+[
+  {
+    "package": "zsh-common",
+    "version": "5.9.2-2+bindnowtrial1",
+    "architecture": "all",
+    "deb": "zsh-common_5.9.2-2+bindnowtrial1_all.deb",
+    "sha256": "d2c4b06db80251ab78c510ab6d50cb5e06ee88d3eb5f596cceb1a6efe7eb9ee6",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "zsh-dbgsym",
+    "version": "5.9.2-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "zsh-dbgsym_5.9.2-2+bindnowtrial1_amd64.deb",
+    "sha256": "9051d53aa501799c421e93ed581c93c384356e8f39c34ee7940a58b44fe6dce0",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/08/2df6b4ccc5675ce80c2bd9130966d436e14a19.debug",
+        "sha256": "7cbdad5fe964d3152197671345b83924e6be2aa5056b6fe5decc022fbd08c91e",
+        "bytes": 12344,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d88 0x0000000000003d88 0x0000000000003d88 0x000000 0x000278 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/11/dd3de8f6623b07f066b85baf4cf78e4fc35b75.debug",
+        "sha256": "d95fea6332a916d87ea51ca33c7621acfee4a39635be3f4ce7a4575788f44238",
+        "bytes": 24592,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000b30 0x0000000000006b30 0x0000000000006b30 0x000000 0x0004d0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/13/8bfc538bea3737059001a84872a13f98c672e8.debug",
+        "sha256": "8477f108959dcad16e155a2bdcef261abe77d2a7a8bdf73f25ec9766a4db6c4b",
+        "bytes": 20856,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000be8 0x0000000000005be8 0x0000000000005be8 0x000000 0x000418 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/23/e484ebdbc9229789249c0f17958b17a42df0a3.debug",
+        "sha256": "b5c57f1551c1e38f69b6c083f4f2334821ba4ffc8db69fe4babe06b3c952741e",
+        "bytes": 7416,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d88 0x0000000000003d88 0x0000000000003d88 0x000000 0x000278 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/24/a3836f35ea765f232ec95a939978fc3de2c3f1.debug",
+        "sha256": "25b9e51f33fdecbe2a8a6a79a9791ddbf3c5994b53b4f6fc32cf6711e3d2b7ac",
+        "bytes": 11248,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d00 0x0000000000003d00 0x0000000000003d00 0x000000 0x000300 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/25/542de495cbcc2f588ce33e1f633b5b363aa6c8.debug",
+        "sha256": "20c7b9ea6b76e013a9fe9248e9d97547a29e06eb7e3229fbed7db2665031e632",
+        "bytes": 20080,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000a90 0x0000000000004a90 0x0000000000004a90 0x000000 0x000570 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/25/5c760e034c0256a8001dbb54ad9793c80d7ecd.debug",
+        "sha256": "4c6da63e973759cf2779e890b4f463ffcf60da9e280ba055c2c27c3137fceb71",
+        "bytes": 989160,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x01b910 0x00000000000d8910 0x00000000000d8910 0x000000 0x0016f0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/37/015d0ff07e3f2ce2e049f8e8453ebcbd303fe5.debug",
+        "sha256": "22732c4809de1af7245b25f215805fbd9c7203d80ba7c6ca18289643b0355b62",
+        "bytes": 93288,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000a60 0x0000000000013a60 0x0000000000013a60 0x000000 0x0005a0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/44/f8e751bc0357c6eb2c4b8a31e75d61a54f3c98.debug",
+        "sha256": "3f296066ff352778735524e607fd5a7719e65884db073602665bdd1e97bb4e17",
+        "bytes": 14424,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000c60 0x0000000000003c60 0x0000000000003c60 0x000000 0x0003a0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/4a/5ca909399bd2b80316bdc2baf9163e7e4b0726.debug",
+        "sha256": "b6f7dcbe53377b76ffc42887be9f46c49ec7b8d939078cfbc1eecec0718c310e",
+        "bytes": 50056,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000a10 0x000000000000ca10 0x000000000000ca10 0x000000 0x0005f0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/51/855a049375ad800bdb2dfc869c97ab6bd89537.debug",
+        "sha256": "f1f134437e5ca0b48a1bf7e829368546b34e1406982aa880600d948a234ffcfb",
+        "bytes": 14384,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d10 0x0000000000003d10 0x0000000000003d10 0x000000 0x0002f0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/56/616279db5f28446bddd12f1b28c4367877991f.debug",
+        "sha256": "5d57cedf2cbb1cc50cdaf678a5d4311536a363fea57f3771b680b8d4f4d744ca",
+        "bytes": 166080,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000f10 0x0000000000027f10 0x0000000000027f10 0x000000 0x0010f0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/59/4df000b43b9b915b9b84819d2398d6164c15ba.debug",
+        "sha256": "4600813144f988616ff2b23f72e0ebd40c5bf4d08547f68c8991f086ff9c9469",
+        "bytes": 23360,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000b30 0x0000000000006b30 0x0000000000006b30 0x000000 0x0004d0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/60/abb5d5cba4d97c08cd2e384ef879d84d59c952.debug",
+        "sha256": "4c07254e4a1aeee7bec88bfc6c6860fd47ba7e32420e099c74d40e7cba52e519",
+        "bytes": 14224,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d00 0x0000000000003d00 0x0000000000003d00 0x000000 0x000300 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/64/8e8176fd5017805aa322a10a905aac9076a72a.debug",
+        "sha256": "5b51a54d6dd879922072599ff5178856171fa0263dbb8d33a0aefc590cb0c95b",
+        "bytes": 17336,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000cc0 0x0000000000003cc0 0x0000000000003cc0 0x000000 0x000340 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/69/fa4798d93ea8087c962f7afd89b8d55500f096.debug",
+        "sha256": "50f9aa2015c3770f30dca58644fdaa3afa25038654478462dbf57d9d0fbfb2a2",
+        "bytes": 73328,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000658 0x0000000000012658 0x0000000000012658 0x000000 0x0009a8 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/6a/c4a0c53014844fb14cf2372ab0e979b84f9d3b.debug",
+        "sha256": "92cef228b8b98f029dc53f7faa9d06b51c6fb302d3d07e08d5832ee5b6b59a77",
+        "bytes": 11608,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d40 0x0000000000003d40 0x0000000000003d40 0x000000 0x0002c0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/6d/473fea2a901e26e3199f631ee2a84a5e28fea0.debug",
+        "sha256": "d75e2512ece2f34a796c94816aaacd2bb05c0961d5a95bfde08bf11c81be0a74",
+        "bytes": 20648,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000bd0 0x0000000000005bd0 0x0000000000005bd0 0x000000 0x000430 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/70/b2cea1a2f4f031dee51bb47fbf3e2a21d845e0.debug",
+        "sha256": "05c3f86a690b7b15faa33c159e1cb04e7e2eb03b6efb296f619075ff250a1d86",
+        "bytes": 18136,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000c90 0x0000000000004c90 0x0000000000004c90 0x000000 0x000370 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/71/316a1ba44aa2a65c9c571c76559b051ce1e61e.debug",
+        "sha256": "c8f9b4e08ae76f0be0d9620adb86db9ee213841f867d1380a21bbf38007651d8",
+        "bytes": 10992,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d50 0x0000000000003d50 0x0000000000003d50 0x000000 0x0002b0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/82/d2b84fbbc91bf6fe079b61c1b7da84a6039eb7.debug",
+        "sha256": "2df94023c7cbdf1131b8dc745c097e44114425c266089e3984571294b1099bde",
+        "bytes": 17560,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000c00 0x0000000000004c00 0x0000000000004c00 0x000000 0x000400 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/89/13a04b115856e16ac446a3ed9de2b6c13bf657.debug",
+        "sha256": "4bb0532fa5266dc276c95c984436d66f391248646fa12afbe05221facd880dfe",
+        "bytes": 10648,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d90 0x0000000000003d90 0x0000000000003d90 0x000000 0x000270 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/93/2a72114f28e063766cd9a7426ef3049f4743ae.debug",
+        "sha256": "020dfdff344efc194cd28705e33de4aed8c8b352a5785a96b45e6df29f70af16",
+        "bytes": 279200,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000270 0x000000000004c270 0x000000000004c270 0x000000 0x001d90 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/9b/3dc2318fe5865b30157ea54ddbb39a53ee4995.debug",
+        "sha256": "84b33064f40e493198c13c60caf4d008e72b93ff3b88ba8e2d898221114fcd36",
+        "bytes": 13776,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000cf0 0x0000000000003cf0 0x0000000000003cf0 0x000000 0x000310 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/9f/d4256ff8e0442fcd27be08dae024257c076dbd.debug",
+        "sha256": "4a0a52284956ed4230599bf4a390ca67cb80fbe2eae0bb984cae87569aab0db7",
+        "bytes": 15392,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d30 0x0000000000003d30 0x0000000000003d30 0x000000 0x0002d0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/ac/b319718b7e26e608d4a2b44c96c38e011d4828.debug",
+        "sha256": "4c7e50201e70ceb1841fb5b41c5893f0ce8490760d88c81ac1912ce8e9abb9a4",
+        "bytes": 13680,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000cd0 0x0000000000003cd0 0x0000000000003cd0 0x000000 0x000330 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/ad/58b38583fbb9c276a784ac2aeaf3e9e10c944c.debug",
+        "sha256": "366bf3a1876cac807497f067be222c67f7ee6c84fddd1b287d4fe272e8f2787a",
+        "bytes": 12280,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d20 0x0000000000003d20 0x0000000000003d20 0x000000 0x0002e0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/ae/1c5ee2ae3f61266a6c26f2807d9d490d0f62ce.debug",
+        "sha256": "e185ef8129f97cd5de8cebd86b636ce399558024c97d4d09d7258cf6ca8c165b",
+        "bytes": 36192,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001070 0x0000000000009070 0x0000000000009070 0x000000 0x000f90 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/b1/319a6a3e10141f5cf791e38263d759d692dc68.debug",
+        "sha256": "7c3e2130d70252f92ef51fd3a0f00bfcaabb336f359228ce7865a2ae6ae5d927",
+        "bytes": 13504,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d08 0x0000000000003d08 0x0000000000003d08 0x000000 0x0002f8 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/b4/3a58fee481746be7cdc9ac1a3dc3fce536c910.debug",
+        "sha256": "2826613f9984d352e58386986924077febfb559bb9b21c286aabc2fc2dac01e9",
+        "bytes": 25392,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000bf0 0x0000000000006bf0 0x0000000000006bf0 0x000000 0x000410 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/b7/e34e96eb57f49a5f793c62fe6c0eca7d9ad875.debug",
+        "sha256": "72e2899b4ba87263244164493ca04239d89e6f34565226e969c9d4616b6b1d9c",
+        "bytes": 19656,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000cb8 0x0000000000004cb8 0x0000000000004cb8 0x000000 0x000348 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/bf/36a1d84e6d48f4f09acd4e83275abc355b5966.debug",
+        "sha256": "cf6dd050a4f4cb0823bf8e007e69936b4040402b7595d2acf004957021b23a10",
+        "bytes": 41904,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000b40 0x0000000000009b40 0x0000000000009b40 0x000000 0x0004c0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/c0/a6c8cac4c533229a61ad5c4ac7e178eee46baa.debug",
+        "sha256": "b6b4705ccfa14290c07a0f1af7e2a2bec9048d1bcdb636b3d75cad170f23ef83",
+        "bytes": 14160,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d18 0x0000000000003d18 0x0000000000003d18 0x000000 0x0002e8 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/c5/0157485bd03ffe4efef120246fa600cc36fe82.debug",
+        "sha256": "9b59e8cdb138ce562cc2fc9e69ab87ffcf814665313cfc43fa7834c42b3d33fb",
+        "bytes": 50640,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000730 0x000000000000b730 0x000000000000b730 0x000000 0x0008d0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/c5/8726cef28c291581ab58d935d652b87b00e02f.debug",
+        "sha256": "348df004815860f08aff2c47320f5277ed35af2422e5722028e3d29fc1d4eb1f",
+        "bytes": 68712,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000790 0x0000000000010790 0x0000000000010790 0x000000 0x000870 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/c8/34a290dc49495c73edf699fa4b689672276a04.debug",
+        "sha256": "bd8d2b666c02585364a0ec3f6890f2e89f47ec28dcda3cf33869e1724d6ff445",
+        "bytes": 20064,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000c68 0x0000000000005c68 0x0000000000005c68 0x000000 0x000398 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/d4/e15e8b460c3459138ae3e0cb345a79fb115576.debug",
+        "sha256": "9c0ff6a698c8e95b51cb5b2e5ef1712bcbb21aacbdd86521455c7bcf48085135",
+        "bytes": 13944,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d18 0x0000000000003d18 0x0000000000003d18 0x000000 0x0002e8 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/e6/11e99bfe2dc61204fea57f720e38c3e93c8e63.debug",
+        "sha256": "eb65e07aa8b5ef0aaf511e2dd3a597de3975f0a4b8f68a0cef299517ad6380ee",
+        "bytes": 15328,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000ce0 0x0000000000003ce0 0x0000000000003ce0 0x000000 0x000320 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/fb/488fb4ec2ce8256eb885065e98358e8ff3e54c.debug",
+        "sha256": "e82868b9d9a83076f5363022b7fd3ceb4f50ef6636ea60176d4ac9e5a3343fda",
+        "bytes": 13552,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000cd0 0x0000000000003cd0 0x0000000000003cd0 0x000000 0x000330 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.dwz/x86_64-linux-gnu/zsh.debug",
+        "sha256": "35ae3e3753adb36a2455ae988d4adcb9d6045f2d608f15cc6daefb6ac4fd4228",
+        "bytes": 33016,
+        "type": "REL",
+        "dynamic": false,
+        "gnu_relro": false,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": []
+      }
+    ]
+  },
+  {
+    "package": "zsh-dev",
+    "version": "5.9.2-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "zsh-dev_5.9.2-2+bindnowtrial1_amd64.deb",
+    "sha256": "c666470843713909dc3615d9cbd6e19a5ea78e962a0a144084fc4efa1f04ed55",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "zsh-doc",
+    "version": "5.9.2-2+bindnowtrial1",
+    "architecture": "all",
+    "deb": "zsh-doc_5.9.2-2+bindnowtrial1_all.deb",
+    "sha256": "39e4e46fc3f8b30853904e36ae35366e49bd620580819a26aee478306b32325b",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "zsh-static-dbgsym",
+    "version": "5.9.2-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "zsh-static-dbgsym_5.9.2-2+bindnowtrial1_amd64.deb",
+    "sha256": "6d926627fcddb5ed01ef9d5b51165f5b6dcf3f331bb03f62a8c446a294fc804f",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/eb/e971d9ed3636d78fa29d1659fc88f4d6ebe887.debug",
+        "sha256": "f1e539b46bf7dc2050837bdd1b4a624bcdad307fb2f289e67260ca3633e4e3af",
+        "bytes": 2176816,
+        "type": "EXEC",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0689c8 0x000000000066e9c8 0x000000000066e9c8 0x000000 0x009638 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "zsh-static",
+    "version": "5.9.2-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "zsh-static_5.9.2-2+bindnowtrial1_amd64.deb",
+    "sha256": "154e17d7d2669489142186552484c316446a1b9fae9af6bb66eaa491c8724198",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/bin/zsh-static",
+        "sha256": "3f2229d5b1d81e9d8a027be12439b663e643f418ce8ebd80af62bd9a57a47fa8",
+        "bytes": 2663744,
+        "type": "EXEC",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x26e9c8 0x000000000066e9c8 0x000000000066e9c8 0x009638 0x009638 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "zsh",
+    "version": "5.9.2-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "zsh_5.9.2-2+bindnowtrial1_amd64.deb",
+    "sha256": "f412ed5dcf8853a62dbe17be98d56cc555c2e73d6a6e70bb9f519e4029935e25",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/bin/zsh",
+        "sha256": "b409ac8fabecdfdaf0ac3832e174034e92d7d42a1c0a4aadbbf42910aff363fc",
+        "bytes": 919048,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 203,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0d8910 0x00000000000d8910 0x00000000000d8910 0x0016f0 0x0016f0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcap.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libtinfo.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/attr.so",
+        "sha256": "8404a27d3036cb51b290f1754f72cfd9c99dfb8412d9bef36f846b6c4126248c",
+        "bytes": 14664,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 24,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d18 0x0000000000003d18 0x0000000000003d18 0x0002e8 0x0002e8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/cap.so",
+        "sha256": "5077b04aafd3af14e7ab2e3a5e20c85bd7fafda77c1088dd86824577120e5e03",
+        "bytes": 14600,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 17,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d40 0x0000000000003d40 0x0000000000003d40 0x0002c0 0x0002c0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcap.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/clone.so",
+        "sha256": "3fc6338c5be9cdeef4e9951913cfff8dadf2a3558b6cad9ed0ba95fd9765f70c",
+        "bytes": 14472,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 20,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d00 0x0000000000003d00 0x0000000000003d00 0x000300 0x000300 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/compctl.so",
+        "sha256": "3e8877748e7b85082ec915d926e6e27f8a66be81fb548db9c70af8629d8458fb",
+        "bytes": 76056,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 116,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x011658 0x0000000000012658 0x0000000000012658 0x0009a8 0x0009a8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/complete.so",
+        "sha256": "e63b7647e45b21ee8381dc1265f6d3784a45a40ee64f8f69667a011c24cd2da5",
+        "bytes": 167840,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 211,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x026f10 0x0000000000027f10 0x0000000000027f10 0x0010f0 0x0010f0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/complist.so",
+        "sha256": "746a6c7c89667f0f04c9be7bc4f9bc265f442b50f8714e887945c64652f29ac7",
+        "bytes": 71976,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 106,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x010790 0x0000000000010790 0x0000000000010790 0x000870 0x000870 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libtinfo.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/computil.so",
+        "sha256": "c8beac17fa1eec48ce478cc0387260eb8d2537229b0a4ee17ccf4f47f3b0a5e1",
+        "bytes": 80456,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 91,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x012a60 0x0000000000013a60 0x0000000000013a60 0x0005a0 0x0005a0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/curses.so",
+        "sha256": "fc32f8c49aa85673a5dc49ec3968e7a64ac21f46ce96eab098f035ac0e10a351",
+        "bytes": 43576,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 86,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x009070 0x0000000000009070 0x0000000000009070 0x000f90 0x000f90 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libncursesw.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libtinfo.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/datetime.so",
+        "sha256": "6a6536c5cd25503912a52109f3b9d453d8b492f716ca05d6c23ab58f8c67d86c",
+        "bytes": 14744,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 34,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002c60 0x0000000000003c60 0x0000000000003c60 0x0003a0 0x0003a0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/db/gdbm.so",
+        "sha256": "e49033b4c642bb4d7633a3bcbe172f47b4511d3ff6d8993c2639d0387b5288dd",
+        "bytes": 22936,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 42,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004bd0 0x0000000000005bd0 0x0000000000005bd0 0x000430 0x000430 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgdbm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/deltochar.so",
+        "sha256": "99361ea7a606ed0217cacdb8e6ee5233f61d55d3bccf34fcf95274e43e9c40d6",
+        "bytes": 14320,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 12,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d50 0x0000000000003d50 0x0000000000003d50 0x0002b0 0x0002b0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/example.so",
+        "sha256": "bcbeba1c6a4133dbaa070683d60c9fc9c4f98cc7ddba5831446027ccfce1e5fe",
+        "bytes": 14952,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 23,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d10 0x0000000000003d10 0x0000000000003d10 0x0002f0 0x0002f0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/files.so",
+        "sha256": "14e67b37e24d842fb4b445b8de8ec0c3782be70d21cb1d23f523b0d8c7c305fc",
+        "bytes": 27848,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 53,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x005bf0 0x0000000000006bf0 0x0000000000006bf0 0x000410 0x000410 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/langinfo.so",
+        "sha256": "d7d4b3434a14303e3f311ebaa6364d819551baeca916531afe18765a419bd781",
+        "bytes": 15144,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 8,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d90 0x0000000000003d90 0x0000000000003d90 0x000270 0x000270 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/mapfile.so",
+        "sha256": "9296a8f0bb6f38e72a76e2d1aea23b5017113a3782bea930409d9fbb82745339",
+        "bytes": 14544,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 26,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002cd0 0x0000000000003cd0 0x0000000000003cd0 0x000330 0x000330 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/mathfunc.so",
+        "sha256": "211d3954390eda1eca59977964495f80a56fe8f3345d903c1d30459dcd86afa2",
+        "bytes": 21512,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 53,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003c00 0x0000000000004c00 0x0000000000004c00 0x000400 0x000400 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/nearcolor.so",
+        "sha256": "cc9d78bc9507fc2e29dac8a6a660b44377166346eb6c72d21709d70f1ee0c292",
+        "bytes": 14320,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 7,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d88 0x0000000000003d88 0x0000000000003d88 0x000278 0x000278 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/net/socket.so",
+        "sha256": "a8d44f373cac1cb06bd346a188e096ec634156149a9798383ca4c7a7801e8168",
+        "bytes": 14472,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 23,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d08 0x0000000000003d08 0x0000000000003d08 0x0002f8 0x0002f8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/net/tcp.so",
+        "sha256": "d6d04d72f346ade82a0b33eb9082c2ea062edf425d8d828f47bf890928fc961e",
+        "bytes": 22696,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 45,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004c68 0x0000000000005c68 0x0000000000005c68 0x000398 0x000398 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/newuser.so",
+        "sha256": "4bb58c34d33cf3a45a404f013eeed45ad53a559fddc62fe786c1cf5eb0affcec",
+        "bytes": 14400,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 7,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d88 0x0000000000003d88 0x0000000000003d88 0x000278 0x000278 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/param/private.so",
+        "sha256": "34db3e0e22a7d9969adcaccb8cc34fc9a3c418bca1ca4a0861bf46bea1a6c43d",
+        "bytes": 18712,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 24,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003c90 0x0000000000004c90 0x0000000000004c90 0x000370 0x000370 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/parameter.so",
+        "sha256": "c9564d1603ae4297c29687c36105614ee33798d7286d24062682ac55974a00ba",
+        "bytes": 53200,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 61,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00b730 0x000000000000b730 0x000000000000b730 0x0008d0 0x0008d0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/pcre.so",
+        "sha256": "a920a2c563b0fe07fa7445eb7a5b6198ed42ea09c383be857ad5f43d3f5e3d09",
+        "bytes": 14656,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 32,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002cc0 0x0000000000003cc0 0x0000000000003cc0 0x000340 0x000340 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpcre2-8.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/regex.so",
+        "sha256": "e33ade75be01f20078cb68625377f39a57db43275eb6444fe5323ab41c486839",
+        "bytes": 14464,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 23,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d18 0x0000000000003d18 0x0000000000003d18 0x0002e8 0x0002e8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/rlimits.so",
+        "sha256": "e9ac194d3e7f7b92df279038332030874cc97c58b47bc6364c78a564b3c4fd3c",
+        "bytes": 18776,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 21,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003a90 0x0000000000004a90 0x0000000000004a90 0x000570 0x000570 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/sched.so",
+        "sha256": "5e9701e33996c82a86c617800a7dc06872cc97536ea711429afc7484dd1d45ad",
+        "bytes": 14616,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 25,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002ce0 0x0000000000003ce0 0x0000000000003ce0 0x000320 0x000320 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/stat.so",
+        "sha256": "1006cd546bcf6c6c99802fbb81869d580a2c475cdc8295d5cb4735998a23d841",
+        "bytes": 18752,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 34,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003cb8 0x0000000000004cb8 0x0000000000004cb8 0x000348 0x000348 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/system.so",
+        "sha256": "b8e7252dc352aeacaeae75e61280e70a71f9b4c74f1b5df88635f7952ea87471",
+        "bytes": 32528,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 49,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x006b30 0x0000000000006b30 0x0000000000006b30 0x0004d0 0x0004d0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/termcap.so",
+        "sha256": "81f807c0944abc3452b8c9a08b850097ceb40d59a481d87214991b43dcdc9660",
+        "bytes": 14536,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 19,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002cf0 0x0000000000003cf0 0x0000000000003cf0 0x000310 0x000310 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libtinfo.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/terminfo.so",
+        "sha256": "8097441d7d0ba00c2a1b28278ca8605ac5cd945f8603d490bbe12873548ea1ef",
+        "bytes": 14616,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 22,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002cd0 0x0000000000003cd0 0x0000000000003cd0 0x000330 0x000330 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libtinfo.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/watch.so",
+        "sha256": "252fcd4db20c88fd4741c22f09943431609adbd6271fe61e7e8765b5d53181f9",
+        "bytes": 22792,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 50,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004be8 0x0000000000005be8 0x0000000000005be8 0x000418 0x000418 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/zftp.so",
+        "sha256": "2029d14d1d29c71024b0bb3e21414ad2cce07909894e88cb1732b88435c81cca",
+        "bytes": 52536,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 103,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00ba10 0x000000000000ca10 0x000000000000ca10 0x0005f0 0x0005f0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/zle.so",
+        "sha256": "6509abcfebfeac80b062a5bccd93181c9aa8884787e0e42c3bda01d664edbc6d",
+        "bytes": 347936,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 405,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x04c270 0x000000000004c270 0x000000000004c270 0x001d90 0x001d90 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libtinfo.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/zleparameter.so",
+        "sha256": "6c2603ad04932c4093b27e6a6fdaba5e45b0e63a51d62e66a9746c7e1b77dcbd",
+        "bytes": 14600,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 11,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d20 0x0000000000003d20 0x0000000000003d20 0x0002e0 0x0002e0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/zprof.so",
+        "sha256": "5d33b9dec561526581bbaa58c1257dea2f6c0875b7d03667bc089a4afaf76a3f",
+        "bytes": 14504,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 20,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d30 0x0000000000003d30 0x0000000000003d30 0x0002d0 0x0002d0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/zpty.so",
+        "sha256": "ef260abdd63ff324de354cf1b26902be0a9fcd33d88b12829f818b4ca05f9ddc",
+        "bytes": 26760,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 66,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x005b30 0x0000000000006b30 0x0000000000006b30 0x0004d0 0x0004d0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/zselect.so",
+        "sha256": "5d1819416a2a934829344c86859d9aebda961cfcb4a3d1d17af11e1ede323490",
+        "bytes": 14472,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 25,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d00 0x0000000000003d00 0x0000000000003d00 0x000300 0x000300 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/zsh/5.9.2/zsh/zutil.so",
+        "sha256": "ffdd50eedcdc7995641dd8aefdedac6d661bad1d3f2b9984f1c139d628ff76d2",
+        "bytes": 43416,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 65,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x009b40 0x0000000000009b40 0x0000000000009b40 0x0004c0 0x0004c0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

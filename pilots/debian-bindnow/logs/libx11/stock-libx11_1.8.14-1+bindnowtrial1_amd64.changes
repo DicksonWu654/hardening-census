@@ -1,0 +1,56 @@
+Format: 1.8
+Date: Mon, 26 Oct 2026 19:51:55 +0100
+Source: libx11
+Binary: libx11-6 libx11-6-dbgsym libx11-6-udeb libx11-data libx11-dev libx11-doc libx11-xcb-dev libx11-xcb1 libx11-xcb1-dbgsym
+Architecture: amd64 all
+Version: 2:1.8.14-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libx11-6   - X11 client-side library
+ libx11-6-udeb - X11 client-side library (udeb)
+ libx11-data - X11 client-side library
+ libx11-dev - X11 client-side library (development headers)
+ libx11-doc - X11 client-side library (development documentation)
+ libx11-xcb-dev - Xlib/XCB interface library (development headers)
+ libx11-xcb1 - Xlib/XCB interface library
+Changes:
+ libx11 (2:1.8.14-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 7ce0e0dd45f9c9334ae9b23fa4a3b02618be4224 1166312 libx11-6-dbgsym_1.8.14-1+bindnowtrial1_amd64.deb
+ d06b10d2763dfa63ef5515b070d7796f6a95de14 598060 libx11-6-udeb_1.8.14-1+bindnowtrial1_amd64.udeb
+ 47183bde6d2b6d8c24c2045b1c94573bf0b801f7 846612 libx11-6_1.8.14-1+bindnowtrial1_amd64.deb
+ aaab2a7c272f71220f634297228ecc50eadc3146 348900 libx11-data_1.8.14-1+bindnowtrial1_all.deb
+ 18c7d941078ed6749f532c4f5e1daa2ee218d944 926076 libx11-dev_1.8.14-1+bindnowtrial1_amd64.deb
+ d369259a97e70b7dd8e80656cc793f2420a8ac72 2234684 libx11-doc_1.8.14-1+bindnowtrial1_all.deb
+ a09e2f183b2c4bcb1dad700241b2057faa2afc18 254332 libx11-xcb-dev_1.8.14-1+bindnowtrial1_amd64.deb
+ a03e069dcef778c4bb508d1ee10002ad90f9021c 16832 libx11-xcb1-dbgsym_1.8.14-1+bindnowtrial1_amd64.deb
+ 3ce8834003535c81b8eaf200454b4fc4f981d67c 252136 libx11-xcb1_1.8.14-1+bindnowtrial1_amd64.deb
+ 23680522a1c5812c47b31559c29c0bd7276727cc 7980 libx11_1.8.14-1+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ 16e82e9bd0b61522b223965255eb062561316e96f9b87b45586a35457a6fb676 1166312 libx11-6-dbgsym_1.8.14-1+bindnowtrial1_amd64.deb
+ 9144c85bcae6589e564b30e1e63d52a49b598577d04b3a62d31c173e25325562 598060 libx11-6-udeb_1.8.14-1+bindnowtrial1_amd64.udeb
+ 49aa7ebaac9d7d096db12376c341a15fb17b742fc5f04df3ee400b6d665debad 846612 libx11-6_1.8.14-1+bindnowtrial1_amd64.deb
+ 6da48a1009e0ba62795eac9c17c4889332640ed921e2bc99906ecd23f011dc8a 348900 libx11-data_1.8.14-1+bindnowtrial1_all.deb
+ aa2460fd2262f8f56b04bfbc1d655e99e0c4d096533b7f00319285fcd9e33d84 926076 libx11-dev_1.8.14-1+bindnowtrial1_amd64.deb
+ 4a66ac1659ad8af83375cef6592b1dd0b0d7757f27107623707adcedf153c1d6 2234684 libx11-doc_1.8.14-1+bindnowtrial1_all.deb
+ f0bc87975e8097ef88fcf11374f6bd17eadaee83058a4ee553fab8eaf4d0021c 254332 libx11-xcb-dev_1.8.14-1+bindnowtrial1_amd64.deb
+ ce10e754103f5c6e4bbddcb38ca55c2d9e7c286dd6ffce4d50fe92110ed5fc5f 16832 libx11-xcb1-dbgsym_1.8.14-1+bindnowtrial1_amd64.deb
+ 2570708941f8d3d8e5d0e4b0c801c74b82feac8aefa252f50f3917780ced0712 252136 libx11-xcb1_1.8.14-1+bindnowtrial1_amd64.deb
+ d23b26c4291291cfee740b1cdf0146ef7c2ccca673c9ff51b8e5aeef85c4cec3 7980 libx11_1.8.14-1+bindnowtrial1_amd64.buildinfo
+Files:
+ 55f0f2bc2f65f9b93fddbd1370f3fea9 1166312 debug optional libx11-6-dbgsym_1.8.14-1+bindnowtrial1_amd64.deb
+ 3f98898e83b9b4030352a9044140cb14 598060 debian-installer optional libx11-6-udeb_1.8.14-1+bindnowtrial1_amd64.udeb
+ ae28374c23a091eb853c4813a78a774c 846612 libs optional libx11-6_1.8.14-1+bindnowtrial1_amd64.deb
+ bf98fc47e7d00a4a4f8b8e72d7ea6fa1 348900 x11 optional libx11-data_1.8.14-1+bindnowtrial1_all.deb
+ 6c5db4cb649587f623532836cdf5441d 926076 libdevel optional libx11-dev_1.8.14-1+bindnowtrial1_amd64.deb
+ cbcaaea9001b900bafec387f12f68aa2 2234684 doc optional libx11-doc_1.8.14-1+bindnowtrial1_all.deb
+ 7b7d6e8b61671908002f06900be67dc2 254332 libdevel optional libx11-xcb-dev_1.8.14-1+bindnowtrial1_amd64.deb
+ 22d03640ed8e5a9bd0b3b70ca5a50368 16832 debug optional libx11-xcb1-dbgsym_1.8.14-1+bindnowtrial1_amd64.deb
+ 18297670c9bc72f3fb7ff5663ed2bb56 252136 libs optional libx11-xcb1_1.8.14-1+bindnowtrial1_amd64.deb
+ 253dcf22f664e7059ccb2a6f7f1ebaa6 7980 x11 optional libx11_1.8.14-1+bindnowtrial1_amd64.buildinfo
+Package-Type: udeb

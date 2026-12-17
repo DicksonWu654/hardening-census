@@ -1,0 +1,114 @@
+[
+  {
+    "package": "libpam-heimdal-dbgsym",
+    "version": "4.11-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libpam-heimdal-dbgsym_4.11-2+bindnowtrial1_amd64.deb",
+    "sha256": "677ebc688a9b5657cbeaf6f6f6996c34422a76b9aed4a5227f84b7cb3a427baa",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/32/6faee8f2f5c9deb73b12ed90e3da119aed555e.debug",
+        "sha256": "cf8582c35f62f828b32cab35419bd88e05fa7e0606994f701bcc72a7ef938f2e",
+        "bytes": 96904,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0010f0 0x000000000000f0f0 0x000000000000f0f0 0x000000 0x000f10 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libpam-heimdal",
+    "version": "4.11-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libpam-heimdal_4.11-2+bindnowtrial1_amd64.deb",
+    "sha256": "cc350b352c26f0d5b6f13e489759b819c252feada3233cdc76b76b4226cb292a",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/security/pam_krb5.so",
+        "sha256": "8b865ba40b64950a209c4f44eaa1803e5b27f69ea46114a147f70ec6a2040492",
+        "bytes": 67496,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 100,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00f0f0 0x000000000000f0f0 0x000000000000f0f0 0x000f10 0x000f10 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libkrb5.so.26]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpam.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [pam_krb5.so]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libpam-krb5-dbgsym",
+    "version": "4.11-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libpam-krb5-dbgsym_4.11-2+bindnowtrial1_amd64.deb",
+    "sha256": "f274c0d9e095eff5c3a5e8e6f4697fd1aeafacbb301be023838d0a043ed4701d",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/31/abb492ee28a214b4a65cf4f51047be77fa11fe.debug",
+        "sha256": "14ae820cdc99548c4407b3b74971f1113fd196ddc96c01c259dcc9e78211f340",
+        "bytes": 87192,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0010b0 0x000000000000f0b0 0x000000000000f0b0 0x000000 0x000f50 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libpam-krb5",
+    "version": "4.11-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libpam-krb5_4.11-2+bindnowtrial1_amd64.deb",
+    "sha256": "8f03619e7241ba481781fd39c107bf04b698d9b251ad8022b47ca4056186e930",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/security/pam_krb5.so",
+        "sha256": "012f940ece70ea7606ec75f76e7ccb538778e4583f299c799902a2f09233d645",
+        "bytes": 67496,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 108,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00f0b0 0x000000000000f0b0 0x000000000000f0b0 0x000f50 0x000f50 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libkrb5.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpam.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [pam_krb5.so]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,294 @@
+[
+  {
+    "package": "libxml2-16-dbgsym",
+    "version": "2.15.4+dfsg-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxml2-16-dbgsym_2.15.4+dfsg-1+bindnowtrial1_amd64.deb",
+    "sha256": "b759694e6803679d2776cc8fe51dbe103fec53b5d346d20b401d668ce2317eb5",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/c9/10a98e75c307c27c02b8dd66a6be3fa5d37360.debug",
+        "sha256": "3187e8db350aaca823923ac2223ac32b3b5d29762a9a1e3765978675e8eaeaa6",
+        "bytes": 1814448,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001108 0x0000000000175108 0x0000000000175108 0x000000 0x008ef8 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxml2-16",
+    "version": "2.15.4+dfsg-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxml2-16_2.15.4+dfsg-1+bindnowtrial1_amd64.deb",
+    "sha256": "a8b2a82e9aeb1f0131be53b63bed88e8bf67866e2dcb69fe718304768b9de934",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libxml2.so.16.1.4",
+        "sha256": "c5e37e5fe6ba1aa4446458d2fb3e91a9ea007c7994db8f83c5fc92e8d9342224",
+        "bytes": 1567632,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 827,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x175108 0x0000000000175108 0x0000000000175108 0x008ef8 0x008ef8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libz.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libxml2.so.16]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxml2-dev",
+    "version": "2.15.4+dfsg-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxml2-dev_2.15.4+dfsg-1+bindnowtrial1_amd64.deb",
+    "sha256": "cbf7a8cdd175a48e31d00abe10947672da1661dacd940a53337036da4c70d0c0",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libxml2-doc",
+    "version": "2.15.4+dfsg-1+bindnowtrial1",
+    "architecture": "all",
+    "deb": "libxml2-doc_2.15.4+dfsg-1+bindnowtrial1_all.deb",
+    "sha256": "808bd096ba149dedec3c541296c818b4bfe97f88f340dfcf4766195c8eb2d085",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libxml2-source",
+    "version": "2.15.4+dfsg-1+bindnowtrial1",
+    "architecture": "all",
+    "deb": "libxml2-source_2.15.4+dfsg-1+bindnowtrial1_all.deb",
+    "sha256": "c68627fe38908ad00da40ebbdf5b6b1239bbf87459f64adc33f72cd35a9fc91f",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libxml2-utils-dbgsym",
+    "version": "2.15.4+dfsg-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxml2-utils-dbgsym_2.15.4+dfsg-1+bindnowtrial1_amd64.deb",
+    "sha256": "c2f4431c424d7e00368f560bef899b396e27912a718ab29ac4be1ba3503fbbb2",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/c1/70d6f080a5992a15d974c1718729610809d46e.debug",
+        "sha256": "476f48b01eb445548aa29c3f13aae462d64bb39d24d5faff1deb8db2ba9abec1",
+        "bytes": 22624,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001c48 0x0000000000005c48 0x0000000000005c48 0x000000 0x0003b8 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/e3/4ef75e61c5f1662f3745b6e98d18c1f05634fc.debug",
+        "sha256": "e57babc066ac251fbc774a457cda0ec3c3162a0abe6cd3e62d7fb602f4cb814c",
+        "bytes": 129424,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x005510 0x0000000000014510 0x0000000000014510 0x000000 0x000af0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.dwz/x86_64-linux-gnu/libxml2-utils.debug",
+        "sha256": "15faecbb701bc8af353ce2990425bc13daec696c2d99879da3c2b47ce728a8ce",
+        "bytes": 2832,
+        "type": "REL",
+        "dynamic": false,
+        "gnu_relro": false,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": []
+      }
+    ]
+  },
+  {
+    "package": "libxml2-utils",
+    "version": "2.15.4+dfsg-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxml2-utils_2.15.4+dfsg-1+bindnowtrial1_amd64.deb",
+    "sha256": "8984a7ac403ac1ab612abb2751bcb4e72b56e6f99c69935fdef1c6415f4a1d16",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/bin/xmlcatalog",
+        "sha256": "b22605afbf344a7af7479bbf1b1b7cc12a976414feb95fad7ebaa21c61eea87c",
+        "bytes": 22768,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 41,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004c48 0x0000000000005c48 0x0000000000005c48 0x0003b8 0x0003b8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libhistory.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libreadline.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxml2.so.16]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/xmllint",
+        "sha256": "e05bf6fd4e5343d58988fe2c9d2c738ed18b539ad73e75ee3d30f9d84eb8d2dd",
+        "bytes": 88384,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 202,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x014510 0x0000000000014510 0x0000000000014510 0x000af0 0x000af0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libhistory.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libreadline.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libz.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxml2.so.16]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "python3-libxml2-dbgsym",
+    "version": "2.15.4+dfsg-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "python3-libxml2-dbgsym_2.15.4+dfsg-1+bindnowtrial1_amd64.deb",
+    "sha256": "2542c3802229edf171385e2aa26bce1e8c6f6cbadd562cdf4e7fa4e0b6c3611b",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/e0/fd4857e866857dffe55daaf50b678e9522aad1.debug",
+        "sha256": "c41b0e80fbcf4c4f5ac22fc0c0515f19b20a833bdecab845d95d42c175b51fa0",
+        "bytes": 252392,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000450 0x0000000000051450 0x0000000000051450 0x000000 0x001bb0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/f3/fe410df9a24dab95c7c4b2a2730e6c808d45b0.debug",
+        "sha256": "4976d5e36380204434b93254cdbc0d2b682fde04d95b81e6aa5ae46a85fb5dc2",
+        "bytes": 250768,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000450 0x0000000000051450 0x0000000000051450 0x000000 0x001bb0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.dwz/x86_64-linux-gnu/python3-libxml2.debug",
+        "sha256": "f4537397b0937d287eb4e3c4498c72f6800f72ae1261f8cb072e36dffdd57025",
+        "bytes": 36328,
+        "type": "REL",
+        "dynamic": false,
+        "gnu_relro": false,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": []
+      }
+    ]
+  },
+  {
+    "package": "python3-libxml2",
+    "version": "2.15.4+dfsg-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "python3-libxml2_2.15.4+dfsg-1+bindnowtrial1_amd64.deb",
+    "sha256": "a5b12eca8d326080f648a71416db89589d82f7d13f669f55f785f52eddb4b243",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/python3/dist-packages/libxml2mod.cpython-314-x86_64-linux-gnu.so",
+        "sha256": "25325a90dd5b04ad13d3f80c149a740c8349ed1e3fa74190a978c18fda38e431",
+        "bytes": 362280,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 791,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x050450 0x0000000000051450 0x0000000000051450 0x001bb0 0x001bb0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxml2.so.16]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libxml2mod.cpython-314-x86_64-linux-gnu.so]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/python3/dist-packages/libxml2mod.cpython-315-x86_64-linux-gnu.so",
+        "sha256": "0c4fe326161bc2c0c50d18c1fd9461515064d682115cab946c61b5c3a9ce3043",
+        "bytes": 362280,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 791,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x050450 0x0000000000051450 0x0000000000051450 0x001bb0 0x001bb0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxml2.so.16]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libxml2mod.cpython-315-x86_64-linux-gnu.so]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

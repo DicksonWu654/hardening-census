@@ -1,0 +1,58 @@
+[
+  {
+    "package": "ruby-sqlite3-dbgsym",
+    "version": "2.10.2-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "ruby-sqlite3-dbgsym_2.10.2-2+bindnowtrial1_amd64.deb",
+    "sha256": "75d72a442d19065d7bff11d9bd804112b9a3d2b024f4f8c9d551b3eacca8040d",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/0d/7cc7ee4e48fabdb6dfa5701067d573b4314533.debug",
+        "sha256": "47ae1f87867149c4cb40557c01561ffdfe3a11c5cf75790f4554d8510211fd03",
+        "bytes": 89256,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000650 0x000000000000e650 0x000000000000e650 0x000000 0x0009b0 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "ruby-sqlite3",
+    "version": "2.10.2-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "ruby-sqlite3_2.10.2-2+bindnowtrial1_amd64.deb",
+    "sha256": "0cb649c02fc271570ad1794b266f8514422d0750bebba1459b0c04b5b96036be",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/rubygems-integration/3.3.0/extensions/x86_64-linux-gnu/3.3.0/sqlite3-2.10.2/sqlite3/sqlite3_native.so",
+        "sha256": "a9df074218ab5a955f339f34c0769775fd05fbe470df68915dfc3bbe8de263fa",
+        "bytes": 59304,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 180,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00d650 0x000000000000e650 0x000000000000e650 0x0009b0 0x0009b0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libruby-3.3.so.3.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsqlite3.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

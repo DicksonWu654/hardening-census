@@ -1,0 +1,100 @@
+[
+  {
+    "package": "libxrandr-dev",
+    "version": "2:1.5.4-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxrandr-dev_1.5.4-1+bindnowtrial1_amd64.deb",
+    "sha256": "1e3f0c9dc20a7b384e80047fe028f2494231ca5665372de92f6d25d6b62600f0",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libxrandr2-dbgsym",
+    "version": "2:1.5.4-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxrandr2-dbgsym_1.5.4-1+bindnowtrial1_amd64.deb",
+    "sha256": "c3933bfbfb9e53b6628bcbf182f93a47fb712a57ffb54d5e722885974b565c6c",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/f9/71166893597333250d3b3181f42b4ee0cfa52d.debug",
+        "sha256": "32c7087959d402af2a0bbec8f3eca5165e19fc40d50fb59f9c265aad855e5b43",
+        "bytes": 68512,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000ca8 0x000000000000cca8 0x000000000000cca8 0x000000 0x000358 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxrandr2-udeb",
+    "version": "2:1.5.4-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxrandr2-udeb_1.5.4-1+bindnowtrial1_amd64.udeb",
+    "sha256": "99e6f8c891f43ba51ce6021189c54a515d72ce89b8b60f4b125952651cf154d6",
+    "kind": "installer",
+    "elf": [
+      {
+        "path": "/usr/lib/libXrandr.so.2.2.0",
+        "sha256": "5e0ff129524e183c6dd6c355ad46b9e61f05e651a2f7985ce3d57359733b34d9",
+        "bytes": 51016,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 30,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00bca8 0x000000000000cca8 0x000000000000cca8 0x000358 0x000358 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXext.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXrender.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libXrandr.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxrandr2",
+    "version": "2:1.5.4-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxrandr2_1.5.4-1+bindnowtrial1_amd64.deb",
+    "sha256": "c2b230aa868f68886051312c66dcc74c8cb3e2404b671e3ef0bfe04fadff9372",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0",
+        "sha256": "ea6d75ca727afa6879959d095b219a53774ddd76c517fbd2d6ffe44d8d4b1c60",
+        "bytes": 51152,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 30,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00bca8 0x000000000000cca8 0x000000000000cca8 0x000358 0x000358 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXext.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXrender.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libXrandr.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

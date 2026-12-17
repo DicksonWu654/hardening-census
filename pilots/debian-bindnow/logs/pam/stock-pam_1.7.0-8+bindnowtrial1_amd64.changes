@@ -1,0 +1,54 @@
+Format: 1.8
+Date: Wed, 08 Jul 2026 09:51:33 -0600
+Source: pam
+Binary: libpam-doc libpam-modules libpam-modules-bin libpam-modules-bin-dbgsym libpam-modules-dbgsym libpam-runtime libpam0g libpam0g-dbgsym libpam0g-dev
+Architecture: all amd64
+Version: 1.7.0-8+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Sam Hartman <hartmans@debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libpam-doc - Documentation of PAM
+ libpam-modules - Pluggable Authentication Modules for PAM
+ libpam-modules-bin - Pluggable Authentication Modules for PAM - helper binaries
+ libpam-runtime - Runtime support for the PAM library
+ libpam0g   - Pluggable Authentication Modules library
+ libpam0g-dev - Development files for PAM
+Changes:
+ pam (1.7.0-8+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 6cba409a93f19660da1ff601d41e5e27e6348025 639740 libpam-doc_1.7.0-8+bindnowtrial1_all.deb
+ 5ac50f5772bbab8058e974ece08d7e05d04ea2d6 115376 libpam-modules-bin-dbgsym_1.7.0-8+bindnowtrial1_amd64.deb
+ 47ec6f8dbc1ad0204768364e55e68a03e6f2d5ca 48552 libpam-modules-bin_1.7.0-8+bindnowtrial1_amd64.deb
+ dbe053c31d9dd7f6b2f3599fbb2db1ff15a73769 436216 libpam-modules-dbgsym_1.7.0-8+bindnowtrial1_amd64.deb
+ 7d0e44a41db853a7a42427016e6b7b45f517fa75 174328 libpam-modules_1.7.0-8+bindnowtrial1_amd64.deb
+ 259ee705004804e3b2f4ad245c43fd0563cc9fb4 245636 libpam-runtime_1.7.0-8+bindnowtrial1_all.deb
+ bee8477a68e8b7e368bfee8030a586c05b5b9e83 100456 libpam0g-dbgsym_1.7.0-8+bindnowtrial1_amd64.deb
+ d7e88a9cb43b60ad18218d43dd707827ed9c3afb 68288 libpam0g-dev_1.7.0-8+bindnowtrial1_amd64.deb
+ 4ef245e302bdcfeb88fc212578cb452ba61e6e56 69140 libpam0g_1.7.0-8+bindnowtrial1_amd64.deb
+ 9848307f6b37e3d13184d08cd40be98769bfaaaa 9516 pam_1.7.0-8+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ 17f87afcdc046b10b041e6c1c56f2071f3fc1324168954a3977b56dbf1cbdb7b 639740 libpam-doc_1.7.0-8+bindnowtrial1_all.deb
+ 8331f12c8873cebecf06d30127ec30741a00e65674b0ed984a1f2618fc0ac428 115376 libpam-modules-bin-dbgsym_1.7.0-8+bindnowtrial1_amd64.deb
+ ca5cb8396c2a17f07146a8f45f76dbb9bfef41b311f4e1870d78a9a903bb5118 48552 libpam-modules-bin_1.7.0-8+bindnowtrial1_amd64.deb
+ 9ff0dc2b713619eae5bd1159ac2d3e895d4d4e91b79eba8c3c6b5ebae7d2fdb8 436216 libpam-modules-dbgsym_1.7.0-8+bindnowtrial1_amd64.deb
+ 24cb02a546671bb87ab224aa36967668a876bcb4c0df31fd5507078a7c449fd3 174328 libpam-modules_1.7.0-8+bindnowtrial1_amd64.deb
+ bfdb1ecf3f6dc6c3a9e9f2810b88b3209d3ec6126366c87694d73e02645cc0f6 245636 libpam-runtime_1.7.0-8+bindnowtrial1_all.deb
+ e2f05c43ac98b8712807302ab4fefcad22c35de1adb2378f2d41d504222650f9 100456 libpam0g-dbgsym_1.7.0-8+bindnowtrial1_amd64.deb
+ a82bdc06b39b06c33e66d4e522a2be336a7606b2ee74d4f2097c53a6a9a1bb83 68288 libpam0g-dev_1.7.0-8+bindnowtrial1_amd64.deb
+ bca7b2dfae289a591a373aba11c02830b82fbc9e2ad587caaf1472bf5c3deffd 69140 libpam0g_1.7.0-8+bindnowtrial1_amd64.deb
+ 2a1827ab894012f4139bdff2decd85f2994cdafcf8a04064719f6b1ac5c95a6c 9516 pam_1.7.0-8+bindnowtrial1_amd64.buildinfo
+Files:
+ 4cf412fa65a0d37fdea4bf32ba34f24d 639740 doc optional libpam-doc_1.7.0-8+bindnowtrial1_all.deb
+ a84df853cf73eef55cd126e1ce0d4625 115376 debug optional libpam-modules-bin-dbgsym_1.7.0-8+bindnowtrial1_amd64.deb
+ 91cc5d05b278ed30bf54ea51c5ae0d79 48552 admin required libpam-modules-bin_1.7.0-8+bindnowtrial1_amd64.deb
+ 6f75cd89cbab0f09ca711966fd961188 436216 debug optional libpam-modules-dbgsym_1.7.0-8+bindnowtrial1_amd64.deb
+ c1c54c71f40073ba2402fbd15dde365e 174328 admin required libpam-modules_1.7.0-8+bindnowtrial1_amd64.deb
+ e209d81e96cd24a8c6b185edac6ed806 245636 admin required libpam-runtime_1.7.0-8+bindnowtrial1_all.deb
+ a53b9d21a47abba38bb7f4192edc7713 100456 debug optional libpam0g-dbgsym_1.7.0-8+bindnowtrial1_amd64.deb
+ b91852ced76eeffb11abfa560f30a6e4 68288 libdevel optional libpam0g-dev_1.7.0-8+bindnowtrial1_amd64.deb
+ 801d3bed3144b98605cdb404cc8bed2d 69140 libs optional libpam0g_1.7.0-8+bindnowtrial1_amd64.deb
+ fb7ebeb86cb66a94d85f9442ecd2dc76 9516 libs optional pam_1.7.0-8+bindnowtrial1_amd64.buildinfo

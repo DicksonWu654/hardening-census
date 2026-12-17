@@ -1,0 +1,637 @@
+[
+  {
+    "package": "lemon-dbgsym",
+    "version": "3.55.0-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "lemon-dbgsym_3.55.0-1+bindnowtrial1_amd64.deb",
+    "sha256": "efe3c16a03b20be725c2a263dcaba283205a1d21ba4ff32a1c9cc415296d44a8",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/36/7195aafeab3c4e4522bc7bccbd8b0b11fd23fc.debug",
+        "sha256": "aa5254e4527b1ebe4e53df7fc78a6013c4442587d4dfcf501d3b79b553922a9a",
+        "bytes": 122128,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x005dc0 0x0000000000014dc0 0x0000000000014dc0 0x000000 0x000240 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "lemon",
+    "version": "3.55.0-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "lemon_3.55.0-1+bindnowtrial1_amd64.deb",
+    "sha256": "73d0c23103d14b592807649637a3f33b4844d7cb6a7eb53a605bde78ad008bf7",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/bin/lemon",
+        "sha256": "2c94fdd5e74429cfb083256786fe3349eb261fc70549d484b7e732ffde92a653",
+        "bytes": 89192,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 36,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x014dc0 0x0000000000014dc0 0x0000000000014dc0 0x000240 0x000240 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000006ffffffb (FLAGS_1)            Flags: PIE"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsqlite3-0-dbgsym",
+    "version": "3.55.0-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsqlite3-0-dbgsym_3.55.0-1+bindnowtrial1_amd64.deb",
+    "sha256": "1105552a6fb396a47d9bc903459e3e76e4fb7d89284f73be8e039b5602885ce8",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/50/12ce69345cb4fe14532ae4e0f088f3b92c8a3c.debug",
+        "sha256": "c75b8f77ec0713a2c374c6e4ac04bccbadc164597fddaa5b8a080b1654ae593d",
+        "bytes": 2976104,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000350 0x00000000001a3350 0x00000000001a3350 0x000000 0x005cb0 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsqlite3-0",
+    "version": "3.55.0-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsqlite3-0_3.55.0-1+bindnowtrial1_amd64.deb",
+    "sha256": "ac187912ad8dd3f2e16754c3d96e8fd2751bdce8ce60fa8807e633cc767d84c8",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libsqlite3.so.3.55.0",
+        "sha256": "7359a8037fccb4a1bb8370ef02b028c1a8331352fdf10886bf260924bb787f5a",
+        "bytes": 1759672,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 1326,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x1a3350 0x00000000001a3350 0x00000000001a3350 0x005cb0 0x005cb0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libsqlite3.so.0]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsqlite3-dev",
+    "version": "3.55.0-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsqlite3-dev_3.55.0-1+bindnowtrial1_amd64.deb",
+    "sha256": "e91401ed4df611933ddf494e1c71be45da26b42e5b333d0b52d5adbbaad75991",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libsqlite3-ext-csv-dbgsym",
+    "version": "3.55.0-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsqlite3-ext-csv-dbgsym_3.55.0-1+bindnowtrial1_amd64.deb",
+    "sha256": "475e64fe7d532e93f78e95f132c97e50e6c8dda3590ac8f5062f5d686bbd1f98",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/59/d56212c216d519402367788857f1840b0ec149.debug",
+        "sha256": "e44a884bbd181cadd9669e7ce08f0229d809746bc5004f5a57ffcb915b7f976b",
+        "bytes": 28504,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d50 0x0000000000004d50 0x0000000000004d50 0x000000 0x0002b0 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsqlite3-ext-csv",
+    "version": "3.55.0-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsqlite3-ext-csv_3.55.0-1+bindnowtrial1_amd64.deb",
+    "sha256": "a14e57a8b5058d42e29c1262e740c802e274a9fe7fc1252c7beb7cc42c716f82",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/sqlite/csv.so",
+        "sha256": "6a08f843e1685bdd67be40e4a5f57922013ea5f008fad929cb6c9bbeaf8bb5e0",
+        "bytes": 18568,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 13,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003d50 0x0000000000004d50 0x0000000000004d50 0x0002b0 0x0002b0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsqlite3-ext-icu-dbgsym",
+    "version": "3.55.0-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsqlite3-ext-icu-dbgsym_3.55.0-1+bindnowtrial1_amd64.deb",
+    "sha256": "a700cc08688d5e1c73ae3ee2f8bcc6cfc90d9e65acf2d9769d95f366b65c2cbf",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/47/6aad7c6eeb3bd664d7c79a758a2dbed873fadb.debug",
+        "sha256": "8743dffab6da79ad86cef07cf0ca41b5f88e04fdac8255c6fd31f1a77e81743d",
+        "bytes": 28048,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000b30 0x0000000000004b30 0x0000000000004b30 0x000000 0x0004d0 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsqlite3-ext-icu",
+    "version": "3.55.0-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsqlite3-ext-icu_3.55.0-1+bindnowtrial1_amd64.deb",
+    "sha256": "c73d4eb4cc34d8e4f3532274fca6ef159046df6b6603db396b10a3a30d217122",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/sqlite/icu.so",
+        "sha256": "60f5617b9a82566bb9ee257360876ff66f207a18377ef55230541e6e0734edf5",
+        "bytes": 18344,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 15,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003b30 0x0000000000004b30 0x0000000000004b30 0x0004d0 0x0004d0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libicui18n.so.78]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libicuuc.so.78]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsqlite3-tcl-dbgsym",
+    "version": "3.55.0-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsqlite3-tcl-dbgsym_3.55.0-1+bindnowtrial1_amd64.deb",
+    "sha256": "01dfc6492d4d01b30358e3073429bcdca3810f47a93268563fa685cc455ac2c1",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/f8/3584ec562a34c680111e34100c465e5abb4dd0.debug",
+        "sha256": "8266fc84f7928d596b34222d637e478cb39d3fa7460bfdb2c63cb072c3e7e552",
+        "bytes": 132616,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0007d0 0x000000000001a7d0 0x000000000001a7d0 0x000000 0x000830 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/ff/71c2bfe205e6659c8703f8f9cb0a6e9b7f629e.debug",
+        "sha256": "ea56191a690aceb908e8294a03db075771d93fe7a6fe06b1fa938a1f87eecd8e",
+        "bytes": 130696,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0007f0 0x00000000000197f0 0x00000000000197f0 0x000000 0x000810 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsqlite3-tcl",
+    "version": "3.55.0-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsqlite3-tcl_3.55.0-1+bindnowtrial1_amd64.deb",
+    "sha256": "83a0caa5fe56152c164df3b9346248a0d003a5a1ccf92fc067fd40aad1ec8ac6",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/tcltk/x86_64-linux-gnu/sqlite3/libsqlite3.55.0.so",
+        "sha256": "f8dad66ae37e0478d478b489de90eeb6b0530e7776304e082466f80f27e215b9",
+        "bytes": 109672,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 137,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0197f0 0x00000000000197f0 0x00000000000197f0 0x000810 0x000810 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsqlite3.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/tcltk/x86_64-linux-gnu/sqlite3/libtcl9sqlite3.55.0.so",
+        "sha256": "a151668240ef1e0d2f3b525b64931297cfd6d1bb4f5d2f784ee07a2a3f330d19",
+        "bytes": 113768,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 138,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x01a7d0 0x000000000001a7d0 0x000000000001a7d0 0x000830 0x000830 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsqlite3.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "sqlite3-dbgsym",
+    "version": "3.55.0-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "sqlite3-dbgsym_3.55.0-1+bindnowtrial1_amd64.deb",
+    "sha256": "4d48b80926f28492f12456a47af487b24ae7b0ef1787a706dd09ab38405d794d",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/d7/0edd0abacf1ed95fc6f947d6f839021a0717eb.debug",
+        "sha256": "3ddd75ce6937068a15a814a8face7cec6405597a7aeef4f7b5a0742828e9a6e2",
+        "bytes": 3868768,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x05ef70 0x0000000000210f70 0x0000000000210f70 0x000000 0x005090 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "sqlite3-doc",
+    "version": "3.55.0-1+bindnowtrial1",
+    "architecture": "all",
+    "deb": "sqlite3-doc_3.55.0-1+bindnowtrial1_all.deb",
+    "sha256": "ce182582ecdcde5c7d857040e60cd7d6bb2126d80ec5591b131ec67e4e5d4355",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "sqlite3-tools-dbgsym",
+    "version": "3.55.0-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "sqlite3-tools-dbgsym_3.55.0-1+bindnowtrial1_amd64.deb",
+    "sha256": "f13f435287452e60eb7b953e585b1c845ead28224873b8aab8f0fe55575c9904",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/1b/fd486a0733568e9e6f104fc2a67440599b47e6.debug",
+        "sha256": "9f4b3c02f221871c0d87547cbeb61036f2941117efab7e9c8fa9cabf239439f7",
+        "bytes": 3211576,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x03dc30 0x000000000019ec30 0x000000000019ec30 0x000000 0x0033d0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/29/08a512840d5b408bf9e154f436921bec4c49d4.debug",
+        "sha256": "1d459cec69112d0195044d6cbae8e9b8b3bcde13f7385f0432ee57d49ad979c9",
+        "bytes": 3206976,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x03e5b0 0x000000000019e5b0 0x000000000019e5b0 0x000000 0x002a50 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/80/1e8a95b5e63c6a96e43a386f9b91b6f7f2f71e.debug",
+        "sha256": "19b34ae080745fddee5e78a928154b376e84f4c0dd35e800a5a62214e61f614a",
+        "bytes": 3243824,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x03ebf0 0x00000000001a2bf0 0x00000000001a2bf0 0x000000 0x003410 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/85/00ebac281d870d1d412f513f0055355edbca22.debug",
+        "sha256": "ed326262bc6c14dd96b97d739f061593c229cb2a6029531cdf1ab7cba318f120",
+        "bytes": 3211768,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x03dc30 0x000000000019ec30 0x000000000019ec30 0x000000 0x0033d0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/cf/65c2fb6ab947799729b19491699d71e1f90172.debug",
+        "sha256": "004ee9efdf16743e891c2252761b05f7489b08725f538f96dad27b9cf42969a1",
+        "bytes": 112080,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00ac50 0x0000000000016c50 0x0000000000016c50 0x000000 0x0003b0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/eb/c89cf667a75d02b5523488ff33fd508fdaa255.debug",
+        "sha256": "9457edc104591eab294e63bb52f4e608ba90450add7d308197b653d19066bff8",
+        "bytes": 3223088,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x03dbf0 0x00000000001a0bf0 0x00000000001a0bf0 0x000000 0x003410 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/f2/84978c01b7d5749ed0bbb1bb3cca81aab5ed21.debug",
+        "sha256": "1d34191b91e1ce0cdeeb191342f4468cdd52aebaf14d958acfdb9b9f83cb5ec5",
+        "bytes": 58888,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003b78 0x000000000000bb78 0x000000000000bb78 0x000000 0x000488 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "sqlite3-tools",
+    "version": "3.55.0-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "sqlite3-tools_3.55.0-1+bindnowtrial1_amd64.deb",
+    "sha256": "772e08232dfe93e522cbe4d83041d40059948defd9fd667e453e788dda9313c3",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/bin/showdb",
+        "sha256": "62b02abef2d48d95ad8cf2f927300d8a10088e3a6a1dc0a1ecdb7421caee0bdf",
+        "bytes": 1747712,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 68,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x1a2bf0 0x00000000001a2bf0 0x00000000001a2bf0 0x003410 0x003410 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/showjournal",
+        "sha256": "c374cab773a9c3b5e46c14273fa0f0947c1466b7062005b0cb8b7fb4df0c5d75",
+        "bytes": 1731232,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 60,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x19ec30 0x000000000019ec30 0x000000000019ec30 0x0033d0 0x0033d0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/showstat4",
+        "sha256": "00f1ee6ddccc30fefc408a8d78d12749e6257746a53038b104f133073fccde8f",
+        "bytes": 1731232,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 59,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x19ec30 0x000000000019ec30 0x000000000019ec30 0x0033d0 0x0033d0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/showwal",
+        "sha256": "8bd03397d1dc32b57f55d2c11ff30c5ccfd61f4fb8cc4a8c3f883429a91f51ec",
+        "bytes": 1735328,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 67,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x19fbf0 0x00000000001a0bf0 0x00000000001a0bf0 0x003410 0x003410 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/sqldiff",
+        "sha256": "4e4ed4879fdd460a02c7b94fcd3fcad219c8cabc08c31359db14e24280f91e64",
+        "bytes": 51352,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 68,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00bb78 0x000000000000bb78 0x000000000000bb78 0x000488 0x000488 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsqlite3.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/sqlite3_analyzer",
+        "sha256": "fb356fef13573e4e1601cd3a2214fbc61d5282d354c3987a93bff75a606d804a",
+        "bytes": 94496,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 177,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x015c50 0x0000000000016c50 0x0000000000016c50 0x0003b0 0x0003b0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsqlite3.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libtcl8.6.so]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000006ffffffb (FLAGS_1)            Flags: PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/sqlite3_rsync",
+        "sha256": "845c1a96cf9410390c8cb3b2c897e11c6590705c8c6fa9e9e600ddb27795b173",
+        "bytes": 1726976,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 62,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x19e5b0 0x000000000019e5b0 0x000000000019e5b0 0x002a50 0x002a50 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "sqlite3",
+    "version": "3.55.0-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "sqlite3_3.55.0-1+bindnowtrial1_amd64.deb",
+    "sha256": "62a63c7336f1254057d79761d2d28e9fe6e384addf8cd1c166bba096d1a7dec5",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/bin/sqlite3",
+        "sha256": "4650b81ab9aad972eb6b98a9d60fa540c79cb0c9a4e04145b44976d34c367837",
+        "bytes": 2204608,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 124,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x20ff70 0x0000000000210f70 0x0000000000210f70 0x005090 0x005090 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libz.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libreadline.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      }
+    ]
+  }
+]

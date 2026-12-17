@@ -1,0 +1,44 @@
+From f4ad6fecb96cee85dce472bedcd5e076c5cd4cee Mon Sep 17 00:00:00 2001
+From: Dickson <dickson.wu654@gmail.com>
+Date: Wed, 16 Dec 2026 19:45:19 +0000
+Subject: [PATCH] Enable bindnow by default in dpkg-buildflags
+
+---
+ man/dpkg-buildflags.pod       | 8 ++++----
+ scripts/Dpkg/Vendor/Debian.pm | 2 +-
+ 2 files changed, 5 insertions(+), 5 deletions(-)
+
+diff --git a/man/dpkg-buildflags.pod b/man/dpkg-buildflags.pod
+index a726f28..0b7ee16 100644
+--- a/man/dpkg-buildflags.pod
++++ b/man/dpkg-buildflags.pod
+@@ -832,12 +832,12 @@ Supported since dpkg 1.16.1.
+ This setting adds
+ B<-Wl,-z,now>
+ to B<LDFLAGS>.
+-During program load, all dynamic symbols are resolved,
+-allowing for the entire PLT to be marked read-only (due to B<relro>
+-above).
++Function relocations that would normally be resolved lazily are resolved
++when the object loads. This allows the whole Global Offset Table to be
++marked read-only when combined with B<relro>.
+ The option cannot become enabled if B<relro> is not enabled.
+ 
+-Disabled by default.
++Enabled by default.
+ 
+ Supported since dpkg 1.16.1.
+ 
+diff --git a/scripts/Dpkg/Vendor/Debian.pm b/scripts/Dpkg/Vendor/Debian.pm
+index 0e3a3ab..84c4d1f 100644
+--- a/scripts/Dpkg/Vendor/Debian.pm
++++ b/scripts/Dpkg/Vendor/Debian.pm
+@@ -161,7 +161,7 @@ sub set_build_features {
+             fortify => 1,
+             format => 1,
+             relro => 1,
+-            bindnow => 0,
++            bindnow => 1,
+             branch => 1,
+         },
+     );

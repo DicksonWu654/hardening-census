@@ -1,0 +1,66 @@
+[
+  {
+    "package": "libxdamage-dev",
+    "version": "1:1.1.7-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxdamage-dev_1.1.7-1+bindnowtrial1_amd64.deb",
+    "sha256": "3734386a9fd8a33733f1aeef7a5edd3ecd0a030939a9e90f42377be723eb4dde",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libxdamage1-dbgsym",
+    "version": "1:1.1.7-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxdamage1-dbgsym_1.1.7-1+bindnowtrial1_amd64.deb",
+    "sha256": "cab96c7c2e55ee94926f5eef455a4420a98d6598ed93b5f3c22399ecf41d4289",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/f6/64491518f874e29c49a4ba380f0c699dd89a5a.debug",
+        "sha256": "d01fd4396726ac815ad31178acb066186d9ae0950a3710b472814ccd0253a2e3",
+        "bytes": 23984,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d30 0x0000000000003d30 0x0000000000003d30 0x000000 0x0002d0 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxdamage1",
+    "version": "1:1.1.7-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxdamage1_1.1.7-1+bindnowtrial1_amd64.deb",
+    "sha256": "69b36db924dbeb391bea62e78407ad7e9b69418a531e7424bbbc7acf176af638",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libXdamage.so.1.1.0",
+        "sha256": "dc01034ce11a20a4efd1a5655523bdc75e0e4d9754600fd599a946e2a9319ac6",
+        "bytes": 14176,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 12,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d30 0x0000000000003d30 0x0000000000003d30 0x0002d0 0x0002d0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libXdamage.so.1]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

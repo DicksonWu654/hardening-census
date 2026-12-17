@@ -1,0 +1,36 @@
+Format: 1.8
+Date: Mon, 26 Oct 2026 19:58:16 +0100
+Source: libxi
+Binary: libxi-dev libxi6 libxi6-dbgsym libxi6-udeb
+Architecture: amd64
+Version: 2:1.8.4-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libxi-dev  - X11 Input extension library (development headers)
+ libxi6     - X11 Input extension library
+ libxi6-udeb - X11 Input extension library (udeb)
+Changes:
+ libxi (2:1.8.4-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 679904580ea2856a71a21c908709a08a8f5d2b01 254504 libxi-dev_1.8.4-1+bindnowtrial1_amd64.deb
+ 226db27848151b2de7db86d592826afc88e9f7e6 121024 libxi6-dbgsym_1.8.4-1+bindnowtrial1_amd64.deb
+ b9658aa1973f642d0e3331a9d9657ece2a2f83d8 28640 libxi6-udeb_1.8.4-1+bindnowtrial1_amd64.udeb
+ 3c257b1040ee49235b28e71044bf1ca2af97346f 91992 libxi6_1.8.4-1+bindnowtrial1_amd64.deb
+ d85ebcfc707d3d45506f70d5f6f1f356c40695d6 7163 libxi_1.8.4-1+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ 344af7c39c6925ecde54ea9678e2903fa76ee9715273c8d0e379e4e8d12f0ddc 254504 libxi-dev_1.8.4-1+bindnowtrial1_amd64.deb
+ ae68d110222a4b43228a811899ddda3585de3c7e78848c28209e54c9ed4c2b9f 121024 libxi6-dbgsym_1.8.4-1+bindnowtrial1_amd64.deb
+ e57dc71af17123d18d8d69088033e30892e6d327d5a18584fc8666eaf385ad66 28640 libxi6-udeb_1.8.4-1+bindnowtrial1_amd64.udeb
+ 7c45dc7bc0b06cb601ab5521662fa36dd07f419b2c8762876aef53dc192f0fc8 91992 libxi6_1.8.4-1+bindnowtrial1_amd64.deb
+ 209658a5e73e69d6080fa1453f846218f067572f3402bd083df0f6e5d92961c3 7163 libxi_1.8.4-1+bindnowtrial1_amd64.buildinfo
+Files:
+ 5bf5e7959ca937350456f155fb9dd1cc 254504 libdevel optional libxi-dev_1.8.4-1+bindnowtrial1_amd64.deb
+ 203de279267467119b1dc069a55dc43d 121024 debug optional libxi6-dbgsym_1.8.4-1+bindnowtrial1_amd64.deb
+ 714cd68b4edec01c68062420c9e0887c 28640 debian-installer optional libxi6-udeb_1.8.4-1+bindnowtrial1_amd64.udeb
+ a9a021fcc6db7f0c5130587bfc8b9cf9 91992 libs optional libxi6_1.8.4-1+bindnowtrial1_amd64.deb
+ 4bc9036d96d0e32f579a9ebe4191b1e2 7163 x11 optional libxi_1.8.4-1+bindnowtrial1_amd64.buildinfo

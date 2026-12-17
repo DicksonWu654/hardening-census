@@ -1,0 +1,121 @@
+[
+  {
+    "package": "libengine-pkcs11-openssl-dbgsym",
+    "version": "0.4.21-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libengine-pkcs11-openssl-dbgsym_0.4.21-2+bindnowtrial1_amd64.deb",
+    "sha256": "4af1dd9e0fb603493d27edad4e75801b2185136d2ba8c4e4d3aa5a5f995b7891",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/30/360089d13891ef3ecb887b431966678327623e.debug",
+        "sha256": "70a30f50de607fe690b2b700767eb4b977c0e80fd5c88769ae5eed27c911d15e",
+        "bytes": 248816,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000dc8 0x0000000000030dc8 0x0000000000030dc8 0x000000 0x004238 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libengine-pkcs11-openssl",
+    "version": "0.4.21-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libengine-pkcs11-openssl_0.4.21-2+bindnowtrial1_amd64.deb",
+    "sha256": "053ea74d52f717500a03c2a8e386a9629372b7e9cd5e1b6448939faf7713858c",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ossl-modules/pkcs11prov.so",
+        "sha256": "37a9380a20ded9d9e1055be068d074f4fa1c46e77450004b6775d1575750793e",
+        "bytes": 218048,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 298,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x02fdc8 0x0000000000030dc8 0x0000000000030dc8 0x004238 0x004238 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [pkcs11prov.so]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libp11-3t64-dbgsym",
+    "version": "0.4.21-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libp11-3t64-dbgsym_0.4.21-2+bindnowtrial1_amd64.deb",
+    "sha256": "3424722a9352c02dc996d8c622175311bc6288841da5baf7e46f455b3e4d16c4",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/f7/4fc8dc07eb5f590ac2e50d0113370a41d06429.debug",
+        "sha256": "4d9680a6f498585fec6bb4be418f7e0cfa38ae6f73153ce18a119d6210a59eca",
+        "bytes": 145808,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000448 0x000000000001b448 0x000000000001b448 0x000000 0x000bb8 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libp11-3t64",
+    "version": "0.4.21-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libp11-3t64_0.4.21-2+bindnowtrial1_amd64.deb",
+    "sha256": "ac04c4f8956c260f95868394e68df991c0bc5c590100ca53cb6586995d8b8a0b",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libp11.so.3.10.0",
+        "sha256": "037b19a3269cf361b67874f917da5edd493fa4003e08c4afcdd6a10f4a914bf9",
+        "bytes": 119824,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 195,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x01b448 0x000000000001b448 0x000000000001b448 0x000bb8 0x000bb8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libp11.so.3]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libp11-dev",
+    "version": "0.4.21-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libp11-dev_0.4.21-2+bindnowtrial1_amd64.deb",
+    "sha256": "66bfa7f439428e5cc247ffad9d603533d1e1305059d9d1257473bb220d59520d",
+    "kind": "binary",
+    "elf": []
+  }
+]

@@ -1,0 +1,964 @@
+[
+  {
+    "package": "xnest-dbgsym",
+    "version": "2:21.1.26-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xnest-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb",
+    "sha256": "6ae1f560b93f058ce598b0aefc55665658e6fb06116721c47426fd1fd84d7b4b",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/ed/ea141c7644228df6fbef914e93afbcb3ce5ad4.debug",
+        "sha256": "9f523e9b6c093f05d7d0a63fc1d1371d766393a51296b5666c87597888cb2437",
+        "bytes": 3315960,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x04b9d0 0x00000000001a99d0 0x00000000001a99d0 0x000000 0x002630 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "xnest",
+    "version": "2:21.1.26-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xnest_21.1.26-1+bindnowtrial1_amd64.deb",
+    "sha256": "214d94034ddbd64dc6885eac3de536e9fe28f141e81a132a83ce83435dbae010",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/bin/Xnest",
+        "sha256": "3e1d60c939881ccbca5381a85ca4fc9d1b7c3daa505964f12d52a4913a226998",
+        "bytes": 1784560,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 396,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x1a99d0 0x00000000001a99d0 0x00000000001a99d0 0x002630 0x002630 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libselinux.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libnettle.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libunwind.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXext.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpixman-1.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXfont2.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXau.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsystemd.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXdmcp.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libaudit.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "xorg-server-source",
+    "version": "2:21.1.26-1+bindnowtrial1",
+    "architecture": "all",
+    "deb": "xorg-server-source_21.1.26-1+bindnowtrial1_all.deb",
+    "sha256": "df37ea081b33e0221126ba052ce7c3bd5050b77ee43e9d25fd0989b13066bece",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "xserver-common",
+    "version": "2:21.1.26-1+bindnowtrial1",
+    "architecture": "all",
+    "deb": "xserver-common_21.1.26-1+bindnowtrial1_all.deb",
+    "sha256": "cd8a4f930bf849fb2e28f70589a94d4c35f1e2348e53c70b780fe150f95d013f",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "xserver-xephyr-dbgsym",
+    "version": "2:21.1.26-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xserver-xephyr-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb",
+    "sha256": "62d92ec9960a97b028806f4f1ea1b6bb07fe32af6da9566ac9057e2f0808b913",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/07/4ca765742d8170b54ca619926501cf01c6d23d.debug",
+        "sha256": "8a11e4d09cc75086027ed97255ec3f2828b4e8d6acbbd34b4b60c8f41224fab3",
+        "bytes": 4948136,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0770b0 0x00000000002810b0 0x00000000002810b0 0x000000 0x004f50 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "xserver-xephyr",
+    "version": "2:21.1.26-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xserver-xephyr_21.1.26-1+bindnowtrial1_amd64.deb",
+    "sha256": "f4dd636ec3363c25b78d67f249d69d62d0e22815ab648f13e1fb4b5574162d46",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/bin/Xephyr",
+        "sha256": "a3f3414bca4310af5a46598c739c97c2aaeffc58ec9ac97f88d5fd232b79b7a0",
+        "bytes": 2680752,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 849,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x2810b0 0x00000000002810b0 0x00000000002810b0 0x004f50 0x004f50 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libepoxy.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libudev.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libselinux.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libnettle.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libunwind.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpixman-1.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXfont2.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsystemd.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxshmfence.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libGL.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcb-shape.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcb-render-util.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcb-util.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcb-image.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcb-icccm.so.4]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcb-keysyms.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcb-randr.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcb-render.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcb-xkb.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcb-xv.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcb-shm.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11-xcb.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcb.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXau.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXdmcp.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libaudit.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "xserver-xorg-core-dbgsym",
+    "version": "2:21.1.26-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xserver-xorg-core-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb",
+    "sha256": "6e6bfdcab52ac7f541dac476050dcd08b941ced9a70d435fafd002ceeb66b533",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/01/749c01dc5ed3d6b9095f2cae1a7766eaf055e1.debug",
+        "sha256": "df21f334020ed5c3bafff57579da5468e1662846005a1a894e80921b8f48558a",
+        "bytes": 5089712,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x07fd50 0x0000000000293d50 0x0000000000293d50 0x000000 0x0042b0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/19/14aaee41476979dc7a7d0faad12808bd39a1f2.debug",
+        "sha256": "e085a183e2deeba772238b535907b9aed31948de1c2f71a1582f33fdc6db7ead",
+        "bytes": 81184,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d48 0x000000000000ad48 0x000000000000ad48 0x000000 0x0002b8 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/1e/eb89b57f9e1193ce129a46ddc270d5e89e924b.debug",
+        "sha256": "26d102f18bb3ab2e1266d632a9d3d6a04067dd0ecda9c744ec5f9a7d62f750c0",
+        "bytes": 23032,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001d40 0x0000000000004d40 0x0000000000004d40 0x000000 0x0002c0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/42/e4f718012953714264ceaae8a70ce2a849e6f9.debug",
+        "sha256": "c74cef13a3ac0bdf7238dc714878b4998aab3b9b3a5f777e33575b01b855ff59",
+        "bytes": 27808,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000ce0 0x0000000000005ce0 0x0000000000005ce0 0x000000 0x000320 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/47/5fc6f15b88348e6f12504b1db73f83f094798e.debug",
+        "sha256": "26baf99a97c9d3751768a7f2364f1dfb7ef6408cc66b9e2758a7ff2e23947431",
+        "bytes": 39840,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000c20 0x0000000000008c20 0x0000000000008c20 0x000000 0x0003e0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/99/7b89696ca1873a5f1a60ca8580174b4e58c1d7.debug",
+        "sha256": "5eb71571f13003c6bf3a9407261bd115baedb7c4cd2f7f046ab7c1725663e0a2",
+        "bytes": 36872,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000bb8 0x0000000000006bb8 0x0000000000006bb8 0x000000 0x000448 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/a0/17260c253aabc07db790fcf79ffd209389a6f9.debug",
+        "sha256": "862d2b0fc8bedac1cb28671e30ed3672ab7ca31af544506c971e0f9625401118",
+        "bytes": 219560,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0008b0 0x00000000000228b0 0x00000000000228b0 0x000000 0x000750 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/b8/7555a6f7d834c08947280cc9e8a2d015f72636.debug",
+        "sha256": "48162fab252dbb26002f0d3e563f3c959af3c37250a431959ce571858c3fde96",
+        "bytes": 451856,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000ab0 0x000000000004cab0 0x000000000004cab0 0x000000 0x001550 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/bb/ce1fd98b5c1a74895211745a9de263a7d00e86.debug",
+        "sha256": "afb4dc8c97dd0efeca52fffa2fd2e2d7405b1b302952c81ef73860d5b37f87e6",
+        "bytes": 212000,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0008b0 0x00000000000288b0 0x00000000000288b0 0x000000 0x000750 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/be/2c4d1a7efd9499aed6a9ac3d4673ff0b71d0ea.debug",
+        "sha256": "faa8f89d14883ce10fa1bc59991c4f4f34b60c8f715e581293ec310345c0ee07",
+        "bytes": 19944,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d70 0x0000000000003d70 0x0000000000003d70 0x000000 0x000290 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/cd/e2f68bdeac6bde13fb5af5fdf2a5c2c6375dba.debug",
+        "sha256": "d8030348cbaf5baa5e6ed8b34f0d2d800577cdfd68d3627ff9b4e2c3030f6ceb",
+        "bytes": 359176,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000770 0x0000000000039770 0x0000000000039770 0x000000 0x001890 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/d7/3a2051688ff4cc4e469673b5ef8b0885166f02.debug",
+        "sha256": "c9ae1512b23b35951b29ab60268b4aea4a5227019afb7aad92a7aebbe3de362e",
+        "bytes": 239424,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d50 0x000000000001dd50 0x000000000001dd50 0x000000 0x0012b0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/f1/cb7af2e508fdd6e443f512ef16ed54432b325b.debug",
+        "sha256": "dde8d343bc5de93d2a079be24836c2feda9a3f5ffea473c391b01004fc701a32",
+        "bytes": 187096,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000930 0x0000000000019930 0x0000000000019930 0x000000 0x0006d0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.dwz/x86_64-linux-gnu/xserver-xorg-core.debug",
+        "sha256": "c183a2998360029b8e61d7830b9b9c79b20a2ec9d552e9b204cc34880af3e300",
+        "bytes": 83480,
+        "type": "REL",
+        "dynamic": false,
+        "gnu_relro": false,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": []
+      }
+    ]
+  },
+  {
+    "package": "xserver-xorg-core-udeb",
+    "version": "2:21.1.26-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xserver-xorg-core-udeb_21.1.26-1+bindnowtrial1_amd64.udeb",
+    "sha256": "1eccc30024949420c3259105ab6e68847a345b2a8312d84c3906ab233eb362ca",
+    "kind": "installer",
+    "elf": [
+      {
+        "path": "/usr/bin/Xorg",
+        "sha256": "745aa456a346f63dd51955be5683a9bd1ae06b301c5fc44cadca600e02055f61",
+        "bytes": 2389416,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 370,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x23a848 0x000000000023a848 0x000000000023a848 0x0037b8 0x0037b8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libudev.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcvt.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpciaccess.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libdrm.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpixman-1.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXfont2.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXau.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxshmfence.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/drivers/modesetting_drv.so",
+        "sha256": "08b1a4e277cd53261dae698072f17c580a162bbe0cbae67dfd0e173f0585e9d2",
+        "bytes": 100664,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 219,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x016e90 0x0000000000017e90 0x0000000000017e90 0x001170 0x001170 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libudev.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [modesetting_drv.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/input/inputtest_drv.so",
+        "sha256": "e38806b3f95db4b0c9936ae595d72c08dabab553d6d551aa0bbd7d9ab26bb56d",
+        "bytes": 30720,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 63,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x006bb8 0x0000000000006bb8 0x0000000000006bb8 0x000448 0x000448 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [inputtest_drv.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/libfbdevhw.so",
+        "sha256": "d49f92e47c54f40c7ffcb2612a456a4099f52c19cceacc30839e790d84454a94",
+        "bytes": 22360,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 27,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004ce0 0x0000000000005ce0 0x0000000000005ce0 0x000320 0x000320 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libfbdevhw.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/libint10.so",
+        "sha256": "41c443b11453656868f64a0363b12e38caa854703ce260afd2f8c20c4ece270a",
+        "bytes": 170080,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 57,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0278b0 0x00000000000288b0 0x00000000000288b0 0x000750 0x000750 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpciaccess.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libint10.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/libshadow.so",
+        "sha256": "8cd3d38aa3f3cff202c63aba7a330ff227f6d7bf57b4fac6b1c504037ff61bb6",
+        "bytes": 42840,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 14,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x009d48 0x000000000000ad48 0x000000000000ad48 0x0002b8 0x0002b8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libshadow.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/libshadowfb.so",
+        "sha256": "94d57fcf9beb91db9374cdd446ed977ab11be426bd02f52d8967348bac81a7c6",
+        "bytes": 14168,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 9,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d70 0x0000000000003d70 0x0000000000003d70 0x000290 0x000290 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libshadowfb.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/libvgahw.so",
+        "sha256": "0a52911b3796a552032e158dc219655cf6c2a132bae62395740aa8594ff6c9e9",
+        "bytes": 39624,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 25,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x008c20 0x0000000000008c20 0x0000000000008c20 0x0003e0 0x0003e0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpciaccess.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libvgahw.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "xserver-xorg-core",
+    "version": "2:21.1.26-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xserver-xorg-core_21.1.26-1+bindnowtrial1_amd64.deb",
+    "sha256": "4f257899d8d16de6340f74624c0c31ad61c973ec0d21992003a7d40592343b20",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/bin/gtf",
+        "sha256": "7fd76fe81a4e4c5bce9bafe49895e2b9337f93708175adcc7edfa4d476c43177",
+        "bytes": 18680,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 14,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003d40 0x0000000000004d40 0x0000000000004d40 0x0002c0 0x0002c0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/Xorg",
+        "sha256": "8eb158f217cdb5f01cab10aa9edd72bff389f444b5d8d9fdab6248cbc19e171e",
+        "bytes": 2760784,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 478,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x292d50 0x0000000000293d50 0x0000000000293d50 0x0042b0 0x0042b0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libdbus-1.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libudev.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libselinux.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libnettle.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libunwind.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcvt.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpciaccess.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libdrm.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpixman-1.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXfont2.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXau.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsystemd.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxshmfence.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXdmcp.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libaudit.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/drivers/modesetting_drv.so",
+        "sha256": "c8caa9e5ba924e019fa418db2b9e32546ad885ff51307f0d729937bc786003b3",
+        "bytes": 125536,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 257,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x01cd50 0x000000000001dd50 0x000000000001dd50 0x0012b0 0x0012b0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libudev.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [modesetting_drv.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/extensions/libglx.so",
+        "sha256": "f0cca1293eaae07008ea4a33dcc7481c74dbb2a2cac4cf86cb35131c3534964b",
+        "bytes": 327776,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 390,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x04bab0 0x000000000004cab0 0x000000000004cab0 0x001550 0x001550 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libGL.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libglx.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/input/inputtest_drv.so",
+        "sha256": "4e69f499981b30c9231e36d20cb2521d8e1ebb8aadb1707d61b458d215bf6aa3",
+        "bytes": 31016,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 63,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x006bb8 0x0000000000006bb8 0x0000000000006bb8 0x000448 0x000448 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [inputtest_drv.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/libexa.so",
+        "sha256": "8da34cd25a8d319c94978c6410c0570e7198f1960393740f90dba241d6864dad",
+        "bytes": 108816,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 61,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x019930 0x0000000000019930 0x0000000000019930 0x0006d0 0x0006d0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpixman-1.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libexa.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/libfbdevhw.so",
+        "sha256": "5bbfafaafd09d706dbc931a6aed7bb4651c70b227c52f478b54e7b74297f6697",
+        "bytes": 22656,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 27,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004ce0 0x0000000000005ce0 0x0000000000005ce0 0x000320 0x000320 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libfbdevhw.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/libglamoregl.so",
+        "sha256": "c7910c27377e31397d930662de6c29b8ee84d6ab11bbe0ffb5567f545e2898c5",
+        "bytes": 245176,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 149,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x039770 0x0000000000039770 0x0000000000039770 0x001890 0x001890 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgbm.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libepoxy.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libglamoregl.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/libint10.so",
+        "sha256": "10f5b55d08e769bb70d1edcc6cefd74b2835e6d0e4147b1fc0f0450842ad03b6",
+        "bytes": 170376,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 57,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0278b0 0x00000000000288b0 0x00000000000288b0 0x000750 0x000750 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpciaccess.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libint10.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/libshadow.so",
+        "sha256": "ba5ca82e348b88d6b544f54a4305a231cc2b38f1feab78556f03c0d6cb7d11a2",
+        "bytes": 43136,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 14,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x009d48 0x000000000000ad48 0x000000000000ad48 0x0002b8 0x0002b8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libshadow.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/libshadowfb.so",
+        "sha256": "f826004b2e66e4508205e693a538e48e994819e4833e2816b60ae791871b8d9f",
+        "bytes": 14464,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 9,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d70 0x0000000000003d70 0x0000000000003d70 0x000290 0x000290 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libshadowfb.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/libvgahw.so",
+        "sha256": "7988571225f0d84c90bee7392562d743bba6a91fc5b2121a0a5a7c1348b849cd",
+        "bytes": 39920,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 25,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x008c20 0x0000000000008c20 0x0000000000008c20 0x0003e0 0x0003e0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpciaccess.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libvgahw.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/xorg/modules/libwfb.so",
+        "sha256": "dbd13112c0e38390452e3f4a3e2847d30a96818e7efdf9391b97ad6c51d51cfd",
+        "bytes": 145616,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 80,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0228b0 0x00000000000228b0 0x00000000000228b0 0x000750 0x000750 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpixman-1.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libwfb.so]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "xserver-xorg-dev",
+    "version": "2:21.1.26-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xserver-xorg-dev_21.1.26-1+bindnowtrial1_amd64.deb",
+    "sha256": "ffda10571177ccd69948247d3f55c5189f3197de98eed475cb439e097ac07bde",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "xserver-xorg-legacy-dbgsym",
+    "version": "2:21.1.26-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xserver-xorg-legacy-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb",
+    "sha256": "ff90221ba20a6d85d8118a086fefcadae4e1994519b848297f141be141d8a124",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/e6/2acd8cf8672b26e7f5752453fcc63d0ed03d9b.debug",
+        "sha256": "951fe045446d9b5d4341f24782cd787783821ce002a20a49cbaf5bdd1016b9f4",
+        "bytes": 17096,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001d08 0x0000000000003d08 0x0000000000003d08 0x000000 0x0002f8 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "xserver-xorg-legacy",
+    "version": "2:21.1.26-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xserver-xorg-legacy_21.1.26-1+bindnowtrial1_amd64.deb",
+    "sha256": "109209f4f96f6e5816b0f95a616d3074e66a64773e33874bb7450028f736d5cd",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/xorg/Xorg.wrap",
+        "sha256": "6d9955cdbcb421dd1211e33710139c5e06299f02fa98f770992e277e026cd275",
+        "bytes": 14416,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 23,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d08 0x0000000000003d08 0x0000000000003d08 0x0002f8 0x0002f8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "xvfb-dbgsym",
+    "version": "2:21.1.26-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xvfb-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb",
+    "sha256": "395306bc7234d97775159fc863846545942ff4647acb01fceb2d8d429fa331f7",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/31/3f4a77e2b0648c755aa1b26ec287abc4586f23.debug",
+        "sha256": "d3656c23a660bb8a741954f751d67c569ad198fc77ff16b900c2abf989e553de",
+        "bytes": 4090456,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0609d0 0x000000000021c9d0 0x000000000021c9d0 0x000000 0x003630 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "xvfb",
+    "version": "2:21.1.26-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xvfb_21.1.26-1+bindnowtrial1_amd64.deb",
+    "sha256": "3e271bc600872f1b17546767df053f4ce5352e4ce1065958956a25c28c9aaef3",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/bin/Xvfb",
+        "sha256": "b20664edc17be047064ef98b2d4c502a6b7e24062f258cf46853a67503218b86",
+        "bytes": 2265488,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 654,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x21c9d0 0x000000000021c9d0 0x000000000021c9d0 0x003630 0x003630 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libselinux.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libnettle.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libunwind.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libGL.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpixman-1.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXfont2.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXau.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsystemd.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXdmcp.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libaudit.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      }
+    ]
+  }
+]

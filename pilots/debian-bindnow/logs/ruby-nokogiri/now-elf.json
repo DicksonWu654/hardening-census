@@ -1,0 +1,61 @@
+[
+  {
+    "package": "ruby-nokogiri-dbgsym",
+    "version": "1.19.7+dfsg-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "ruby-nokogiri-dbgsym_1.19.7+dfsg-1+bindnowtrial1_amd64.deb",
+    "sha256": "0aba6ed7dc9dcc233f3d3130d4bea8f0a7187004fbc311f3e029b26d237e1e0f",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/4f/c7be49fd9720a1e499398fdb7a0a9423a5cc73.debug",
+        "sha256": "0b5d3474cb1e8782a490e29829439e2837773de11eadb828f2b28b5f2af9f969",
+        "bytes": 652848,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000390 0x0000000000080390 0x0000000000080390 0x000000 0x003c70 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "ruby-nokogiri",
+    "version": "1.19.7+dfsg-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "ruby-nokogiri_1.19.7+dfsg-1+bindnowtrial1_amd64.deb",
+    "sha256": "fe30a52779215a4a8501339431bc83b5ab6cf9ec9c9fdad4c7347dfeedb005e4",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/rubygems-integration/3.3.0/extensions/x86_64-linux-gnu/3.3.0/nokogiri-1.19.7/nokogiri/nokogiri.so",
+        "sha256": "3693e9761df0fdffdbb0e5f99dde7bb30d84c008aacb88b1e0351fe7b2989074",
+        "bytes": 538544,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 470,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x07f390 0x0000000000080390 0x0000000000080390 0x003c70 0x003c70 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libruby-3.3.so.3.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libexslt.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxslt.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxml2.so.16]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libz.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

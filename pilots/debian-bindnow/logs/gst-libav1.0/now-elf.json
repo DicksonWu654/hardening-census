@@ -1,0 +1,67 @@
+[
+  {
+    "package": "gstreamer1.0-libav-dbgsym",
+    "version": "1.28.10-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "gstreamer1.0-libav-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb",
+    "sha256": "a01163923f4ec84a8db3649a1dccae2be6be4a02e07d7c4692713b45f8427eca",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/c0/2885644f1d64a5b208b909d49223226d135bd0.debug",
+        "sha256": "dccabcd1590a8d4ed325a256db3ed9dec6e8490f995fb184b09e6043fa4fa9da",
+        "bytes": 339904,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0011d0 0x00000000000441d0 0x00000000000441d0 0x000000 0x001e30 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "gstreamer1.0-libav",
+    "version": "1.28.10-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "gstreamer1.0-libav_1.28.10-1+bindnowtrial1_amd64.deb",
+    "sha256": "4926ae0e3541d629a46e6181ed71949a83d4122f54c860288bec991c28d8cf4b",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/gstreamer-1.0/libgstlibav.so",
+        "sha256": "291ab087ecca84ebb89748b83a9ca9fd1e7c2fe2346e8ac108f41129c1b9893b",
+        "bytes": 289504,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 550,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0441d0 0x00000000000441d0 0x00000000000441d0 0x001e30 0x001e30 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libavcodec.so.63]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libavfilter.so.12]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libavformat.so.63]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libavutil.so.61]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstreamer-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstbase-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstvideo-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstaudio-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstpbutils-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libgstlibav.so]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW NODELETE"
+        ]
+      }
+    ]
+  }
+]

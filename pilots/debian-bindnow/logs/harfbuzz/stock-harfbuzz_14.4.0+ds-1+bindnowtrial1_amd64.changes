@@ -1,0 +1,100 @@
+Format: 1.8
+Date: Mon, 02 Nov 2026 12:11:50 +0100
+Source: harfbuzz
+Binary: gir1.2-harfbuzz-0.0 libharfbuzz-bin libharfbuzz-bin-dbgsym libharfbuzz-cairo0 libharfbuzz-cairo0-dbgsym libharfbuzz-dev libharfbuzz-doc libharfbuzz-gobject0 libharfbuzz-gobject0-dbgsym libharfbuzz-gpu0 libharfbuzz-gpu0-dbgsym libharfbuzz-icu0 libharfbuzz-icu0-dbgsym libharfbuzz-raster0 libharfbuzz-raster0-dbgsym libharfbuzz-subset0 libharfbuzz-subset0-dbgsym libharfbuzz-vector0 libharfbuzz-vector0-dbgsym libharfbuzz0-udeb libharfbuzz0b libharfbuzz0b-dbgsym
+Architecture: amd64 all
+Version: 14.4.0+ds-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian freedesktop.org maintainers <pkg-freedesktop-maintainers@lists.alioth.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ gir1.2-harfbuzz-0.0 - OpenType text shaping engine (GObject introspection data)
+ libharfbuzz-bin - OpenType text shaping engine (utility)
+ libharfbuzz-cairo0 - OpenType text shaping engine Cairo backend
+ libharfbuzz-dev - Development files for OpenType text shaping engine
+ libharfbuzz-doc - Documentation files for the HarfBuzz library
+ libharfbuzz-gobject0 - OpenType text shaping engine (GObject library)
+ libharfbuzz-gpu0 - OpenType text shaping engine (GPU rasterization library)
+ libharfbuzz-icu0 - OpenType text shaping engine ICU backend
+ libharfbuzz-raster0 - OpenType text shaping engine (raster library)
+ libharfbuzz-subset0 - OpenType text shaping engine (subset library)
+ libharfbuzz-vector0 - OpenType text shaping engine (vector library)
+ libharfbuzz0-udeb - OpenType text shaping engine (udeb)
+ libharfbuzz0b - OpenType text shaping engine (shared library)
+Changes:
+ harfbuzz (14.4.0+ds-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 89a15a7df013b6194c365d9f74b033533840d684 44012 gir1.2-harfbuzz-0.0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 26d5ef3204b203e32910bfa5853e31432f9ea6c2 17375 harfbuzz_14.4.0+ds-1+bindnowtrial1_amd64.buildinfo
+ cac598ab99074a7dc7f2750c113d89db78b013d2 940220 libharfbuzz-bin-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 0f1a466cce006528b0561419a6ed6a22643a5282 182456 libharfbuzz-bin_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ f3a9e6aeb98110bf088a2d40bcb4accc59f7b1ba 943424 libharfbuzz-cairo0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 2ebc6e545d13e06a632c711185f7bcaff9815400 28284 libharfbuzz-cairo0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ c9e9ad6f1da9b314b431d7b0bfe1c9eb3be32d5e 162536 libharfbuzz-dev_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ cfe3a806095c47ed39d87fbc81895cbe20292709 288796 libharfbuzz-doc_14.4.0+ds-1+bindnowtrial1_all.deb
+ be9ec4693604642f1bb7e0e7a64df97f27ca9010 35140 libharfbuzz-gobject0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 1aa136080934665625a3ceab254c8479ce3c6616 33024 libharfbuzz-gobject0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 8d7818138d20c720c5e61bc0e1c65cd69399b763 953188 libharfbuzz-gpu0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 2b6922e94a4a9f080cd714a94ca991b7731ad02e 49008 libharfbuzz-gpu0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 33f1633dd3d7ed38412ed8ca7bb61670ecb947e2 27588 libharfbuzz-icu0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 1df2958f1c0c0c3786ba3a2e69ea82d5175ef3d0 15092 libharfbuzz-icu0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 61d2725c83fe1698ca3edc0fe01dc30aadae534c 1033376 libharfbuzz-raster0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 10bcad93ff20e79937e77401e41395c4aae2902d 59108 libharfbuzz-raster0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 516c854bfd50260568aa48976065621c78e32758 21452136 libharfbuzz-subset0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 42ce8f5ca58b1e7742c40837b3bc3d7881dfa8a2 713964 libharfbuzz-subset0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ b8c730f6268ac5242953c26eee2354622063244c 1451008 libharfbuzz-vector0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ f865a9c017ecfe54b3b32f86baf3819f15c20e55 86588 libharfbuzz-vector0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ b1035aa9cba4f01660215c20902f1ae680eb443d 554612 libharfbuzz0-udeb_14.4.0+ds-1+bindnowtrial1_amd64.udeb
+ 08092652d41da793a2aacd2898860b17268f381a 15754232 libharfbuzz0b-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ c7e0349967a4e87cc9b7a2f7c07bc35625e2ca72 572712 libharfbuzz0b_14.4.0+ds-1+bindnowtrial1_amd64.deb
+Checksums-Sha256:
+ 64e50aa24f584d3302912baf9ba22d25bca9a415a631cfbfb85b5652c43beebe 44012 gir1.2-harfbuzz-0.0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ fad82ce0a98f8c87a78bd952b52518642fddf521d22130af8750fbb25aaaa092 17375 harfbuzz_14.4.0+ds-1+bindnowtrial1_amd64.buildinfo
+ 2a3a2105f1b7b422ab12b448113d3a2133fa94c9a08bc3101c633d70aec576a5 940220 libharfbuzz-bin-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 02cd3b0bf107e84c1e06f0139a49299f02963dd6e54a1141721a7b33927cc5c1 182456 libharfbuzz-bin_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 23a8d261aa7034313ea8efdb6ed4fa9417acd049ff7dddf6d5f0a5e241a6cfa6 943424 libharfbuzz-cairo0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ f3643e86cf904ef683920d9d562921c5314d08ce4b93dec6fe289b3cd98d782b 28284 libharfbuzz-cairo0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ e0f9a482b24cbfaaaec54a7d5e38405ba7aa5e5e0e2e1dea7efcbd4b5c80bc07 162536 libharfbuzz-dev_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ c04a2aeaa5379af1e9366586aebaafc5e71d80ddef7f772371de45fd3a449049 288796 libharfbuzz-doc_14.4.0+ds-1+bindnowtrial1_all.deb
+ 643e7b98c7db115b7c4075746958b95831bed10e7512a742a0824aef845c12f9 35140 libharfbuzz-gobject0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 0481aefb4ea55be196eeea8526d0f940995a0a61f0dc292fd4890d19a3bf5022 33024 libharfbuzz-gobject0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 3993920c4de758c677131c093bfa122fc9856395fd7e4827086aa5d70ee8a78b 953188 libharfbuzz-gpu0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 7a541a7e5e0ad3e423490355d76f0e64c2e5833742276f0228a834ec59623a2e 49008 libharfbuzz-gpu0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 69dceae39f9f490af83d5521a028e41752795241f05e256fbb66342ffcb30284 27588 libharfbuzz-icu0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 3ede8c3a02bdcd4e1b86d210cf8aef08f09bdbfcb06db55dde38af7151d8aa56 15092 libharfbuzz-icu0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ e2715a8d6e40d11f71bddb93bbb7fa3c0b724e2c5fd6553747c1f1ecdc3b8805 1033376 libharfbuzz-raster0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 91065aa1fdd08ba3c1f8e514a5091d9608152d24ea02c8532b4f0115dac7a973 59108 libharfbuzz-raster0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ f718d2821d39cb8b60c1ead763282af2c67bc476597dd0c15e93e49f5eae7038 21452136 libharfbuzz-subset0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ c2f09c62c0972c6bf60f191445c7803d158a89f71ec039f95655dbb45813438e 713964 libharfbuzz-subset0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 1b3a98d7dab6f2f94df57c7b286315d7ef43ea64b3f49a6465c45415e494223a 1451008 libharfbuzz-vector0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 996b90d661b2973643c1d028375fe43542db7dd913adc3428aef9be33ef8da06 86588 libharfbuzz-vector0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 48335b305e4d64b701d87d9cf47243d22df1a1a57e0a20784f2a9c344868cd44 554612 libharfbuzz0-udeb_14.4.0+ds-1+bindnowtrial1_amd64.udeb
+ 6c7af9aaeb4c6b5cdf662794471cdca39903ed058bec3ea81e3ceecad86872ba 15754232 libharfbuzz0b-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 2f78a3d806676d0e3cf650836259d6fe7df7e19ea6ecd87b755d63bee4d002a4 572712 libharfbuzz0b_14.4.0+ds-1+bindnowtrial1_amd64.deb
+Files:
+ fced52fae29c7ea80bc99bf9307d8205 44012 introspection optional gir1.2-harfbuzz-0.0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 521816d4621aa224e2cf4d4d926e4d8f 17375 libs optional harfbuzz_14.4.0+ds-1+bindnowtrial1_amd64.buildinfo
+ 10fb00c76e72cfb2a3613814a4e3f25a 940220 debug optional libharfbuzz-bin-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 07b3ae3ce277338a9de3d8c77afc578b 182456 utils optional libharfbuzz-bin_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 3f50b4d475d394b9c8c4eda3fac2c45e 943424 debug optional libharfbuzz-cairo0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 42c6e45b20a548248c459432a01fabc5 28284 libs optional libharfbuzz-cairo0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 31a1a38176bcd4988d429e1c7083f025 162536 libdevel optional libharfbuzz-dev_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 7bcedbb62fa9e1152afdbad2cc105be8 288796 doc optional libharfbuzz-doc_14.4.0+ds-1+bindnowtrial1_all.deb
+ 501cc4b70b2dea7bbf3d670bbbb28df0 35140 debug optional libharfbuzz-gobject0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 6760630d9c479b56644f034c13cfa160 33024 libs optional libharfbuzz-gobject0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 4d74b019d569f687d522e335ac9a60b4 953188 debug optional libharfbuzz-gpu0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 9be2268cc01932044abad0a01ebdd2f1 49008 libs optional libharfbuzz-gpu0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 5c45141c80ed67cafcda2b510535dace 27588 debug optional libharfbuzz-icu0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 2003f5a529cad70e714ccf59b5d9a89c 15092 libs optional libharfbuzz-icu0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ ed827afa2b9fbe3df5577a215efac2dc 1033376 debug optional libharfbuzz-raster0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 8121342a46831bb2cc3588bdf0cd1d87 59108 libs optional libharfbuzz-raster0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 053c7182f33619ca646281542ff399f7 21452136 debug optional libharfbuzz-subset0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 5032ae23e6574f2e1541649ff6689273 713964 libs optional libharfbuzz-subset0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 0e136d7117c1f12e4c8e2323f9e07c4b 1451008 debug optional libharfbuzz-vector0-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 3baafbc886b102fc0bc7a916dbcb9968 86588 libs optional libharfbuzz-vector0_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ a50762d704afcd99a1f04e87940b5b8e 554612 debian-installer optional libharfbuzz0-udeb_14.4.0+ds-1+bindnowtrial1_amd64.udeb
+ 97ea02c05a52fd34525f91206e05d716 15754232 debug optional libharfbuzz0b-dbgsym_14.4.0+ds-1+bindnowtrial1_amd64.deb
+ 8dcff4efa987dc09c818a0d09b7b3c72 572712 libs optional libharfbuzz0b_14.4.0+ds-1+bindnowtrial1_amd64.deb

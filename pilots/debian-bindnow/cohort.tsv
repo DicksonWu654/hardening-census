@@ -1,0 +1,59 @@
+source	family	install	probe
+libxss	X11	libxss1	x11-display
+libxxf86vm	X11	libxxf86vm1	x11
+libpciaccess	X11	libpciaccess0	pci
+pyyaml	Python	python3-yaml	pyyaml
+p11-kit	PKCS11	p11-kit p11-kit-modules	p11-kit
+pam	PAM	libpam0g libpam-modules libpam-modules-bin libpam-runtime	pam
+gstreamer1.0	GStreamer	gstreamer1.0-tools	gst
+gst-plugins-base1.0	GStreamer	gstreamer1.0-plugins-base gstreamer1.0-alsa gstreamer1.0-x gstreamer1.0-gl	gst
+gst-plugins-good1.0	GStreamer	gstreamer1.0-plugins-good gstreamer1.0-pulseaudio gstreamer1.0-gtk3 gstreamer1.0-qt6	gst
+gdk-pixbuf	Image	libgdk-pixbuf-2.0-0 libgdk-pixbuf2.0-bin	pixbuf
+cyrus-sasl2	SASL	sasl2-bin libsasl2-modules libsasl2-modules-db libsasl2-modules-ldap libsasl2-modules-otp libsasl2-modules-sql libsasl2-modules-gssapi-mit	sasl
+opensc	PKCS11	opensc opensc-pkcs11	opensc
+nss	NSS	libnss3 libnss3-tools	nss
+glib2.0	GIO	libglib2.0-0t64 libglib2.0-bin	gio
+glib-networking	GIO	glib-networking	glib-networking
+imagemagick	Image	imagemagick-7.q16 libmagickcore-7.q16-10-extra	imagemagick
+xorg-server	Xorg	xserver-xorg-core xvfb	xorg
+xserver-xorg-video-dummy	Xorg	xserver-xorg-video-dummy	xorg
+libx11	X11	libx11-6 libx11-xcb1	x11-display
+libxext	X11	libxext6	x11
+libxrender	X11	libxrender1	x11
+libxrandr	X11	libxrandr2	x11-display
+libxfixes	X11	libxfixes3	x11
+libxi	X11	libxi6	x11
+libxinerama	X11	libxinerama1	x11
+libxcursor	X11	libxcursor1	x11
+libxdamage	X11	libxdamage1	x11
+libxcomposite	X11	libxcomposite1	x11
+libxkbcommon	X11	libxkbcommon0 libxkbcommon-x11-0 libxkbcommon-tools	x11
+libxpm	X11	libxpm4 xpmutils	x11
+xcb-util-wm	X11	libxcb-icccm4 libxcb-ewmh2	x11
+nss-mdns	NSS	libnss-mdns	mdns
+nss-wrapper	NSS	libnss-wrapper	nss-wrapper
+pam-p11	PAM	libpam-p11	pam-p11
+pam-ssh-agent-auth	PAM	libpam-ssh-agent-auth	pam-ssh-agent-auth
+libpam-krb5	PAM	libpam-krb5	pam-krb5
+softhsm2	PKCS11	softhsm2 libsofthsm2	softhsm
+libp11	PKCS11	libp11-3t64 libengine-pkcs11-openssl	libp11
+gst-plugins-ugly1.0	GStreamer	gstreamer1.0-plugins-ugly	gst
+gst-libav1.0	GStreamer	gstreamer1.0-libav	gst
+python-cffi	Python	python3-cffi python3-cffi-backend	cffi
+python-psutil	Python	python3-psutil	psutil
+pillow	Python	python3-pil	pillow
+lxml	Python	python3-lxml	lxml
+libxml-libxml-perl	Perl	libxml-libxml-perl	perl-xml
+libdbi-perl	Perl	libdbi-perl	perl-dbi
+libdbd-sqlite3-perl	Perl	libdbd-sqlite3-perl	perl-sqlite
+libnet-ssleay-perl	Perl	libnet-ssleay-perl	perl-ssl
+libhtml-parser-perl	Perl	libhtml-parser-perl	perl-html
+ruby-nokogiri	Ruby	ruby-nokogiri	nokogiri
+ruby-ffi	Ruby	ruby-ffi	ruby-ffi
+ruby-sqlite3	Ruby	ruby-sqlite3	ruby-sqlite
+zsh	Shell	zsh	zsh
+icu	Libraries	libicu78 icu-devtools	dlopen
+harfbuzz	Libraries	libharfbuzz0b libharfbuzz-bin	dlopen
+libxml2	Libraries	libxml2-16 libxml2-utils	dlopen
+libarchive	Libraries	libarchive13t64 libarchive-tools	dlopen
+sqlite3	Libraries	sqlite3 libsqlite3-ext-csv libsqlite3-ext-icu	sqlite

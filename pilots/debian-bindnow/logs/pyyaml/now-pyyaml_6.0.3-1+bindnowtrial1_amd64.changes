@@ -1,0 +1,28 @@
+Format: 1.8
+Date: Sun, 28 Dec 2025 00:52:19 +0100
+Source: pyyaml
+Binary: python3-yaml python3-yaml-dbgsym
+Architecture: amd64
+Version: 6.0.3-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ python3-yaml - YAML parser and emitter for Python3
+Changes:
+ pyyaml (6.0.3-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 29c72c7b40414822db7e07628ff5b247afe05a25 1000472 python3-yaml-dbgsym_6.0.3-1+bindnowtrial1_amd64.deb
+ 29ffe70b6ecd3239a46ea664cc8d34e021371410 167472 python3-yaml_6.0.3-1+bindnowtrial1_amd64.deb
+ 71c0941960828aaf4b3b9a40c60a8e83d9317440 6308 pyyaml_6.0.3-1+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ ed8104c66aae9a9df590510b328204929d2c45005af12b4af08a5a8a7f0fb13c 1000472 python3-yaml-dbgsym_6.0.3-1+bindnowtrial1_amd64.deb
+ b4c2f8fb78d0522e54e5399be4723ad3dd2977ba6091e981363d996093791915 167472 python3-yaml_6.0.3-1+bindnowtrial1_amd64.deb
+ f33cd8e8f98d44c40a0de10389d3c3c802c25564c736488bab7fec63d65bed86 6308 pyyaml_6.0.3-1+bindnowtrial1_amd64.buildinfo
+Files:
+ 2ba06cf09a5fb840c00ae8128d6c8725 1000472 debug optional python3-yaml-dbgsym_6.0.3-1+bindnowtrial1_amd64.deb
+ 261038fc7d1540296f6c9443f6517820 167472 python optional python3-yaml_6.0.3-1+bindnowtrial1_amd64.deb
+ 579e31de6de2bb80785fa375371135ce 6308 python optional pyyaml_6.0.3-1+bindnowtrial1_amd64.buildinfo

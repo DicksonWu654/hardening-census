@@ -1,0 +1,434 @@
+[
+  {
+    "package": "glib-networking-common",
+    "version": "2.90.0-2+bindnowtrial1",
+    "architecture": "all",
+    "deb": "glib-networking-common_2.90.0-2+bindnowtrial1_all.deb",
+    "sha256": "c3c880d7f012e991f94bd22dff3b3234b556ace610cacf0723dd60500d8dbd88",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "glib-networking-dbgsym",
+    "version": "2.90.0-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "glib-networking-dbgsym_2.90.0-2+bindnowtrial1_amd64.deb",
+    "sha256": "87a2c898463d46b2b42aa77f19758ffb0db3b26f194867ed0c704933a36fc3a1",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/8f/efa75567ed5a8b6ffe930b6421b5d59197bb09.debug",
+        "sha256": "7f906c03a05507b634b13c85cbcfa4f809729b6b10376e44d592691bda6c9541",
+        "bytes": 220016,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001170 0x0000000000020170 0x0000000000020170 0x000000 0x000e90 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/ef/4ae95769d925326a39e9a2ddb593cad7166d62.debug",
+        "sha256": "99513a65ff0dd41692ec10ead7d8a5136b3a10888c9f7cce45c3172c159a8138",
+        "bytes": 18768,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000c10 0x0000000000004c10 0x0000000000004c10 0x000000 0x0003f0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/f8/8fadfc22bf7ab6cde6bc7d64b137fd78143eaf.debug",
+        "sha256": "ac511d2f435770844a2d7d91da05f517a2c2387ff3df72775768c384acb7c09b",
+        "bytes": 23856,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000ba8 0x0000000000005ba8 0x0000000000005ba8 0x000000 0x000458 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "glib-networking-services-dbgsym",
+    "version": "2.90.0-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "glib-networking-services-dbgsym_2.90.0-2+bindnowtrial1_amd64.deb",
+    "sha256": "cd12c17f5b917ecc1ad92585e80c7545faacab4cae25e38ad4f6d1b6de9091e5",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/13/7bbf029fc887b43fa89ba282b532fad69915eb.debug",
+        "sha256": "2e8f7e49e84267717619a2282773cfacf2668de603dec00f58cdf21cb786f97e",
+        "bytes": 28160,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001b10 0x0000000000004b10 0x0000000000004b10 0x000000 0x0004f0 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "glib-networking-services",
+    "version": "2.90.0-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "glib-networking-services_2.90.0-2+bindnowtrial1_amd64.deb",
+    "sha256": "c43c0af988b13619bf1c649185963595e68d35f61e7009045e7ab707de619cf8",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/libexec/glib-pacrunner",
+        "sha256": "b6c4a8817505f6db007161ed518d375e5ffc93596f2b2ff899f48bcea3db32bf",
+        "bytes": 18584,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 58,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003b10 0x0000000000004b10 0x0000000000004b10 0x0004f0 0x0004f0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgio-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libproxy.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "glib-networking-tests-dbgsym",
+    "version": "2.90.0-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "glib-networking-tests-dbgsym_2.90.0-2+bindnowtrial1_amd64.deb",
+    "sha256": "82b92684adc374a2d5067bcb3e2c44ffddaadaf64d4dc3871287ff3933b4e24e",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/23/cdb84d51585ca93b90f844f356fc1df26e77ed.debug",
+        "sha256": "afd1969663563640ca2e7503228db4258f14411aaba87589df5041ad82af0100",
+        "bytes": 28976,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002c38 0x0000000000006c38 0x0000000000006c38 0x000000 0x0003c8 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/38/94eb4e03bfe9a4378be4fe8ddeb2ddf311e95a.debug",
+        "sha256": "68a5e1d3136127670c10f9c2143aa8bf19d21baa241e5d99e48f7f37e44621c9",
+        "bytes": 108792,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x006888 0x0000000000017888 0x0000000000017888 0x000000 0x000778 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/3b/17911a8aea4c2678c0014c034fb1bc4c51428c.debug",
+        "sha256": "0a185ad4705ba435103914702786670b8a5ba3842c8e729741fd38f4449b4e32",
+        "bytes": 47064,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003b40 0x000000000000ab40 0x000000000000ab40 0x000000 0x0004c0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/ae/f41ac9551644e4cb05d52497a4a6acad3c3c1f.debug",
+        "sha256": "95d2f1f746db384f5e3ac5553328ac83fe77869a22a05e612e667ffe8367a8b7",
+        "bytes": 20136,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0028d0 0x00000000000058d0 0x00000000000058d0 0x000000 0x000730 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/e6/fb00b6870192b5bc349bb8592cb213958dd3b9.debug",
+        "sha256": "dfae7c353c1fd5844ec8f1bbafd1f57b70a395d4badfeedccb66f22537d4827b",
+        "bytes": 41568,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000ce0 0x000000000000ace0 0x000000000000ace0 0x000000 0x000320 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/f8/3f57426542e8f214a11ba16b9c3fffae45ce2b.debug",
+        "sha256": "a14a32b113d9150f9f2c801380a44a4974d009cf33ff1ef0a67aaecf17daf81e",
+        "bytes": 20608,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002890 0x0000000000005890 0x0000000000005890 0x000000 0x000770 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "glib-networking-tests",
+    "version": "2.90.0-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "glib-networking-tests_2.90.0-2+bindnowtrial1_amd64.deb",
+    "sha256": "379e1697324382e2e61413b620b11e0ccd03254618625a961b56336b85103fd8",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/libexec/installed-tests/glib-networking/certificate-gnutls",
+        "sha256": "a552b966d1f21a1743565ab4abab7426b888a12b57beb460afb5591cac2116bf",
+        "bytes": 43088,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 69,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x009b40 0x000000000000ab40 0x000000000000ab40 0x0004c0 0x0004c0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgio-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgnutls.so.30]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/libexec/installed-tests/glib-networking/connection-gnutls",
+        "sha256": "0ac12e963a8d999d4628946145ff1d069808753a6af1ae0bcc83ced87d955b90",
+        "bytes": 96480,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 153,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x016888 0x0000000000017888 0x0000000000017888 0x000778 0x000778 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgio-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgnutls.so.30]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/libexec/installed-tests/glib-networking/environment-libproxy",
+        "sha256": "357d9bc51beeb9babf17544837a8a918ff962c9d8bda69562664ddfa8c029ed7",
+        "bytes": 26864,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 19,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0058d0 0x00000000000058d0 0x00000000000058d0 0x000730 0x000730 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgio-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/libexec/installed-tests/glib-networking/file-database-gnutls",
+        "sha256": "a884c370b0853dfaa632a5209b28f31a6c0a143d677b12f3ce1a7f9729d43709",
+        "bytes": 26704,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 42,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x005c38 0x0000000000006c38 0x0000000000006c38 0x0003c8 0x0003c8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgio-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/libexec/installed-tests/glib-networking/gnome",
+        "sha256": "e0e03b3cb39de129621f2bdb9913e9d4b2d6cc56d616f8a71cfdfc7daed79bbe",
+        "bytes": 26864,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 23,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x005890 0x0000000000005890 0x0000000000005890 0x000770 0x000770 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgio-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/libexec/installed-tests/glib-networking/mock-pkcs11.so",
+        "sha256": "4c7bd64ff7913e9efbdc4be36a015aea479c0175e8f990016fe2747058a15cfd",
+        "bytes": 45280,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 26,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x009ce0 0x000000000000ace0 0x000000000000ace0 0x000320 0x000320 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgnutls.so.30]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "glib-networking",
+    "version": "2.90.0-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "glib-networking_2.90.0-2+bindnowtrial1_amd64.deb",
+    "sha256": "35ff3fa1e25ff63d67d430686fd20232fa11570494c4a5007d112e06f50c3da1",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/gio/modules/libgiognomeproxy.so",
+        "sha256": "81fb4142ddaf654cac989555a1b892cb5dc2eb2f3d192ab649c16110c899b149",
+        "bytes": 22440,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 60,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004ba8 0x0000000000005ba8 0x0000000000005ba8 0x000458 0x000458 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgio-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/gio/modules/libgiognutls.so",
+        "sha256": "bddc6fe3e38a37ad82ef0eaf658b0bb737e059a6323d09fbad0c1e07d615f298",
+        "bytes": 137264,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 342,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x020170 0x0000000000020170 0x0000000000020170 0x000e90 0x000e90 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgio-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgnutls.so.30]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/gio/modules/libgiolibproxy.so",
+        "sha256": "36ba12c99ffa8711ac2146851d7be02302b320e06f62ae6bc7f41bb30a7e0061",
+        "bytes": 18344,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 44,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003c10 0x0000000000004c10 0x0000000000004c10 0x0003f0 0x0003f0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgio-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libproxy.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

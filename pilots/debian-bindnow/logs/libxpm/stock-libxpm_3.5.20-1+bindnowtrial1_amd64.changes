@@ -1,0 +1,39 @@
+Format: 1.8
+Date: Mon, 26 Oct 2026 20:00:13 +0100
+Source: libxpm
+Binary: libxpm-dev libxpm4 libxpm4-dbgsym xpmutils xpmutils-dbgsym
+Architecture: amd64
+Version: 1:3.5.20-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libxpm-dev - X11 pixmap library (development headers)
+ libxpm4    - X11 pixmap library
+ xpmutils   - X11 pixmap utilities
+Changes:
+ libxpm (1:3.5.20-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 55b176a7752f797ff49fe6e15d8525a5568ee7b8 133744 libxpm-dev_3.5.20-1+bindnowtrial1_amd64.deb
+ d0d4843718924bf90ce693ec384a6e9ae00d111d 107656 libxpm4-dbgsym_3.5.20-1+bindnowtrial1_amd64.deb
+ 24b52d04a525c4a3e210c2789d3ec63f6fa77b82 60008 libxpm4_3.5.20-1+bindnowtrial1_amd64.deb
+ 94247dbf0adc999763b87362f1fdbcce09e0be41 6652 libxpm_3.5.20-1+bindnowtrial1_amd64.buildinfo
+ ce584cf703e0b56cb12b75e52869710a2b036272 55184 xpmutils-dbgsym_3.5.20-1+bindnowtrial1_amd64.deb
+ 50be90e9cfc61b8a8c35241b7cf92e4f1cfc050b 49048 xpmutils_3.5.20-1+bindnowtrial1_amd64.deb
+Checksums-Sha256:
+ 621c0b14e9b3bd5dab90ecf248c9440750303605c8cd837bde13fcf40f111beb 133744 libxpm-dev_3.5.20-1+bindnowtrial1_amd64.deb
+ 10010e4ac0a9b8e2cc298d1ae53ad0c373a374256c9243cc4f37f5fc2bd7cc25 107656 libxpm4-dbgsym_3.5.20-1+bindnowtrial1_amd64.deb
+ dbb22f525cb0527521d84970ac9f24fe3f9b347b946ea944c673d0e807d92e26 60008 libxpm4_3.5.20-1+bindnowtrial1_amd64.deb
+ cba7acc9e6a360e193124389ac26befab3dca63fea9700491956d972e8881749 6652 libxpm_3.5.20-1+bindnowtrial1_amd64.buildinfo
+ ee28d7d4fff1bf60f2e20a2783f874e2bb6f50f04f085e020facf8a78a284274 55184 xpmutils-dbgsym_3.5.20-1+bindnowtrial1_amd64.deb
+ 3e669f8df23a2ee2862232b8559599a9af1ec812f520d610891ca40be3fff56e 49048 xpmutils_3.5.20-1+bindnowtrial1_amd64.deb
+Files:
+ e9f1f6f34e20efd34e26905c91ee64e4 133744 libdevel optional libxpm-dev_3.5.20-1+bindnowtrial1_amd64.deb
+ 69da5451cba1f1857b05ada5a98dfd5e 107656 debug optional libxpm4-dbgsym_3.5.20-1+bindnowtrial1_amd64.deb
+ 5eb4bb5873b3779695d6854278bd0b08 60008 libs optional libxpm4_3.5.20-1+bindnowtrial1_amd64.deb
+ 2cc978a587f25abf141cb2aad4e70be6 6652 x11 optional libxpm_3.5.20-1+bindnowtrial1_amd64.buildinfo
+ 8bc92d3f44999377acadb1ae644791ac 55184 debug optional xpmutils-dbgsym_3.5.20-1+bindnowtrial1_amd64.deb
+ 646a25e3744bd9f74622264f5a237f52 49048 x11 optional xpmutils_3.5.20-1+bindnowtrial1_amd64.deb

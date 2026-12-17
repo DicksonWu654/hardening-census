@@ -1,0 +1,28 @@
+Format: 1.8
+Date: Fri, 04 Dec 2026 00:16:21 +0100
+Source: nss-mdns
+Binary: libnss-mdns libnss-mdns-dbgsym
+Architecture: amd64
+Version: 0.15.1-6+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libnss-mdns - NSS module for Multicast DNS name resolution
+Changes:
+ nss-mdns (0.15.1-6+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ bdef980e52b64aef0858db84c9b9855e3ff25e48 105180 libnss-mdns-dbgsym_0.15.1-6+bindnowtrial1_amd64.deb
+ 0372bd229dbfb758bb0e3cdd81439f60e3cd0246 20840 libnss-mdns_0.15.1-6+bindnowtrial1_amd64.deb
+ 09a973a8a975a41ceee0293127e053407042005d 5104 nss-mdns_0.15.1-6+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ e45d352458e8f6ebf7e4c5cc170b5b1ac565ab1c5e8c3f15d5c61659f65b7306 105180 libnss-mdns-dbgsym_0.15.1-6+bindnowtrial1_amd64.deb
+ a31d8bcefdc9483bc65f333045891c2ccbdf3e8246a7fd116d8f907c9a9f7ac3 20840 libnss-mdns_0.15.1-6+bindnowtrial1_amd64.deb
+ 3011370dd0c7eb1799a0f398ab0fc707ca6114d03796da4ab488fbc4657779fb 5104 nss-mdns_0.15.1-6+bindnowtrial1_amd64.buildinfo
+Files:
+ 99ac0102e5ba92d3f8aeacd72d045bf7 105180 debug optional libnss-mdns-dbgsym_0.15.1-6+bindnowtrial1_amd64.deb
+ d01b710d72d5aede2456839f486ba318 20840 admin optional libnss-mdns_0.15.1-6+bindnowtrial1_amd64.deb
+ 35a0646472efc16d9a71e12a7006814f 5104 admin optional nss-mdns_0.15.1-6+bindnowtrial1_amd64.buildinfo

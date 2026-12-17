@@ -1,0 +1,62 @@
+Format: 1.8
+Date: Thu, 17 Sep 2026 01:04:45 +0100
+Source: gdk-pixbuf
+Binary: gdk-pixbuf-tests gdk-pixbuf-tests-dbgsym gir1.2-gdkpixbuf-2.0 libgdk-pixbuf-2.0-0 libgdk-pixbuf-2.0-0-dbgsym libgdk-pixbuf-2.0-0-udeb libgdk-pixbuf-2.0-dev libgdk-pixbuf2.0-bin libgdk-pixbuf2.0-bin-dbgsym libgdk-pixbuf2.0-common libgdk-pixbuf2.0-doc
+Architecture: amd64 all
+Version: 2.44.8+dfsg-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ gdk-pixbuf-tests - installed tests for the GDK Pixbuf library
+ gir1.2-gdkpixbuf-2.0 - GDK Pixbuf library - GObject-Introspection
+ libgdk-pixbuf-2.0-0 - GDK Pixbuf library
+ libgdk-pixbuf-2.0-0-udeb - GDK Pixbuf library - minimal runtime (udeb)
+ libgdk-pixbuf-2.0-dev - GDK Pixbuf library (development files)
+ libgdk-pixbuf2.0-bin - GDK Pixbuf library (thumbnailer)
+ libgdk-pixbuf2.0-common - GDK Pixbuf library - data files
+ libgdk-pixbuf2.0-doc - GDK Pixbuf library (documentation)
+Changes:
+ gdk-pixbuf (2.44.8+dfsg-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ d226afdfa47ca2d353ba5c046e8ce99835f7fc5f 209436 gdk-pixbuf-tests-dbgsym_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ bba66a4ad00e008283f1781867220db47f6c8497 5232384 gdk-pixbuf-tests_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 426401236dc57fb420a46288e429bff800bb5b7b 12101 gdk-pixbuf_2.44.8+dfsg-1+bindnowtrial1_amd64.buildinfo
+ db12f0bf75401256a5ddb2ac252ee0c037cf8bd0 12664 gir1.2-gdkpixbuf-2.0_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ a0bc66b8f9e04a040649007c04c6263c07647622 249596 libgdk-pixbuf-2.0-0-dbgsym_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 7b0acb0e13a45dc1467de2b0e9611ae457fb19a7 371628 libgdk-pixbuf-2.0-0-udeb_2.44.8+dfsg-1+bindnowtrial1_amd64.udeb
+ add864db89524fdcf0afa4558171c7c0e895d33f 102928 libgdk-pixbuf-2.0-0_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 29d6aeb9efc740a997056816995113023ebadbc0 51192 libgdk-pixbuf-2.0-dev_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ f2e3e89de779f0a0cbf9b8595afed49b7a72a5b6 13684 libgdk-pixbuf2.0-bin-dbgsym_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ c594f70089023289d0fd3ed65b8ee88baf435504 14616 libgdk-pixbuf2.0-bin_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 235bf02e95b9028e716ae6fd50a25bbc308a2279 315532 libgdk-pixbuf2.0-common_2.44.8+dfsg-1+bindnowtrial1_all.deb
+ 960c2ebb8c109aae149780fb28b910980dff1aeb 269716 libgdk-pixbuf2.0-doc_2.44.8+dfsg-1+bindnowtrial1_all.deb
+Checksums-Sha256:
+ fa2c2c3f398c80046e3a53084ded5ffda6908cb3b9b3c1fc0842c9eb069fa4cd 209436 gdk-pixbuf-tests-dbgsym_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 42e1c4c84a241f6da7b34a74920ac6070f80d85c402d8a16d74e23c5d10e3d35 5232384 gdk-pixbuf-tests_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 74c2df6ad53ed74463a5fd5414c85e029fe25c54b1d8296e6c9c93420663407b 12101 gdk-pixbuf_2.44.8+dfsg-1+bindnowtrial1_amd64.buildinfo
+ 5ff3ccc7f5bebb87831584c54ea3929c58fee50f9ff4afd3f5032ee06b8d56a7 12664 gir1.2-gdkpixbuf-2.0_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 4e029772736f180fd4723ba049f512167696d63bb18f67fb21d72d9e450b7dea 249596 libgdk-pixbuf-2.0-0-dbgsym_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 336264b94fb48da6a97840d8c6c7c628e834e9043964c9a85842a8449c820372 371628 libgdk-pixbuf-2.0-0-udeb_2.44.8+dfsg-1+bindnowtrial1_amd64.udeb
+ e4f186f4bae8dfe4914d5c33e6b7804e871d370af967915669c76995c0e8fa7e 102928 libgdk-pixbuf-2.0-0_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 91d9ca22b69b1d04e6ee0c82ecec6e03225d614fee93fd2930909f30745f7fe6 51192 libgdk-pixbuf-2.0-dev_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 52d7559075356265b87112fd34b8888450edbbbc83ab9d81401c7ecfd4045398 13684 libgdk-pixbuf2.0-bin-dbgsym_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 6b5fe5866d112f4ef0c3c93a7b535dff7d6dcad70375fca8d8ea52a5c6eb836d 14616 libgdk-pixbuf2.0-bin_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 5133e9dfd41f311c39d8aba7c7ca4827468bdf783fd2d4dc98e7d98036c18c23 315532 libgdk-pixbuf2.0-common_2.44.8+dfsg-1+bindnowtrial1_all.deb
+ 442fe9ad09b138ef2b111b519983629ed689856ad9ce85722299289ecf46f234 269716 libgdk-pixbuf2.0-doc_2.44.8+dfsg-1+bindnowtrial1_all.deb
+Files:
+ f31237d4aae222954dc2bbac980c0d99 209436 debug optional gdk-pixbuf-tests-dbgsym_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ bfad325ad16ccc35c2a099506e0bb432 5232384 libs optional gdk-pixbuf-tests_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 1f85a9e7de55909675fb49e51ec4e8be 12101 libs optional gdk-pixbuf_2.44.8+dfsg-1+bindnowtrial1_amd64.buildinfo
+ f835b15d51125736d0b7c8e5e9fe09ff 12664 introspection optional gir1.2-gdkpixbuf-2.0_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 4813c4ba49248e030e4b7fb752272661 249596 debug optional libgdk-pixbuf-2.0-0-dbgsym_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 8cd081c064bb1d2db9b6ddba8aaf5560 371628 debian-installer optional libgdk-pixbuf-2.0-0-udeb_2.44.8+dfsg-1+bindnowtrial1_amd64.udeb
+ e4f680e670cd2d6f76eeba0529a5ae68 102928 libs optional libgdk-pixbuf-2.0-0_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 4a27e0797a38ec194df3de0f4ae7c750 51192 libdevel optional libgdk-pixbuf-2.0-dev_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 6ccbe9852fbd5b9b320ca3db98e9e364 13684 debug optional libgdk-pixbuf2.0-bin-dbgsym_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 299fd2de94a968923e6aa369acc864f9 14616 libs optional libgdk-pixbuf2.0-bin_2.44.8+dfsg-1+bindnowtrial1_amd64.deb
+ 1c577095c6a9c7c1e2dcec0fd6ece651 315532 libs optional libgdk-pixbuf2.0-common_2.44.8+dfsg-1+bindnowtrial1_all.deb
+ 17e4d776d83fcfc26c879be2ef265f9e 269716 doc optional libgdk-pixbuf2.0-doc_2.44.8+dfsg-1+bindnowtrial1_all.deb

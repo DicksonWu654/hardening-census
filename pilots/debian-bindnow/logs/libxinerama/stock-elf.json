@@ -1,0 +1,94 @@
+[
+  {
+    "package": "libxinerama-dev",
+    "version": "2:1.1.4-3+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxinerama-dev_1.1.4-3+bindnowtrial1_amd64.deb",
+    "sha256": "fb28b20588548b80acf32cdd6dc94fe363f660788ef633caba6254128498a891",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libxinerama1-dbgsym",
+    "version": "2:1.1.4-3+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxinerama1-dbgsym_1.1.4-3+bindnowtrial1_amd64.deb",
+    "sha256": "b09134b33c1761f3b659c89d2c048af45244dd0a1321e104f2cdb588720e78e2",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/b0/8330cd6a11c61e1bb70ac7fc6859bbe85aaaaf.debug",
+        "sha256": "0de42abb2d32299552e8081e417aa1da254bbfb8febcf0c3076a92dbc978ba04",
+        "bytes": 23256,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000dc8 0x0000000000003dc8 0x0000000000003dc8 0x000000 0x000238 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxinerama1-udeb",
+    "version": "2:1.1.4-3+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxinerama1-udeb_1.1.4-3+bindnowtrial1_amd64.udeb",
+    "sha256": "963178f3d3285ea20bd8b255038210a569251ddea6b7964935a01a7b67e920f6",
+    "kind": "installer",
+    "elf": [
+      {
+        "path": "/usr/lib/libXinerama.so.1.0.0",
+        "sha256": "63f6f988ff4bd61e8134139b9ae141485b7d2c1b4e7f90b3ca0ae9c9a32338dc",
+        "bytes": 14360,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 13,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002dc8 0x0000000000003dc8 0x0000000000003dc8 0x000238 0x000238 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXext.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libXinerama.so.1]"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxinerama1",
+    "version": "2:1.1.4-3+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxinerama1_1.1.4-3+bindnowtrial1_amd64.deb",
+    "sha256": "811207d0f64e2ed4c1b9b704201996976a8bf1e98b5beba6f846d916741ad295",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libXinerama.so.1.0.0",
+        "sha256": "1bf452cb188e33ec6424f020ef1adec4f51621c61e291268a4c854903ff08db3",
+        "bytes": 14496,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 13,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002dc8 0x0000000000003dc8 0x0000000000003dc8 0x000238 0x000238 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXext.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libXinerama.so.1]"
+        ]
+      }
+    ]
+  }
+]

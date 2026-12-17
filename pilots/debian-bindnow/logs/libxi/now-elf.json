@@ -1,0 +1,98 @@
+[
+  {
+    "package": "libxi-dev",
+    "version": "2:1.8.4-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxi-dev_1.8.4-1+bindnowtrial1_amd64.deb",
+    "sha256": "344af7c39c6925ecde54ea9678e2903fa76ee9715273c8d0e379e4e8d12f0ddc",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libxi6-dbgsym",
+    "version": "2:1.8.4-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxi6-dbgsym_1.8.4-1+bindnowtrial1_amd64.deb",
+    "sha256": "ae68d110222a4b43228a811899ddda3585de3c7e78848c28209e54c9ed4c2b9f",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/bf/eb7aa741644ec4e57d26e85d53aa12bc552a2e.debug",
+        "sha256": "72ff4b3dc3dca90b156b63d68fd6c3e48f157b28903502046b7812d322948945",
+        "bytes": 129176,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000c50 0x0000000000012c50 0x0000000000012c50 0x000000 0x0003b0 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxi6-udeb",
+    "version": "2:1.8.4-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxi6-udeb_1.8.4-1+bindnowtrial1_amd64.udeb",
+    "sha256": "e57dc71af17123d18d8d69088033e30892e6d327d5a18584fc8666eaf385ad66",
+    "kind": "installer",
+    "elf": [
+      {
+        "path": "/usr/lib/libXi.so.6.1.0",
+        "sha256": "ca23c42843ea33687a1b58425306d5997bf2651f7c0eb0d29eb4ddb61f177a60",
+        "bytes": 75672,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 35,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x011c50 0x0000000000012c50 0x0000000000012c50 0x0003b0 0x0003b0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXext.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libXi.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxi6",
+    "version": "2:1.8.4-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxi6_1.8.4-1+bindnowtrial1_amd64.deb",
+    "sha256": "7c45dc7bc0b06cb601ab5521662fa36dd07f419b2c8762876aef53dc192f0fc8",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libXi.so.6.1.0",
+        "sha256": "48858b2e96f63882b34dddd08e17a991637808266e870d4488295149f949b850",
+        "bytes": 75800,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 35,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x011c50 0x0000000000012c50 0x0000000000012c50 0x0003b0 0x0003b0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXext.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libXi.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

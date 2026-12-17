@@ -1,0 +1,37 @@
+Format: 1.8
+Date: Mon, 26 Oct 2026 21:31:15 +0100
+Source: libxrender
+Binary: libxrender-dev libxrender1 libxrender1-dbgsym libxrender1-udeb
+Architecture: amd64
+Version: 1:0.9.13-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libxrender-dev - X Rendering Extension client library (development files)
+ libxrender1 - X Rendering Extension client library
+ libxrender1-udeb - X Rendering Extension client library (udeb)
+Changes:
+ libxrender (1:0.9.13-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 4e0d78ac02ac0b3bdc9d56614d63ee49162c8b78 40180 libxrender-dev_0.9.13-1+bindnowtrial1_amd64.deb
+ 5cdb88da301facc88cfffbf49c228fd22a3731ae 62496 libxrender1-dbgsym_0.9.13-1+bindnowtrial1_amd64.deb
+ b4eb172baf466076e2fdc5a771cafad3b90ad85a 17016 libxrender1-udeb_0.9.13-1+bindnowtrial1_amd64.udeb
+ bc71bdda126fc245e09b3d1e402ded811c7b1717 28956 libxrender1_0.9.13-1+bindnowtrial1_amd64.deb
+ ac4e7e8e7fc64e7de826ea4e063e0e5053ed5d10 6031 libxrender_0.9.13-1+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ 85beceb3d48aa1159ee857cb3d95dc269951a711b9573331ad200e925b544499 40180 libxrender-dev_0.9.13-1+bindnowtrial1_amd64.deb
+ d4b193954fb8601387e4f763609c0cd58901f84af52a940b8ff56528614640a6 62496 libxrender1-dbgsym_0.9.13-1+bindnowtrial1_amd64.deb
+ 23b613d6c4ca8bc97823f189cc48eca5d255790810d515b0112d8d45aa8255de 17016 libxrender1-udeb_0.9.13-1+bindnowtrial1_amd64.udeb
+ cefb0e938aa2a8ac249086fa672ab9354d813c6a4ac8c38034c1e593ad94d3aa 28956 libxrender1_0.9.13-1+bindnowtrial1_amd64.deb
+ 831c37c8a5b2dc627ed3030e84b4e49e62e514b7e94fc3ef57dc6358e16d04a6 6031 libxrender_0.9.13-1+bindnowtrial1_amd64.buildinfo
+Files:
+ 9647c337c6c5b1058ac383ff8f211593 40180 libdevel optional libxrender-dev_0.9.13-1+bindnowtrial1_amd64.deb
+ 6b86519def0f31c418347e7cdbab65ba 62496 debug optional libxrender1-dbgsym_0.9.13-1+bindnowtrial1_amd64.deb
+ 77110882fc487c0ee44b3c4700380ced 17016 debian-installer optional libxrender1-udeb_0.9.13-1+bindnowtrial1_amd64.udeb
+ d7363342c686825271aa5c1ed5e3f37e 28956 libs optional libxrender1_0.9.13-1+bindnowtrial1_amd64.deb
+ 29ad848ba594954d3dbf85bf9a7cad41 6031 x11 optional libxrender_0.9.13-1+bindnowtrial1_amd64.buildinfo
+Package-Type: udeb

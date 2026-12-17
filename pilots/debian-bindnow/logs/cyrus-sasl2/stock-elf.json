@@ -1,0 +1,1124 @@
+[
+  {
+    "package": "cyrus-sasl2-doc",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "all",
+    "deb": "cyrus-sasl2-doc_2.1.28+dfsg1-13+bindnowtrial1_all.deb",
+    "sha256": "870f0a476a7ab958f0fbd31828e521d09345ad8bac27606a16e34052af9c5c02",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libsasl2-2-dbgsym",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsasl2-2-dbgsym_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "e3c90d0688608ca99b5e0cc5c3af745ad7ad4ee42483c4d269d500b5ad822997",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/c6/f9e9f3de5665bffaae46eed2ad5ceff1adc67b.debug",
+        "sha256": "21ac748bc8df795f6587bc0c802e80678030fc1f742111f1524c89bd3caf6649",
+        "bytes": 147360,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0009a0 0x000000000001c9a0 0x000000000001c9a0 0x000000 0x000660 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsasl2-2",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsasl2-2_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "9ccf2ced3a7a6ba2f4f3080edaf22e4bcd89748c88beca9da83ed45cc7d55130",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libsasl2.so.2.0.25",
+        "sha256": "6f8a2429bb3936c921a59b3bf761649f60e07ce286b1e2ff4f6f6cb24f7eaddc",
+        "bytes": 117424,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 84,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x01b9a0 0x000000000001c9a0 0x000000000001c9a0 0x000660 0x000660 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libsasl2.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsasl2-dev",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsasl2-dev_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "12f981a2214ceda0f297cfd482293849cc1f81ebc79cc6a3767f39f6ba02f0b9",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libsasl2-modules-db-dbgsym",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsasl2-modules-db-dbgsym_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "40ceff0b2f46c8524f9d471e45284d63ba55099ec3ebb3b32555880796c06ec6",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/f8/a0a93d7b94d666a680cb0ccb7cad2150b63cb1.debug",
+        "sha256": "15f5d27718a33c1d0cbdd913055cbcac47571cadd3961bbb63e3abe02921ddfa",
+        "bytes": 38384,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000c38 0x0000000000008c38 0x0000000000008c38 0x000000 0x0003c8 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsasl2-modules-db",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsasl2-modules-db_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "a19efb91dbe01db199af8c9885911ac91294ec2bf6ff981034b4033c8144881b",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/sasl2/libsasldb.so.2.0.25",
+        "sha256": "7c7f0fb1e69b195173c91b5b6ee2d0e329c43490ff14775eb1597aaf418dd6c3",
+        "bytes": 34728,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 47,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x007c38 0x0000000000008c38 0x0000000000008c38 0x0003c8 0x0003c8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [liblmdb.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libsasldb.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsasl2-modules-dbgsym",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsasl2-modules-dbgsym_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "b92a506ce9103f09add7c79f1a8d57cd40626d1aa608c19e617bf1dbb104a644",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/07/4e1ee7eda6f7a31f861563d7ae1bc3bd7d13f7.debug",
+        "sha256": "a02a2c0cda7a8eae54b3ae9b1f9d52fb2b79c2413749d8e21d6323eb5be2d08f",
+        "bytes": 73992,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000bb8 0x000000000000fbb8 0x000000000000fbb8 0x000000 0x000448 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/2b/ea534c28a3be813c07b361dac0a73c367dc934.debug",
+        "sha256": "30a453301cf0e3e568aa07a55cd5d50f24d832ea7c1453f2db2ec66f5a9765a1",
+        "bytes": 26160,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000cf8 0x0000000000005cf8 0x0000000000005cf8 0x000000 0x000308 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/73/7e3264e7a3655790fa15b35d1a16ba9e2092c0.debug",
+        "sha256": "c85c65796eda2c516321c4492a91000557423bc807805df6d6be5306721a362b",
+        "bytes": 25888,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d08 0x0000000000005d08 0x0000000000005d08 0x000000 0x0002f8 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/89/9f2435c80395ef2bafc9263d486edf66cc10a6.debug",
+        "sha256": "a2c3ecc40db0342af7ad4c83e4f6cfff2cef41627b25e9ad3ac8f3b0c75e4fab",
+        "bytes": 50840,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000c20 0x0000000000009c20 0x0000000000009c20 0x000000 0x0003e0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/94/333b1f3a56e6d52a1de71875acb2a24a3748e9.debug",
+        "sha256": "32e894b9b39421a504934cd91acd711430e046fd5b61e93623f3f1e867f59635",
+        "bytes": 25464,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d10 0x0000000000005d10 0x0000000000005d10 0x000000 0x0002f0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/a8/f8f5fa5a5339945cbc98c6ed0f20de1901854b.debug",
+        "sha256": "451add61d1bbd497dfaff90197a1d5d5ffe62d58746a47875698b005c02608f2",
+        "bytes": 29024,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000ce0 0x0000000000005ce0 0x0000000000005ce0 0x000000 0x000320 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/e7/c5e5158dab2fcc98aca516d44e7b2b9dba797a.debug",
+        "sha256": "1967f76495c628321417cd5a5e1fa1bdbec4de25662d0eed9beb08a729bde287",
+        "bytes": 48872,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000c70 0x000000000000bc70 0x000000000000bc70 0x000000 0x000390 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.dwz/x86_64-linux-gnu/libsasl2-modules.debug",
+        "sha256": "cab2f2c56b1b9af18dee1c62fa8af931bd8d43642c7efafeda831321bcae1129",
+        "bytes": 8272,
+        "type": "REL",
+        "dynamic": false,
+        "gnu_relro": false,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": []
+      }
+    ]
+  },
+  {
+    "package": "libsasl2-modules-gssapi-heimdal-dbgsym",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsasl2-modules-gssapi-heimdal-dbgsym_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "f80244d6c44925a12ebbfa5a89951f87d010d95ade4d6937cd22941fd0afed6d",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/7b/813ebd911741a9bca3f95fe99efa18d152839b.debug",
+        "sha256": "1c2ced054b9a3abdbde6f452449cb0da310dbc05fc322a97978be446b0e7a2a7",
+        "bytes": 44024,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000c08 0x000000000000ac08 0x000000000000ac08 0x000000 0x0003f8 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/81/0a65583014d24e9f57fede1228f6139dee790f.debug",
+        "sha256": "543fc2dd195b4738709a5d82914dc0fdf52cab92569645fb9130f3a7257901b6",
+        "bytes": 45496,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000bb0 0x0000000000009bb0 0x0000000000009bb0 0x000000 0x000450 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.dwz/x86_64-linux-gnu/libsasl2-modules-gssapi-heimdal.debug",
+        "sha256": "2c3c7c47ccb6acab62aa78da87b081f7f66faea7a8712f69826fe1d3a3d0714e",
+        "bytes": 8472,
+        "type": "REL",
+        "dynamic": false,
+        "gnu_relro": false,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": []
+      }
+    ]
+  },
+  {
+    "package": "libsasl2-modules-gssapi-heimdal",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsasl2-modules-gssapi-heimdal_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "7e860f318db070e67a1dfdba66b136e0811b9a7cba19d142057722617ca4468e",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/sasl2/libgs2.so.2.0.25",
+        "sha256": "0b185e73af85f4960c0136fe03299cf558cb69fa7138d4ee7451e130af7828bd",
+        "bytes": 39008,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 49,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x008bb0 0x0000000000009bb0 0x0000000000009bb0 0x000450 0x000450 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgssapi.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libgs2.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/sasl2/libgssapiv2.so.2.0.25",
+        "sha256": "2f39873f672a3c51b28136aead3d262c37ee1e194bbfdeab5fb3cbf5d3343581",
+        "bytes": 43488,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 50,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x009c08 0x000000000000ac08 0x000000000000ac08 0x0003f8 0x0003f8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgssapi.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libgssapiv2.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsasl2-modules-gssapi-mit-dbgsym",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsasl2-modules-gssapi-mit-dbgsym_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "cf532a7315a2fba7f3ecd5903499c6ca3bc6660e20573c516459c80c083eaa5d",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/b1/a6fab8b38351f3de1fa61d766a9b62977a5625.debug",
+        "sha256": "df6a552f2f5fff111d54191a3f339b6a54c6c8e1aa15e5d93b9dff771a53745f",
+        "bytes": 44008,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000c08 0x000000000000ac08 0x000000000000ac08 0x000000 0x0003f8 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/c5/866c2773bb2fb4401e52ab6d8c1e5ffd9d15f0.debug",
+        "sha256": "8610d7674ded253ef0266ab2d1ddd95e4889e0a50dddb4f978d0cccbb2e5def6",
+        "bytes": 45448,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000bb0 0x0000000000009bb0 0x0000000000009bb0 0x000000 0x000450 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.dwz/x86_64-linux-gnu/libsasl2-modules-gssapi-mit.debug",
+        "sha256": "037e1d85bb7d40d97e01180dfdc5ac4bcc76e312acb6e6991db37a764f5318d5",
+        "bytes": 8424,
+        "type": "REL",
+        "dynamic": false,
+        "gnu_relro": false,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": []
+      }
+    ]
+  },
+  {
+    "package": "libsasl2-modules-gssapi-mit",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsasl2-modules-gssapi-mit_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "954a1d5359b5dc2f28bf79784618dc1ca7f91fc6dcfab28fd7894150741f88d0",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/sasl2/libgs2.so.2.0.25",
+        "sha256": "918fa41bd292f09adc47d0c6fa10240492c6577f0dd39aac05211605ee1a2afd",
+        "bytes": 39000,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 49,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x008bb0 0x0000000000009bb0 0x0000000000009bb0 0x000450 0x000450 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgssapi_krb5.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libgs2.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/sasl2/libgssapiv2.so.2.0.25",
+        "sha256": "0f851b7f150a77950cf28e9d2d818e9ad363d1f0749f640c242d83f85cb1c90e",
+        "bytes": 43456,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 50,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x009c08 0x000000000000ac08 0x000000000000ac08 0x0003f8 0x0003f8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgssapi_krb5.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libgssapiv2.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsasl2-modules-ldap-dbgsym",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsasl2-modules-ldap-dbgsym_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "a22eb20f10b9e02240647d638d0f9f30cdf19b88349721dc27b0a35f9c7daecf",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/7f/cfb8aa94d53c677c22c76154928f980e32f3e2.debug",
+        "sha256": "15e4d60d4a201dc32f2e31f923912b7420482051a6bc083cbe1fed9972bab3be",
+        "bytes": 33600,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000c68 0x0000000000006c68 0x0000000000006c68 0x000000 0x000398 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsasl2-modules-ldap",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsasl2-modules-ldap_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "872c4054b644e9d62e0fad0de3d427b31d280ab52e97b31f261193c15e6db1e4",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/sasl2/libldapdb.so.2.0.25",
+        "sha256": "c845b4480095ca957333b84ae6578d82b69429dd3cae4b8ee5812110e437cd41",
+        "bytes": 26632,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 40,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x005c68 0x0000000000006c68 0x0000000000006c68 0x000398 0x000398 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libldap.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [liblber.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libldapdb.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsasl2-modules-otp-dbgsym",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsasl2-modules-otp-dbgsym_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "1f3aff0c56f47104297b19658dfebe1de24b4f21690b361a2402d6341941e394",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/da/8db9896ccdb521b2b8d9ec96002375b8f4c0cb.debug",
+        "sha256": "b0107e00fa7065e204be8561ba414ca48ec6a6f45bca17fbaaa29ea16952d053",
+        "bytes": 48176,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000c38 0x0000000000017c38 0x0000000000017c38 0x000000 0x0003c8 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsasl2-modules-otp",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsasl2-modules-otp_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "023c97ba2e7abca0e0094bcb266dc300f4a51a6d07f14f68b3b7c5b9d89ffd23",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/sasl2/libotp.so.2.0.25",
+        "sha256": "0323fd801089e2afe87f943e84be9b815bfab9d43ba5e86a6820287415fbbb93",
+        "bytes": 112824,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 48,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x016c38 0x0000000000017c38 0x0000000000017c38 0x0003c8 0x0003c8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libotp.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsasl2-modules-sql-dbgsym",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsasl2-modules-sql-dbgsym_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "1970944e9caeb521049212f8acf47945b3d0b135b9cb1017024d4618004eb7c6",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/3e/bee0006cb830f0b5058e5c775dc70e0979b1dc.debug",
+        "sha256": "2c864a1f2a761eb7492d0b4efb5414190a7480e7730e4dceb6b3cc913a914560",
+        "bytes": 53392,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000ad0 0x0000000000009ad0 0x0000000000009ad0 0x000000 0x000530 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsasl2-modules-sql",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsasl2-modules-sql_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "2d5bd26a0dd27646df3a84b4bf72241f90975ceeb70d590b35ed30453d2fca6d",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/sasl2/libsql.so.2.0.25",
+        "sha256": "3c5c7f7eb3c3965154d209d6a9918be3abbf8e5d160ec506fc20d0e38a36d63f",
+        "bytes": 38896,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 54,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x008ad0 0x0000000000009ad0 0x0000000000009ad0 0x000530 0x000530 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libmariadb.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpq.so.5]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsqlite3.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libsql.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsasl2-modules",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsasl2-modules_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "cdd1390cc02e6fe266e9d6557a923819584ec88ce2437188dece6f998e6f6d96",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/sasl2/libanonymous.so.2.0.25",
+        "sha256": "86be5119d5c67478d0b947184525f34c5dcec5fcadfa9d785044677be7a79a92",
+        "bytes": 22752,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 23,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004d10 0x0000000000005d10 0x0000000000005d10 0x0002f0 0x0002f0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libanonymous.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/sasl2/libcrammd5.so.2.0.25",
+        "sha256": "d83077a32308b839d9ed7185433284ac9e017ffd51d82430c50fe4f3149543f3",
+        "bytes": 22832,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 28,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004ce0 0x0000000000005ce0 0x0000000000005ce0 0x000320 0x000320 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libcrammd5.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/sasl2/libdigestmd5.so.2.0.25",
+        "sha256": "282d6614eb2719d4e764ed5efd7e17ab008825f0774495d31998f3a607ddbc19",
+        "bytes": 64184,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 58,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00ebb8 0x000000000000fbb8 0x000000000000fbb8 0x000448 0x000448 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libdigestmd5.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/sasl2/liblogin.so.2.0.25",
+        "sha256": "331c9f743fe25498df672ef34832993565a40bdf3c710f72b9aed4198547272f",
+        "bytes": 22752,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 24,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004d08 0x0000000000005d08 0x0000000000005d08 0x0002f8 0x0002f8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [liblogin.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/sasl2/libntlm.so.2.0.25",
+        "sha256": "1ddb0e54964128175c05857273b494622c04a2ebe8645eab7797328267115aeb",
+        "bytes": 39136,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 51,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x008c20 0x0000000000009c20 0x0000000000009c20 0x0003e0 0x0003e0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libntlm.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/sasl2/libplain.so.2.0.25",
+        "sha256": "c7ad732ed165892c3ece83d61a85d2281ff2937f43aac5d5c543164b50e34a61",
+        "bytes": 22752,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 26,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004cf8 0x0000000000005cf8 0x0000000000005cf8 0x000308 0x000308 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libplain.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/sasl2/libscram.so.2.0.25",
+        "sha256": "9287a5252708eccb8c68a19a4324ab8a35abab1bf96886ad7116c2ea533503b6",
+        "bytes": 48208,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 40,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00ac70 0x000000000000bc70 0x000000000000bc70 0x000390 0x000390 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libscram.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "sasl2-bin-dbgsym",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "sasl2-bin-dbgsym_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "468b54fc8c0d0f07ca5c11be7195962a9ba5f8f6cfe65d1768803e90c463e750",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/0a/c98ae207085baaa3b8b2a3615bcabb607ee4b4.debug",
+        "sha256": "9f28f92a561a6c64faf991b91a57efe1dd1d6732def30b996de211e68b334c35",
+        "bytes": 24160,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002c70 0x0000000000005c70 0x0000000000005c70 0x000000 0x000390 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/63/6ef2d2a862f46114e9a5d277ec8ef883aebaa2.debug",
+        "sha256": "8cc0f2e95ecde9b37feeb3999b1c799e6010668c5c90b8c1cbc52df28f50ef72",
+        "bytes": 18704,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001d40 0x0000000000003d40 0x0000000000003d40 0x000000 0x0002c0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/64/8936b20856bcff51e727e5f320e48d8e812451.debug",
+        "sha256": "a9b23da17dc3beeba21615324f0c67086ac82c1fee95cfa2ff1721501335cbaa",
+        "bytes": 23232,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001cd0 0x0000000000004cd0 0x0000000000004cd0 0x000000 0x000330 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/85/58fe58439b361d66441f1b9e9d0b60d5791099.debug",
+        "sha256": "36d0515ee2c964c13acba322b3af86896090eb8268329b16ba65d8bb57ed8ebe",
+        "bytes": 140096,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0066d0 0x00000000000186d0 0x00000000000186d0 0x000000 0x000930 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/85/6abc17f42e5c52f2accdf8ee05e8fe22db3abf.debug",
+        "sha256": "f54960651515dd7a0a57774cfbce9664bda595adad88dd430b1ef687f4b6d3c5",
+        "bytes": 18128,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001c88 0x0000000000003c88 0x0000000000003c88 0x000000 0x000378 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/a5/59ff4eabb3a89cd475880b87ac3d0826a14f29.debug",
+        "sha256": "27cd97291428a12631341abcbce5a8d2d25c9449ce120323b1309b2dac1cff9c",
+        "bytes": 20776,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001ca8 0x0000000000005ca8 0x0000000000005ca8 0x000000 0x000358 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/b4/56c219f46294b7e50b21413a1a3a8be36d145b.debug",
+        "sha256": "1421eab20fd4a3527d02acd66b1106bebfff2f038569f3d570caf01d3f96cb37",
+        "bytes": 46536,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002c70 0x0000000000005c70 0x0000000000005c70 0x000000 0x000390 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/e8/f326ce75637b4ad5bf5f8daedbdff07f2110f1.debug",
+        "sha256": "9d8fbfd14406ab3ffc943e90ff4f8e89a245e4b123b2e24fc5d1b56eee44af81",
+        "bytes": 18680,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001d08 0x0000000000003d08 0x0000000000003d08 0x000000 0x0002f8 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/f2/f1dde56b01bb086458deb38bb668363bef7ef8.debug",
+        "sha256": "a951d24284ee949b586ec3c2638d89710a1ff22ed381da5f8bed4b387c009a48",
+        "bytes": 27944,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002c98 0x0000000000004c98 0x0000000000004c98 0x000000 0x000368 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.dwz/x86_64-linux-gnu/sasl2-bin.debug",
+        "sha256": "016b7c8f5a9c1ba95c272ec913401d109f92d4476f564e09db07cac3a2e50571",
+        "bytes": 9176,
+        "type": "REL",
+        "dynamic": false,
+        "gnu_relro": false,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": []
+      }
+    ]
+  },
+  {
+    "package": "sasl2-bin",
+    "version": "2.1.28+dfsg1-13+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "sasl2-bin_2.1.28+dfsg1-13+bindnowtrial1_amd64.deb",
+    "sha256": "10c32a65f5b40128447ad9b234b4d7d80b1c1a6df019518bf8a5968cd7d546b3",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/bin/sasl-sample-client",
+        "sha256": "22003c7f080061706f1b4ee9faac24c74cf3be894ee86cc74c71bcc4a0ca3ed6",
+        "bytes": 27032,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 40,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x005c70 0x0000000000005c70 0x0000000000005c70 0x000390 0x000390 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsasl2.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/sbin/cyrusbdb2current",
+        "sha256": "28765002d007220082996a388be2287cc587f430a88460088e336a398fab1fd7",
+        "bytes": 26928,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 36,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x005c70 0x0000000000005c70 0x0000000000005c70 0x000390 0x000390 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libdb-5.3.so]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsasl2.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [liblmdb.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/sbin/sasl-sample-server",
+        "sha256": "a442ad0ad17d6628245efae6fd2ef819f5e7db3a24841b04597c75d218fc3a45",
+        "bytes": 23032,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 32,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004ca8 0x0000000000005ca8 0x0000000000005ca8 0x000358 0x000358 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsasl2.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/sbin/saslauthd",
+        "sha256": "48a472ce604092c921648ccdd07897c39f3e53f9165c39ff26e16118ea047861",
+        "bytes": 100992,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 166,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0176d0 0x00000000000186d0 0x00000000000186d0 0x000930 0x000930 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libkrb5.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcrypt.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpam.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libldap.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [liblber.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [liblmdb.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/sbin/saslcache",
+        "sha256": "826bd6d6cdca44caa01fabaf543d8d8882cea5232985c9f27b26c09c27785223",
+        "bytes": 14576,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 16,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d40 0x0000000000003d40 0x0000000000003d40 0x0002c0 0x0002c0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/sbin/sasldblistusers2",
+        "sha256": "51885a3a1fcd70dc5ebfd1062b69c2af6aebc35c41db4f2972fdf90b2f63a9f8",
+        "bytes": 22840,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 33,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004c98 0x0000000000004c98 0x0000000000004c98 0x000368 0x000368 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsasl2.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [liblmdb.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/sbin/saslpasswd2",
+        "sha256": "5130fd1784da3063c6f31eb276a0ef02181dcd795909959dd5fe8f7409eb3ceb",
+        "bytes": 14712,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 35,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002c88 0x0000000000003c88 0x0000000000003c88 0x000378 0x000378 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsasl2.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/sbin/saslpluginviewer",
+        "sha256": "1a840284cc1465c0f2d937d05bdcf08c871e53b19aa4dfb00dd6a35ba0576134",
+        "bytes": 18808,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 28,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003cd0 0x0000000000004cd0 0x0000000000004cd0 0x000330 0x000330 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsasl2.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/sbin/testsaslauthd",
+        "sha256": "5e9b2449c59cd71d2dd5e5cccc55ebfd9efe090b837397c53c386a1872964fb8",
+        "bytes": 14576,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 23,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d08 0x0000000000003d08 0x0000000000003d08 0x0002f8 0x0002f8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      }
+    ]
+  }
+]

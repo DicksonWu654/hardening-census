@@ -1,0 +1,21 @@
+1065022-futureproofing SKIP Test restriction "breaks-testbed" requires testbed capability "revert-full-system"
+build                PASS (superficial)
+build-static         PASS (superficial)
+girepository-tools   PASS (superficial)
+libgio-2.0-dev-bin   PASS (superficial)
+libglib2.0-dev       PASS (superficial)
+installed-tests      FAIL non-zero exit status 2
+closure-refcount     PASS
+debugcontroller      PASS
+gdbus-server-auth    PASS
+gdbus-threading      PASS
+gmenumodel           PASS
+mainloop             PASS
+memory-monitor-dbus  PASS
+memory-monitor-psi   PASS
+socket               PASS
+testfilemonitor      PASS
+thread-pool-slow     PASS
+threadtests          PASS
+timeout              PASS
+timer                PASS

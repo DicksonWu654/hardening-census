@@ -1,0 +1,58 @@
+[
+  {
+    "package": "ruby-ffi-dbgsym",
+    "version": "1.17.4+dfsg-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "ruby-ffi-dbgsym_1.17.4+dfsg-1+bindnowtrial1_amd64.deb",
+    "sha256": "199d5952d5258e8c02ac4e3f00eff8220f5b326a76b3b4b64d498a0f93cebe5d",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/c6/205944a32c47f14c12f4c7eaffb157a1fb319e.debug",
+        "sha256": "426541a514d29a8e64af840845a0228fe850b3336d51e1177d5571661be75aa9",
+        "bytes": 273456,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000dd0 0x0000000000025dd0 0x0000000000025dd0 0x000000 0x001230 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "ruby-ffi",
+    "version": "1.17.4+dfsg-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "ruby-ffi_1.17.4+dfsg-1+bindnowtrial1_amd64.deb",
+    "sha256": "fd98880db83a6cd1bc7696c533e5e66422b46be024ff2e673cbbde4ec7f67090",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/rubygems-integration/3.3.0/extensions/x86_64-linux-gnu/3.3.0/ffi-1.17.4/ffi_c.so",
+        "sha256": "5f33cf890bec39404cb0dba799890e1724877796b1ae284884ea4274e9c56354",
+        "bytes": 158272,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 190,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x024dd0 0x0000000000025dd0 0x0000000000025dd0 0x001230 0x001230 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libruby-3.3.so.3.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libffi.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

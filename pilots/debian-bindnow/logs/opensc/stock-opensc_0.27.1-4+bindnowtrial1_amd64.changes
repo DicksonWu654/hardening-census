@@ -1,0 +1,35 @@
+Format: 1.8
+Date: Thu, 03 Dec 2026 21:25:29 +0100
+Source: opensc
+Binary: opensc opensc-dbgsym opensc-pkcs11 opensc-pkcs11-dbgsym
+Architecture: amd64
+Version: 0.27.1-4+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian OpenSC Maintainers <pkg-opensc-maint@lists.alioth.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ opensc     - Smart card utilities with support for PKCS#15 compatible cards
+ opensc-pkcs11 - Smart card utilities (PKCS#11 module)
+Changes:
+ opensc (0.27.1-4+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 4c8f8c166e7b1a9d528b8a911b1e361a2410cd97 1142324 opensc-dbgsym_0.27.1-4+bindnowtrial1_amd64.deb
+ 9f3f5a35c982a67eff7192c42a697a70efef5efb 2541836 opensc-pkcs11-dbgsym_0.27.1-4+bindnowtrial1_amd64.deb
+ 4918e8d1e57c274194c63b56f6b9382b8f0e492a 996340 opensc-pkcs11_0.27.1-4+bindnowtrial1_amd64.deb
+ d554c274964090604d5df1c998331f3333773ad2 7467 opensc_0.27.1-4+bindnowtrial1_amd64.buildinfo
+ 6c03cbf8d553a907c5a5fbdde011e3b9b9aa15e5 440084 opensc_0.27.1-4+bindnowtrial1_amd64.deb
+Checksums-Sha256:
+ 8599a36d3d11f63d868f337dee24eea7d01df6f75fe66881b32332f2f8527288 1142324 opensc-dbgsym_0.27.1-4+bindnowtrial1_amd64.deb
+ dded1e8aa0704ca8c930dec6335a83eae9b3cb8c408e938c2ac7e25c9bfe8ed5 2541836 opensc-pkcs11-dbgsym_0.27.1-4+bindnowtrial1_amd64.deb
+ f056102c9ea46256ad9016ba5db4e87d204197e9ec4e9e2ba2d6523b85f78443 996340 opensc-pkcs11_0.27.1-4+bindnowtrial1_amd64.deb
+ 18abe552667cbabea2c333ae9dd3584b4be283597d84621dc94754cd469d88cb 7467 opensc_0.27.1-4+bindnowtrial1_amd64.buildinfo
+ 1262e5ebab8987c5a64a3d47f33324a7b561593447142131848e3c95ac23e6dc 440084 opensc_0.27.1-4+bindnowtrial1_amd64.deb
+Files:
+ 367d293e9bb95a7191294c2f62e3fbe0 1142324 debug optional opensc-dbgsym_0.27.1-4+bindnowtrial1_amd64.deb
+ 918384120f15c39591b08e92bc36cdd3 2541836 debug optional opensc-pkcs11-dbgsym_0.27.1-4+bindnowtrial1_amd64.deb
+ 54245288a9c24ba9b1132b4df89f2a0d 996340 utils optional opensc-pkcs11_0.27.1-4+bindnowtrial1_amd64.deb
+ 24ceba8ce6e6b18dbdb221f72f1f4747 7467 utils optional opensc_0.27.1-4+bindnowtrial1_amd64.buildinfo
+ e0c9ff9c9895b8c6697cb99a93317dc1 440084 utils optional opensc_0.27.1-4+bindnowtrial1_amd64.deb

@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Sun, 01 Feb 2026 16:09:57 +0100
+Source: libxdamage
+Binary: libxdamage-dev libxdamage1 libxdamage1-dbgsym
+Architecture: amd64
+Version: 1:1.1.7-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libxdamage-dev - X11 damaged region extension library (development headers)
+ libxdamage1 - X11 damaged region extension library
+Changes:
+ libxdamage (1:1.1.7-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 215f209012c4acd9f092fcdcb7ff556061a3c272 15956 libxdamage-dev_1.1.7-1+bindnowtrial1_amd64.deb
+ 1e80a89e0d9ec427eb82902f1139b064a7860442 21112 libxdamage1-dbgsym_1.1.7-1+bindnowtrial1_amd64.deb
+ 0a289c3f8b382389f8edff4e38c72028cffe678a 15996 libxdamage1_1.1.7-1+bindnowtrial1_amd64.deb
+ ae4b126aa29b1a1c66849e38334142b7a47403e7 5754 libxdamage_1.1.7-1+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ 3734386a9fd8a33733f1aeef7a5edd3ecd0a030939a9e90f42377be723eb4dde 15956 libxdamage-dev_1.1.7-1+bindnowtrial1_amd64.deb
+ cab96c7c2e55ee94926f5eef455a4420a98d6598ed93b5f3c22399ecf41d4289 21112 libxdamage1-dbgsym_1.1.7-1+bindnowtrial1_amd64.deb
+ 69b36db924dbeb391bea62e78407ad7e9b69418a531e7424bbbc7acf176af638 15996 libxdamage1_1.1.7-1+bindnowtrial1_amd64.deb
+ 7ed3bc5d2a492f91d93605ed1333690a1744f2ef745fe2144886e055bcfa73b2 5754 libxdamage_1.1.7-1+bindnowtrial1_amd64.buildinfo
+Files:
+ 5b55b83c36decee6a4c16acd912899e1 15956 libdevel optional libxdamage-dev_1.1.7-1+bindnowtrial1_amd64.deb
+ 2b9577c83a1ff9bd88dd4653bde20713 21112 debug optional libxdamage1-dbgsym_1.1.7-1+bindnowtrial1_amd64.deb
+ 7313d5273cf3a896cf5d315bf9625abd 15996 libs optional libxdamage1_1.1.7-1+bindnowtrial1_amd64.deb
+ b7dbb92797d777b03cc62ed998072b4d 5754 x11 optional libxdamage_1.1.7-1+bindnowtrial1_amd64.buildinfo

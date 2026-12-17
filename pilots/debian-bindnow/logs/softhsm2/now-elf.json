@@ -1,0 +1,238 @@
+[
+  {
+    "package": "libsofthsm2-dbgsym",
+    "version": "2.6.1-3.1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsofthsm2-dbgsym_2.6.1-3.1+bindnowtrial1_amd64.deb",
+    "sha256": "2b818eaec7025f83bf1c8b76be8fd015916f5ee15f507a4d11e976d204b53221",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/e5/fd9e70216074206845ae815598af59e3c23205.debug",
+        "sha256": "1ae7bc817725f6eccec711559fe168b0bd9f46c70ff5da5a21fba8390bf4397a",
+        "bytes": 3925440,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0009d8 0x00000000000ed9d8 0x00000000000ed9d8 0x000000 0x005628 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libsofthsm2-dev",
+    "version": "2.6.1-3.1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsofthsm2-dev_2.6.1-3.1+bindnowtrial1_amd64.deb",
+    "sha256": "86145bf25aa0bd6d999ff36b2c9a22aba18420f521aa1a9cfc7363b0d2d08398",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libsofthsm2",
+    "version": "2.6.1-3.1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libsofthsm2_2.6.1-3.1+bindnowtrial1_amd64.deb",
+    "sha256": "3c6dc64bf1ff8dc3928abe663616a81b92156667ee07e453f0fd84bf4d261888",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/softhsm/libsofthsm2.so",
+        "sha256": "9c1dfab09946b9851fd2cbd9716278503b0943c72b9a7e30f7d0a1ac6b7e4b65",
+        "bytes": 994104,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 335,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0ec9d8 0x00000000000ed9d8 0x00000000000ed9d8 0x005628 0x005628 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libsofthsm2.so]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "softhsm2-common",
+    "version": "2.6.1-3.1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "softhsm2-common_2.6.1-3.1+bindnowtrial1_amd64.deb",
+    "sha256": "b41ce3ddee9fd5edb8862928b7b4b811bcc5c824c04273e6dd47396dcf62bc12",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "softhsm2-dbgsym",
+    "version": "2.6.1-3.1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "softhsm2-dbgsym_2.6.1-3.1+bindnowtrial1_amd64.deb",
+    "sha256": "4b16434a9945b99121383499914eeeb89bfd375058913e8a4fb24514664d9f9b",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/2e/c041d185112ca975cdf48be84c8fc0d5fc3619.debug",
+        "sha256": "06829ee3c6652dda61fa9cda47a24d9b1552830cebf6bea0df016b561263c4f8",
+        "bytes": 2309056,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0185f8 0x00000000000725f8 0x00000000000725f8 0x000000 0x003a08 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/34/b8a32a20e3f3316ec6f325828133ee3acb489d.debug",
+        "sha256": "54cab2befe05f61acb8921f437c7a78363b9d715822b6f32099e4997f1998ce6",
+        "bytes": 356024,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004ca8 0x0000000000019ca8 0x0000000000019ca8 0x000000 0x000358 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/35/08236daa44307735e9b7382fc6278ad8e6dae9.debug",
+        "sha256": "ecdfe33fc8e3ac32df84383459128d6cd84954aefc3d4193fe0ab84d770772fa",
+        "bytes": 37256,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001ad0 0x0000000000005ad0 0x0000000000005ad0 0x000000 0x000530 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/fa/ef644493cfc1e3ffbd220ea6ccaa85ffae5bf3.debug",
+        "sha256": "cfb917d755822fab743ce1b8b965dd5766a2529e2a459bd0f657ba7d0db9dd82",
+        "bytes": 59136,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002b30 0x0000000000008b30 0x0000000000008b30 0x000000 0x0004d0 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "softhsm2",
+    "version": "2.6.1-3.1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "softhsm2_2.6.1-3.1+bindnowtrial1_amd64.deb",
+    "sha256": "ec04f37197f933c0e4e0d5b32d7abd62b9c9d34b270b9f0f82edc25f813e19ee",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/bin/softhsm2-dump-file",
+        "sha256": "a64f85484235999f085cdb0f54564e21d6bfd2e3b531dcf9f0d6819ac428f270",
+        "bytes": 104624,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 30,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x018ca8 0x0000000000019ca8 0x0000000000019ca8 0x000358 0x000358 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/softhsm2-keyconv",
+        "sha256": "b30435b026a97d0745d496cbb517cb146d8d085bb0655124ad2e272521ea6de7",
+        "bytes": 22680,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 45,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004ad0 0x0000000000005ad0 0x0000000000005ad0 0x000530 0x000530 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/softhsm2-migrate",
+        "sha256": "d216dca58bc7b3d6e7dd24671b9bdd39a9d6d796115edc4ecf623045a3901254",
+        "bytes": 34968,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 36,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x007b30 0x0000000000008b30 0x0000000000008b30 0x0004d0 0x0004d0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsqlite3.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/softhsm2-util",
+        "sha256": "bdf3f6394224c61daf8eb2ab8ee1281494dfe01caf8c132772b26daa7613d2f4",
+        "bytes": 485840,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 333,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0725f8 0x00000000000725f8 0x00000000000725f8 0x003a08 0x003a08 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      }
+    ]
+  }
+]

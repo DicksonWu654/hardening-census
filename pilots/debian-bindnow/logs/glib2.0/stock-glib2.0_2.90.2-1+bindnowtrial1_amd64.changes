@@ -1,0 +1,107 @@
+Format: 1.8
+Date: Wed, 02 Dec 2026 17:28:09 +0000
+Source: glib2.0
+Binary: gir1.2-girepository-3.0 gir1.2-girepository-3.0-dev gir1.2-glib-2.0 gir1.2-glib-2.0-dev girepository-tools girepository-tools-dbgsym libgio-2.0-dev libgio-2.0-dev-bin libgio-2.0-dev-bin-dbgsym libgirepository-2.0-0 libgirepository-2.0-0-dbgsym libgirepository-2.0-dev libglib2.0-0t64 libglib2.0-0t64-dbgsym libglib2.0-bin libglib2.0-bin-dbgsym libglib2.0-data libglib2.0-dev libglib2.0-dev-bin libglib2.0-doc libglib2.0-tests libglib2.0-tests-dbgsym libglib2.0-udeb
+Architecture: amd64 all
+Version: 2.90.2-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ gir1.2-girepository-3.0 - Introspection data for GIRepository library, API version 3.0
+ gir1.2-girepository-3.0-dev - GIR XML for GIRepository library, API version 3.0
+ gir1.2-glib-2.0 - Introspection data for GLib, GObject, Gio and GModule
+ gir1.2-glib-2.0-dev - GIR XML for GLib, GObject, Gio and GModule
+ girepository-tools - Tools for working with GObject-Introspection repositories
+ libgio-2.0-dev - Development files for the GLib, GObject and GIO libraries
+ libgio-2.0-dev-bin - Development utilities for GLib, GObject and GIO libraries
+ libgirepository-2.0-0 - GLib runtime library for handling GObject introspection data
+ libgirepository-2.0-dev - Development files for the GObject introspection library
+ libglib2.0-0t64 - GLib library of C routines
+ libglib2.0-bin - Programs for the GLib library
+ libglib2.0-data - Common files for GLib library
+ libglib2.0-dev - Development metapackage for the GLib family of libraries
+ libglib2.0-dev-bin - Development utilities for the GLib library
+ libglib2.0-doc - Documentation files for the GLib library
+ libglib2.0-tests - GLib library of C routines - installed tests
+ libglib2.0-udeb - GLib library of C routines - minimal runtime (udeb)
+Changes:
+ glib2.0 (2.90.2-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 64f18822da15f7d5f3b8802e00bb7953152f2fb9 68820 gir1.2-girepository-3.0-dev_2.90.2-1+bindnowtrial1_amd64.deb
+ f62dcfbda20e855731c41426f86866c12751a664 45408 gir1.2-girepository-3.0_2.90.2-1+bindnowtrial1_amd64.deb
+ 683d8323ecd382f8238bfa5e932d6aeed7814155 908680 gir1.2-glib-2.0-dev_2.90.2-1+bindnowtrial1_amd64.deb
+ ddb92669137368e57e26fed0d844142ead9ca88e 181224 gir1.2-glib-2.0_2.90.2-1+bindnowtrial1_amd64.deb
+ 3f52472ce51ae686c55f09febebcebc81104647e 326664 girepository-tools-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ 9a1671f4cea3d76fb80483ae6cb4a2bd91b1ff3f 138472 girepository-tools_2.90.2-1+bindnowtrial1_amd64.deb
+ fb9edf6f22473de1e47ab2ff11b7e55420a7c061 15406 glib2.0_2.90.2-1+bindnowtrial1_amd64.buildinfo
+ dddc6b5d2778eaefd6095f07ba46347ae2aa4a90 80748 libgio-2.0-dev-bin-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ 551ba66156f6ee1321af4d0385e90d5ba069e284 152928 libgio-2.0-dev-bin_2.90.2-1+bindnowtrial1_amd64.deb
+ 6a745a709670cb7a4427961f931f3561836be4cc 1780496 libgio-2.0-dev_2.90.2-1+bindnowtrial1_amd64.deb
+ 55de8c8d87185e39d1761859653c8e85421c37db 340720 libgirepository-2.0-0-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ 38d2ffb0ce40e8498a0d9b7708299f88545f57b0 131164 libgirepository-2.0-0_2.90.2-1+bindnowtrial1_amd64.deb
+ c08b68a12154d35d5521c2a746304564013b7b73 208492 libgirepository-2.0-dev_2.90.2-1+bindnowtrial1_amd64.deb
+ 685b9abbcd7817444e90a964532c2fceedfd9942 4779040 libglib2.0-0t64-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ 31987589067aed322b5a7ea13657f526233326d2 1622392 libglib2.0-0t64_2.90.2-1+bindnowtrial1_amd64.deb
+ d2e6682bf794a5af0f97ef598a7f9be6402a0980 177876 libglib2.0-bin-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ 89a8e5872bf1de28c8fc32abde368e62c0efa36a 118020 libglib2.0-bin_2.90.2-1+bindnowtrial1_amd64.deb
+ 7ca786e592d963385e3c5cf39ff3cdae481e3200 1325640 libglib2.0-data_2.90.2-1+bindnowtrial1_all.deb
+ adedd8617b411490e35a77172ae98b301649ba0a 39192 libglib2.0-dev-bin_2.90.2-1+bindnowtrial1_amd64.deb
+ 6a2155ad5bcaaa6331747959983d808270278c43 39916 libglib2.0-dev_2.90.2-1+bindnowtrial1_amd64.deb
+ f03219e0c059e911d5f0c54761a15d9d507eafb5 2649400 libglib2.0-doc_2.90.2-1+bindnowtrial1_all.deb
+ 3d297b4f20634b85088071dd1662f684e55b285f 8334588 libglib2.0-tests-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ e3025c07774397a6df32378316bab285a3e0931a 2746532 libglib2.0-tests_2.90.2-1+bindnowtrial1_amd64.deb
+ ef68f00750449f7fa1cf3a751522cc3518c41e4d 2534128 libglib2.0-udeb_2.90.2-1+bindnowtrial1_amd64.udeb
+Checksums-Sha256:
+ a175f43c28bd61df1a811f080c7acdab2617d0460b16cde12581fd8811716194 68820 gir1.2-girepository-3.0-dev_2.90.2-1+bindnowtrial1_amd64.deb
+ 07b0139e732b8e632823c844515550b7e3053e98a8e4df1f9c72474e5af9633d 45408 gir1.2-girepository-3.0_2.90.2-1+bindnowtrial1_amd64.deb
+ 0147db137f952b4a042ca560dc97a4e66ca631cda03dc5ab7300a4331a146470 908680 gir1.2-glib-2.0-dev_2.90.2-1+bindnowtrial1_amd64.deb
+ d125d246bdced5a53dd2d31c96c64ad0f889a4183dcd915164c3b22bfb06f054 181224 gir1.2-glib-2.0_2.90.2-1+bindnowtrial1_amd64.deb
+ 6faa4187b663c7ea094be166c51be4af2ab6bc0dd13dbf91d5cb7738947c50bd 326664 girepository-tools-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ 4e2561616f2b6bfb99f38caf4f385459ca07e3e0257b70779b0ff3792c231d39 138472 girepository-tools_2.90.2-1+bindnowtrial1_amd64.deb
+ 844e87d0a4afe933fd0a922ad25e3de32c6101b36d92130a178e9f8e253769c9 15406 glib2.0_2.90.2-1+bindnowtrial1_amd64.buildinfo
+ 38e402470845aedafdb599a6f37bd92e2e9da9f378bf3a271d4c2f9ec0342d24 80748 libgio-2.0-dev-bin-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ d853dc4aebe4a77f66a9b13362c28f4aa510d235a236a260e3198197dfb7bb17 152928 libgio-2.0-dev-bin_2.90.2-1+bindnowtrial1_amd64.deb
+ 7b0d413c6e9bc6906b5306117883b91385771204eb3a07e95c42109b8d6b064b 1780496 libgio-2.0-dev_2.90.2-1+bindnowtrial1_amd64.deb
+ e14fbc4749bef7e8d74bff87a5a7346ccb22732ba4641f78300d7f74491ce3d9 340720 libgirepository-2.0-0-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ 58aee7ffdc1f33a6bd04244c5b4890ac0993c9b5264dc78f26b23429786fefe9 131164 libgirepository-2.0-0_2.90.2-1+bindnowtrial1_amd64.deb
+ 8ebd9e831fac1b7996c3c374f7a8088e3b32b4b3354b31463440780ed46d4145 208492 libgirepository-2.0-dev_2.90.2-1+bindnowtrial1_amd64.deb
+ 9a686f7edbf0a493afe7666527973212f891ad46639ff99f658c050b899f1b9a 4779040 libglib2.0-0t64-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ 894a944bc7f10e5fa7535d3c821823ce0623663d5dfa3edb7c7dd87bab4721a3 1622392 libglib2.0-0t64_2.90.2-1+bindnowtrial1_amd64.deb
+ ac502ab994745d870519e93fbe05c1f409bb211bed76f338cc179a45b53b0dcc 177876 libglib2.0-bin-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ 0c933a35d010697369df85462ad3ef92ba559c80a8e5b55350be2438bfea134c 118020 libglib2.0-bin_2.90.2-1+bindnowtrial1_amd64.deb
+ 80ba9f4346d1352dd0ea3d02f54de1122acaa627e01e7ada91a4a818a7c3904a 1325640 libglib2.0-data_2.90.2-1+bindnowtrial1_all.deb
+ e1e2ce6fa0ded3a0cbb648034014728ee331bdf0f73378195382e6dbf8c142e3 39192 libglib2.0-dev-bin_2.90.2-1+bindnowtrial1_amd64.deb
+ 824af13918a57fb66d632014af00845abb0b7629dac4bf6e8feeb09d42a6161f 39916 libglib2.0-dev_2.90.2-1+bindnowtrial1_amd64.deb
+ cd2c15c3ee02ffb8159be84f7946c967cea30de87d639696e524d3e43daab0d1 2649400 libglib2.0-doc_2.90.2-1+bindnowtrial1_all.deb
+ 786d5e1c5b96f31fe68afd4a279e8a21924632e01360deec40f49885954a68bb 8334588 libglib2.0-tests-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ 0cc51000ceeed523e9b2666b243d6f264660e78bfe6a8b45d1e612bf9d61e349 2746532 libglib2.0-tests_2.90.2-1+bindnowtrial1_amd64.deb
+ d7652669fb61187b5f73fe8e1d8f511c1eb22d3f098cfd1fd888ce7766c1fb94 2534128 libglib2.0-udeb_2.90.2-1+bindnowtrial1_amd64.udeb
+Files:
+ 9f467d58cc2ffb28944c345dd745e25b 68820 libdevel optional gir1.2-girepository-3.0-dev_2.90.2-1+bindnowtrial1_amd64.deb
+ 96929f8afd7048478b0f4798e8dfe7b6 45408 introspection optional gir1.2-girepository-3.0_2.90.2-1+bindnowtrial1_amd64.deb
+ 2238e4ea66a16ab7843f9722203e5641 908680 libdevel optional gir1.2-glib-2.0-dev_2.90.2-1+bindnowtrial1_amd64.deb
+ 900ef49e7ddeb05f849ef72acf465178 181224 introspection optional gir1.2-glib-2.0_2.90.2-1+bindnowtrial1_amd64.deb
+ b2c71cb8e0642c6859d3eb076a1a2447 326664 debug optional girepository-tools-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ 13c4cc6d8a0eb6dbe0013cc80c1cb0ce 138472 libdevel optional girepository-tools_2.90.2-1+bindnowtrial1_amd64.deb
+ e4e113eb34c16ee0fc46386e9a94d459 15406 libs optional glib2.0_2.90.2-1+bindnowtrial1_amd64.buildinfo
+ 16738ead3c924eaf7083013699b539fe 80748 debug optional libgio-2.0-dev-bin-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ 215001ce7e015dcf7718a4dc403b58f0 152928 libdevel optional libgio-2.0-dev-bin_2.90.2-1+bindnowtrial1_amd64.deb
+ 5eeeed3a18b0367acf2d6a19a3244202 1780496 libdevel optional libgio-2.0-dev_2.90.2-1+bindnowtrial1_amd64.deb
+ 3160b19d69447c5b1077d30e5c5c181f 340720 debug optional libgirepository-2.0-0-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ 6ed411ae01eb4b874522e3888810bad0 131164 libs optional libgirepository-2.0-0_2.90.2-1+bindnowtrial1_amd64.deb
+ 0732bbd22d84b7edd8a4edab1c95ac09 208492 libdevel optional libgirepository-2.0-dev_2.90.2-1+bindnowtrial1_amd64.deb
+ c7850ba9ea1ac4310f8c9d6217e8b3be 4779040 debug optional libglib2.0-0t64-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ 536ff7459f18e14d48f39ece8705981f 1622392 libs optional libglib2.0-0t64_2.90.2-1+bindnowtrial1_amd64.deb
+ 22e5fdd19b1ae5c3e2fd70ff09ecce78 177876 debug optional libglib2.0-bin-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ 3298499f9daa66b9264cbe8787c8a128 118020 misc optional libglib2.0-bin_2.90.2-1+bindnowtrial1_amd64.deb
+ e7d3ec7917482ef348d6b92312b73cd8 1325640 libs optional libglib2.0-data_2.90.2-1+bindnowtrial1_all.deb
+ dbe05bf5d37382d3e23bc84a0e40d101 39192 libdevel optional libglib2.0-dev-bin_2.90.2-1+bindnowtrial1_amd64.deb
+ 5cac5be918ee5ed7816c53a907e0e892 39916 libdevel optional libglib2.0-dev_2.90.2-1+bindnowtrial1_amd64.deb
+ c9a80f41310d08569fcdb4cdc04c06d2 2649400 doc optional libglib2.0-doc_2.90.2-1+bindnowtrial1_all.deb
+ b70166a3e4e48249c6a99b590670c49c 8334588 debug optional libglib2.0-tests-dbgsym_2.90.2-1+bindnowtrial1_amd64.deb
+ f73c68fe9c31ddc2ec5ec3605e508e79 2746532 libs optional libglib2.0-tests_2.90.2-1+bindnowtrial1_amd64.deb
+ fc42f1f90db963e0448fea87c99e6a39 2534128 debian-installer optional libglib2.0-udeb_2.90.2-1+bindnowtrial1_amd64.udeb

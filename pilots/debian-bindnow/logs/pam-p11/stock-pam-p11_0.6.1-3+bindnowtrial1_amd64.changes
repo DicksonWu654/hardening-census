@@ -1,0 +1,28 @@
+Format: 1.8
+Date: Mon, 14 Sep 2026 13:52:02 -0400
+Source: pam-p11
+Binary: libpam-p11 libpam-p11-dbgsym
+Architecture: amd64
+Version: 0.6.1-3+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian OpenSC Maintainers <pkg-opensc-maint@lists.alioth.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libpam-p11 - PAM module for using PKCS#11 smart cards
+Changes:
+ pam-p11 (0.6.1-3+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 6b38a0608841a737e841014a373f6af65698058d 24160 libpam-p11-dbgsym_0.6.1-3+bindnowtrial1_amd64.deb
+ 369f35ded85d87abafbcce8830b25fbe7c8c4f93 17944 libpam-p11_0.6.1-3+bindnowtrial1_amd64.deb
+ f83978ea4b6cba10ff95c7140da57cdd2877d302 5203 pam-p11_0.6.1-3+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ f817adb5d60cf82b11f828fbd91cf1363730aba3ad4bc15e44435f2f2e7170df 24160 libpam-p11-dbgsym_0.6.1-3+bindnowtrial1_amd64.deb
+ 531e72e605fa4d22ffe7750c44aacb830c0d929961936932afdea5a0cd13aa09 17944 libpam-p11_0.6.1-3+bindnowtrial1_amd64.deb
+ d965b64fe0a2790a03451b9ec16e19a6236610e67cf95c638290db1f25a9ba81 5203 pam-p11_0.6.1-3+bindnowtrial1_amd64.buildinfo
+Files:
+ 7c08cecab4981847ecc8d0fbe4d7eac5 24160 debug optional libpam-p11-dbgsym_0.6.1-3+bindnowtrial1_amd64.deb
+ 826a1f6805a3379ce0507018650c5028 17944 admin optional libpam-p11_0.6.1-3+bindnowtrial1_amd64.deb
+ bdb1ba3fedcba8cacc566a70de7daaf8 5203 admin optional pam-p11_0.6.1-3+bindnowtrial1_amd64.buildinfo

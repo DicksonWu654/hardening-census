@@ -1,0 +1,70 @@
+Format: 1.8
+Date: Mon, 02 Feb 2026 08:41:10 +0200
+Source: libxkbcommon
+Binary: libxkbcommon-dev libxkbcommon-doc libxkbcommon-tools libxkbcommon-tools-dbgsym libxkbcommon-x11-0 libxkbcommon-x11-0-dbgsym libxkbcommon-x11-dev libxkbcommon0 libxkbcommon0-dbgsym libxkbcommon0-udeb libxkbregistry-dev libxkbregistry0 libxkbregistry0-dbgsym
+Architecture: amd64 all
+Version: 1.13.1-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libxkbcommon-dev - library interface to the XKB compiler - development files
+ libxkbcommon-doc - library interface to the XKB compiler - documentation
+ libxkbcommon-tools - library interface to the XKB compiler - tools
+ libxkbcommon-x11-0 - library to create keymaps with the XKB X11 protocol
+ libxkbcommon-x11-dev - library to create keymaps with the XKB X11 protocol - development
+ libxkbcommon0 - library interface to the XKB compiler - shared library
+ libxkbcommon0-udeb - library interface to the XKB compiler - shared library (udeb)
+ libxkbregistry-dev - library to query available RMLVO - development files
+ libxkbregistry0 - library to query available RMLVO
+Changes:
+ libxkbcommon (1.13.1-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ b3046dbc1dd2e613875aaa4a25e22dc2ae466321 59244 libxkbcommon-dev_1.13.1-1+bindnowtrial1_amd64.deb
+ bc6a71462325efa09bab54929cb3b0f889149cff 321184 libxkbcommon-doc_1.13.1-1+bindnowtrial1_all.deb
+ ae910c6654f73d5c86584c2304c061344920a28d 341712 libxkbcommon-tools-dbgsym_1.13.1-1+bindnowtrial1_amd64.deb
+ 662b02cfd49b2450172c16180064ba622e1304b0 72536 libxkbcommon-tools_1.13.1-1+bindnowtrial1_amd64.deb
+ 35daaac7165f5314f6cf0d693436e1063d2aef82 65808 libxkbcommon-x11-0-dbgsym_1.13.1-1+bindnowtrial1_amd64.deb
+ dda5ecafd1bdec2a43c7e0a0b784bc2028364288 20268 libxkbcommon-x11-0_1.13.1-1+bindnowtrial1_amd64.deb
+ 42eb83b6e816f5e681971874a36017aa1f6adb6f 6264 libxkbcommon-x11-dev_1.13.1-1+bindnowtrial1_amd64.deb
+ 9c4cbaf92040f11ce4a5b88b1cbfd41cc5433d65 372264 libxkbcommon0-dbgsym_1.13.1-1+bindnowtrial1_amd64.deb
+ 56bae642aa38e887473499c10dcee98dd51ea9ef 147288 libxkbcommon0-udeb_1.13.1-1+bindnowtrial1_amd64.udeb
+ 6f7fe2f0bf2204edf0b3abf6dcf713d5f264e7ba 150536 libxkbcommon0_1.13.1-1+bindnowtrial1_amd64.deb
+ 58c566b93eab09220d92ee1522d5a41c0e67782e 13284 libxkbcommon_1.13.1-1+bindnowtrial1_amd64.buildinfo
+ bb224e931debb36ba745190a5c09b906eb512901 8824 libxkbregistry-dev_1.13.1-1+bindnowtrial1_amd64.deb
+ 0246fe5f16311f33334cacf99151d671217d2837 53700 libxkbregistry0-dbgsym_1.13.1-1+bindnowtrial1_amd64.deb
+ 3a81ac45472f397bdb3687c0ee81e3771e6ad10f 16584 libxkbregistry0_1.13.1-1+bindnowtrial1_amd64.deb
+Checksums-Sha256:
+ 92567a06aed17d9f9ff7b7e4b34ce55b2fdf6c93d2a81424636552cb3722fad6 59244 libxkbcommon-dev_1.13.1-1+bindnowtrial1_amd64.deb
+ 8549b02470f487173535dd2da8f64840652af2ee528585c7617496b92dd1030b 321184 libxkbcommon-doc_1.13.1-1+bindnowtrial1_all.deb
+ 20fc250edfea126958f2431613d11578eab101bb36edbbe17feae8e75ce53a6f 341712 libxkbcommon-tools-dbgsym_1.13.1-1+bindnowtrial1_amd64.deb
+ 8546b691cc9576a77f6f7f033da233e2a3544689953e5c068a670600b4089696 72536 libxkbcommon-tools_1.13.1-1+bindnowtrial1_amd64.deb
+ e804e94e08c1ca17dd9269fefd52fec5d823026536a16d3e4fb18f83231f421e 65808 libxkbcommon-x11-0-dbgsym_1.13.1-1+bindnowtrial1_amd64.deb
+ 0b369f5dd6de1a4bc51348d434f5e64e12ab8587adf9540129c8fd20ce4e8c43 20268 libxkbcommon-x11-0_1.13.1-1+bindnowtrial1_amd64.deb
+ 838c40e751e9e88dd2e45cdef1976ad8579232604e6c6e8ed8662f66b28d2000 6264 libxkbcommon-x11-dev_1.13.1-1+bindnowtrial1_amd64.deb
+ ff3d257e4c7abe7936aca0a440d625e6f08824cf58704b2df4f656ebf4207142 372264 libxkbcommon0-dbgsym_1.13.1-1+bindnowtrial1_amd64.deb
+ f14fe0d949669d34eff3304c2ed9c30e4ee5efbd8ccccb974c57c3c6bb078179 147288 libxkbcommon0-udeb_1.13.1-1+bindnowtrial1_amd64.udeb
+ 939e69568d837eece85c752c64c71c751c01e6f6e1e2de0514e21df3c765bf14 150536 libxkbcommon0_1.13.1-1+bindnowtrial1_amd64.deb
+ 0764d420d58bad4a98428a4857501a8b8821e0c93c737202bb88ef9ff6f1201b 13284 libxkbcommon_1.13.1-1+bindnowtrial1_amd64.buildinfo
+ e8061b8b8941c4c2571da7116370ba7c1488c686d7fc40193f2beefeea843eb3 8824 libxkbregistry-dev_1.13.1-1+bindnowtrial1_amd64.deb
+ 1c1cd05ed1356fae097584374e8e4d32dfdc0a046aca41ff8370d8eb9189992b 53700 libxkbregistry0-dbgsym_1.13.1-1+bindnowtrial1_amd64.deb
+ 338b486bf2aa21fc82de8d9322d5084bfb4372a89d07dc3c087fcb6c1a1d90a7 16584 libxkbregistry0_1.13.1-1+bindnowtrial1_amd64.deb
+Files:
+ c025bc56f500dc5421d03c35aad5f906 59244 libdevel optional libxkbcommon-dev_1.13.1-1+bindnowtrial1_amd64.deb
+ b761945c87ced0566f8a00eeab79d1a5 321184 doc optional libxkbcommon-doc_1.13.1-1+bindnowtrial1_all.deb
+ b90389c8879a7afd16e36a03c2940add 341712 debug optional libxkbcommon-tools-dbgsym_1.13.1-1+bindnowtrial1_amd64.deb
+ 16674abda7ff2e823fafd8d8f0c018c2 72536 graphics optional libxkbcommon-tools_1.13.1-1+bindnowtrial1_amd64.deb
+ 54a409e83ab90544da8713b02c64c6f4 65808 debug optional libxkbcommon-x11-0-dbgsym_1.13.1-1+bindnowtrial1_amd64.deb
+ b3e01b496424838b0cbec61f58ea24e0 20268 libs optional libxkbcommon-x11-0_1.13.1-1+bindnowtrial1_amd64.deb
+ 33853556e3a9c738c859751f9a5d1892 6264 libdevel optional libxkbcommon-x11-dev_1.13.1-1+bindnowtrial1_amd64.deb
+ 266d4ed29f2a73270b85ce3c57972a55 372264 debug optional libxkbcommon0-dbgsym_1.13.1-1+bindnowtrial1_amd64.deb
+ a2a3a7877d96180cd3a1042d1085188b 147288 debian-installer optional libxkbcommon0-udeb_1.13.1-1+bindnowtrial1_amd64.udeb
+ 637aefd35972d806e76252a5303ad96e 150536 libs optional libxkbcommon0_1.13.1-1+bindnowtrial1_amd64.deb
+ 6c1df20207e319d533b4d830d064bbec 13284 x11 optional libxkbcommon_1.13.1-1+bindnowtrial1_amd64.buildinfo
+ becbc71f9eac2199c7bd85c78c2f811f 8824 libdevel optional libxkbregistry-dev_1.13.1-1+bindnowtrial1_amd64.deb
+ 598ec8ac7cc6fb2547ce3c88d654c1cd 53700 debug optional libxkbregistry0-dbgsym_1.13.1-1+bindnowtrial1_amd64.deb
+ 353e16d9af5a28f44ec9b1e86fd87156 16584 libs optional libxkbregistry0_1.13.1-1+bindnowtrial1_amd64.deb
+Package-Type: udeb

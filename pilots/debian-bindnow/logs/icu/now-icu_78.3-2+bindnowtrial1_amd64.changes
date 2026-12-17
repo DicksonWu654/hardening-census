@@ -1,0 +1,43 @@
+Format: 1.8
+Date: Sat, 09 May 2026 16:50:20 +0000
+Source: icu
+Binary: icu-devtools icu-devtools-dbgsym icu-doc libicu-dev libicu78 libicu78-dbgsym
+Architecture: amd64 all
+Version: 78.3-2+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ icu-devtools - Development utilities for International Components for Unicode
+ icu-doc    - API documentation for ICU classes and functions
+ libicu-dev - Development files for International Components for Unicode
+ libicu78   - International Components for Unicode
+Changes:
+ icu (78.3-2+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 66acc8bdf6ed4edbc50a101482ab8be491181031 1043384 icu-devtools-dbgsym_78.3-2+bindnowtrial1_amd64.deb
+ de08b84d8146f980384b85f50696c60c8233f3da 219428 icu-devtools_78.3-2+bindnowtrial1_amd64.deb
+ 9af471c75b23ad40ef99e092be9de49aba81dea5 3436144 icu-doc_78.3-2+bindnowtrial1_all.deb
+ 299bca7f7c057517969ff6ca6048f3996603b528 7005 icu_78.3-2+bindnowtrial1_amd64.buildinfo
+ 224ec78146bc3326c003add2a644f8d82bbac452 11196616 libicu-dev_78.3-2+bindnowtrial1_amd64.deb
+ e27aa612ce5f43e8185aa96afa9ff74bbcfe89d6 11001104 libicu78-dbgsym_78.3-2+bindnowtrial1_amd64.deb
+ c996507978929a17862f8e24f75c6d1a304e3bd8 10144860 libicu78_78.3-2+bindnowtrial1_amd64.deb
+Checksums-Sha256:
+ 22f736558972da9b58322cd5e440c6b6f157db2ef0b7677721d4efcae0d4e52c 1043384 icu-devtools-dbgsym_78.3-2+bindnowtrial1_amd64.deb
+ ff74790aa8d132f3648835526007ec014f63f37a12ceb5f4e681d6ea0253822b 219428 icu-devtools_78.3-2+bindnowtrial1_amd64.deb
+ aa261f0aaa668edb35a8054272cbbe10c77e88b10e82d8973b905800a5130441 3436144 icu-doc_78.3-2+bindnowtrial1_all.deb
+ 2eac6fc58b98f68a48bb1495f6665ec251b075fec0bec8c5cac3b3be26151087 7005 icu_78.3-2+bindnowtrial1_amd64.buildinfo
+ 03c2973cb32f074ceabe6dbca6b661f3d0079ec18e78d922a94de992eede166d 11196616 libicu-dev_78.3-2+bindnowtrial1_amd64.deb
+ 12507df4be40f9c230d2ab0f9d7a34a6e7570db7d09e663a244e3856bb7d7350 11001104 libicu78-dbgsym_78.3-2+bindnowtrial1_amd64.deb
+ 61eec0f930742a26f5495b26dc025fb6435663b544191c9f24cf965911963d3b 10144860 libicu78_78.3-2+bindnowtrial1_amd64.deb
+Files:
+ 72e122b0e4565eb9e3f4df9ff75e471c 1043384 debug optional icu-devtools-dbgsym_78.3-2+bindnowtrial1_amd64.deb
+ 700e10b7f10513fea3bf39674c0dbd05 219428 libdevel optional icu-devtools_78.3-2+bindnowtrial1_amd64.deb
+ 81f855b24b87fe7dcfff16e2b5b05229 3436144 doc optional icu-doc_78.3-2+bindnowtrial1_all.deb
+ 378f5774943eb7d09b9a546c24e7b268 7005 libs optional icu_78.3-2+bindnowtrial1_amd64.buildinfo
+ 190ab21e986d63c2662dd7779889ad02 11196616 libdevel optional libicu-dev_78.3-2+bindnowtrial1_amd64.deb
+ de0e3b1fc31a5b6ea26f9c5db32c8050 11001104 debug optional libicu78-dbgsym_78.3-2+bindnowtrial1_amd64.deb
+ ae96381c10caa8354279eaea930964ce 10144860 libs optional libicu78_78.3-2+bindnowtrial1_amd64.deb

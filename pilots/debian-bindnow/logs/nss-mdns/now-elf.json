@@ -1,0 +1,226 @@
+[
+  {
+    "package": "libnss-mdns-dbgsym",
+    "version": "0.15.1-6+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libnss-mdns-dbgsym_0.15.1-6+bindnowtrial1_amd64.deb",
+    "sha256": "e45d352458e8f6ebf7e4c5cc170b5b1ac565ab1c5e8c3f15d5c61659f65b7306",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/0d/f09a785c15e5861902bc488cf7144ae7745743.debug",
+        "sha256": "246fd5e99877aa3996e7e641465b63084d8ded69cade9f867de058efa847d94a",
+        "bytes": 25264,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000cb8 0x0000000000004cb8 0x0000000000004cb8 0x000000 0x000348 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/11/9b6aed50b36f08ade660a975b268c5c9973ba1.debug",
+        "sha256": "d5ee003a6ec37f03efff3399e9f8337ba0c51e0bd504fb5597093fe933ebf58e",
+        "bytes": 25304,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000cc0 0x0000000000004cc0 0x0000000000004cc0 0x000000 0x000340 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/1c/ed2aeeb3c4024705d9f43c00d0176a0b5055a3.debug",
+        "sha256": "2dfe02f110b1af26bd4534191eba3a6dcd1420f626a3125811d205d467e9be46",
+        "bytes": 25480,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000cb8 0x0000000000004cb8 0x0000000000004cb8 0x000000 0x000348 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/1d/5795a8207b6d129172f9ecc8a9608ea0be6649.debug",
+        "sha256": "a971d382fd223b8f18eb2729b19363a952b2ab36906f9bb59bd1fa874d87f64f",
+        "bytes": 25408,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000cb8 0x0000000000004cb8 0x0000000000004cb8 0x000000 0x000348 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/66/329228e28ec03f0d4cef640063590e95eb5660.debug",
+        "sha256": "232d3159d875699189ec1d2f8ab110a992b7a414683f88ec8054d44993d3817f",
+        "bytes": 25280,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000cc0 0x0000000000004cc0 0x0000000000004cc0 0x000000 0x000340 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/d9/9780c2cac3fc07762d0441f1337fdb2135d36d.debug",
+        "sha256": "93059691721f4fb764cb6b349ffe534b850a949fa1b6d0af70d5bcf817606b6f",
+        "bytes": 25424,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000cc0 0x0000000000004cc0 0x0000000000004cc0 0x000000 0x000340 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libnss-mdns",
+    "version": "0.15.1-6+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libnss-mdns_0.15.1-6+bindnowtrial1_amd64.deb",
+    "sha256": "a31d8bcefdc9483bc65f333045891c2ccbdf3e8246a7fd116d8f907c9a9f7ac3",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libnss_mdns.so.2",
+        "sha256": "8bfe29a62890aa300c5b3328f0e92af14166308254822d4f88a601e0a1766aba",
+        "bytes": 18352,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 30,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003cb8 0x0000000000004cb8 0x0000000000004cb8 0x000348 0x000348 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libnss_mdns.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libnss_mdns4.so.2",
+        "sha256": "f3fcace06afd3c8a4d133f488867408b29b58cdedaae567a7826957cd4078526",
+        "bytes": 18352,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 30,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003cb8 0x0000000000004cb8 0x0000000000004cb8 0x000348 0x000348 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libnss_mdns4.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libnss_mdns4_minimal.so.2",
+        "sha256": "9b2904a2ffdbd8a37d23d23daaae6a86f82ac371a2e86d620cf0e735b8fc6470",
+        "bytes": 18352,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 29,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003cc0 0x0000000000004cc0 0x0000000000004cc0 0x000340 0x000340 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libnss_mdns4_minimal.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libnss_mdns6.so.2",
+        "sha256": "6348023b986da43882e29eedc809eb3f2c5bc44a38703e6d955435b6306a4aa0",
+        "bytes": 18352,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 30,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003cb8 0x0000000000004cb8 0x0000000000004cb8 0x000348 0x000348 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libnss_mdns6.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libnss_mdns6_minimal.so.2",
+        "sha256": "4c018d3ff01f994a7173348a9e27665a3f9c80952e6520242e47372d76a656c4",
+        "bytes": 18352,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 29,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003cc0 0x0000000000004cc0 0x0000000000004cc0 0x000340 0x000340 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libnss_mdns6_minimal.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libnss_mdns_minimal.so.2",
+        "sha256": "9ac6562cc66616438349cf903338887ed3872cece3c0a36d1e5731d5898965a0",
+        "bytes": 18352,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 29,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003cc0 0x0000000000004cc0 0x0000000000004cc0 0x000340 0x000340 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libnss_mdns_minimal.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

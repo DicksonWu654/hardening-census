@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Fri, 01 Nov 2024 18:44:50 +0100
+Source: libxcomposite
+Binary: libxcomposite-dev libxcomposite1 libxcomposite1-dbgsym
+Architecture: amd64
+Version: 1:0.4.6-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libxcomposite-dev - X11 Composite extension library (development headers)
+ libxcomposite1 - X11 Composite extension library
+Changes:
+ libxcomposite (1:0.4.6-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 55a0ebd6e66927bfe816e625de0589903d877a38 20128 libxcomposite-dev_0.4.6-1+bindnowtrial1_amd64.deb
+ 0d8632a5dd7710211471ffaee0be33a2c5ef8721 21096 libxcomposite1-dbgsym_0.4.6-1+bindnowtrial1_amd64.deb
+ 4fb7cfa726a0662ff1f55064971edbe6bc14c9a2 16400 libxcomposite1_0.4.6-1+bindnowtrial1_amd64.deb
+ 7cd54221900a0fc79986fe5874b23ae630017be6 6171 libxcomposite_0.4.6-1+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ 128679cf6283edbc92e67eb8507ae752e111d8739b8806b61d567514a12365e7 20128 libxcomposite-dev_0.4.6-1+bindnowtrial1_amd64.deb
+ aa89d07d3b132a50cba0f702c343e5bcb4c985a78e41d131029aea8d48a746fe 21096 libxcomposite1-dbgsym_0.4.6-1+bindnowtrial1_amd64.deb
+ aea3ce5b959cbe1466a5929d4a6a3ad165a8ed24b74c70ddd8d9069fe9bc400d 16400 libxcomposite1_0.4.6-1+bindnowtrial1_amd64.deb
+ 090ec0ac5c59c064bbf47e4094e60df40613bd8bf1d7dc35a4191aebd4bd6cc5 6171 libxcomposite_0.4.6-1+bindnowtrial1_amd64.buildinfo
+Files:
+ 6d786e417d5978d2ffe5a47a7b6da108 20128 libdevel optional libxcomposite-dev_0.4.6-1+bindnowtrial1_amd64.deb
+ e198e8ea40000818edda07cd5beb6706 21096 debug optional libxcomposite1-dbgsym_0.4.6-1+bindnowtrial1_amd64.deb
+ 7f3c378604fc61462aff34f576686580 16400 libs optional libxcomposite1_0.4.6-1+bindnowtrial1_amd64.deb
+ 822ed5e3470eb4595c03266fdab3f745 6171 x11 optional libxcomposite_0.4.6-1+bindnowtrial1_amd64.buildinfo

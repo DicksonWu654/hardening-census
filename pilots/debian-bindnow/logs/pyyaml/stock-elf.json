@@ -1,0 +1,103 @@
+[
+  {
+    "package": "python3-yaml-dbgsym",
+    "version": "6.0.3-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "python3-yaml-dbgsym_6.0.3-1+bindnowtrial1_amd64.deb",
+    "sha256": "ed8104c66aae9a9df590510b328204929d2c45005af12b4af08a5a8a7f0fb13c",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/74/8125709f6cfbe13c5f470758acd7577d0b1313.debug",
+        "sha256": "03ca479c3a304a343e951cc9ac1d14c2a35d2865d2aec06dc587f4795dba7a8a",
+        "bytes": 523816,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0006f0 0x00000000000406f0 0x00000000000406f0 0x000000 0x000910 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/99/fb5aa98e8e39d6ce7e4989658d4c4341dd71b6.debug",
+        "sha256": "a35dd2caa911dd94f994821e551d62ea504e3b70d7dde9cd5cb3ed1109a7c3b8",
+        "bytes": 524216,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0006e0 0x00000000000406e0 0x00000000000406e0 0x000000 0x000920 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.dwz/x86_64-linux-gnu/python3-yaml.debug",
+        "sha256": "4a23cefb510a228d07158a69cf93075ed2450508f75a85015914d6f73965bbe1",
+        "bytes": 16080,
+        "type": "REL",
+        "dynamic": false,
+        "gnu_relro": false,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": []
+      }
+    ]
+  },
+  {
+    "package": "python3-yaml",
+    "version": "6.0.3-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "python3-yaml_6.0.3-1+bindnowtrial1_amd64.deb",
+    "sha256": "b4c2f8fb78d0522e54e5399be4723ad3dd2977ba6091e981363d996093791915",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/python3/dist-packages/yaml/_yaml.cpython-314-x86_64-linux-gnu.so",
+        "sha256": "cc70a926e7a66c4e36b567be8f9868797ff529895619015e4f691322846866b9",
+        "bytes": 269112,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 169,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x03f6f0 0x00000000000406f0 0x00000000000406f0 0x000910 0x000910 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libyaml-0.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/python3/dist-packages/yaml/_yaml.cpython-315-x86_64-linux-gnu.so",
+        "sha256": "d1b0c9b2a93b86c9be15242c3ac5bde789be5010f0966cc10d9f2addeeeb551e",
+        "bytes": 269208,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 171,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x03f6e0 0x00000000000406e0 0x00000000000406e0 0x000920 0x000920 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libyaml-0.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

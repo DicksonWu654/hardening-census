@@ -1,0 +1,66 @@
+[
+  {
+    "package": "libxcomposite-dev",
+    "version": "1:0.4.6-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxcomposite-dev_0.4.6-1+bindnowtrial1_amd64.deb",
+    "sha256": "128679cf6283edbc92e67eb8507ae752e111d8739b8806b61d567514a12365e7",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libxcomposite1-dbgsym",
+    "version": "1:0.4.6-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxcomposite1-dbgsym_0.4.6-1+bindnowtrial1_amd64.deb",
+    "sha256": "aa89d07d3b132a50cba0f702c343e5bcb4c985a78e41d131029aea8d48a746fe",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/35/c968f592a2117b63d91c9230c697e57b39bc71.debug",
+        "sha256": "b20750da0b633af30e074ada23ad0da9544bfcf32592572ee7a7d292898bf48f",
+        "bytes": 24040,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d48 0x0000000000003d48 0x0000000000003d48 0x000000 0x0002b8 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxcomposite1",
+    "version": "1:0.4.6-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxcomposite1_0.4.6-1+bindnowtrial1_amd64.deb",
+    "sha256": "aea3ce5b959cbe1466a5929d4a6a3ad165a8ed24b74c70ddd8d9069fe9bc400d",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libXcomposite.so.1.0.0",
+        "sha256": "f44f6fd27a98696b44e0667c7dde8deedd0e5bed7b2ceba337e6124955fa2752",
+        "bytes": 14176,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 9,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d48 0x0000000000003d48 0x0000000000003d48 0x0002b8 0x0002b8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libXcomposite.so.1]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

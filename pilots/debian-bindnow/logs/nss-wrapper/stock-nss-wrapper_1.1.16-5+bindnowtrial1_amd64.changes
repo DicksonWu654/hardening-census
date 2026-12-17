@@ -1,0 +1,28 @@
+Format: 1.8
+Date: Mon, 05 Jan 2026 19:51:16 +0100
+Source: nss-wrapper
+Binary: libnss-wrapper libnss-wrapper-dbgsym
+Architecture: amd64
+Version: 1.1.16-5+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libnss-wrapper - NSS wrapper library
+Changes:
+ nss-wrapper (1.1.16-5+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 6bd2a9e962bb1295af700dfd18fbcf4a5181c0f1 74760 libnss-wrapper-dbgsym_1.1.16-5+bindnowtrial1_amd64.deb
+ 10dfe9d7a4f4278b97010791d9f50dba0b948bf4 34040 libnss-wrapper_1.1.16-5+bindnowtrial1_amd64.deb
+ d857ed9f695aac8dcb38daa3b6053e0319a553d0 6463 nss-wrapper_1.1.16-5+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ f49d119cea2edb05c9c21d64ded8f3c37b926d7233198de072b94cf4c033cd3a 74760 libnss-wrapper-dbgsym_1.1.16-5+bindnowtrial1_amd64.deb
+ 796a671e1cd8d427fc323c4778b8d5e172038de749b039b1b191862373a50e41 34040 libnss-wrapper_1.1.16-5+bindnowtrial1_amd64.deb
+ ca8bc03997a6cf52d44d3392f470e82ebd6bc4d02a567546bc0a536e64fff8e6 6463 nss-wrapper_1.1.16-5+bindnowtrial1_amd64.buildinfo
+Files:
+ e02c9bb4b87f4c5458d5bc84d93c6614 74760 debug optional libnss-wrapper-dbgsym_1.1.16-5+bindnowtrial1_amd64.deb
+ 2895c2572063c7aa2e1c72cc354c5ddb 34040 devel optional libnss-wrapper_1.1.16-5+bindnowtrial1_amd64.deb
+ 4f87bfc5a1d363b2e807a5fbd093d400 6463 devel optional nss-wrapper_1.1.16-5+bindnowtrial1_amd64.buildinfo

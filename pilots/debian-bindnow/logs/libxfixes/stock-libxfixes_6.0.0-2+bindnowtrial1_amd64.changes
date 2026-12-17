@@ -1,0 +1,36 @@
+Format: 1.8
+Date: Mon, 03 Oct 2022 11:56:02 +0300
+Source: libxfixes
+Binary: libxfixes-dev libxfixes3 libxfixes3-dbgsym libxfixes3-udeb
+Architecture: amd64
+Version: 1:6.0.0-2+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libxfixes-dev - X11 miscellaneous 'fixes' extension library (development headers)
+ libxfixes3 - X11 miscellaneous 'fixes' extension library
+ libxfixes3-udeb - X11 miscellaneous 'fixes' extension library (udeb)
+Changes:
+ libxfixes (1:6.0.0-2+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 388d9a0a13a7d5cc256a10f48a73f92062cb8c90 22412 libxfixes-dev_6.0.0-2+bindnowtrial1_amd64.deb
+ bc50e5ba35247d8d21a79d08a9880318f051e4ab 34604 libxfixes3-dbgsym_6.0.0-2+bindnowtrial1_amd64.deb
+ 30c7a8785593507ed8dd16225dba1828ff2869f4 7952 libxfixes3-udeb_6.0.0-2+bindnowtrial1_amd64.udeb
+ d7373bf45a3b70955472b79223fe8ffa76c0e419 20252 libxfixes3_6.0.0-2+bindnowtrial1_amd64.deb
+ ad89a406c7b741f3b26eea60886b365e70e7474b 6082 libxfixes_6.0.0-2+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ eb4854d34b2dff79685aaa4ca228a3db0c930dedcf4c02262f5b467d8d2113bb 22412 libxfixes-dev_6.0.0-2+bindnowtrial1_amd64.deb
+ bd39538923088a2c67a0f2c3fce5500024c3d2efed9015742610c594c40ffe18 34604 libxfixes3-dbgsym_6.0.0-2+bindnowtrial1_amd64.deb
+ ca1be302baf81ca9eb00d9cd1d092c09f89ccba38af6e983956776be92526236 7952 libxfixes3-udeb_6.0.0-2+bindnowtrial1_amd64.udeb
+ 8968e20d14ab8f4a0aa543617835066e7d45125a92e21003d76bf363b7d97a45 20252 libxfixes3_6.0.0-2+bindnowtrial1_amd64.deb
+ d42f6ab46810d772591af8a4dc0dd22bcc03f5732b9f01c1f054992254dc12db 6082 libxfixes_6.0.0-2+bindnowtrial1_amd64.buildinfo
+Files:
+ e92d10a56a94cf89d3fbe6e874979272 22412 libdevel optional libxfixes-dev_6.0.0-2+bindnowtrial1_amd64.deb
+ 28dfd6d1017df2b455edbbb67443bd81 34604 debug optional libxfixes3-dbgsym_6.0.0-2+bindnowtrial1_amd64.deb
+ 53f65538fa78f4a1f7c5672701454465 7952 debian-installer optional libxfixes3-udeb_6.0.0-2+bindnowtrial1_amd64.udeb
+ 6dd33d7b512784ee9a1946830ae3bad7 20252 libs optional libxfixes3_6.0.0-2+bindnowtrial1_amd64.deb
+ 4f91969743c73643ffbcaae7166e5576 6082 x11 optional libxfixes_6.0.0-2+bindnowtrial1_amd64.buildinfo

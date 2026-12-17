@@ -1,0 +1,57 @@
+[
+  {
+    "package": "libdbd-sqlite3-perl-dbgsym",
+    "version": "1.78-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libdbd-sqlite3-perl-dbgsym_1.78-1+bindnowtrial1_amd64.deb",
+    "sha256": "d96f418f4cd09aab26c977cc96f61720288310e9575f043f97f6c71ca6f98812",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/4f/cd9c0646248d4b73aa8ffcea861cab30477ff2.debug",
+        "sha256": "d37fca81dcb61f3f79badd1386e0e373b0ec209c5d56774e57b5be7ecd891939",
+        "bytes": 264144,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000790 0x000000000002f790 0x000000000002f790 0x000000 0x000870 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libdbd-sqlite3-perl",
+    "version": "1.78-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libdbd-sqlite3-perl_1.78-1+bindnowtrial1_amd64.deb",
+    "sha256": "ca47187b6723a803d45bb242a997166f81874e0e72e6201bf534177f2c980608",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/perl5/5.44/auto/DBD/SQLite/SQLite.so",
+        "sha256": "faee430e63fc40f3bfbe0f6d3b42d7843ae34f9ffe7bdce4a51a6592466ce7c1",
+        "bytes": 194776,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 174,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x02e790 0x000000000002f790 0x000000000002f790 0x000870 0x000870 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libsqlite3.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+          "0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

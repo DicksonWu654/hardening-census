@@ -1,0 +1,53 @@
+Format: 1.8
+Date: Fri, 11 Dec 2026 09:08:06 +0100
+Source: gst-plugins-good1.0
+Binary: gstreamer1.0-gtk3 gstreamer1.0-gtk3-dbgsym gstreamer1.0-plugins-good gstreamer1.0-plugins-good-dbgsym gstreamer1.0-pulseaudio gstreamer1.0-qt5 gstreamer1.0-qt5-dbgsym gstreamer1.0-qt6 gstreamer1.0-qt6-dbgsym
+Architecture: amd64
+Version: 1.28.10-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Maintainers of GStreamer packages <gst-plugins-good1.0@packages.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ gstreamer1.0-gtk3 - GStreamer plugin for GTK+3
+ gstreamer1.0-plugins-good - GStreamer plugins from the "good" set
+ gstreamer1.0-pulseaudio - GStreamer plugin for PulseAudio (transitional package)
+ gstreamer1.0-qt5 - GStreamer plugin for Qt5
+ gstreamer1.0-qt6 - GStreamer plugin for Qt6
+Changes:
+ gst-plugins-good1.0 (1.28.10-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 7f9f871ac91a5cdf2bbf8bf65c1e95ba1765707f 26828 gst-plugins-good1.0_1.28.10-1+bindnowtrial1_amd64.buildinfo
+ 6c24418e16005a7aa1a107def1ce134aca27b351 90372 gstreamer1.0-gtk3-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ 581dc6540d3f23b300abd4a012bc775cd5531d88 106888 gstreamer1.0-gtk3_1.28.10-1+bindnowtrial1_amd64.deb
+ 88235aa24778e486806c422fdf46287c7a35f7de 7080568 gstreamer1.0-plugins-good-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ 6124d9a1411d461538b1c214a6b4e1721d6fc1a4 2505840 gstreamer1.0-plugins-good_1.28.10-1+bindnowtrial1_amd64.deb
+ f866e776e72bf675bea16202a0427665f82190c2 86136 gstreamer1.0-pulseaudio_1.28.10-1+bindnowtrial1_amd64.deb
+ 9d5897b130257f0c4398875b33c4d6eb091a3d0e 1396456 gstreamer1.0-qt5-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ 6eaa881bd8af6b3de177d98bce7c1293a201e65a 145416 gstreamer1.0-qt5_1.28.10-1+bindnowtrial1_amd64.deb
+ 9efbb12190911c5d6a863cf05691eee80f288d20 1692156 gstreamer1.0-qt6-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ f6f7fd70b1e23038c541817a684ca286832c0f04 165224 gstreamer1.0-qt6_1.28.10-1+bindnowtrial1_amd64.deb
+Checksums-Sha256:
+ e0d6a83e0ab21a54ee9adf702510d2b84ed86350db34c63b4a6d59724290d0c7 26828 gst-plugins-good1.0_1.28.10-1+bindnowtrial1_amd64.buildinfo
+ 100fdd7932804be3ca47a47eb0994ddfaed605f0a8513124b6810e58003473d1 90372 gstreamer1.0-gtk3-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ 2a3543690e514cf974a3bb17d6728a9144555cca283dc2242a500e5703be0a2a 106888 gstreamer1.0-gtk3_1.28.10-1+bindnowtrial1_amd64.deb
+ 0744cf5ae8bad0a017b87795247f74b225336d86931cf870361094d463c6eb8d 7080568 gstreamer1.0-plugins-good-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ 3adef2f634b5d670f0a8b85770d95b0eca7419733d84b1015282f39dc3282366 2505840 gstreamer1.0-plugins-good_1.28.10-1+bindnowtrial1_amd64.deb
+ 2e8d7bce1f869f3fac3e03fae6c0aa839b7ee061bfeb67a5ae73b3fe41f3063c 86136 gstreamer1.0-pulseaudio_1.28.10-1+bindnowtrial1_amd64.deb
+ 97b3044ad12f67eefa22766c2fa4cc9e6646ec3ca5705caa6eaf7bbb4eb1214f 1396456 gstreamer1.0-qt5-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ 7cb9dd55e71b732b0abba5cab67d30699524253dca7ab7220837fd71fb42b813 145416 gstreamer1.0-qt5_1.28.10-1+bindnowtrial1_amd64.deb
+ c15f204fb18402c0ef245062098207d3812bdd35e6d93c87561dc98db9d3ea01 1692156 gstreamer1.0-qt6-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ b5e580dc2f79be42f173271ad1b1284e453955418c1d9879531d327cf84c308c 165224 gstreamer1.0-qt6_1.28.10-1+bindnowtrial1_amd64.deb
+Files:
+ 8a2dd299c2fb3543b161bf129439c037 26828 libs optional gst-plugins-good1.0_1.28.10-1+bindnowtrial1_amd64.buildinfo
+ 8217aae85e6e0d1c577c9840c16f8c7f 90372 debug optional gstreamer1.0-gtk3-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ 40d32e60482107399243a630442e541d 106888 graphics optional gstreamer1.0-gtk3_1.28.10-1+bindnowtrial1_amd64.deb
+ b4be64edaa49cfbb8c125086fd3d9b6c 7080568 debug optional gstreamer1.0-plugins-good-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ d9292791c44be35c3b74666618343f8c 2505840 libs optional gstreamer1.0-plugins-good_1.28.10-1+bindnowtrial1_amd64.deb
+ 61465bc36a0da714abd4f5ef115c372c 86136 oldlibs optional gstreamer1.0-pulseaudio_1.28.10-1+bindnowtrial1_amd64.deb
+ c4d6b1959fbe29f4aeb497a323551cc8 1396456 debug optional gstreamer1.0-qt5-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ 0ddd6653da532c2f7a42eb1a33dc18bd 145416 graphics optional gstreamer1.0-qt5_1.28.10-1+bindnowtrial1_amd64.deb
+ 7d50aeada33168164b6f65a55ef8c196 1692156 debug optional gstreamer1.0-qt6-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ e0612f31ce3183695f0d050788ae2999 165224 graphics optional gstreamer1.0-qt6_1.28.10-1+bindnowtrial1_amd64.deb

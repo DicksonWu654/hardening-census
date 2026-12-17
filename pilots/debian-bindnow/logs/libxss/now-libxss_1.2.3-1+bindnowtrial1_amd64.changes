@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Thu, 06 Sep 2018 14:25:04 +0200
+Source: libxss
+Binary: libxss-dev libxss1 libxss1-dbgsym
+Architecture: amd64
+Version: 1:1.2.3-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libxss-dev - X11 Screen Saver extension library (development headers)
+ libxss1    - X11 Screen Saver extension library
+Changes:
+ libxss (1:1.2.3-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 492a810ef0e9e863c096168b780b108564fd9d78 22440 libxss-dev_1.2.3-1+bindnowtrial1_amd64.deb
+ 59d2d66767180b15f70032618c2a5623d30f71a3 23136 libxss1-dbgsym_1.2.3-1+bindnowtrial1_amd64.deb
+ 568897ca5ddfe08e71a8ef6c03efbda30f1e52bb 16648 libxss1_1.2.3-1+bindnowtrial1_amd64.deb
+ 76839905f964b985d0a09a191861c90ded8807aa 5782 libxss_1.2.3-1+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ 73071f4f3fbcd88e25a140f8e7fe0acb55be20a3d2e7b565cfb60715ea0dbd39 22440 libxss-dev_1.2.3-1+bindnowtrial1_amd64.deb
+ 0cb87f07e2cc1d183149e4c2c9f3f2d000e27937f8ed9791ec3858328d52bc9c 23136 libxss1-dbgsym_1.2.3-1+bindnowtrial1_amd64.deb
+ f84ec5d0283566895d30c073068c4126e05cce1b8d048c4b088cad25f952e8ef 16648 libxss1_1.2.3-1+bindnowtrial1_amd64.deb
+ c2c49521dd012e1ec99a4d02929e299930e994d5b5f3b45a1bded2d27a725424 5782 libxss_1.2.3-1+bindnowtrial1_amd64.buildinfo
+Files:
+ cbd7405edc078ed166230d197b3285bc 22440 libdevel optional libxss-dev_1.2.3-1+bindnowtrial1_amd64.deb
+ 86afda1facf7efca2317759c0f46bc62 23136 debug optional libxss1-dbgsym_1.2.3-1+bindnowtrial1_amd64.deb
+ 7f7899df8b8c231e1455a0e3ec0cb138 16648 libs optional libxss1_1.2.3-1+bindnowtrial1_amd64.deb
+ cde0a7bbc043d4febcf9b2158183ca74 5782 x11 optional libxss_1.2.3-1+bindnowtrial1_amd64.buildinfo

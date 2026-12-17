@@ -1,0 +1,46 @@
+Format: 1.8
+Date: Sun, 20 Sep 2026 09:18:39 +0200
+Source: glib-networking
+Binary: glib-networking glib-networking-common glib-networking-dbgsym glib-networking-services glib-networking-services-dbgsym glib-networking-tests glib-networking-tests-dbgsym
+Architecture: all amd64
+Version: 2.90.0-2+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ glib-networking - network-related giomodules for GLib
+ glib-networking-common - network-related giomodules for GLib - data files
+ glib-networking-services - network-related giomodules for GLib - D-Bus services
+ glib-networking-tests - network-related giomodules for GLib - installed tests
+Changes:
+ glib-networking (2.90.0-2+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ df1ec375c7d0f8702bb00ca2f612e04d4957eb98 90080 glib-networking-common_2.90.0-2+bindnowtrial1_all.deb
+ 557b23cfe684411fd2b50578d5b6dcf3ddff3aaf 215132 glib-networking-dbgsym_2.90.0-2+bindnowtrial1_amd64.deb
+ b10ec042f77cc3db27edaa31fbb55849d5b0beed 16812 glib-networking-services-dbgsym_2.90.0-2+bindnowtrial1_amd64.deb
+ 67bad827e7d41eadb293fe69740691b9b4b6a915 9320 glib-networking-services_2.90.0-2+bindnowtrial1_amd64.deb
+ c4519fb70b12bd99a4125faa04e50ed31b0f89c5 159048 glib-networking-tests-dbgsym_2.90.0-2+bindnowtrial1_amd64.deb
+ cc68a954dae332d06588675faf7218e7a337df62 109460 glib-networking-tests_2.90.0-2+bindnowtrial1_amd64.deb
+ fbcc86b18e1fd8232458eacb5654e5dcd2f53fe5 10080 glib-networking_2.90.0-2+bindnowtrial1_amd64.buildinfo
+ 518d99410178e5004090e77c7d7b4e267369572d 69708 glib-networking_2.90.0-2+bindnowtrial1_amd64.deb
+Checksums-Sha256:
+ c3c880d7f012e991f94bd22dff3b3234b556ace610cacf0723dd60500d8dbd88 90080 glib-networking-common_2.90.0-2+bindnowtrial1_all.deb
+ 87a2c898463d46b2b42aa77f19758ffb0db3b26f194867ed0c704933a36fc3a1 215132 glib-networking-dbgsym_2.90.0-2+bindnowtrial1_amd64.deb
+ cd12c17f5b917ecc1ad92585e80c7545faacab4cae25e38ad4f6d1b6de9091e5 16812 glib-networking-services-dbgsym_2.90.0-2+bindnowtrial1_amd64.deb
+ c43c0af988b13619bf1c649185963595e68d35f61e7009045e7ab707de619cf8 9320 glib-networking-services_2.90.0-2+bindnowtrial1_amd64.deb
+ 82b92684adc374a2d5067bcb3e2c44ffddaadaf64d4dc3871287ff3933b4e24e 159048 glib-networking-tests-dbgsym_2.90.0-2+bindnowtrial1_amd64.deb
+ 379e1697324382e2e61413b620b11e0ccd03254618625a961b56336b85103fd8 109460 glib-networking-tests_2.90.0-2+bindnowtrial1_amd64.deb
+ 1c05e5ec17523ac1aa71f23103de293e1fcfec3c481e67aa0fec910bb3bfc947 10080 glib-networking_2.90.0-2+bindnowtrial1_amd64.buildinfo
+ 35ff3fa1e25ff63d67d430686fd20232fa11570494c4a5007d112e06f50c3da1 69708 glib-networking_2.90.0-2+bindnowtrial1_amd64.deb
+Files:
+ 73551e3e86be47c1bca072b6e0a2936f 90080 libs optional glib-networking-common_2.90.0-2+bindnowtrial1_all.deb
+ 89b1c1b534f0dbfc586de001ee9a728e 215132 debug optional glib-networking-dbgsym_2.90.0-2+bindnowtrial1_amd64.deb
+ a556818637d02b07e48277647b7d24cb 16812 debug optional glib-networking-services-dbgsym_2.90.0-2+bindnowtrial1_amd64.deb
+ b668e2bc5e0638a5d5f1ea734ecaaf42 9320 libs optional glib-networking-services_2.90.0-2+bindnowtrial1_amd64.deb
+ 4d13b628aaa0b2ab65974b9ced9877c7 159048 debug optional glib-networking-tests-dbgsym_2.90.0-2+bindnowtrial1_amd64.deb
+ b34d5f81866edb2073aae085ac71ddf7 109460 misc optional glib-networking-tests_2.90.0-2+bindnowtrial1_amd64.deb
+ 536734767d58e860c1574a138e3ec50c 10080 libs optional glib-networking_2.90.0-2+bindnowtrial1_amd64.buildinfo
+ d1e0a8bc82b096a301a1fa239c60df69 69708 libs optional glib-networking_2.90.0-2+bindnowtrial1_amd64.deb

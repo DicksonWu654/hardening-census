@@ -1,0 +1,39 @@
+Format: 1.8
+Date: Fri, 6 Nov 2026 22:21:11 +0500
+Source: libarchive
+Binary: libarchive-dev libarchive-tools libarchive-tools-dbgsym libarchive13t64 libarchive13t64-dbgsym
+Architecture: amd64
+Version: 3.8.11-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Gabriel Barrantes <gabriel.barrantes.dev@outlook.com>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libarchive-dev - Multi-format archive and compression library (development files)
+ libarchive-tools - FreeBSD implementations of 'tar' and 'cpio' and other archive too
+ libarchive13t64 - Multi-format archive and compression library (shared library)
+Changes:
+ libarchive (3.8.11-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ f50615505fde2f04d40944f6a3d865f784fe7a7b 608544 libarchive-dev_3.8.11-1+bindnowtrial1_amd64.deb
+ eaaa71066fa41ae07b6f5ad6ed52ddd80bd65384 146292 libarchive-tools-dbgsym_3.8.11-1+bindnowtrial1_amd64.deb
+ 69be5724f03bd34cd1ecba4bffcd15facbf22c64 88168 libarchive-tools_3.8.11-1+bindnowtrial1_amd64.deb
+ 68a8f22a002f29d88a8a796f28ed8a14a6978a03 1302640 libarchive13t64-dbgsym_3.8.11-1+bindnowtrial1_amd64.deb
+ 16d7ebc1fe82d28b5eecb4a918f7851be89f7ea2 386808 libarchive13t64_3.8.11-1+bindnowtrial1_amd64.deb
+ b2ee0da15c5bf7508d6ce317c8e1f67b2830f332 6766 libarchive_3.8.11-1+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ 15e9a3458707071b033047e6e00719c7740fbf4c79de17c6634c4623c6df1dcd 608544 libarchive-dev_3.8.11-1+bindnowtrial1_amd64.deb
+ bd963fc6f770ce685fff8eceacc99ee7f1b5fba0def84e747304b402052f5687 146292 libarchive-tools-dbgsym_3.8.11-1+bindnowtrial1_amd64.deb
+ 58e7d8a6b2deabca3263d3d50dab410c436af1fae341b8f68f12a92359cc676f 88168 libarchive-tools_3.8.11-1+bindnowtrial1_amd64.deb
+ 54d03026e9868893e8a3656203f6da764a8b5e0334a8d17bd589f77c27c0e3cc 1302640 libarchive13t64-dbgsym_3.8.11-1+bindnowtrial1_amd64.deb
+ 096fa7179fc45fdce2388500227d6c61706bfba8722f6a38fa946fcebb4dae1a 386808 libarchive13t64_3.8.11-1+bindnowtrial1_amd64.deb
+ a36015c4a045afc5231a7fcf5e076f57e942a21d772d469b2911f6077002c67f 6766 libarchive_3.8.11-1+bindnowtrial1_amd64.buildinfo
+Files:
+ 2c1fe520c631052a27fe44f37cb185fe 608544 libdevel optional libarchive-dev_3.8.11-1+bindnowtrial1_amd64.deb
+ 5496c0b35002ccaf173017e313bd374f 146292 debug optional libarchive-tools-dbgsym_3.8.11-1+bindnowtrial1_amd64.deb
+ 759347e18147b8bcf9e94b8c4efe0425 88168 utils optional libarchive-tools_3.8.11-1+bindnowtrial1_amd64.deb
+ 99bccf6817cee7fc0ad4acf4626ce782 1302640 debug optional libarchive13t64-dbgsym_3.8.11-1+bindnowtrial1_amd64.deb
+ 09689d72c72d3b001f0007dd7b8c57dc 386808 libs optional libarchive13t64_3.8.11-1+bindnowtrial1_amd64.deb
+ 1621a4727ea95f0c03a4f38527dc02c2 6766 libs optional libarchive_3.8.11-1+bindnowtrial1_amd64.buildinfo

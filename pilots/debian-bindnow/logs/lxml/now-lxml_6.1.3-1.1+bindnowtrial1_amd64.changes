@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Sat, 24 Oct 2026 11:31:53 +0200
+Source: lxml
+Binary: python-lxml-doc python3-lxml python3-lxml-dbgsym
+Architecture: all amd64
+Version: 6.1.3-1.1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Matthias Klose <doko@debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ python-lxml-doc - pythonic binding for the libxml2 and libxslt libraries (documenta
+ python3-lxml - pythonic binding for the libxml2 and libxslt libraries
+Changes:
+ lxml (6.1.3-1.1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 0a88533cebad4859b8fd1c15ee5066bad6212c64 7715 lxml_6.1.3-1.1+bindnowtrial1_amd64.buildinfo
+ 94fbe7f4f5a59b33dfe42992acdfaa0929377227 315804 python-lxml-doc_6.1.3-1.1+bindnowtrial1_all.deb
+ 9c81076c37c7ae1ca661bdad169f2fe570821dc2 17250328 python3-lxml-dbgsym_6.1.3-1.1+bindnowtrial1_amd64.deb
+ 03b6aca5991dd41178ba5df997fbef446050f015 2121116 python3-lxml_6.1.3-1.1+bindnowtrial1_amd64.deb
+Checksums-Sha256:
+ a9c4da28322d15c5e6a83b7aa8f0af3799ddebd6a8e74adf0925591668effda0 7715 lxml_6.1.3-1.1+bindnowtrial1_amd64.buildinfo
+ 04dd1ddc71d8bd576919ba0eb9a1ba1c7fb179c08aa79f629d6b54797e9ba739 315804 python-lxml-doc_6.1.3-1.1+bindnowtrial1_all.deb
+ c56a2bd89d8872a6a991d069b8ca5390f23c40a31706b632f0bd1a964aaa4d03 17250328 python3-lxml-dbgsym_6.1.3-1.1+bindnowtrial1_amd64.deb
+ a51aae107310267c052d1cb3e0ce9f1e980168bb3a35f91bbd09ef74689e1b13 2121116 python3-lxml_6.1.3-1.1+bindnowtrial1_amd64.deb
+Files:
+ f620b53835f7cd92b3f7e6162c39cefc 7715 python optional lxml_6.1.3-1.1+bindnowtrial1_amd64.buildinfo
+ 7bd71689d818799ed6204ea8e9cae892 315804 doc optional python-lxml-doc_6.1.3-1.1+bindnowtrial1_all.deb
+ 8afcca13ad3233be8e462a3fdc3c51b1 17250328 debug optional python3-lxml-dbgsym_6.1.3-1.1+bindnowtrial1_amd64.deb
+ 254010c50cc7ac671ba674a03e5520b2 2121116 python optional python3-lxml_6.1.3-1.1+bindnowtrial1_amd64.deb

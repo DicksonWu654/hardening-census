@@ -1,0 +1,58 @@
+[
+  {
+    "package": "libnet-ssleay-perl-dbgsym",
+    "version": "1.96-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libnet-ssleay-perl-dbgsym_1.96-2+bindnowtrial1_amd64.deb",
+    "sha256": "82842d081d47ee03e5843a7b6d9fdc97d598de8546c1ad23c998e80646d8ed41",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/23/796f159834ede42a1e41f5cf777f3f8924460d.debug",
+        "sha256": "0697ec86eb35edc57424cc966c3d42cefbef444096b2e09cc7610fe57f54437c",
+        "bytes": 679632,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000518 0x0000000000088518 0x0000000000088518 0x000000 0x001ae8 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libnet-ssleay-perl",
+    "version": "1.96-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libnet-ssleay-perl_1.96-2+bindnowtrial1_amd64.deb",
+    "sha256": "ce6f8b27d01c8d9837ca633f9e5e8c45bdde5b0b99e434be5a72253e3e8c6e46",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/perl5/5.44/auto/Net/SSLeay/SSLeay.so",
+        "sha256": "6dc04bb06f755274d558b99e5cfe620752fef608420ad944a85eac08a90acd89",
+        "bytes": 567136,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 749,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x088518 0x0000000000088518 0x0000000000088518 0x001ae8 0x001ae8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libssl.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

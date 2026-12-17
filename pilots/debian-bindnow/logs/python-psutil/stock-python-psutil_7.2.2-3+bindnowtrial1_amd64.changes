@@ -1,0 +1,28 @@
+Format: 1.8
+Date: Sun, 25 Oct 2026 20:28:10 -0400
+Source: python-psutil
+Binary: python3-psutil python3-psutil-dbgsym
+Architecture: amd64
+Version: 7.2.2-3+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Sandro Tosi <morph@debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ python3-psutil - cross-platform library for process and system monitoring in Pytho
+Changes:
+ python-psutil (7.2.2-3+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 94b249925cec96cc202c5343f48f9276c8c2f90b 6527 python-psutil_7.2.2-3+bindnowtrial1_amd64.buildinfo
+ df9fa417ef087a4ff1deefbd9500d3912dd95739 41984 python3-psutil-dbgsym_7.2.2-3+bindnowtrial1_amd64.deb
+ 4360139df2b704575b2d1ae595b9022a321adf0b 140092 python3-psutil_7.2.2-3+bindnowtrial1_amd64.deb
+Checksums-Sha256:
+ eb582548f02a0152fed899c8c4246eb917dd442cf7c1cc373bce8f665b02aeb2 6527 python-psutil_7.2.2-3+bindnowtrial1_amd64.buildinfo
+ e12650321d7cf27bc983953e8534fc9f8d6fba24713157d00b6b80ffc99589f7 41984 python3-psutil-dbgsym_7.2.2-3+bindnowtrial1_amd64.deb
+ 92427eb08f73a2bea4c03bb1463cfe424574b0811aeb177f512c3581e7d5feca 140092 python3-psutil_7.2.2-3+bindnowtrial1_amd64.deb
+Files:
+ 0827e785b85b42e0af44199643953fc5 6527 python optional python-psutil_7.2.2-3+bindnowtrial1_amd64.buildinfo
+ c4c9b9a298cd8ae5882976c1ca53046a 41984 debug optional python3-psutil-dbgsym_7.2.2-3+bindnowtrial1_amd64.deb
+ 91e013d781476062cec86b8c7be556cb 140092 python optional python3-psutil_7.2.2-3+bindnowtrial1_amd64.deb

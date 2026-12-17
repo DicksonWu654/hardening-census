@@ -1,0 +1,36 @@
+Format: 1.8
+Date: Sat, 24 Oct 2026 09:25:09 +0200
+Source: python-cffi
+Binary: python-cffi-doc python3-cffi python3-cffi-backend python3-cffi-backend-dbgsym
+Architecture: all amd64
+Version: 2.1.1-2+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ python-cffi-doc - Foreign Function Interface for Python calling C code - documentat
+ python3-cffi - Foreign Function Interface for Python 3 calling C code
+ python3-cffi-backend - Foreign Function Interface for Python 3 calling C code - runtime
+Changes:
+ python-cffi (2.1.1-2+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 8f01dc150d57243b9906e8ddaf10822c5e12d0e0 151704 python-cffi-doc_2.1.1-2+bindnowtrial1_all.deb
+ f008e40c6cad3be5c349980fcf6441ed24115e25 8131 python-cffi_2.1.1-2+bindnowtrial1_amd64.buildinfo
+ 0ac79f59458935574974c66c112476407836c1c0 494436 python3-cffi-backend-dbgsym_2.1.1-2+bindnowtrial1_amd64.deb
+ 092709dd9a6922b3fc5b20a4002e0dcf59672ce5 107208 python3-cffi-backend_2.1.1-2+bindnowtrial1_amd64.deb
+ c0e4eaf91e84f181597fa954d4b8ef97af354bf5 91384 python3-cffi_2.1.1-2+bindnowtrial1_all.deb
+Checksums-Sha256:
+ b379904d05cb974a9a67e0b13dd2c77fe2a310d1331f0f522429345843b4bcf7 151704 python-cffi-doc_2.1.1-2+bindnowtrial1_all.deb
+ 007351a28ffb0505363d967f596566c82f549e9db52e8a491ec556882e389a31 8131 python-cffi_2.1.1-2+bindnowtrial1_amd64.buildinfo
+ a667638a60e7e6022fc4a5e1e9524e9fd5d5f6817752e6016cda51ead6ce2ef0 494436 python3-cffi-backend-dbgsym_2.1.1-2+bindnowtrial1_amd64.deb
+ 0b387b0bc6a49dc76c8e278fe701c9707305e939a5523a983e2292a08266879c 107208 python3-cffi-backend_2.1.1-2+bindnowtrial1_amd64.deb
+ 8207c01d794db2aef4c1842f054c55813daa179a78be75f9e402b2dfbf250b2a 91384 python3-cffi_2.1.1-2+bindnowtrial1_all.deb
+Files:
+ 306d1efa59133a4ba9db80a7dec98d42 151704 doc optional python-cffi-doc_2.1.1-2+bindnowtrial1_all.deb
+ 870c74096362b09fd3b6ffec506c34e0 8131 python optional python-cffi_2.1.1-2+bindnowtrial1_amd64.buildinfo
+ c3b88e69565e34ffb3bcd21ff4da2f0c 494436 debug optional python3-cffi-backend-dbgsym_2.1.1-2+bindnowtrial1_amd64.deb
+ 35361f788aa4c60025b0f0a56b6d0f79 107208 python optional python3-cffi-backend_2.1.1-2+bindnowtrial1_amd64.deb
+ 6328e7353881f1196fe16456718f2798 91384 python optional python3-cffi_2.1.1-2+bindnowtrial1_all.deb

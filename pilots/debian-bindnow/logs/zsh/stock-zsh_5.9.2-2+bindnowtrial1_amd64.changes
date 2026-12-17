@@ -1,0 +1,47 @@
+Format: 1.8
+Date: Fri, 11 Dec 2026 14:05:03 +0100
+Source: zsh
+Binary: zsh zsh-common zsh-dbgsym zsh-dev zsh-doc zsh-static zsh-static-dbgsym
+Architecture: all amd64
+Version: 5.9.2-2+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian Zsh Maintainers <pkg-zsh-devel@lists.alioth.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ zsh        - shell with lots of features
+ zsh-common - architecture independent files for Zsh
+ zsh-dev    - shell with lots of features (development files)
+ zsh-doc    - zsh documentation - info/HTML format
+ zsh-static - shell with lots of features (static link)
+Changes:
+ zsh (5.9.2-2+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 6583a4ce87f5599c25b068b59e456e39ac199533 4292604 zsh-common_5.9.2-2+bindnowtrial1_all.deb
+ 71341fdd5bb3e7647ab845860a74c3c495d108f8 1904776 zsh-dbgsym_5.9.2-2+bindnowtrial1_amd64.deb
+ 73a67929abe7fcd9488bd985773f7921f4103ed4 285336 zsh-dev_5.9.2-2+bindnowtrial1_amd64.deb
+ 04bad6670787d8e72f0cc95c82a6fde65de30938 2603672 zsh-doc_5.9.2-2+bindnowtrial1_all.deb
+ da628fa53c84624c74f535b9e36eacbb29a96f7c 1556228 zsh-static-dbgsym_5.9.2-2+bindnowtrial1_amd64.deb
+ 5bb82d0d9a6b2e75ddcc3161f71ea9af7e687e5b 1265392 zsh-static_5.9.2-2+bindnowtrial1_amd64.deb
+ 34e25e13f03b068e47fe40a748077ff1244fa317 9903 zsh_5.9.2-2+bindnowtrial1_amd64.buildinfo
+ 076fca5c51b8f03bbcf3139e2c3575c31da068b8 966184 zsh_5.9.2-2+bindnowtrial1_amd64.deb
+Checksums-Sha256:
+ d2c4b06db80251ab78c510ab6d50cb5e06ee88d3eb5f596cceb1a6efe7eb9ee6 4292604 zsh-common_5.9.2-2+bindnowtrial1_all.deb
+ 9051d53aa501799c421e93ed581c93c384356e8f39c34ee7940a58b44fe6dce0 1904776 zsh-dbgsym_5.9.2-2+bindnowtrial1_amd64.deb
+ c666470843713909dc3615d9cbd6e19a5ea78e962a0a144084fc4efa1f04ed55 285336 zsh-dev_5.9.2-2+bindnowtrial1_amd64.deb
+ 39e4e46fc3f8b30853904e36ae35366e49bd620580819a26aee478306b32325b 2603672 zsh-doc_5.9.2-2+bindnowtrial1_all.deb
+ 6d926627fcddb5ed01ef9d5b51165f5b6dcf3f331bb03f62a8c446a294fc804f 1556228 zsh-static-dbgsym_5.9.2-2+bindnowtrial1_amd64.deb
+ 154e17d7d2669489142186552484c316446a1b9fae9af6bb66eaa491c8724198 1265392 zsh-static_5.9.2-2+bindnowtrial1_amd64.deb
+ ff2698c63e53990b8b3753cd1dba3dcbe84473a93395458db6325e4c7e233b26 9903 zsh_5.9.2-2+bindnowtrial1_amd64.buildinfo
+ f412ed5dcf8853a62dbe17be98d56cc555c2e73d6a6e70bb9f519e4029935e25 966184 zsh_5.9.2-2+bindnowtrial1_amd64.deb
+Files:
+ 0d4c6a34c06bed58cc733a809bf8360a 4292604 shells optional zsh-common_5.9.2-2+bindnowtrial1_all.deb
+ 4ec7f12461b79d1078c6c8ac376a7499 1904776 debug optional zsh-dbgsym_5.9.2-2+bindnowtrial1_amd64.deb
+ c06f3c05d199bd6505d571885209f755 285336 libdevel optional zsh-dev_5.9.2-2+bindnowtrial1_amd64.deb
+ 6eebadd7d08e20858f7a5189973bfbcd 2603672 doc optional zsh-doc_5.9.2-2+bindnowtrial1_all.deb
+ f0f5867714d848399206cbbae6f4bb90 1556228 debug optional zsh-static-dbgsym_5.9.2-2+bindnowtrial1_amd64.deb
+ 9cb1697a12fedc6bec47f4ba8ad01d85 1265392 shells optional zsh-static_5.9.2-2+bindnowtrial1_amd64.deb
+ 8749677248c76992d9d371b4ca8c1d27 9903 shells optional zsh_5.9.2-2+bindnowtrial1_amd64.buildinfo
+ 1d735287269d22b4ccabcd51dcb9fd99 966184 shells optional zsh_5.9.2-2+bindnowtrial1_amd64.deb

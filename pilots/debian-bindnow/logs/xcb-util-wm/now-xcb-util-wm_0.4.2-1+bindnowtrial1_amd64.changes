@@ -1,0 +1,43 @@
+Format: 1.8
+Date: Fri, 18 Oct 2024 12:17:23 +0200
+Source: xcb-util-wm
+Binary: libxcb-ewmh-dev libxcb-ewmh2 libxcb-ewmh2-dbgsym libxcb-icccm4 libxcb-icccm4-dbgsym libxcb-icccm4-dev
+Architecture: amd64
+Version: 0.4.2-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libxcb-ewmh-dev - utility libraries for X C Binding -- ewmh, development files
+ libxcb-ewmh2 - utility libraries for X C Binding -- ewmh
+ libxcb-icccm4 - utility libraries for X C Binding -- icccm
+ libxcb-icccm4-dev - utility libraries for X C Binding -- icccm, development files
+Changes:
+ xcb-util-wm (0.4.2-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ e94147c18434e662978b40975d3f3e14512e19a9 39888 libxcb-ewmh-dev_0.4.2-1+bindnowtrial1_amd64.deb
+ 7e07de0d6e8f6da76f997200a721c1d4440dfdaa 34068 libxcb-ewmh2-dbgsym_0.4.2-1+bindnowtrial1_amd64.deb
+ 63cd440026ac49b69f76cea11735d523c830bfe4 32804 libxcb-ewmh2_0.4.2-1+bindnowtrial1_amd64.deb
+ 3082bde936261253544528c7dde42a459970bc7b 16020 libxcb-icccm4-dbgsym_0.4.2-1+bindnowtrial1_amd64.deb
+ f93afd05504b11a05614779866836a46a17cb7f8 28788 libxcb-icccm4-dev_0.4.2-1+bindnowtrial1_amd64.deb
+ 77e602ad7e9428b0decd207293f9632d2b7627dd 27424 libxcb-icccm4_0.4.2-1+bindnowtrial1_amd64.deb
+ d95fed477ec967b4296b20c14a34a36826880478 6574 xcb-util-wm_0.4.2-1+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ 4bd1c42d8e2636aea2a476b902439428286f640f15df22a33a13e1008a32f8af 39888 libxcb-ewmh-dev_0.4.2-1+bindnowtrial1_amd64.deb
+ 76eaabb346bdc2d46e13b858edfcb44b765dd2f2d87ef10e7d3b327e10f63bf8 34068 libxcb-ewmh2-dbgsym_0.4.2-1+bindnowtrial1_amd64.deb
+ d9fbe04d2c0f3df1ef70b5c2b87cea2d52bd7d3a835b7f76f23f07908015abb7 32804 libxcb-ewmh2_0.4.2-1+bindnowtrial1_amd64.deb
+ 754e7b42110b213fb0c4b84e9008cdc03012418c30e981830f5edca4f5aa4897 16020 libxcb-icccm4-dbgsym_0.4.2-1+bindnowtrial1_amd64.deb
+ c6a21856b25fa5e5a22e51e7149e64e31261ce9b228ccb8ecea9cb1da23d25a1 28788 libxcb-icccm4-dev_0.4.2-1+bindnowtrial1_amd64.deb
+ 4bd8d931b00a85183c4223065952d11f31374bb117153eb64d818a9dabb59670 27424 libxcb-icccm4_0.4.2-1+bindnowtrial1_amd64.deb
+ 6c0336ddcced22fd70ddc8e7df81dd3ddc71b39781add34e3e5911c2b5a31153 6574 xcb-util-wm_0.4.2-1+bindnowtrial1_amd64.buildinfo
+Files:
+ 8b8a5a2542eb863d527a5b9b03fe9152 39888 libdevel optional libxcb-ewmh-dev_0.4.2-1+bindnowtrial1_amd64.deb
+ b3a637e62855286a82ee20b92cb03275 34068 debug optional libxcb-ewmh2-dbgsym_0.4.2-1+bindnowtrial1_amd64.deb
+ 656434cc1721dcf498eab3a2183933a8 32804 libs optional libxcb-ewmh2_0.4.2-1+bindnowtrial1_amd64.deb
+ 67501ee21007868e532ee0d00a5cea06 16020 debug optional libxcb-icccm4-dbgsym_0.4.2-1+bindnowtrial1_amd64.deb
+ 18a38f683ed5f772c925625e6ad8346a 28788 libdevel optional libxcb-icccm4-dev_0.4.2-1+bindnowtrial1_amd64.deb
+ 479f4bf0c6d1c4e9b7a5b63254798080 27424 libs optional libxcb-icccm4_0.4.2-1+bindnowtrial1_amd64.deb
+ d344a5a3589c6a539d055970fe9d4cf9 6574 libdevel optional xcb-util-wm_0.4.2-1+bindnowtrial1_amd64.buildinfo

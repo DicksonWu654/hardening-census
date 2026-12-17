@@ -1,0 +1,46 @@
+Format: 1.8
+Date: Fri, 11 Dec 2026 08:42:52 +0100
+Source: gstreamer1.0
+Binary: gir1.2-gstreamer-1.0 gstreamer1.0-tools gstreamer1.0-tools-dbgsym libgstreamer1.0-0 libgstreamer1.0-0-dbgsym libgstreamer1.0-dev libgstreamer1.0-dev-dbgsym
+Architecture: amd64
+Version: 1.28.10-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Maintainers of GStreamer packages <gstreamer1.0@packages.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ gir1.2-gstreamer-1.0 - GObject introspection data for the GStreamer library
+ gstreamer1.0-tools - Tools for use with GStreamer
+ libgstreamer1.0-0 - Core GStreamer libraries and elements
+ libgstreamer1.0-dev - GStreamer core development files
+Changes:
+ gstreamer1.0 (1.28.10-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ bcf50e8c81c51795513c2cec3794e79e1b2201ba 131316 gir1.2-gstreamer-1.0_1.28.10-1+bindnowtrial1_amd64.deb
+ 196f336f364b40a6c6878a813d7d718a7c96a6e8 139952 gstreamer1.0-tools-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ 1ec1bf0b0b6ebaa7fcbb9af0ff2a01ac5690bc31 118884 gstreamer1.0-tools_1.28.10-1+bindnowtrial1_amd64.deb
+ 80fde27a186031291768ecee6cb81366ab1bdd37 8938 gstreamer1.0_1.28.10-1+bindnowtrial1_amd64.buildinfo
+ f081b01de13367703b6d8eca3978a8dc81f5b99c 5120716 libgstreamer1.0-0-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ 29230c17e3a9891e3acc2de201ca4e3e0462c857 1527176 libgstreamer1.0-0_1.28.10-1+bindnowtrial1_amd64.deb
+ 050d7c21abaef88e7779eefe0f784596db5c5b77 13868 libgstreamer1.0-dev-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ f2b56a8db8108045515cada30585804329e2686e 615884 libgstreamer1.0-dev_1.28.10-1+bindnowtrial1_amd64.deb
+Checksums-Sha256:
+ aa13847881662b683c3f4a06554e03598eda3efc39372c5e909bc7e9fc064abb 131316 gir1.2-gstreamer-1.0_1.28.10-1+bindnowtrial1_amd64.deb
+ 3bc7df09e834dbe8754301a23da0f50bc3c86edc310f6eeb6c7c42ec796ed046 139952 gstreamer1.0-tools-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ db4ecf333c3c044daf8e7ce32f596f1ff3a3b0c8c2752f091c0bb227525c2e15 118884 gstreamer1.0-tools_1.28.10-1+bindnowtrial1_amd64.deb
+ 7860806375405a0a49347bfd85db69f28f757839bc64c354b285187c149ab6bd 8938 gstreamer1.0_1.28.10-1+bindnowtrial1_amd64.buildinfo
+ 5a084617c4012477eabb9555a2ec9b68445abd06f10a77c18754b956c41f074e 5120716 libgstreamer1.0-0-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ 301a22b6567928596433498f11b6055c03e340f2740fcdf17e1d64f41f476fb2 1527176 libgstreamer1.0-0_1.28.10-1+bindnowtrial1_amd64.deb
+ 57363e9af60a1b716345f136322eb134e899bdc873288b92f62f48519ba0c9b2 13868 libgstreamer1.0-dev-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ 1a0379032a9bcd3e5713bd9c75afc64f02ef0dd1b3a37eba402fc420f3042a80 615884 libgstreamer1.0-dev_1.28.10-1+bindnowtrial1_amd64.deb
+Files:
+ b5ed7a0ff64caa3e5a9117b70f7a520b 131316 introspection optional gir1.2-gstreamer-1.0_1.28.10-1+bindnowtrial1_amd64.deb
+ c9745f5ed6ad7604150aee7aa46734c2 139952 debug optional gstreamer1.0-tools-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ 52dd9510e99d6b2716da3a4c841d0340 118884 utils optional gstreamer1.0-tools_1.28.10-1+bindnowtrial1_amd64.deb
+ eb3aee2be2a067d60bf3e9af474e8ea6 8938 libs optional gstreamer1.0_1.28.10-1+bindnowtrial1_amd64.buildinfo
+ 39479363a7659baddb2383647e33ca10 5120716 debug optional libgstreamer1.0-0-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ b7eced723100eb210760382e6cf6c4d4 1527176 libs optional libgstreamer1.0-0_1.28.10-1+bindnowtrial1_amd64.deb
+ 12f996fea1cd91fbfbf80dbb7fc76880 13868 debug optional libgstreamer1.0-dev-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb
+ d9ec2b9f5af5537367a3edf68b803267 615884 libdevel optional libgstreamer1.0-dev_1.28.10-1+bindnowtrial1_amd64.deb

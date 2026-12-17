@@ -1,0 +1,152 @@
+[
+  {
+    "package": "libxpm-dev",
+    "version": "1:3.5.20-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxpm-dev_3.5.20-1+bindnowtrial1_amd64.deb",
+    "sha256": "621c0b14e9b3bd5dab90ecf248c9440750303605c8cd837bde13fcf40f111beb",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libxpm4-dbgsym",
+    "version": "1:3.5.20-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxpm4-dbgsym_3.5.20-1+bindnowtrial1_amd64.deb",
+    "sha256": "10010e4ac0a9b8e2cc298d1ae53ad0c373a374256c9243cc4f37f5fc2bd7cc25",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/d0/407b4dc3e9661d8c312c64fa7a601e025bca49.debug",
+        "sha256": "b34c621dd42bf0c44fccbf5d5c89e3dc594d5a4fba797427c86e8ae541f72b72",
+        "bytes": 115624,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000dc8 0x0000000000012dc8 0x0000000000012dc8 0x000000 0x000238 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxpm4",
+    "version": "1:3.5.20-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxpm4_3.5.20-1+bindnowtrial1_amd64.deb",
+    "sha256": "dbb22f525cb0527521d84970ac9f24fe3f9b347b946ea944c673d0e807d92e26",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libXpm.so.4.11.0",
+        "sha256": "261f4a34cfc64246cfeb95033f0f09d42212a5c3a22638eb38ec414762088de2",
+        "bytes": 80744,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 79,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x012dc8 0x0000000000012dc8 0x0000000000012dc8 0x000238 0x000238 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libXpm.so.4]"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "xpmutils-dbgsym",
+    "version": "1:3.5.20-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xpmutils-dbgsym_3.5.20-1+bindnowtrial1_amd64.deb",
+    "sha256": "ee28d7d4fff1bf60f2e20a2783f874e2bb6f50f04f085e020facf8a78a284274",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/3a/ca87f964b66b94a6b60fd56700e7b0ab5bef0a.debug",
+        "sha256": "a9aa1553266c5511451a42643ddfa6b840f5bb3d4731aa578dc26b7eb5127b49",
+        "bytes": 47000,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001dd0 0x0000000000008dd0 0x0000000000008dd0 0x000000 0x000230 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/fd/99c588285c29c3e9ca51ada56a625711aa40fc.debug",
+        "sha256": "5c2d70dae846f8b2a04429118810cc9553c10b8141d1ad72d982f2cfe119a496",
+        "bytes": 31408,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001e10 0x0000000000005e10 0x0000000000005e10 0x000000 0x0011f0 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "xpmutils",
+    "version": "1:3.5.20-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xpmutils_3.5.20-1+bindnowtrial1_amd64.deb",
+    "sha256": "3e669f8df23a2ee2862232b8559599a9af1ec812f520d610891ca40be3fff56e",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/bin/cxpm",
+        "sha256": "a346092d199fc46abe88354db26591f5feb5145cdc8c2f6a08e58969739d1c63",
+        "bytes": 35592,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 36,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x007dd0 0x0000000000008dd0 0x0000000000008dd0 0x000230 0x000230 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000006ffffffb (FLAGS_1)            Flags: PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/sxpm",
+        "sha256": "89dd1771d726f82608133bae564f93848417083a043c88d09b7ffe6e8514018e",
+        "bytes": 27624,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 45,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004e10 0x0000000000005e10 0x0000000000005e10 0x0011f0 0x0011f0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXt.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXext.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXpm.so.4]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000006ffffffb (FLAGS_1)            Flags: PIE"
+        ]
+      }
+    ]
+  }
+]

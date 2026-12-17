@@ -1,0 +1,54 @@
+[
+  {
+    "package": "xserver-xorg-video-dummy-dbgsym",
+    "version": "1:0.4.0-1.1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xserver-xorg-video-dummy-dbgsym_0.4.0-1.1+bindnowtrial1_amd64.deb",
+    "sha256": "8de87d66115b68c38b7438d6f9d4d56da5e9446fe1e5a99b7279a21f2d2c645a",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/a1/33f473da599ed226546bc4556ecbfea2c49e85.debug",
+        "sha256": "483f54e1ab6b16c16692ad04c72d6b8539bc474e78224ecdc094923ac260a946",
+        "bytes": 51160,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000bb0 0x0000000000005bb0 0x0000000000005bb0 0x000000 0x000450 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "xserver-xorg-video-dummy",
+    "version": "1:0.4.0-1.1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xserver-xorg-video-dummy_0.4.0-1.1+bindnowtrial1_amd64.deb",
+    "sha256": "41b9dd5c5050852f96ff939944efe0f1058ed6d9d9ee6613b7122e8d6f0ba4b4",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/xorg/modules/drivers/dummy_drv.so",
+        "sha256": "6a80303b66d95f2a17fd5c8b19f2e5caa760512b6abccea4390d2dac19f89558",
+        "bytes": 23296,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 64,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004bb0 0x0000000000005bb0 0x0000000000005bb0 0x000450 0x000450 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [dummy_drv.so]"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "package": "python3-psutil-dbgsym",
+    "version": "7.2.2-3+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "python3-psutil-dbgsym_7.2.2-3+bindnowtrial1_amd64.deb",
+    "sha256": "e12650321d7cf27bc983953e8534fc9f8d6fba24713157d00b6b80ffc99589f7",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/5f/67de65f4c53b1e6e5038459b0e668622d2c98d.debug",
+        "sha256": "5a4995bcf1dec6b279342c30f7b36cf9480fb773af1f1a3d1ec7b1871fb34ff3",
+        "bytes": 48336,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000b28 0x0000000000008b28 0x0000000000008b28 0x000000 0x0004d8 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "python3-psutil",
+    "version": "7.2.2-3+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "python3-psutil_7.2.2-3+bindnowtrial1_amd64.deb",
+    "sha256": "92427eb08f73a2bea4c03bb1463cfe424574b0811aeb177f512c3581e7d5feca",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/python3/dist-packages/psutil/_psutil_linux.abi3-x86_64-linux-gnu.so",
+        "sha256": "7996287be69ebcd32c56f4eb59b354f6ac900357031d22c90c0044aadc6fb652",
+        "bytes": 39608,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 74,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x008b28 0x0000000000008b28 0x0000000000008b28 0x0004d8 0x0004d8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+Format: 1.8
+Date: Thu, 16 Sep 2021 20:01:44 +0300
+Source: libxext
+Binary: libxext-dev libxext-doc libxext6 libxext6-dbgsym libxext6-udeb
+Architecture: amd64 all
+Version: 2:1.3.4-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libxext-dev - X11 miscellaneous extensions library (development headers)
+ libxext-doc - X11 miscellaneous extensions library (documentation)
+ libxext6   - X11 miscellaneous extension library
+ libxext6-udeb - X11 miscellaneous extension library (udeb)
+Changes:
+ libxext (2:1.3.4-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ db21a32083256ab40a7003106f090ba348143119 106496 libxext-dev_1.3.4-1+bindnowtrial1_amd64.deb
+ 5a80f17b100cc6a84b1eccad5dab5da2cfee267c 77596 libxext-doc_1.3.4-1+bindnowtrial1_all.deb
+ e513914621210807b81835d222ce0b540169059f 98028 libxext6-dbgsym_1.3.4-1+bindnowtrial1_amd64.deb
+ c44c16c4cb95f5e287a5db22fb98d618c5d26111 26088 libxext6-udeb_1.3.4-1+bindnowtrial1_amd64.udeb
+ 7e63959e5603e884079dcd1e91ce08424a84c8b9 52436 libxext6_1.3.4-1+bindnowtrial1_amd64.deb
+ 491fda9f248d73cac53cd8e8528831d330e7af2a 6733 libxext_1.3.4-1+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ f111ee37cb2667a9a1a14220678135baa8ff47396e7fc515b98622b4d8699fbc 106496 libxext-dev_1.3.4-1+bindnowtrial1_amd64.deb
+ cc1d137b965da0316c563799ef9a51a3af0c5a9fca6eae124c2158f38a8b2673 77596 libxext-doc_1.3.4-1+bindnowtrial1_all.deb
+ 52b7c564dc70e6104ebc848381898ec47b4be7abd3fa0a55aa78ccc614aa67c7 98028 libxext6-dbgsym_1.3.4-1+bindnowtrial1_amd64.deb
+ dbf783d9ca95ec2622e5f58f26ed8c12901a4af1312845ae1f4ffd40b7fe6cfb 26088 libxext6-udeb_1.3.4-1+bindnowtrial1_amd64.udeb
+ 44ee14dce4e8ba5c3a7541b1237b7202bf6877f30bcce9bcc3402b9f879c1b42 52436 libxext6_1.3.4-1+bindnowtrial1_amd64.deb
+ a4562437cbfb9ee6d247a66cc4ffe92e48001ca991164e31d4f24a8c322ce42c 6733 libxext_1.3.4-1+bindnowtrial1_amd64.buildinfo
+Files:
+ 2a6a78c3e536a9579f6df12741e4ba8d 106496 libdevel optional libxext-dev_1.3.4-1+bindnowtrial1_amd64.deb
+ f41c3d08d04628178482694b6f5cb640 77596 doc optional libxext-doc_1.3.4-1+bindnowtrial1_all.deb
+ 540cca721ec62d5c1e0731ac4482ea4e 98028 debug optional libxext6-dbgsym_1.3.4-1+bindnowtrial1_amd64.deb
+ fd60e69971c6c2dc8d2f5f162e5865f7 26088 debian-installer optional libxext6-udeb_1.3.4-1+bindnowtrial1_amd64.udeb
+ b83a43caaeac2d989727257334dfadfb 52436 libs optional libxext6_1.3.4-1+bindnowtrial1_amd64.deb
+ c5b02e6d044f348ed3345c0cbb45102d 6733 x11 optional libxext_1.3.4-1+bindnowtrial1_amd64.buildinfo

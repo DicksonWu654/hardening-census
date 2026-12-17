@@ -1,0 +1,35 @@
+Format: 1.8
+Date: Sat, 06 Jul 2024 21:42:00 -0700
+Source: libpam-krb5
+Binary: libpam-heimdal libpam-heimdal-dbgsym libpam-krb5 libpam-krb5-dbgsym
+Architecture: amd64
+Version: 4.11-2+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Russ Allbery <rra@debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libpam-heimdal - PAM module for Heimdal Kerberos
+ libpam-krb5 - PAM module for MIT Kerberos
+Changes:
+ libpam-krb5 (4.11-2+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ e4fb663b47c042ec7562385a05b9ccbf9365c565 85060 libpam-heimdal-dbgsym_4.11-2+bindnowtrial1_amd64.deb
+ 0fe125c33bf85d05a77aa59921d4a306adb59d61 79052 libpam-heimdal_4.11-2+bindnowtrial1_amd64.deb
+ 46a7d566221dfccf8ba3da3d7e72bb1001aae7a3 77184 libpam-krb5-dbgsym_4.11-2+bindnowtrial1_amd64.deb
+ fbd1396ae5af72fd74a1a35e2c47ead99ac70b9b 8249 libpam-krb5_4.11-2+bindnowtrial1_amd64.buildinfo
+ 034f81672aa72b08458fbd2653c3035cadff24fd 82504 libpam-krb5_4.11-2+bindnowtrial1_amd64.deb
+Checksums-Sha256:
+ 677ebc688a9b5657cbeaf6f6f6996c34422a76b9aed4a5227f84b7cb3a427baa 85060 libpam-heimdal-dbgsym_4.11-2+bindnowtrial1_amd64.deb
+ cc350b352c26f0d5b6f13e489759b819c252feada3233cdc76b76b4226cb292a 79052 libpam-heimdal_4.11-2+bindnowtrial1_amd64.deb
+ f274c0d9e095eff5c3a5e8e6f4697fd1aeafacbb301be023838d0a043ed4701d 77184 libpam-krb5-dbgsym_4.11-2+bindnowtrial1_amd64.deb
+ c8f6eec8b2b5bb89502923525588b958489f4ad2a2ab86f92ca46b32e5150cb8 8249 libpam-krb5_4.11-2+bindnowtrial1_amd64.buildinfo
+ 8f03619e7241ba481781fd39c107bf04b698d9b251ad8022b47ca4056186e930 82504 libpam-krb5_4.11-2+bindnowtrial1_amd64.deb
+Files:
+ a2487db9015aac3eefc6673cb9f771b0 85060 debug optional libpam-heimdal-dbgsym_4.11-2+bindnowtrial1_amd64.deb
+ fe08ea08fa6c20722751c0888c2a69cd 79052 admin optional libpam-heimdal_4.11-2+bindnowtrial1_amd64.deb
+ 7c2b6b2264516f43e6305b4423c99171 77184 debug optional libpam-krb5-dbgsym_4.11-2+bindnowtrial1_amd64.deb
+ 30924219fd3ca8f0eae4f74fd2fd3865 8249 admin optional libpam-krb5_4.11-2+bindnowtrial1_amd64.buildinfo
+ 93d18766d29b172b97f2e1a488f9215d 82504 admin optional libpam-krb5_4.11-2+bindnowtrial1_amd64.deb

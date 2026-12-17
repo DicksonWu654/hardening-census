@@ -1,0 +1,326 @@
+[
+  {
+    "package": "libp11-kit-dev",
+    "version": "0.26.6-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libp11-kit-dev_0.26.6-2+bindnowtrial1_amd64.deb",
+    "sha256": "800dd8350a400339935ae7cf037ed8b7eb3ee4b5335cf92e077bd3d06e0120ab",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libp11-kit0-dbgsym",
+    "version": "0.26.6-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libp11-kit0-dbgsym_0.26.6-2+bindnowtrial1_amd64.deb",
+    "sha256": "c095b71101f155f35a7246d85bd8e7bf3e697e282a137ee6676e62f2c17cc20e",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/f8/6d89a4b57b69bee686b27514589abb794255d2.debug",
+        "sha256": "04e7e1f9757a34fc9d1d79a9bcfca189dec2fe341ac010a30a1322dda17d031b",
+        "bytes": 2423032,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000340 0x00000000001ce340 0x00000000001ce340 0x000000 0x011cc0 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libp11-kit0",
+    "version": "0.26.6-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libp11-kit0_0.26.6-2+bindnowtrial1_amd64.deb",
+    "sha256": "b7b0128e25fec3e4268ae50fb60055968a3a2b8b26b10e989fa4b86b20265733",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libp11-kit.so.0.4.12",
+        "sha256": "77674b54305d352988e6df3da32f6455ee87a70b1cefc0d5265bcc3ef69ae09f",
+        "bytes": 2031360,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 141,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x1ce340 0x00000000001ce340 0x00000000001ce340 0x011cc0 0x011cc0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libffi.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+          "0x000000000000000e (SONAME)             Library soname: [libp11-kit.so.0]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW NODELETE"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "p11-kit-dbgsym",
+    "version": "0.26.6-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "p11-kit-dbgsym_0.26.6-2+bindnowtrial1_amd64.deb",
+    "sha256": "d60b170e2669f2ede3390a177ceb4103121c72c7c5bc82e2a0a8f1341be87e04",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/66/1794a6b040f8e76f8ca6315e1ff008b1d423ce.debug",
+        "sha256": "10d223cdf6c8baf2a21db8ec2c4edc87bc1e29ead175e84f34e14bfaebbd7947",
+        "bytes": 46672,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002b30 0x0000000000006b30 0x0000000000006b30 0x000000 0x0004d0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/86/b5b078bcd83e9615d3776e2923baa1a09b3c13.debug",
+        "sha256": "cc8e10750249bffdf14fc034e3d214fb671127cb3cba60d77317d11267d4ed41",
+        "bytes": 71984,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003a30 0x000000000000aa30 0x000000000000aa30 0x000000 0x0005d0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/8c/377421d67403c67bf69baff1c8bd2f56198c78.debug",
+        "sha256": "bb58bf048de5361607d5b41025a20da3d633ee6cb9b7e5b30c46f701f6f079d8",
+        "bytes": 304512,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x011ef0 0x000000000003bef0 0x000000000003bef0 0x000000 0x00e110 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/ac/9eedda599600ef2fd912cf1aa9c5a4b6da0883.debug",
+        "sha256": "eb47610d84614233bc775737e403a1967f671adbac0f715ca843f41bf2460861",
+        "bytes": 259680,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x010a50 0x0000000000035a50 0x0000000000035a50 0x000000 0x00e5b0 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "p11-kit-doc",
+    "version": "0.26.6-2+bindnowtrial1",
+    "architecture": "all",
+    "deb": "p11-kit-doc_0.26.6-2+bindnowtrial1_all.deb",
+    "sha256": "234104a5fffeda1ec894f8d3a1a8dddbb1a6c8253d4f912b515735eeec0d9470",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "p11-kit-modules-dbgsym",
+    "version": "0.26.6-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "p11-kit-modules-dbgsym_0.26.6-2+bindnowtrial1_amd64.deb",
+    "sha256": "aaf7418b9ebff97214a24e4bc92210a6b992292b1612aab8e5d8e1f7b87bbb0f",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/24/89b6558b08e2ab1e14d2f6bcb4b54f856bcb26.debug",
+        "sha256": "46b54d730d6b7fc11ccc70b0b06c7628aa1aa40de94454e7db0f9235d90aa386",
+        "bytes": 251136,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000aa0 0x0000000000040aa0 0x0000000000040aa0 0x000000 0x010560 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/69/9775a57b6196e938a6f4e099b15aefffbe93dc.debug",
+        "sha256": "589bb63f2e8c67a72c6147f0d4a8d2328154eadbc969114ad8bb1af9c731a2bf",
+        "bytes": 2322728,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001160 0x00000000001b3160 0x00000000001b3160 0x000000 0x010ea0 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "p11-kit-modules",
+    "version": "0.26.6-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "p11-kit-modules_0.26.6-2+bindnowtrial1_amd64.deb",
+    "sha256": "1317240e0a49d9c772ba68171d019d694ea6f817384993c42c3ffa9f91550d28",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/pkcs11/p11-kit-client.so",
+        "sha256": "d3600fb02760c04ea817121064a029abdf3538270b70642686f872f826352f00",
+        "bytes": 1915760,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 95,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x1b3160 0x00000000001b3160 0x00000000001b3160 0x010ea0 0x010ea0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libffi.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+          "0x000000000000000e (SONAME)             Library soname: [p11-kit-client.so]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/pkcs11/p11-kit-trust.so",
+        "sha256": "2ca438b6d5cec22f525f2a19eb767d4fa7d24085d33055fe22e890fa85d76593",
+        "bytes": 334896,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 94,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x040aa0 0x0000000000040aa0 0x0000000000040aa0 0x010560 0x010560 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libtasn1.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+          "0x000000000000000e (SONAME)             Library soname: [p11-kit-trust.so]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "p11-kit",
+    "version": "0.26.6-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "p11-kit_0.26.6-2+bindnowtrial1_amd64.deb",
+    "sha256": "c9df6501b744db89698ffe3a237732f9d7e315c3f7a8c83a73cfb8dda29ec64a",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/bin/p11-kit",
+        "sha256": "243b60aa80aba5c32aa167bbe9bf1fbc9d8088bd8a380bdeee935b2b06fbf573",
+        "bytes": 276968,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 119,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x034a50 0x0000000000035a50 0x0000000000035a50 0x00e5b0 0x00e5b0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libtasn1.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libp11-kit.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/trust",
+        "sha256": "605bfd296d5c450d384f50b2c1b349dceb9db1db7b7fa1a8e41570997cd74918",
+        "bytes": 301544,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 124,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x03aef0 0x000000000003bef0 0x000000000003bef0 0x00e110 0x00e110 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libp11-kit.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libtasn1.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/libexec/p11-kit/p11-kit-remote",
+        "sha256": "9c86ab0300532a6eb61c2c0f92d331b5689ba7d45af436f7a7df1b5497a59769",
+        "bytes": 30888,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 56,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x006b30 0x0000000000006b30 0x0000000000006b30 0x0004d0 0x0004d0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libp11-kit.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/libexec/p11-kit/p11-kit-server",
+        "sha256": "ac6c35ed893216ff2699eecb5d3d0c90fce60ad406859b01ced5c6c3c85c95ee",
+        "bytes": 47272,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 88,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00aa30 0x000000000000aa30 0x000000000000aa30 0x0005d0 0x0005d0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libp11-kit.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      }
+    ]
+  }
+]

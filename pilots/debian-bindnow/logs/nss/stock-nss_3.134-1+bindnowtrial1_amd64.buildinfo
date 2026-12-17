@@ -1,0 +1,179 @@
+Format: 1.0
+Source: nss
+Binary: libnss3 libnss3-dbgsym libnss3-dev libnss3-tools libnss3-tools-dbgsym
+Architecture: amd64
+Version: 2:3.134-1+bindnowtrial1
+Checksums-Md5:
+ 02491cba642ce34b8d021c2efe731da1 5870088 libnss3-dbgsym_3.134-1+bindnowtrial1_amd64.deb
+ 34f8392f209acce0fa74fa4a4d6695d9 206088 libnss3-dev_3.134-1+bindnowtrial1_amd64.deb
+ d89e3fa4be5c30b3a2cc844271fe6786 5824420 libnss3-tools-dbgsym_3.134-1+bindnowtrial1_amd64.deb
+ f9ebf84669870f9f613ae3d7f002f8bf 1099368 libnss3-tools_3.134-1+bindnowtrial1_amd64.deb
+ a2b96c919dc5fee027cdfd2180543a42 1552744 libnss3_3.134-1+bindnowtrial1_amd64.deb
+Checksums-Sha1:
+ b2db5a22e57839b5466e5a35ae28aa3827943f57 5870088 libnss3-dbgsym_3.134-1+bindnowtrial1_amd64.deb
+ 87e25691f85e3f5342a5aae52a84f74d5638db6c 206088 libnss3-dev_3.134-1+bindnowtrial1_amd64.deb
+ 5ff17ccb2b0b8f7faf3559b27294bafcd9023ca6 5824420 libnss3-tools-dbgsym_3.134-1+bindnowtrial1_amd64.deb
+ 826add33decae293498e6225bee45710c7d00ecb 1099368 libnss3-tools_3.134-1+bindnowtrial1_amd64.deb
+ 270b4e67db9fcea122ada9b941c1ed2f5e4c5b99 1552744 libnss3_3.134-1+bindnowtrial1_amd64.deb
+Checksums-Sha256:
+ ff113146e2f3d2d2fe02869738c5557a5315846338508f91f0dd1141d44bfbe5 5870088 libnss3-dbgsym_3.134-1+bindnowtrial1_amd64.deb
+ 0b6e16d718dd66b957ef8a7e9d302de35b018356458fc3ebcc2eb2bbf8981b20 206088 libnss3-dev_3.134-1+bindnowtrial1_amd64.deb
+ 0c337df0a29cbe6bfbafbffee25aeb9669dcc65e48e70c3f3564c51eb4de7b0f 5824420 libnss3-tools-dbgsym_3.134-1+bindnowtrial1_amd64.deb
+ 941976ed2ccb0a5812dd9a897858421f3804778bcd9ec2c933dc4c5dfb744da6 1099368 libnss3-tools_3.134-1+bindnowtrial1_amd64.deb
+ 72e6175f76d6278850e0ec3467c153b4903be8b5f909972dad79b41ebdc33e5f 1552744 libnss3_3.134-1+bindnowtrial1_amd64.deb
+Build-Origin: Debian
+Build-Architecture: amd64
+Build-Date: Wed, 16 Dec 2026 21:44:42 +0000
+Build-Path: /build/target/work
+Installed-Build-Depends:
+ autoconf (= 2.73-2),
+ automake (= 1:1.19-3),
+ autopoint (= 1.0-5),
+ autotools-dev (= 20240727.1+nmu1),
+ base-files (= 14.2),
+ base-passwd (= 3.6.8),
+ bash (= 5.3-4+b1),
+ binutils (= 2.47.50.20261212-1),
+ binutils-common (= 2.47.50.20261212-1),
+ binutils-x86-64-linux-gnu (= 2.47.50.20261212-1),
+ bsdextrautils (= 2.42.4-1),
+ build-essential (= 12.13),
+ bzip2 (= 1.0.8-7),
+ coreutils (= 9.12-0.3),
+ cpp (= 4:16.2.0-2),
+ cpp-16 (= 16.2.0-9),
+ cpp-16-x86-64-linux-gnu (= 16.2.0-9),
+ cpp-x86-64-linux-gnu (= 4:16.2.0-2),
+ dash (= 0.5.12-13),
+ debconf (= 1.5.92),
+ debhelper (= 14.5),
+ debianutils (= 5.24),
+ dh-autoreconf (= 23),
+ dh-strip-nondeterminism (= 1.16.0-1),
+ diffutils (= 1:3.12-1),
+ dpkg (= 1.23.12),
+ dpkg-dev (= 1.23.12),
+ dwz (= 0.17-1),
+ file (= 1:5.47-4),
+ findutils (= 4.11.0-3),
+ g++ (= 4:16.2.0-2),
+ g++-16 (= 16.2.0-9),
+ g++-16-x86-64-linux-gnu (= 16.2.0-9),
+ g++-x86-64-linux-gnu (= 4:16.2.0-2),
+ gcc (= 4:16.2.0-2),
+ gcc-16 (= 16.2.0-9),
+ gcc-16-base (= 16.2.0-9),
+ gcc-16-x86-64-linux-gnu (= 16.2.0-9),
+ gcc-17-base (= 17-20261212-2),
+ gcc-x86-64-linux-gnu (= 4:16.2.0-2),
+ gettext (= 1.0-5),
+ gettext-base (= 1.0-5),
+ grep (= 3.12-1),
+ groff-base (= 1.25.0-3),
+ gzip (= 1.14-1),
+ hostname (= 3.25),
+ init-system-helpers (= 1.69+nmu3),
+ intltool-debian (= 0.35.0+20060710.6),
+ libacl1 (= 2.4.0-1),
+ libarchive-zip-perl (= 1.68-1),
+ libasan8 (= 17-20261212-2),
+ libatomic1 (= 17-20261212-2),
+ libattr1 (= 1:2.6.0-1),
+ libaudit-common (= 1:4.2.2-1),
+ libaudit1 (= 1:4.2.2-1),
+ libbinutils (= 2.47.50.20261212-1),
+ libblkid1 (= 2.42.4-1),
+ libbz2-1.0 (= 1.0.8-7),
+ libc-bin (= 2.43-9),
+ libc-dev-bin (= 2.43-9),
+ libc-gconv-modules-extra (= 2.43-9),
+ libc6 (= 2.43-9),
+ libc6-dev (= 2.43-9),
+ libcap-ng0 (= 0.9.6-1+b1),
+ libcap2 (= 1:2.78-1+b2),
+ libcc1-0 (= 17-20261212-2),
+ libcrypt1 (= 1:4.5.2+20251210-1),
+ libctf-nobfd0 (= 2.47.50.20261212-1),
+ libctf0 (= 2.47.50.20261212-1),
+ libdb5.3t64 (= 5.3.28+dfsg2-12),
+ libdebconfclient0 (= 0.284),
+ libdebhelper-perl (= 14.5),
+ libdpkg-perl (= 1.23.12),
+ libelf1t64 (= 0.197-2),
+ libfile-stripnondeterminism-perl (= 1.16.0-1),
+ libgcc-16-dev (= 16.2.0-9),
+ libgcc-s1 (= 17-20261212-2),
+ libgdbm-compat4t64 (= 1.26-1+b2),
+ libgdbm6t64 (= 1.26-1+b2),
+ libgmp10 (= 2:6.3.0+dfsg-6),
+ libgomp1 (= 17-20261212-2),
+ libgprofng0 (= 2.47.50.20261212-1),
+ libhwasan0 (= 17-20261212-2),
+ libisl23 (= 0.28-1),
+ libitm1 (= 17-20261212-2),
+ libjansson4 (= 2.15.1-1),
+ liblsan0 (= 17-20261212-2),
+ liblzma5 (= 5.8.5-2),
+ libmagic-mgc (= 1:5.47-4),
+ libmagic1t64 (= 1:5.47-4),
+ libmd0 (= 1.3.0-1),
+ libmount1 (= 2.42.4-1),
+ libmpc3 (= 1.3.1-3),
+ libmpfr6 (= 4.2.2-3),
+ libnspr4 (= 2:4.41-1),
+ libnspr4-dev (= 2:4.41-1),
+ libpam-modules (= 1.7.0-8),
+ libpam-modules-bin (= 1.7.0-8),
+ libpam-runtime (= 1.7.0-8),
+ libpam0g (= 1.7.0-8),
+ libpcre2-8-0 (= 10.49-1),
+ libperl5.44 (= 5.44.0-3),
+ libpipeline1 (= 1.5.8-3),
+ libquadmath0 (= 17-20261212-2),
+ libseccomp2 (= 2.6.2-2),
+ libselinux1 (= 3.12-1),
+ libsframe3 (= 2.47.50.20261212-1),
+ libsmartcols1 (= 2.42.4-1),
+ libsqlite3-0 (= 3.55.0-1),
+ libsqlite3-dev (= 3.55.0-1),
+ libssl3t64 (= 3.6.5-2),
+ libstdc++-16-dev (= 16.2.0-9),
+ libstdc++6 (= 17-20261212-2),
+ libsystemd0 (= 263~rc3-1),
+ libtinfo6 (= 6.6+20260608-2),
+ libtool (= 2.6.2-3),
+ libtsan2 (= 17-20261212-2),
+ libubsan1 (= 17-20261212-2),
+ libuchardet0 (= 0.0.8-2+b2),
+ libudev1 (= 263~rc3-1),
+ libunistring5 (= 1.4.2-1),
+ libuuid1 (= 2.42.4-1),
+ libxml2-16 (= 2.15.4+dfsg-1+b1),
+ libzstd1 (= 1.6.0+dfsg-1),
+ linux-libc-dev (= 7.3.9-1),
+ m4 (= 1.4.21-1),
+ make (= 4.4.1-3),
+ man-db (= 2.13.3-1),
+ mawk (= 1.3.4.20260302-2),
+ ncurses-base (= 6.6+20260608-2),
+ ncurses-bin (= 6.6+20260608-2),
+ openssl-provider-legacy (= 3.6.5-2),
+ patch (= 2.8.1-1),
+ perl (= 5.44.0-3),
+ perl-base (= 5.44.0-3),
+ perl-modules-5.44 (= 5.44.0-3),
+ po-debconf (= 1.0.22),
+ sed (= 4.9-3),
+ sensible-utils (= 0.0.26),
+ sysvinit-utils (= 3.18-2),
+ tar (= 1.35+dfsg-7),
+ util-linux (= 2.42.4-1),
+ xz-utils (= 5.8.5-2),
+ zlib1g (= 1:1.3.dfsg+really1.3.2-4),
+ zlib1g-dev (= 1:1.3.dfsg+really1.3.2-4)
+Environment:
+ DEB_BUILD_OPTIONS="parallel=3"
+ LC_ALL="C.UTF-8"
+ MAKEFLAGS="-j3"
+ SOURCE_DATE_EPOCH="1795565734"
+ TZ="UTC"

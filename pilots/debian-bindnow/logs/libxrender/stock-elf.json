@@ -1,0 +1,92 @@
+[
+  {
+    "package": "libxrender-dev",
+    "version": "1:0.9.13-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxrender-dev_0.9.13-1+bindnowtrial1_amd64.deb",
+    "sha256": "85beceb3d48aa1159ee857cb3d95dc269951a711b9573331ad200e925b544499",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libxrender1-dbgsym",
+    "version": "1:0.9.13-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxrender1-dbgsym_0.9.13-1+bindnowtrial1_amd64.deb",
+    "sha256": "9fd8f2b8c594437d2b4e6966318a26c9e869205e80655b4cd4705ed06cbbe532",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/b4/3d2a5af11e124fe98753f63097da691b8a226f.debug",
+        "sha256": "d5a1714c2eb3b0b64945d4378935ddc56f18853100f9ff9285f8d5a6647a4d4f",
+        "bytes": 67448,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000db0 0x000000000000adb0 0x000000000000adb0 0x000000 0x000250 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxrender1-udeb",
+    "version": "1:0.9.13-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxrender1-udeb_0.9.13-1+bindnowtrial1_amd64.udeb",
+    "sha256": "ff3d6dfe2f508dc7e11be5fc094e35661cd63c9e484be916994c4ad8f3dca3fb",
+    "kind": "installer",
+    "elf": [
+      {
+        "path": "/usr/lib/libXrender.so.1.3.0",
+        "sha256": "f347ce8d7b7bac3b15ac8680485f91e9e15b1ef09170b2afa6cbc5a706d76313",
+        "bytes": 47472,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 38,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00adb0 0x000000000000adb0 0x000000000000adb0 0x000250 0x000250 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libXrender.so.1]"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxrender1",
+    "version": "1:0.9.13-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxrender1_0.9.13-1+bindnowtrial1_amd64.deb",
+    "sha256": "8f4fb2c62f65ba7a239845533963510a14f12ce9b182795b93d28af6ef3e9d77",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0",
+        "sha256": "cb1ebcab337462585893aceae774017b4915b4416423be0ebf560e8bcedd5f40",
+        "bytes": 47608,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 38,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00adb0 0x000000000000adb0 0x000000000000adb0 0x000250 0x000250 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libXrender.so.1]"
+        ]
+      }
+    ]
+  }
+]

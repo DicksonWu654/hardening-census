@@ -1,0 +1,229 @@
+[
+  {
+    "package": "libarchive-dev",
+    "version": "3.8.11-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libarchive-dev_3.8.11-1+bindnowtrial1_amd64.deb",
+    "sha256": "15e9a3458707071b033047e6e00719c7740fbf4c79de17c6634c4623c6df1dcd",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libarchive-tools-dbgsym",
+    "version": "3.8.11-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libarchive-tools-dbgsym_3.8.11-1+bindnowtrial1_amd64.deb",
+    "sha256": "bd963fc6f770ce685fff8eceacc99ee7f1b5fba0def84e747304b402052f5687",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/57/8eaf0ad15a92bda06c41a2315bb2d09467d623.debug",
+        "sha256": "f38ace5655d8a7854eecd909147a87de4401691970c98b2676ac3956b57c01df",
+        "bytes": 97992,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004d30 0x0000000000012d30 0x0000000000012d30 0x000000 0x0012d0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/87/358a97fa04befbbe5db8a34c5d4b03f46ba6c1.debug",
+        "sha256": "5b555b853491195fb93baf8b9e284228bd1bbf0259db63f926101b36b8a76179",
+        "bytes": 19600,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001cb0 0x0000000000003cb0 0x0000000000003cb0 0x000000 0x000350 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/e5/4a5de857e5f3e0d3a74548c2ef8a0fa86878da.debug",
+        "sha256": "91bea7f39a347843d0f7aeaea4f65bdafd1aec598c9f75582cdb511dd99cd0fa",
+        "bytes": 46104,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002b78 0x0000000000008b78 0x0000000000008b78 0x000000 0x000488 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/f4/edea03c20c25048ee3b275216bb5cee123c3ae.debug",
+        "sha256": "e2fe30e174abab1a57e5e9c7b57c836ff42065f872784bab3c78c2a4ddfca888",
+        "bytes": 57568,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0026b0 0x000000000000b6b0 0x000000000000b6b0 0x000000 0x000950 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libarchive-tools",
+    "version": "3.8.11-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libarchive-tools_3.8.11-1+bindnowtrial1_amd64.deb",
+    "sha256": "58e7d8a6b2deabca3263d3d50dab410c436af1fae341b8f68f12a92359cc676f",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/bin/bsdcat",
+        "sha256": "05fb2a932191db404115a8242311b2e2f5246d709176388bd741fa92c15a020d",
+        "bytes": 14560,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 24,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002cb0 0x0000000000003cb0 0x0000000000003cb0 0x000350 0x000350 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libarchive.so.13]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/bsdcpio",
+        "sha256": "7f9bf9abf65c94b23498cc1d0519db11524637ad4c5cdb9da10857e45312aada",
+        "bytes": 47328,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 149,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00a6b0 0x000000000000b6b0 0x000000000000b6b0 0x000950 0x000950 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libarchive.so.13]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/bsdtar",
+        "sha256": "bfa1038d7fe7f4a717f4c7ca3f261ddaee34dda30df5da8abb354a70a0c0d555",
+        "bytes": 80096,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 177,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x011d30 0x0000000000012d30 0x0000000000012d30 0x0012d0 0x0012d0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libarchive.so.13]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/bsdunzip",
+        "sha256": "59749def8e4146cef7b9f4093da4dce90e361466d3ef8045dd2e44f5c94e531e",
+        "bytes": 35016,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 70,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x007b78 0x0000000000008b78 0x0000000000008b78 0x000488 0x000488 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libarchive.so.13]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libarchive13t64-dbgsym",
+    "version": "3.8.11-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libarchive13t64-dbgsym_3.8.11-1+bindnowtrial1_amd64.deb",
+    "sha256": "54d03026e9868893e8a3656203f6da764a8b5e0334a8d17bd589f77c27c0e3cc",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/2b/6f6ec6e60722ce790101af1a52d455a8fc395c.debug",
+        "sha256": "3579afaaeaca78677f8e1a7eb0d8785349a76fe21ef1793e2cb2b9f366636bbb",
+        "bytes": 1557176,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x02be10 0x00000000000dce10 0x00000000000dce10 0x000000 0x0041f0 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libarchive13t64",
+    "version": "3.8.11-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libarchive13t64_3.8.11-1+bindnowtrial1_amd64.deb",
+    "sha256": "096fa7179fc45fdce2388500227d6c61706bfba8722f6a38fa946fcebb4dae1a",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libarchive.so.13.8.11",
+        "sha256": "444e061bc5a735ffe9edf098eaa59fc75e08dec0b9c3a8099d27cccf2a554905",
+        "bytes": 919552,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 533,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0dbe10 0x00000000000dce10 0x00000000000dce10 0x0041f0 0x0041f0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libnettle.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libacl.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libzstd.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [liblz4.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libbz2.so.1.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libz.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [liblzma.so.5]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxml2.so.16]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libarchive.so.13]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

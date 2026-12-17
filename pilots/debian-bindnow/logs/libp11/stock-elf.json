@@ -1,0 +1,117 @@
+[
+  {
+    "package": "libengine-pkcs11-openssl-dbgsym",
+    "version": "0.4.21-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libengine-pkcs11-openssl-dbgsym_0.4.21-2+bindnowtrial1_amd64.deb",
+    "sha256": "ea8aa7055301058dee9d73fa73fe5e39fa8a93cb645ff99aa48e2ae9978503de",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/43/d61c544607dd312225a2828a2af364cb0ffe1c.debug",
+        "sha256": "f82f4f7dbb71afece614b76a6acd7fc9f7ca21df42136227f49868b9caca7147",
+        "bytes": 248888,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000748 0x0000000000030748 0x0000000000030748 0x000000 0x0038b8 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libengine-pkcs11-openssl",
+    "version": "0.4.21-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libengine-pkcs11-openssl_0.4.21-2+bindnowtrial1_amd64.deb",
+    "sha256": "cc506c5e36d1657f8838810d1f1dfc58cf165235b0696f6bd3c593af11445d0e",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ossl-modules/pkcs11prov.so",
+        "sha256": "c9ca562d88e707363a1bb2548a72110c0e6b8ab19bea4c352a187ad76137aa29",
+        "bytes": 220520,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 298,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x030748 0x0000000000030748 0x0000000000030748 0x0038b8 0x0038b8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [pkcs11prov.so]"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libp11-3t64-dbgsym",
+    "version": "0.4.21-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libp11-3t64-dbgsym_0.4.21-2+bindnowtrial1_amd64.deb",
+    "sha256": "c7a10f35684dfeda7e144735a97c30f61414702bbc1d68d594673c008b89f31b",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/47/4a2d69914a243fd927dfde2a554e917b4657ca.debug",
+        "sha256": "8cda6165f4e70c70ef412ceb528c2b56bf478693f6fa62b75d8c5625d3dcec6c",
+        "bytes": 145880,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000a88 0x000000000001ba88 0x000000000001ba88 0x000000 0x000578 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libp11-3t64",
+    "version": "0.4.21-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libp11-3t64_0.4.21-2+bindnowtrial1_amd64.deb",
+    "sha256": "cefd01659aea5bea970cb5093a80c3d0a80b610b8c292fb7b62e8599ef185ab5",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libp11.so.3.10.0",
+        "sha256": "62cc8527f4a9d047a4d31cc24ae4c356806aea43618b0a2c1d789af629a5f49f",
+        "bytes": 121464,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 195,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x01ba88 0x000000000001ba88 0x000000000001ba88 0x000578 0x000578 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libp11.so.3]"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libp11-dev",
+    "version": "0.4.21-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libp11-dev_0.4.21-2+bindnowtrial1_amd64.deb",
+    "sha256": "66bfa7f439428e5cc247ffad9d603533d1e1305059d9d1257473bb220d59520d",
+    "kind": "binary",
+    "elf": []
+  }
+]

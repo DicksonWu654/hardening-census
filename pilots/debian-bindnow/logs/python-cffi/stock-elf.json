@@ -1,0 +1,119 @@
+[
+  {
+    "package": "python-cffi-doc",
+    "version": "2.1.1-2+bindnowtrial1",
+    "architecture": "all",
+    "deb": "python-cffi-doc_2.1.1-2+bindnowtrial1_all.deb",
+    "sha256": "b379904d05cb974a9a67e0b13dd2c77fe2a310d1331f0f522429345843b4bcf7",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "python3-cffi-backend-dbgsym",
+    "version": "2.1.1-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "python3-cffi-backend-dbgsym_2.1.1-2+bindnowtrial1_amd64.deb",
+    "sha256": "82076063b69de033a27365034bb88ec56aa6436da8a591737b413de70ed2c370",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/48/c2202f1eba83ae9bfc409a654a473a9c808698.debug",
+        "sha256": "5bf468134e482e40cf6d5eca3509d81d204311da493534bcba8ec9b6e016cc45",
+        "bytes": 271208,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0004b0 0x00000000000324b0 0x00000000000324b0 0x000000 0x000b50 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/d1/c2023f63ac66f427c8aeaa4640066d58296a24.debug",
+        "sha256": "3763df3e2306003996f009042222428a7667748da161050747f752b32463c6a1",
+        "bytes": 271096,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0004b0 0x00000000000324b0 0x00000000000324b0 0x000000 0x000b50 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.dwz/x86_64-linux-gnu/python3-cffi-backend.debug",
+        "sha256": "ebcd39c16b044465817a45c11b630ee2b04a34a6e21223c80e1ee71bfb5f78a7",
+        "bytes": 16424,
+        "type": "REL",
+        "dynamic": false,
+        "gnu_relro": false,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": []
+      }
+    ]
+  },
+  {
+    "package": "python3-cffi-backend",
+    "version": "2.1.1-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "python3-cffi-backend_2.1.1-2+bindnowtrial1_amd64.deb",
+    "sha256": "1ccf332b1be5b2d745262d1d263ab9558962499af4d3ae7bf85586206361e403",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/python3/dist-packages/_cffi_backend.cpython-314-x86_64-linux-gnu.so",
+        "sha256": "e490aecb3f7c94ee65a86f5e89be35815744d4c27fe99049fcf7a29f4e9f27ac",
+        "bytes": 223192,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 182,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0324b0 0x00000000000324b0 0x00000000000324b0 0x000b50 0x000b50 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libffi.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]"
+        ]
+      },
+      {
+        "path": "/usr/lib/python3/dist-packages/_cffi_backend.cpython-315-x86_64-linux-gnu.so",
+        "sha256": "1fd97c56bb560d532022b4cb0264e041775e8c14aafa009e9f385c6436d75db7",
+        "bytes": 223616,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 182,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0324b0 0x00000000000324b0 0x00000000000324b0 0x000b50 0x000b50 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libffi.so.8]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "python3-cffi",
+    "version": "2.1.1-2+bindnowtrial1",
+    "architecture": "all",
+    "deb": "python3-cffi_2.1.1-2+bindnowtrial1_all.deb",
+    "sha256": "8207c01d794db2aef4c1842f054c55813daa179a78be75f9e402b2dfbf250b2a",
+    "kind": "binary",
+    "elf": []
+  }
+]

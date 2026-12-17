@@ -1,0 +1,37 @@
+Format: 1.8
+Date: Wed, 02 Feb 2022 16:24:34 +0200
+Source: libxinerama
+Binary: libxinerama-dev libxinerama1 libxinerama1-dbgsym libxinerama1-udeb
+Architecture: amd64
+Version: 2:1.1.4-3+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libxinerama-dev - X11 Xinerama extension library (development headers)
+ libxinerama1 - X11 Xinerama extension library
+ libxinerama1-udeb - X11 Xinerama extension library (udeb)
+Changes:
+ libxinerama (2:1.1.4-3+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 3d965924be0130f048df9450f9c27c16e063a7a9 18140 libxinerama-dev_1.1.4-3+bindnowtrial1_amd64.deb
+ 7f0150aa255af986d19408e399318e072547b8a2 20300 libxinerama1-dbgsym_1.1.4-3+bindnowtrial1_amd64.deb
+ 8a40c02c7a2d5a1369a15f9723ef5e0897996e5f 3716 libxinerama1-udeb_1.1.4-3+bindnowtrial1_amd64.udeb
+ ddc09c3266c2bb08e03d121ed14a558bd6c995ad 15736 libxinerama1_1.1.4-3+bindnowtrial1_amd64.deb
+ 880a5fb2f594f9ff8cc22262ca8a9ee6aa4e28d4 6116 libxinerama_1.1.4-3+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ fb28b20588548b80acf32cdd6dc94fe363f660788ef633caba6254128498a891 18140 libxinerama-dev_1.1.4-3+bindnowtrial1_amd64.deb
+ b09134b33c1761f3b659c89d2c048af45244dd0a1321e104f2cdb588720e78e2 20300 libxinerama1-dbgsym_1.1.4-3+bindnowtrial1_amd64.deb
+ 963178f3d3285ea20bd8b255038210a569251ddea6b7964935a01a7b67e920f6 3716 libxinerama1-udeb_1.1.4-3+bindnowtrial1_amd64.udeb
+ 811207d0f64e2ed4c1b9b704201996976a8bf1e98b5beba6f846d916741ad295 15736 libxinerama1_1.1.4-3+bindnowtrial1_amd64.deb
+ 2b96571f275a1d542f9c8de3c04dcd912112d5bd16c351046f842b6c7ddb53f6 6116 libxinerama_1.1.4-3+bindnowtrial1_amd64.buildinfo
+Files:
+ 4f7f903d731233ef1e575d0c77bbdf74 18140 libdevel optional libxinerama-dev_1.1.4-3+bindnowtrial1_amd64.deb
+ c2adc738a78b78a54b9e71ecbb471129 20300 debug optional libxinerama1-dbgsym_1.1.4-3+bindnowtrial1_amd64.deb
+ 339e696a2c0479728aae21e752c07c53 3716 debian-installer optional libxinerama1-udeb_1.1.4-3+bindnowtrial1_amd64.udeb
+ 98b5bb199fbbe07515ece51fa983fc0a 15736 libs optional libxinerama1_1.1.4-3+bindnowtrial1_amd64.deb
+ 74b0ec954a6afc1b8151bff11d3db69b 6116 x11 optional libxinerama_1.1.4-3+bindnowtrial1_amd64.buildinfo
+Package-Type: udeb

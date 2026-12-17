@@ -1,0 +1,57 @@
+[
+  {
+    "package": "libpam-ssh-agent-auth-dbgsym",
+    "version": "0.10.3-11+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libpam-ssh-agent-auth-dbgsym_0.10.3-11+bindnowtrial1_amd64.deb",
+    "sha256": "fb64f0211d247dbeaaea825229467ad1f6cf43b1a64ae029ea4858ae703ff365",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/61/9dc327b4b9979a259399b20f4b31a32d7c1d66.debug",
+        "sha256": "c84b613ba840844a46e5d8f8ee30d854bf865d30c0101a50678f6fa3c98dec70",
+        "bytes": 202912,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0002b0 0x00000000000362b0 0x00000000000362b0 0x000000 0x000d50 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libpam-ssh-agent-auth",
+    "version": "0.10.3-11+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libpam-ssh-agent-auth_0.10.3-11+bindnowtrial1_amd64.deb",
+    "sha256": "2ba939a07ae7bee0b4e2c994be392de6c419ff40f8007a96d4ea9b60da283616",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/security/pam_ssh_agent_auth.so",
+        "sha256": "0c879a60d810f309663d3be72efa451d4475f403d0757b21366deadcea751349",
+        "bytes": 227264,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 292,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0362b0 0x00000000000362b0 0x00000000000362b0 0x000d50 0x000d50 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpam.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

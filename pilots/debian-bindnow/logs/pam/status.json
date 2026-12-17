@@ -1,0 +1,57 @@
+{
+  "package": "pam",
+  "started": "2026-12-16T20:44:36+00:00",
+  "arms": {
+    "stock": {
+      "build": {
+        "rc": 0,
+        "seconds": 81.631,
+        "log": "logs/pam/stock-build.log.gz"
+      },
+      "runtime": {
+        "rc": 0,
+        "seconds": 19.177,
+        "log": "logs/pam/stock-runtime.log.gz"
+      },
+      "checks": {
+        "repo": "0",
+        "install": "0",
+        "verified_before": "0",
+        "timing": "0",
+        "probe": "0",
+        "source": "0",
+        "autopkgtest": "0",
+        "verified_after": "0"
+      }
+    },
+    "now": {
+      "build": {
+        "rc": 0,
+        "seconds": 76.192,
+        "log": "logs/pam/now-build.log.gz"
+      },
+      "runtime": {
+        "rc": 0,
+        "seconds": 60.157,
+        "log": "logs/pam/now-runtime.log.gz"
+      },
+      "checks": {
+        "repo": "0",
+        "install": "0",
+        "verified_before": "0",
+        "probe": "0",
+        "source": "0",
+        "autopkgtest": "0",
+        "verified_after": "0"
+      }
+    }
+  },
+  "prepare": {
+    "rc": 0,
+    "seconds": 66.66,
+    "log": "logs/pam/prepare.log.gz"
+  },
+  "version": "1.7.0-8",
+  "blocker": "Command '('docker', 'rm', '-f', 'wave3-debian-bindnow-test-pam-now')' timed out after 90 seconds",
+  "finished": "2026-12-16T20:51:18+00:00"
+}

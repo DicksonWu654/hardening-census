@@ -1,0 +1,37 @@
+Format: 1.8
+Date: Wed, 20 Mar 2024 14:38:29 +0200
+Source: libxrandr
+Binary: libxrandr-dev libxrandr2 libxrandr2-dbgsym libxrandr2-udeb
+Architecture: amd64
+Version: 2:1.5.4-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libxrandr-dev - X11 RandR extension library (development headers)
+ libxrandr2 - X11 RandR extension library
+ libxrandr2-udeb - X11 RandR extension library (udeb)
+Changes:
+ libxrandr (2:1.5.4-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ cf57ada23abb4b3d8d2c1d17dbf6655a92a9dd64 45384 libxrandr-dev_1.5.4-1+bindnowtrial1_amd64.deb
+ 3d110317f1aed8f780809db6b3a0996421564b52 62572 libxrandr2-dbgsym_1.5.4-1+bindnowtrial1_amd64.deb
+ b46deea3d6df3c2c2d14e2f612cfc6650ffb46ce 16620 libxrandr2-udeb_1.5.4-1+bindnowtrial1_amd64.udeb
+ 4fb9c9050488363d13aea235f7f2f450ecb2a327 37384 libxrandr2_1.5.4-1+bindnowtrial1_amd64.deb
+ 03774b0d55cb8c9453ad02d1a4ea3a64e0ceb504 6180 libxrandr_1.5.4-1+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ 1e3f0c9dc20a7b384e80047fe028f2494231ca5665372de92f6d25d6b62600f0 45384 libxrandr-dev_1.5.4-1+bindnowtrial1_amd64.deb
+ c3933bfbfb9e53b6628bcbf182f93a47fb712a57ffb54d5e722885974b565c6c 62572 libxrandr2-dbgsym_1.5.4-1+bindnowtrial1_amd64.deb
+ 99e6f8c891f43ba51ce6021189c54a515d72ce89b8b60f4b125952651cf154d6 16620 libxrandr2-udeb_1.5.4-1+bindnowtrial1_amd64.udeb
+ c2b230aa868f68886051312c66dcc74c8cb3e2404b671e3ef0bfe04fadff9372 37384 libxrandr2_1.5.4-1+bindnowtrial1_amd64.deb
+ 7212e403187ac5282c4dadade4cc4332e55661391ff37ed2caf6db33b7584c07 6180 libxrandr_1.5.4-1+bindnowtrial1_amd64.buildinfo
+Files:
+ 49411be38833954b6aae7502320e4dba 45384 libdevel optional libxrandr-dev_1.5.4-1+bindnowtrial1_amd64.deb
+ 79b5c9933006035eb7403a317082a438 62572 debug optional libxrandr2-dbgsym_1.5.4-1+bindnowtrial1_amd64.deb
+ 77e5c2c9ac07ac4e8328a46202f0c81a 16620 debian-installer optional libxrandr2-udeb_1.5.4-1+bindnowtrial1_amd64.udeb
+ cd3fc32a063885ada9a6f97361d8efc0 37384 libs optional libxrandr2_1.5.4-1+bindnowtrial1_amd64.deb
+ 6439ce7c39e53dfbcd077ffbbde09e8b 6180 x11 optional libxrandr_1.5.4-1+bindnowtrial1_amd64.buildinfo
+Package-Type: udeb

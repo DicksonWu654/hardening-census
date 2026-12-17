@@ -1,0 +1,65 @@
+[
+  {
+    "package": "libxss-dev",
+    "version": "1:1.2.3-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxss-dev_1.2.3-1+bindnowtrial1_amd64.deb",
+    "sha256": "73071f4f3fbcd88e25a140f8e7fe0acb55be20a3d2e7b565cfb60715ea0dbd39",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libxss1-dbgsym",
+    "version": "1:1.2.3-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxss1-dbgsym_1.2.3-1+bindnowtrial1_amd64.deb",
+    "sha256": "58cec9a09c6b5c7925e0c9bdeb297543ae43df8ad4ae015173b3f3aaceb10c04",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/66/c945c0202dc4dfd97176b3f3f8b3515f9f2770.debug",
+        "sha256": "07566af2eefc38af2245fdd7302e284969ff6ec666f506a7886d16d0fe379aa0",
+        "bytes": 26296,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000dc8 0x0000000000003dc8 0x0000000000003dc8 0x000000 0x000238 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxss1",
+    "version": "1:1.2.3-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxss1_1.2.3-1+bindnowtrial1_amd64.deb",
+    "sha256": "4462789304931ed8ae2306c1184958a30e65c174379cd1a69cca792d2002a729",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libXss.so.1.0.0",
+        "sha256": "742cdfdcdd79b4f7a9181eef9ac5ffe358268083da97e5434e6112ab36c1839b",
+        "bytes": 14496,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 16,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002dc8 0x0000000000003dc8 0x0000000000003dc8 0x000238 0x000238 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXext.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libXss.so.1]"
+        ]
+      }
+    ]
+  }
+]

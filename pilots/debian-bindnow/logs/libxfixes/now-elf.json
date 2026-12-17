@@ -1,0 +1,96 @@
+[
+  {
+    "package": "libxfixes-dev",
+    "version": "1:6.0.0-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxfixes-dev_6.0.0-2+bindnowtrial1_amd64.deb",
+    "sha256": "eb4854d34b2dff79685aaa4ca228a3db0c930dedcf4c02262f5b467d8d2113bb",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libxfixes3-dbgsym",
+    "version": "1:6.0.0-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxfixes3-dbgsym_6.0.0-2+bindnowtrial1_amd64.deb",
+    "sha256": "9dbd66b575b0e654a63f65d242eb810b5bb2c21598f400ff938acf1fca42bc53",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/3a/4f32ef077b2a34d54aa0ec0a90c0a151dc6fb7.debug",
+        "sha256": "4a1b608f9f34d1147b1376de746877e5f1b9a3541d9b9f51c9b43738fb0247eb",
+        "bytes": 38808,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000cd0 0x0000000000006cd0 0x0000000000006cd0 0x000000 0x000330 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxfixes3-udeb",
+    "version": "1:6.0.0-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxfixes3-udeb_6.0.0-2+bindnowtrial1_amd64.udeb",
+    "sha256": "a3ebd8b34e7a793a94a57486369fc7bf5fea2c1e1047ae62e1210fe14e5bf300",
+    "kind": "installer",
+    "elf": [
+      {
+        "path": "/usr/lib/libXfixes.so.3.1.0",
+        "sha256": "ccca30727d183264b0e75ed88bcf9742608757068c249f4d01bc504c43320a5e",
+        "bytes": 26264,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 24,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x005cd0 0x0000000000006cd0 0x0000000000006cd0 0x000330 0x000330 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libXfixes.so.3]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxfixes3",
+    "version": "1:6.0.0-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxfixes3_6.0.0-2+bindnowtrial1_amd64.deb",
+    "sha256": "5e446c45428a427af2cbb0e08a22d3e78f9234cbd252113ac36649e09cb9d773",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0",
+        "sha256": "9704362be7ba591cb3a36c423e081fb32069f3106fc9c43a2d6b22d7a6e764ce",
+        "bytes": 26400,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 24,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x005cd0 0x0000000000006cd0 0x0000000000006cd0 0x000330 0x000330 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libXfixes.so.3]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

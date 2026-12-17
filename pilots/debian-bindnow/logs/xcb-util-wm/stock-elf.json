@@ -1,0 +1,126 @@
+[
+  {
+    "package": "libxcb-ewmh-dev",
+    "version": "0.4.2-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxcb-ewmh-dev_0.4.2-1+bindnowtrial1_amd64.deb",
+    "sha256": "4bd1c42d8e2636aea2a476b902439428286f640f15df22a33a13e1008a32f8af",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libxcb-ewmh2-dbgsym",
+    "version": "0.4.2-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxcb-ewmh2-dbgsym_0.4.2-1+bindnowtrial1_amd64.deb",
+    "sha256": "6c9d7e626a4f72c60a1ce150914216325371c495cc2ed5b31f074ff1e71d53d6",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/90/f6b0c5aa49c3be7d72ebb3028aa7fa1b2edf81.debug",
+        "sha256": "53f4cb75dc262b36da3947bff859ca283f682c2d12be8660efea58742da4c601",
+        "bytes": 46728,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000610 0x000000000000d610 0x000000000000d610 0x000000 0x0009f0 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxcb-ewmh2",
+    "version": "0.4.2-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxcb-ewmh2_0.4.2-1+bindnowtrial1_amd64.deb",
+    "sha256": "055cafbff218903d565bff55bcb0e640d0a5baa99d65ed1d71e8a2a0d5dafa97",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libxcb-ewmh.so.2.0.0",
+        "sha256": "03dee7e82f55c1fe28c184ea0b2e6270bb0f01976121776dfc8bc55b7b67d58d",
+        "bytes": 59728,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 44,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00d610 0x000000000000d610 0x000000000000d610 0x0009f0 0x0009f0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcb.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libxcb-ewmh.so.2]"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxcb-icccm4-dbgsym",
+    "version": "0.4.2-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxcb-icccm4-dbgsym_0.4.2-1+bindnowtrial1_amd64.deb",
+    "sha256": "65ef5b020732a346745980e7fc41dcbdedf3d77384bcb75f9e6e7deaee72eeec",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/23/acb7f1dff6857c31132554e131b575c459fb2f.debug",
+        "sha256": "bc54cf3a911785b1e46068e0866989a3e95e5fcbda6f87d67316a757b5e6962a",
+        "bytes": 22352,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000dd8 0x0000000000005dd8 0x0000000000005dd8 0x000000 0x000228 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxcb-icccm4-dev",
+    "version": "0.4.2-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxcb-icccm4-dev_0.4.2-1+bindnowtrial1_amd64.deb",
+    "sha256": "c6a21856b25fa5e5a22e51e7149e64e31261ce9b228ccb8ecea9cb1da23d25a1",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libxcb-icccm4",
+    "version": "0.4.2-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxcb-icccm4_0.4.2-1+bindnowtrial1_amd64.deb",
+    "sha256": "0dccf3d838d774a034f0f8d7b4136ffa859a88d75a40165c34822b566d45aae1",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libxcb-icccm.so.4.0.0",
+        "sha256": "17b7bc4a346ad3628dd82fe5865450b1d36f97da1d0dd82eb44494463b4148d6",
+        "bytes": 22560,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 24,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004dd8 0x0000000000005dd8 0x0000000000005dd8 0x000228 0x000228 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcb.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libxcb-icccm.so.4]"
+        ]
+      }
+    ]
+  }
+]

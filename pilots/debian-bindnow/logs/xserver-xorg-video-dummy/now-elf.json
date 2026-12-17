@@ -1,0 +1,56 @@
+[
+  {
+    "package": "xserver-xorg-video-dummy-dbgsym",
+    "version": "1:0.4.0-1.1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xserver-xorg-video-dummy-dbgsym_0.4.0-1.1+bindnowtrial1_amd64.deb",
+    "sha256": "8ee1930cce34b589a3e0a2f1c57ed9308d28874ca789d0b07951088a9d87f1ec",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/3f/07ec8900d706b1bcba6729e6f5d0af2ecf04a0.debug",
+        "sha256": "563209575ce53839fdc110514c2def5c9b69665da16f553488b62216b879db54",
+        "bytes": 51088,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000990 0x0000000000005990 0x0000000000005990 0x000000 0x000670 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "xserver-xorg-video-dummy",
+    "version": "1:0.4.0-1.1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "xserver-xorg-video-dummy_0.4.0-1.1+bindnowtrial1_amd64.deb",
+    "sha256": "0013f201ba28fa2c618a4932078acb962022dee1fe55e063c6f97315e3b4d2c0",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/xorg/modules/drivers/dummy_drv.so",
+        "sha256": "81a5976ebbd8f5c96e8af49605e0dc0090ef7ac89c7193f631ea6f955dc25474",
+        "bytes": 26808,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 64,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x005990 0x0000000000005990 0x0000000000005990 0x000670 0x000670 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [dummy_drv.so]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

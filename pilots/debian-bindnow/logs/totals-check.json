@@ -1,0 +1,62 @@
+{
+  "target_sources": 58,
+  "build_pairs": 56,
+  "autopkgtest_pass_pairs": 24,
+  "autopkgtest_superficial_only_pairs": 3,
+  "probe_pass_pairs": 56,
+  "install_verified_pairs": 56,
+  "autopkgtest_case_totals": {
+    "stock": {
+      "PASS": 79,
+      "SKIP": 10,
+      "FAIL": 2
+    },
+    "now": {
+      "PASS": 79,
+      "SKIP": 10,
+      "FAIL": 2
+    }
+  },
+  "build_pass": {
+    "stock": 57,
+    "now": 56
+  },
+  "elf_total": {
+    "stock": 2454,
+    "now": 2301
+  },
+  "eligible": {
+    "stock": {
+      "partial": 420,
+      "full": 799
+    },
+    "now": {
+      "full": 1141,
+      "partial": 2
+    }
+  },
+  "matched": {
+    "partial_to_full": 418,
+    "full_to_full": 723,
+    "partial_to_partial": 2
+  },
+  "differentials": [
+    {
+      "source": "gst-plugins-good1.0",
+      "check": "build",
+      "stock": "0",
+      "now": "2"
+    }
+  ],
+  "timed_library_pairs": 14,
+  "paired_elf_eligible": {
+    "stock": {
+      "partial": 420,
+      "full": 723
+    },
+    "now": {
+      "full": 1141,
+      "partial": 2
+    }
+  }
+}

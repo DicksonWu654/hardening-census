@@ -1,0 +1,170 @@
+[
+  {
+    "package": "libx11-6-dbgsym",
+    "version": "2:1.8.14-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libx11-6-dbgsym_1.8.14-1+bindnowtrial1_amd64.deb",
+    "sha256": "16e82e9bd0b61522b223965255eb062561316e96f9b87b45586a35457a6fb676",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/6e/7052e189af294a60b96482c90f2bf344791c24.debug",
+        "sha256": "faeaeccd6173240c681cf5411e1d8b49d65263839aaa56bc60d50d8006e73863",
+        "bytes": 1267776,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001000 0x000000000014d000 0x000000000014d000 0x000000 0x001000 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libx11-6-udeb",
+    "version": "2:1.8.14-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libx11-6-udeb_1.8.14-1+bindnowtrial1_amd64.udeb",
+    "sha256": "9144c85bcae6589e564b30e1e63d52a49b598577d04b3a62d31c173e25325562",
+    "kind": "installer",
+    "elf": [
+      {
+        "path": "/usr/lib/libX11.so.6.4.0",
+        "sha256": "e40bad2506960aa61aedd03b1afef48a38e77d49bc25bb1aab7bb3a841edb1fb",
+        "bytes": 1387912,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 656,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x14d000 0x000000000014d000 0x000000000014d000 0x001000 0x001000 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcb.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libX11.so.6]"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libx11-6",
+    "version": "2:1.8.14-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libx11-6_1.8.14-1+bindnowtrial1_amd64.deb",
+    "sha256": "49aa7ebaac9d7d096db12376c341a15fb17b742fc5f04df3ee400b6d665debad",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libX11.so.6.4.0",
+        "sha256": "8af4710fb8951929ec6b29769b0999d344cc25be22972c2efdec8350f95f64d2",
+        "bytes": 1388040,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 656,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x14d000 0x000000000014d000 0x000000000014d000 0x001000 0x001000 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxcb.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libX11.so.6]"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libx11-data",
+    "version": "2:1.8.14-1+bindnowtrial1",
+    "architecture": "all",
+    "deb": "libx11-data_1.8.14-1+bindnowtrial1_all.deb",
+    "sha256": "6da48a1009e0ba62795eac9c17c4889332640ed921e2bc99906ecd23f011dc8a",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libx11-dev",
+    "version": "2:1.8.14-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libx11-dev_1.8.14-1+bindnowtrial1_amd64.deb",
+    "sha256": "aa2460fd2262f8f56b04bfbc1d655e99e0c4d096533b7f00319285fcd9e33d84",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libx11-doc",
+    "version": "2:1.8.14-1+bindnowtrial1",
+    "architecture": "all",
+    "deb": "libx11-doc_1.8.14-1+bindnowtrial1_all.deb",
+    "sha256": "4a66ac1659ad8af83375cef6592b1dd0b0d7757f27107623707adcedf153c1d6",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libx11-xcb-dev",
+    "version": "2:1.8.14-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libx11-xcb-dev_1.8.14-1+bindnowtrial1_amd64.deb",
+    "sha256": "f0bc87975e8097ef88fcf11374f6bd17eadaee83058a4ee553fab8eaf4d0021c",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libx11-xcb1-dbgsym",
+    "version": "2:1.8.14-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libx11-xcb1-dbgsym_1.8.14-1+bindnowtrial1_amd64.deb",
+    "sha256": "ce10e754103f5c6e4bbddcb38ca55c2d9e7c286dd6ffce4d50fe92110ed5fc5f",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/d2/e4aa1b07bc95e2c4f68a1c8e8dc97d6543ed96.debug",
+        "sha256": "907076486e22ad07673d4cc4cf40f7efa62763f09e2d10770968f9b36ee4a0b5",
+        "bytes": 18640,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000e58 0x0000000000003e58 0x0000000000003e58 0x000000 0x0001a8 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libx11-xcb1",
+    "version": "2:1.8.14-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libx11-xcb1_1.8.14-1+bindnowtrial1_amd64.deb",
+    "sha256": "2570708941f8d3d8e5d0e4b0c801c74b82feac8aefa252f50f3917780ced0712",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0",
+        "sha256": "827033c3e690a8d56ecfb23354981e3d773222f28a3e698baff372738c5f541f",
+        "bytes": 13944,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002e58 0x0000000000003e58 0x0000000000003e58 0x0001a8 0x0001a8 R   0x1",
+          "0x000000000000000e (SONAME)             Library soname: [libX11-xcb.so.1]"
+        ]
+      }
+    ]
+  }
+]

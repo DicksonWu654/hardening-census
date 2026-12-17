@@ -1,0 +1,28 @@
+Format: 1.8
+Date: Sun, 17 Nov 2024 10:19:51 +0100
+Source: pam-ssh-agent-auth
+Binary: libpam-ssh-agent-auth libpam-ssh-agent-auth-dbgsym
+Architecture: amd64
+Version: 0.10.3-11+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian QA Group <packages@qa.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libpam-ssh-agent-auth - PAM Authentication via forwarded ssh-agent
+Changes:
+ pam-ssh-agent-auth (0.10.3-11+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 15b068d0411dc1b97d0e96705ef42d7b7e75460e 185700 libpam-ssh-agent-auth-dbgsym_0.10.3-11+bindnowtrial1_amd64.deb
+ 77101883e8fcbfe190d11a5b7e800e4c123ae347 110684 libpam-ssh-agent-auth_0.10.3-11+bindnowtrial1_amd64.deb
+ c43dc21c1e7178a9fb2f15f06a3a3f2331666c19 5146 pam-ssh-agent-auth_0.10.3-11+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ fb64f0211d247dbeaaea825229467ad1f6cf43b1a64ae029ea4858ae703ff365 185700 libpam-ssh-agent-auth-dbgsym_0.10.3-11+bindnowtrial1_amd64.deb
+ 2ba939a07ae7bee0b4e2c994be392de6c419ff40f8007a96d4ea9b60da283616 110684 libpam-ssh-agent-auth_0.10.3-11+bindnowtrial1_amd64.deb
+ 0572bda38ba4bb429d24fe422877b7bd06043c50f1158aede5e3c83cc31f966d 5146 pam-ssh-agent-auth_0.10.3-11+bindnowtrial1_amd64.buildinfo
+Files:
+ 7182bc0b745ceab66abfe9d67896f7fa 185700 debug optional libpam-ssh-agent-auth-dbgsym_0.10.3-11+bindnowtrial1_amd64.deb
+ b4af1e1263be43a5cb8786de27a3742d 110684 admin optional libpam-ssh-agent-auth_0.10.3-11+bindnowtrial1_amd64.deb
+ 8272b705aa63976f3949e0b38edfb625 5146 libs optional pam-ssh-agent-auth_0.10.3-11+bindnowtrial1_amd64.buildinfo

@@ -1,0 +1,36 @@
+Format: 1.8
+Date: Fri, 10 Jul 2026 12:20:07 +0300
+Source: libpciaccess
+Binary: libpciaccess-dev libpciaccess0 libpciaccess0-dbgsym libpciaccess0-udeb
+Architecture: amd64
+Version: 0.19-2+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libpciaccess-dev - Generic PCI access library for X - development files
+ libpciaccess0 - Generic PCI access library for X
+ libpciaccess0-udeb - Generic PCI access library for X (udeb)
+Changes:
+ libpciaccess (0.19-2+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 84c476a2fe4c9e3ab0d798a7d7b44f76e6b71048 22704 libpciaccess-dev_0.19-2+bindnowtrial1_amd64.deb
+ 9f6cca8b6e462dde6a58154ac8e91bcbec29557b 44680 libpciaccess0-dbgsym_0.19-2+bindnowtrial1_amd64.deb
+ 0cca795bc53dc054ee275db585b6733074966e03 15896 libpciaccess0-udeb_0.19-2+bindnowtrial1_amd64.udeb
+ 2b4f69e090e904e4f450df89e75af1b30af6bc41 19280 libpciaccess0_0.19-2+bindnowtrial1_amd64.deb
+ 7f2281d924e6dd60501eb24c56a8467e686fd394 6325 libpciaccess_0.19-2+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ 89bddd22a9df767ef4cddfbbc0780a1e50e1ea339f6957efcd5553f6409ee47f 22704 libpciaccess-dev_0.19-2+bindnowtrial1_amd64.deb
+ 7ca1157e61691b85eb5856ae95d4e32d997b37b4907efcc0347b00ac03e87a06 44680 libpciaccess0-dbgsym_0.19-2+bindnowtrial1_amd64.deb
+ a043123b2a91a4adfdfa678f8b0d2f7c06fdeb41570348a3ca3dd49aca255629 15896 libpciaccess0-udeb_0.19-2+bindnowtrial1_amd64.udeb
+ 4150d98d875295bd5e9c7f2aeda00b4908079db05a3f78005f015d4ef88e2278 19280 libpciaccess0_0.19-2+bindnowtrial1_amd64.deb
+ 9d76685f5fdf11c3a52faf69bccf1cac798ecec96028b859f032919aa82bff3c 6325 libpciaccess_0.19-2+bindnowtrial1_amd64.buildinfo
+Files:
+ 3a60b8e35c2efbcc859dc7f18baca460 22704 libdevel optional libpciaccess-dev_0.19-2+bindnowtrial1_amd64.deb
+ c966603c00c4335017ce1b28a9e254ae 44680 debug optional libpciaccess0-dbgsym_0.19-2+bindnowtrial1_amd64.deb
+ c2a9b300b1db1079150fa680abdb6754 15896 debian-installer optional libpciaccess0-udeb_0.19-2+bindnowtrial1_amd64.udeb
+ 1d2486a7e9f1a334ce05e5b9684da611 19280 libs optional libpciaccess0_0.19-2+bindnowtrial1_amd64.deb
+ d401c0d17dcb10fc7e94d574750b2cf3 6325 devel optional libpciaccess_0.19-2+bindnowtrial1_amd64.buildinfo

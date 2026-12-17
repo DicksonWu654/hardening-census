@@ -1,0 +1,57 @@
+[
+  {
+    "package": "libpam-p11-dbgsym",
+    "version": "0.6.1-3+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libpam-p11-dbgsym_0.6.1-3+bindnowtrial1_amd64.deb",
+    "sha256": "f817adb5d60cf82b11f828fbd91cf1363730aba3ad4bc15e44435f2f2e7170df",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/1e/ef46be3d10244988e55c2c98f4547a4f26ad88.debug",
+        "sha256": "7ef12651606e7e1b42189acd55699ea443b0009cccb1433f255b3ed5b55943eb",
+        "bytes": 30184,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000db8 0x0000000000006db8 0x0000000000006db8 0x000000 0x000248 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libpam-p11",
+    "version": "0.6.1-3+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libpam-p11_0.6.1-3+bindnowtrial1_amd64.deb",
+    "sha256": "531e72e605fa4d22ffe7750c44aacb830c0d929961936932afdea5a0cd13aa09",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/security/pam_p11.so",
+        "sha256": "6336dcad2f09647942aa42c60a53e67fa52e764b95f9dac156d01d7b82ffe8ba",
+        "bytes": 27232,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 87,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x005db8 0x0000000000006db8 0x0000000000006db8 0x000248 0x000248 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcrypto.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libp11.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libpam.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [pam_p11.so]"
+        ]
+      }
+    ]
+  }
+]

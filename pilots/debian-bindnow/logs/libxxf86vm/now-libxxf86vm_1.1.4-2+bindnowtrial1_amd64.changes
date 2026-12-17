@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Thu, 06 Nov 2025 07:37:53 +0100
+Source: libxxf86vm
+Binary: libxxf86vm-dev libxxf86vm1 libxxf86vm1-dbgsym
+Architecture: amd64
+Version: 1:1.1.4-2+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libxxf86vm-dev - X11 XFree86 video mode extension library (development headers)
+ libxxf86vm1 - X11 XFree86 video mode extension library
+Changes:
+ libxxf86vm (1:1.1.4-2+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ dd1cd19cb24627cfcc724f6aeef0d3fdd6b758ba 25144 libxxf86vm-dev_1.1.4-2+bindnowtrial1_amd64.deb
+ acff5f1de3758b2bb054453bdd442ad79f2ed6f9 29788 libxxf86vm1-dbgsym_1.1.4-2+bindnowtrial1_amd64.deb
+ 6477840caeca0fa30918de64f45323dc2611ca51 20156 libxxf86vm1_1.1.4-2+bindnowtrial1_amd64.deb
+ c3d580fdc8063b76e39a670a4c90f29120093e44 5750 libxxf86vm_1.1.4-2+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ 0c13ad12fc31e0791a2466690c5b94ce5f4719b600d9c3a92f7038aa427a79ac 25144 libxxf86vm-dev_1.1.4-2+bindnowtrial1_amd64.deb
+ ffa7d587d091a1cc569e2e64128b8c7da632b3f0a80688f3117c16de3314d05a 29788 libxxf86vm1-dbgsym_1.1.4-2+bindnowtrial1_amd64.deb
+ 0dcf22cb7820c2dfcec56f03b09f3e9217212dd4d2fade3658c5c9f81576b8a8 20156 libxxf86vm1_1.1.4-2+bindnowtrial1_amd64.deb
+ 556e843e428156521b91f443210c77fc2c63a28af4a472cbef9316718ce0a5b9 5750 libxxf86vm_1.1.4-2+bindnowtrial1_amd64.buildinfo
+Files:
+ fe4230103a02119081bfc63638d5478b 25144 libdevel optional libxxf86vm-dev_1.1.4-2+bindnowtrial1_amd64.deb
+ 24c1bce505303b772335b963294a5d1b 29788 debug optional libxxf86vm1-dbgsym_1.1.4-2+bindnowtrial1_amd64.deb
+ 2964992d4a1ff218021caa9157fdf61f 20156 libs optional libxxf86vm1_1.1.4-2+bindnowtrial1_amd64.deb
+ c535095d2ec5c4cea99c3547eba4904b 5750 x11 optional libxxf86vm_1.1.4-2+bindnowtrial1_amd64.buildinfo

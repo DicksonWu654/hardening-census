@@ -1,0 +1,28 @@
+Format: 1.8
+Date: Sat, 31 Oct 2026 10:34:26 -0700
+Source: ruby-sqlite3
+Binary: ruby-sqlite3 ruby-sqlite3-dbgsym
+Architecture: amd64
+Version: 2.10.2-2+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ ruby-sqlite3 - SQLite3 interface for Ruby
+Changes:
+ ruby-sqlite3 (2.10.2-2+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ ae3d88d6bcd90b2a8f6b27b42eb256a5044f6a21 75916 ruby-sqlite3-dbgsym_2.10.2-2+bindnowtrial1_amd64.deb
+ a3a66ea7c6a01e3f80c12369eeac63595c3e0d59 5977 ruby-sqlite3_2.10.2-2+bindnowtrial1_amd64.buildinfo
+ 57d87ba0e3356ddc1887b24c4e043cd51bc329a8 63400 ruby-sqlite3_2.10.2-2+bindnowtrial1_amd64.deb
+Checksums-Sha256:
+ 75d72a442d19065d7bff11d9bd804112b9a3d2b024f4f8c9d551b3eacca8040d 75916 ruby-sqlite3-dbgsym_2.10.2-2+bindnowtrial1_amd64.deb
+ 27e49e46c5a0c1340f5d6c32fac203cb0a5887a5ebbe339467641d8b32e23836 5977 ruby-sqlite3_2.10.2-2+bindnowtrial1_amd64.buildinfo
+ 0cb649c02fc271570ad1794b266f8514422d0750bebba1459b0c04b5b96036be 63400 ruby-sqlite3_2.10.2-2+bindnowtrial1_amd64.deb
+Files:
+ 9dd0e20fa0d1df2b85f53a499f2b4cf4 75916 debug optional ruby-sqlite3-dbgsym_2.10.2-2+bindnowtrial1_amd64.deb
+ 175268141a06577b904f4ba420f2b44b 5977 ruby optional ruby-sqlite3_2.10.2-2+bindnowtrial1_amd64.buildinfo
+ 029ac9e1a26531590afe029cf4e79d77 63400 ruby optional ruby-sqlite3_2.10.2-2+bindnowtrial1_amd64.deb

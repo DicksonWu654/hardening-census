@@ -1,0 +1,56 @@
+[
+  {
+    "package": "libhtml-parser-perl-dbgsym",
+    "version": "3.87-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libhtml-parser-perl-dbgsym_3.87-1+bindnowtrial1_amd64.deb",
+    "sha256": "8f431f7321762f5c39e847dd8c7f392e037b47e475277a9e522b1c78480102ad",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/ce/fa9ff3643b732eab56aad57f3fbcdb4c235762.debug",
+        "sha256": "bb93a4bd8485ab64307b5dc9789bca032a48a35b0f619c186157be79398a9918",
+        "bytes": 91840,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000950 0x000000000000d950 0x000000000000d950 0x000000 0x0006b0 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libhtml-parser-perl",
+    "version": "3.87-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libhtml-parser-perl_3.87-1+bindnowtrial1_amd64.deb",
+    "sha256": "04f300a99605d7c979c7442d15af8ac1c1dea5ae93b241cabfa0438cae948824",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/perl5/5.44/auto/HTML/Parser/Parser.so",
+        "sha256": "19b7139dd55d408f33eb71dec02927551675aa2e9d0f299b3baaf45643e86201",
+        "bytes": 55208,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 75,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00c950 0x000000000000d950 0x000000000000d950 0x0006b0 0x0006b0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

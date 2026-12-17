@@ -1,0 +1,684 @@
+[
+  {
+    "package": "gir1.2-gstreamer-1.0",
+    "version": "1.28.10-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "gir1.2-gstreamer-1.0_1.28.10-1+bindnowtrial1_amd64.deb",
+    "sha256": "aa13847881662b683c3f4a06554e03598eda3efc39372c5e909bc7e9fc064abb",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "gstreamer1.0-tools-dbgsym",
+    "version": "1.28.10-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "gstreamer1.0-tools-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb",
+    "sha256": "38394eeec7ae3747c2cbc3eaa2dbe442c895f82f5fe681e84cda16a8d83434f7",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/40/0be7624288f9047a7c36b1d06f4e1e43508cad.debug",
+        "sha256": "f2192d888892e49d3fd8b990dab97b666896e8b1d3d7d2a06c3bbb841f2b25a6",
+        "bytes": 42432,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002ab0 0x0000000000008ab0 0x0000000000008ab0 0x000000 0x000550 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/46/f874aae9610f263760da803a61332c4a8c99f2.debug",
+        "sha256": "5055f8a0d7f33024af856237ded19475b70ca0a47cd9d5b24940ace3a0db7ea1",
+        "bytes": 44352,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0028c0 0x000000000000a8c0 0x000000000000a8c0 0x000000 0x000740 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/58/58ee2f3832e7e3ccbfe2a14a1590b2b5072dea.debug",
+        "sha256": "fb5e6d7f6aa0c0ece3ac5a31a4b7772ff0a7259790e909844ddb4d621bbb0c10",
+        "bytes": 82984,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004750 0x0000000000010750 0x0000000000010750 0x000000 0x0008b0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/6b/11bfcd8303b7107dc88fde619a8600e34d348e.debug",
+        "sha256": "f862cbf963164ffd843393da01ff25d2f00c7980579ae0c593f77d05a42d3fdd",
+        "bytes": 18920,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001c18 0x0000000000004c18 0x0000000000004c18 0x000000 0x0003e8 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/bd/0e48f89c54953436f906abf5da41392789bd29.debug",
+        "sha256": "68b456d056bba3cc73a98f92fff10f3f54ee9f4f5cae445b53b83a39fdd76262",
+        "bytes": 16568,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001c68 0x0000000000004c68 0x0000000000004c68 0x000000 0x000398 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/fb/aff5e1b7167e994054c66218009c11fcb4da42.debug",
+        "sha256": "be85bf21c71554e4fc5a62d4f013add3fd3a1454386138aad78eb3e9177ddd99",
+        "bytes": 17256,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001c58 0x0000000000004c58 0x0000000000004c58 0x000000 0x0003a8 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.dwz/x86_64-linux-gnu/gstreamer1.0-tools.debug",
+        "sha256": "c609d80784804c173109ef7bd5949fb3c8dfd8ad0771dc9515dbc56b2873fa45",
+        "bytes": 10648,
+        "type": "REL",
+        "dynamic": false,
+        "gnu_relro": false,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": []
+      }
+    ]
+  },
+  {
+    "package": "gstreamer1.0-tools",
+    "version": "1.28.10-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "gstreamer1.0-tools_1.28.10-1+bindnowtrial1_amd64.deb",
+    "sha256": "df0ff0c5f7db940ef85076e7b278a18c3784ca368fad52015f3974f74c8f5beb",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/bin/gst-inspect-1.0",
+        "sha256": "183829851160b9075bbd32670a34777d847ee3e384cf0f157771147d5d4ccc0e",
+        "bytes": 72088,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 187,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x010750 0x0000000000010750 0x0000000000010750 0x0008b0 0x0008b0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstreamer-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/gst-launch-1.0",
+        "sha256": "a147fa18361ebb8f094b1118a322bc5ccb75546f001b1399bb261d801c3ee5b5",
+        "bytes": 43344,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 142,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0098c0 0x000000000000a8c0 0x000000000000a8c0 0x000740 0x000740 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstreamer-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/gst-stats-1.0",
+        "sha256": "00ecdfcff0dd86a76cd9c78df26da5937e4a539f48b597cdceebfcfc7532997b",
+        "bytes": 35136,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 83,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x007ab0 0x0000000000008ab0 0x0000000000008ab0 0x000550 0x000550 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstreamer-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/gst-tester-1.0",
+        "sha256": "ad5583e59444cda38cacfb49ec91b2976df1c616c1526525dbe50809ec07e91b",
+        "bytes": 18680,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 39,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003c58 0x0000000000004c58 0x0000000000004c58 0x0003a8 0x0003a8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgio-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/bin/gst-typefind-1.0",
+        "sha256": "7c60d72c5495423e008ac73bdca8301e8bc84f232954c3d9ddc01b921f56a465",
+        "bytes": 18752,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 44,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003c18 0x0000000000004c18 0x0000000000004c18 0x0003e8 0x0003e8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstreamer-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/gstreamer1.0/gstreamer-1.0/gst-completion-helper",
+        "sha256": "0cc4cea94d39ebecded5ea98f6aadc46a3abdd295bca08d817ddee2f13bca0e1",
+        "bytes": 18680,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 35,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x003c68 0x0000000000004c68 0x0000000000004c68 0x000398 0x000398 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstreamer-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libgstreamer1.0-0-dbgsym",
+    "version": "1.28.10-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libgstreamer1.0-0-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb",
+    "sha256": "401a270b17df317ab003db76e6af5114ab1ebe0e210022c404b7551d3b4919a1",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/08/1b17f8e7d39cd7edf748c374f8b8bfea3c831c.debug",
+        "sha256": "774044f0a655f8cd9ba3b95450bcdafb242f9ac05530d8043bf6f7261b5b2adf",
+        "bytes": 119384,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0004d0 0x00000000000194d0 0x00000000000194d0 0x000000 0x000b30 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/0b/5aff401a4f754614ff0afc0e3855514f48bc40.debug",
+        "sha256": "15b2e5a9c7bf045c8ac682f6884bdc5b88d6c4e96a2b62fd5c25b04a01d3ab72",
+        "bytes": 2205992,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0184f0 0x00000000000724f0 0x00000000000724f0 0x000000 0x004b10 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/16/08b98cd16a7e931f48f2e4483d88e32f9faf25.debug",
+        "sha256": "ba422458d10c4979c79e9bc3872d8db3964d143c094373b1a84bc5d2d2819a5b",
+        "bytes": 10832,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001d50 0x0000000000003d50 0x0000000000003d50 0x000000 0x0002b0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/2f/0099c43f708fc6e978d36ceef1ffa6794c35b7.debug",
+        "sha256": "1b73e4a6d1f1ed12822031f1a434a6f050a5889a2632e411481b694c3fb498ae",
+        "bytes": 86256,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000810 0x0000000000012810 0x0000000000012810 0x000000 0x0007f0 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/69/2d9e8453894743c58374299362e0835ef10bd9.debug",
+        "sha256": "481b02fc30229365672da2e73e24fb0c88c26c438e6996a7e37c7bc985d36b48",
+        "bytes": 628088,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000bb0 0x000000000008bbb0 0x000000000008bbb0 0x000000 0x001450 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/78/216e17d8805339057bec8b1b937620c2183c86.debug",
+        "sha256": "50724e17652960151e036d90de342632c28815b7e88fd12d8e38901a00d3a8d1",
+        "bytes": 130256,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000688 0x000000000001d688 0x000000000001d688 0x000000 0x000978 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/c4/a1899f9baf4f99bd486ea30505187482bb88ad.debug",
+        "sha256": "b1e67f6736aa2662109729e8a02a4e7632f14765416a69e00b2c357213f57632",
+        "bytes": 177896,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001190 0x0000000000023190 0x0000000000023190 0x000000 0x000e70 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/c6/6605d06729dc97e4bfe6df72aba4c575c98911.debug",
+        "sha256": "007b6f28c7373d08d18049474311681fb1770f9ce62df697f5a2624dd04734e6",
+        "bytes": 1922176,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0008f0 0x000000000017c8f0 0x000000000017c8f0 0x000000 0x006710 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.build-id/e7/44519e2b1f88aa443637dbe0bde7f3adfb5e4c.debug",
+        "sha256": "ece4503210e22fc0919650c22340f242873ae744470e8682e0738c9a3a11e555",
+        "bytes": 491080,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0006b0 0x00000000000746b0 0x00000000000746b0 0x000000 0x001950 R   0x1"
+        ]
+      },
+      {
+        "path": "/usr/lib/debug/.dwz/x86_64-linux-gnu/libgstreamer1.0-0.debug",
+        "sha256": "68a6850a4ed7e34efefcd67856b7987658c8c8d1a26c4618d5e90560f41c7e83",
+        "bytes": 43888,
+        "type": "REL",
+        "dynamic": false,
+        "gnu_relro": false,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": []
+      }
+    ]
+  },
+  {
+    "package": "libgstreamer1.0-0",
+    "version": "1.28.10-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libgstreamer1.0-0_1.28.10-1+bindnowtrial1_amd64.deb",
+    "sha256": "6446fcf25134db2af52b8319cb2fa090c20e5bbbce48c97798b1a5a649f5bbe5",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/gstreamer-1.0/libgstcoreelements.so",
+        "sha256": "f6023563be53f208c95986bbdedf6fc4d127816ad3686c6c08030d0f2469a03d",
+        "bytes": 488008,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 496,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0746b0 0x00000000000746b0 0x00000000000746b0 0x001950 0x001950 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstreamer-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstbase-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libgstcoreelements.so]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW NODELETE"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/gstreamer-1.0/libgstcoretracers.so",
+        "sha256": "683a9664975cc806e4887dad646faa6de062b290255e86a7d04647b20399dc2d",
+        "bytes": 104648,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 209,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0184d0 0x00000000000194d0 0x00000000000194d0 0x000b30 0x000b30 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstreamer-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libgstcoretracers.so]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW NODELETE"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/gstreamer1.0/gstreamer-1.0/gst-plugin-scanner",
+        "sha256": "999c21d58ce7316ec9c9210f7a498e935229ff4bed389ab9b1d7e1185e299421",
+        "bytes": 14584,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 8,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x002d50 0x0000000000003d50 0x0000000000003d50 0x0002b0 0x0002b0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstreamer-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/gstreamer1.0/gstreamer-1.0/gst-ptp-helper",
+        "sha256": "06681b124e15493c211f1e3e248943f6ceac67308ca2469fa90feb18861f2694",
+        "bytes": 492464,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 2,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x0724f0 0x00000000000724f0 0x00000000000724f0 0x004b10 0x004b10 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libcap.so.2]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libgstbase-1.0.so.0.2810.0",
+        "sha256": "17a5e311bff72c32f086a5f766460acdec758d04c633637f86652e5a03cf9056",
+        "bytes": 579664,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 436,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x08bbb0 0x000000000008bbb0 0x000000000008bbb0 0x001450 0x001450 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstreamer-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libgstbase-1.0.so.0]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW NODELETE"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libgstcheck-1.0.so.0.2810.0",
+        "sha256": "d4abbbf6c758ad90cde6adfa61ca2ae45a6e07dc9a89a20a65d5a7d703473ef3",
+        "bytes": 149752,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 312,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x023190 0x0000000000023190 0x0000000000023190 0x000e70 0x000e70 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstreamer-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libgstcheck-1.0.so.0]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW NODELETE"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libgstcontroller-1.0.so.0.2810.0",
+        "sha256": "39cd953ebf2b0d57f395fd118bb6410ed19ace04cff8ace0a27deebee7c4c8cb",
+        "bytes": 75856,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 95,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x011810 0x0000000000012810 0x0000000000012810 0x0007f0 0x0007f0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstreamer-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libgstcontroller-1.0.so.0]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW NODELETE"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libgstnet-1.0.so.0.2810.0",
+        "sha256": "496232813728b7591ef0c62c4b41331e0e5560f41894e8385da2a89ef746c106",
+        "bytes": 125072,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 210,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x01d688 0x000000000001d688 0x000000000001d688 0x000978 0x000978 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstbase-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstreamer-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgio-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libgstnet-1.0.so.0]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW NODELETE"
+        ]
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libgstreamer-1.0.so.0.2810.0",
+        "sha256": "7fa598bfdecd67a4a658f1c093eebeca864d97758f341ccea9d08a9083ffe874",
+        "bytes": 1587848,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 580,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x17b8f0 0x000000000017c8f0 0x000000000017c8f0 0x006710 0x006710 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgmodule-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libgstreamer-1.0.so.0]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW NODELETE"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libgstreamer1.0-dev-dbgsym",
+    "version": "1.28.10-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libgstreamer1.0-dev-dbgsym_1.28.10-1+bindnowtrial1_amd64.deb",
+    "sha256": "2ba395c086e9e6ab15fb32dd858a7d5e8d01ec9df15835ba1076e6b52e617ef9",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/15/0c21000fe6f24ee525c1a1b7b495f3dcb55407.debug",
+        "sha256": "4b1dcb389cbcb1aa3b93ab921c715d94ea8107120eb80de82ce8b570fdf4e4e3",
+        "bytes": 23192,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": "readelf: Error: Unable to find program interpreter name",
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x001be8 0x0000000000005be8 0x0000000000005be8 0x000000 0x000418 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libgstreamer1.0-dev",
+    "version": "1.28.10-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libgstreamer1.0-dev_1.28.10-1+bindnowtrial1_amd64.deb",
+    "sha256": "ad6ee23e0e03090a0d15b7e1d4f7499f91abfbe3a69b02f32e2f36b35d0741a2",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/gstreamer1.0/gstreamer-1.0/gst-codec-info-1.0",
+        "sha256": "9796af36e9996e9fc6579e2ed8e5cbe5cd4a6465f7649f35b9c7d1ab574ffef3",
+        "bytes": 22608,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 50,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004be8 0x0000000000005be8 0x0000000000005be8 0x000418 0x000418 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libgstreamer-1.0.so.0]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+Format: 1.8
+Date: Sun, 22 Nov 2026 15:00:31 +0100
+Source: libp11
+Binary: libengine-pkcs11-openssl libengine-pkcs11-openssl-dbgsym libp11-3t64 libp11-3t64-dbgsym libp11-dev
+Architecture: amd64
+Version: 0.4.21-2+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian OpenSC Maintainers <pkg-opensc-maint@lists.alioth.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libengine-pkcs11-openssl - OpenSSL provider for PKCS#11 modules
+ libp11-3t64 - pkcs#11 convenience library
+ libp11-dev - pkcs#11 convenience library - development files
+Changes:
+ libp11 (0.4.21-2+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ cc3eaf7af60683029ab78461dee7295f4f2831e1 210200 libengine-pkcs11-openssl-dbgsym_0.4.21-2+bindnowtrial1_amd64.deb
+ 7b4ab51b14669c7df2168195d9a3297b611bc7fb 72336 libengine-pkcs11-openssl_0.4.21-2+bindnowtrial1_amd64.deb
+ fbd18ab9fd6179e3b7011a2a5dd510b6ee27ffb4 123576 libp11-3t64-dbgsym_0.4.21-2+bindnowtrial1_amd64.deb
+ d6268aa1d2b4a0d58c92b5ae74a6d9f6943a72cd 44616 libp11-3t64_0.4.21-2+bindnowtrial1_amd64.deb
+ 4478856c978a5c3137ef5adb079172639837cf13 74160 libp11-dev_0.4.21-2+bindnowtrial1_amd64.deb
+ a4a03afc7181d9d6114f5b7d3a87892ea0a10ec2 6211 libp11_0.4.21-2+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ 4af1dd9e0fb603493d27edad4e75801b2185136d2ba8c4e4d3aa5a5f995b7891 210200 libengine-pkcs11-openssl-dbgsym_0.4.21-2+bindnowtrial1_amd64.deb
+ 053ea74d52f717500a03c2a8e386a9629372b7e9cd5e1b6448939faf7713858c 72336 libengine-pkcs11-openssl_0.4.21-2+bindnowtrial1_amd64.deb
+ 3424722a9352c02dc996d8c622175311bc6288841da5baf7e46f455b3e4d16c4 123576 libp11-3t64-dbgsym_0.4.21-2+bindnowtrial1_amd64.deb
+ ac04c4f8956c260f95868394e68df991c0bc5c590100ca53cb6586995d8b8a0b 44616 libp11-3t64_0.4.21-2+bindnowtrial1_amd64.deb
+ 66bfa7f439428e5cc247ffad9d603533d1e1305059d9d1257473bb220d59520d 74160 libp11-dev_0.4.21-2+bindnowtrial1_amd64.deb
+ f9f3e013d067564b43a08fa4c2f9139d89cb89f6282530b7388f0f900f51ed76 6211 libp11_0.4.21-2+bindnowtrial1_amd64.buildinfo
+Files:
+ a6947512ed1135d6dbd33623550ce835 210200 debug optional libengine-pkcs11-openssl-dbgsym_0.4.21-2+bindnowtrial1_amd64.deb
+ 241897efbd636dd3156b04245c70107d 72336 libdevel optional libengine-pkcs11-openssl_0.4.21-2+bindnowtrial1_amd64.deb
+ 1eb9924cde02224b8f41d4e8a4d07c25 123576 debug optional libp11-3t64-dbgsym_0.4.21-2+bindnowtrial1_amd64.deb
+ d6ac3941996ce5dc7504c9c666110b57 44616 libs optional libp11-3t64_0.4.21-2+bindnowtrial1_amd64.deb
+ db87e64233949f0cbb6351ba2447c38a 74160 libdevel optional libp11-dev_0.4.21-2+bindnowtrial1_amd64.deb
+ 525661dc0e5ea1e8507d2b596f3ba6c3 6211 libdevel optional libp11_0.4.21-2+bindnowtrial1_amd64.buildinfo

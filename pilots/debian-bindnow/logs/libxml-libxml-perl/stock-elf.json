@@ -1,0 +1,57 @@
+[
+  {
+    "package": "libxml-libxml-perl-dbgsym",
+    "version": "2.0207+dfsg+really+2.0134-9+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxml-libxml-perl-dbgsym_2.0207+dfsg+really+2.0134-9+bindnowtrial1_amd64.deb",
+    "sha256": "00751f26ed7e1f339011923197d5cca07ec20d7e0d29423c9491e2d010b560a3",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/d0/67b64c788c91c98402fe292d63ba5150fa5165.debug",
+        "sha256": "b0a0c29ad15cf68bf8aa7fb4081ceb1dd74a44b22773f5e95cf9ef9e0a401539",
+        "bytes": 466864,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000e70 0x0000000000059e70 0x0000000000059e70 0x000000 0x001190 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxml-libxml-perl",
+    "version": "2.0207+dfsg+really+2.0134-9+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxml-libxml-perl_2.0207+dfsg+really+2.0134-9+bindnowtrial1_amd64.deb",
+    "sha256": "06b3461a853e9b010cfc54b7e4aa0f5191bfc5ec8b150ed4dc89a9e949a78d36",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/perl5/5.44/auto/XML/LibXML/LibXML.so",
+        "sha256": "260c5ffd4c250632b06fb139091640fe190ffec52ffbab34091e27c2041ade69",
+        "bytes": 370600,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 447,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x058e70 0x0000000000059e70 0x0000000000059e70 0x001190 0x001190 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libxml2.so.16]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

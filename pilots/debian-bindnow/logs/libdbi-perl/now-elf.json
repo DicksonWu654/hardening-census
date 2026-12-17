@@ -1,0 +1,56 @@
+[
+  {
+    "package": "libdbi-perl-dbgsym",
+    "version": "1.656-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libdbi-perl-dbgsym_1.656-1+bindnowtrial1_amd64.deb",
+    "sha256": "a5d0ae117e15ec9a8cf80a81d59fa0b892ef93f5987b03000b01cb90a46c84b2",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/87/7d261177718b2185d008fd09a49da7813a127a.debug",
+        "sha256": "5ead2c1ea884c0ed6488eaafa941e86ac8bfb117223c107aef7c727764bbf998",
+        "bytes": 199392,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000940 0x0000000000022940 0x0000000000022940 0x000000 0x0006c0 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libdbi-perl",
+    "version": "1.656-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libdbi-perl_1.656-1+bindnowtrial1_amd64.deb",
+    "sha256": "3a1c04b1bed856dbbec6fb1de1a09baf8d463fa7a861480da2e86226afbb2ca6",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/perl5/5.44/auto/DBI/DBI.so",
+        "sha256": "76bf6a744e82c827330b85e3dc91d4c9d25092106afad91ff0eab5d11f52bf0d",
+        "bytes": 141240,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 137,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x021940 0x0000000000022940 0x0000000000022940 0x0006c0 0x0006c0 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

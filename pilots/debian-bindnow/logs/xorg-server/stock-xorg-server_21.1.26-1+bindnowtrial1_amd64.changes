@@ -1,0 +1,72 @@
+Format: 1.8
+Date: Wed, 11 Nov 2026 05:09:36 +0200
+Source: xorg-server
+Binary: xnest xnest-dbgsym xorg-server-source xserver-common xserver-xephyr xserver-xephyr-dbgsym xserver-xorg-core xserver-xorg-core-dbgsym xserver-xorg-core-udeb xserver-xorg-dev xserver-xorg-legacy xserver-xorg-legacy-dbgsym xvfb xvfb-dbgsym
+Architecture: amd64 all
+Version: 2:21.1.26-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ xnest      - Nested X server
+ xorg-server-source - Xorg X server - source files
+ xserver-common - common files used by various X servers
+ xserver-xephyr - nested X server
+ xserver-xorg-core - Xorg X server - core server
+ xserver-xorg-core-udeb - Xorg X server - core server (udeb)
+ xserver-xorg-dev - Xorg X server - development files
+ xserver-xorg-legacy - setuid root Xorg server wrapper
+ xvfb       - Virtual Framebuffer 'fake' X server
+Changes:
+ xorg-server (2:21.1.26-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 5a992080c20f2de3df6d7ca9db1e052e7647fb75 2804156 xnest-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb
+ 5af349e094a1c0d906f41498d758924c727efc91 3178564 xnest_21.1.26-1+bindnowtrial1_amd64.deb
+ af67c73eb0b59e10b4df159648cbd37f421c9294 7636360 xorg-server-source_21.1.26-1+bindnowtrial1_all.deb
+ 441e5619c223a618409b85106eef0ac3638d2c8f 14612 xorg-server_21.1.26-1+bindnowtrial1_amd64.buildinfo
+ 61f674e14a46656dafac4a345648d5ac4972fbe2 2474592 xserver-common_21.1.26-1+bindnowtrial1_all.deb
+ 05ab5b7a895b8ecb3c8337dfef9f38249e98c5d0 4128520 xserver-xephyr-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb
+ 45d5d276ef32d117d2f864b71e9585c26f90ee76 3484452 xserver-xephyr_21.1.26-1+bindnowtrial1_amd64.deb
+ c16f5d1c1764ed519ce8fdbe34dc5d285460781c 6020840 xserver-xorg-core-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb
+ 4d4cde6d4eb1329d949a34f29a9f805348a6b9d6 1062704 xserver-xorg-core-udeb_21.1.26-1+bindnowtrial1_amd64.udeb
+ 6186a9c273b84945abac970e682d90d12e4d3998 3941516 xserver-xorg-core_21.1.26-1+bindnowtrial1_amd64.deb
+ 6f6d33c9098284cec3293a751e1c7c722c69905c 2646456 xserver-xorg-dev_21.1.26-1+bindnowtrial1_amd64.deb
+ 3517aeb1dc67c66544ecc4f4dd37e8ef7f0180ef 9156 xserver-xorg-legacy-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb
+ d73586d3644cd838b58dbc3021eeaeadc22dafcb 2480188 xserver-xorg-legacy_21.1.26-1+bindnowtrial1_amd64.deb
+ b8b228f58b7c3fdf17fefca8c989146cd303db6a 3427228 xvfb-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb
+ f81891e6e0c08786b269b54158ce214872e7964c 3330584 xvfb_21.1.26-1+bindnowtrial1_amd64.deb
+Checksums-Sha256:
+ 814bfa9f8f5667e8de50abb756686ed67ea6d5ab2c2cfd984b71fa19524380d1 2804156 xnest-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb
+ 00399e110168312ab1932529f294270cf5868946af08a274b5fbd5a140d4c522 3178564 xnest_21.1.26-1+bindnowtrial1_amd64.deb
+ df37ea081b33e0221126ba052ce7c3bd5050b77ee43e9d25fd0989b13066bece 7636360 xorg-server-source_21.1.26-1+bindnowtrial1_all.deb
+ 1b0f3e99f3db47cd8ab04061b57a4a1ed3deeff81bacbe4920c9c421c512ef7d 14612 xorg-server_21.1.26-1+bindnowtrial1_amd64.buildinfo
+ cd8a4f930bf849fb2e28f70589a94d4c35f1e2348e53c70b780fe150f95d013f 2474592 xserver-common_21.1.26-1+bindnowtrial1_all.deb
+ 6bddd6b47da8d437f9ff2719adb6f5336cc65afff85bdb9b400c98ab071d85c1 4128520 xserver-xephyr-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb
+ 20930dd6c3b06ae985b8b5446da252cd4a515c99ae7eb6859dce0395c336feeb 3484452 xserver-xephyr_21.1.26-1+bindnowtrial1_amd64.deb
+ ca325dccd1b44f6d2689d6666d3df7e6b8fac90750ccede585cef7011cc909e1 6020840 xserver-xorg-core-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb
+ 4bd437b4a647e3407fa8e95e818fa5bad646e5fa9f538928fd6ad25608fa8e14 1062704 xserver-xorg-core-udeb_21.1.26-1+bindnowtrial1_amd64.udeb
+ 243ac420253391b00f2e37a098c95038e2a20fc376e10511e43f1381732f78c1 3941516 xserver-xorg-core_21.1.26-1+bindnowtrial1_amd64.deb
+ ffda10571177ccd69948247d3f55c5189f3197de98eed475cb439e097ac07bde 2646456 xserver-xorg-dev_21.1.26-1+bindnowtrial1_amd64.deb
+ e632ed1db46a3de5486cef6e7c194e8a191d6c0626074b76c079a13ec92cb8da 9156 xserver-xorg-legacy-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb
+ 9b78510a5f29088daf89f6a4831442703ee5cdc761e67cb52906193fb2458b81 2480188 xserver-xorg-legacy_21.1.26-1+bindnowtrial1_amd64.deb
+ 76672b06fc1b88fb65c192c937cac2e6c6fce7cf50365dfab32b8469ecac3eb9 3427228 xvfb-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb
+ 12166e1a5c26ef88b155201e022e12031397524663dfba955b294364f4ec95e2 3330584 xvfb_21.1.26-1+bindnowtrial1_amd64.deb
+Files:
+ 491a77a8b87b80a4089ff9b212b0735f 2804156 debug optional xnest-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb
+ 580529a97d65db3ce490ebc4740660d8 3178564 x11 optional xnest_21.1.26-1+bindnowtrial1_amd64.deb
+ e221e2b70ed88193d68a2c95bfb1343b 7636360 x11 optional xorg-server-source_21.1.26-1+bindnowtrial1_all.deb
+ 7be47d2efe0f6d7161072dccfd66febb 14612 x11 optional xorg-server_21.1.26-1+bindnowtrial1_amd64.buildinfo
+ 451bf9ee38b47f771c19e11f20b1a543 2474592 x11 optional xserver-common_21.1.26-1+bindnowtrial1_all.deb
+ dc0dd02a6e42f004871e6b7eac042c72 4128520 debug optional xserver-xephyr-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb
+ 1776422b59546bec31809bde55579645 3484452 x11 optional xserver-xephyr_21.1.26-1+bindnowtrial1_amd64.deb
+ ee58dca44f41b60cd069b3f3af197e38 6020840 debug optional xserver-xorg-core-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb
+ 2e312965568d287fe95f915f1d5995db 1062704 debian-installer optional xserver-xorg-core-udeb_21.1.26-1+bindnowtrial1_amd64.udeb
+ d022c8dd134c53325245b0ad7a44b9d4 3941516 x11 optional xserver-xorg-core_21.1.26-1+bindnowtrial1_amd64.deb
+ 12f5e8bdcf1107ba1362b217e434f411 2646456 x11 optional xserver-xorg-dev_21.1.26-1+bindnowtrial1_amd64.deb
+ a1bd45abe96d8401a814c4ce7842190e 9156 debug optional xserver-xorg-legacy-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb
+ 8116e742f8e9b185a8844c67ea55e858 2480188 x11 optional xserver-xorg-legacy_21.1.26-1+bindnowtrial1_amd64.deb
+ ee95ef2916303411fa17860af852a68f 3427228 debug optional xvfb-dbgsym_21.1.26-1+bindnowtrial1_amd64.deb
+ 40bed7f8ff07417097b70b438506255e 3330584 x11 optional xvfb_21.1.26-1+bindnowtrial1_amd64.deb

@@ -1,0 +1,179 @@
+Format: 1.8
+Date: Sat, 28 Nov 2026 14:58:40 +0100
+Source: imagemagick
+Binary: imagemagick imagemagick-7-common imagemagick-7-doc imagemagick-7.q16 imagemagick-7.q16-dbgsym imagemagick-7.q16hdri imagemagick-7.q16hdri-dbgsym libimage-magick-perl libimage-magick-q16-perl libimage-magick-q16-perl-dbgsym libimage-magick-q16hdri-perl libimage-magick-q16hdri-perl-dbgsym libmagick++-7-headers libmagick++-7.q16-5 libmagick++-7.q16-5-dbgsym libmagick++-7.q16-dev libmagick++-7.q16hdri-5 libmagick++-7.q16hdri-5-dbgsym libmagick++-7.q16hdri-dev libmagick++-dev libmagickcore-7-arch-config libmagickcore-7-headers libmagickcore-7.q16-10 libmagickcore-7.q16-10-dbgsym libmagickcore-7.q16-10-extra libmagickcore-7.q16-10-extra-dbgsym libmagickcore-7.q16-dev libmagickcore-7.q16hdri-10 libmagickcore-7.q16hdri-10-dbgsym libmagickcore-7.q16hdri-10-extra libmagickcore-7.q16hdri-10-extra-dbgsym libmagickcore-7.q16hdri-dev libmagickcore-dev libmagickwand-7-headers libmagickwand-7.q16-10 libmagickwand-7.q16-10-dbgsym libmagickwand-7.q16-dev libmagickwand-7.q16hdri-10
+ libmagickwand-7.q16hdri-10-dbgsym libmagickwand-7.q16hdri-dev libmagickwand-dev
+ perlmagick
+Architecture: all amd64
+Version: 8:7.1.2.36+dfsg1-2+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ imagemagick - image manipulation programs -- binaries
+ imagemagick-7-common - image manipulation programs -- infrastructure
+ imagemagick-7-doc - document files of ImageMagick
+ imagemagick-7.q16 - image manipulation programs -- quantum depth Q16
+ imagemagick-7.q16hdri - image manipulation programs -- quantum depth Q16HDRI
+ libimage-magick-perl - Perl interface to the ImageMagick graphics routines
+ libimage-magick-q16-perl - Perl interface to the ImageMagick graphics routines -- Q16 versio
+ libimage-magick-q16hdri-perl - Perl interface to the ImageMagick graphics routines -- Q16HDRI ve
+ libmagick++-7-headers - object-oriented C++ interface to ImageMagick - header files
+ libmagick++-7.q16-5 - C++ interface to ImageMagick -- quantum depth Q16
+ libmagick++-7.q16-dev - C++ interface to ImageMagick - development files (Q16)
+ libmagick++-7.q16hdri-5 - C++ interface to ImageMagick -- quantum depth Q16HDRI
+ libmagick++-7.q16hdri-dev - C++ interface to ImageMagick - development files (Q16HDRI)
+ libmagick++-dev - object-oriented C++ interface to ImageMagick -- dummy package
+ libmagickcore-7-arch-config - low-level image manipulation library - architecture header files
+ libmagickcore-7-headers - low-level image manipulation library - header files
+ libmagickcore-7.q16-10 - low-level image manipulation library -- quantum depth Q16
+ libmagickcore-7.q16-10-extra - low-level image manipulation library - extra codecs (Q16)
+ libmagickcore-7.q16-dev - low-level image manipulation library - development files (Q16)
+ libmagickcore-7.q16hdri-10 - low-level image manipulation library -- quantum depth Q16HDRI
+ libmagickcore-7.q16hdri-10-extra - low-level image manipulation library - extra codecs (Q16HDRI)
+ libmagickcore-7.q16hdri-dev - low-level image manipulation library - development files (Q16HDRI
+ libmagickcore-dev - low-level image manipulation library -- dummy package
+ libmagickwand-7-headers - image manipulation library - headers files
+ libmagickwand-7.q16-10 - image manipulation library -- quantum depth Q16
+ libmagickwand-7.q16-dev - image manipulation library - development files (Q16)
+ libmagickwand-7.q16hdri-10 - image manipulation library -- quantum depth Q16HDRI
+ libmagickwand-7.q16hdri-dev - image manipulation library - development files (Q16HDRI)
+ libmagickwand-dev - image manipulation library -- dummy package
+ perlmagick - Perl interface to ImageMagick -- dummy package
+Changes:
+ imagemagick (8:7.1.2.36+dfsg1-2+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 295613132fcafb3d24fe95393ae91041b116e47b 75820 imagemagick-7-common_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 7e02b02714ad80c26b043aab72645fc373dccb8b 3566984 imagemagick-7-doc_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ c6701d6b6e5062edf5512b7a61de621ea1ae8efb 13568 imagemagick-7.q16-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ d7cc8a01c629e438709856df8836456fc2c7d361 736056 imagemagick-7.q16_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 80b8229f01dcbe5890229e70662a8f9ae57d1fdb 13588 imagemagick-7.q16hdri-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ c9c29d3e482bc054fe700939296677e73740259b 736220 imagemagick-7.q16hdri_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 626f037889011d7da166788cbd9c9e98cb5edcbc 30539 imagemagick_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.buildinfo
+ 02bc2affd7208817211b5394044d8cc14fe8ec7e 28420 imagemagick_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ e8ce3a65529183e4a4ba3727e4e602b30234a39a 39340 libimage-magick-perl_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 5307c6cd4588bc997e837ad08dbaa0ed59370a39 292284 libimage-magick-q16-perl-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ cd40d5a56bcf0c288410e36e66aece5b7b050818 116208 libimage-magick-q16-perl_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 74f477a4c0c0328d74f25cd23da34da49c25b4bd 291588 libimage-magick-q16hdri-perl-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 029e3b392ed678005b49ed69938666d56fd0a993 115388 libimage-magick-q16hdri-perl_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 212deec12f222c04c38b717d80a4f87966f4b286 47136 libmagick++-7-headers_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ a443dec363eb7cccda92d699701a6442f964186f 1049172 libmagick++-7.q16-5-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 1503e115c048fff0789f329fad64de98281a4aed 197648 libmagick++-7.q16-5_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 905b9120e9ebed41aabd181d7977c1add7f58ce2 175484 libmagick++-7.q16-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 0c033c47aa2bc7156086e8af804bf98de729b1ef 1048032 libmagick++-7.q16hdri-5-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ dc2b5e65da47f80f0edc9b8e9184cdea633ecae4 197804 libmagick++-7.q16hdri-5_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ c9ea3841ce845a8e0381e9b74952e0b20f6e2e7d 175912 libmagick++-7.q16hdri-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ d3edb7b899d6b80867b6ebf577b9735c715ecf7c 1192 libmagick++-dev_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 93dbedb4927dbc2e09760d7b218ff3475bfd60be 36296 libmagickcore-7-arch-config_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ a5ef33f79b8639f9067312efd5d02e48d3c48f69 50716 libmagickcore-7-headers_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 4eb682e6598c856b06f2b9c90ebc0b5da0f8721d 5822916 libmagickcore-7.q16-10-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 842324783aff051b1212e01babea26d2d425c028 183500 libmagickcore-7.q16-10-extra-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 16920dec333dec0781fdf7c59f2f4ae25d06f2ea 83680 libmagickcore-7.q16-10-extra_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ b8f6009de39fd8a8ab9900ce867f295484dc3ca3 2001276 libmagickcore-7.q16-10_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 22737dedb118e656b9f690c12d05a6178dc94a50 1183208 libmagickcore-7.q16-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 5887dc25fcf75ec0bd7e323ece5779818bfb6640 5894536 libmagickcore-7.q16hdri-10-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ d3ae66da53a3f927a8caee40b3dbcd4befad805a 184276 libmagickcore-7.q16hdri-10-extra-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ da4320ddae98dcea40f8bbb339a2bfccc98284af 83356 libmagickcore-7.q16hdri-10-extra_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 22fe125877bd20f1bfc86ea0b9589f32b77114a3 2011480 libmagickcore-7.q16hdri-10_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 2429f99fe83ba4517102bad20cbca50e76ebb389 1188784 libmagickcore-7.q16hdri-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 0425b19a8ded91d397cb9522c34f24bf9090f23a 1164 libmagickcore-dev_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 449faf1681c717acb860f3eb83160f0589896dce 9780 libmagickwand-7-headers_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 3aa6a785bdd00ece7626ac93b3d1bea4ef32eb79 848708 libmagickwand-7.q16-10-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ a5130c2cfc4099694527c66ec52439c4486dc65f 369092 libmagickwand-7.q16-10_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ e88c4c10692d7d4562e777ad5ed0e0e59d32a1a1 375308 libmagickwand-7.q16-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 37f940ab2f94a75065ead4ef0178ac2b737cfb3c 846464 libmagickwand-7.q16hdri-10-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 8fc3c3333ec2558ccf5fdd8f925716276ae4da60 368784 libmagickwand-7.q16hdri-10_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 4d6056e14f13526053a2562188d36065c09a7627 375292 libmagickwand-7.q16hdri-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ aa2dd18c4e7e7381b3bcbab49eddc5f013aebce7 1152 libmagickwand-dev_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ c343b33e837a6dbd10f9f69d8a9392ea1fd88774 1192 perlmagick_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+Checksums-Sha256:
+ 906cc3b5095047ca21a7d817f1075b49175c3a7d87bc4c0af040902d872dcaa3 75820 imagemagick-7-common_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 136cc507f6d0b6a1cfccc0b45fd16fdeb10760591b288f5a013de2cc49e536c3 3566984 imagemagick-7-doc_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ b37ea44728720d47eef67c7495abc1d369526fb77cb163425e943dda423df3cf 13568 imagemagick-7.q16-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 5f3a031a07e9effe8a64dade40847e5b9c49e426fc2b5284e6cd98b27e2954f1 736056 imagemagick-7.q16_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ f8d94447a08719ac27e38c02c4ed05a154571e9541e7f432cd72f52e250d6ac3 13588 imagemagick-7.q16hdri-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 381efb124e73fb41e093a7739db3cfacc92cf96a8262d6151db032b64845c02c 736220 imagemagick-7.q16hdri_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 4e0a13d27bb3bdac0e468058fe8cf1c61bbc7c6e0ca1b61c3b52b25c7b13ccc7 30539 imagemagick_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.buildinfo
+ af81b384c8ad814b5aa7748c2e0b8cbea6916298f837f6707a59b0f85c77407a 28420 imagemagick_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 97d5bc269399dfdb5bb481f148bf92f19d860afd280070e40d999c0bb1268486 39340 libimage-magick-perl_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ a881080a3e0551036f3b3a8f24be94fb7f113405c54de6b9cb9900e121c0060f 292284 libimage-magick-q16-perl-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ f1912d3cca51dde8d7d6c01b4edb14ea8aa8685bea614957cdd910914c1eda92 116208 libimage-magick-q16-perl_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ c1edfee8f909428d27b85311c7a218db576c2e8e339f33f654656b322101ed8b 291588 libimage-magick-q16hdri-perl-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 59bc10e37bd9e886a2336ad46553b7f67156260a1f30905a940e31da8fd9a678 115388 libimage-magick-q16hdri-perl_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 73be8ddfbbd5c12cc94057600571d36cdb84f6447a4e3367810c75fc771c8354 47136 libmagick++-7-headers_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 4ef5d4e0c8c1b61c5392ed5a293e8cf94dd4e754dd3a7836a97c15c0baf003aa 1049172 libmagick++-7.q16-5-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 197a872bb22b96ba8b71b129f410e3433c1a9cdc508b5e49389e112d0de8a726 197648 libmagick++-7.q16-5_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 125d21c1897907751b3417709e4c03a81463f0bd15ae25718e71f80198b3f491 175484 libmagick++-7.q16-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 875c1e63634635ea840571ad506bc1cc52cab735789a8f7f06575567f90f338f 1048032 libmagick++-7.q16hdri-5-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 722cebf803a23a2a48bf636d1b23093cdbe5d592048905b6730e366ec8b9049a 197804 libmagick++-7.q16hdri-5_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ a0173e2272b64ad43d12e8ef1d99cf9d0feb381df133f40cd7661bf31dba6d62 175912 libmagick++-7.q16hdri-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 5266232a4409c96c30df3c4af2427acad3053874a963d573813cec2be195fb00 1192 libmagick++-dev_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ dcd9f983b5dfc2565f2347947635fef6e5ce2d06f36d881cff2959fdefedba88 36296 libmagickcore-7-arch-config_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ cf504a0621e724b74b428abe67018307f9064445956e20b49f7f4c81c59ad025 50716 libmagickcore-7-headers_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 2f685155325d0d222f5038ae37c305f255f798d27b54b100901a358759275332 5822916 libmagickcore-7.q16-10-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ cb2f3c90fc790487b106705653085b936abdfd710d1b645328ffa595b307adda 183500 libmagickcore-7.q16-10-extra-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 3500d6631ce470fa98900fa4af7b6c42bef4b3723a6db1c980e6c2c4ab75112f 83680 libmagickcore-7.q16-10-extra_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 1e6579539c85be314e47b9e0adf3d7158c62af637df55b405a7edff2af2faaa8 2001276 libmagickcore-7.q16-10_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 71e4ec866dcc4997b1df6c71cbd149f9b14d55231c75f1762044bc99720b7d66 1183208 libmagickcore-7.q16-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ f374d830fbddff0cc7a682d7ae1a1826700bf9f698018cbcffbd2274b04cf2fd 5894536 libmagickcore-7.q16hdri-10-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 70734fe776e8ff2871b38ead1e721507ef0c6a33c5c54c244abaa9069912e409 184276 libmagickcore-7.q16hdri-10-extra-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ e69ac1318694546ea6ece31597ec67fed79453cd6eb8a9dac19e0663fc5a7969 83356 libmagickcore-7.q16hdri-10-extra_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 9eb015fa8197fac8fa0aab5df8dd98aa30151ca4522f367c443f8609a91a3d70 2011480 libmagickcore-7.q16hdri-10_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ b0e9b71422b8c7853ad1ef5cc876bb9dfbd72da1700466405318f3677a948872 1188784 libmagickcore-7.q16hdri-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 6827886b8aef7e44410aa9574d73b144af532ccf600b6cff78ab883fc9fd17ad 1164 libmagickcore-dev_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 88cb08cb43f4a26c5c107f208156e88ab256d7a71b1cac70b80f8e910d48b41f 9780 libmagickwand-7-headers_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 89c317001ce1323eb305447c0f1a595ee46752a37b42e69782b1dd07f3be845e 848708 libmagickwand-7.q16-10-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 84e02990b996b0df29d06fdf43df1b86253ff8644582582f1b007a58de666566 369092 libmagickwand-7.q16-10_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 6e2b4c7a011390409d7400d1ffb0e46f2c29aa7960cd061c85638205e719c7cf 375308 libmagickwand-7.q16-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ b3dcfcecf032fa2ba93f3e593fea12563ebcfb3dd02af8dc22df607bc64616c5 846464 libmagickwand-7.q16hdri-10-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 1a4f867b13984edfe49d5d16db9dbfbc23f9157be158f64bcb038f2797d59a68 368784 libmagickwand-7.q16hdri-10_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 9b066ad229aba6126e01d1539c38ff07d869fbf133e6fc59d18dc40de9ccf21e 375292 libmagickwand-7.q16hdri-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 19dd5382c2750feb398d4c2e5b29fdc54bf0065eebc82f22bebc53a67e313fd6 1152 libmagickwand-dev_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 5accfcab24e03aeae2adab8af4eaf21743a9a47506be4b76b00950decc219095 1192 perlmagick_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+Files:
+ 44befdc5074117f98c1d88ba33dcd0d2 75820 graphics optional imagemagick-7-common_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 7d21343ddd643e2356f3b8ed9d9e7ad2 3566984 doc optional imagemagick-7-doc_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 295bcf4240563e05638e191741b59261 13568 debug optional imagemagick-7.q16-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ d3c79cd40d183762a43c05e02286ff02 736056 graphics optional imagemagick-7.q16_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ cb624ad67e83b76c1e415e314b904125 13588 debug optional imagemagick-7.q16hdri-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 6d8570478112eb075c02cd202c3afe7e 736220 graphics optional imagemagick-7.q16hdri_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 6634e380f2928066033278790e641456 30539 graphics optional imagemagick_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.buildinfo
+ 59f657d72c5f38b95b6ae81df08d61cc 28420 oldlibs optional imagemagick_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 78316923e8d985fdc7e7baa3d8c11754 39340 perl optional libimage-magick-perl_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ c4f638c3ab006de3bae7e0386bcaab2d 292284 debug optional libimage-magick-q16-perl-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ e36f95284c40bf888cfdc0a917fce8db 116208 perl optional libimage-magick-q16-perl_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 7c17ab6203de639e30d2975e1ae20434 291588 debug optional libimage-magick-q16hdri-perl-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 6ad7a72bb7939726452f32f7f7574610 115388 perl optional libimage-magick-q16hdri-perl_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ e8dfc5a71ce6eae4604579ee36aa4a79 47136 libdevel optional libmagick++-7-headers_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 28a81dd370aa54c1c8c4c431e2bed946 1049172 debug optional libmagick++-7.q16-5-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 2bcd77b56e6875b800444c952c64cea0 197648 libs optional libmagick++-7.q16-5_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 5c5fa84a2371f3ee5bcfc1fe394093c1 175484 libdevel optional libmagick++-7.q16-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 1360acf4d6aca79f077dffc6b9ddd5a2 1048032 debug optional libmagick++-7.q16hdri-5-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ e0a60d8e3b4d02145b61d89b928093cc 197804 libs optional libmagick++-7.q16hdri-5_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ bda1dec84315d1cdf3ede216745b90e0 175912 libdevel optional libmagick++-7.q16hdri-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 0219f45af571e2c3af0f7a17a6d3bda6 1192 oldlibs optional libmagick++-dev_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ f70a0eeb7b57e34501a96fb9b7f391bc 36296 libdevel optional libmagickcore-7-arch-config_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 274cf3d7de15203b23fc307e1132e285 50716 libdevel optional libmagickcore-7-headers_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 711b7df22b109cb4aca438bc5a82bcc7 5822916 debug optional libmagickcore-7.q16-10-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ cb6b3438acc0fbae38a4eff85e5aff59 183500 debug optional libmagickcore-7.q16-10-extra-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ fb4f086b644cb813d4c8a1a746664749 83680 libs optional libmagickcore-7.q16-10-extra_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ e2219b3d8a75fd1a0c79bcedd65e5a31 2001276 libs optional libmagickcore-7.q16-10_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ feff22ec2e9867a0625f98caf1329476 1183208 libdevel optional libmagickcore-7.q16-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ c808d121dac195d70b25f4f225cb8dad 5894536 debug optional libmagickcore-7.q16hdri-10-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 614c7a7ee8b184a4e4a28a3c862c2127 184276 debug optional libmagickcore-7.q16hdri-10-extra-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 89e9227f7cdddcf8f2fe4d080f461e98 83356 libs optional libmagickcore-7.q16hdri-10-extra_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ afed789f9265d8940bd791b17dde41b4 2011480 libs optional libmagickcore-7.q16hdri-10_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 4c7f2745ec0e3311e4db2c96ac324a77 1188784 libdevel optional libmagickcore-7.q16hdri-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 9e7c53a07827ced38a6e9a8616be8b7d 1164 oldlibs optional libmagickcore-dev_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 2dbc2d91ff875f88b1ea480aeb67fba7 9780 libdevel optional libmagickwand-7-headers_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 01a9fbd830a31115925d6c566af6212a 848708 debug optional libmagickwand-7.q16-10-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ b888b0a2e38402669f68520edc821dcf 369092 libs optional libmagickwand-7.q16-10_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 1fdf283897f95283d673a921e2d5b978 375308 libdevel optional libmagickwand-7.q16-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ ffa44bd9141282c0e29706320988fdf1 846464 debug optional libmagickwand-7.q16hdri-10-dbgsym_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 4da4b34b3db47adcf158c119fe03b010 368784 libs optional libmagickwand-7.q16hdri-10_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 4f8d6a4585d0bd717b757c37cc47d5fc 375292 libdevel optional libmagickwand-7.q16hdri-dev_7.1.2.36+dfsg1-2+bindnowtrial1_amd64.deb
+ 34a774b9b6b0263c9c851d59eb26f6fd 1152 oldlibs optional libmagickwand-dev_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb
+ 6daf268ac95344c00398393574630ddd 1192 oldlibs optional perlmagick_7.1.2.36+dfsg1-2+bindnowtrial1_all.deb

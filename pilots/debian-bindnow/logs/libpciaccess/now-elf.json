@@ -1,0 +1,96 @@
+[
+  {
+    "package": "libpciaccess-dev",
+    "version": "0.19-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libpciaccess-dev_0.19-2+bindnowtrial1_amd64.deb",
+    "sha256": "89bddd22a9df767ef4cddfbbc0780a1e50e1ea339f6957efcd5553f6409ee47f",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libpciaccess0-dbgsym",
+    "version": "0.19-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libpciaccess0-dbgsym_0.19-2+bindnowtrial1_amd64.deb",
+    "sha256": "7ca1157e61691b85eb5856ae95d4e32d997b37b4907efcc0347b00ac03e87a06",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/04/685ac71a96ccc546063a6ddb3a55e46c89c962.debug",
+        "sha256": "54d0ac9142819c09ef1f555bc2bb921d116f529a056c8d0c963cf7d6f94d3ad4",
+        "bytes": 52024,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000ad0 0x000000000000bad0 0x000000000000bad0 0x000000 0x000530 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libpciaccess0-udeb",
+    "version": "0.19-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libpciaccess0-udeb_0.19-2+bindnowtrial1_amd64.udeb",
+    "sha256": "a043123b2a91a4adfdfa678f8b0d2f7c06fdeb41570348a3ca3dd49aca255629",
+    "kind": "installer",
+    "elf": [
+      {
+        "path": "/usr/lib/libpciaccess.so.0.11.1",
+        "sha256": "c881e12f6f3eb11c789d4a70606d31a0c4158dd013e2729ed341b2cf1b483830",
+        "bytes": 46888,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 57,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00aad0 0x000000000000bad0 0x000000000000bad0 0x000530 0x000530 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libz.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libpciaccess.so.0]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libpciaccess0",
+    "version": "0.19-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libpciaccess0_0.19-2+bindnowtrial1_amd64.deb",
+    "sha256": "4150d98d875295bd5e9c7f2aeda00b4908079db05a3f78005f015d4ef88e2278",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libpciaccess.so.0.11.1",
+        "sha256": "9031d60f181248ca3780db41d2b1d8d7a899fcd75038d5d7a12415510150f199",
+        "bytes": 47016,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 57,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00aad0 0x000000000000bad0 0x000000000000bad0 0x000530 0x000530 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libz.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libpciaccess.so.0]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

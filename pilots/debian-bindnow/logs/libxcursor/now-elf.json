@@ -1,0 +1,100 @@
+[
+  {
+    "package": "libxcursor-dev",
+    "version": "1:1.2.3-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxcursor-dev_1.2.3-1+bindnowtrial1_amd64.deb",
+    "sha256": "f9d52362eaf4f499e1659b45282004913a2ad8efe9d9557861b8fdf90b8f42ba",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libxcursor1-dbgsym",
+    "version": "1:1.2.3-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxcursor1-dbgsym_1.2.3-1+bindnowtrial1_amd64.deb",
+    "sha256": "712dbfaec74036be2cad6ef58d1cad737d5cf87011560a995977007100d1afff",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/78/4bef9293843e101cab1b6ac0d33732d9ea49cb.debug",
+        "sha256": "90f1b56607b0fe2789aa1839b14a4d47a5145ead8bf199bb1d850871f6f35656",
+        "bytes": 73408,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000a78 0x000000000000ca78 0x000000000000ca78 0x000000 0x000588 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxcursor1-udeb",
+    "version": "1:1.2.3-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxcursor1-udeb_1.2.3-1+bindnowtrial1_amd64.udeb",
+    "sha256": "900329f4d2a823b9eef1404b18c488948cb1750b9461bfce600d785c5252166c",
+    "kind": "installer",
+    "elf": [
+      {
+        "path": "/usr/lib/libXcursor.so.1.0.2",
+        "sha256": "bace25c9d7322a61d856484ea6592239f2cdc70447a9373032bd545958cebf2c",
+        "bytes": 55080,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 95,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00ca78 0x000000000000ca78 0x000000000000ca78 0x000588 0x000588 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXrender.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXfixes.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libXcursor.so.1]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxcursor1",
+    "version": "1:1.2.3-1+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxcursor1_1.2.3-1+bindnowtrial1_amd64.deb",
+    "sha256": "f7e144796e65294b8c4fa26dbed75719a114f53123d37c7d536a16e4543cdebd",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2",
+        "sha256": "867351dfbb5c4cd5632fc7e5172643ba5111591238ce43b7a325e90d962c1316",
+        "bytes": 55208,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 95,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x00ca78 0x000000000000ca78 0x000000000000ca78 0x000588 0x000588 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXrender.so.1]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXfixes.so.3]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libXcursor.so.1]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+Format: 1.8
+Date: Sat, 11 Jan 2025 17:41:38 +0100
+Source: libxcursor
+Binary: libxcursor-dev libxcursor1 libxcursor1-dbgsym libxcursor1-udeb
+Architecture: amd64
+Version: 1:1.2.3-1+bindnowtrial1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Changed-By: Dickson <dickson.wu654@gmail.com>
+Description:
+ libxcursor-dev - X cursor management library (development files)
+ libxcursor1 - X cursor management library
+ libxcursor1-udeb - X cursor management library (udeb)
+Changes:
+ libxcursor (1:1.2.3-1+bindnowtrial1) unstable; urgency=medium
+ .
+   * Prepare a paired local rebuild.
+Checksums-Sha1:
+ 70b94ba05e8c6a90568a5c3857aec68ea84d835d 52984 libxcursor-dev_1.2.3-1+bindnowtrial1_amd64.deb
+ f35bd8280c6c27a6a665c65e06de1e17a51c0aed 66452 libxcursor1-dbgsym_1.2.3-1+bindnowtrial1_amd64.deb
+ c342d1721a8ba572d80aea8336e9adb6cfed6427 19796 libxcursor1-udeb_1.2.3-1+bindnowtrial1_amd64.udeb
+ 01df58e82cb3f2033a8f3f9ddad254fab69be250 41420 libxcursor1_1.2.3-1+bindnowtrial1_amd64.deb
+ d8ed1e40662c5856a7d38e20bbfce30d86b2262f 6201 libxcursor_1.2.3-1+bindnowtrial1_amd64.buildinfo
+Checksums-Sha256:
+ f9d52362eaf4f499e1659b45282004913a2ad8efe9d9557861b8fdf90b8f42ba 52984 libxcursor-dev_1.2.3-1+bindnowtrial1_amd64.deb
+ e39784fdac5fc2d75e07d7ca478535bc2c60ac69b877128256c8a2e976a47c8b 66452 libxcursor1-dbgsym_1.2.3-1+bindnowtrial1_amd64.deb
+ b11333dcff7340a5fb37df47429cbffe0cc1555349fa7e93c16555bd986c2c3d 19796 libxcursor1-udeb_1.2.3-1+bindnowtrial1_amd64.udeb
+ f22372ba19cbb816ca17102e9542ceea1709200651165ac9e7799c5a43dcd59d 41420 libxcursor1_1.2.3-1+bindnowtrial1_amd64.deb
+ 348bc43af01202c9682281dc04d9a6df12287275b5b871e7e5dd30c2465d74df 6201 libxcursor_1.2.3-1+bindnowtrial1_amd64.buildinfo
+Files:
+ 6320f008590d26b4764582b6bbb456ec 52984 libdevel optional libxcursor-dev_1.2.3-1+bindnowtrial1_amd64.deb
+ ddf06ac6b6574385a4c4ee0cc71889c9 66452 debug optional libxcursor1-dbgsym_1.2.3-1+bindnowtrial1_amd64.deb
+ f4ef6474c5b67eb593be2e02884739f7 19796 debian-installer optional libxcursor1-udeb_1.2.3-1+bindnowtrial1_amd64.udeb
+ 5cb18a506891194f0e435c4635fc1fdd 41420 libs optional libxcursor1_1.2.3-1+bindnowtrial1_amd64.deb
+ 4cc4bbaf6a10f7f9c56ed06c1a2c018f 6201 devel optional libxcursor_1.2.3-1+bindnowtrial1_amd64.buildinfo

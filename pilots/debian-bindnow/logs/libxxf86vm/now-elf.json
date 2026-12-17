@@ -1,0 +1,67 @@
+[
+  {
+    "package": "libxxf86vm-dev",
+    "version": "1:1.1.4-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxxf86vm-dev_1.1.4-2+bindnowtrial1_amd64.deb",
+    "sha256": "0c13ad12fc31e0791a2466690c5b94ce5f4719b600d9c3a92f7038aa427a79ac",
+    "kind": "binary",
+    "elf": []
+  },
+  {
+    "package": "libxxf86vm1-dbgsym",
+    "version": "1:1.1.4-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxxf86vm1-dbgsym_1.1.4-2+bindnowtrial1_amd64.deb",
+    "sha256": "ffa7d587d091a1cc569e2e64128b8c7da632b3f0a80688f3117c16de3314d05a",
+    "kind": "debug",
+    "elf": [
+      {
+        "path": "/usr/lib/debug/.build-id/5f/37a201898828272737b3e59f92207456fe1b6e.debug",
+        "sha256": "d5ca5d68fe0db7ff858174a817db37cd342b0b54fe17810202313207b547b019",
+        "bytes": 33384,
+        "type": "DYN",
+        "dynamic": false,
+        "gnu_relro": true,
+        "now": false,
+        "jump_slot": 0,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x000d18 0x0000000000005d18 0x0000000000005d18 0x000000 0x0002e8 R   0x1"
+        ]
+      }
+    ]
+  },
+  {
+    "package": "libxxf86vm1",
+    "version": "1:1.1.4-2+bindnowtrial1",
+    "architecture": "amd64",
+    "deb": "libxxf86vm1_1.1.4-2+bindnowtrial1_amd64.deb",
+    "sha256": "0dcf22cb7820c2dfcec56f03b09f3e9217212dd4d2fade3658c5c9f81576b8a8",
+    "kind": "binary",
+    "elf": [
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libXxf86vm.so.1.0.0",
+        "sha256": "9709a8779931b2b9786f7be88aac6abb5e7677f1359c1a3e3860dce461b7c3ca",
+        "bytes": 22488,
+        "type": "DYN",
+        "dynamic": true,
+        "gnu_relro": true,
+        "now": true,
+        "jump_slot": 18,
+        "readelf_error": null,
+        "readelf_rc": 0,
+        "readelf_flags": [
+          "GNU_RELRO      0x004d18 0x0000000000005d18 0x0000000000005d18 0x0002e8 0x0002e8 R   0x1",
+          "0x0000000000000001 (NEEDED)             Shared library: [libXext.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libX11.so.6]",
+          "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+          "0x000000000000000e (SONAME)             Library soname: [libXxf86vm.so.1]",
+          "0x000000000000001e (FLAGS)              BIND_NOW",
+          "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+        ]
+      }
+    ]
+  }
+]
