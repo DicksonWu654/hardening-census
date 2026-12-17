@@ -1,0 +1,34 @@
+From 1569a4bdb8a86b9a0bbdb94a18d61732ea87eba0 Mon Sep 17 00:00:00 2001
+From: Dickson <dickson.wu654@gmail.com>
+Date: Wed, 16 Dec 2026 23:19:20 +0000
+Subject: [PATCH] build: enable full RELRO for all shipped Linux JNI builds
+
+---
+ Makefile.common | 7 +++++--
+ 1 file changed, 5 insertions(+), 2 deletions(-)
+
+diff --git a/Makefile.common b/Makefile.common
+index 77249fb0..aed6db57 100644
+--- a/Makefile.common
++++ b/Makefile.common
+@@ -83,7 +83,7 @@ Linux-x86_SQLITE_FLAGS  :=
+ Linux-x86_64_CC        := $(CROSS_PREFIX)gcc
+ Linux-x86_64_STRIP     := $(CROSS_PREFIX)strip
+ Linux-x86_64_CCFLAGS   := -Ilib/inc_linux -I$(JAVA_HOME)/include -Os -fPIC -m64 -fvisibility=hidden
+-Linux-x86_64_LINKFLAGS := $(Default_LINKFLAGS) -Wl,-z,relro,-z,now
++Linux-x86_64_LINKFLAGS := $(Default_LINKFLAGS)
+ Linux-x86_64_LIBNAME   := libsqlitejdbc.so
+ Linux-x86_64_SQLITE_FLAGS  := 
+ 
+@@ -259,7 +259,10 @@ Windows-aarch64_SQLITE_FLAGS :=
+ CC        := $($(target)_CC)
+ STRIP     := $($(target)_STRIP)
+ CCFLAGS   := $($(target)_CCFLAGS) 
+-LINKFLAGS := $($(target)_LINKFLAGS) 
++LINKFLAGS := $($(target)_LINKFLAGS)
++ifneq ($(filter Linux Linux-Musl Linux-Android,$(OS_NAME)),)
++LINKFLAGS += -Wl,-z,relro,-z,now
++endif
+ LIBNAME   := $($(target)_LIBNAME)
+ SQLITE_FLAGS := $($(target)_SQLITE_FLAGS)
+ SQLITE_SRC_PREFIX = sqlite-src-$(shell ./amalgamation_version.sh $(version))

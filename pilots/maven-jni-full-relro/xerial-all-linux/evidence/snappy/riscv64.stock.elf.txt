@@ -1,0 +1,20 @@
+SHA256 adeddaea94e02a0458974493c77b916526cd87f6b5f032e1eea131664d387464
+GNU_RELRO 1
+NOW 0
+Maximum GLIBC 2.34
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Type:                              DYN (Shared object file)
+  Machine:                           RISC-V
+  GNU_RELRO      0x02d670 0x000000000002e670 0x000000000002e670 0x000990 0x000990 R   0x1
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-riscv64-lp64d.so.1]
+  0x0010:   Name: GLIBC_2.27  Flags: none  Version: 5
+  0x0030:   Name: GLIBC_2.32  Flags: none  Version: 4
+  0x0040:   Name: GLIBC_2.34  Flags: none  Version: 3
+  0x0050:   Name: GLIBC_2.27  Flags: none  Version: 2
+
+String dump of section '.comment':
+  [     0]  GCC: (crosstool-NG 1.25.0.26_db6f703) 11.3.0
+

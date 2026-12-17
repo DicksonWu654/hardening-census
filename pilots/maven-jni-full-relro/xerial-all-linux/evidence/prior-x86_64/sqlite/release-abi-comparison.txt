@@ -1,0 +1,11 @@
+exports identical across published, stock and patched (68)
+imports identical across published, stock and patched (98)
+Complete glibc version requirements and DT_NEEDED match the published member.
+==> sqlite-jdbc/evidence/published-amd64.elf.txt <==
+9c9632b418440d1018e217b8637229453d4337db3a69f2c0523d37dab537d88a  build/sqlite-jdbc-published.so
+
+==> sqlite-jdbc/evidence/release-stock-amd64.elf.txt <==
+9c9632b418440d1018e217b8637229453d4337db3a69f2c0523d37dab537d88a  build/src/sqlite-jdbc/stock.so
+
+==> sqlite-jdbc/evidence/release-patched-amd64.elf.txt <==
+1ae30159293968e3d956a41782eb4e9e13eafd1ffa99a3dad9b2797dcbfbbfd0  build/src/sqlite-jdbc/patched.so

@@ -1,0 +1,29 @@
+stock
+[INFO] Running org.sqlite.ExtensionTest
+[INFO] Tests run: 28, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.272 s -- in org.sqlite.ExtensionTest
+[INFO] Tests run: 551, Failures: 0, Errors: 0, Skipped: 8
+[INFO] BUILD SUCCESS
+patched
+[INFO] Running org.sqlite.ExtensionTest
+[INFO] Tests run: 28, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.253 s -- in org.sqlite.ExtensionTest
+[INFO] Tests run: 551, Failures: 0, Errors: 0, Skipped: 8
+[INFO] BUILD SUCCESS
+uid=1000(ubuntu) gid=1000(ubuntu) groups=1000(ubuntu)
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  763G  113G  88% /job
+
+LANE stock
+9c9632b418440d1018e217b8637229453d4337db3a69f2c0523d37dab537d88a  stock.so
+9c9632b418440d1018e217b8637229453d4337db3a69f2c0523d37dab537d88a  src/main/resources/org/sqlite/native/Linux/x86_64/libsqlitejdbc.so
+SQLITE stock TEST STATUS 0
+[0.879s][info][library] Loaded library /tmp/sqlite-stock/libsqlitejdbc.so, handle 0x00007d2f8c970e00
+9c9632b418440d1018e217b8637229453d4337db3a69f2c0523d37dab537d88a  /tmp/sqlite-stock/libsqlitejdbc.so
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  766G  110G  88% /job
+
+LANE patched
+1ae30159293968e3d956a41782eb4e9e13eafd1ffa99a3dad9b2797dcbfbbfd0  patched.so
+1ae30159293968e3d956a41782eb4e9e13eafd1ffa99a3dad9b2797dcbfbbfd0  src/main/resources/org/sqlite/native/Linux/x86_64/libsqlitejdbc.so
+SQLITE patched TEST STATUS 0
+[0.704s][info][library] Loaded library /tmp/sqlite-patched/libsqlitejdbc.so, handle 0x00007eb2349c4540
+1ae30159293968e3d956a41782eb4e9e13eafd1ffa99a3dad9b2797dcbfbbfd0  /tmp/sqlite-patched/libsqlitejdbc.so

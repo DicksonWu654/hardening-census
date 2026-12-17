@@ -1,0 +1,279 @@
+NOTE: Picked up JDK_JAVA_OPTIONS: -Duser.home=/cache
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=3 
+[0m[[0m[0minfo[0m] [0m[0mwelcome to sbt 2.0.10 (Eclipse Adoptium Java 17.0.17)[0m
+[0m[[0m[0minfo[0m] [0m[0mloading project definition from /srv/probe/wave3/xerial-all/scratch/snappy-test/project[0m
+[0m[[0m[0minfo[0m] [0m[0mset current project to snappy-java (in build file:/srv/probe/wave3/xerial-all/scratch/snappy-test/)[0m
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+[0m[[0m[33mwarn[0m] [0m[0mbnd: Unused -privatepackage instructions , no such package(s) on the class path: [org.xerial.snappy.snappy-java.*][0m
+[0m[[0m[33mwarn[0m] [0m[0mbnd: Split package, multiple jars provide the same package:org/xerial/snappy[0m
+[0m[[0m[33mwarn[0m] [0m[0mUse Import/Export Package directive -split-package:=(merge-first|merge-last|error|first) to get rid of this warning[0m
+[0m[[0m[33mwarn[0m] [0m[0mPackage found in   [Jar:classes, Jar:resources][0m
+[0m[[0m[33mwarn[0m] [0m[0mClass path         [Jar:org.osgi.core-6.0.0, Jar:classes, Jar:resources][0m
+NOTE: Picked up JDK_JAVA_OPTIONS: -Duser.home=/cache
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=3 
+[0m[[0m[0minfo[0m] [0m[0m[0.136s][info][library] Failed to find JNI_OnLoad_nio in library with handle 0xed17cc30[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.137s][info][library] Loaded library /i386root/usr/lib/jvm/java-21-openjdk-i386/lib/libnio.so, handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.137s][info][library] Found JNI_OnLoad in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.137s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_init in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.137s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_getcwd in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.137s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_stat0 in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.138s][info][library] Failed to find JNI_OnLoad_zip in library with handle 0xed17cc30[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.138s][info][library] Loaded library /i386root/usr/lib/jvm/java-21-openjdk-i386/lib/libzip.so, handle 0x97b37c80[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.138s][info][library] Found JNI_OnLoad in library with handle 0x97b37c80[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.138s][info][library] Failed to find Java_java_util_zip_Inflater_initIDs in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.138s][info][library] Found Java_java_util_zip_Inflater_initIDs in library with handle 0x97b37c80[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.138s][info][library] Failed to find Java_java_util_zip_Inflater_init in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.138s][info][library] Found Java_java_util_zip_Inflater_init in library with handle 0x97b37c80[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.138s][info][library] Failed to find Java_java_util_zip_Inflater_inflateBytesBytes in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.138s][info][library] Found Java_java_util_zip_Inflater_inflateBytesBytes in library with handle 0x97b37c80[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.138s][info][library] Failed to find Java_java_util_zip_Inflater_reset in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.138s][info][library] Found Java_java_util_zip_Inflater_reset in library with handle 0x97b37c80[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.139s][info][library] Failed to find JNI_OnLoad_zip in library with handle 0xed17cc30[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.155s][info][library] Failed to find JNI_OnLoad_jimage in library with handle 0xed17cc30[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.156s][info][library] Loaded library /i386root/usr/lib/jvm/java-21-openjdk-i386/lib/libjimage.so, handle 0xeb902e90[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.156s][info][library] Failed to find JNI_OnLoad in library with handle 0xeb902e90[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.156s][info][library] Failed to find Java_jdk_internal_jimage_NativeImageBuffer_getNativeMap in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.156s][info][library] Failed to find Java_jdk_internal_jimage_NativeImageBuffer_getNativeMap in library with handle 0x97b37c80[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.156s][info][library] Found Java_jdk_internal_jimage_NativeImageBuffer_getNativeMap in library with handle 0xeb902e90[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.156s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_open0 in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.156s][info][library] Failed to find JNI_OnLoad_net in library with handle 0xed17cc30[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.156s][info][library] Loaded library /i386root/usr/lib/jvm/java-21-openjdk-i386/lib/libnet.so, handle 0x97b356f0[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.156s][info][library] Found JNI_OnLoad in library with handle 0x97b356f0[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.156s][info][library] Found inet_pton in library with handle 0x00000000[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.156s][info][library] Failed to find JNI_OnLoad_nio in library with handle 0xed17cc30[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.156s][info][library] Found Java_sun_nio_ch_IOUtil_initIDs in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.156s][info][library] Found Java_sun_nio_ch_IOUtil_iovMax in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.156s][info][library] Found Java_sun_nio_ch_IOUtil_writevMax in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.156s][info][library] Found Java_sun_nio_ch_FileDispatcherImpl_init0 in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.159s][info][library] Found Java_sun_nio_ch_NativeThread_init in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.159s][info][library] Found Java_sun_nio_ch_NativeThread_current0 in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[0.159s][info][library] Found Java_sun_nio_ch_UnixFileDispatcherImpl_pread0 in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.pool.[33mCachingBufferPoolTest[0m[34m started[0m[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.pool.[33mCachingBufferPoolTest[0m.[36mtestDirectByteBuffers[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.pool.[33mCachingBufferPoolTest[0m.[36mtestSoftReferences[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.pool.[33mCachingBufferPoolTest[0m.[36mtestArrays[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.pool.[33mCachingBufferPoolTest[0m.[36mtestAdjustSize[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.pool.[33mCachingBufferPoolTest[0m[34m finished: [0m[34m0 failed[0m[34m, [0m[34m0 ignored[0m[34m, 4 total, 0.602s[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mSnappyTest[0m[34m started[0m[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36mrangeCheck[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.241s][info][library] Failed to find Java_java_util_zip_Inflater_end in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.241s][info][library] Failed to find Java_java_util_zip_Inflater_end in library with handle 0x97b356f0[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.241s][info][library] Found Java_java_util_zip_Inflater_end in library with handle 0x97b37c80[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.255s][info][library] Failed to find JNI_OnLoad_ppy-1.1.10-6e65d537-0b00-4fea-8f50-b2a9b2b24753-libsnappyjava in library with handle 0xed17cc30[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.256s][info][library] Loaded library /tmp/snappy-1.1.10-6e65d537-0b00-4fea-8f50-b2a9b2b24753-libsnappyjava.so, handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.256s][info][library] Failed to find JNI_OnLoad in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.260s][info][library] Found Java_org_xerial_snappy_SnappyNative_maxCompressedLength in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.260s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_rawCompress in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.260s][info][library] Found Java_org_xerial_snappy_SnappyNative_rawCompress__Ljava_lang_Object_2IILjava_lang_Object_2I in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.260s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_isValidCompressedBuffer in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.260s][info][library] Found Java_org_xerial_snappy_SnappyNative_isValidCompressedBuffer__Ljava_lang_Object_2II in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.260s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_rawCompress in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.260s][info][library] Found Java_org_xerial_snappy_SnappyNative_rawCompress__Ljava_nio_ByteBuffer_2IILjava_nio_ByteBuffer_2I in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.260s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_isValidCompressedBuffer in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.260s][info][library] Found Java_org_xerial_snappy_SnappyNative_isValidCompressedBuffer__Ljava_nio_ByteBuffer_2II in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misInvalidChunkLengthForSnappyInputStreamOutOfMemory[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36mdoubleArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.267s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_uncompressedLength in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.267s][info][library] Found Java_org_xerial_snappy_SnappyNative_uncompressedLength__Ljava_lang_Object_2II in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.267s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_rawUncompress in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.267s][info][library] Found Java_org_xerial_snappy_SnappyNative_rawUncompress__Ljava_lang_Object_2IILjava_lang_Object_2I in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misValidArrayInputLengthForBitShuffleShuffle[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.268s][info][library] Found Java_org_xerial_snappy_BitShuffleNative_shuffle in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misInvalidChunkLengthForSnappyInputStream[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misValidChunkLengthForSnappyInputStreamIn[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36msimpleUsage[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misTooLargeDoubleArrayInputLength[0m started[0m
+[0m[[0m[33mwarn[0m] [0m[0mTest assumption in test org.xerial.snappy.[33mSnappyTest[0m.[31misTooLargeDoubleArrayInputLength[0m failed: org.junit.[31mAssumptionViolatedException[0m: Skipped on CI, took 0.011 sec[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misTooLargeShortArrayInputLengthForBitShuffleShuffle[0m started[0m
+[0m[[0m[33mwarn[0m] [0m[0mTest assumption in test org.xerial.snappy.[33mSnappyTest[0m.[31misTooLargeShortArrayInputLengthForBitShuffleShuffle[0m failed: org.junit.[31mAssumptionViolatedException[0m: Skipped on CI, took 0.001 sec[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36mfloatArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36mstring[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misValidCompressedData[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misValidArrayInputLength[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misTooLargeLongArrayInputLengthForBitShuffleShuffle[0m started[0m
+[0m[[0m[33mwarn[0m] [0m[0mTest assumption in test org.xerial.snappy.[33mSnappyTest[0m.[31misTooLargeLongArrayInputLengthForBitShuffleShuffle[0m failed: org.junit.[31mAssumptionViolatedException[0m: Skipped on CI, took 0.001 sec[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36mdirectBuffer[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.286s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_uncompressedLength in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.286s][info][library] Found Java_org_xerial_snappy_SnappyNative_uncompressedLength__Ljava_nio_ByteBuffer_2II in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.286s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_rawUncompress in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.286s][info][library] Found Java_org_xerial_snappy_SnappyNative_rawUncompress__Ljava_nio_ByteBuffer_2IILjava_nio_ByteBuffer_2I in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misTooLargeFloatArrayInputLength[0m started[0m
+[0m[[0m[33mwarn[0m] [0m[0mTest assumption in test org.xerial.snappy.[33mSnappyTest[0m.[31misTooLargeFloatArrayInputLength[0m failed: org.junit.[31mAssumptionViolatedException[0m: Skipped on CI, took 0.0 sec[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36mdirectBufferCheck[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36mlongArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misTooLargeShortArrayInputLength[0m started[0m
+[0m[[0m[33mwarn[0m] [0m[0mTest assumption in test org.xerial.snappy.[33mSnappyTest[0m.[31misTooLargeShortArrayInputLength[0m failed: org.junit.[31mAssumptionViolatedException[0m: Skipped on CI, took 0.0 sec[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misTooLargeCharArrayInputLength[0m started[0m
+[0m[[0m[33mwarn[0m] [0m[0mTest assumption in test org.xerial.snappy.[33mSnappyTest[0m.[31misTooLargeCharArrayInputLength[0m failed: org.junit.[31mAssumptionViolatedException[0m: Skipped on CI, took 0.0 sec[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36mintArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36mbyteArrayCompress[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misTooLargeIntArrayInputLength[0m started[0m
+[0m[[0m[33mwarn[0m] [0m[0mTest assumption in test org.xerial.snappy.[33mSnappyTest[0m.[31misTooLargeIntArrayInputLength[0m failed: org.junit.[31mAssumptionViolatedException[0m: Skipped on CI, took 0.001 sec[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36mlowLevelAPI[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36mhighLevelAPI[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36mgetVersion[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misTooLargeDoubleArrayInputLengthForBitShuffleShuffle[0m started[0m
+[0m[[0m[33mwarn[0m] [0m[0mTest assumption in test org.xerial.snappy.[33mSnappyTest[0m.[31misTooLargeDoubleArrayInputLengthForBitShuffleShuffle[0m failed: org.junit.[31mAssumptionViolatedException[0m: Skipped on CI, took 0.0 sec[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36mcharArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36mshortArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misTooLargeLongArrayInputLength[0m started[0m
+[0m[[0m[33mwarn[0m] [0m[0mTest assumption in test org.xerial.snappy.[33mSnappyTest[0m.[31misTooLargeLongArrayInputLength[0m failed: org.junit.[31mAssumptionViolatedException[0m: Skipped on CI, took 0.001 sec[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misInvalidChunkLengthForSnappyInputStreamInNegative[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misTooLargeIntArrayInputLengthForBitShuffleShuffle[0m started[0m
+[0m[[0m[33mwarn[0m] [0m[0mTest assumption in test org.xerial.snappy.[33mSnappyTest[0m.[31misTooLargeIntArrayInputLengthForBitShuffleShuffle[0m failed: org.junit.[31mAssumptionViolatedException[0m: Skipped on CI, took 0.0 sec[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36mbufferOffset[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyTest[0m.[36misTooLargeFloatArrayInputLengthForBitShuffleShuffle[0m started[0m
+[0m[[0m[33mwarn[0m] [0m[0mTest assumption in test org.xerial.snappy.[33mSnappyTest[0m.[31misTooLargeFloatArrayInputLengthForBitShuffleShuffle[0m failed: org.junit.[31mAssumptionViolatedException[0m: Skipped on CI, took 0.0 sec[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mSnappyTest[0m[34m finished: [0m[34m0 failed[0m[34m, [0m[34m0 ignored[0m[34m, 34 total, 0.188s[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mBitShuffleTest[0m[34m started[0m[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mBitShuffleTest[0m.[36mshuffleDirectIntArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.308s][info][library] Found Java_org_xerial_snappy_BitShuffleNative_shuffleDirectBuffer in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.308s][info][library] Found Java_org_xerial_snappy_BitShuffleNative_unshuffleDirectBuffer in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mBitShuffleTest[0m.[36mshuffleDoubleArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.308s][info][library] Found Java_org_xerial_snappy_BitShuffleNative_unshuffle in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mBitShuffleTest[0m.[36mshuffleShortArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mBitShuffleTest[0m.[36mshuffleDirectFloatArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mBitShuffleTest[0m.[36mshuffleLongArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mBitShuffleTest[0m.[36mdirectBufferCheck[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mBitShuffleTest[0m.[36minputBufferSizeCheck[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mBitShuffleTest[0m.[36mshuffleFloatArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mBitShuffleTest[0m.[36moutputBufferSizeCheck[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mBitShuffleTest[0m.[36mshuffleIntArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mBitShuffleTest[0m.[36mshuffleDirectLongArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mBitShuffleTest[0m.[36mshuffleDirectDoubleArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mBitShuffleTest[0m.[36mshuffleDirectShortArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mBitShuffleTest[0m[34m finished: [0m[34m0 failed[0m[34m, [0m[34m0 ignored[0m[34m, 13 total, 0.006s[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mCalgaryTest[0m[34m started[0m[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mCalgaryTest[0m.[36mstreamFramedNoCRCVerify[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.328s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_mkdir0 in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mCalgaryTest[0m.[36mstreamFramed[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mCalgaryTest[0m.[36mstream[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mCalgaryTest[0m.[36mblock[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mCalgaryTest[0m.[36mstreamFramedToFile[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.597s][info][library] Found Java_sun_nio_ch_UnixFileDispatcherImpl_write0 in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.598s][info][library] Found Java_sun_nio_ch_UnixFileDispatcherImpl_read0 in library with handle 0x97b35310[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mCalgaryTest[0m.[36mbyteWiseRead[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mCalgaryTest[0m[34m finished: [0m[34m0 failed[0m[34m, [0m[34m0 ignored[0m[34m, 6 total, 0.368s[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mOSInfoTest[0m[34m started[0m[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mOSInfoTest[0m.[36marchName[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mOSInfoTest[0m.[36mtestMainForOSName[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mOSInfoTest[0m.[36mosName[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mOSInfoTest[0m.[36mfolderPath[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mOSInfoTest[0m.[36mdetectMuslFromProcessMaps[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mOSInfoTest[0m.[36mtestMainForArchName[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mOSInfoTest[0m[34m finished: [0m[34m0 failed[0m[34m, [0m[34m0 ignored[0m[34m, 6 total, 0.004s[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mSnappyOutputStreamTest[0m[34m started[0m[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyOutputStreamTest[0m.[36mcloseShouldBeIdempotent[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyOutputStreamTest[0m.[36mwriteDoubleArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.697s][info][library] Found Java_org_xerial_snappy_SnappyNative_arrayCopy in library with handle 0x97405280[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyOutputStreamTest[0m.[36mwriteFloatArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyOutputStreamTest[0m.[36mwriteIntArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyOutputStreamTest[0m.[36mflushingClosedStreamShouldThrowIOException[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyOutputStreamTest[0m.[36mclosingStreamShouldMakeBuffersEligibleForGarbageCollection[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyOutputStreamTest[0m.[36msmallWrites[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyOutputStreamTest[0m.[36mtest[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyOutputStreamTest[0m.[36minvalidBlockSize[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyOutputStreamTest[0m.[36mbatchingOfWritesShouldNotAffectCompressedDataSize[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyOutputStreamTest[0m.[36mlongArrayCompress[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyOutputStreamTest[0m.[36mwriteShortArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyOutputStreamTest[0m.[36mwritingToClosedStreamShouldThrowIOException[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyOutputStreamTest[0m.[36mbufferSize[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mSnappyOutputStreamTest[0m[34m finished: [0m[34m0 failed[0m[34m, [0m[34m0 ignored[0m[34m, 14 total, 0.03s[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mSnappyFramedStreamTest[0m[34m started[0m[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyFramedStreamTest[0m.[36mtestLargerFrames_compressed_smaller_raw_larger[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyFramedStreamTest[0m.[36mtestShortBlockHeader[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyFramedStreamTest[0m.[36mtestTransferTo_OutputStream[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyFramedStreamTest[0m.[36mtestUncompressable[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyFramedStreamTest[0m.[36mtestTransferFrom_ReadableByteChannel[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyFramedStreamTest[0m.[36mtestUnskippableChunkFlags[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyFramedStreamTest[0m.[36mtestLargerFrames_raw_[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyFramedStreamTest[0m.[36mtestInvalidChecksum[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyFramedStreamTest[0m.[36mtestInvalidChecksumIgnoredWhenVerificationDisabled[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyFramedStreamTest[0m.[36mtestShortBlockData[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyFramedStreamTest[0m.[36mtestLargerFrames_compressed_[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyFramedStreamTest[0m.[36mtestSkippableChunkFlags[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyFramedStreamTest[0m.[36mtestEmptyCompression[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyFramedStreamTest[0m.[36mtestInvalidBlockSizeZero[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyFramedStreamTest[0m.[36mtestSimple[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyFramedStreamTest[0m.[36mtestTransferFrom_InputStream[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyFramedStreamTest[0m.[36mtestTransferTo_WritableByteChannel[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mSnappyFramedStreamTest[0m[34m finished: [0m[34m0 failed[0m[34m, [0m[34m0 ignored[0m[34m, 17 total, 0.101s[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mSnappyInputStreamTest[0m[34m started[0m[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyInputStreamTest[0m.[36mavailable[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyInputStreamTest[0m.[36mcheckMagicHeader[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyInputStreamTest[0m.[36mbiteWiseRead[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyInputStreamTest[0m.[36mread[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyInputStreamTest[0m.[36mreadSnappyCompressResult[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyInputStreamTest[0m.[36memptyStream[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyInputStreamTest[0m.[36mreadBlockCompressedData[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyInputStreamTest[0m.[36mchunkRead[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mSnappyInputStreamTest[0m[34m finished: [0m[34m0 failed[0m[34m, [0m[34m0 ignored[0m[34m, 8 total, 0.014s[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mSnappyLoaderTest[0m[34m started[0m[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyLoaderTest[0m.[36mloadSnappyByDiffentClassloadersInTheSameJVM[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.864s][info][library] Failed to find JNI_OnLoad_ppy-1.1.10-e1196688-5079-4075-b6c9-7e0db42dc4da-libsnappyjava in library with handle 0xed17cc30[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.865s][info][library] Loaded library /tmp/snappy-1.1.10-e1196688-5079-4075-b6c9-7e0db42dc4da-libsnappyjava.so, handle 0x96b5dee0[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.865s][info][library] Failed to find JNI_OnLoad in library with handle 0x96b5dee0[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.865s][info][library] Found Java_org_xerial_snappy_SnappyNative_maxCompressedLength in library with handle 0x96b5dee0[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.866s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_rawCompress in library with handle 0x96b5dee0[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.866s][info][library] Found Java_org_xerial_snappy_SnappyNative_rawCompress__Ljava_lang_Object_2IILjava_lang_Object_2I in library with handle 0x96b5dee0[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.881s][info][library] Failed to find JNI_OnLoad_ppy-1.1.10-b71135ee-9651-4434-b675-51441b33cdd7-libsnappyjava in library with handle 0xed17cc30[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.882s][info][library] Loaded library /tmp/snappy-1.1.10-b71135ee-9651-4434-b675-51441b33cdd7-libsnappyjava.so, handle 0x9662d900[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.882s][info][library] Failed to find JNI_OnLoad in library with handle 0x9662d900[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.882s][info][library] Found Java_org_xerial_snappy_SnappyNative_maxCompressedLength in library with handle 0x9662d900[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.882s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_rawCompress in library with handle 0x9662d900[0m
+[0m[[0m[0minfo[0m] [0m[0m[1.882s][info][library] Found Java_org_xerial_snappy_SnappyNative_rawCompress__Ljava_lang_Object_2IILjava_lang_Object_2I in library with handle 0x9662d900[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyLoaderTest[0m.[36mload[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyLoaderTest[0m.[36mautoLoad[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mSnappyLoaderTest[0m[34m finished: [0m[34m0 failed[0m[34m, [0m[34m0 ignored[0m[34m, 3 total, 0.036s[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mSnappyHadoopCompatibleOutputStreamTest[0m[34m started[0m[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyHadoopCompatibleOutputStreamTest[0m.[36mtestXerialCompressionHadoopDecompressionCodec[0m ignored[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mSnappyHadoopCompatibleOutputStreamTest[0m[34m finished: [0m[34m0 failed[0m[34m, [0m[33m1 ignored[0m[34m, 0 total, 0.0s[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mSnappyBoundsCheckTest[0m[34m started[0m[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mframedStreamWithHugeDeclaredUncompressedLength[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36muncompressByteArrayAtOffset[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mmaxCompressedLengthOfNegativeSize[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36muncompressByteBufferToUndersizedOutput[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36muncompressByteArrayToUndersizedOutput[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36muncompressWithNegativeDeclaredLength[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mcompressByteBufferToUndersizedOutput[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mframedStreamWithManySkippableChunks[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mcompressByteBufferToMaxCompressedLengthOutput[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mcompressByteArrayToUndersizedOutput[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mcompressByteBufferWithEmptyOutputLimit[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36muncompressByteArrayWithOutOfRangeOutputOffset[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36marrayCopyOutOfRange[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36moutputStreamClosesUnderlyingStreamWhenFlushFails[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mcompressByteBufferWithInsufficientCapacityAfterPosition[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36muncompressWithHugeDeclaredLength[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36moutputStreamWriteBytesOutOfRange[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36muncompressedLengthWithOutOfRangeInput[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mrawUncompressToUndersizedTypedArray[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36moutputStreamWriteTypedArrayOutOfRange[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mrawCompressWithTooLargeByteSize[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mcompressByteBufferWithEmptyOutputSliceLimit[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mcompressByteBufferToUndersizedOutputSlice[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36muncompressByteArrayWithOutOfRangeInput[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mframedStreamDoesNotReleaseBuffersTwiceWhenAllocationFails[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36minputStreamReadTypedArrayOutOfRange[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mframedOutputStreamClosesUnderlyingStreamWhenFlushFails[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mcompressByteArrayWithOutOfRangeInput[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36muncompressedLengthAcceptsHighlyCompressibleData[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36minputStreamWithTruncatedLargeChunk[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36minputStreamRawReadOutOfRange[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mmaxCompressedLengthOverflow[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mcompressByteArrayWithNegativeOutputOffset[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36minputStreamWithManyConcatenatedHeaders[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36misValidCompressedBufferWithOutOfRangeInput[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36muncompressTypedArrayWithMisalignedLength[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36melementRangeWithOverflowingByteSize[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36moutputStreamRawWriteOutOfRange[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyBoundsCheckTest[0m.[36mcompressByteBufferWithEmptyOutputLimitAtOffset[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mSnappyBoundsCheckTest[0m[34m finished: [0m[34m0 failed[0m[34m, [0m[34m0 ignored[0m[34m, 39 total, 0.215s[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mSnappyHadoopCompatibleOutputStreamBlockTest[0m[34m started[0m[0m
+[0m[[0m[0minfo[0m] [0m[0mTest org.xerial.snappy.[33mSnappyHadoopCompatibleOutputStreamBlockTest[0m.[36mincompressibleTrailingBlock[0m started[0m
+[0m[[0m[0minfo[0m] [0m[0m[34mTest run [0morg.xerial.snappy.[33mSnappyHadoopCompatibleOutputStreamBlockTest[0m[34m finished: [0m[34m0 failed[0m[34m, [0m[34m0 ignored[0m[34m, 1 total, 1.478s[0m[0m
+[0m[[0m[0minfo[0m] [0m[0mPassed: Total 156, Failed 0, Errors 0, Passed 145, Skipped 11, Ignored 1[0m
+[0m[[0m[32msuccess[0m] [0m[0melapsed time: 10 s, cache 83%, 35 disk cache hits, 7 onsite tasks[0m
+[0J

@@ -1,0 +1,23 @@
+SHA256 e7eeb24721f20c33e7a188ed867b3e3e27de7f0e2fc321f0c598e873a4da506d
+GNU_RELRO 1
+NOW 0
+Maximum GLIBC 2.4
+  Class:                             ELF64
+  Data:                              2's complement, big endian
+  Type:                              DYN (Shared object file)
+  Machine:                           IBM S/390
+  GNU_RELRO      0x13f958 0x0000000000140958 0x0000000000140958 0x0066a8 0x0066a8 R   0x1
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld64.so.1]
+  0x0010:   Name: GLIBC_2.3  Flags: none  Version: 7
+  0x0030:   Name: GLIBC_2.2  Flags: none  Version: 4
+  0x0050:   Name: GLIBC_2.2.4  Flags: none  Version: 8
+  0x0060:   Name: GLIBC_2.3  Flags: none  Version: 6
+  0x0070:   Name: GLIBC_2.4  Flags: none  Version: 5
+  0x0080:   Name: GLIBC_2.3.2  Flags: none  Version: 3
+  0x0090:   Name: GLIBC_2.2  Flags: none  Version: 2
+
+String dump of section '.comment':
+  [     0]  GCC: (crosstool-NG ) 6.3.0
+

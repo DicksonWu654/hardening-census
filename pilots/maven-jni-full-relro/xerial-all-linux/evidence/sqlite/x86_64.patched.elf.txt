@@ -1,0 +1,27 @@
+SHA256 1ae30159293968e3d956a41782eb4e9e13eafd1ffa99a3dad9b2797dcbfbbfd0
+GNU_RELRO 1
+NOW 1
+Maximum GLIBC 2.3
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Type:                              DYN (Shared object file)
+  Machine:                           Advanced Micro Devices X86-64
+  GNU_RELRO      0x10c690 0x000000000030c690 0x000000000030c690 0x003970 0x003968 R   0x1
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000018 (BIND_NOW)           
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW
+  0x0010:   Name: GLIBC_2.2.5  Flags: none  Version: 4
+  0x0030:   Name: GLIBC_2.3  Flags: none  Version: 5
+  0x0040:   Name: GLIBC_2.2.5  Flags: none  Version: 3
+  0x0060:   Name: GLIBC_2.2.5  Flags: none  Version: 2
+
+String dump of section '.comment':
+  [     1]  GCC: (GNU) 4.1.2 20080704 (Red Hat 4.1.2-55)
+  [    2f]  GCC: (GNU) 4.1.2 20080704 (Red Hat 4.1.2-55)
+  [    5d]  GCC: (GNU) 4.1.2 20080704 (Red Hat 4.1.2-55)
+  [    8b]  GCC: (GNU) 4.1.2 20080704 (Red Hat 4.1.2-55)
+  [    b9]  GCC: (GNU) 4.1.2 20080704 (Red Hat 4.1.2-55)
+  [    e7]  GCC: (GNU) 4.1.2 20080704 (Red Hat 4.1.2-55)
+

@@ -1,0 +1,16 @@
+SHA256 528f475ddb4677c7233094ab627f1f70b3794c40fab686b2d7fd30f00703b0a0
+GNU_RELRO 1
+NOW 1
+Maximum GLIBC none
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Type:                              DYN (Shared object file)
+  Machine:                           Advanced Micro Devices X86-64
+  GNU_RELRO      0x10cd00 0x000000000010dd00 0x000000000010dd00 0x003300 0x003300 R   0x1
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.musl-x86_64.so.1]
+ 0x0000000000000018 (BIND_NOW)           
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW
+
+String dump of section '.comment':
+  [     0]  GCC: (Alpine 9.2.0) 9.2.0
+

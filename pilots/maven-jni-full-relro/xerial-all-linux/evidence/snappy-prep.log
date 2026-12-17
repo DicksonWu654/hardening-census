@@ -1,0 +1,118 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Suggested packages:
+  make-doc
+The following NEW packages will be installed:
+  make
+0 upgraded, 1 newly installed, 0 to remove and 95 not upgraded.
+Need to get 180 kB of archives.
+After this operation, 414 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble/main amd64 make amd64 4.3-4.1build2 [180 kB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 180 kB in 1s (272 kB/s)
+Selecting previously unselected package make.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 10039 files and directories currently installed.)
+Preparing to unpack .../make_4.3-4.1build2_amd64.deb ...
+Unpacking make (4.3-4.1build2) ...
+Setting up make (4.3-4.1build2) ...
+OS_NAME:Linux, OS_ARCH:x86_64
+./script/dynver.sh: 12: [: v1.1.10.12: unexpected operator
+tar xvfz target/bitshuffle-0.3.4.tar.gz -C target
+rm -rf target/snappy-1.1.10
+"$JAVA_HOME/bin/javac" -source 8 -target 8 -h src/main/java/org/xerial/snappy/ -d target/jni-classes -sourcepath src/main/java src/main/java/org/xerial/snappy/SnappyNative.java
+bitshuffle-0.3.4/
+bitshuffle-0.3.4/.gitignore
+bitshuffle-0.3.4/.travis.yml
+bitshuffle-0.3.4/LICENSE
+bitshuffle-0.3.4/MANIFEST.in
+bitshuffle-0.3.4/README.rst
+bitshuffle-0.3.4/bitshuffle/
+bitshuffle-0.3.4/bitshuffle/__init__.py
+bitshuffle-0.3.4/bitshuffle/ext.pyx
+bitshuffle-0.3.4/bitshuffle/h5.pyx
+git clone https://github.com/google/snappy target/snappy-1.1.10
+bitshuffle-0.3.4/bitshuffle/tests/
+bitshuffle-0.3.4/bitshuffle/tests/__init__.py
+bitshuffle-0.3.4/bitshuffle/tests/data/
+bitshuffle-0.3.4/bitshuffle/tests/data/regression_0.1.3.h5
+bitshuffle-0.3.4/bitshuffle/tests/make_regression_tdata.py
+bitshuffle-0.3.4/bitshuffle/tests/test_ext.py
+bitshuffle-0.3.4/bitshuffle/tests/test_h5filter.py
+bitshuffle-0.3.4/bitshuffle/tests/test_h5plugin.py
+bitshuffle-0.3.4/bitshuffle/tests/test_regression.py
+bitshuffle-0.3.4/conda-recipe/
+Cloning into 'target/snappy-1.1.10'...
+bitshuffle-0.3.4/conda-recipe/bld.bat
+bitshuffle-0.3.4/conda-recipe/build.sh
+bitshuffle-0.3.4/conda-recipe/meta.yaml
+bitshuffle-0.3.4/conda-recipe/setup.py.patch
+bitshuffle-0.3.4/lz4/
+bitshuffle-0.3.4/lz4/LICENSE
+bitshuffle-0.3.4/lz4/README.md
+bitshuffle-0.3.4/lz4/lz4.c
+bitshuffle-0.3.4/lz4/lz4.h
+bitshuffle-0.3.4/lzf/
+bitshuffle-0.3.4/lzf/LICENSE.txt
+bitshuffle-0.3.4/lzf/README.txt
+bitshuffle-0.3.4/lzf/README_bitshuffle.txt
+bitshuffle-0.3.4/lzf/example.c
+bitshuffle-0.3.4/lzf/lzf/
+bitshuffle-0.3.4/lzf/lzf/lzf.h
+bitshuffle-0.3.4/lzf/lzf/lzfP.h
+bitshuffle-0.3.4/lzf/lzf/lzf_c.c
+bitshuffle-0.3.4/lzf/lzf/lzf_d.c
+bitshuffle-0.3.4/lzf/lzf_filter.c
+bitshuffle-0.3.4/lzf/lzf_filter.h
+bitshuffle-0.3.4/requirements.txt
+bitshuffle-0.3.4/setup.cfg.example
+bitshuffle-0.3.4/setup.py
+bitshuffle-0.3.4/src/
+bitshuffle-0.3.4/src/bitshuffle.c
+bitshuffle-0.3.4/src/bitshuffle.h
+bitshuffle-0.3.4/src/bitshuffle_core.c
+bitshuffle-0.3.4/src/bitshuffle_core.h
+bitshuffle-0.3.4/src/bitshuffle_internals.h
+bitshuffle-0.3.4/src/bshuf_h5filter.c
+bitshuffle-0.3.4/src/bshuf_h5filter.h
+bitshuffle-0.3.4/src/bshuf_h5plugin.c
+bitshuffle-0.3.4/src/iochain.c
+bitshuffle-0.3.4/src/iochain.h
+bitshuffle-0.3.4/src/lzf_h5plugin.c
+touch target/bitshuffle-extracted.log
+"$JAVA_HOME/bin/javac" -source 8 -target 8 -h src/main/java/org/xerial/snappy/ -d target/jni-classes -sourcepath src/main/java src/main/java/org/xerial/snappy/BitShuffleNative.java
+warning: [options] bootstrap class path not set in conjunction with -source 8
+warning: [options] bootstrap class path not set in conjunction with -source 8
+1 warning
+1 warning
+git --git-dir=target/snappy-1.1.10/.git --work-tree=target/snappy-1.1.10 checkout -b local/snappy-1.1.10 1.1.10
+Switched to a new branch 'local/snappy-1.1.10'
+cd target/snappy-1.1.10 && git submodule update --init
+Submodule 'third_party/benchmark' (https://github.com/google/benchmark.git) registered for path 'third_party/benchmark'
+Submodule 'third_party/googletest' (https://github.com/google/googletest.git) registered for path 'third_party/googletest'
+Cloning into '/srv/probe/wave3/xerial-all/scratch/snappy-release/target/snappy-1.1.10/third_party/benchmark'...
+Cloning into '/srv/probe/wave3/xerial-all/scratch/snappy-release/target/snappy-1.1.10/third_party/googletest'...
+Submodule path 'third_party/benchmark': checked out 'bf585a2789e30585b4e3ce6baf11ef2750b54677'
+Submodule path 'third_party/googletest': checked out '18f8200e3079b0e54fa00cb7ac55d4c39dcf6da6'
+touch target/snappy-git-extracted.log

@@ -1,0 +1,66 @@
+5e3bfc804d826a62e70005167ea05b9474f114ff17e1edf29bbcc12718a9838c  /tmp/snappy-stock/libsnappyjava.so
+[0.015s][info][library] Loaded library libjsvml.so, handle 0x00007dfdbf818b40
+[0.022s][info][library] Failed to find JNI_OnLoad_nio in library with handle 0x00007dfdc8a8a680
+[0.022s][info][library] Loaded library /usr/lib/jvm/java-17-openjdk/lib/libnio.so, handle 0x00007dfd865253b0
+[0.022s][info][library] Found JNI_OnLoad in library with handle 0x00007dfd865253b0
+[0.022s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_init in library with handle 0x00007dfd865253b0
+[0.022s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_getcwd in library with handle 0x00007dfd865253b0
+[0.023s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_stat0 in library with handle 0x00007dfd865253b0
+[0.024s][info][library] Failed to find JNI_OnLoad_zip in library with handle 0x00007dfdc8a8a680
+[0.024s][info][library] Loaded library /usr/lib/jvm/java-17-openjdk/lib/libzip.so, handle 0x00007dfd86525760
+[0.024s][info][library] Found JNI_OnLoad in library with handle 0x00007dfd86525760
+[0.024s][info][library] Found Java_java_util_zip_Inflater_initIDs in library with handle 0x00007dfd86525760
+[0.024s][info][library] Found Java_java_util_zip_Inflater_init in library with handle 0x00007dfd86525760
+[0.024s][info][library] Found Java_java_util_zip_Inflater_inflateBytesBytes in library with handle 0x00007dfd86525760
+[0.024s][info][library] Found Java_java_util_zip_Inflater_reset in library with handle 0x00007dfd86525760
+[0.025s][info][library] Failed to find JNI_OnLoad_zip in library with handle 0x00007dfdc8a8a680
+[0.036s][info][library] Failed to find JNI_OnLoad_jimage in library with handle 0x00007dfdc8a8a680
+[0.036s][info][library] Loaded library /usr/lib/jvm/java-17-openjdk/lib/libjimage.so, handle 0x00007dfdc77b3570
+[0.036s][info][library] Failed to find JNI_OnLoad in library with handle 0x00007dfdc77b3570
+[0.036s][info][library] Failed to find Java_jdk_internal_jimage_NativeImageBuffer_getNativeMap in library with handle 0x00007dfd86525760
+[0.036s][info][library] Found Java_jdk_internal_jimage_NativeImageBuffer_getNativeMap in library with handle 0x00007dfdc77b3570
+[0.038s][info][library] Failed to find JNI_OnLoad_snappyjava in library with handle 0x00007dfdc8a8a680
+[0.039s][info][library] Loaded library /tmp/snappy-stock/libsnappyjava.so, handle 0x00007dfd40602080
+[0.039s][info][library] Failed to find JNI_OnLoad in library with handle 0x00007dfd40602080
+[0.039s][info][library] Found Java_org_xerial_snappy_SnappyNative_maxCompressedLength in library with handle 0x00007dfd40602080
+[0.039s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_rawCompress in library with handle 0x00007dfd40602080
+[0.039s][info][library] Found Java_org_xerial_snappy_SnappyNative_rawCompress__Ljava_lang_Object_2IILjava_lang_Object_2I in library with handle 0x00007dfd40602080
+[0.039s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_uncompressedLength in library with handle 0x00007dfd40602080
+[0.039s][info][library] Found Java_org_xerial_snappy_SnappyNative_uncompressedLength__Ljava_lang_Object_2II in library with handle 0x00007dfd40602080
+[0.039s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_rawUncompress in library with handle 0x00007dfd40602080
+[0.039s][info][library] Found Java_org_xerial_snappy_SnappyNative_rawUncompress__Ljava_lang_Object_2IILjava_lang_Object_2I in library with handle 0x00007dfd40602080
+Snappy JNI round trip passed on 1.1.10
+stock status 0
+5e3bfc804d826a62e70005167ea05b9474f114ff17e1edf29bbcc12718a9838c  /tmp/snappy-patched/libsnappyjava.so
+[0.014s][info][library] Loaded library libjsvml.so, handle 0x00007d8eefcfeb40
+[0.020s][info][library] Failed to find JNI_OnLoad_nio in library with handle 0x00007d8f2e411680
+[0.020s][info][library] Loaded library /usr/lib/jvm/java-17-openjdk/lib/libnio.so, handle 0x00007d8eebeac3c0
+[0.020s][info][library] Found JNI_OnLoad in library with handle 0x00007d8eebeac3c0
+[0.020s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_init in library with handle 0x00007d8eebeac3c0
+[0.020s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_getcwd in library with handle 0x00007d8eebeac3c0
+[0.021s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_stat0 in library with handle 0x00007d8eebeac3c0
+[0.021s][info][library] Failed to find JNI_OnLoad_zip in library with handle 0x00007d8f2e411680
+[0.021s][info][library] Loaded library /usr/lib/jvm/java-17-openjdk/lib/libzip.so, handle 0x00007d8eebeac750
+[0.021s][info][library] Found JNI_OnLoad in library with handle 0x00007d8eebeac750
+[0.021s][info][library] Found Java_java_util_zip_Inflater_initIDs in library with handle 0x00007d8eebeac750
+[0.021s][info][library] Found Java_java_util_zip_Inflater_init in library with handle 0x00007d8eebeac750
+[0.022s][info][library] Found Java_java_util_zip_Inflater_inflateBytesBytes in library with handle 0x00007d8eebeac750
+[0.022s][info][library] Found Java_java_util_zip_Inflater_reset in library with handle 0x00007d8eebeac750
+[0.022s][info][library] Failed to find JNI_OnLoad_zip in library with handle 0x00007d8f2e411680
+[0.024s][info][library] Failed to find JNI_OnLoad_jimage in library with handle 0x00007d8f2e411680
+[0.024s][info][library] Loaded library /usr/lib/jvm/java-17-openjdk/lib/libjimage.so, handle 0x00007d8f2d13a570
+[0.024s][info][library] Failed to find JNI_OnLoad in library with handle 0x00007d8f2d13a570
+[0.024s][info][library] Failed to find Java_jdk_internal_jimage_NativeImageBuffer_getNativeMap in library with handle 0x00007d8eebeac750
+[0.024s][info][library] Found Java_jdk_internal_jimage_NativeImageBuffer_getNativeMap in library with handle 0x00007d8f2d13a570
+[0.027s][info][library] Failed to find JNI_OnLoad_snappyjava in library with handle 0x00007d8f2e411680
+[0.031s][info][library] Loaded library /tmp/snappy-patched/libsnappyjava.so, handle 0x00007d8eeb06a080
+[0.031s][info][library] Failed to find JNI_OnLoad in library with handle 0x00007d8eeb06a080
+[0.032s][info][library] Found Java_org_xerial_snappy_SnappyNative_maxCompressedLength in library with handle 0x00007d8eeb06a080
+[0.032s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_rawCompress in library with handle 0x00007d8eeb06a080
+[0.032s][info][library] Found Java_org_xerial_snappy_SnappyNative_rawCompress__Ljava_lang_Object_2IILjava_lang_Object_2I in library with handle 0x00007d8eeb06a080
+[0.032s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_uncompressedLength in library with handle 0x00007d8eeb06a080
+[0.032s][info][library] Found Java_org_xerial_snappy_SnappyNative_uncompressedLength__Ljava_lang_Object_2II in library with handle 0x00007d8eeb06a080
+[0.032s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_rawUncompress in library with handle 0x00007d8eeb06a080
+[0.032s][info][library] Found Java_org_xerial_snappy_SnappyNative_rawUncompress__Ljava_lang_Object_2IILjava_lang_Object_2I in library with handle 0x00007d8eeb06a080
+Snappy JNI round trip passed on 1.1.10
+patched status 0

@@ -1,0 +1,212 @@
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  787G   90G  90% /
+JAVA_HOME=
+CROSS_ROOT=/usr/xcc/s390x-ibm-linux-gnu
+CROSS_TRIPLE=s390x-ibm-linux-gnu
+CMAKE_TOOLCHAIN_FILE=/usr/xcc/s390x-ibm-linux-gnu/Toolchain.cmake
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  786G   90G  90% /work
+=== stock ===
+Makefile.common:6: Set JAVA_HOME environment variable
+/bin/sh: 1: /bin/java: not found
+/bin/sh: 1: /bin/java: not found
+/bin/sh: 1: /bin/java: not found
+find: '': No such file or directory
+OS_NAME:Linux, OS_ARCH:s390x
+./script/dynver.sh: 12: [: v1.1.10.12-dirty: unexpected operator
+rm -rf target/snappy-1.1.10-Linux-s390x
+Makefile.common:6: Set JAVA_HOME environment variable
+/bin/sh: 1: /bin/java: not found
+/bin/sh: 1: /bin/java: not found
+/bin/sh: 1: /bin/java: not found
+find: '': No such file or directory
+OS_NAME:Linux, OS_ARCH:s390x
+./script/dynver.sh: 12: [: v1.1.10.12-dirty: unexpected operator
+cd target/snappy-1.1.10-Linux-s390x && cmake  ../../target/snappy-1.1.10
+-- The C compiler identification is GNU 6.3.0
+-- The CXX compiler identification is GNU 6.3.0
+-- Check for working C compiler: /usr/xcc/s390x-ibm-linux-gnu/bin/s390x-ibm-linux-gnu-gcc
+-- Check for working C compiler: /usr/xcc/s390x-ibm-linux-gnu/bin/s390x-ibm-linux-gnu-gcc - works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working CXX compiler: /usr/xcc/s390x-ibm-linux-gnu/bin/s390x-ibm-linux-gnu-g++
+-- Check for working CXX compiler: /usr/xcc/s390x-ibm-linux-gnu/bin/s390x-ibm-linux-gnu-g++ - works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Check if the system is big endian
+-- Searching 16 bit integer
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Check size of unsigned short
+-- Check size of unsigned short - done
+-- Searching 16 bit integer - Using unsigned short
+-- Check if the system is big endian - big endian
+-- Looking for sys/mman.h
+-- Looking for sys/mman.h - found
+-- Looking for sys/resource.h
+-- Looking for sys/resource.h - found
+-- Looking for sys/time.h
+-- Looking for sys/time.h - found
+-- Looking for sys/uio.h
+-- Looking for sys/uio.h - found
+-- Looking for unistd.h
+-- Looking for unistd.h - found
+-- Looking for windows.h
+-- Looking for windows.h - not found
+-- Looking for zlibVersion in z
+-- Looking for zlibVersion in z - not found
+-- Looking for lzo1x_1_15_compress in lzo2
+-- Looking for lzo1x_1_15_compress in lzo2 - not found
+-- Looking for LZ4_compress_default in lz4
+-- Looking for LZ4_compress_default in lz4 - not found
+-- Performing Test HAVE_VISUAL_STUDIO_ARCH_AVX
+-- Performing Test HAVE_VISUAL_STUDIO_ARCH_AVX - Failed
+-- Performing Test HAVE_VISUAL_STUDIO_ARCH_AVX2
+-- Performing Test HAVE_VISUAL_STUDIO_ARCH_AVX2 - Failed
+-- Performing Test HAVE_CLANG_MAVX
+-- Performing Test HAVE_CLANG_MAVX - Failed
+-- Performing Test HAVE_CLANG_MBMI2
+-- Performing Test HAVE_CLANG_MBMI2 - Failed
+-- Performing Test SNAPPY_HAVE_NO_MISSING_FIELD_INITIALIZERS
+-- Performing Test SNAPPY_HAVE_NO_MISSING_FIELD_INITIALIZERS - Success
+-- Performing Test HAVE_BUILTIN_EXPECT
+-- Performing Test HAVE_BUILTIN_EXPECT - Success
+-- Performing Test HAVE_BUILTIN_CTZ
+-- Performing Test HAVE_BUILTIN_CTZ - Success
+-- Performing Test HAVE_ATTRIBUTE_ALWAYS_INLINE
+-- Performing Test HAVE_ATTRIBUTE_ALWAYS_INLINE - Success
+-- Performing Test SNAPPY_HAVE_SSSE3
+-- Performing Test SNAPPY_HAVE_SSSE3 - Failed
+-- Performing Test SNAPPY_HAVE_X86_CRC32
+-- Performing Test SNAPPY_HAVE_X86_CRC32 - Failed
+-- Performing Test SNAPPY_HAVE_NEON_CRC32
+-- Performing Test SNAPPY_HAVE_NEON_CRC32 - Failed
+-- Performing Test SNAPPY_HAVE_BMI2
+-- Performing Test SNAPPY_HAVE_BMI2 - Failed
+-- Performing Test SNAPPY_HAVE_NEON
+-- Performing Test SNAPPY_HAVE_NEON - Failed
+-- Looking for mmap
+-- Looking for mmap - found
+-- Looking for sysconf
+-- Looking for sysconf - found
+-- Found Python: /usr/bin/python2.7 (found version "2.7.13") found components: Interpreter 
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - found
+-- Found Threads: TRUE  
+-- Found Git: /usr/local/bin/git (found version "2.22.0") 
+-- git Version: v1.5.2-bf585a27
+-- Version: 1.5.2
+-- Performing Test HAVE_CXX_FLAG_STD_CXX11
+-- Performing Test HAVE_CXX_FLAG_STD_CXX11 - Success
+-- Performing Test HAVE_CXX_FLAG_WALL
+-- Performing Test HAVE_CXX_FLAG_WALL - Success
+-- Performing Test HAVE_CXX_FLAG_WEXTRA
+-- Performing Test HAVE_CXX_FLAG_WEXTRA - Success
+-- Performing Test HAVE_CXX_FLAG_WSHADOW
+-- Performing Test HAVE_CXX_FLAG_WSHADOW - Success
+-- Performing Test HAVE_CXX_FLAG_WERROR
+-- Performing Test HAVE_CXX_FLAG_WERROR - Success
+-- Performing Test HAVE_CXX_FLAG_WSHORTEN_64_TO_32
+-- Performing Test HAVE_CXX_FLAG_WSHORTEN_64_TO_32 - Failed
+-- Performing Test HAVE_CXX_FLAG_FSTRICT_ALIASING
+-- Performing Test HAVE_CXX_FLAG_FSTRICT_ALIASING - Success
+-- Performing Test HAVE_CXX_FLAG_WNO_DEPRECATED_DECLARATIONS
+-- Performing Test HAVE_CXX_FLAG_WNO_DEPRECATED_DECLARATIONS - Success
+-- Performing Test HAVE_CXX_FLAG_WNO_DEPRECATED
+-- Performing Test HAVE_CXX_FLAG_WNO_DEPRECATED - Success
+-- Performing Test HAVE_CXX_FLAG_FNO_EXCEPTIONS
+-- Performing Test HAVE_CXX_FLAG_FNO_EXCEPTIONS - Success
+-- Performing Test HAVE_CXX_FLAG_WSTRICT_ALIASING
+-- Performing Test HAVE_CXX_FLAG_WSTRICT_ALIASING - Success
+-- Performing Test HAVE_CXX_FLAG_WD654
+-- Performing Test HAVE_CXX_FLAG_WD654 - Failed
+-- Performing Test HAVE_CXX_FLAG_WTHREAD_SAFETY
+-- Performing Test HAVE_CXX_FLAG_WTHREAD_SAFETY - Failed
+-- Performing Test HAVE_CXX_FLAG_COVERAGE
+-- Performing Test HAVE_CXX_FLAG_COVERAGE - Success
+-- Performing Test HAVE_STD_REGEX
+CMake Warning at third_party/benchmark/cmake/CXXFeatureCheck.cmake:43 (message):
+  If you see build failures due to cross compilation, try setting
+  HAVE_STD_REGEX to 0
+Call Stack (most recent call first):
+  third_party/benchmark/CMakeLists.txt:257 (cxx_feature_check)
+
+
+-- Performing Test HAVE_STD_REGEX -- success
+-- Performing Test HAVE_GNU_POSIX_REGEX
+-- Performing Test HAVE_GNU_POSIX_REGEX -- failed to compile
+-- Performing Test HAVE_POSIX_REGEX
+-- Performing Test HAVE_POSIX_REGEX -- success
+CMake Warning at third_party/benchmark/cmake/CXXFeatureCheck.cmake:43 (message):
+  If you see build failures due to cross compilation, try setting
+  HAVE_POSIX_REGEX to 0
+Call Stack (most recent call first):
+  third_party/benchmark/CMakeLists.txt:259 (cxx_feature_check)
+
+
+-- Performing Test HAVE_STEADY_CLOCK
+CMake Warning at third_party/benchmark/cmake/CXXFeatureCheck.cmake:43 (message):
+  If you see build failures due to cross compilation, try setting
+  HAVE_STEADY_CLOCK to 0
+Call Stack (most recent call first):
+  third_party/benchmark/CMakeLists.txt:268 (cxx_feature_check)
+
+
+-- Performing Test HAVE_STEADY_CLOCK -- success
+-- Check if compiler accepts -pthread
+-- Check if compiler accepts -pthread - yes
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /work/target/snappy-1.1.10-Linux-s390x
+touch target/snappy-1.1.10-Linux-s390x/CMakeCache.txt
+Makefile.common:6: Set JAVA_HOME environment variable
+/bin/sh: 1: /bin/java: not found
+/bin/sh: 1: /bin/java: not found
+/bin/sh: 1: /bin/java: not found
+find: '': No such file or directory
+OS_NAME:Linux, OS_ARCH:s390x
+./script/dynver.sh: 12: [: v1.1.10.12-dirty: unexpected operator
+/usr/xcc/s390x-ibm-linux-gnu/bin/s390x-ibm-linux-gnu-g++  -Ilib/inc_ibm -I/include -Ilib/inc_mac -O2 -fPIC -fvisibility=hidden -m64 -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-s390x -Itarget/bitshuffle-0.3.4/src -c target/snappy-1.1.10/snappy-sinksource.cc -o target/snappy-1.1.10-Linux-s390x/snappy-sinksource.o
+/usr/xcc/s390x-ibm-linux-gnu/bin/s390x-ibm-linux-gnu-g++  -Ilib/inc_ibm -I/include -Ilib/inc_mac -O2 -fPIC -fvisibility=hidden -m64 -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-s390x -Itarget/bitshuffle-0.3.4/src -c target/snappy-1.1.10/snappy-stubs-internal.cc -o target/snappy-1.1.10-Linux-s390x/snappy-stubs-internal.o
+/usr/xcc/s390x-ibm-linux-gnu/bin/s390x-ibm-linux-gnu-g++  -Ilib/inc_ibm -I/include -Ilib/inc_mac -O2 -fPIC -fvisibility=hidden -m64 -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-s390x -Itarget/bitshuffle-0.3.4/src -c target/snappy-1.1.10/snappy-c.cc -o target/snappy-1.1.10-Linux-s390x/snappy-c.o
+/usr/xcc/s390x-ibm-linux-gnu/bin/s390x-ibm-linux-gnu-g++  -Ilib/inc_ibm -I/include -Ilib/inc_mac -O2 -fPIC -fvisibility=hidden -m64 -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-s390x -Itarget/bitshuffle-0.3.4/src -c target/snappy-1.1.10/snappy.cc -o target/snappy-1.1.10-Linux-s390x/snappy.o
+/usr/xcc/s390x-ibm-linux-gnu/bin/s390x-ibm-linux-gnu-g++ -Ilib/inc_ibm -I/include -Ilib/inc_mac -O2 -fPIC -fvisibility=hidden -m64 -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-s390x -Itarget/bitshuffle-0.3.4/src -U__AVX2__ -U__SSE2__ -c target/bitshuffle-0.3.4/src/bitshuffle_core.c -o target/snappy-1.1.10-Linux-s390x/bitshuffle_core.o
+/usr/xcc/s390x-ibm-linux-gnu/bin/s390x-ibm-linux-gnu-g++ -Ilib/inc_ibm -I/include -Ilib/inc_mac -O2 -fPIC -fvisibility=hidden -m64 -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-s390x -Itarget/bitshuffle-0.3.4/src -U__AVX2__ -U__SSE2__ -c target/bitshuffle-0.3.4/src/iochain.c -o target/snappy-1.1.10-Linux-s390x/iochain.o
+/usr/xcc/s390x-ibm-linux-gnu/bin/s390x-ibm-linux-gnu-g++  -Ilib/inc_ibm -I/include -Ilib/inc_mac -O2 -fPIC -fvisibility=hidden -m64 -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-s390x -Itarget/bitshuffle-0.3.4/src -c src/main/java/org/xerial/snappy/SnappyNative.cpp -o target/snappy-1.1.10-Linux-s390x/SnappyNative.o
+/usr/xcc/s390x-ibm-linux-gnu/bin/s390x-ibm-linux-gnu-g++ -Ilib/inc_ibm -I/include -Ilib/inc_mac -O2 -fPIC -fvisibility=hidden -m64 -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-s390x -Itarget/bitshuffle-0.3.4/src -c src/main/java/org/xerial/snappy/BitShuffleNative.cpp -o target/snappy-1.1.10-Linux-s390x/BitShuffleNative.o
+/usr/xcc/s390x-ibm-linux-gnu/bin/s390x-ibm-linux-gnu-g++ -Ilib/inc_ibm -I/include -Ilib/inc_mac -O2 -fPIC -fvisibility=hidden -m64 -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-s390x -Itarget/bitshuffle-0.3.4/src -o target/snappy-1.1.10-Linux-s390x/libsnappyjava.so target/snappy-1.1.10-Linux-s390x/snappy-sinksource.o target/snappy-1.1.10-Linux-s390x/snappy-stubs-internal.o target/snappy-1.1.10-Linux-s390x/snappy-c.o target/snappy-1.1.10-Linux-s390x/snappy.o target/snappy-1.1.10-Linux-s390x/bitshuffle_core.o target/snappy-1.1.10-Linux-s390x/iochain.o target/snappy-1.1.10-Linux-s390x/SnappyNative.o target/snappy-1.1.10-Linux-s390x/BitShuffleNative.o -shared -static-libgcc -static-libstdc++
+cp target/snappy-1.1.10-Linux-s390x/libsnappyjava.so /tmp/libsnappyjava.so
+/usr/xcc/s390x-ibm-linux-gnu/bin/s390x-ibm-linux-gnu-strip /tmp/libsnappyjava.so
+cp /tmp/libsnappyjava.so target/snappy-1.1.10-Linux-s390x/libsnappyjava.so
+cp target/snappy-1.1.10-Linux-s390x/libsnappyjava.so src/main/resources/org/xerial/snappy/native/Linux/s390x/libsnappyjava.so
+cp target/snappy-1.1.10-Linux-s390x/libsnappyjava.so target/classes/org/xerial/snappy/native/Linux/s390x/libsnappyjava.so
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  786G   90G  90% /work
+=== patched ===
+Makefile.common:6: Set JAVA_HOME environment variable
+/bin/sh: 1: /bin/java: not found
+/bin/sh: 1: /bin/java: not found
+/bin/sh: 1: /bin/java: not found
+find: '': No such file or directory
+OS_NAME:Linux, OS_ARCH:s390x
+./script/dynver.sh: 12: [: v1.1.10.12-dirty: unexpected operator
+/usr/xcc/s390x-ibm-linux-gnu/bin/s390x-ibm-linux-gnu-g++ -Ilib/inc_ibm -I/include -Ilib/inc_mac -O2 -fPIC -fvisibility=hidden -m64 -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-s390x -Itarget/bitshuffle-0.3.4/src -o target/snappy-1.1.10-Linux-s390x/libsnappyjava.so target/snappy-1.1.10-Linux-s390x/snappy-sinksource.o target/snappy-1.1.10-Linux-s390x/snappy-stubs-internal.o target/snappy-1.1.10-Linux-s390x/snappy-c.o target/snappy-1.1.10-Linux-s390x/snappy.o target/snappy-1.1.10-Linux-s390x/bitshuffle_core.o target/snappy-1.1.10-Linux-s390x/iochain.o target/snappy-1.1.10-Linux-s390x/SnappyNative.o target/snappy-1.1.10-Linux-s390x/BitShuffleNative.o -shared -static-libgcc -static-libstdc++ -Wl,-z,relro,-z,now
+cp target/snappy-1.1.10-Linux-s390x/libsnappyjava.so /tmp/libsnappyjava.so
+/usr/xcc/s390x-ibm-linux-gnu/bin/s390x-ibm-linux-gnu-strip /tmp/libsnappyjava.so
+cp /tmp/libsnappyjava.so target/snappy-1.1.10-Linux-s390x/libsnappyjava.so
+cp target/snappy-1.1.10-Linux-s390x/libsnappyjava.so src/main/resources/org/xerial/snappy/native/Linux/s390x/libsnappyjava.so
+cp target/snappy-1.1.10-Linux-s390x/libsnappyjava.so target/classes/org/xerial/snappy/native/Linux/s390x/libsnappyjava.so

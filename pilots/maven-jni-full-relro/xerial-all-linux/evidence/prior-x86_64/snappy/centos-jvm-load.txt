@@ -1,0 +1,14 @@
+openjdk version "1.8.0_302"
+OpenJDK Runtime Environment (Zulu 8.56.0.21-CA-linux64) (build 1.8.0_302-b08)
+OpenJDK 64-Bit Server VM (Zulu 8.56.0.21-CA-linux64) (build 25.302-b08, mixed mode)
+ldd (GNU libc) 2.5
+1b6b9db29b2603be5bb69bf76af473731499a92db3defab605ef98d4656583e4  /job/build/src/snappy-java/stock.so
+       105:	calling init: /lib64/libpthread.so.0
+       105:	calling init: /lib64/libdl.so.2
+       105:	calling init: /job/build/src/snappy-java/stock.so
+Snappy JNI round trip passed on 1.1.10
+9ca9575d3249416a71bab17bbcc0904f0debf18b418074d63f4d7e1dc9a41b98  /job/build/src/snappy-java/patched.so
+       153:	calling init: /lib64/libpthread.so.0
+       153:	calling init: /lib64/libdl.so.2
+       153:	calling init: /job/build/src/snappy-java/patched.so
+Snappy JNI round trip passed on 1.1.10

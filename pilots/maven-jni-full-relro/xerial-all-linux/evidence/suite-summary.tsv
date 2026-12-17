@@ -1,0 +1,13 @@
+project	target	configuration	lane	passed_or_reported	failures	errors	skipped	ignored
+snappy-java	x86_64	testFull	stock	145	0	0	0	1
+snappy-java	x86_64	testFull	patched	145	0	0	0	1
+snappy-java	x86	testFull CI mode	stock	145	0	0	11	1
+snappy-java	x86	testFull CI mode	patched	145	0	0	11	1
+snappy-java	x86	testFull unfiltered	stock	134	11	0	0	1
+snappy-java	x86	testFull unfiltered	patched	134	11	0	0	1
+sqlite-jdbc	x86_64	Maven test	stock	551 reported	0	0	8	-
+sqlite-jdbc	x86_64	Maven test	patched	551 reported	0	0	8	-
+sqlite-jdbc	x86	Maven test unfiltered	stock	551 reported	4	3	8	-
+sqlite-jdbc	x86	Maven test unfiltered	patched	551 reported	4	3	8	-
+sqlite-jdbc	x86	Maven selected tests	stock	114 reported	0	0	0	-
+sqlite-jdbc	x86	Maven selected tests	patched	114 reported	0	0	0	-

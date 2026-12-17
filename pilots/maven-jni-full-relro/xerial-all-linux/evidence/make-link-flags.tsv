@@ -1,0 +1,46 @@
+project	os	arch	scope	stock	parent	patched
+snappy	FreeBSD	x86_64	out	-shared -static-libgcc	-shared -static-libgcc	-shared -static-libgcc
+snappy	Linux	aarch64	in	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++ -Wl,-z,relro,-z,now
+snappy	Linux	android-aarch64	in	-shared -static-libgcc	-shared -static-libgcc	-shared -static-libgcc -Wl,-z,relro,-z,now
+snappy	Linux	android-arm	in	-shared -static-libgcc	-shared -static-libgcc	-shared -static-libgcc -Wl,-z,relro,-z,now
+snappy	Linux	arm	in	-shared -static-libgcc	-shared -static-libgcc	-shared -static-libgcc -Wl,-z,relro,-z,now
+snappy	Linux	armv6	in	-shared -static-libgcc -std=c++11	-shared -static-libgcc -std=c++11	-shared -static-libgcc -std=c++11 -Wl,-z,relro,-z,now
+snappy	Linux	armv7	in	-shared -static-libgcc	-shared -static-libgcc	-shared -static-libgcc -Wl,-z,relro,-z,now
+snappy	Linux	loongarch	out	-shared	-shared	-shared
+snappy	Linux	loongarch64	out	-shared	-shared	-shared
+snappy	Linux	ppc	out	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++
+snappy	Linux	ppc64	out	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++
+snappy	Linux	ppc64le	in	-shared -static-libgcc -static-libstdc++ -Wl,--no-tls-optimize,--no-tls-get-addr-optimize	-shared -static-libgcc -static-libstdc++ -Wl,--no-tls-optimize,--no-tls-get-addr-optimize	-shared -static-libgcc -static-libstdc++ -Wl,--no-tls-optimize,--no-tls-get-addr-optimize -Wl,-z,relro,-z,now
+snappy	Linux	riscv	out	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++
+snappy	Linux	riscv64	in	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++ -Wl,-z,relro,-z,now
+snappy	Linux	s390	out	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++
+snappy	Linux	s390x	in	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++ -Wl,-z,relro,-z,now
+snappy	Linux	x86	in	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++ -Wl,-z,relro,-z,now
+snappy	Linux	x86_64	in	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++ -Wl,-z,relro,-z,now	-shared -static-libgcc -static-libstdc++ -Wl,-z,relro,-z,now
+snappy	Linux	x86_64-musl	in	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++	-shared -static-libgcc -static-libstdc++ -Wl,-z,relro,-z,now
+snappy	Mac	aarch64	out	-dynamiclib	-dynamiclib	-dynamiclib
+snappy	Mac	x86_64	out	-dynamiclib	-dynamiclib	-dynamiclib
+snappy	OpenBSD	aarch64	out	-shared -static	-shared -static	-shared -static
+snappy	SunOS	sparcv9	out	-shared -static	-shared -static	-shared -static
+snappy	Windows	x86_64	out	-Wl,--kill-at -shared -static -Wl,--dynamicbase -Wl,--nxcompat -Wl,--high-entropy-va	-Wl,--kill-at -shared -static -Wl,--dynamicbase -Wl,--nxcompat -Wl,--high-entropy-va	-Wl,--kill-at -shared -static -Wl,--dynamicbase -Wl,--nxcompat -Wl,--high-entropy-va
+sqlite	FreeBSD	x86_64	out	-shared	-shared	-shared
+sqlite	Linux	aarch64	in	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm -Wl,-z,relro,-z,now
+sqlite	Linux	arm	in	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm -Wl,-z,relro,-z,now
+sqlite	Linux	armv6	in	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm -Wl,-z,relro,-z,now
+sqlite	Linux	armv7	in	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm -Wl,-z,relro,-z,now
+sqlite	Linux	ppc64	in	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm -Wl,-z,relro,-z,now
+sqlite	Linux	riscv64	in	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm -Wl,-z,relro,-z,now
+sqlite	Linux	x86	in	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm -Wl,-z,relro,-z,now
+sqlite	Linux	x86_64	in	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm -Wl,-z,relro,-z,now	-shared -static-libgcc -pthread -lm -Wl,-z,relro,-z,now
+sqlite	Linux-Android	aarch64	in	-shared -static-libgcc -pthread -lm -Wl,-z,max-page-size=16384,-soname,libsqlitejdbc.so	-shared -static-libgcc -pthread -lm -Wl,-z,max-page-size=16384,-soname,libsqlitejdbc.so	-shared -static-libgcc -pthread -lm -Wl,-z,max-page-size=16384,-soname,libsqlitejdbc.so -Wl,-z,relro,-z,now
+sqlite	Linux-Android	arm	in	-shared -static-libgcc -pthread -lm -Wl,-z,max-page-size=16384,-soname,libsqlitejdbc.so	-shared -static-libgcc -pthread -lm -Wl,-z,max-page-size=16384,-soname,libsqlitejdbc.so	-shared -static-libgcc -pthread -lm -Wl,-z,max-page-size=16384,-soname,libsqlitejdbc.so -Wl,-z,relro,-z,now
+sqlite	Linux-Android	x86	in	-shared -static-libgcc -pthread -lm -Wl,-z,max-page-size=16384,-soname,libsqlitejdbc.so	-shared -static-libgcc -pthread -lm -Wl,-z,max-page-size=16384,-soname,libsqlitejdbc.so	-shared -static-libgcc -pthread -lm -Wl,-z,max-page-size=16384,-soname,libsqlitejdbc.so -Wl,-z,relro,-z,now
+sqlite	Linux-Android	x86_64	in	-shared -static-libgcc -pthread -lm -Wl,-z,max-page-size=16384,-soname,libsqlitejdbc.so	-shared -static-libgcc -pthread -lm -Wl,-z,max-page-size=16384,-soname,libsqlitejdbc.so	-shared -static-libgcc -pthread -lm -Wl,-z,max-page-size=16384,-soname,libsqlitejdbc.so -Wl,-z,relro,-z,now
+sqlite	Linux-Musl	aarch64	in	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm -Wl,-z,relro,-z,now
+sqlite	Linux-Musl	x86	in	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm -Wl,-z,relro,-z,now
+sqlite	Linux-Musl	x86_64	in	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm -Wl,-z,relro,-z,now
+sqlite	Mac	aarch64	out	-dynamiclib	-dynamiclib	-dynamiclib
+sqlite	Mac	x86_64	out	-dynamiclib	-dynamiclib	-dynamiclib
+sqlite	OpenBSD	aarch64	out	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm	-shared -static-libgcc -pthread -lm
+sqlite	SunOS	sparcv9	out	-shared -static-libgcc	-shared -static-libgcc	-shared -static-libgcc
+sqlite	Windows	x86_64	out	-Wl,--kill-at -shared -static-libgcc	-Wl,--kill-at -shared -static-libgcc	-Wl,--kill-at -shared -static-libgcc

@@ -1,0 +1,75 @@
+snappy:aarch64:aarch64
+a1ec9bd7980b4ce2def1a3b70d7efb617e93de4f967dc18943c903b5848602c8  /tmp/snappy-aarch64-stock/libsnappyjava.so
+NOTE: Picked up JDK_JAVA_OPTIONS: -Duser.home=/cache
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=3 
+[1.638s][info][library] Failed to find JNI_OnLoad_nio in library with handle 0x0000780d9d7216c0
+[1.660s][info][library] Loaded library /srv/probe/wave3/xerial-all/scratch/jre-arm64/root/usr/lib/jvm/java-21-openjdk-arm64/lib/libnio.so, handle 0x00004000041161f0
+[1.661s][info][library] Found JNI_OnLoad in library with handle 0x00004000041161f0
+[1.666s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_init in library with handle 0x00004000041161f0
+[1.671s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_getcwd in library with handle 0x00004000041161f0
+[1.688s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_stat0 in library with handle 0x00004000041161f0
+[1.730s][info][library] Failed to find JNI_OnLoad_zip in library with handle 0x0000780d9d7216c0
+[1.741s][info][library] Loaded library /srv/probe/wave3/xerial-all/scratch/jre-arm64/root/usr/lib/jvm/java-21-openjdk-arm64/lib/libzip.so, handle 0x0000400004119e60
+[1.741s][info][library] Found JNI_OnLoad in library with handle 0x0000400004119e60
+[1.742s][info][library] Failed to find Java_java_util_zip_Inflater_initIDs in library with handle 0x00004000041161f0
+[1.742s][info][library] Found Java_java_util_zip_Inflater_initIDs in library with handle 0x0000400004119e60
+[1.743s][info][library] Failed to find Java_java_util_zip_Inflater_init in library with handle 0x00004000041161f0
+[1.744s][info][library] Found Java_java_util_zip_Inflater_init in library with handle 0x0000400004119e60
+[1.761s][info][library] Failed to find Java_java_util_zip_Inflater_inflateBytesBytes in library with handle 0x00004000041161f0
+[1.761s][info][library] Found Java_java_util_zip_Inflater_inflateBytesBytes in library with handle 0x0000400004119e60
+[1.765s][info][library] Failed to find Java_java_util_zip_Inflater_reset in library with handle 0x00004000041161f0
+[1.765s][info][library] Found Java_java_util_zip_Inflater_reset in library with handle 0x0000400004119e60
+[1.785s][info][library] Failed to find JNI_OnLoad_zip in library with handle 0x0000780d9d7216c0
+[1.904s][info][library] Failed to find JNI_OnLoad_jimage in library with handle 0x0000780d9d7216c0
+[1.905s][info][library] Loaded library /srv/probe/wave3/xerial-all/scratch/jre-arm64/root/usr/lib/jvm/java-21-openjdk-arm64/lib/libjimage.so, handle 0x0000400004005d40
+[1.932s][info][library] Failed to find JNI_OnLoad in library with handle 0x0000400004005d40
+[1.933s][info][library] Found Java_jdk_internal_jimage_NativeImageBuffer_getNativeMap in library with handle 0x0000400004005d40
+[2.015s][info][library] Failed to find JNI_OnLoad_snappyjava in library with handle 0x0000780d9d7216c0
+[2.018s][info][library] Loaded library /tmp/snappy-aarch64-stock/libsnappyjava.so, handle 0x000040000413e380
+[2.018s][info][library] Failed to find JNI_OnLoad in library with handle 0x000040000413e380
+[2.027s][info][library] Found Java_org_xerial_snappy_SnappyNative_maxCompressedLength in library with handle 0x000040000413e380
+[2.028s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_rawCompress in library with handle 0x000040000413e380
+[2.030s][info][library] Found Java_org_xerial_snappy_SnappyNative_rawCompress__Ljava_lang_Object_2IILjava_lang_Object_2I in library with handle 0x000040000413e380
+[2.032s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_uncompressedLength in library with handle 0x000040000413e380
+[2.032s][info][library] Found Java_org_xerial_snappy_SnappyNative_uncompressedLength__Ljava_lang_Object_2II in library with handle 0x000040000413e380
+[2.059s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_rawUncompress in library with handle 0x000040000413e380
+[2.067s][info][library] Found Java_org_xerial_snappy_SnappyNative_rawUncompress__Ljava_lang_Object_2IILjava_lang_Object_2I in library with handle 0x000040000413e380
+Snappy JNI round trip passed on 1.1.10
+stock status 0
+09fe469a8b63b1a5d7f8537e9aede2284d956af7dede9baa754d5bd44986e6a4  /tmp/snappy-aarch64-patched/libsnappyjava.so
+NOTE: Picked up JDK_JAVA_OPTIONS: -Duser.home=/cache
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=3 
+[0.985s][info][library] Failed to find JNI_OnLoad_nio in library with handle 0x0000736e242716c0
+[1.002s][info][library] Loaded library /srv/probe/wave3/xerial-all/scratch/jre-arm64/root/usr/lib/jvm/java-21-openjdk-arm64/lib/libnio.so, handle 0x0000400004116220
+[1.002s][info][library] Found JNI_OnLoad in library with handle 0x0000400004116220
+[1.007s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_init in library with handle 0x0000400004116220
+[1.010s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_getcwd in library with handle 0x0000400004116220
+[1.026s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_stat0 in library with handle 0x0000400004116220
+[1.066s][info][library] Failed to find JNI_OnLoad_zip in library with handle 0x0000736e242716c0
+[1.072s][info][library] Loaded library /srv/probe/wave3/xerial-all/scratch/jre-arm64/root/usr/lib/jvm/java-21-openjdk-arm64/lib/libzip.so, handle 0x0000400004119d50
+[1.073s][info][library] Found JNI_OnLoad in library with handle 0x0000400004119d50
+[1.073s][info][library] Failed to find Java_java_util_zip_Inflater_initIDs in library with handle 0x0000400004116220
+[1.073s][info][library] Found Java_java_util_zip_Inflater_initIDs in library with handle 0x0000400004119d50
+[1.075s][info][library] Failed to find Java_java_util_zip_Inflater_init in library with handle 0x0000400004116220
+[1.075s][info][library] Found Java_java_util_zip_Inflater_init in library with handle 0x0000400004119d50
+[1.093s][info][library] Failed to find Java_java_util_zip_Inflater_inflateBytesBytes in library with handle 0x0000400004116220
+[1.093s][info][library] Found Java_java_util_zip_Inflater_inflateBytesBytes in library with handle 0x0000400004119d50
+[1.100s][info][library] Failed to find Java_java_util_zip_Inflater_reset in library with handle 0x0000400004116220
+[1.100s][info][library] Found Java_java_util_zip_Inflater_reset in library with handle 0x0000400004119d50
+[1.123s][info][library] Failed to find JNI_OnLoad_zip in library with handle 0x0000736e242716c0
+[1.188s][info][library] Failed to find JNI_OnLoad_jimage in library with handle 0x0000736e242716c0
+[1.199s][info][library] Loaded library /srv/probe/wave3/xerial-all/scratch/jre-arm64/root/usr/lib/jvm/java-21-openjdk-arm64/lib/libjimage.so, handle 0x0000400004005d40
+[1.200s][info][library] Failed to find JNI_OnLoad in library with handle 0x0000400004005d40
+[1.200s][info][library] Found Java_jdk_internal_jimage_NativeImageBuffer_getNativeMap in library with handle 0x0000400004005d40
+[1.294s][info][library] Failed to find JNI_OnLoad_snappyjava in library with handle 0x0000736e242716c0
+[1.298s][info][library] Loaded library /tmp/snappy-aarch64-patched/libsnappyjava.so, handle 0x000040000413e220
+[1.298s][info][library] Failed to find JNI_OnLoad in library with handle 0x000040000413e220
+[1.306s][info][library] Found Java_org_xerial_snappy_SnappyNative_maxCompressedLength in library with handle 0x000040000413e220
+[1.306s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_rawCompress in library with handle 0x000040000413e220
+[1.307s][info][library] Found Java_org_xerial_snappy_SnappyNative_rawCompress__Ljava_lang_Object_2IILjava_lang_Object_2I in library with handle 0x000040000413e220
+[1.309s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_uncompressedLength in library with handle 0x000040000413e220
+[1.309s][info][library] Found Java_org_xerial_snappy_SnappyNative_uncompressedLength__Ljava_lang_Object_2II in library with handle 0x000040000413e220
+[1.310s][info][library] Failed to find Java_org_xerial_snappy_SnappyNative_rawUncompress in library with handle 0x000040000413e220
+[1.311s][info][library] Found Java_org_xerial_snappy_SnappyNative_rawUncompress__Ljava_lang_Object_2IILjava_lang_Object_2I in library with handle 0x000040000413e220
+Snappy JNI round trip passed on 1.1.10
+patched status 0

@@ -1,0 +1,81 @@
+NOTE: Picked up JDK_JAVA_OPTIONS: -Duser.home=/cache
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=3 
+[INFO] Scanning for projects...
+[INFO] Inspecting build with total of 1 modules
+[INFO] Installing Central Publishing features
+[INFO] 
+[INFO] -----------------------< org.xerial:sqlite-jdbc >-----------------------
+[INFO] Building SQLite JDBC 3.55.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:3.7.0:enforce (enforce-maven) @ sqlite-jdbc ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] Rule 1: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ sqlite-jdbc ---
+[INFO] Copying 24 resources from src/main/resources to target/classes
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 1 resource from src/main/resources to target/classes/META-INF/services
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 3 resources from  to target/classes/META-INF/maven/org.xerial/sqlite-jdbc
+[INFO] The encoding used to copy filtered properties files have not been set. This means that the same encoding will be used to copy filtered properties files as when copying other filtered resources. This might not be what you want! Run your build with --debug to see which files might be affected. Read more at https://maven.apache.org/plugins/maven-resources-plugin/examples/filtering-properties-files.html
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ sqlite-jdbc ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (java9-compile) @ sqlite-jdbc ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug release 9 module-path] to target/classes/META-INF/versions/9
+[INFO] 
+[INFO] --- bundle:5.1.9:manifest (default) @ sqlite-jdbc ---
+[WARNING] Manifest org.xerial:sqlite-jdbc:jar:3.55.0.0 : Classes found in the wrong directory: {META-INF/versions/9/org/sqlite/nativeimage/SqliteJdbcFeature$1.class=org.sqlite.nativeimage.SqliteJdbcFeature$1, META-INF/versions/9/org/sqlite/nativeimage/SqliteJdbcFeature$SqliteJdbcFeatureException.class=org.sqlite.nativeimage.SqliteJdbcFeature$SqliteJdbcFeatureException, META-INF/versions/9/org/sqlite/nativeimage/SqliteJdbcFeature.class=org.sqlite.nativeimage.SqliteJdbcFeature, META-INF/versions/9/module-info.class=module-info}
+[INFO] Writing manifest: /srv/probe/wave3/xerial-all/scratch/sqlite-test/target/classes/META-INF/MANIFEST.MF
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ sqlite-jdbc ---
+[INFO] Copying 0 resource from src/test/java to target/test-classes
+[INFO] Copying 6 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ sqlite-jdbc ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 42 source files with javac [debug release 8] to target/test-classes
+[INFO] /srv/probe/wave3/xerial-all/scratch/sqlite-test/src/test/java/org/sqlite/PrepStmtTest.java: /srv/probe/wave3/xerial-all/scratch/sqlite-test/src/test/java/org/sqlite/PrepStmtTest.java uses or overrides a deprecated API.
+[INFO] /srv/probe/wave3/xerial-all/scratch/sqlite-test/src/test/java/org/sqlite/PrepStmtTest.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ sqlite-jdbc ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+NOTE: Picked up JDK_JAVA_OPTIONS: -Duser.home=/cache
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=3 
+00:08:39.598 [main] DEBUG com.tngtech.archunit.ArchConfiguration - No configuration found in classpath at archunit.properties => Using default configuration
+[INFO] Running org.sqlite.UDFTest
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.429 s -- in org.sqlite.UDFTest
+[INFO] Running org.sqlite.JSON1Test
+[INFO] Tests run: 57, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.051 s -- in org.sqlite.JSON1Test
+[INFO] Running org.sqlite.util.OSInfoTest
+Dec 17, 2026 12:08:40 AM org.sqlite.util.OSInfoTest displayOSInfo
+INFO: Hardware name: x86_64
+
+Dec 17, 2026 12:08:40 AM org.sqlite.util.OSInfoTest displayOSInfo
+INFO: OS name: Linux
+Dec 17, 2026 12:08:40 AM org.sqlite.util.OSInfoTest displayOSInfo
+INFO: Architecture name: x86
+OpenJDK Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.813 s -- in org.sqlite.util.OSInfoTest
+[INFO] Running org.sqlite.ExtensionTest
+[INFO] Tests run: 28, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.655 s -- in org.sqlite.ExtensionTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 114, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[WARNING] Corrupted channel by directly writing to native stream in forked JVM 1. See FAQ web page and the dump file /srv/probe/wave3/xerial-all/scratch/sqlite-test/target/surefire-reports/2026-12-17T00-08-38_505-jvmRun1.dumpstream
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  11.218 s
+[INFO] Finished at: 2026-12-17T00:08:41Z
+[INFO] ------------------------------------------------------------------------

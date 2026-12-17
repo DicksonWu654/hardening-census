@@ -1,0 +1,462 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  cpp cpp-13 cpp-13-x86-64-linux-gnu cpp-x86-64-linux-gnu gcc-13 gcc-13-base
+  gcc-13-x86-64-linux-gnu gcc-14-base gcc-x86-64-linux-gnu libasan8 libatomic1
+  libc-bin libc-dev-bin libc6 libcc1-0 libcrypt-dev libgcc-13-dev libgcc-s1
+  libgomp1 libhwasan0 libisl23 libitm1 liblsan0 libmpc3 libmpfr6 libquadmath0
+  libstdc++6 libtcl8.6 libtsan2 libubsan1 linux-libc-dev locales rpcsvc-proto
+  tcl8.6
+Suggested packages:
+  cpp-doc gcc-13-locales cpp-13-doc gcc-multilib manpages-dev autoconf
+  automake libtool flex bison gdb gcc-doc gcc-13-multilib gcc-13-doc
+  gdb-x86-64-linux-gnu manpages glibc-doc libnss-nis libnss-nisplus make-doc
+  tcl-tclreadline
+Recommended packages:
+  manpages manpages-dev libc-devtools
+The following NEW packages will be installed:
+  cpp cpp-13 cpp-13-x86-64-linux-gnu cpp-x86-64-linux-gnu gcc gcc-13
+  gcc-13-base gcc-13-x86-64-linux-gnu gcc-x86-64-linux-gnu libasan8 libatomic1
+  libc-dev-bin libc6-dev libcc1-0 libcrypt-dev libgcc-13-dev libgomp1
+  libhwasan0 libisl23 libitm1 liblsan0 libmpc3 libmpfr6 libquadmath0 libtcl8.6
+  libtsan2 libubsan1 linux-libc-dev make rpcsvc-proto tcl tcl8.6 unzip zip
+The following packages will be upgraded:
+  gcc-14-base libc-bin libc6 libgcc-s1 libstdc++6 locales
+6 upgraded, 34 newly installed, 0 to remove and 89 not upgraded.
+Need to get 61.1 MB of archives.
+After this operation, 176 MB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libc6 amd64 2.39-0ubuntu8.13 [3,265 kB]
+Get:2 http://security.ubuntu.com/ubuntu noble-security/main amd64 gcc-14-base amd64 14.2.0-4ubuntu2~24.04.2 [51.1 kB]
+Get:3 http://security.ubuntu.com/ubuntu noble-security/main amd64 libgcc-s1 amd64 14.2.0-4ubuntu2~24.04.2 [78.4 kB]
+Get:4 http://security.ubuntu.com/ubuntu noble-security/main amd64 libstdc++6 amd64 14.2.0-4ubuntu2~24.04.2 [792 kB]
+Get:5 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libc-bin amd64 2.39-0ubuntu8.13 [682 kB]
+Get:6 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 locales all 2.39-0ubuntu8.13 [4,232 kB]
+Get:7 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libisl23 amd64 0.26-3build1.1 [680 kB]
+Get:8 http://security.ubuntu.com/ubuntu noble-security/main amd64 gcc-13-base amd64 13.3.0-6ubuntu2~24.04.2 [51.8 kB]
+Get:9 http://security.ubuntu.com/ubuntu noble-security/main amd64 cpp-13-x86-64-linux-gnu amd64 13.3.0-6ubuntu2~24.04.2 [10.7 MB]
+Get:10 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libmpfr6 amd64 4.2.1-1build1.1 [353 kB]
+Get:11 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libmpc3 amd64 1.3.1-1build1.1 [54.6 kB]
+Get:12 http://archive.ubuntu.com/ubuntu noble/main amd64 cpp-x86-64-linux-gnu amd64 4:13.2.0-7ubuntu1 [5,326 B]
+Get:13 http://archive.ubuntu.com/ubuntu noble/main amd64 cpp amd64 4:13.2.0-7ubuntu1 [22.4 kB]
+Get:14 http://archive.ubuntu.com/ubuntu noble/main amd64 gcc-x86-64-linux-gnu amd64 4:13.2.0-7ubuntu1 [1,212 B]
+Get:15 http://archive.ubuntu.com/ubuntu noble/main amd64 gcc amd64 4:13.2.0-7ubuntu1 [5,018 B]
+Get:16 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libc-dev-bin amd64 2.39-0ubuntu8.13 [20.4 kB]
+Get:17 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 linux-libc-dev amd64 6.8.0-155.155 [1,634 kB]
+Get:18 http://archive.ubuntu.com/ubuntu noble/main amd64 libcrypt-dev amd64 1:4.4.36-4build1 [112 kB]
+Get:19 http://archive.ubuntu.com/ubuntu noble/main amd64 rpcsvc-proto amd64 1.4.2-0ubuntu7 [67.4 kB]
+Get:20 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libc6-dev amd64 2.39-0ubuntu8.13 [2,124 kB]
+Get:21 http://archive.ubuntu.com/ubuntu noble/main amd64 libtcl8.6 amd64 8.6.14+dfsg-1build1 [988 kB]
+Get:22 http://archive.ubuntu.com/ubuntu noble/main amd64 make amd64 4.3-4.1build2 [180 kB]
+Get:23 http://archive.ubuntu.com/ubuntu noble/main amd64 tcl8.6 amd64 8.6.14+dfsg-1build1 [14.7 kB]
+Get:24 http://archive.ubuntu.com/ubuntu noble/main amd64 tcl amd64 8.6.14build1 [4,124 B]
+Get:25 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 unzip amd64 6.0-28ubuntu4.1 [174 kB]
+Get:26 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 zip amd64 3.0-13ubuntu0.3 [176 kB]
+Get:27 http://security.ubuntu.com/ubuntu noble-security/main amd64 cpp-13 amd64 13.3.0-6ubuntu2~24.04.2 [1,042 B]
+Get:28 http://security.ubuntu.com/ubuntu noble-security/main amd64 libcc1-0 amd64 14.2.0-4ubuntu2~24.04.2 [48.1 kB]
+Get:29 http://security.ubuntu.com/ubuntu noble-security/main amd64 libgomp1 amd64 14.2.0-4ubuntu2~24.04.2 [148 kB]
+Get:30 http://security.ubuntu.com/ubuntu noble-security/main amd64 libitm1 amd64 14.2.0-4ubuntu2~24.04.2 [29.7 kB]
+Get:31 http://security.ubuntu.com/ubuntu noble-security/main amd64 libatomic1 amd64 14.2.0-4ubuntu2~24.04.2 [10.5 kB]
+Get:32 http://security.ubuntu.com/ubuntu noble-security/main amd64 libasan8 amd64 14.2.0-4ubuntu2~24.04.2 [3,027 kB]
+Get:33 http://security.ubuntu.com/ubuntu noble-security/main amd64 liblsan0 amd64 14.2.0-4ubuntu2~24.04.2 [1,322 kB]
+Get:34 http://security.ubuntu.com/ubuntu noble-security/main amd64 libtsan2 amd64 14.2.0-4ubuntu2~24.04.2 [2,772 kB]
+Get:35 http://security.ubuntu.com/ubuntu noble-security/main amd64 libubsan1 amd64 14.2.0-4ubuntu2~24.04.2 [1,184 kB]
+Get:36 http://security.ubuntu.com/ubuntu noble-security/main amd64 libhwasan0 amd64 14.2.0-4ubuntu2~24.04.2 [1,641 kB]
+Get:37 http://security.ubuntu.com/ubuntu noble-security/main amd64 libquadmath0 amd64 14.2.0-4ubuntu2~24.04.2 [153 kB]
+Get:38 http://security.ubuntu.com/ubuntu noble-security/main amd64 libgcc-13-dev amd64 13.3.0-6ubuntu2~24.04.2 [2,681 kB]
+Get:39 http://security.ubuntu.com/ubuntu noble-security/main amd64 gcc-13-x86-64-linux-gnu amd64 13.3.0-6ubuntu2~24.04.2 [21.1 MB]
+Get:40 http://security.ubuntu.com/ubuntu noble-security/main amd64 gcc-13 amd64 13.3.0-6ubuntu2~24.04.2 [494 kB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 61.1 MB in 1min 10s (872 kB/s)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 10039 files and directories currently installed.)
+Preparing to unpack .../gcc-14-base_14.2.0-4ubuntu2~24.04.2_amd64.deb ...
+Unpacking gcc-14-base:amd64 (14.2.0-4ubuntu2~24.04.2) over (14.2.0-4ubuntu2~24.04) ...
+Setting up gcc-14-base:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 10039 files and directories currently installed.)
+Preparing to unpack .../libgcc-s1_14.2.0-4ubuntu2~24.04.2_amd64.deb ...
+Unpacking libgcc-s1:amd64 (14.2.0-4ubuntu2~24.04.2) over (14.2.0-4ubuntu2~24.04) ...
+Setting up libgcc-s1:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 10039 files and directories currently installed.)
+Preparing to unpack .../libstdc++6_14.2.0-4ubuntu2~24.04.2_amd64.deb ...
+Unpacking libstdc++6:amd64 (14.2.0-4ubuntu2~24.04.2) over (14.2.0-4ubuntu2~24.04) ...
+Setting up libstdc++6:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 10039 files and directories currently installed.)
+Preparing to unpack .../libc6_2.39-0ubuntu8.13_amd64.deb ...
+debconf: unable to initialize frontend: Dialog
+debconf: (TERM is not set, so the dialog frontend is not usable.)
+debconf: falling back to frontend: Readline
+debconf: unable to initialize frontend: Readline
+debconf: (This frontend requires a controlling tty.)
+debconf: falling back to frontend: Teletype
+Unpacking libc6:amd64 (2.39-0ubuntu8.13) over (2.39-0ubuntu8.6) ...
+Setting up libc6:amd64 (2.39-0ubuntu8.13) ...
+debconf: unable to initialize frontend: Dialog
+debconf: (TERM is not set, so the dialog frontend is not usable.)
+debconf: falling back to frontend: Readline
+debconf: unable to initialize frontend: Readline
+debconf: (This frontend requires a controlling tty.)
+debconf: falling back to frontend: Teletype
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 10039 files and directories currently installed.)
+Preparing to unpack .../libc-bin_2.39-0ubuntu8.13_amd64.deb ...
+Unpacking libc-bin (2.39-0ubuntu8.13) over (2.39-0ubuntu8.6) ...
+Setting up libc-bin (2.39-0ubuntu8.13) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 10039 files and directories currently installed.)
+Preparing to unpack .../00-locales_2.39-0ubuntu8.13_all.deb ...
+Unpacking locales (2.39-0ubuntu8.13) over (2.39-0ubuntu8.6) ...
+Selecting previously unselected package gcc-13-base:amd64.
+Preparing to unpack .../01-gcc-13-base_13.3.0-6ubuntu2~24.04.2_amd64.deb ...
+Unpacking gcc-13-base:amd64 (13.3.0-6ubuntu2~24.04.2) ...
+Selecting previously unselected package libisl23:amd64.
+Preparing to unpack .../02-libisl23_0.26-3build1.1_amd64.deb ...
+Unpacking libisl23:amd64 (0.26-3build1.1) ...
+Selecting previously unselected package libmpfr6:amd64.
+Preparing to unpack .../03-libmpfr6_4.2.1-1build1.1_amd64.deb ...
+Unpacking libmpfr6:amd64 (4.2.1-1build1.1) ...
+Selecting previously unselected package libmpc3:amd64.
+Preparing to unpack .../04-libmpc3_1.3.1-1build1.1_amd64.deb ...
+Unpacking libmpc3:amd64 (1.3.1-1build1.1) ...
+Selecting previously unselected package cpp-13-x86-64-linux-gnu.
+Preparing to unpack .../05-cpp-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04.2_amd64.deb ...
+Unpacking cpp-13-x86-64-linux-gnu (13.3.0-6ubuntu2~24.04.2) ...
+Selecting previously unselected package cpp-13.
+Preparing to unpack .../06-cpp-13_13.3.0-6ubuntu2~24.04.2_amd64.deb ...
+Unpacking cpp-13 (13.3.0-6ubuntu2~24.04.2) ...
+Selecting previously unselected package cpp-x86-64-linux-gnu.
+Preparing to unpack .../07-cpp-x86-64-linux-gnu_4%3a13.2.0-7ubuntu1_amd64.deb ...
+Unpacking cpp-x86-64-linux-gnu (4:13.2.0-7ubuntu1) ...
+Selecting previously unselected package cpp.
+Preparing to unpack .../08-cpp_4%3a13.2.0-7ubuntu1_amd64.deb ...
+Unpacking cpp (4:13.2.0-7ubuntu1) ...
+Selecting previously unselected package libcc1-0:amd64.
+Preparing to unpack .../09-libcc1-0_14.2.0-4ubuntu2~24.04.2_amd64.deb ...
+Unpacking libcc1-0:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Selecting previously unselected package libgomp1:amd64.
+Preparing to unpack .../10-libgomp1_14.2.0-4ubuntu2~24.04.2_amd64.deb ...
+Unpacking libgomp1:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Selecting previously unselected package libitm1:amd64.
+Preparing to unpack .../11-libitm1_14.2.0-4ubuntu2~24.04.2_amd64.deb ...
+Unpacking libitm1:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Selecting previously unselected package libatomic1:amd64.
+Preparing to unpack .../12-libatomic1_14.2.0-4ubuntu2~24.04.2_amd64.deb ...
+Unpacking libatomic1:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Selecting previously unselected package libasan8:amd64.
+Preparing to unpack .../13-libasan8_14.2.0-4ubuntu2~24.04.2_amd64.deb ...
+Unpacking libasan8:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Selecting previously unselected package liblsan0:amd64.
+Preparing to unpack .../14-liblsan0_14.2.0-4ubuntu2~24.04.2_amd64.deb ...
+Unpacking liblsan0:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Selecting previously unselected package libtsan2:amd64.
+Preparing to unpack .../15-libtsan2_14.2.0-4ubuntu2~24.04.2_amd64.deb ...
+Unpacking libtsan2:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Selecting previously unselected package libubsan1:amd64.
+Preparing to unpack .../16-libubsan1_14.2.0-4ubuntu2~24.04.2_amd64.deb ...
+Unpacking libubsan1:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Selecting previously unselected package libhwasan0:amd64.
+Preparing to unpack .../17-libhwasan0_14.2.0-4ubuntu2~24.04.2_amd64.deb ...
+Unpacking libhwasan0:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Selecting previously unselected package libquadmath0:amd64.
+Preparing to unpack .../18-libquadmath0_14.2.0-4ubuntu2~24.04.2_amd64.deb ...
+Unpacking libquadmath0:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Selecting previously unselected package libgcc-13-dev:amd64.
+Preparing to unpack .../19-libgcc-13-dev_13.3.0-6ubuntu2~24.04.2_amd64.deb ...
+Unpacking libgcc-13-dev:amd64 (13.3.0-6ubuntu2~24.04.2) ...
+Selecting previously unselected package gcc-13-x86-64-linux-gnu.
+Preparing to unpack .../20-gcc-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04.2_amd64.deb ...
+Unpacking gcc-13-x86-64-linux-gnu (13.3.0-6ubuntu2~24.04.2) ...
+Selecting previously unselected package gcc-13.
+Preparing to unpack .../21-gcc-13_13.3.0-6ubuntu2~24.04.2_amd64.deb ...
+Unpacking gcc-13 (13.3.0-6ubuntu2~24.04.2) ...
+Selecting previously unselected package gcc-x86-64-linux-gnu.
+Preparing to unpack .../22-gcc-x86-64-linux-gnu_4%3a13.2.0-7ubuntu1_amd64.deb ...
+Unpacking gcc-x86-64-linux-gnu (4:13.2.0-7ubuntu1) ...
+Selecting previously unselected package gcc.
+Preparing to unpack .../23-gcc_4%3a13.2.0-7ubuntu1_amd64.deb ...
+Unpacking gcc (4:13.2.0-7ubuntu1) ...
+Selecting previously unselected package libc-dev-bin.
+Preparing to unpack .../24-libc-dev-bin_2.39-0ubuntu8.13_amd64.deb ...
+Unpacking libc-dev-bin (2.39-0ubuntu8.13) ...
+Selecting previously unselected package linux-libc-dev:amd64.
+Preparing to unpack .../25-linux-libc-dev_6.8.0-155.155_amd64.deb ...
+Unpacking linux-libc-dev:amd64 (6.8.0-155.155) ...
+Selecting previously unselected package libcrypt-dev:amd64.
+Preparing to unpack .../26-libcrypt-dev_1%3a4.4.36-4build1_amd64.deb ...
+Unpacking libcrypt-dev:amd64 (1:4.4.36-4build1) ...
+Selecting previously unselected package rpcsvc-proto.
+Preparing to unpack .../27-rpcsvc-proto_1.4.2-0ubuntu7_amd64.deb ...
+Unpacking rpcsvc-proto (1.4.2-0ubuntu7) ...
+Selecting previously unselected package libc6-dev:amd64.
+Preparing to unpack .../28-libc6-dev_2.39-0ubuntu8.13_amd64.deb ...
+Unpacking libc6-dev:amd64 (2.39-0ubuntu8.13) ...
+Selecting previously unselected package libtcl8.6:amd64.
+Preparing to unpack .../29-libtcl8.6_8.6.14+dfsg-1build1_amd64.deb ...
+Unpacking libtcl8.6:amd64 (8.6.14+dfsg-1build1) ...
+Selecting previously unselected package make.
+Preparing to unpack .../30-make_4.3-4.1build2_amd64.deb ...
+Unpacking make (4.3-4.1build2) ...
+Selecting previously unselected package tcl8.6.
+Preparing to unpack .../31-tcl8.6_8.6.14+dfsg-1build1_amd64.deb ...
+Unpacking tcl8.6 (8.6.14+dfsg-1build1) ...
+Selecting previously unselected package tcl.
+Preparing to unpack .../32-tcl_8.6.14build1_amd64.deb ...
+Unpacking tcl (8.6.14build1) ...
+Selecting previously unselected package unzip.
+Preparing to unpack .../33-unzip_6.0-28ubuntu4.1_amd64.deb ...
+Unpacking unzip (6.0-28ubuntu4.1) ...
+Selecting previously unselected package zip.
+Preparing to unpack .../34-zip_3.0-13ubuntu0.3_amd64.deb ...
+Unpacking zip (3.0-13ubuntu0.3) ...
+Setting up unzip (6.0-28ubuntu4.1) ...
+Setting up linux-libc-dev:amd64 (6.8.0-155.155) ...
+Setting up libgomp1:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Setting up locales (2.39-0ubuntu8.13) ...
+debconf: unable to initialize frontend: Dialog
+debconf: (TERM is not set, so the dialog frontend is not usable.)
+debconf: falling back to frontend: Readline
+debconf: unable to initialize frontend: Readline
+debconf: (This frontend requires a controlling tty.)
+debconf: falling back to frontend: Teletype
+Generating locales (this might take a while)...
+  en_US.UTF-8... done
+Generation complete.
+Setting up zip (3.0-13ubuntu0.3) ...
+Setting up rpcsvc-proto (1.4.2-0ubuntu7) ...
+Setting up gcc-13-base:amd64 (13.3.0-6ubuntu2~24.04.2) ...
+Setting up make (4.3-4.1build2) ...
+Setting up libmpfr6:amd64 (4.2.1-1build1.1) ...
+Setting up libquadmath0:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Setting up libmpc3:amd64 (1.3.1-1build1.1) ...
+Setting up libatomic1:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Setting up libtcl8.6:amd64 (8.6.14+dfsg-1build1) ...
+Setting up libubsan1:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Setting up libhwasan0:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Setting up libcrypt-dev:amd64 (1:4.4.36-4build1) ...
+Setting up libasan8:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Setting up libtsan2:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Setting up libisl23:amd64 (0.26-3build1.1) ...
+Setting up libc-dev-bin (2.39-0ubuntu8.13) ...
+Setting up libcc1-0:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Setting up liblsan0:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Setting up libitm1:amd64 (14.2.0-4ubuntu2~24.04.2) ...
+Setting up tcl8.6 (8.6.14+dfsg-1build1) ...
+Setting up cpp-13-x86-64-linux-gnu (13.3.0-6ubuntu2~24.04.2) ...
+Setting up libgcc-13-dev:amd64 (13.3.0-6ubuntu2~24.04.2) ...
+Setting up tcl (8.6.14build1) ...
+Setting up libc6-dev:amd64 (2.39-0ubuntu8.13) ...
+Setting up cpp-x86-64-linux-gnu (4:13.2.0-7ubuntu1) ...
+Setting up cpp-13 (13.3.0-6ubuntu2~24.04.2) ...
+Setting up gcc-13-x86-64-linux-gnu (13.3.0-6ubuntu2~24.04.2) ...
+Setting up gcc-13 (13.3.0-6ubuntu2~24.04.2) ...
+Setting up cpp (4:13.2.0-7ubuntu1) ...
+Setting up gcc-x86-64-linux-gnu (4:13.2.0-7ubuntu1) ...
+Setting up gcc (4:13.2.0-7ubuntu1) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.13) ...
+Building OSInfo tool
+Will build using target: Linux-x86_64 (detected os: Linux, arch: x86_64)
+unzip -qo target/sqlite-3.55.0-src.zip -d target/tmp-src.3.55.0
+"$JAVA_HOME/bin/javac"  -cp target/classpath/slf4j-api.jar -d target/common-lib -sourcepath src/main/java -h target/common-lib src/main/java/org/sqlite/core/NativeDB.java
+((cd target/tmp-src.3.55.0/sqlite-src-3550000 && ./configure --update-limit && make sqlite3.c) | tee target/sqlite-src.log)
+Configuring SQLite version 3.55.0
+Host System...x86_64-pc-linux-gnu
+Build System...x86_64-pc-linux-gnu
+Source dir = /work/target/tmp-src.3.55.0/sqlite-src-3550000
+Build dir  = /work/target/tmp-src.3.55.0/sqlite-src-3550000
+C compiler... cc  
+C++ compiler...   
+Build C compiler...cc
+Checking for stdlib.h...ok
+Checking for sys/types.h...ok
+Checking if -D_FILE_OFFSET_BITS=64 is needed...no
+SQLITE_DEBUG build? no
+Looking for install ... /usr/bin/install
+Checking for int8_t...ok
+Checking for int16_t...ok
+Checking for int32_t...ok
+Checking for int64_t...ok
+Checking for intptr_t...ok
+Checking for uint8_t...ok
+Checking for uint16_t...ok
+Checking for uint32_t...ok
+Checking for uint64_t...ok
+Checking for uintptr_t...ok
+Checking for gmtime_r...ok
+Checking for isnan...ok
+Checking for localtime_r...ok
+Checking for localtime_s...not found
+Checking for usleep...ok
+Checking for utime...ok
+Checking for pread...ok
+Checking for pread64...ok
+Checking for pwrite...ok
+Checking for pwrite64...ok
+Checking libs for fdatasync...none needed
+Checking libs for nanosleep...none needed
+Checking for sys/types.h...(cached) ok
+Checking for sys/stat.h...ok
+Checking for dlfcn.h...ok
+Checking for unistd.h...ok
+Checking for stdlib.h...ok
+Checking for malloc.h...ok
+Checking for memory.h...ok
+Checking for string.h...ok
+Checking for strings.h...ok
+Checking for inttypes.h...ok
+Checking for zlib.h...not found
+Use amalgamation for builds? yes
+Use gcov? no
+test-runner flags: no
+Use #line macros in the amalgamation: no
+Checking whether the C compiler accepts -fsanitize=address...yes
+Checking whether the C compiler accepts -fsanitize=bounds-strict...yes
+Checking for a suitable tcl... 
+Checking for tclsh9.1...no
+Checking for tclsh9.0...no
+Checking for tclsh8.6.../usr/bin/tclsh8.6
+WARNING: [ sqlite-check-tcl ]: /usr/bin/tclsh8.6 is unable to recommend a tclConfig.sh
+WARNING: [ sqlite-check-tcl ]: Found tclsh (/usr/bin/tclsh8.6) but no tclConfig.sh.
+Using tclsh: /usr/bin/tclsh8.6
+
+    WARNING: Cannot find a usable tclConfig.sh file.  Use
+    --with-tcl=DIR to specify a directory where tclConfig.sh can be
+    found.  SQLite does not use Tcl internally, but some optional
+    components require Tcl, including tests and sqlite3_analyzer.
+
+Checking for Tcl to use for code generation... 
+Checking for dirent.h...ok
+Checking for sys/time.h...ok
+Checking for realpath...ok
+Tcl for code generation: jimsh
+Emscripten SDK? not found
+Statically link tclsqlite3? no
+Statically link CLI shell? no
+Checking for AVX2 flags for vec1... -mavx2 -mfma
+Checking whether the C compiler accepts -rpath /usr/local/lib...no
+Checking whether the C compiler accepts -Wl,-rpath,/usr/local/lib...yes
+Support threadsafe operation? Checking for libs...
+Checking libs for pthread_create...none needed
+Checking libs for pthread_mutexattr_init...none needed
+Checking libs for dlopen...none needed
+Loadable extension support enabled. 
+Checking libs for ceil...-lm
+Enabling math SQL functions
+ICU support is disabled.
+Checking for line-editing capability...
+Line-editing support for the sqlite3 shell: none
+Build shared library? yes
+Build static library? yes
+Feature flags...
+  - fts3
+  - fts4
+  - fts5
+  - geopoly
+  - rtree
+  - rbu
+  - session
+  + update-limit
+  - memsys5
+  - memsys3
+  - scanstatus
+  - column-metadata
+  - dbpage
+  - dbstat
+  - carray
+  + json
+Library feature flags: -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_ENABLE_PERCENTILE -DSQLITE_ENABLE_UPDATE_DELETE_LIMIT -DSQLITE_THREADSAFE=1
+Shell options: -DSQLITE_DQS=0 -DSQLITE_ENABLE_BYTECODE_VTAB -DSQLITE_ENABLE_DBPAGE_VTAB -DSQLITE_ENABLE_DBSTAT_VTAB -DSQLITE_ENABLE_EXPLAIN_COMMENTS -DSQLITE_ENABLE_FTS4 -DSQLITE_ENABLE_OFFSET_SQL_FUNC -DSQLITE_ENABLE_PERCENTILE -DSQLITE_ENABLE_RTREE -DSQLITE_ENABLE_STMTVTAB -DSQLITE_ENABLE_UNKNOWN_SQL_FUNCTION -DSQLITE_STRICT_SUBTYPE=1
+Created Makefile from Makefile.in
+Created sqlite3.pc from sqlite3.pc.in
+Created sqlite_cfg.h
+make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+make[1]: Entering directory '/work/target/tmp-src.3.55.0/sqlite-src-3550000'
+touch .main.mk.checks
+cc -g -o jimsh -O1 -DHAVE_REALPATH /work/target/tmp-src.3.55.0/sqlite-src-3550000/autosetup/jimsh0.c
+src/main/java/org/sqlite/jdbc3/JDBC3ResultSet.java:526: warning: [removal] Long(long) in Long has been deprecated and marked for removal
+                    return new Long(val);
+                           ^
+src/main/java/org/sqlite/jdbc3/JDBC3ResultSet.java:528: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+                    return new Integer((int) val);
+                           ^
+src/main/java/org/sqlite/jdbc3/JDBC3ResultSet.java:531: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+                return new Double(getDouble(col));
+                       ^
+src/main/java/org/sqlite/core/CorePreparedStatement.java:123: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+                batch(pos, new Double((value / 86400000.0) + 2440587.5));
+                           ^
+src/main/java/org/sqlite/core/CorePreparedStatement.java:127: warning: [removal] Long(long) in Long has been deprecated and marked for removal
+                batch(pos, new Long(value / config.getDateMultiplier()));
+                           ^
+src/main/java/org/sqlite/jdbc3/JDBC3PreparedStatement.java:319: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+        batch(pos, new Double(value));
+                   ^
+src/main/java/org/sqlite/jdbc3/JDBC3PreparedStatement.java:324: warning: [removal] Float(float) in Float has been deprecated and marked for removal
+        batch(pos, new Float(value));
+                   ^
+src/main/java/org/sqlite/jdbc3/JDBC3PreparedStatement.java:329: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+        batch(pos, new Integer(value));
+                   ^
+src/main/java/org/sqlite/jdbc3/JDBC3PreparedStatement.java:334: warning: [removal] Long(long) in Long has been deprecated and marked for removal
+        batch(pos, new Long(value));
+                   ^
+src/main/java/org/sqlite/jdbc3/JDBC3PreparedStatement.java:358: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+            batch(pos, new Integer(((Short) value).intValue()));
+                       ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: src/main/java/org/sqlite/jdbc3/JDBC3Connection.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+10 warnings
+mv target/common-lib/org_sqlite_core_NativeDB.h target/common-lib/NativeDB.h
+./jimsh /work/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mkctimec.tcl
+Overwriting ctime.c...
+./jimsh /work/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mkpragmatab.tcl
+Overwriting pragma.h with new pragma table...
+./jimsh /work/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mkcombo.tcl /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/qrf/qrf.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/qrf/qrf.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/tclsqlite.c -o tclsqlite-ex.c
+cc -g -o mkkeywordhash -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_ENABLE_PERCENTILE -DSQLITE_ENABLE_UPDATE_DELETE_LIMIT -DSQLITE_THREADSAFE=1   /work/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mkkeywordhash.c
+./mkkeywordhash > keywordhash.h
+cc -g -o lemon /work/target/tmp-src.3.55.0/sqlite-src-3550000/tool/lemon.c
+cp /work/target/tmp-src.3.55.0/sqlite-src-3550000/tool/lempar.c .
+cp /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/parse.y .
+./lemon -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_ENABLE_PERCENTILE -DSQLITE_ENABLE_UPDATE_DELETE_LIMIT -DSQLITE_THREADSAFE=1   -S parse.y
+cat parse.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbe.c | ./jimsh /work/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mkopcodeh.tcl >opcodes.h
+./jimsh /work/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mkopcodec.tcl opcodes.h >opcodes.c
+./jimsh /work/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mkshellc.tcl shell.c
+cc -g -o mksourceid /work/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mksourceid.c
+./jimsh /work/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mksqlite3h.tcl /work/target/tmp-src.3.55.0/sqlite-src-3550000 -o sqlite3.h
+cp /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts5/fts5parse.y .
+rm -f fts5parse.h
+./lemon  -S fts5parse.y
+./jimsh /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts5/tool/mkfts5c.tcl
+cp /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts5/fts5.h .
+rm -rf tsrc
+mkdir tsrc
+cp -f /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/alter.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/analyze.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/attach.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/auth.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/backup.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/bitvec.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/btmutex.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/btree.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/btree.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/btreeInt.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/build.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/callback.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/carray.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/complete.c ctime.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/date.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/dbpage.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/dbstat.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/delete.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/expr.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/fault.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/fkey.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/func.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/global.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/hash.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/hash.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/hwtime.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/insert.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/json.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/legacy.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/loadext.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/main.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/malloc.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/mem0.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/mem1.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/mem2.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/mem3.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/mem5.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/memdb.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/memjournal.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/msvc.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/mutex.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/mutex.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/mutex_noop.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/mutex_unix.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/mutex_w32.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/notify.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/os.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/os.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/os_common.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/os_setup.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/os_kv.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/os_unix.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/os_win.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/os_win.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/pager.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/pager.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/parse.y /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/pcache.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/pcache.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/pcache1.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/pragma.c pragma.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/prepare.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/printf.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/random.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/resolve.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/rowset.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/select.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/status.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/shell.c.in /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/sqlite.h.in /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/sqlite3ext.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/sqliteInt.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/sqliteLimit.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/table.c tclsqlite-ex.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/threads.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/tokenize.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/treeview.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/trigger.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/utf.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/update.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/upsert.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/util.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/vacuum.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbe.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbe.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbeapi.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbeaux.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbeblob.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbemem.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbesort.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbetrace.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbevtab.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/vdbeInt.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/vtab.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/vxworks.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/wal.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/wal.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/walker.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/where.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/wherecode.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/whereexpr.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/whereInt.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/src/window.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3Int.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_aux.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_expr.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_hash.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_hash.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_icu.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_porter.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_snippet.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_tokenizer.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_tokenizer.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_tokenizer1.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_tokenize_vtab.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_unicode.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_unicode2.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/fts3/fts3_write.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/icu/sqliteicu.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/icu/icu.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/rtree/rtree.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/rtree/rtree.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/rtree/geopoly.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/session/sqlite3session.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/session/sqlite3session.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/rbu/sqlite3rbu.h /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/rbu/sqlite3rbu.c /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/misc/stmt.c keywordhash.h opcodes.c opcodes.h parse.c parse.h sqlite_cfg.h shell.c sqlite3.h tsrc
+rm -f tsrc/sqlite.h.in tsrc/parse.y
+./jimsh /work/target/tmp-src.3.55.0/sqlite-src-3550000/tool/vdbe-compress.tcl  <tsrc/vdbe.c >vdbe.new
+mv -f vdbe.new tsrc/vdbe.c
+cp fts5.c fts5.h tsrc
+touch .target_source
+cc -g -o src-verify /work/target/tmp-src.3.55.0/sqlite-src-3550000/tool/src-verify.c
+./jimsh /work/target/tmp-src.3.55.0/sqlite-src-3550000/tool/mksqlite3c.tcl --linemacros=0 
+cp tsrc/sqlite3ext.h .
+cp /work/target/tmp-src.3.55.0/sqlite-src-3550000/ext/session/sqlite3session.h .
+make[1]: Leaving directory '/work/target/tmp-src.3.55.0/sqlite-src-3550000'
+mkdir -p target/tmp-src.3.55.0/sqlite-amalgamation-3550000
+cp target/tmp-src.3.55.0/sqlite-src-3550000/sqlite3.c target/tmp-src.3.55.0/sqlite-src-3550000/sqlite3.h target/tmp-src.3.55.0/sqlite-src-3550000/sqlite3ext.h target/tmp-src.3.55.0/sqlite-amalgamation-3550000/
+(cd target/tmp-src.3.55.0/sqlite-amalgamation-3550000/.. && zip -r sqlite-amalgamation-3550000.zip sqlite-amalgamation-3550000)
+  adding: sqlite-amalgamation-3550000/ (stored 0%)
+  adding: sqlite-amalgamation-3550000/sqlite3ext.h (deflated 83%)
+  adding: sqlite-amalgamation-3550000/sqlite3.c (deflated 74%)
+  adding: sqlite-amalgamation-3550000/sqlite3.h (deflated 74%)
+cp -v target/tmp-src.3.55.0/sqlite-amalgamation-3550000.zip target/sqlite-3.55.0-amal.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/2026/sqlite-amalgamation-3550000.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/2025/sqlite-amalgamation-3550000.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/2024/sqlite-amalgamation-3550000.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/2023/sqlite-amalgamation-3550000.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/2022/sqlite-amalgamation-3550000.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/2021/sqlite-amalgamation-3550000.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/2020/sqlite-amalgamation-3550000.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/sqlite-amalgamation-3550000.zip || \
+curl -L --max-redirs 0 -f -otarget/sqlite-3.55.0-amal.zip https://www.sqlite.org/sqlite-amalgamation-3_55_0.zip
+'target/tmp-src.3.55.0/sqlite-amalgamation-3550000.zip' -> 'target/sqlite-3.55.0-amal.zip'
+unzip -qo target/sqlite-3.55.0-amal.zip -d target/tmp.3.55.0
+(mv target/tmp.3.55.0/sqlite-amalgamation-3550000 target && rmdir target/tmp.3.55.0) || mv target/tmp.3.55.0/ target/sqlite-amalgamation-3550000
+touch target/sqlite-unpack.log

@@ -1,0 +1,80 @@
+Full console log in x86.patched.suite.log.gz
+
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 25.36 s -- in org.sqlite.TransactionTest
+[WARNING] Tests run: 3, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 21.14 s -- in org.sqlite.InsertQueryTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.092 s -- in org.sqlite.ErrorMessageTest
+[WARNING] Tests run: 3, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.051 s -- in org.sqlite.SQLiteConnectionPoolDataSourceTest
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.154 s -- in org.sqlite.UDFTest
+[ERROR] Tests run: 4, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.015 s <<< FAILURE! -- in org.sqlite.ProgressHandlerTest
+[ERROR] org.sqlite.ProgressHandlerTest.testClearProgressHelper -- Time elapsed: 0.008 s <<< FAILURE!
+expected: 0L
+ but was: -7322659686216368128L
+[INFO] Tests run: 57, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.041 s -- in org.sqlite.JSON1Test
+[ERROR] Tests run: 6, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 8.879 s <<< FAILURE! -- in org.sqlite.ListenerTest
+[ERROR] org.sqlite.ListenerTest.testUpdateHandlerCleanup -- Time elapsed: 0.813 s <<< FAILURE!
+expected: 0L
+ but was: -7361094695713243136L
+[ERROR] org.sqlite.ListenerTest.testCommitHandlerCleanup -- Time elapsed: 0.106 s <<< FAILURE!
+expected: 0L
+ but was: -7409879133284466688L
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.sqlite.FetchSizeTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in org.sqlite.MetadataLeakTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 s -- in org.sqlite.RSMetaDataTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.457 s -- in org.sqlite.MultipleClassLoaderTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in org.sqlite.ExtendedCommandTest
+[WARNING] Tests run: 48, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.201 s -- in org.sqlite.MathFunctionsTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.903 s -- in org.sqlite.BackupTest
+java.io.IOException: Cannot run program "uname": posix_spawn failed, error: 2 (No such file or directory) 
+Caused by: java.io.IOException: posix_spawn failed, error: 2 (No such file or directory) 
+INFO: Architecture name: x86
+[ERROR] Tests run: 12, Failures: 0, Errors: 3, Skipped: 0, Time elapsed: 0.086 s <<< FAILURE! -- in org.sqlite.util.OSInfoTest
+[ERROR] org.sqlite.util.OSInfoTest.testIsAndroidTermux -- Time elapsed: 0.031 s <<< ERROR!
+Could not initialize inline Byte Buddy mock maker.
+Caused by: java.io.IOException: Cannot run program "/i386root/usr/lib/jvm/java-21-openjdk-i386/bin/java": posix_spawn failed, error: 2 (No such file or directory) 
+Caused by: java.io.IOException: posix_spawn failed, error: 2 (No such file or directory) 
+[ERROR] org.sqlite.util.OSInfoTest.testArmvNativePath -- Time elapsed: 0.001 s <<< ERROR!
+Could not initialize inline Byte Buddy mock maker.
+Caused by: java.io.IOException: Cannot run program "/i386root/usr/lib/jvm/java-21-openjdk-i386/bin/java": posix_spawn failed, error: 2 (No such file or directory) 
+Caused by: java.io.IOException: posix_spawn failed, error: 2 (No such file or directory) 
+[ERROR] org.sqlite.util.OSInfoTest.testArm64NativePath -- Time elapsed: 0.001 s <<< ERROR!
+Could not initialize inline Byte Buddy mock maker.
+Caused by: java.io.IOException: Cannot run program "/i386root/usr/lib/jvm/java-21-openjdk-i386/bin/java": posix_spawn failed, error: 2 (No such file or directory) 
+Caused by: java.io.IOException: posix_spawn failed, error: 2 (No such file or directory) 
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in org.sqlite.ReadUncommittedTest
+[ERROR] Tests run: 4, Failures: 1, Errors: 0, Skipped: 2, Time elapsed: 30.08 s <<< FAILURE! -- in org.sqlite.BusyHandlerTest
+[ERROR] org.sqlite.BusyHandlerTest.testRemovingBusyHandler -- Time elapsed: 0.002 s <<< FAILURE!
+expected: 0L
+ but was: -7832090567558299648L
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.sqlite.TypeMapTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 45.01 s -- in org.sqlite.JDBCTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in org.sqlite.SQLiteConfigTest
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.060 s -- in org.sqlite.ResultSetTest
+[INFO] Tests run: 53, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.073 s -- in org.sqlite.PrepStmtTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.077 s -- in org.sqlite.CollationTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.435 s -- in org.sqlite.SQLiteJDBCLoaderTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.070 s -- in org.sqlite.CachedRowSetTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in org.sqlite.SQLiteDataSourceTest
+[WARNING] Tests run: 11, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 1.974 s -- in org.sqlite.SerializeTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.033 s -- in org.sqlite.PreparedStatementThreadTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.sqlite.ResultSetWithoutResultsTest
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.052 s -- in org.sqlite.core.NativeDBTraceLogTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.592 s -- in org.sqlite.QueryTest
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.879 s -- in org.sqlite.ConnectionTest
+[WARNING] Tests run: 46, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.026 s -- in org.sqlite.StatementTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.sqlite.UDFCustomErrorTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.894 s -- in org.sqlite.SavepointTest
+[INFO] Tests run: 62, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.133 s -- in org.sqlite.DBMetaDataTest
+[INFO] Tests run: 28, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.261 s -- in org.sqlite.ExtensionTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.310 s -- in org.sqlite.architecture.CodingRulesTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.810 s -- in org.sqlite.architecture.TestCodingRulesTest
+expected: 0L
+ but was: -7832090567558299648L
+expected: 0L
+ but was: -7409879133284466688L
+expected: 0L
+ but was: -7361094695713243136L
+expected: 0L
+ but was: -7322659686216368128L
+[ERROR] Tests run: 551, Failures: 4, Errors: 3, Skipped: 8
+[INFO] BUILD FAILURE
+[INFO] Total time:  02:49 min

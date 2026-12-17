@@ -1,0 +1,123 @@
+snappy:armv7:armv7
+444e391503f6b3b51b874a13538c1009ada44092227ad9b9c6993a65feae7221  /tmp/snappy-armv7-stock/libsnappyjava.so
+NOTE: Picked up JDK_JAVA_OPTIONS: -Duser.home=/cache
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=3 
+[0.551s][info][library] Failed to find JNI_OnLoad_nio in library with handle 0x00430c10
+[0.563s][info][library] Loaded library /srv/probe/wave3/xerial-all/scratch/jre-armhf/root/usr/lib/jvm/java-21-openjdk-armhf/lib/libnio.so, handle 0x6390d868
+[0.563s][info][library] Found JNI_OnLoad in library with handle 0x6390d868
+[0.564s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_init in library with handle 0x6390d868
+[0.566s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_getcwd in library with handle 0x6390d868
+[0.571s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_stat0 in library with handle 0x6390d868
+[0.586s][info][library] Failed to find JNI_OnLoad_zip in library with handle 0x00430c10
+[0.587s][info][library] Loaded library /srv/probe/wave3/xerial-all/scratch/jre-armhf/root/usr/lib/jvm/java-21-openjdk-armhf/lib/libzip.so, handle 0x6390fe48
+[0.587s][info][library] Found JNI_OnLoad in library with handle 0x6390fe48
+[0.587s][info][library] Failed to find Java_java_util_zip_Inflater_initIDs in library with handle 0x6390d868
+[0.587s][info][library] Found Java_java_util_zip_Inflater_initIDs in library with handle 0x6390fe48
+[0.587s][info][library] Failed to find Java_java_util_zip_Inflater_init in library with handle 0x6390d868
+[0.587s][info][library] Found Java_java_util_zip_Inflater_init in library with handle 0x6390fe48
+[0.590s][info][library] Failed to find Java_java_util_zip_Inflater_inflateBytesBytes in library with handle 0x6390d868
+[0.590s][info][library] Found Java_java_util_zip_Inflater_inflateBytesBytes in library with handle 0x6390fe48
+[0.599s][info][library] Failed to find Java_java_util_zip_Inflater_reset in library with handle 0x6390d868
+[0.599s][info][library] Found Java_java_util_zip_Inflater_reset in library with handle 0x6390fe48
+[0.615s][info][library] Failed to find JNI_OnLoad_zip in library with handle 0x00430c10
+[0.616s][info][library] Failed to find Java_java_util_zip_CRC32_updateBytes0 in library with handle 0x6390d868
+[0.616s][info][library] Found Java_java_util_zip_CRC32_updateBytes0 in library with handle 0x6390fe48
+[0.658s][info][library] Failed to find JNI_OnLoad_jimage in library with handle 0x00430c10
+[0.659s][info][library] Loaded library /srv/probe/wave3/xerial-all/scratch/jre-armhf/root/usr/lib/jvm/java-21-openjdk-armhf/lib/libjimage.so, handle 0x41602f28
+[0.659s][info][library] Failed to find JNI_OnLoad in library with handle 0x41602f28
+[0.659s][info][library] Found Java_jdk_internal_jimage_NativeImageBuffer_getNativeMap in library with handle 0x41602f28
+[0.660s][info][library] Failed to find Java_sun_nio_fs_UnixNativeDispatcher_open0 in library with handle 0x41602f28
+[0.660s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_open0 in library with handle 0x6390d868
+[0.661s][info][library] Failed to find JNI_OnLoad_net in library with handle 0x00430c10
+[0.661s][info][library] Loaded library /srv/probe/wave3/xerial-all/scratch/jre-armhf/root/usr/lib/jvm/java-21-openjdk-armhf/lib/libnet.so, handle 0x6390de30
+[0.661s][info][library] Found JNI_OnLoad in library with handle 0x6390de30
+[0.662s][info][library] Found inet_pton in library with handle 0x00000000
+[0.662s][info][library] Failed to find JNI_OnLoad_nio in library with handle 0x00430c10
+[0.663s][info][library] Failed to find Java_sun_nio_ch_IOUtil_initIDs in library with handle 0x41602f28
+[0.663s][info][library] Failed to find Java_sun_nio_ch_IOUtil_initIDs in library with handle 0x6390de30
+[0.663s][info][library] Found Java_sun_nio_ch_IOUtil_initIDs in library with handle 0x6390d868
+[0.663s][info][library] Failed to find Java_sun_nio_ch_IOUtil_iovMax in library with handle 0x41602f28
+[0.663s][info][library] Failed to find Java_sun_nio_ch_IOUtil_iovMax in library with handle 0x6390de30
+[0.663s][info][library] Found Java_sun_nio_ch_IOUtil_iovMax in library with handle 0x6390d868
+[0.663s][info][library] Failed to find Java_sun_nio_ch_IOUtil_writevMax in library with handle 0x41602f28
+[0.663s][info][library] Failed to find Java_sun_nio_ch_IOUtil_writevMax in library with handle 0x6390de30
+[0.663s][info][library] Found Java_sun_nio_ch_IOUtil_writevMax in library with handle 0x6390d868
+[0.663s][info][library] Failed to find Java_sun_nio_ch_FileDispatcherImpl_init0 in library with handle 0x41602f28
+[0.663s][info][library] Failed to find Java_sun_nio_ch_FileDispatcherImpl_init0 in library with handle 0x6390de30
+[0.663s][info][library] Found Java_sun_nio_ch_FileDispatcherImpl_init0 in library with handle 0x6390d868
+[0.735s][info][library] Failed to find JNI_OnLoad_snappyjava in library with handle 0x00430c10
+Exception in thread "main" java.lang.UnsatisfiedLinkError: /tmp/snappy-armv7-stock/libsnappyjava.so: /tmp/snappy-armv7-stock/libsnappyjava.so: cannot open shared object file: No such file or directory
+	at java.base/jdk.internal.loader.NativeLibraries.load(Native Method)
+	at java.base/jdk.internal.loader.NativeLibraries$NativeLibraryImpl.open(NativeLibraries.java:331)
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(NativeLibraries.java:197)
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(NativeLibraries.java:139)
+	at java.base/java.lang.ClassLoader.loadLibrary(ClassLoader.java:2418)
+	at java.base/java.lang.Runtime.load0(Runtime.java:852)
+	at java.base/java.lang.System.load(System.java:2026)
+	at org.xerial.snappy.SnappyLoader.loadNativeLibrary(SnappyLoader.java:182)
+	at org.xerial.snappy.SnappyLoader.loadSnappyApi(SnappyLoader.java:157)
+	at org.xerial.snappy.Snappy.init(Snappy.java:70)
+	at org.xerial.snappy.Snappy.<clinit>(Snappy.java:47)
+	at JniSmoke.main(JniSmoke.java:13)
+stock status 1
+fab32b2ab03aefcdfcd22e7e9242c9255343d160ff37d7b723488a56faa84828  /tmp/snappy-armv7-patched/libsnappyjava.so
+NOTE: Picked up JDK_JAVA_OPTIONS: -Duser.home=/cache
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=3 
+[0.611s][info][library] Failed to find JNI_OnLoad_nio in library with handle 0x00430c10
+[0.623s][info][library] Loaded library /srv/probe/wave3/xerial-all/scratch/jre-armhf/root/usr/lib/jvm/java-21-openjdk-armhf/lib/libnio.so, handle 0x6390d998
+[0.663s][info][library] Found JNI_OnLoad in library with handle 0x6390d998
+[0.667s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_init in library with handle 0x6390d998
+[0.670s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_getcwd in library with handle 0x6390d998
+[0.675s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_stat0 in library with handle 0x6390d998
+[0.691s][info][library] Failed to find JNI_OnLoad_zip in library with handle 0x00430c10
+[0.692s][info][library] Loaded library /srv/probe/wave3/xerial-all/scratch/jre-armhf/root/usr/lib/jvm/java-21-openjdk-armhf/lib/libzip.so, handle 0x6390ff80
+[0.692s][info][library] Found JNI_OnLoad in library with handle 0x6390ff80
+[0.693s][info][library] Failed to find Java_java_util_zip_Inflater_initIDs in library with handle 0x6390d998
+[0.693s][info][library] Found Java_java_util_zip_Inflater_initIDs in library with handle 0x6390ff80
+[0.693s][info][library] Failed to find Java_java_util_zip_Inflater_init in library with handle 0x6390d998
+[0.693s][info][library] Found Java_java_util_zip_Inflater_init in library with handle 0x6390ff80
+[0.696s][info][library] Failed to find Java_java_util_zip_Inflater_inflateBytesBytes in library with handle 0x6390d998
+[0.696s][info][library] Found Java_java_util_zip_Inflater_inflateBytesBytes in library with handle 0x6390ff80
+[0.705s][info][library] Failed to find Java_java_util_zip_Inflater_reset in library with handle 0x6390d998
+[0.706s][info][library] Found Java_java_util_zip_Inflater_reset in library with handle 0x6390ff80
+[0.715s][info][library] Failed to find JNI_OnLoad_zip in library with handle 0x00430c10
+[0.716s][info][library] Failed to find Java_java_util_zip_CRC32_updateBytes0 in library with handle 0x6390d998
+[0.716s][info][library] Found Java_java_util_zip_CRC32_updateBytes0 in library with handle 0x6390ff80
+[0.736s][info][library] Failed to find JNI_OnLoad_jimage in library with handle 0x00430c10
+[0.770s][info][library] Loaded library /srv/probe/wave3/xerial-all/scratch/jre-armhf/root/usr/lib/jvm/java-21-openjdk-armhf/lib/libjimage.so, handle 0x41602f28
+[0.771s][info][library] Failed to find JNI_OnLoad in library with handle 0x41602f28
+[0.771s][info][library] Found Java_jdk_internal_jimage_NativeImageBuffer_getNativeMap in library with handle 0x41602f28
+[0.772s][info][library] Failed to find Java_sun_nio_fs_UnixNativeDispatcher_open0 in library with handle 0x41602f28
+[0.772s][info][library] Found Java_sun_nio_fs_UnixNativeDispatcher_open0 in library with handle 0x6390d998
+[0.773s][info][library] Failed to find JNI_OnLoad_net in library with handle 0x00430c10
+[0.774s][info][library] Loaded library /srv/probe/wave3/xerial-all/scratch/jre-armhf/root/usr/lib/jvm/java-21-openjdk-armhf/lib/libnet.so, handle 0x6390df60
+[0.774s][info][library] Found JNI_OnLoad in library with handle 0x6390df60
+[0.774s][info][library] Found inet_pton in library with handle 0x00000000
+[0.775s][info][library] Failed to find JNI_OnLoad_nio in library with handle 0x00430c10
+[0.775s][info][library] Failed to find Java_sun_nio_ch_IOUtil_initIDs in library with handle 0x41602f28
+[0.775s][info][library] Failed to find Java_sun_nio_ch_IOUtil_initIDs in library with handle 0x6390df60
+[0.775s][info][library] Found Java_sun_nio_ch_IOUtil_initIDs in library with handle 0x6390d998
+[0.775s][info][library] Failed to find Java_sun_nio_ch_IOUtil_iovMax in library with handle 0x41602f28
+[0.775s][info][library] Failed to find Java_sun_nio_ch_IOUtil_iovMax in library with handle 0x6390df60
+[0.775s][info][library] Found Java_sun_nio_ch_IOUtil_iovMax in library with handle 0x6390d998
+[0.775s][info][library] Failed to find Java_sun_nio_ch_IOUtil_writevMax in library with handle 0x41602f28
+[0.775s][info][library] Failed to find Java_sun_nio_ch_IOUtil_writevMax in library with handle 0x6390df60
+[0.775s][info][library] Found Java_sun_nio_ch_IOUtil_writevMax in library with handle 0x6390d998
+[0.776s][info][library] Failed to find Java_sun_nio_ch_FileDispatcherImpl_init0 in library with handle 0x41602f28
+[0.776s][info][library] Failed to find Java_sun_nio_ch_FileDispatcherImpl_init0 in library with handle 0x6390df60
+[0.776s][info][library] Found Java_sun_nio_ch_FileDispatcherImpl_init0 in library with handle 0x6390d998
+[0.867s][info][library] Failed to find JNI_OnLoad_snappyjava in library with handle 0x00430c10
+Exception in thread "main" java.lang.UnsatisfiedLinkError: /tmp/snappy-armv7-patched/libsnappyjava.so: /tmp/snappy-armv7-patched/libsnappyjava.so: cannot open shared object file: No such file or directory
+	at java.base/jdk.internal.loader.NativeLibraries.load(Native Method)
+	at java.base/jdk.internal.loader.NativeLibraries$NativeLibraryImpl.open(NativeLibraries.java:331)
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(NativeLibraries.java:197)
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(NativeLibraries.java:139)
+	at java.base/java.lang.ClassLoader.loadLibrary(ClassLoader.java:2418)
+	at java.base/java.lang.Runtime.load0(Runtime.java:852)
+	at java.base/java.lang.System.load(System.java:2026)
+	at org.xerial.snappy.SnappyLoader.loadNativeLibrary(SnappyLoader.java:182)
+	at org.xerial.snappy.SnappyLoader.loadSnappyApi(SnappyLoader.java:157)
+	at org.xerial.snappy.Snappy.init(Snappy.java:70)
+	at org.xerial.snappy.Snappy.<clinit>(Snappy.java:47)
+	at JniSmoke.main(JniSmoke.java:13)
+patched status 1

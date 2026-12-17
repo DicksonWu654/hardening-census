@@ -1,0 +1,16 @@
+Digest: sha256:16968007baf35e16da895d7df83c2ad6124f30c9077dd511ffe05af0870ffa4c
+Status: Downloaded newer image for dockcross/linux-s390x:20210210-84c47e5
+chown: changing ownership of '/srv/probe/wave3/xerial-all/scratch/snappy-release/target/snappy-1.1.10-Linux-ppc64le/CMakeCache.txt': Read-only file system
+chown: changing ownership of '/srv/probe/wave3/xerial-all/scratch/snappy-release/target/snappy-1.1.10-Linux-aarch64/CMakeCache.txt': Read-only file system
+chown: changing ownership of '/srv/probe/wave3/xerial-all/scratch/snappy-release/target/snappy-1.1.10-Linux-arm/CMakeCache.txt': Read-only file system
+chown: changing ownership of '/srv/probe/wave3/xerial-all/scratch/snappy-release/target/snappy-1.1.10-Linux-riscv64/CMakeCache.txt': Read-only file system
+chown: changing ownership of '/srv/probe/wave3/xerial-all/scratch/snappy-release/target/snappy-1.1.10-Linux-armv7/CMakeCache.txt': Read-only file system
+chown: changing ownership of '/srv/probe/wave3/xerial-all/scratch/snappy-release/target/snappy-1.1.10-Linux-android-arm/CMakeCache.txt': Read-only file system
+chown: changing ownership of '/srv/probe/wave3/xerial-all/scratch/snappy-release/target/snappy-1.1.10-Linux-android-aarch64/CMakeCache.txt': Read-only file system
+chown: changing ownership of '/srv/probe/wave3/xerial-all/scratch/snappy-release/target/snappy-1.1.10-Linux-armv6/CMakeCache.txt': Read-only file system
+=== stock ===
+target/snappy-1.1.10/snappy-stubs-internal.h:35:20: fatal error: config.h: No such file or directory
+make: *** [target/snappy-1.1.10-Linux-s390x/snappy-stubs-internal.o] Error 1
+-- Configuring done
+-- Generating done
+touch target/snappy-1.1.10-Linux-s390x/CMakeCache.txt

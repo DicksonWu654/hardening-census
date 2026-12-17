@@ -1,0 +1,33 @@
+org/xerial/snappy/native/Linux/ppc/libsnappyjava.so
+  Machine:                           PowerPC
+  GNU_RELRO      0x03ed44 0x0004ed44 0x0004ed44 0x012bc 0x012bc R   0x1
+ 0x00000001 (NEEDED)                     Shared library: [libm.so.6]
+ 0x00000001 (NEEDED)                     Shared library: [libc.so.6]
+ 0x00000001 (NEEDED)                     Shared library: [ld.so.1]
+  0x0010:   Name: GLIBC_2.3  Flags: none  Version: 6
+  0x0030:   Name: GLIBC_2.2.4  Flags: none  Version: 7
+  0x0040:   Name: GLIBC_2.1.3  Flags: none  Version: 5
+  0x0050:   Name: GLIBC_2.4  Flags: none  Version: 4
+  0x0060:   Name: GLIBC_2.3.2  Flags: none  Version: 3
+  0x0070:   Name: GLIBC_2.0  Flags: none  Version: 2
+
+org/xerial/snappy/native/Linux/ppc64/libsnappyjava.so
+  Machine:                           PowerPC64
+  GNU_RELRO      0x04e768 0x000000000005e768 0x000000000005e768 0x001898 0x001898 R   0x1
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld64.so.1]
+  0x0010:   Name: GLIBC_2.3  Flags: none  Version: 5
+  0x0030:   Name: GLIBC_2.4  Flags: none  Version: 4
+  0x0040:   Name: GLIBC_2.3.2  Flags: none  Version: 3
+  0x0050:   Name: GLIBC_2.3  Flags: none  Version: 2
+
+org/xerial/snappy/native/Linux/loongarch64/libsnappyjava.so
+  Machine:                           LoongArch
+  GNU_RELRO      0x00bc90 0x000000000000fc90 0x000000000000fc90 0x000370 0x000370 R   0x1
+ 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+  0x0030:   Name: GLIBC_2.36  Flags: none  Version: 3
+

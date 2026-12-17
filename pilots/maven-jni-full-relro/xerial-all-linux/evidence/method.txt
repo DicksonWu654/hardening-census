@@ -1,0 +1,14 @@
+Release source revisions
+Snappy Java 71683f76863faede57302a7f075a59388b770096
+SQLite JDBC fa41ae0cbb712f4bb79843aa58e6b0a453e82060
+
+Native builds use each tag's Makefile with the release Makefile.common for stock and the follow-up branch Makefile.common for patched. Compile runs use at most three make jobs per container and two build containers. Stock sources are prepared with the repository's Snappy and Bitshuffle versions, or the SQLite source ZIP and its update/delete-limit amalgamation recipe. Some pairs run two clean native targets. Later pairs remove the shared library and rerun the native target on the same compiled objects with the patched link flags.
+
+Builder inputs are the Makefile's CentOS, Dockcross and Alpine images. The Snappy musl run starts from the published Dockerfile's Alpine 3.18 base and installs the native build dependencies the Dockerfile names. Other packages in that Dockerfile are for Java packaging and are unused by native-nocmake. Mutable builder tags are resolved to a local image ID before running the pair. The image inspection for each pair records the resolved reference.
+
+GNU readelf records ELF type and machine, GNU_RELRO program header, NOW from DT_BIND_NOW, DT_FLAGS or DT_FLAGS_1, DT_NEEDED and the GNU version needs table. Sorted exports use name, symbol type, binding, visibility and object or TLS size. Sorted imports use name, type, binding and visibility. GNU symbol versions and PowerPC local-entry values are retained. Stock-to-release matching uses SHA-256 of the raw uncompressed ELF member.
+
+Linux runtime probes compile a small dlopen(RTLD_NOW) and dlsym driver in the builder. Native x86 and musl use the builder's loader. Foreign Linux targets use the builder sysroot and a directly invoked static QEMU 8.2.2 binary inside Docker. The probe checks the JNI symbol and closes the handle. No binfmt setup or privileged Docker was used.
+GNU readelf (GNU Binutils for Ubuntu) 2.42
+
+The old s390x builder needed CMake header generation before the parallel native compile. The retry kept the same builder digest and ran snappy-header first. AArch64 musl needed the Alpine 3.22 AArch64 userspace loader because the Dockcross compiler sysroot lacked the runtime interpreter. Both cases kept the release link command. The Android stock and patched byte comparisons use cmp on each raw ELF member. An Android runtime was unavailable.

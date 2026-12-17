@@ -1,0 +1,65 @@
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G  775G  102G  89% /
+JAVA_HOME=
+CROSS_ROOT=
+CROSS_TRIPLE=
+CMAKE_TOOLCHAIN_FILE=
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv
+                      914G  778G   99G  89% /work
+=== stock ===
+Makefile.common:6: Set JAVA_HOME environment variable
+/bin/sh: /bin/java: No such file or directory
+/bin/sh: /bin/java: No such file or directory
+/bin/sh: /bin/java: No such file or directory
+/bin/sh: lscpu: command not found
+find: invalid predicate `'
+OS_NAME:Linux, OS_ARCH:x86
+./script/dynver.sh: line 5: git: command not found
+./script/dynver.sh: line 7: git: command not found
+./script/dynver.sh: line 11: [: -eq: unary operator expected
+rm -rf target/snappy-1.1.10-Linux-x86
+Makefile.common:6: Set JAVA_HOME environment variable
+/bin/sh: /bin/java: No such file or directory
+/bin/sh: /bin/java: No such file or directory
+/bin/sh: /bin/java: No such file or directory
+/bin/sh: lscpu: command not found
+find: invalid predicate `'
+OS_NAME:Linux, OS_ARCH:x86
+./script/dynver.sh: line 5: git: command not found
+./script/dynver.sh: line 7: git: command not found
+./script/dynver.sh: line 11: [: -eq: unary operator expected
+g++  -Ilib/inc_linux -I/include -O2 -fPIC -fvisibility=hidden -m32 -U__SSE2__  -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-x86 -Itarget/bitshuffle-0.3.4/src -c target/snappy-1.1.10/snappy-sinksource.cc -o target/snappy-1.1.10-Linux-x86/snappy-sinksource.o
+g++  -Ilib/inc_linux -I/include -O2 -fPIC -fvisibility=hidden -m32 -U__SSE2__  -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-x86 -Itarget/bitshuffle-0.3.4/src -c target/snappy-1.1.10/snappy-stubs-internal.cc -o target/snappy-1.1.10-Linux-x86/snappy-stubs-internal.o
+g++  -Ilib/inc_linux -I/include -O2 -fPIC -fvisibility=hidden -m32 -U__SSE2__  -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-x86 -Itarget/bitshuffle-0.3.4/src -c target/snappy-1.1.10/snappy-c.cc -o target/snappy-1.1.10-Linux-x86/snappy-c.o
+g++  -Ilib/inc_linux -I/include -O2 -fPIC -fvisibility=hidden -m32 -U__SSE2__  -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-x86 -Itarget/bitshuffle-0.3.4/src -c target/snappy-1.1.10/snappy.cc -o target/snappy-1.1.10-Linux-x86/snappy.o
+g++ -Ilib/inc_linux -I/include -O2 -fPIC -fvisibility=hidden -m32 -U__SSE2__  -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-x86 -Itarget/bitshuffle-0.3.4/src -U__AVX2__ -U__SSE2__ -c target/bitshuffle-0.3.4/src/bitshuffle_core.c -o target/snappy-1.1.10-Linux-x86/bitshuffle_core.o
+g++ -Ilib/inc_linux -I/include -O2 -fPIC -fvisibility=hidden -m32 -U__SSE2__  -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-x86 -Itarget/bitshuffle-0.3.4/src -U__AVX2__ -U__SSE2__ -c target/bitshuffle-0.3.4/src/iochain.c -o target/snappy-1.1.10-Linux-x86/iochain.o
+g++  -Ilib/inc_linux -I/include -O2 -fPIC -fvisibility=hidden -m32 -U__SSE2__  -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-x86 -Itarget/bitshuffle-0.3.4/src -c src/main/java/org/xerial/snappy/SnappyNative.cpp -o target/snappy-1.1.10-Linux-x86/SnappyNative.o
+g++ -Ilib/inc_linux -I/include -O2 -fPIC -fvisibility=hidden -m32 -U__SSE2__  -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-x86 -Itarget/bitshuffle-0.3.4/src -c src/main/java/org/xerial/snappy/BitShuffleNative.cpp -o target/snappy-1.1.10-Linux-x86/BitShuffleNative.o
+g++ -Ilib/inc_linux -I/include -O2 -fPIC -fvisibility=hidden -m32 -U__SSE2__  -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-x86 -Itarget/bitshuffle-0.3.4/src -o target/snappy-1.1.10-Linux-x86/libsnappyjava.so target/snappy-1.1.10-Linux-x86/snappy-sinksource.o target/snappy-1.1.10-Linux-x86/snappy-stubs-internal.o target/snappy-1.1.10-Linux-x86/snappy-c.o target/snappy-1.1.10-Linux-x86/snappy.o target/snappy-1.1.10-Linux-x86/bitshuffle_core.o target/snappy-1.1.10-Linux-x86/iochain.o target/snappy-1.1.10-Linux-x86/SnappyNative.o target/snappy-1.1.10-Linux-x86/BitShuffleNative.o -shared -static-libgcc -static-libstdc++
+cp target/snappy-1.1.10-Linux-x86/libsnappyjava.so /tmp/libsnappyjava.so
+strip /tmp/libsnappyjava.so
+cp /tmp/libsnappyjava.so target/snappy-1.1.10-Linux-x86/libsnappyjava.so
+cp target/snappy-1.1.10-Linux-x86/libsnappyjava.so src/main/resources/org/xerial/snappy/native/Linux/x86/libsnappyjava.so
+cp target/snappy-1.1.10-Linux-x86/libsnappyjava.so target/classes/org/xerial/snappy/native/Linux/x86/libsnappyjava.so
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv
+                      914G  778G   99G  89% /work
+=== patched ===
+Makefile.common:6: Set JAVA_HOME environment variable
+/bin/sh: /bin/java: No such file or directory
+/bin/sh: /bin/java: No such file or directory
+/bin/sh: /bin/java: No such file or directory
+/bin/sh: lscpu: command not found
+find: invalid predicate `'
+OS_NAME:Linux, OS_ARCH:x86
+./script/dynver.sh: line 5: git: command not found
+./script/dynver.sh: line 7: git: command not found
+./script/dynver.sh: line 11: [: -eq: unary operator expected
+g++ -Ilib/inc_linux -I/include -O2 -fPIC -fvisibility=hidden -m32 -U__SSE2__  -std=c++11 -DHAVE_CONFIG_H -DNDEBUG -Itarget/snappy-1.1.10 -Itarget/snappy-1.1.10-Linux-x86 -Itarget/bitshuffle-0.3.4/src -o target/snappy-1.1.10-Linux-x86/libsnappyjava.so target/snappy-1.1.10-Linux-x86/snappy-sinksource.o target/snappy-1.1.10-Linux-x86/snappy-stubs-internal.o target/snappy-1.1.10-Linux-x86/snappy-c.o target/snappy-1.1.10-Linux-x86/snappy.o target/snappy-1.1.10-Linux-x86/bitshuffle_core.o target/snappy-1.1.10-Linux-x86/iochain.o target/snappy-1.1.10-Linux-x86/SnappyNative.o target/snappy-1.1.10-Linux-x86/BitShuffleNative.o -shared -static-libgcc -static-libstdc++ -Wl,-z,relro,-z,now
+cp target/snappy-1.1.10-Linux-x86/libsnappyjava.so /tmp/libsnappyjava.so
+strip /tmp/libsnappyjava.so
+cp /tmp/libsnappyjava.so target/snappy-1.1.10-Linux-x86/libsnappyjava.so
+cp target/snappy-1.1.10-Linux-x86/libsnappyjava.so src/main/resources/org/xerial/snappy/native/Linux/x86/libsnappyjava.so
+cp target/snappy-1.1.10-Linux-x86/libsnappyjava.so target/classes/org/xerial/snappy/native/Linux/x86/libsnappyjava.so
